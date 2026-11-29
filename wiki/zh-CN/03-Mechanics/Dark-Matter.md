@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter 与 Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **拾取货箱。** 每枚抵达黑洞的 N.I.K.E. 会返还 **1、2 或 3 个 Dark Matter**（四次中有一次是 1 个，两次是 2 个，一次是 3 个），每个单位装进一个货箱，也就是一到三个货箱。货箱落在黑洞区域边缘，距中心 3,050 到 3,950 单位，靠近你射击的那条线。靠近每个货箱到 200 单位以内：拾取需要半秒。
 6. **带回去。** Dark Matter 会进入你的物品栏。在空间站里，舰船降落后，你可以把它添加到研究中心，或在装配站使用。
 
-大约 **5 枚火箭能得到 10 个 Dark Matter**。Resource Magnet Booster 不会增加任何数量，所以对没有训练 Antimatter 技能的人都一样；该技能在 100 级时最多增加 +100%。
+大约 **5 枚火箭能得到 10 个 Dark Matter**。Resource Magnet Booster 不会增加任何数量，所以对没有训练 Antimatter 技能的人都一样；该技能在 100 级时最多增加 +75%。
 
 ### 如何保命 {#keeping-it-safe}
 

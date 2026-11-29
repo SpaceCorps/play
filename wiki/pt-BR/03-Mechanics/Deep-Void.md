@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@ O **Deep Void** é o escuro além do Dormant Swamp. Seu primeiro mapa, **`DV-1` 
 - O [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) agora pode morrer. A **primeira morte da temporada** em cada mundo abre o **Threshold** desse mundo no canto superior direito de `DS-4`.
 - Os pilotos do mundo enchem o seu **Void Gate** com **20 Dark Matter Plates** e **200.000 de Thulium**; depois ele é construído por **24 horas**, mais rápido com **Thulium de aceleração**.
 - Um piloto com o **Dormant Keycard** (a recompensa do último [Sinal](/wiki/03-Mechanics/Signals.md)) abre o portão por **5.000 de Thulium**: após **120 segundos**, todos dentro do seu anel atravessam juntos até o **Breach**.
-- Em `DV-1` você vê um cone à frente da sua nave. A **luz verdadeira** (Lanternas acesas, Last Light, o Breach) mantém os alienígenas do Void longe e faz o seu Medo baixar. Um sinalizador não é luz verdadeira.
+- Em `DV-1` você vê um cone à frente da sua nave. A **luz verdadeira** (Lanternas acesas, Last Light, o Breach) mantém os alienígenas do Void longe e faz o seu Medo baixar. Um sinalizador não é luz verdadeira: ele não mantém ninguém longe, mas o seu Medo deixa de crescer nele e baixa pela metade da velocidade.
 - Morrer no Deep Void manda você para a sua base. Há PvP em todo lugar fora das zonas seguras.
 
 ## O Threshold e o Void Gate {#the-threshold-and-the-void-gate}
 
-- **O Unwakened é mortal.** Ele volta 24 horas após morrer, e os três canhões do pântano (uma torre de foguetes e duas torres laser) agora têm pontos de vida: um canhão destruído fica fora de ação até o Unwakened voltar. Veja [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **O Unwakened é mortal.** Ele volta 24 horas após morrer, e os três canhões do pântano (uma torre de foguetes e duas torres laser) agora têm pontos de vida: um canhão destruído fica fora de ação até o Unwakened voltar. Ele revida contra um piloto que atira nele ou em um dos seus canhões. Veja [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **O Threshold.** Na primeira vez que o Unwakened de um mundo morre numa temporada, um lugar se abre no canto superior direito do `DS-4` desse mundo, por volta de **27.400 / 4.800**: a **Seed**, um minúsculo buraco negro (só cenário: sem atração, sem radiação), dentro da moldura vazia do **Void Gate**, com vinte encaixes escuros na base. Slumbering Voids e Dormant Sentinels patrulham um anel de 2.500 a 4.100 unidades ao redor. Ele fica até o reset. `DS-4` é PvP, e o Threshold também.
 - **Cada mundo constrói o seu portão.** Alpha, Beta e Gamma têm cada um o seu Threshold, portão e reserva; os três portões levam ao único `DV-1` do servidor. O servidor é avisado quando o portão de um mundo começa a ser construído e quando abre.
 - **O painel.** A até **800 unidades** da moldura, o painel pega **Dark Matter Plates** do seu porão e **Thulium** da sua carteira (em passos de 1.000), qualquer quantidade, a qualquer momento, de qualquer piloto do mundo. O que você coloca fica na moldura: nada é devolvido. Naves camufladas não podem usar o painel. O painel lista os maiores contribuintes e como estão os portões dos outros mundos.
@@ -115,7 +115,7 @@ A **luz verdadeira** é a luz que mantém você vivo: uma **Lanterna** acesa (2.
 
 - **Nenhum alienígena do Void entra**, e os lasers deles param na borda. Um alienígena que perseguia você desiste e volta para o escuro.
 - **A menos que você atire de lá.** Um alienígena que você acerta enquanto está na luz verdadeira passa a mirar em você por um curto tempo depois do seu último acerto: ele entra nessa luz e ataca você, e um Revenant não congela nela. Um acerto vindo do escuro não muda nada, e um piloto ao seu lado que não atirou nele é deixado em paz. **A luz de Last Light e do Breach nunca cede**: nada que você atire de lá é provocado. Deep Masses, as naves do Dormant Swarm e os chefes não são provocados.
-- **Seu Medo baixa** (veja abaixo), e só aqui.
+- **Seu Medo baixa** aqui em velocidade total (veja abaixo). A luz de um sinalizador o faz baixar pela metade dessa velocidade.
 - **Outros pilotos ainda podem atacar você.** A luz mantém o Void longe, não seus rivais, e mostra você para eles.
 
 O cone de uma nave, um sinalizador, um Void Bloom e a isca do Angler não são luz verdadeira.
@@ -147,6 +147,7 @@ O **Medo** é uma barra de 0 a 100 % ao lado do seu casco e do seu escudo, só n
 | Uma rajada de laser | +0,15 |
 | Um foguete | +4; um foguete especial +8; um N.U.K.E. ou N.I.K.E. +15 |
 | **Estar na luz verdadeira** | **−10 por segundo**, e nada aumenta |
+| **Estar na luz de um sinalizador** | **−5 por segundo** (metade da luz verdadeira), e nada aumenta |
 
 Quatro [habilidades de piloto](/wiki/03-Mechanics/Pilot-Skills.md) reduzem cada uma uma fonte, até 20 % no nível 100: **Grit** a do escuro, **Thruster theory** a do voo rápido, **Laser tech** a das rajadas e **Rocket tech** a dos foguetes.
 
@@ -162,7 +163,7 @@ Os **sussurros e as formas** são desenhados só na sua própria tela, fora da l
 
 ### Os sinalizadores {#flares}
 
-Um **sinalizador** (o foguete especial da Loja, o de Davidski e o do Quartermaster) é disparado na direção do seu cursor, até 1.000 unidades, e **fica lá queimando por 10 segundos**. Enquanto queima, todo foguete guiado travado a até 800 unidades dele se vira para ele e explode sem causar dano, em qualquer mapa. No Deep Void suas **700 unidades de luz são uma luz para enxergar, não luz verdadeira**: elas mostram o que está dentro delas e **não detêm nada**. Os alienígenas e os chefes do Void atacam você sob um sinalizador aceso exatamente como se ele não existisse, os Void Mites não são atraídos por ele, o seu Medo não baixa nele e o Monstro não se afasta dele. Um sinalizador é uma luz de 10 segundos e uma isca para foguetes guiados, não um refúgio.
+Um **sinalizador** (o foguete especial da Loja, o de Davidski e o do Quartermaster) é disparado na direção do seu cursor, até 1.000 unidades, e **fica lá queimando por 10 segundos**. Enquanto queima, todo foguete guiado travado a até 800 unidades dele se vira para ele e explode sem causar dano, em qualquer mapa. No Deep Void suas **700 unidades de luz são uma luz para enxergar, não luz verdadeira**: elas mostram o que está dentro delas e **não detêm nenhum alienígena**. Os alienígenas e os chefes do Void atacam você sob um sinalizador aceso exatamente como se ele não existisse, os Void Mites não são atraídos por ele e o Monstro não se afasta dele. O seu Medo é a única coisa que ele ajuda: enquanto você está na luz dele, o seu Medo não cresce e baixa na metade da velocidade da luz verdadeira (5 por segundo). Um sinalizador é uma luz de 10 segundos, uma isca para foguetes guiados e um breve descanso para o seu Medo, não um refúgio.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Toda travessia chega ao **Breach**, onde [Davidski](/wiki/03-Mechanics/Davidski.
 
 ## Os alienígenas {#the-aliens}
 
-Todo alienígena do Deep Void é uma ameaça a um piloto sozinho no escuro, e nenhum consegue alcançar você na luz verdadeira, a menos que você atire neles de dentro dela (veja [Luz contra o escuro](#light-against-dark)). A maioria deixa cair **Matéria Escura**, o espólio comum do mapa: o que você não queima nas Lanternas leva para casa. Os números deles estão no seu [Guia do Viajante](/wiki/03-Mechanics/Travelers-Guide.md): esta wiki os mostra só para o que você aprendeu ou pesquisou.
+Todo alienígena do Deep Void é uma ameaça a um piloto sozinho no escuro, e nenhum consegue alcançar você na luz verdadeira, a menos que você atire neles de dentro dela (veja [Luz contra o escuro](#light-against-dark)). A maioria deixa cair **Matéria Escura**, o espólio comum do mapa: o que você não queima nas Lanternas leva para casa. Os Slumbering Voids, as Deep Masses, os Lurkers, os Shades, os Revenants e os Anglers, e os três chefes, também soltam **munição laser** e **foguetes épicos**, como os alienígenas do Dormant Swamp; os Snuffers e os Void Mites não soltam nenhum. Os números deles estão no seu [Guia do Viajante](/wiki/03-Mechanics/Travelers-Guide.md): esta wiki os mostra só para o que você aprendeu ou pesquisou.
 
 - Os **Slumbering Voids** do Dormant Swamp vagam por todo lado fora da base. As **Deep Masses** ficam em seus postos: são a Inert Mass do Dormant Swamp com um escudo muito mais grosso, uma espécie à parte.
 - **Lurkers** esperam sem luz nas passagens laterais e nos ninhos do Lattice. Um acorda quando uma nave chega perto, dá o bote e morde forte, depois continua lutando.

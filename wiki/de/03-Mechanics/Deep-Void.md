@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@ Die **Deep Void** ist das Dunkel jenseits des Dormant Swamp. Ihre erste Karte, *
 - Der [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) kann jetzt sterben. Der **erste Abschuss der Saison** in einer Welt öffnet die **Threshold** dieser Welt in der oberen rechten Ecke von `DS-4`.
 - Die Piloten der Welt füllen ihr **Void Gate** mit **20 Dark Matter Plates** und **200.000 Thulium**; dann baut es **24 Stunden** lang, schneller mit **Beschleunigungs-Thulium**.
 - Ein Pilot mit der **Dormant Keycard** (die Belohnung des letzten [Signals](/wiki/03-Mechanics/Signals.md)) öffnet das Tor für **5.000 Thulium**: Nach **120 Sekunden** überqueren alle in seinem Ring gemeinsam zur **Breach**.
-- In `DV-1` siehst du einen Kegel vor deinem Schiff. **Echtes Licht** (brennende Laternen, Last Light, die Breach) hält die Aliens der Void fern und senkt deine Angst. Eine Leuchtfackel ist kein echtes Licht.
+- In `DV-1` siehst du einen Kegel vor deinem Schiff. **Echtes Licht** (brennende Laternen, Last Light, die Breach) hält die Aliens der Void fern und senkt deine Angst. Eine Leuchtfackel ist kein echtes Licht: Sie hält nichts fern, aber deine Angst wächst darin nicht mehr und sinkt nur halb so schnell.
 - Wer in der Deep Void stirbt, kehrt zu seiner Basis zurück. Außerhalb der sicheren Zonen gilt überall PvP.
 
 ## Die Threshold und das Void Gate {#the-threshold-and-the-void-gate}
 
-- **Der Unwakened ist sterblich.** Er kommt 24 Stunden nach seinem Tod zurück, und die drei Geschütze des Sumpfs (ein Raketenturm und zwei Lasertürme) haben jetzt Trefferpunkte: Ein zerstörtes Geschütz bleibt zerstört, bis der Unwakened zurückkehrt. Siehe [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **Der Unwakened ist sterblich.** Er kommt 24 Stunden nach seinem Tod zurück, und die drei Geschütze des Sumpfs (ein Raketenturm und zwei Lasertürme) haben jetzt Trefferpunkte: Ein zerstörtes Geschütz bleibt zerstört, bis der Unwakened zurückkehrt. Er schießt auf einen Piloten zurück, der auf ihn oder eines seiner Geschütze schießt. Siehe [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **Die Threshold.** Wenn der Unwakened einer Welt zum ersten Mal in einer Saison stirbt, öffnet sich in der oberen rechten Ecke von `DS-4` dieser Welt ein Ort, um **27.400 / 4.800**: der **Seed**, ein winziges Schwarzes Loch (nur Kulisse: kein Sog, keine Strahlung), im leeren Rahmen des **Void Gate**, mit zwanzig dunklen Fassungen an seinem Fuß. Slumbering Voids und Dormant Sentinels patrouillieren in einem Ring 2.500 bis 4.100 Einheiten darum. Er bleibt bis zum Wipe. `DS-4` ist PvP, die Threshold auch.
 - **Jede Welt baut ihr eigenes Tor.** Alpha, Beta und Gamma haben jeweils ihre eigene Threshold, ihr eigenes Tor und ihren eigenen Vorrat; alle drei Tore führen zum einen `DV-1` des Servers. Der Server erfährt, wenn das Tor einer Welt zu bauen beginnt und wenn es sich öffnet.
 - **Die Konsole.** Bis **800 Einheiten** vom Rahmen nimmt seine Konsole **Dark Matter Plates** aus deinem Frachtraum und **Thulium** aus deiner Börse (in Schritten von 1.000), jede Menge, jederzeit, von jedem Piloten der Welt. Was du hineingibst, bleibt im Rahmen: Nichts wird zurückgegeben. Getarnte Schiffe können die Konsole nicht benutzen. Sie zeigt die größten Beitragenden und wie die Tore der anderen Welten stehen.
@@ -115,7 +115,7 @@ Die blassen Kristallwände des Lattice lassen sich zerschießen; jede andere Wan
 
 - **Kein Alien der Void tritt ein**, und ihre Laser enden an seinem Rand. Ein Alien, das dich gejagt hat, bricht ab und kehrt ins Dunkel zurück.
 - **Es sei denn, du schießt von dort aus.** Ein Alien, das du triffst, während du in echtem Licht stehst, nimmt dich nach deinem letzten Treffer noch eine kurze Weile ins Visier: Es kommt in dieses Licht und greift dich an, und ein Revenant erstarrt darin nicht. Ein Treffer aus dem Dunkeln ändert nichts, und ein Pilot neben dir, der nicht auf es geschossen hat, bleibt unbehelligt. **Das Licht von Last Light und der Breach gibt nie nach**: Nichts, was du von dort aus beschießt, wird gereizt. Deep Masses, die Schiffe des Dormant Swarm und die Bosse werden nicht gereizt.
-- **Deine Angst sinkt** (siehe unten), und nur hier.
+- **Deine Angst sinkt** hier in vollem Tempo (siehe unten). Das Licht einer Leuchtfackel senkt sie mit halbem Tempo.
 - **Andere Piloten können dich weiterhin angreifen.** Das Licht hält die Void fern, nicht deine Rivalen, und es zeigt dich ihnen.
 
 Der Kegel eines Schiffs, eine Leuchtfackel, ein Void Bloom und der Köder des Anglers sind kein echtes Licht.
@@ -147,6 +147,7 @@ Blass, mottenhaft und schwach, ignorieren die **Snuffer** Piloten völlig: Sie s
 | Eine Lasersalve | +0,15 |
 | Eine Rakete | +4; eine Spezialrakete +8; eine N.U.K.E. oder N.I.K.E. +15 |
 | **In echtem Licht sein** | **−10 pro Sekunde**, und nichts kommt hinzu |
+| **Im Licht einer Leuchtfackel sein** | **−5 pro Sekunde** (die Hälfte des echten Lichts), und nichts kommt hinzu |
 
 Vier [Pilotenfertigkeiten](/wiki/03-Mechanics/Pilot-Skills.md) senken je eine Quelle, um bis zu 20 % auf Level 100: **Grit** die des Dunkels, **Thruster theory** die des schnellen Flugs, **Laser tech** die der Salven und **Rocket tech** die der Raketen.
 
@@ -162,7 +163,7 @@ Vier [Pilotenfertigkeiten](/wiki/03-Mechanics/Pilot-Skills.md) senken je eine Qu
 
 ### Leuchtfackeln {#flares}
 
-Eine **Leuchtfackel** (die Spezialrakete des Shops, die von Davidski und die des Quartermasters) wird auf deinen Mauszeiger abgefeuert, bis 1.000 Einheiten weit, und **hängt dort 10 Sekunden lang brennend**. Solange sie brennt, wendet sich jede gelenkte Rakete, die bis 800 Einheiten von ihr entfernt ein Ziel erfasst hat, ihr zu und zerplatzt harmlos, auf jeder Karte. In der Deep Void sind ihre **700 Einheiten Licht ein Licht zum Sehen, kein echtes Licht**: Sie zeigen dir, was in ihnen steht, und **halten nichts auf**. Die Aliens und Bosse der Void greifen dich unter einer brennenden Leuchtfackel genau so an, als wäre sie nicht da, Void Mites werden nicht von ihr angezogen, deine Angst sinkt darin nicht und das Monster wendet sich nicht von ihr ab. Eine Leuchtfackel ist ein Licht für 10 Sekunden und ein Köder für gelenkte Raketen, keine Zuflucht.
+Eine **Leuchtfackel** (die Spezialrakete des Shops, die von Davidski und die des Quartermasters) wird auf deinen Mauszeiger abgefeuert, bis 1.000 Einheiten weit, und **hängt dort 10 Sekunden lang brennend**. Solange sie brennt, wendet sich jede gelenkte Rakete, die bis 800 Einheiten von ihr entfernt ein Ziel erfasst hat, ihr zu und zerplatzt harmlos, auf jeder Karte. In der Deep Void sind ihre **700 Einheiten Licht ein Licht zum Sehen, kein echtes Licht**: Sie zeigen dir, was in ihnen steht, und **halten kein Alien auf**. Die Aliens und Bosse der Void greifen dich unter einer brennenden Leuchtfackel genau so an, als wäre sie nicht da, Void Mites werden nicht von ihr angezogen und das Monster wendet sich nicht von ihr ab. Deine Angst ist das Einzige, dem sie hilft: Solange du in ihrem Licht stehst, wächst deine Angst nicht und sinkt halb so schnell wie in echtem Licht (5 pro Sekunde). Eine Leuchtfackel ist ein Licht für 10 Sekunden, ein Köder für gelenkte Raketen und eine kurze Atempause für deine Angst, keine Zuflucht.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Jede Überquerung landet an der **Breach**, wo [Davidski](/wiki/03-Mechanics/Dav
 
 ## Die Aliens {#the-aliens}
 
-Jedes Alien der Deep Void ist im Dunkeln eine Gefahr für einen einzelnen Piloten, und keines kann dich in echtem Licht erreichen, außer du hast es von dort aus beschossen (siehe [Licht gegen Dunkel](#light-against-dark)). Die meisten lassen **Dunkle Materie** fallen, die übliche Beute der Karte: Was du nicht in Laternen verbrennst, nimmst du mit nach Hause. Ihre Zahlen stehen in deinem [Reiseführer](/wiki/03-Mechanics/Travelers-Guide.md): Dieses Wiki zeigt sie nur für das, was du gelernt oder erforscht hast.
+Jedes Alien der Deep Void ist im Dunkeln eine Gefahr für einen einzelnen Piloten, und keines kann dich in echtem Licht erreichen, außer du hast es von dort aus beschossen (siehe [Licht gegen Dunkel](#light-against-dark)). Die meisten lassen **Dunkle Materie** fallen, die übliche Beute der Karte: Was du nicht in Laternen verbrennst, nimmst du mit nach Hause. Die Slumbering Voids, Deep Masses, Lurker, Shades, Revenants und Angler sowie die drei Bosse lassen außerdem **Laser-Munition** und **epische Raketen** fallen, wie die Aliens des Dormant Swamp; die Snuffer und die Void Mites lassen keine fallen. Ihre Zahlen stehen in deinem [Reiseführer](/wiki/03-Mechanics/Travelers-Guide.md): Dieses Wiki zeigt sie nur für das, was du gelernt oder erforscht hast.
 
 - **Slumbering Voids** aus dem Dormant Swamp streifen überall außerhalb der Basis umher. **Deep Masses** bleiben an ihren Posten: Sie sind die Inert Mass des Dormant Swamp mit einem weit dickeren Schild, eine eigene Art.
 - **Lurker** warten unbeleuchtet in Seitengängen und in den Nestern des Lattice. Einer erwacht, wenn ein Schiff nahe kommt, schnellt vor und beißt hart zu, dann kämpft er weiter.

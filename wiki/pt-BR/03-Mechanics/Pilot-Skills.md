@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Perícias do piloto -->
 # Perícias do piloto {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; perícias; perícias do piloto; árvore de perícias; experiência; subir de nível; estatísticas; atributos; massa; tenacidade; reflexos; instinto; tecnologia laser; tecnologia de foguetes; antimatéria; pontaria; sabotagem; evasão; tática; tecnologia de radiação; teoria de propulsores; ciência; extração; logística; fabricação; comércio; limite por hora; porão -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; perícias; perícias do piloto; árvore de perícias; experiência; subir de nível; estatísticas; atributos; massa; tenacidade; reflexos; instinto; tecnologia laser; tecnologia de foguetes; antimatéria; pontaria; sabotagem; evasão; tática; tecnologia de radiação; teoria de propulsores; ciência; extração; logística; fabricação; comércio; limite por hora; porão; shields tech; shield absorption; tecnologia de escudos -->
 
 O seu piloto tem uma **árvore de perícias**: um conjunto de estatísticas que sobem de nível pelo que você faz. Lute, e sua Tecnologia laser e sua Tenacidade sobem; colete do seu Skylab, e sua Extração sobe. Cada nível dá um pequeno bônus permanente a algo que você já faz, e nada é gasto nem escolhido: não há pontos para distribuir nem nada para refazer. Você sobe de nível o que usa.
 
@@ -54,7 +54,7 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 | **Massa** | Casco | +0% | +20% |
 | **Tenacidade** | Dano sofrido | ×1 | ×0,92 |
 |  | Medo do escuro (Deep Void) | ×1 | ×0,8 |
-| **Reflexos** | Velocidade de recarga das habilidades | ×1 | ×1,1 |
+| **Reflexos** | Velocidade de recarga das habilidades | ×1 | ×1,15 |
 | **Instinto** | Chance de cada linha de saque | +0 pontos | +7,5 pontos |
 |  | Orvium e Velkonite dos coletores | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 | Estatística | O que muda | Nível 1 | Nível 100 |
 | :--- | :--- | ---: | ---: |
 | **Tecnologia laser** (Reflexos) | Dano do laser | ×1 | ×1,3 |
-|  | Chance de uma rajada de laser acertar | 80% | 89% |
+|  | Chance de uma rajada de laser acertar | 80% | 94% |
 |  | Medo das rajadas de laser (Deep Void) | ×1 | ×0,8 |
 | **Tecnologia de foguetes** (Reflexos) | Dano do foguete | ×1 | ×1,3 |
 |  | Chance de um foguete falhar ao acender | 10% | 1% |
 |  | Medo dos foguetes (Deep Void) | ×1 | ×0,8 |
-| **Antimatéria** (Instinto) | Dark Matter das coletas | ×1 | ×2 |
+| **Antimatéria** (Instinto) | Dark Matter das coletas | ×1 | ×1,75 |
 
 ### Combate {#combat}
 
@@ -80,7 +80,8 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 |  | Duração dos venenos | ×1 | ×1,2 |
 | **Evasão** (Reflexos) | Chance de esquivar de um golpe, somada à da própria nave | 0% | 15% |
 | **Tática** (Reflexos) | Duração das habilidades | ×1 | ×1,2 |
-| **Absorção de escudo** (Tenacidade) | Absorção dos seus escudos | +0 pontos | +5 pontos |
+| **Tecnologia de escudos** (Tenacidade) | Absorção dos seus escudos | +0 pontos | +5 pontos |
+|  | Velocidade de recarga do seu escudo | +0% | +50% |
 | **Cura** (Massa) | Força dos seus reparos e curas | ×1 | ×1,3 |
 |  | Tempo de recarga das habilidades de cura da Miyuki | ×1 | ×0,9 |
 | **Furtividade** (Reflexos) | Tempo de recarga da camuflagem | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 | Estatística | O que muda | Nível 1 | Nível 100 |
 | :--- | :--- | ---: | ---: |
 | **Tecnologia de radiação** (Tenacidade) | Dose de radiação | ×1 | ×0,4 |
-| **Teoria de propulsores** (Massa) | Velocidade | +0% | +10% |
+| **Teoria de propulsores** (Massa) | Velocidade | +0% | +5% |
+|  | Parte de uma lentidão que a sua nave ignora | +0% | +50% |
 |  | Medo de voar rápido (Deep Void) | ×1 | ×0,8 |
 | **Ciência** (Instinto) | Ciência por unidade de combustível | ×1 | ×1,25 |
+|  | Velocidade de uma pesquisa | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 | :--- | :--- | ---: | ---: |
 | **Extração** (Instinto) | O que o Skylab produz | ×1 | ×1,3 |
 | **Logística** (Massa) | O que o banco do Depósito de recursos guarda | ×1 | ×1,4 |
+|  | Limite de carga de cada foguete | ×1 | ×2 |
 | **Fabricação** (Reflexos) | Tempo de uma criação | ×1 | ×0,65 |
 |  | Custo de integridade de uma reorganização | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 
 - **Lasers.** A Tecnologia laser muda o dano de cada rajada e a chance de ela acertar; uma rajada que erra mostra um “Miss” flutuante e gasta a munição do mesmo jeito ([Combate](/wiki/03-Mechanics/Combat.md#laser-tech)). O alcance dos seus lasers é o da sua nave: a Pontaria sobe com os seus acertos com munição diferente da simples x1, mas só age sobre as Mines (abaixo).
 - **Foguetes.** A Tecnologia de foguetes muda o dano de cada foguete e a chance de um falhar ao acender ([Tecnologia de foguetes](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Levar golpes.** A Tenacidade tira uma parte de cada golpe que você leva, a Evasão aumenta a chance de um acerto direto não fazer nada e a Absorção de escudo aumenta a parte de um acerto que os seus escudos recebem ([Combate](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). A Massa aumenta o seu casco.
+- **Levar golpes.** A Tenacidade tira uma parte de cada golpe que você leva, a Evasão aumenta a chance de um acerto direto não fazer nada e a Tecnologia de escudos aumenta a parte de um acerto que os seus escudos recebem e faz o seu escudo recarregar mais rápido ([Combate](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). A Massa aumenta o seu casco.
 - **Cura.** A Cura fortalece as curas do seu próprio equipamento: o reparo do seu Repair Drone, um Emergency Repair, além do Heal Pod, do Channel Heal e do Channel Shield que você usa ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Na Miyuki, essas três habilidades também esperam menos entre um uso e outro. Ela treina com o casco que as suas curas restauram; curar uma nave dentro de uma zona segura não conta. O Support Rocket sempre cura a mesma quantidade fixa, em qualquer nível, e ainda assim paga XP de Cura.
 - **Camuflagem.** Furtividade encurta a espera depois que uma camuflagem termina, tanto para uma Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) quanto para o Chameleon ([Habilidades](/wiki/03-Mechanics/Abilities.md)). Treina com os segundos que você passa camuflado; nenhum conta dentro de uma zona segura ou enquanto você não der ordens e a sua nave não estiver voando para o lugar para onde você a enviou (um voo conta até 5 minutos depois da sua última ordem).
 - **Habilidades.** Os Reflexos encurtam o tempo de recarga das suas habilidades e a Tática as faz durar mais ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). A Sabotagem fortalece os venenos.
 - **Mines.** A Sabotagem aumenta o dano de uma Mine, e a Pontaria a lança mais rápido e mais longe ([Extras](/wiki/06-Items/Extras.md#mine)).
-- **Velocidade.** A Teoria de propulsores soma à sua velocidade, além dos motores e de um Afterburner ([Velocidade](/wiki/03-Mechanics/Speed.md)).
+- **Velocidade.** A Teoria de propulsores soma à sua velocidade, além dos motores e de um Afterburner ([Velocidade](/wiki/03-Mechanics/Speed.md)). Ela também suaviza uma lentidão: um Freeze Rocket ou o Slow de um Recon tira menos da sua velocidade.
 - **Coletas.** O Instinto aumenta a chance de cada linha de saque, como faz um Loot Luck Booster, e os dois se somam; a Antimatéria aumenta a Dark Matter que você coleta ([Carga](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Radiação.** A Tecnologia de radiação reduz a dose do buraco negro, das zonas de radiação da N.U.K.E. e da Gravitational N.U.K.E., dos círculos das escavadeiras, dos pulsares e da aura dos Unwakened ([Buraco negro](/wiki/03-Mechanics/Black-Hole.md)).
-- **Em casa.** A Extração e a Logística mudam o que o [Skylab](/wiki/03-Mechanics/Skylab.md) produz e guarda, o Instinto aumenta os seus dois coletores, a Fabricação encurta as criações da Montagem, a Ciência enche mais rápido o Centro de [Pesquisa](/wiki/03-Mechanics/Research.md), e o Comércio baixa os preços da Loja e os créditos e o Thulium das criações da Montagem, aumenta o que a Loja paga na recompra e baixa o depósito de um anúncio no [Leilão](/wiki/03-Mechanics/Auction.md). Na [Forja](/wiki/06-Items/Forge.md), o Comércio baixa os créditos e o Thulium de uma etapa e os créditos de uma combinação ([Subir de grau](/wiki/06-Items/Forge.md#tier-up)), e a Fabricação baixa a integridade que uma reorganização tira de uma peça ([Integridade e fraturas](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **Em casa.** A Extração e a Logística mudam o que o [Skylab](/wiki/03-Mechanics/Skylab.md) produz e guarda (a Logística também aumenta quantos [foguetes](/wiki/06-Items/Rockets.md) de cada tipo você pode carregar), o Instinto aumenta os seus dois coletores, a Fabricação encurta as criações da Montagem, a Ciência enche mais rápido o Centro de [Pesquisa](/wiki/03-Mechanics/Research.md) e conclui mais cedo as pesquisas que você inicia, e o Comércio baixa os preços da Loja e os créditos e o Thulium das criações da Montagem, aumenta o que a Loja paga na recompra e baixa o depósito de um anúncio no [Leilão](/wiki/03-Mechanics/Auction.md). Na [Forja](/wiki/06-Items/Forge.md), o Comércio baixa os créditos e o Thulium de uma etapa e os créditos de uma combinação ([Subir de grau](/wiki/06-Items/Forge.md#tier-up)), e a Fabricação baixa a integridade que uma reorganização tira de uma peça ([Integridade e fraturas](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Como o XP é pago {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ A tabela lista o que paga XP, estatística por estatística. O XP é por cada un
 
 | Estatística | O que paga XP | XP | Limite suave por hora |
 | :--- | :--- | ---: | ---: |
-| **Massa** | A cada 10 s de voo com uma ordem dada nos últimos 1 min: o nível de casco da nave, mais 0,2 por cada placa instalada, ×1,5 com o porão cheio | 1 | Nenhum |
+| **Massa** | A cada 10 s de voo com uma ordem dada nos últimos 1 min: o nível de casco da nave, mais 0,2 por cada placa instalada, ×1,5 com o porão cheio | 0,8 | Nenhum |
 | **Tenacidade** | A cada 1% do seu casco máximo perdido para um inimigo ou um perigo | 1 | 300 XP por hora |
 |  | A cada 10 s abaixo de 25% do seu casco máximo | 5 |  |
 | **Reflexos** | A cada comando que o jogo aceita: uma habilidade, um extra, um novo alvo, uma coleta, uma criação, uma troca de formação, um foguete ou um salto. Um novo alvo paga no máximo uma vez em 4 s, uma coleta no máximo uma vez em 1 s e um foguete no máximo uma vez em 1 s | 1 | 600 comandos por hora |
@@ -153,8 +157,8 @@ A tabela lista o que paga XP, estatística por estatística. O XP é por cada un
 |  | A primeira vez que você coleta um item de qualidade Raro ou melhor (uma vez por item, para sempre) | 25 |  |
 | **Tecnologia laser** (Reflexos) | A cada rajada que você dispara | 0,1 | 1.800 tiros por hora |
 |  | A cada rajada que acerta uma nave | 0,1 |  |
-| **Tecnologia de foguetes** (Reflexos) | A cada foguete que você lança | 0,15 | 130 foguetes por hora |
-|  | A cada foguete que acerta uma nave (uma vez por foguete, por mais naves que a explosão atinja) | 0,3 |  |
+| **Tecnologia de foguetes** (Reflexos) | A cada foguete que você lança | 0,1875 | 130 foguetes por hora |
+|  | A cada foguete que acerta uma nave (uma vez por foguete, por mais naves que a explosão atinja) | 0,375 |  |
 | **Antimatéria** (Instinto) | A cada unidade de Dark Matter que você recebe numa coleta | 2,2 | Nenhum |
 | **Pontaria** (Reflexos) | A cada acerto de uma rajada disparada com munição diferente da simples x1 (×1,5 nos primeiros 10 min de cada tipo de munição em uma hora do relógio) | 0,1 | 3.000 acertos por hora |
 |  | A cada acerto de uma Mine, e a cada segundo que um inimigo passa na sua Energetic Wall | 0,1 |  |
@@ -162,14 +166,14 @@ A tabela lista o que paga XP, estatística por estatística. O XP é por cada un
 |  | A cada segundo em que um veneno seu age sobre um inimigo | 0,05 |  |
 | **Evasão** (Reflexos) | A cada ataque hostil contra você que erra ou é esquivado | 1 | 600 XP por hora |
 | **Tática** (Reflexos) | A cada habilidade que você aciona com um hostil ao alcance do laser | 2 | 600 XP por hora |
-| **Absorção de escudo** (Tenacidade) | A cada 1% do seu escudo máximo consumido por acertos de inimigos | 0,1 | 300 XP por hora |
-| **Cura** (Massa) | A cada 1% do casco máximo de uma nave que uma cura sua restaura | 0,1 | 300 XP por hora |
+| **Tecnologia de escudos** (Tenacidade) | A cada 1% do seu escudo máximo consumido por acertos de inimigos | 0,2 | 300 XP por hora |
+| **Cura** (Massa) | A cada 1% do casco máximo de uma nave que uma cura sua restaura | 0,2 | 300 XP por hora |
 | **Furtividade** (Reflexos) | A cada segundo que você passa camuflado com uma ordem dada nos últimos 1 min ou enquanto a sua nave voa para o lugar para onde você a enviou (até 5 min depois da sua última ordem), fora das zonas seguras | 0,1 | Nenhum |
 | **Tecnologia de radiação** (Tenacidade) | A cada segundo dentro de uma faixa de radiação | 0,2 | Nenhum |
 |  | A cada 1% do seu casco máximo que a radiação tira | 1 |  |
 | **Teoria de propulsores** (Massa) | A cada segundo voado acima de 80% da velocidade da sua nave, o dobro sob um Afterburner | 0,1 | Nenhum |
-| **Ciência** (Instinto) | A cada unidade de ciência que o Centro de Pesquisa queima | 0,1 | Nenhum |
-|  | A cada tecnologia que você conclui | 50 |  |
+| **Ciência** (Instinto) | A cada unidade de ciência que o Centro de Pesquisa queima | 0,05 | Nenhum |
+|  | A cada tecnologia que você conclui | 25 |  |
 | **Extração** (Instinto) | A cada unidade de recurso que o seu Skylab produz, paga na coleta | 0,1 | Nenhum |
 | **Logística** (Massa) | A cada unidade de recurso que você deposita no banco do Skylab | 0,05 | Nenhum |
 | **Fabricação** (Reflexos) | A cada segundo de tempo de criação que você conclui, pago na coleta | 0,1 | Nenhum |

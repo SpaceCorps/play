@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Combate -->
 # Mecánicas de combate {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Tres [destrezas de piloto](/wiki/03-Mechanics/Pilot-Skills.md) cambian lo que un
 
 - **Temple** quita una parte del daño de cada impacto que recibes, antes de que el escudo y el casco lo repartan entre ellos, así que recorta ambos. La parte crece con el nivel de la destreza.
 - **Evasión** suma a la probabilidad de que un impacto directo no cause ningún daño (aparece un «Miss» flotante). La nave de todo piloto ya tiene una pequeña probabilidad propia; la Evasión se suma a ella, y una [formación de drones](/wiki/03-Mechanics/Formations.md) con evasión se suma a ambas. La probabilidad no puede pasar del 100 %. Una explosión de área no apunta y nunca se esquiva.
-- **Absorción de escudo** suma puntos a la [absorción](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) de tus escudos, la parte de cada impacto que se llevan ellos en lugar de tu casco.
+- **Tecnología de escudos** suma puntos a la [absorción](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) de tus escudos, la parte de cada impacto que se llevan ellos en lugar de tu casco, y hace que se recarguen más rápido.
 
 Las cifras de cada nivel están en la tabla de [Destrezas de piloto](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

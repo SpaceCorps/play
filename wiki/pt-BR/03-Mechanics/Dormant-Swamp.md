@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3c07d568f3af3aab -->
+<!-- wiki-i18n source: acba9fe9702bfe69 -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -28,7 +28,7 @@ O pântano é também onde o [Enxame Dormant](/wiki/05-Swarms/Dormant-Swarm.md) 
 
 ## Os canhões {#the-guns}
 
-As torres do pântano atiram na **nave mais próxima que conseguem ver** dentro do seu alcance, e em nenhuma outra: a zona é o círculo que a mais distante delas alcança. Elas não são naves, mas desde que o Deep Void abriu cada uma tem pontos de vida: clique numa torre para disparar seus lasers nela, e um foguete que explode perto dela também a danifica. Uma torre destruída fica fora de ação até o Unwakened voltar. Os tiros delas são reais, e o mundo escala o dano deles como escala a arma de qualquer alienígena.
+As torres do pântano atiram na **nave mais próxima que conseguem ver** dentro do seu alcance, e em nenhuma outra: a zona é o círculo que a mais distante delas alcança. Elas não são naves, mas desde que o Deep Void abriu cada uma tem pontos de vida: clique numa torre para disparar seus lasers nela, e um foguete que explode perto dela também a danifica. A barra de pontos de vida de uma torre só aparece enquanto você a tem como alvo, como a de um alienígena. Uma torre destruída explode como um alienígena e some do mapa até o Unwakened voltar. Os tiros delas são reais, e o mundo escala o dano deles como escala a arma de qualquer alienígena.
 
 <!-- swamp-guns:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -61,7 +61,7 @@ Três alienígenas da civilização perdida vivem aqui, cada um com seus própri
 
 - **Slumbering Void.** O caçador esguio, o alienígena mais rápido do jogo (mais rápido que uma Storm com Afterburner III). Alguns patrulham sempre os arredores do pântano, e outros vêm em ondas às escavadeiras. É agressivo, caça o piloto mais próximo que consegue ver e nunca vê uma nave camuflada.
 - **Inert Mass.** Um casco morto com rachaduras violeta, do tamanho de uma pequena estação. Elas ficam a uma distância fixa do meio do pântano e por enquanto não o deixam. Dispara **Dormant Lances**: foguetes guiados de alcance enorme que seguem uma nave até ela se camuflar, abrir uma janela de EMP, entrar num anel seguro, saltar ou morrer. É mais rápida que qualquer nave, então só essas interrupções ajudam. Um asteroide no caminho de uma Dormant Lance a detém, e a Lance danifica esse asteroide com o próprio dano (ninguém é pago por isso); uma rocha protege de uma Inert Mass, portanto, só por alguns acertos.
-- **O Unwakened.** Um monólito que dorme no meio do pântano, a maior coisa de qualquer mapa, tão lento que nunca alcança uma nave. Não dispara nada, mas toda nave dentro da sua aura queima, **camuflada ou não**. Desde que o [Deep Void](/wiki/03-Mechanics/Deep-Void.md) abriu ele pode ser destruído: paga pelo dano causado, volta um dia depois de morrer, e a primeira morte da temporada em cada mundo abre o Threshold desse mundo. A **Tecnologia de radiação** de um piloto reduz a queimadura, até 0,40 dela no nível 100.
+- **O Unwakened.** Um monólito que dorme no meio do pântano, a maior coisa de qualquer mapa, tão lento que nunca alcança uma nave. Toda nave dentro da sua aura queima, **camuflada ou não**, e ele **revida**: um piloto que atirou nele ou em um dos seus canhões leva uma salva de laser por segundo (cada uma sorteada entre 80 e 100 % da sua salva: Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}) enquanto estiver a até {{guide:vitals.aggro@The Unwakened}} unidades, até dez segundos depois do seu último tiro. Ele não atira em mais ninguém, e nunca em uma nave camuflada. Desde que o [Deep Void](/wiki/03-Mechanics/Deep-Void.md) abriu ele pode ser destruído: paga pelo dano causado, volta um dia depois de morrer, e a primeira morte da temporada em cada mundo abre o Threshold desse mundo. A **Tecnologia de radiação** de um piloto reduz a queimadura, até 0,40 dela no nível 100.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,8 +147,8 @@ Há um, no meio do pântano e em nenhum outro lugar; ele volta {{guide:vitals.re
 
 O que o Deep Void mudou aqui, em resumo:
 
-- **O Unwakened pode ser destruído.** Ele não é mais imune: paga pelo dano causado, como os outros alienígenas daqui, e volta um dia depois de morrer.
-- **Os canhões podem ser destruídos.** Cada um dos três canhões (a torre de foguetes, que dispara o N.I.K.E. e o N.U.K.E., e as duas torres laser) agora tem pontos de vida, e lasers e foguetes os danificam. Um canhão destruído fica fora de ação até o Unwakened voltar.
+- **O Unwakened pode ser destruído.** Ele não é mais imune: paga pelo dano causado, como os outros alienígenas daqui, e volta um dia depois de morrer. Ele revida contra um piloto que atira nele ou em um dos seus canhões.
+- **Os canhões podem ser destruídos.** Cada um dos três canhões (a torre de foguetes, que dispara o N.I.K.E. e o N.U.K.E., e as duas torres laser) agora tem pontos de vida, e lasers e foguetes os danificam. A barra de pontos de vida de um canhão só aparece enquanto você o tem como alvo; um canhão destruído explode e fica fora de ação até o Unwakened voltar.
 - **A primeira morte abre o Threshold.** Em cada mundo, a primeira morte do Unwakened na temporada abre o Threshold desse mundo no canto oposto de `DS-4`, onde começa o [Deep Void](/wiki/03-Mechanics/Deep-Void.md).
 
 ## O que fazer aqui {#what-to-do-here}

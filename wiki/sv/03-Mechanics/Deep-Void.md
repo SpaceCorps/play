@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@
 - [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) kan dö nu. **Säsongens första döda** i varje värld öppnar den världens **Threshold** i det övre högra hörnet av `DS-4`.
 - Världens piloter fyller dess **Void Gate** med **20 Dark Matter Plates** och **200 000 Thulium**; sedan byggs den i **24 timmar**, snabbare med **Thulium för att skynda på**.
 - En pilot med **Dormant Keycard** (belöningen för den sista [Signalen](/wiki/03-Mechanics/Signals.md)) öppnar porten för **5 000 Thulium**: efter **120 sekunder** far alla inom dess ring över tillsammans till **Breach**.
-- I `DV-1` ser du en kon framför ditt skepp. **Äkta ljus** (tända Lyktor, Last Light, Breach) håller Voidens utomjordingar borta och sänker din Rädsla. En lysraket är inte äkta ljus.
+- I `DV-1` ser du en kon framför ditt skepp. **Äkta ljus** (tända Lyktor, Last Light, Breach) håller Voidens utomjordingar borta och sänker din Rädsla. En lysraket är inte äkta ljus: den håller ingen borta, men din Rädsla växer inte i den och sjunker i halva farten.
 - Den som dör i Deep Void skickas till sin bas. PvP gäller överallt utanför de säkra zonerna.
 
 ## Threshold och Void Gate {#the-threshold-and-the-void-gate}
 
-- **Unwakened är dödlig.** Den återvänder 24 timmar efter sin död, och träskets tre kanoner (en raketkanon och två laserkanoner) har nu träffpoäng: en förstörd kanon förblir förstörd tills Unwakened återvänder. Se [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **Unwakened är dödlig.** Den återvänder 24 timmar efter sin död, och träskets tre kanoner (en raketkanon och två laserkanoner) har nu träffpoäng: en förstörd kanon förblir förstörd tills Unwakened återvänder. Den skjuter tillbaka på en pilot som skjuter på den eller på en av dess kanoner. Se [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **Threshold.** Första gången en världs Unwakened dör under en säsong öppnas en plats i det övre högra hörnet av den världens `DS-4`, kring **27 400 / 4 800**: **Seed**, ett pyttelitet svart hål (bara kuliss: ingen dragning, ingen strålning), inne i den tomma ramen till **Void Gate**, med tjugo mörka fästen vid foten. Slumbering Voids och Dormant Sentinels patrullerar en ring 2 500 till 4 100 enheter runt den. Den står kvar till wipen. `DS-4` är PvP, och det är Threshold också.
 - **Varje värld bygger sin egen port.** Alpha, Beta och Gamma har var sin Threshold, port och förråd; alla tre portarna leder till serverns enda `DV-1`. Servern får veta när en världs port börjar byggas och när den öppnas.
 - **Panelen.** Inom **800 enheter** från ramen tar dess panel **Dark Matter Plates** från ditt lastrum och **Thulium** från din plånbok (i steg om 1 000), hur mycket som helst, när som helst, från vilken pilot i världen som helst. Det du lägger i stannar i ramen: inget ges tillbaka. Kamouflerade skepp kan inte använda panelen. Panelen visar de största bidragsgivarna och hur de andra världarnas portar står.
@@ -115,7 +115,7 @@ Lattices bleka kristallväggar kan skjutas sönder; alla andra väggar håller.
 
 - **Ingen av Voidens utomjordingar går in**, och deras lasrar stannar vid kanten. En utomjording som jagade dig ger upp och går tillbaka in i mörkret.
 - **Om du inte skjuter därifrån.** En utomjording som du träffar medan du står i äkta ljus tar dig som mål en kort stund efter din sista träff: den kommer in i det ljuset och angriper dig, och en Revenant fryser inte där. En träff från mörkret ändrar ingenting, och en pilot bredvid dig som inte sköt på den lämnas ifred. **Ljuset från Last Light och Breach viker aldrig**: inget du skjuter därifrån blir provocerat. Deep Masses, Dormant Swarms skepp och bossarna provoceras inte.
-- **Din Rädsla sjunker** (se nedan), och bara här.
+- **Din Rädsla sjunker** här i full fart (se nedan). En lysraket sänker den i halva farten.
 - **Andra piloter kan fortfarande anfalla dig.** Ljuset håller Voiden borta, inte dina rivaler, och det visar dig för dem.
 
 Ett skepps kon, en lysraket, en Void Bloom och Anglerns bete är inte äkta ljus.
@@ -147,6 +147,7 @@ Bleka, malliknande och svaga bryr sig **Snuffers** inte alls om piloter: de skju
 | En laserskur | +0,15 |
 | En raket | +4; en specialraket +8; en N.U.K.E. eller N.I.K.E. +15 |
 | **Vara i äkta ljus** | **−10 per sekund**, och inget lägger till |
+| **Vara i en lysrakets ljus** | **−5 per sekund** (hälften av äkta ljus), och inget lägger till |
 
 Fyra [pilotfärdigheter](/wiki/03-Mechanics/Pilot-Skills.md) sänker var sin källa, med upp till 20 % på nivå 100: **Grit** mörkrets, **Thruster theory** den snabba flygningens, **Laser tech** skurarnas och **Rocket tech** raketernas.
 
@@ -162,7 +163,7 @@ Fyra [pilotfärdigheter](/wiki/03-Mechanics/Pilot-Skills.md) sänker var sin kä
 
 ### Lysraketer {#flares}
 
-En **lysraket** (butikens specialraket, Davidskis och Quartermasters) skjuts mot din markör, upp till 1 000 enheter, och **hänger kvar där och brinner i 10 sekunder**. Medan den brinner vänder varje målsökande raket som har låst inom 800 enheter från den mot den och spricker ofarligt, på alla kartor. I Deep Void är dess **700 enheter ljus ett ljus att se med, inte äkta ljus**: det visar dig vad som står i det och **stoppar ingenting**. Voidens utomjordingar och bossar anfaller dig under en brinnande lysraket precis som om den inte fanns, Void Mites dras inte till den, din Rädsla sjunker inte i dess ljus och Monstret vänder inte bort från den. En lysraket är ett ljus i 10 sekunder och ett lockbete för målsökande raketer, ingen tillflykt.
+En **lysraket** (butikens specialraket, Davidskis och Quartermasters) skjuts mot din markör, upp till 1 000 enheter, och **hänger kvar där och brinner i 10 sekunder**. Medan den brinner vänder varje målsökande raket som har låst inom 800 enheter från den mot den och spricker ofarligt, på alla kartor. I Deep Void är dess **700 enheter ljus ett ljus att se med, inte äkta ljus**: det visar dig vad som står i det och **stoppar inga utomjordingar**. Voidens utomjordingar och bossar anfaller dig under en brinnande lysraket precis som om den inte fanns, Void Mites dras inte till den och Monstret vänder inte bort från den. Din Rädsla är det enda den hjälper: så länge du står i dess ljus växer din Rädsla inte och sjunker i halva farten jämfört med äkta ljus (5 per sekund). En lysraket är ett ljus i 10 sekunder, ett lockbete för målsökande raketer och en kort vila för din Rädsla, ingen tillflykt.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Varje överfart landar vid **Breach**, där [Davidski](/wiki/03-Mechanics/Davids
 
 ## Utomjordingarna {#the-aliens}
 
-Varje utomjording i Deep Void är ett hot mot en ensam pilot i mörkret, och ingen av dem kan nå dig i äkta ljus, om du inte sköt på den därifrån (se [Ljus mot mörker](#light-against-dark)). De flesta tappar **Mörk materia**, kartans vanliga byte: det du inte bränner i Lyktor tar du med hem. Deras siffror står i din [Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md): den här wikin visar dem bara för det du har lärt dig eller forskat i.
+Varje utomjording i Deep Void är ett hot mot en ensam pilot i mörkret, och ingen av dem kan nå dig i äkta ljus, om du inte sköt på den därifrån (se [Ljus mot mörker](#light-against-dark)). De flesta tappar **Mörk materia**, kartans vanliga byte: det du inte bränner i Lyktor tar du med hem. Slumbering Voids, Deep Masses, Lurkers, Shades, Revenants och Anglers, och de tre bossarna, tappar också **laserammunition** och **episka raketer**, som Dormant Swamps utomjordingar; Snuffers och Void Mites tappar inga. Deras siffror står i din [Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md): den här wikin visar dem bara för det du har lärt dig eller forskat i.
 
 - **Slumbering Voids** från Dormant Swamp strövar överallt utanför basen. **Deep Masses** håller sig vid sina poster: de är Dormant Swamps Inert Mass med en mycket tjockare sköld, en egen art.
 - **Lurkers** väntar osynliga i sidogångar och i Lattices bon. En vaknar när ett skepp kommer nära, kastar sig fram och biter hårt, och slåss sedan vidare.

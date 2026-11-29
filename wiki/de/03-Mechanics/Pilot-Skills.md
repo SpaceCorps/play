@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Pilotenfertigkeiten -->
 # Pilotenfertigkeiten {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; ep; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; fertigkeiten; fertigkeitenbaum; pilotenfertigkeiten; erfahrung; stufenaufstieg; werte; attribute; masse; zähigkeit; reflexe; lasertechnik; raketentechnik; antimaterie; treffsicherheit; ausweichen; taktik; strahlungstechnik; triebwerkstheorie; forschung; gewinnung; fertigung; handel; stundengrenze; frachtraum -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; ep; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; fertigkeiten; fertigkeitenbaum; pilotenfertigkeiten; erfahrung; stufenaufstieg; werte; attribute; masse; zähigkeit; reflexe; lasertechnik; raketentechnik; antimaterie; treffsicherheit; ausweichen; taktik; strahlungstechnik; triebwerkstheorie; forschung; gewinnung; fertigung; handel; stundengrenze; frachtraum; shields tech; shield absorption; schildtechnik -->
 
 Dein Pilot hat einen **Fertigkeitenbaum**: eine Reihe von Werten, die mit dem aufsteigen, was du tust. Kämpfe, und deine Lasertechnik und deine Zähigkeit steigen; sammle aus deinem Skylab ein, und deine Gewinnung steigt. Jedes Level gibt einen kleinen dauerhaften Buff auf etwas, das du ohnehin tust, und nichts wird ausgegeben oder gewählt: Es gibt keine Punkte zu verteilen und nichts zurückzusetzen. Du steigerst, was du benutzt.
 
@@ -54,7 +54,7 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 | **Masse** | Hülle | +0 % | +20 % |
 | **Zähigkeit** | Erlittener Schaden | ×1 | ×0,92 |
 |  | Angst durch Dunkelheit (Deep Void) | ×1 | ×0,8 |
-| **Reflexe** | Aufladetempo der Fähigkeiten | ×1 | ×1,1 |
+| **Reflexe** | Aufladetempo der Fähigkeiten | ×1 | ×1,15 |
 | **Instinkt** | Chance jeder Beutezeile | +0 Punkte | +7,5 Punkte |
 |  | Orvium und Velkonite aus den Kollektoren | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 | Wert | Was er ändert | Level 1 | Level 100 |
 | :--- | :--- | ---: | ---: |
 | **Lasertechnik** (Reflexe) | Laserschaden | ×1 | ×1,3 |
-|  | Chance, dass eine Lasersalve trifft | 80 % | 89 % |
+|  | Chance, dass eine Lasersalve trifft | 80 % | 94 % |
 |  | Angst durch Laser-Salven (Deep Void) | ×1 | ×0,8 |
 | **Raketentechnik** (Reflexe) | Raketenschaden | ×1 | ×1,3 |
 |  | Chance, dass eine Rakete ein Blindgänger ist | 10 % | 1 % |
 |  | Angst durch Raketen (Deep Void) | ×1 | ×0,8 |
-| **Antimaterie** (Instinkt) | Dark Matter beim Aufsammeln | ×1 | ×2 |
+| **Antimaterie** (Instinkt) | Dark Matter beim Aufsammeln | ×1 | ×1,75 |
 
 ### Kampf {#combat}
 
@@ -80,7 +80,8 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 |  | Dauer von Giften | ×1 | ×1,2 |
 | **Ausweichen** (Reflexe) | Chance, einem Treffer auszuweichen, zusätzlich zu der des Schiffs | 0 % | 15 % |
 | **Taktik** (Reflexe) | Dauer der Fähigkeiten | ×1 | ×1,2 |
-| **Schildabsorption** (Zähigkeit) | Absorption deiner Schilde | +0 Punkte | +5 Punkte |
+| **Schildtechnik** (Zähigkeit) | Absorption deiner Schilde | +0 Punkte | +5 Punkte |
+|  | Aufladerate deines Schilds | +0 % | +50 % |
 | **Heilung** (Masse) | Stärke deiner eigenen Reparaturen und Heilungen | ×1 | ×1,3 |
 |  | Aufladezeit der Heilfähigkeiten der Miyuki | ×1 | ×0,9 |
 | **Tarnung** (Reflexe) | Aufladezeit deiner Tarnung | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 | Wert | Was er ändert | Level 1 | Level 100 |
 | :--- | :--- | ---: | ---: |
 | **Strahlungstechnik** (Zähigkeit) | Strahlungsdosis | ×1 | ×0,4 |
-| **Triebwerkstheorie** (Masse) | Geschwindigkeit | +0 % | +10 % |
+| **Triebwerkstheorie** (Masse) | Geschwindigkeit | +0 % | +5 % |
+|  | Anteil einer Verlangsamung, den dein Schiff abschüttelt | +0 % | +50 % |
 |  | Angst durch schnelles Fliegen (Deep Void) | ×1 | ×0,8 |
 | **Forschung** (Instinkt) | Forschungspunkte je Einheit Treibstoff | ×1 | ×1,25 |
+|  | Geschwindigkeit einer Forschung | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 | :--- | :--- | ---: | ---: |
 | **Gewinnung** (Instinkt) | Was das Skylab herstellt | ×1 | ×1,3 |
 | **Logistik** (Masse) | Was die Bank des Ressourcenlagers fasst | ×1 | ×1,4 |
+|  | Tragelimit jeder Rakete | ×1 | ×2 |
 | **Fertigung** (Reflexe) | Zeit einer Herstellung | ×1 | ×0,65 |
 |  | Integritätskosten einer Neubelegung | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 
 - **Laser.** Lasertechnik ändert den Schaden jeder Salve und die Chance, dass sie trifft; eine Salve, die danebengeht, zeigt ein schwebendes „Miss“ und verbraucht trotzdem ihre Munition ([Kampf](/wiki/03-Mechanics/Combat.md#laser-tech)). Die Reichweite deiner Laser ist die deines Schiffs: Treffsicherheit steigt durch deine Treffer mit anderer Munition als dem einfachen x1, wirkt aber nur auf Minen (unten).
 - **Raketen.** Raketentechnik ändert den Schaden jeder Rakete und die Chance, dass eine ein Blindgänger ist ([Raketentechnik](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Treffer einstecken.** Zähigkeit nimmt von jedem Treffer, den du einsteckst, einen Anteil ab, Ausweichen erhöht die Chance, dass ein direkter Treffer nichts bewirkt, und Schildabsorption erhöht den Anteil eines Treffers, den deine Schilde nehmen ([Kampf](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Masse erhöht deine Hülle.
+- **Treffer einstecken.** Zähigkeit nimmt von jedem Treffer, den du einsteckst, einen Anteil ab, Ausweichen erhöht die Chance, dass ein direkter Treffer nichts bewirkt, und Schildtechnik erhöht den Anteil eines Treffers, den deine Schilde nehmen, und lässt dein Schild schneller aufladen ([Kampf](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Masse erhöht deine Hülle.
 - **Heilung.** Heilung macht die Heilungen deiner eigenen Ausrüstung stärker: die Reparatur deiner Repair Drone, eine Emergency Repair sowie den Heal Pod, den Channel Heal und den Channel Shield, die du einsetzt ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Auf der Miyuki haben diese drei Fähigkeiten außerdem eine kürzere Wartezeit. Sie trainiert an der Hülle, die deine Heilungen wiederherstellen; die Heilung eines Schiffs in einer Schutzzone zählt nicht. Die Support Rocket heilt auf jedem Level immer dieselbe feste Menge und zahlt trotzdem EP für Heilung.
 - **Tarnung.** Tarnung verkürzt die Wartezeit, nachdem eine Tarnung endet, bei einer Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) und beim Chameleon ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md)). Sie trainiert an den Sekunden, die du getarnt verbringst; in einer Schutzzone zählt keine, ebenso wenig ohne Befehle von dir, solange dein Schiff nicht zu dem Ort fliegt, den du angegeben hast (ein Flug zählt bis zu 5 Minuten nach deinem letzten Befehl).
 - **Fähigkeiten.** Reflexe verkürzen die Abklingzeit deiner Fähigkeiten, und Taktik lässt sie länger wirken ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotage verstärkt die Gifte.
 - **Minen.** Sabotage erhöht den Schaden einer Mine, und Treffsicherheit wirft sie schneller und weiter ([Extras](/wiki/06-Items/Extras.md#mine)).
-- **Tempo.** Triebwerkstheorie erhöht dein Tempo, zusätzlich zu den Triebwerken und einem Afterburner ([Tempo](/wiki/03-Mechanics/Speed.md)).
+- **Tempo.** Triebwerkstheorie erhöht dein Tempo, zusätzlich zu den Triebwerken und einem Afterburner ([Tempo](/wiki/03-Mechanics/Speed.md)). Außerdem mildert sie eine Verlangsamung: Eine Freeze Rocket oder das Slow eines Recon nimmt dir weniger Tempo.
 - **Aufsammeln.** Instinkt erhöht die Chance jeder Beutezeile, so wie es ein Loot Luck Booster tut, und beide addieren sich; Antimaterie erhöht das Dark Matter, das du aufsammelst ([Frachtkisten](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Strahlung.** Strahlungstechnik senkt die Dosis des Schwarzen Lochs, der Strahlungszonen der N.U.K.E. und der Gravitational N.U.K.E., der Kreise der Bagger, der Pulsare und der Aura der Unwakened ([Schwarzes Loch](/wiki/03-Mechanics/Black-Hole.md)).
-- **Zuhause.** Gewinnung und Logistik ändern, was das [Skylab](/wiki/03-Mechanics/Skylab.md) herstellt und fasst, Instinkt erhöht seine beiden Kollektoren, Fertigung verkürzt die Herstellungen in der Montage, Forschung füllt das [Forschungszentrum](/wiki/03-Mechanics/Research.md) schneller, und Handel senkt die Preise im Shop und die Credits und das Thulium der Herstellungen in der Montage, erhöht, was der Shop beim Rückkauf zahlt, und senkt die Einstellgebühr eines Angebots in der [Auktion](/wiki/03-Mechanics/Auction.md). In der [Schmiede](/wiki/06-Items/Forge.md) senkt Handel die Credits und das Thulium eines Schritts und die Credits eines Zusammenführens ([Aufwerten](/wiki/06-Items/Forge.md#tier-up)), und Fertigung senkt die Integrität, die eine Neubelegung einem Stück nimmt ([Integrität und Risse](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **Zuhause.** Gewinnung und Logistik ändern, was das [Skylab](/wiki/03-Mechanics/Skylab.md) herstellt und fasst (Logistik erhöht außerdem, wie viele von jeder [Rakete](/wiki/06-Items/Rockets.md) du tragen darfst), Instinkt erhöht seine beiden Kollektoren, Fertigung verkürzt die Herstellungen in der Montage, Forschung füllt das [Forschungszentrum](/wiki/03-Mechanics/Research.md) schneller und schließt die Forschungen, die du startest, früher ab, und Handel senkt die Preise im Shop und die Credits und das Thulium der Herstellungen in der Montage, erhöht, was der Shop beim Rückkauf zahlt, und senkt die Einstellgebühr eines Angebots in der [Auktion](/wiki/03-Mechanics/Auction.md). In der [Schmiede](/wiki/06-Items/Forge.md) senkt Handel die Credits und das Thulium eines Schritts und die Credits eines Zusammenführens ([Aufwerten](/wiki/06-Items/Forge.md#tier-up)), und Fertigung senkt die Integrität, die eine Neubelegung einem Stück nimmt ([Integrität und Risse](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Wie EP ausgezahlt werden {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ Die Tabelle nennt, was EP bringt, Wert für Wert. Die EP gelten für jede Einhei
 
 | Wert | Was EP bringt | EP | Weiche Stundengrenze |
 | :--- | :--- | ---: | ---: |
-| **Masse** | Je 10 s Flug mit einem Befehl in den letzten 1 min: die Hüllenstufe des Schiffs, plus 0,2 je eingebauter Platte, ×1,5 bei vollem Frachtraum | 1 | Keine |
+| **Masse** | Je 10 s Flug mit einem Befehl in den letzten 1 min: die Hüllenstufe des Schiffs, plus 0,2 je eingebauter Platte, ×1,5 bei vollem Frachtraum | 0,8 | Keine |
 | **Zähigkeit** | Je 1 % deiner maximalen Hülle, die du an einen Feind oder eine Gefahr verlierst | 1 | 300 EP pro Stunde |
 |  | Je 10 s unter 25 % deiner maximalen Hülle | 5 |  |
 | **Reflexe** | Je Befehl, den das Spiel annimmt: eine Fähigkeit, ein Extra, ein neues Ziel, ein Aufsammeln, eine Herstellung, ein Formationswechsel, eine Rakete oder ein Sprung. Ein neues Ziel zahlt höchstens einmal in 4 s, ein Aufsammeln höchstens einmal in 1 s und eine Rakete höchstens einmal in 1 s | 1 | 600 Befehle pro Stunde |
@@ -153,8 +157,8 @@ Die Tabelle nennt, was EP bringt, Wert für Wert. Die EP gelten für jede Einhei
 |  | Das erste Mal, dass du einen Gegenstand von seltener Qualität oder besser aufsammelst (einmal je Gegenstand, für immer) | 25 |  |
 | **Lasertechnik** (Reflexe) | Je Salve, die du abfeuerst | 0,1 | 1.800 Schüsse pro Stunde |
 |  | Je Salve, die ein Schiff trifft | 0,1 |  |
-| **Raketentechnik** (Reflexe) | Je Rakete, die du startest | 0,15 | 130 Raketen pro Stunde |
-|  | Je Rakete, die ein Schiff trifft (einmal je Rakete, wie viele Schiffe ihre Explosion auch trifft) | 0,3 |  |
+| **Raketentechnik** (Reflexe) | Je Rakete, die du startest | 0,1875 | 130 Raketen pro Stunde |
+|  | Je Rakete, die ein Schiff trifft (einmal je Rakete, wie viele Schiffe ihre Explosion auch trifft) | 0,375 |  |
 | **Antimaterie** (Instinkt) | Je Einheit Dark Matter, die du beim Aufsammeln erhältst | 2,2 | Keine |
 | **Treffsicherheit** (Reflexe) | Je Treffer einer Salve mit anderer Munition als dem einfachen x1 (×1,5 in den ersten 10 min jeder Munitionsart in einer Uhrzeitstunde) | 0,1 | 3.000 Treffer pro Stunde |
 |  | Je Treffer einer Mine und je Sekunde, die ein Feind in deiner Energetic Wall verbringt | 0,1 |  |
@@ -162,14 +166,14 @@ Die Tabelle nennt, was EP bringt, Wert für Wert. Die EP gelten für jede Einhei
 |  | Je Sekunde, die ein Gift von dir auf einem Feind wirkt | 0,05 |  |
 | **Ausweichen** (Reflexe) | Je feindlichen Angriff auf dich, der danebengeht oder dem du ausweichst | 1 | 600 EP pro Stunde |
 | **Taktik** (Reflexe) | Je Fähigkeit, die du mit einem Feind in Laserreichweite drückst | 2 | 600 EP pro Stunde |
-| **Schildabsorption** (Zähigkeit) | Je 1 % deiner maximalen Schildpunkte, die Treffer von Feinden aufnehmen | 0,1 | 300 EP pro Stunde |
-| **Heilung** (Masse) | Je 1 % der maximalen Hülle eines Schiffs, die eine Heilung von dir wiederherstellt | 0,1 | 300 EP pro Stunde |
+| **Schildtechnik** (Zähigkeit) | Je 1 % deiner maximalen Schildpunkte, die Treffer von Feinden aufnehmen | 0,2 | 300 EP pro Stunde |
+| **Heilung** (Masse) | Je 1 % der maximalen Hülle eines Schiffs, die eine Heilung von dir wiederherstellt | 0,2 | 300 EP pro Stunde |
 | **Tarnung** (Reflexe) | Je Sekunde, die du getarnt verbringst, mit einem Befehl in den letzten 1 min oder solange dein Schiff zu dem Ort fliegt, den du angegeben hast (bis zu 5 min nach deinem letzten Befehl), außerhalb von Schutzzonen | 0,1 | Keine |
 | **Strahlungstechnik** (Zähigkeit) | Je Sekunde in einem Strahlungsband | 0,2 | Keine |
 |  | Je 1 % deiner maximalen Hülle, den die Strahlung nimmt | 1 |  |
 | **Triebwerkstheorie** (Masse) | Je Sekunde Flug über 80 % der Geschwindigkeit deines Schiffs, doppelt so viel unter einem Afterburner | 0,1 | Keine |
-| **Forschung** (Instinkt) | Je Forschungspunkt, den das Forschungszentrum verbrennt | 0,1 | Keine |
-|  | Je Technologie, die du abschließt | 50 |  |
+| **Forschung** (Instinkt) | Je Forschungspunkt, den das Forschungszentrum verbrennt | 0,05 | Keine |
+|  | Je Technologie, die du abschließt | 25 |  |
 | **Gewinnung** (Instinkt) | Je Ressourceneinheit, die dein Skylab herstellt, ausgezahlt beim Einsammeln | 0,1 | Keine |
 | **Logistik** (Masse) | Je Ressourceneinheit, die du in die Bank des Skylab einzahlst | 0,05 | Keine |
 | **Fertigung** (Reflexe) | Je Sekunde Herstellungszeit, die du abschließt, ausgezahlt beim Einsammeln | 0,1 | Keine |

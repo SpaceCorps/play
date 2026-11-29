@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Pesquisa -->
 # Pesquisa {#research}
 
@@ -80,7 +80,7 @@ A última coluna é o número de unidades que sustentam uma hora de pesquisa sem
 
 <!-- research-fuel:end -->
 
-Sua habilidade **Science** aumenta a ciência de cada unidade que você coloca, e o tanque conta a ciência com o mesmo número. A tabela acima mostra o número de um piloto do primeiro nível. Cada tecnologia que o Centro de Pesquisa conclui treina a habilidade.
+Sua habilidade **Science** aumenta a ciência de cada unidade que você coloca, e o tanque conta a ciência com o mesmo número. A tabela acima mostra o número de um piloto do primeiro nível. Cada tecnologia que o Centro de Pesquisa conclui treina a habilidade. Ela também faz cada pesquisa que você inicia terminar mais cedo, até um quarto mais rápido no último nível, com a mesma ciência no total.
 
 ## O boost de Thulium {#the-thulium-boost}
 

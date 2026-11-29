@@ -1,6 +1,6 @@
 # Pilot Skills
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; shields tech; shield absorption -->
 
 Your pilot has a **skill tree**: a set of stats that level up by what you do. Fight, and your Laser tech and Grit rise; collect from your Skylab, and your Extraction rises. Each level gives a small permanent buff to something you already do, and nothing is spent or chosen: there are no points to place and nothing to respec. You level what you use.
 
@@ -52,7 +52,7 @@ The tables give every buff at level 1 and at the last level; between them a buff
 | **Heft** | Hull | +0% | +20% |
 | **Grit** | Damage you take | ×1 | ×0.92 |
 |  | Fear from the dark (Deep Void) | ×1 | ×0.8 |
-| **Reflex** | Speed at which abilities cool down | ×1 | ×1.1 |
+| **Reflex** | Speed at which abilities cool down | ×1 | ×1.15 |
 | **Instinct** | Chance of every loot line | +0 points | +7.5 points |
 |  | Orvium and Velkonite from the collectors | ×1 | ×1.5 |
 
@@ -61,12 +61,12 @@ The tables give every buff at level 1 and at the last level; between them a buff
 | Stat | What it changes | Level 1 | Level 100 |
 | :--- | :--- | ---: | ---: |
 | **Laser tech** (Reflex) | Laser damage | ×1 | ×1.3 |
-|  | Chance a laser volley hits | 80% | 89% |
+|  | Chance a laser volley hits | 80% | 94% |
 |  | Fear from laser volleys (Deep Void) | ×1 | ×0.8 |
 | **Rocket tech** (Reflex) | Rocket damage | ×1 | ×1.3 |
 |  | Chance a rocket is a dud | 10% | 1% |
 |  | Fear from rockets (Deep Void) | ×1 | ×0.8 |
-| **Antimatter** (Instinct) | Dark Matter from pick-ups | ×1 | ×2 |
+| **Antimatter** (Instinct) | Dark Matter from pick-ups | ×1 | ×1.75 |
 
 ### Combat
 
@@ -78,7 +78,8 @@ The tables give every buff at level 1 and at the last level; between them a buff
 |  | Duration of poisons | ×1 | ×1.2 |
 | **Evasion** (Reflex) | Chance to dodge a hit, added to the ship's own | 0% | 15% |
 | **Tactics** (Reflex) | Duration of abilities | ×1 | ×1.2 |
-| **Shield absorption** (Grit) | Absorbance of your shields | +0 points | +5 points |
+| **Shields Tech** (Grit) | Absorbance of your shields | +0 points | +5 points |
+|  | Recharge rate of your shield | +0% | +50% |
 | **Healing** (Heft) | Strength of your own repairs and heals | ×1 | ×1.3 |
 |  | Recharge time of the Miyuki's heal abilities | ×1 | ×0.9 |
 | **Stealth** (Reflex) | Recharge time of your cloak | ×1 | ×0.5 |
@@ -88,9 +89,11 @@ The tables give every buff at level 1 and at the last level; between them a buff
 | Stat | What it changes | Level 1 | Level 100 |
 | :--- | :--- | ---: | ---: |
 | **Radiation tech** (Grit) | Dose of radiation | ×1 | ×0.4 |
-| **Thruster theory** (Heft) | Speed | +0% | +10% |
+| **Thruster theory** (Heft) | Speed | +0% | +5% |
+|  | Share of a slow your ship shrugs off | +0% | +50% |
 |  | Fear from flying fast (Deep Void) | ×1 | ×0.8 |
 | **Science** (Instinct) | Science from each unit of fuel | ×1 | ×1.25 |
+|  | Speed of a research | ×1 | ×1.25 |
 
 ### Skylab
 
@@ -98,6 +101,7 @@ The tables give every buff at level 1 and at the last level; between them a buff
 | :--- | :--- | ---: | ---: |
 | **Extraction** (Instinct) | What the Skylab makes | ×1 | ×1.3 |
 | **Logistics** (Heft) | What the Resource Storage's bank holds | ×1 | ×1.4 |
+|  | Carry limit of every rocket | ×1 | ×2 |
 | **Fabrication** (Reflex) | Time of a craft | ×1 | ×0.65 |
 |  | Integrity cost of a re-lay | ×1 | ×0.7 |
 
@@ -116,15 +120,15 @@ The tables give every buff at level 1 and at the last level; between them a buff
 
 - **Lasers.** Laser tech changes the damage of every volley and the chance that it hits; a volley that goes wide shows a floating "Miss" and still uses its ammo ([Combat](/wiki/03-Mechanics/Combat.md#laser-tech)). The range of your lasers is the ship's own: Marksmanship levels from your hits with ammo other than plain x1, but it only works on Mines (below).
 - **Rockets.** Rocket tech changes the damage of every rocket and the chance that one is a dud ([Rocket tech](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Taking hits.** Grit takes a share off every hit you take, Evasion adds to the chance that a direct hit does nothing, and Shield absorption adds to the share of a hit that your shields take ([Combat](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Heft adds to your hull.
+- **Taking hits.** Grit takes a share off every hit you take, Evasion adds to the chance that a direct hit does nothing, and Shields Tech adds to the share of a hit that your shields take and makes your shield recharge faster ([Combat](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Heft adds to your hull.
 - **Healing.** Healing makes the heals of your own gear stronger: the repair of your Repair Drone, an Emergency Repair, and the Heal Pod, Channel Heal and Channel Shield you use ([Abilities](/wiki/03-Mechanics/Abilities.md#pilot-skills)). On the Miyuki, those three abilities also wait less before the next use. It trains on the hull your heals restore; healing a ship in a safe zone does not count. The Support Rocket always heals the same fixed amount, at any level, and still pays Healing XP.
 - **Cloaking.** Stealth shortens the wait after a cloak ends, for a Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) and for the Chameleon ([Abilities](/wiki/03-Mechanics/Abilities.md)). It trains on the seconds you spend cloaked; none count in a safe zone, or while you give no orders and your ship is not flying to the place you sent it (a flight counts for up to 5 minutes after your last order).
 - **Abilities.** Reflex shortens the cooldown of your abilities and Tactics makes them last longer ([Abilities](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotage strengthens the poisons.
 - **Mines.** Sabotage adds to the damage of a Mine, and Marksmanship throws it faster and farther ([Extras](/wiki/06-Items/Extras.md#mine)).
-- **Speed.** Thruster theory adds to your speed, on top of the engines and an Afterburner ([Speed](/wiki/03-Mechanics/Speed.md)).
+- **Speed.** Thruster theory adds to your speed, on top of the engines and an Afterburner ([Speed](/wiki/03-Mechanics/Speed.md)). It also softens a slow: a Freeze Rocket or the Slow of a Recon takes less of your speed.
 - **Pick-ups.** Instinct raises the chance of every loot line, as a Loot Luck Booster does, and the two add up; Antimatter raises the Dark Matter you pick up ([Cargo](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Radiation.** Radiation tech lowers the dose of the black hole, the radiation zones of the N.U.K.E. and the Gravitational N.U.K.E., the excavators' circles, the pulsars and the Unwakened's aura ([Black Hole](/wiki/03-Mechanics/Black-Hole.md)).
-- **Home.** Extraction and Logistics change what the [Skylab](/wiki/03-Mechanics/Skylab.md) makes and holds, Instinct adds to its two collectors, Fabrication shortens the crafts of the Assembly, Science fills the [Research](/wiki/03-Mechanics/Research.md) Centre faster, and Commerce lowers the prices of the Shop and the credits and Thulium that the Assembly's crafts cost, raises what the Shop pays when it buys back, and lowers the deposit of an [Auction](/wiki/03-Mechanics/Auction.md) listing. In the [Forge](/wiki/06-Items/Forge.md), Commerce lowers the credits and Thulium of a step and the credits of a merge ([Tier up](/wiki/06-Items/Forge.md#tier-up)), and Fabrication lowers the integrity that a re-lay takes off a piece ([Integrity and fractures](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **Home.** Extraction and Logistics change what the [Skylab](/wiki/03-Mechanics/Skylab.md) makes and holds (Logistics also raises how many of each [rocket](/wiki/06-Items/Rockets.md) you may carry), Instinct adds to its two collectors, Fabrication shortens the crafts of the Assembly, Science fills the [Research](/wiki/03-Mechanics/Research.md) Centre faster and finishes the research you start sooner, and Commerce lowers the prices of the Shop and the credits and Thulium that the Assembly's crafts cost, raises what the Shop pays when it buys back, and lowers the deposit of an [Auction](/wiki/03-Mechanics/Auction.md) listing. In the [Forge](/wiki/06-Items/Forge.md), Commerce lowers the credits and Thulium of a step and the credits of a merge ([Tier up](/wiki/06-Items/Forge.md#tier-up)), and Fabrication lowers the integrity that a re-lay takes off a piece ([Integrity and fractures](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## How XP is paid
 
@@ -142,7 +146,7 @@ The table lists what pays XP, stat by stat. The XP is for each unit of what is n
 
 | Stat | What pays XP | XP | Hourly soft cap |
 | :--- | :--- | ---: | ---: |
-| **Heft** | Each 10 s of flying with an order given in the last 1 min: the ship's hull tier, plus 0.2 for each fitted plate, ×1.5 with a full hold | 1 | None |
+| **Heft** | Each 10 s of flying with an order given in the last 1 min: the ship's hull tier, plus 0.2 for each fitted plate, ×1.5 with a full hold | 0.8 | None |
 | **Grit** | Each 1% of your maximum hull lost to an enemy or a hazard | 1 | 300 XP an hour |
 |  | Each 10 s below 25% of your maximum hull | 5 |  |
 | **Reflex** | Each command the game takes: an ability, an extra, a new target, a pick-up, a craft, a formation swap, a rocket or a jump. A new target pays at most once in 4 s, a pick-up at most once in 1 s and a rocket at most once in 1 s | 1 | 600 commands an hour |
@@ -151,8 +155,8 @@ The table lists what pays XP, stat by stat. The XP is for each unit of what is n
 |  | The first time you pick up an item of Rare quality or better (once for each item, ever) | 25 |  |
 | **Laser tech** (Reflex) | Each volley you fire | 0.1 | 1,800 shots an hour |
 |  | Each volley that lands on a ship | 0.1 |  |
-| **Rocket tech** (Reflex) | Each rocket you launch | 0.15 | 130 rockets an hour |
-|  | Each rocket that hits a ship (once for each rocket, however many ships its blast hurts) | 0.3 |  |
+| **Rocket tech** (Reflex) | Each rocket you launch | 0.1875 | 130 rockets an hour |
+|  | Each rocket that hits a ship (once for each rocket, however many ships its blast hurts) | 0.375 |  |
 | **Antimatter** (Instinct) | Each Dark Matter you receive at a pick-up | 2.2 | None |
 | **Marksmanship** (Reflex) | Each hit of a volley fired with ammo other than plain x1 (×1.5 for the first 10 min of each kind of ammo in a clock hour) | 0.1 | 3,000 hits an hour |
 |  | Each hit of a Mine, and each second an enemy spends in your Energetic Wall | 0.1 |  |
@@ -160,14 +164,14 @@ The table lists what pays XP, stat by stat. The XP is for each unit of what is n
 |  | Each second a poison of yours runs on an enemy | 0.05 |  |
 | **Evasion** (Reflex) | Each hostile attack on you that misses or is dodged | 1 | 600 XP an hour |
 | **Tactics** (Reflex) | Each ability you press with a hostile in laser range | 2 | 600 XP an hour |
-| **Shield absorption** (Grit) | Each 1% of your maximum shield that enemy hits take | 0.1 | 300 XP an hour |
-| **Healing** (Heft) | Each 1% of a ship's maximum hull that a heal of yours restores | 0.1 | 300 XP an hour |
+| **Shields Tech** (Grit) | Each 1% of your maximum shield that enemy hits take | 0.2 | 300 XP an hour |
+| **Healing** (Heft) | Each 1% of a ship's maximum hull that a heal of yours restores | 0.2 | 300 XP an hour |
 | **Stealth** (Reflex) | Each second you spend cloaked with an order given in the last 1 min or while your ship flies to the place you sent it (up to 5 min after your last order), outside the safe zones | 0.1 | None |
 | **Radiation tech** (Grit) | Each second inside a radiation band | 0.2 | None |
 |  | Each 1% of your maximum hull the radiation takes | 1 |  |
 | **Thruster theory** (Heft) | Each second flown above 80% of your ship's speed, twice as much under an Afterburner | 0.1 | None |
-| **Science** (Instinct) | Each unit of science the Research Centre burns | 0.1 | None |
-|  | Each technology you finish | 50 |  |
+| **Science** (Instinct) | Each unit of science the Research Centre burns | 0.05 | None |
+|  | Each technology you finish | 25 |  |
 | **Extraction** (Instinct) | Each resource unit your Skylab makes, paid when you collect | 0.1 | None |
 | **Logistics** (Heft) | Each resource unit you deposit into the Skylab bank | 0.05 | None |
 | **Fabrication** (Reflex) | Each second of craft time you complete, paid when you collect | 0.1 | None |

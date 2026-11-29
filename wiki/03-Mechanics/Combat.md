@@ -143,7 +143,7 @@ Three [pilot skills](/wiki/03-Mechanics/Pilot-Skills.md) change what a hit does 
 
 - **Grit** takes a share off the damage of every hit you take, before the shield and the hull divide it between them, so it cuts both. The share grows with the skill's level.
 - **Evasion** adds to the chance that a direct hit does no damage at all (a floating "Miss" shows). Every pilot's ship already has a small chance of its own; Evasion adds to it, and a [drone formation](/wiki/03-Mechanics/Formations.md) with evasion adds to both. The chance can't pass 100%. An area blast has no aim and is never dodged.
-- **Shield absorption** adds points to the [absorbance](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) of your shields, the share of every hit that they take instead of your hull.
+- **Shields Tech** adds points to the [absorbance](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) of your shields, the share of every hit that they take instead of your hull, and it makes them recharge faster.
 
 The figures of each level are in the table of [Pilot Skills](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

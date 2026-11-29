@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter e Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@ La **Dark Matter** è la risorsa che sta dietro la cima dell’albero delle tecn
 5. **Raccogli le casse.** Ogni N.I.K.E. che raggiunge il buco restituisce **1, 2 o 3 Dark Matter** (1 una volta su quattro, 2 una su due, 3 una su quattro), in una cassa per unità, quindi da una a tre casse. Cadono sul bordo della zona del buco, tra 3.050 e 3.950 unità dal centro, vicino alla linea del tuo colpo. Avvicinati a meno di 200 unità da ciascuna: la raccolta dura mezzo secondo.
 6. **Portala a casa.** La Dark Matter va nel tuo inventario. Alla stazione, con la nave atterrata, puoi aggiungerla al Centro ricerche o usarla all’Assemblaggio.
 
-Circa **5 razzi fanno 10 Dark Matter**. Il Resource Magnet Booster non aggiunge nulla, quindi è uguale per tutti quelli che non hanno allenato l’abilità Antimatter: quella aggiunge fino a +100% al livello 100.
+Circa **5 razzi fanno 10 Dark Matter**. Il Resource Magnet Booster non aggiunge nulla, quindi è uguale per tutti quelli che non hanno allenato l’abilità Antimatter: quella aggiunge fino a +75% al livello 100.
 
 ### Come restare al sicuro {#keeping-it-safe}
 

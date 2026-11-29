@@ -36,7 +36,7 @@
 5. **Pick up the crates.** Each N.I.K.E. that reaches the hole gives back **1, 2 or 3 Dark Matter** (1 a quarter of the time, 2 half of it, 3 a quarter), in one crate for each unit, so one, two or three crates. They land on the rim of the hole's zone, 3,050 to 3,950 units from the centre, near the line of your shot. Fly to each within 200 units: the pickup takes half a second.
 6. **Take it home.** Dark Matter goes into your inventory. At the station, with your ship landed, you can add it to the Research Centre or use it in Assembly.
 
-About **5 rockets make 10 Dark Matter**. The Resource Magnet Booster adds nothing to it, so it is the same for everybody who has not trained the Antimatter skill: that adds up to +100% at level 100.
+About **5 rockets make 10 Dark Matter**. The Resource Magnet Booster adds nothing to it, so it is the same for everybody who has not trained the Antimatter skill: that adds up to +75% at level 100.
 
 ### Keeping it safe
 

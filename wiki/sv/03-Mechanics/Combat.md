@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Strid -->
 # Stridsmekanik {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Tre [pilotfärdigheter](/wiki/03-Mechanics/Pilot-Skills.md) ändrar vad en träf
 
 - **Seghet** tar en andel av skadan från varje träff du tar, innan skölden och skrovet delar den mellan sig, så den minskar båda. Andelen växer med färdighetens nivå.
 - **Undanmanöver** lägger till chansen att en direktträff inte gör någon skada alls (ett flytande ”Miss” visas). Varje pilots skepp har redan en liten chans av sig själv; Undanmanöver läggs till den, och en [drönarformation](/wiki/03-Mechanics/Formations.md) med undanmanöver läggs till båda. Chansen kan inte bli över 100 %. En områdesexplosion har inget sikte och undviks aldrig.
-- **Sköldabsorption** lägger punkter på sköldarnas [absorption](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), den andel av varje träff som de tar i stället för ditt skrov.
+- **Sköldteknik** lägger punkter på sköldarnas [absorption](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), den andel av varje träff som de tar i stället för ditt skrov, och får dem att laddas upp snabbare.
 
 Siffrorna för varje nivå finns i tabellen på [Pilotfärdigheter](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

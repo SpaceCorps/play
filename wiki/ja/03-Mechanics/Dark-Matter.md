@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter と Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **コンテナを拾います。** ブラックホールに届いた N.I.K.E. 1発につき、**Dark Matter が1、2、3個**（4回に1回が1個、2回に1回が2個、4回に1回が3個）、1個につきコンテナ1つに入り、つまりコンテナ1～3つで返ってきます。コンテナは、ブラックホール領域の縁、中心から3,050～3,950ユニットの、撃った線の近くに落ちます。それぞれに200ユニット以内まで近づいてください。回収には0.5秒かかります。
 6. **持ち帰ります。** Dark Matter はインベントリに入ります。ステーションで艦を着陸させれば、研究センターに追加したり、アセンブリで使ったりできます。
 
-**ロケット約5発で Dark Matter 10個**になります。Resource Magnet Booster は何も加えないので、Antimatter スキルを鍛えていない人は誰でも同じです。このスキルはレベル100で最大+100%を加えます。
+**ロケット約5発で Dark Matter 10個**になります。Resource Magnet Booster は何も加えないので、Antimatter スキルを鍛えていない人は誰でも同じです。このスキルはレベル100で最大+75%を加えます。
 
 ### 無事に済ませるには {#keeping-it-safe}
 

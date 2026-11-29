@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Destrezas de piloto -->
 # Destrezas de piloto {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; destrezas; destrezas de piloto; árbol de destrezas; experiencia; subir de nivel; estadísticas; atributos; masa; temple; reflejos; instinto; tecnología láser; tecnología de cohetes; antimateria; puntería; sabotaje; evasión; táctica; tecnología de radiación; teoría de propulsores; ciencia; extracción; logística; fabricación; comercio; límite por hora; bodega -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; destrezas; destrezas de piloto; árbol de destrezas; experiencia; subir de nivel; estadísticas; atributos; masa; temple; reflejos; instinto; tecnología láser; tecnología de cohetes; antimateria; puntería; sabotaje; evasión; táctica; tecnología de radiación; teoría de propulsores; ciencia; extracción; logística; fabricación; comercio; límite por hora; bodega; shields tech; shield absorption; tecnología de escudos -->
 
 Tu piloto tiene un **árbol de destrezas**: un conjunto de estadísticas que suben de nivel según lo que haces. Combate, y suben tu Tecnología láser y tu Temple; recoge de tu Skylab, y sube tu Extracción. Cada nivel da un pequeño bonificador permanente a algo que ya haces, y no se gasta ni se elige nada: no hay puntos que repartir ni nada que reasignar. Subes de nivel lo que usas.
 
@@ -54,7 +54,7 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 | **Masa** | Casco | +0 % | +20 % |
 | **Temple** | Daño recibido | ×1 | ×0,92 |
 |  | Miedo por la oscuridad (Deep Void) | ×1 | ×0,8 |
-| **Reflejos** | Velocidad de recarga de habilidades | ×1 | ×1,1 |
+| **Reflejos** | Velocidad de recarga de habilidades | ×1 | ×1,15 |
 | **Instinto** | Probabilidad de cada línea de botín | +0 puntos | +7,5 puntos |
 |  | Orvium y Velkonite de los colectores | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 | Estadística | Qué cambia | Nivel 1 | Nivel 100 |
 | :--- | :--- | ---: | ---: |
 | **Tecnología láser** (Reflejos) | Daño láser | ×1 | ×1,3 |
-|  | Probabilidad de que una ráfaga láser acierte | 80 % | 89 % |
+|  | Probabilidad de que una ráfaga láser acierte | 80 % | 94 % |
 |  | Miedo por las ráfagas láser (Deep Void) | ×1 | ×0,8 |
 | **Tecnología de cohetes** (Reflejos) | Daño de cohete | ×1 | ×1,3 |
 |  | Probabilidad de que un cohete falle al encenderse | 10 % | 1 % |
 |  | Miedo por los cohetes (Deep Void) | ×1 | ×0,8 |
-| **Antimateria** (Instinto) | Dark Matter de las recogidas | ×1 | ×2 |
+| **Antimateria** (Instinto) | Dark Matter de las recogidas | ×1 | ×1,75 |
 
 ### Combate {#combat}
 
@@ -80,7 +80,8 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 |  | Duración de los venenos | ×1 | ×1,2 |
 | **Evasión** (Reflejos) | Probabilidad de esquivar un golpe, sumada a la propia de la nave | 0 % | 15 % |
 | **Táctica** (Reflejos) | Duración de las habilidades | ×1 | ×1,2 |
-| **Absorción de escudo** (Temple) | Absorción de tus escudos | +0 puntos | +5 puntos |
+| **Tecnología de escudos** (Temple) | Absorción de tus escudos | +0 puntos | +5 puntos |
+|  | Velocidad de recarga de tu escudo | +0 % | +50 % |
 | **Curación** (Masa) | Fuerza de tus propias reparaciones y curaciones | ×1 | ×1,3 |
 |  | Tiempo de recarga de las habilidades de curación del Miyuki | ×1 | ×0,9 |
 | **Sigilo** (Reflejos) | Tiempo de recarga del camuflaje | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 | Estadística | Qué cambia | Nivel 1 | Nivel 100 |
 | :--- | :--- | ---: | ---: |
 | **Tecnología de radiación** (Temple) | Dosis de radiación | ×1 | ×0,4 |
-| **Teoría de propulsores** (Masa) | Velocidad | +0 % | +10 % |
+| **Teoría de propulsores** (Masa) | Velocidad | +0 % | +5 % |
+|  | Parte de una ralentización que tu nave ignora | +0 % | +50 % |
 |  | Miedo por volar rápido (Deep Void) | ×1 | ×0,8 |
 | **Ciencia** (Instinto) | Ciencia por cada unidad de combustible | ×1 | ×1,25 |
+|  | Velocidad de una investigación | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 | :--- | :--- | ---: | ---: |
 | **Extracción** (Instinto) | Lo que produce el Skylab | ×1 | ×1,3 |
 | **Logística** (Masa) | Lo que guarda el banco del Almacén de recursos | ×1 | ×1,4 |
+|  | Límite de carga de cada cohete | ×1 | ×2 |
 | **Fabricación** (Reflejos) | Tiempo de una fabricación | ×1 | ×0,65 |
 |  | Coste de integridad de una recolocación | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 
 - **Láseres.** La Tecnología láser cambia el daño de cada ráfaga y la probabilidad de que acierte; una ráfaga que se desvía muestra un «Miss» flotante y gasta igualmente su munición ([Combate](/wiki/03-Mechanics/Combat.md#laser-tech)). El alcance de tus láseres es el de tu nave: la Puntería sube con tus impactos con munición distinta de la simple x1, pero solo actúa sobre las Mines (abajo).
 - **Cohetes.** La Tecnología de cohetes cambia el daño de cada cohete y la probabilidad de que uno falle al encenderse ([Tecnología de cohetes](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Recibir golpes.** El Temple quita una parte de cada golpe que recibes, la Evasión aumenta la probabilidad de que un impacto directo no haga nada y la Absorción de escudo aumenta la parte de un impacto que se llevan tus escudos ([Combate](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Masa aumenta tu casco.
+- **Recibir golpes.** El Temple quita una parte de cada golpe que recibes, la Evasión aumenta la probabilidad de que un impacto directo no haga nada y la Tecnología de escudos aumenta la parte de un impacto que se llevan tus escudos y hace que tu escudo se recargue más rápido ([Combate](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Masa aumenta tu casco.
 - **Curación.** La Curación hace más fuertes las curaciones de tu propio equipo: la reparación de tu Repair Drone, una Emergency Repair y el Heal Pod, el Channel Heal y el Channel Shield que usas ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). En el Miyuki, esas tres habilidades también esperan menos entre usos. Se entrena con el casco que restauran tus curaciones; curar una nave dentro de una zona segura no cuenta. El Support Rocket siempre cura la misma cantidad fija, a cualquier nivel, y aun así da XP de Curación.
 - **Camuflaje.** Sigilo acorta la espera cuando termina un camuflaje, tanto con una Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) como con el Chameleon ([Habilidades](/wiki/03-Mechanics/Abilities.md)). Se entrena con los segundos que pasas camuflado; no cuenta ninguno dentro de una zona segura ni mientras no des órdenes y tu nave no esté volando al lugar al que la enviaste (un vuelo cuenta hasta 5 minutos después de tu última orden).
 - **Habilidades.** Los Reflejos acortan el enfriamiento de tus habilidades y la Táctica hace que duren más ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). El Sabotaje refuerza los venenos.
 - **Mines.** El Sabotaje aumenta el daño de una Mine, y la Puntería la lanza más rápido y más lejos ([Extras](/wiki/06-Items/Extras.md#mine)).
-- **Velocidad.** La Teoría de propulsores suma a tu velocidad, además de los motores y un Afterburner ([Velocidad](/wiki/03-Mechanics/Speed.md)).
+- **Velocidad.** La Teoría de propulsores suma a tu velocidad, además de los motores y un Afterburner ([Velocidad](/wiki/03-Mechanics/Speed.md)). También suaviza una ralentización: un Freeze Rocket o el Slow de un Recon te quita menos velocidad.
 - **Recogidas.** El Instinto aumenta la probabilidad de cada línea de botín, igual que un Loot Luck Booster, y los dos se suman; la Antimateria aumenta la Dark Matter que recoges ([Carga](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Radiación.** La Tecnología de radiación reduce la dosis del agujero negro, de las zonas de radiación de la N.U.K.E. y la Gravitational N.U.K.E., de los círculos de los excavadores, de los púlsares y del aura de los Unwakened ([Agujero negro](/wiki/03-Mechanics/Black-Hole.md)).
-- **En casa.** La Extracción y la Logística cambian lo que el [Skylab](/wiki/03-Mechanics/Skylab.md) produce y guarda, el Instinto aumenta sus dos colectores, la Fabricación acorta las fabricaciones del Ensamblaje, la Ciencia llena más rápido el Centro de [Investigación](/wiki/03-Mechanics/Research.md), y el Comercio baja los precios de la tienda y los créditos y el Thulium de las fabricaciones del Ensamblaje, sube lo que paga la tienda al recomprar y baja la tarifa de un anuncio de la [Subasta](/wiki/03-Mechanics/Auction.md). En la [Forja](/wiki/06-Items/Forge.md), el Comercio baja los créditos y el Thulium de un paso y los créditos de una combinación ([Subir grado](/wiki/06-Items/Forge.md#tier-up)), y la Fabricación baja la integridad que una recolocación le quita a una pieza ([Integridad y fracturas](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **En casa.** La Extracción y la Logística cambian lo que el [Skylab](/wiki/03-Mechanics/Skylab.md) produce y guarda (la Logística además sube cuántos de cada [cohete](/wiki/06-Items/Rockets.md) puedes llevar), el Instinto aumenta sus dos colectores, la Fabricación acorta las fabricaciones del Ensamblaje, la Ciencia llena más rápido el Centro de [Investigación](/wiki/03-Mechanics/Research.md) y termina antes las investigaciones que inicias, y el Comercio baja los precios de la tienda y los créditos y el Thulium de las fabricaciones del Ensamblaje, sube lo que paga la tienda al recomprar y baja la tarifa de un anuncio de la [Subasta](/wiki/03-Mechanics/Auction.md). En la [Forja](/wiki/06-Items/Forge.md), el Comercio baja los créditos y el Thulium de un paso y los créditos de una combinación ([Subir grado](/wiki/06-Items/Forge.md#tier-up)), y la Fabricación baja la integridad que una recolocación le quita a una pieza ([Integridad y fracturas](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Cómo se paga la XP {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ La tabla indica qué paga XP, estadística por estadística. La XP es por cada u
 
 | Estadística | Qué paga XP | XP | Límite blando por hora |
 | :--- | :--- | ---: | ---: |
-| **Masa** | Cada 10 s de vuelo con una orden dada en los últimos 1 min: el nivel de casco de la nave, más 0,2 por cada placa instalada, ×1,5 con la bodega llena | 1 | Ninguno |
+| **Masa** | Cada 10 s de vuelo con una orden dada en los últimos 1 min: el nivel de casco de la nave, más 0,2 por cada placa instalada, ×1,5 con la bodega llena | 0,8 | Ninguno |
 | **Temple** | Cada 1 % de tu casco máximo perdido ante un enemigo o un peligro | 1 | 300 XP por hora |
 |  | Cada 10 s por debajo del 25 % de tu casco máximo | 5 |  |
 | **Reflejos** | Cada orden que acepta el juego: una habilidad, un extra, un objetivo nuevo, una recogida, una fabricación, un cambio de formación, un cohete o un salto. Un objetivo nuevo paga como mucho una vez cada 4 s, una recogida como mucho una vez cada 1 s y un cohete como mucho una vez cada 1 s | 1 | 600 órdenes por hora |
@@ -153,8 +157,8 @@ La tabla indica qué paga XP, estadística por estadística. La XP es por cada u
 |  | La primera vez que recoges un objeto de calidad Raro o mejor (una vez por objeto, para siempre) | 25 |  |
 | **Tecnología láser** (Reflejos) | Cada ráfaga que disparas | 0,1 | 1.800 disparos por hora |
 |  | Cada ráfaga que alcanza a una nave | 0,1 |  |
-| **Tecnología de cohetes** (Reflejos) | Cada cohete que lanzas | 0,15 | 130 cohetes por hora |
-|  | Cada cohete que alcanza a una nave (una vez por cohete, a cuantas naves hiera su explosión) | 0,3 |  |
+| **Tecnología de cohetes** (Reflejos) | Cada cohete que lanzas | 0,1875 | 130 cohetes por hora |
+|  | Cada cohete que alcanza a una nave (una vez por cohete, a cuantas naves hiera su explosión) | 0,375 |  |
 | **Antimateria** (Instinto) | Cada unidad de Dark Matter que recibes al recoger | 2,2 | Ninguno |
 | **Puntería** (Reflejos) | Cada impacto de una ráfaga disparada con munición distinta de la simple x1 (×1,5 durante los primeros 10 min de cada tipo de munición en una hora del reloj) | 0,1 | 3.000 impactos por hora |
 |  | Cada impacto de una Mine y cada segundo que un enemigo pasa en tu Energetic Wall | 0,1 |  |
@@ -162,14 +166,14 @@ La tabla indica qué paga XP, estadística por estadística. La XP es por cada u
 |  | Cada segundo que un veneno tuyo actúa sobre un enemigo | 0,05 |  |
 | **Evasión** (Reflejos) | Cada ataque hostil contra ti que falla o es esquivado | 1 | 600 XP por hora |
 | **Táctica** (Reflejos) | Cada habilidad que pulsas con un hostil al alcance del láser | 2 | 600 XP por hora |
-| **Absorción de escudo** (Temple) | Cada 1 % de tu escudo máximo que absorben los impactos enemigos | 0,1 | 300 XP por hora |
-| **Curación** (Masa) | Cada 1 % del casco máximo de una nave que restaura una curación tuya | 0,1 | 300 XP por hora |
+| **Tecnología de escudos** (Temple) | Cada 1 % de tu escudo máximo que absorben los impactos enemigos | 0,2 | 300 XP por hora |
+| **Curación** (Masa) | Cada 1 % del casco máximo de una nave que restaura una curación tuya | 0,2 | 300 XP por hora |
 | **Sigilo** (Reflejos) | Cada segundo que pasas camuflado con una orden dada en los últimos 1 min o mientras tu nave vuela al lugar al que la enviaste (hasta 5 min después de tu última orden), fuera de las zonas seguras | 0,1 | Ninguno |
 | **Tecnología de radiación** (Temple) | Cada segundo dentro de una banda de radiación | 0,2 | Ninguno |
 |  | Cada 1 % de tu casco máximo que quita la radiación | 1 |  |
 | **Teoría de propulsores** (Masa) | Cada segundo volado por encima del 80 % de la velocidad de tu nave, el doble con un Afterburner | 0,1 | Ninguno |
-| **Ciencia** (Instinto) | Cada unidad de ciencia que quema el Centro de investigación | 0,1 | Ninguno |
-|  | Cada tecnología que terminas | 50 |  |
+| **Ciencia** (Instinto) | Cada unidad de ciencia que quema el Centro de investigación | 0,05 | Ninguno |
+|  | Cada tecnología que terminas | 25 |  |
 | **Extracción** (Instinto) | Cada unidad de recurso que produce tu Skylab, pagada al recoger | 0,1 | Ninguno |
 | **Logística** (Masa) | Cada unidad de recurso que depositas en el banco del Skylab | 0,05 | Ninguno |
 | **Fabricación** (Reflejos) | Cada segundo de tiempo de fabricación que completas, pagado al recoger | 0,1 | Ninguno |

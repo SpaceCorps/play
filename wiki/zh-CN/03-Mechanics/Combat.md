@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: 战斗 -->
 # 战斗机制 {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Seeker 和 Goombah 从不主动挑起战斗。它们会转向击中自己的飞�
 
 - **坚韧**会从你承受的每次命中的伤害中扣掉一部分，在护盾和船体分摊之前就扣，所以两者都会减少。扣掉的比例随专长等级增长。
 - **闪避**会叠加到直接命中完全不造成伤害的几率上（会显示飘浮的“Miss”）。每位飞行员的舰船本来就有一点自己的几率；闪避加在它上面，带闪避的[无人机编队](/wiki/03-Mechanics/Formations.md)则加在两者之上。几率不会超过 100%。范围爆炸没有瞄准，永远无法闪避。
-- **护盾吸收**会给护盾的[吸收率](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-)增加点数，也就是每次命中中由护盾而不是船体承受的份额。
+- **护盾技术**会给护盾的[吸收率](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-)增加点数，也就是每次命中中由护盾而不是船体承受的份额，并让护盾充能更快。
 
 每一级的数值见[飞行员专长](/wiki/03-Mechanics/Pilot-Skills.md#the-stats)的表格。
 

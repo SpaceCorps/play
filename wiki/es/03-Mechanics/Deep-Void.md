@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@ El **Deep Void** es la oscuridad más allá del Dormant Swamp. Su primer mapa, *
 - El [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) ya puede morir. La **primera muerte de la temporada** en cada mundo abre el **Threshold** de ese mundo en la esquina superior derecha de `DS-4`.
 - Los pilotos del mundo llenan su **Void Gate** con **20 Dark Matter Plates** y **200.000 de Thulium**; después se construye durante **24 horas**, más rápido con **Thulium de aceleración**.
 - Un piloto con la **Dormant Keycard** (la recompensa de la última [Señal](/wiki/03-Mechanics/Signals.md)) abre la puerta por **5.000 de Thulium**: tras **120 segundos**, todos los que están dentro de su anillo cruzan juntos al **Breach**.
-- En `DV-1` ves un cono delante de tu nave. La **luz verdadera** (Linternas encendidas, Last Light, el Breach) mantiene fuera a los alienígenas del Void y hace bajar tu Miedo. Una bengala no es luz verdadera.
+- En `DV-1` ves un cono delante de tu nave. La **luz verdadera** (Linternas encendidas, Last Light, el Breach) mantiene fuera a los alienígenas del Void y hace bajar tu Miedo. Una bengala no es luz verdadera: no mantiene fuera a nadie, pero tu Miedo deja de crecer en ella y baja a la mitad de velocidad.
 - Morir en el Deep Void te envía a tu base. Hay PvP en todas partes fuera de las zonas seguras.
 
 ## El Threshold y el Void Gate {#the-threshold-and-the-void-gate}
 
-- **El Unwakened es mortal.** Vuelve 24 horas después de su muerte, y los tres cañones del pantano (una torreta de cohetes y dos torretas láser) ahora tienen puntos de vida: un cañón destruido sigue destruido hasta que el Unwakened regresa. Consulta [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **El Unwakened es mortal.** Vuelve 24 horas después de su muerte, y los tres cañones del pantano (una torreta de cohetes y dos torretas láser) ahora tienen puntos de vida: un cañón destruido sigue destruido hasta que el Unwakened regresa. Devuelve el fuego a un piloto que le dispara a él o a uno de sus cañones. Consulta [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **El Threshold.** La primera vez que el Unwakened de un mundo muere en una temporada, se abre un lugar en la esquina superior derecha del `DS-4` de ese mundo, alrededor de **27.400 / 4.800**: la **Seed**, un diminuto agujero negro (solo decorado: sin atracción ni radiación), dentro del marco vacío del **Void Gate**, con veinte huecos oscuros en su base. Slumbering Voids y Dormant Sentinels patrullan un anillo de 2.500 a 4.100 unidades a su alrededor. Permanece hasta el reinicio. `DS-4` es PvP, y el Threshold también.
 - **Cada mundo construye su propia puerta.** Alpha, Beta y Gamma tienen cada uno su Threshold, su puerta y su reserva; las tres puertas llevan al único `DV-1` del servidor. El servidor se entera cuando la puerta de un mundo empieza a construirse y cuando se abre.
 - **El panel.** A menos de **800 unidades** del marco, su panel toma **Dark Matter Plates** de tu bodega y **Thulium** de tu cartera (en pasos de 1.000), en cualquier cantidad y momento, de cualquier piloto del mundo. Lo que aportas se queda en el marco: no se devuelve nada. Las naves camufladas no pueden usar el panel. El panel muestra a los mayores contribuyentes y cómo van las puertas de los otros mundos.
@@ -115,7 +115,7 @@ La **luz verdadera** es la luz que te mantiene con vida: una **Linterna** encend
 
 - **Ningún alienígena del Void entra**, y sus láseres se detienen en su borde. Un alienígena que te perseguía abandona y vuelve a la oscuridad.
 - **Salvo que le dispares desde allí.** Un alienígena al que aciertas mientras estás en la luz verdadera te toma por objetivo durante un rato tras tu último impacto: entra en esa luz y te ataca, y un Revenant no se congela en ella. Un impacto desde la oscuridad no cambia nada, y un piloto a tu lado que no le disparó queda en paz. **La luz de Last Light y del Breach nunca cede**: nada de lo que disparas desde ellas se provoca. Las Deep Masses, las naves del Dormant Swarm y los jefes no se provocan.
-- **Tu Miedo baja** (ver abajo), y solo aquí.
+- **Tu Miedo baja** aquí a toda velocidad (ver abajo). La luz de una bengala lo baja a la mitad de esa velocidad.
 - **Otros pilotos aún pueden atacarte.** La luz mantiene alejado al Void, no a tus rivales, y te muestra ante ellos.
 
 El cono de una nave, una bengala, un Void Bloom y el señuelo del Angler no son luz verdadera.
@@ -147,6 +147,7 @@ El **Miedo** es una barra de 0 a 100 % junto a tu casco y tu escudo, solo en los
 | Una ráfaga láser | +0,15 |
 | Un cohete | +4; un cohete especial +8; un N.U.K.E. o N.I.K.E. +15 |
 | **Estar en luz verdadera** | **−10 por segundo**, y nada lo aumenta |
+| **Estar en la luz de una bengala** | **−5 por segundo** (la mitad que la luz verdadera), y nada lo aumenta |
 
 Cuatro [habilidades de piloto](/wiki/03-Mechanics/Pilot-Skills.md) reducen cada una una fuente, hasta un 20 % en el nivel 100: **Grit** la de la oscuridad, **Thruster theory** la del vuelo rápido, **Laser tech** la de las ráfagas y **Rocket tech** la de los cohetes.
 
@@ -162,7 +163,7 @@ Los **susurros y las formas** solo se dibujan en tu propia pantalla, fuera de la
 
 ### Bengalas {#flares}
 
-Una **bengala** (el cohete especial de la Tienda, el de Davidski y el del Quartermaster) se dispara hacia tu cursor, hasta 1.000 unidades, y **se queda allí ardiendo 10 segundos**. Mientras arde, todo cohete guiado fijado a menos de 800 unidades de ella se desvía hacia ella y estalla sin hacer daño, en cualquier mapa. En el Deep Void sus **700 unidades de luz son una luz para ver, no luz verdadera**: te muestran lo que hay en ellas y **no detienen nada**. Los alienígenas y los jefes del Void te atacan bajo una bengala encendida exactamente como si no estuviera, los Void Mites no son atraídos por ella, tu Miedo no baja en ella y el Monstruo no se aparta de ella. Una bengala es una luz de 10 segundos y un señuelo para cohetes guiados, no un refugio.
+Una **bengala** (el cohete especial de la Tienda, el de Davidski y el del Quartermaster) se dispara hacia tu cursor, hasta 1.000 unidades, y **se queda allí ardiendo 10 segundos**. Mientras arde, todo cohete guiado fijado a menos de 800 unidades de ella se desvía hacia ella y estalla sin hacer daño, en cualquier mapa. En el Deep Void sus **700 unidades de luz son una luz para ver, no luz verdadera**: te muestran lo que hay en ellas y **no detienen a ningún alienígena**. Los alienígenas y los jefes del Void te atacan bajo una bengala encendida exactamente como si no estuviera, los Void Mites no son atraídos por ella y el Monstruo no se aparta de ella. Tu Miedo es lo único a lo que ayuda: mientras estás en su luz, tu Miedo no crece y baja a la mitad de velocidad que en la luz verdadera (5 por segundo). Una bengala es una luz de 10 segundos, un señuelo para cohetes guiados y un breve respiro para tu Miedo, no un refugio.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Cada cruce aterriza en el **Breach**, donde [Davidski](/wiki/03-Mechanics/Davids
 
 ## Los alienígenas {#the-aliens}
 
-Todo alienígena del Deep Void es una amenaza para un piloto solo en la oscuridad, y ninguno puede alcanzarte en la luz verdadera, salvo que le hayas disparado desde ella (ver [Luz contra oscuridad](#light-against-dark)). La mayoría suelta **Materia Oscura**, el botín común del mapa: lo que no quemas en las Linternas te lo llevas a casa. Sus números están en tu [Guía del Viajero](/wiki/03-Mechanics/Travelers-Guide.md): esta wiki los muestra solo para lo que has aprendido o investigado.
+Todo alienígena del Deep Void es una amenaza para un piloto solo en la oscuridad, y ninguno puede alcanzarte en la luz verdadera, salvo que le hayas disparado desde ella (ver [Luz contra oscuridad](#light-against-dark)). La mayoría suelta **Materia Oscura**, el botín común del mapa: lo que no quemas en las Linternas te lo llevas a casa. Los Slumbering Voids, las Deep Masses, los Lurkers, los Shades, los Revenants y los Anglers, y los tres jefes, también sueltan **munición láser** y **cohetes épicos**, como los alienígenas del Dormant Swamp; los Snuffers y los Void Mites no sueltan ninguno. Sus números están en tu [Guía del Viajero](/wiki/03-Mechanics/Travelers-Guide.md): esta wiki los muestra solo para lo que has aprendido o investigado.
 
 - Los **Slumbering Voids** del Dormant Swamp vagan por todas partes fuera de la base. Las **Deep Masses** se quedan en sus puestos: son la Inert Mass del Dormant Swamp con un escudo mucho más grueso, una especie propia.
 - **Lurkers** esperan sin luz en los pasajes laterales y en los nidos del Lattice. Uno despierta cuando una nave se acerca, se lanza y muerde con fuerza, y luego sigue luchando.

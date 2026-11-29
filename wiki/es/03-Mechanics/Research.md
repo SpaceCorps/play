@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Investigación -->
 # Investigación {#research}
 
@@ -80,7 +80,7 @@ La última columna es el número de unidades que sostienen una hora de investiga
 
 <!-- research-fuel:end -->
 
-Tu habilidad **Science** aumenta la ciencia de cada unidad que introduces, y el depósito cuenta la ciencia con la misma cifra. La tabla de arriba muestra la cifra de un piloto del primer nivel. Cada tecnología que termina el Centro entrena la habilidad.
+Tu habilidad **Science** aumenta la ciencia de cada unidad que introduces, y el depósito cuenta la ciencia con la misma cifra. La tabla de arriba muestra la cifra de un piloto del primer nivel. Cada tecnología que termina el Centro entrena la habilidad. También hace que cada investigación que inicias termine antes, hasta un cuarto más rápido en el último nivel, con el mismo gasto total de ciencia.
 
 ## El impulso de Thulium {#the-thulium-boost}
 

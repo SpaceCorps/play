@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@ Le **Deep Void** est le noir au-delà du Dormant Swamp. Sa première carte, **`D
 - L’[Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) peut mourir désormais. La **première mise à mort de la saison** dans chaque monde ouvre le **Threshold** de ce monde dans le coin supérieur droit de `DS-4`.
 - Les pilotes du monde remplissent son **Void Gate** avec **20 Dark Matter Plates** et **200 000 Thulium** ; il se construit ensuite pendant **24 heures**, plus vite avec du **Thulium d’accélération**.
 - Un pilote qui possède la **Dormant Keycard** (la récompense du dernier [Signal](/wiki/03-Mechanics/Signals.md)) ouvre la porte pour **5 000 Thulium** : après **120 secondes**, tous ceux qui sont dans son anneau traversent ensemble jusqu’au **Breach**.
-- Dans `DV-1`, vous voyez un cône devant votre vaisseau. La **vraie lumière** (Lanternes allumées, Last Light, le Breach) tient les aliens du Void à l’écart et fait baisser votre Peur. Une fusée éclairante n’est pas de la vraie lumière.
+- Dans `DV-1`, vous voyez un cône devant votre vaisseau. La **vraie lumière** (Lanternes allumées, Last Light, le Breach) tient les aliens du Void à l’écart et fait baisser votre Peur. Une fusée éclairante n’est pas de la vraie lumière : elle ne tient personne à l’écart, mais votre Peur n’y monte plus et y baisse deux fois plus lentement.
 - Mourir dans le Deep Void vous renvoie à votre base. Le PvP est actif partout hors des zones sûres.
 
 ## Le Threshold et le Void Gate {#the-threshold-and-the-void-gate}
 
-- **L’Unwakened est mortel.** Il revient 24 heures après sa mort, et les trois canons du marais (une tourelle de roquettes et deux tourelles laser) ont maintenant des points de vie : un canon détruit le reste jusqu’au retour de l’Unwakened. Voir [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **L’Unwakened est mortel.** Il revient 24 heures après sa mort, et les trois canons du marais (une tourelle de roquettes et deux tourelles laser) ont maintenant des points de vie : un canon détruit le reste jusqu’au retour de l’Unwakened. Il riposte à un pilote qui lui tire dessus, ou sur l’un de ses canons. Voir [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **Le Threshold.** La première fois que l’Unwakened d’un monde meurt dans une saison, un lieu s’ouvre dans le coin supérieur droit du `DS-4` de ce monde, vers **27 400 / 4 800** : la **Seed**, un minuscule trou noir (simple décor : ni attraction ni radiation), au cœur du cadre vide du **Void Gate**, avec vingt logements sombres à sa base. Des Slumbering Voids et des Dormant Sentinels patrouillent un anneau de 2 500 à 4 100 unités autour. Il reste jusqu’à la réinitialisation. `DS-4` est en PvP, le Threshold aussi.
 - **Chaque monde construit sa propre porte.** Alpha, Beta et Gamma ont chacun leur Threshold, leur porte et leur réserve ; les trois portes mènent au même `DV-1` du serveur. Le serveur est averti quand la porte d’un monde commence à se construire et quand elle s’ouvre.
 - **Le panneau.** À moins de **800 unités** du cadre, son panneau prend des **Dark Matter Plates** dans votre soute et du **Thulium** dans votre portefeuille (par pas de 1 000), en toute quantité, à tout moment, de la part de n’importe quel pilote du monde. Ce que vous ajoutez reste dans le cadre : rien n’est rendu. Les vaisseaux occultés ne peuvent pas utiliser le panneau. Le panneau liste les plus gros contributeurs et l’état des portes des autres mondes.
@@ -114,8 +114,8 @@ Les murs de cristal pâle du Lattice peuvent être détruits à coups de tir ; 
 La **vraie lumière** est la lumière qui vous garde en vie : une **Lanterne** allumée (2 500 unités), **Last Light** (5 000) et le **Breach** (1 500). À l’intérieur :
 
 - **Aucun alien du Void n’y entre**, et leurs lasers s’arrêtent à son bord. Un alien qui vous poursuivait abandonne et retourne dans le noir.
-- **Sauf si vous lui tirez dessus de là.** Un alien que vous touchez pendant que vous êtes dans la vraie lumière vous prend pour cible un court moment après votre dernier tir : il entre dans cette lumière et vous attaque, et un Revenant n’y est pas figé. Un tir depuis le noir ne change rien, et un pilote près de vous qui ne lui a pas tiré dessus est laissé tranquille. **La lumière de Last Light et celle du Breach ne cèdent jamais** : rien de ce que vous tirez de là n’est provoqué. Les Deep Masses, les vaisseaux du Dormant Swarm et les boss ne sont pas provoqués.
-- **Votre Peur baisse** (voir plus bas), et seulement ici.
+- **Sauf si vous lui tirez dessus de là.** Un alien que vous touchez pendant que vous êtes dans la vraie lumière vous prend pour cible un court moment après votre dernier tir : il entre dans cette lumière et vous attaque, et un Revenant n’y est pas figé. Un tir depuis le noir ne change rien, et un pilote près de vous qui ne lui a pas tiré dessus est laissé tranquille. **La lumière de Last Light et celle du Breach ne cèdent jamais** : rien de ce que vous tirez de là n’est provoqué. Les Deep Masses, les vaisseaux du Dormant Swarm et les boss ne sont pas provoqués.
+- **Votre Peur baisse** ici à pleine vitesse (voir plus bas). La lumière d’une fusée éclairante la fait baisser deux fois plus lentement.
 - **Les autres pilotes peuvent toujours vous attaquer.** La lumière tient le Void à distance, pas vos rivaux, et elle vous montre à eux.
 
 Le cône d’un vaisseau, une fusée éclairante, un Void Bloom et le leurre de l’Angler ne sont pas de la vraie lumière.
@@ -147,6 +147,7 @@ La **Peur** est une barre de 0 à 100 % à côté de votre coque et de votre bou
 | Une salve laser | +0,15 |
 | Une roquette | +4 ; une roquette spéciale +8 ; un N.U.K.E. ou un N.I.K.E. +15 |
 | **Être dans la vraie lumière** | **−10 par seconde**, et rien ne s’y ajoute |
+| **Être dans la lumière d’une fusée éclairante** | **−5 par seconde** (la moitié de la vraie lumière), et rien ne s’y ajoute |
 
 Quatre [compétences de pilote](/wiki/03-Mechanics/Pilot-Skills.md) réduisent chacune une source, jusqu’à 20 % au niveau 100 : **Grit** celle du noir, **Thruster theory** celle du vol rapide, **Laser tech** celle des salves et **Rocket tech** celle des roquettes.
 
@@ -162,7 +163,7 @@ Les **murmures et les formes** ne sont dessinés que sur votre propre écran, ho
 
 ### Les fusées éclairantes {#flares}
 
-Une **fusée éclairante** (la roquette spéciale de la Boutique, celle de Davidski et celle du Quartermaster) est tirée vers votre curseur, jusqu’à 1 000 unités, et **y reste en brûlant 10 secondes**. Tant qu’elle brûle, chaque roquette guidée verrouillée à moins de 800 unités d’elle se tourne vers elle et éclate sans dégâts, sur toutes les cartes. Dans le Deep Void, ses **700 unités de lumière sont une lumière pour voir, pas de la vraie lumière** : elles vous montrent ce qui s’y trouve et **n’arrêtent rien**. Les aliens et les boss du Void vous attaquent sous une fusée éclairante allumée exactement comme si elle n’était pas là, les Void Mites ne sont pas attirées par elle, votre Peur n’y baisse pas et le Monstre ne s’en détourne pas. Une fusée éclairante est une lumière de 10 secondes et un leurre pour les roquettes guidées, pas un refuge.
+Une **fusée éclairante** (la roquette spéciale de la Boutique, celle de Davidski et celle du Quartermaster) est tirée vers votre curseur, jusqu’à 1 000 unités, et **y reste en brûlant 10 secondes**. Tant qu’elle brûle, chaque roquette guidée verrouillée à moins de 800 unités d’elle se tourne vers elle et éclate sans dégâts, sur toutes les cartes. Dans le Deep Void, ses **700 unités de lumière sont une lumière pour voir, pas de la vraie lumière** : elles vous montrent ce qui s’y trouve et **n’arrêtent aucun alien**. Les aliens et les boss du Void vous attaquent sous une fusée éclairante allumée exactement comme si elle n’était pas là, les Void Mites ne sont pas attirées par elle et le Monstre ne s’en détourne pas. Votre Peur est la seule chose qu’elle aide : tant que vous êtes dans sa lumière, votre Peur ne monte pas et baisse deux fois plus lentement qu’en vraie lumière (5 par seconde). Une fusée éclairante est une lumière de 10 secondes, un leurre pour les roquettes guidées et un court répit pour votre Peur, pas un refuge.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Chaque traversée arrive au **Breach**, où [Davidski](/wiki/03-Mechanics/Davids
 
 ## Les aliens {#the-aliens}
 
-Chaque alien du Deep Void est une menace pour un pilote seul dans le noir, et aucun ne peut vous atteindre dans la vraie lumière, sauf si vous lui avez tiré dessus depuis celle-ci (voir [La lumière contre le noir](#light-against-dark)). La plupart lâchent de la **Matière Noire**, le butin courant de la carte : ce que vous ne brûlez pas dans les Lanternes, vous le rapportez chez vous. Leurs chiffres sont dans votre [Guide du voyageur](/wiki/03-Mechanics/Travelers-Guide.md) : ce wiki ne les montre que pour ce que vous avez appris ou recherché.
+Chaque alien du Deep Void est une menace pour un pilote seul dans le noir, et aucun ne peut vous atteindre dans la vraie lumière, sauf si vous lui avez tiré dessus depuis celle-ci (voir [La lumière contre le noir](#light-against-dark)). La plupart lâchent de la **Matière Noire**, le butin courant de la carte : ce que vous ne brûlez pas dans les Lanternes, vous le rapportez chez vous. Les Slumbering Voids, les Deep Masses, les Lurkers, les Shades, les Revenants et les Anglers, ainsi que les trois boss, lâchent aussi des **munitions laser** et des **roquettes épiques**, comme les aliens du Dormant Swamp ; les Snuffers et les Void Mites n’en lâchent pas. Leurs chiffres sont dans votre [Guide du voyageur](/wiki/03-Mechanics/Travelers-Guide.md) : ce wiki ne les montre que pour ce que vous avez appris ou recherché.
 
 - Des **Slumbering Voids** venus du Dormant Swamp rôdent partout hors de la base. Les **Deep Masses** restent à leur poste : ce sont les Inert Masses du Dormant Swamp, avec un bouclier bien plus épais, une espèce à part.
 - Les **Lurkers** attendent sans lumière dans les passages latéraux et dans les nids du Lattice. L’un d’eux se réveille quand un vaisseau approche, bondit et mord fort, puis continue le combat.

@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Pilotfärdigheter -->
 # Pilotfärdigheter {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; färdigheter; pilotfärdigheter; färdighetsträd; erfarenhet; nivåhöjning; värden; attribut; tyngd; seghet; reflexer; instinkt; laserteknik; raketteknik; antimateria; skytte; undanmanöver; taktik; strålningsteknik; thrusterteori; vetenskap; utvinning; logistik; tillverkning; handel; mjuk gräns; lastrum -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; färdigheter; pilotfärdigheter; färdighetsträd; erfarenhet; nivåhöjning; värden; attribut; tyngd; seghet; reflexer; instinkt; laserteknik; raketteknik; antimateria; skytte; undanmanöver; taktik; strålningsteknik; thrusterteori; vetenskap; utvinning; logistik; tillverkning; handel; mjuk gräns; lastrum; shields tech; shield absorption; sköldteknik -->
 
 Din pilot har ett **färdighetsträd**: en uppsättning värden som stiger i nivå av det du gör. Strid, och din Laserteknik och din Seghet stiger; samla in från din Skylab, och din Utvinning stiger. Varje nivå ger en liten permanent buff på något du redan gör, och inget spenderas eller väljs: det finns inga poäng att fördela och inget att nollställa. Du höjer det du använder.
 
@@ -54,7 +54,7 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 | **Tyngd** | Skrov | +0 % | +20 % |
 | **Seghet** | Skada du tar | ×1 | ×0,92 |
 |  | Rädsla från mörkret (Deep Void) | ×1 | ×0,8 |
-| **Reflexer** | Uppladdningsfart för förmågor | ×1 | ×1,1 |
+| **Reflexer** | Uppladdningsfart för förmågor | ×1 | ×1,15 |
 | **Instinkt** | Chans för varje bytesrad | +0 punkter | +7,5 punkter |
 |  | Orvium och Velkonite från samlarna | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 | Värde | Vad det ändrar | Nivå 1 | Nivå 100 |
 | :--- | :--- | ---: | ---: |
 | **Laserteknik** (Reflexer) | Laserskada | ×1 | ×1,3 |
-|  | Chans att en lasersalva träffar | 80 % | 89 % |
+|  | Chans att en lasersalva träffar | 80 % | 94 % |
 |  | Rädsla från laserskurar (Deep Void) | ×1 | ×0,8 |
 | **Raketteknik** (Reflexer) | Raketskada | ×1 | ×1,3 |
 |  | Chans att en raket blir en blindgångare | 10 % | 1 % |
 |  | Rädsla från raketer (Deep Void) | ×1 | ×0,8 |
-| **Antimateria** (Instinkt) | Dark Matter från plock | ×1 | ×2 |
+| **Antimateria** (Instinkt) | Dark Matter från plock | ×1 | ×1,75 |
 
 ### Strid {#combat}
 
@@ -80,7 +80,8 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 |  | Giftens varaktighet | ×1 | ×1,2 |
 | **Undanmanöver** (Reflexer) | Chans att väja för en träff, lagd till skeppets egen | 0 % | 15 % |
 | **Taktik** (Reflexer) | Förmågornas varaktighet | ×1 | ×1,2 |
-| **Sköldabsorption** (Seghet) | Absorption hos dina sköldar | +0 punkter | +5 punkter |
+| **Sköldteknik** (Seghet) | Absorption hos dina sköldar | +0 punkter | +5 punkter |
+|  | Din skölds uppladdningshastighet | +0 % | +50 % |
 | **Läkning** (Tyngd) | Styrka hos dina egna reparationer och läkningar | ×1 | ×1,3 |
 |  | Uppladdningstid för Miyukis läkande förmågor | ×1 | ×0,9 |
 | **Smygande** (Reflexer) | Kamouflagets uppladdningstid | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 | Värde | Vad det ändrar | Nivå 1 | Nivå 100 |
 | :--- | :--- | ---: | ---: |
 | **Strålningsteknik** (Seghet) | Strålningsdos | ×1 | ×0,4 |
-| **Thrusterteori** (Tyngd) | Hastighet | +0 % | +10 % |
+| **Thrusterteori** (Tyngd) | Hastighet | +0 % | +5 % |
+|  | Den del av en nedbromsning som ditt skepp skakar av sig | +0 % | +50 % |
 |  | Rädsla från snabb flygning (Deep Void) | ×1 | ×0,8 |
 | **Vetenskap** (Instinkt) | Vetenskap från varje enhet bränsle | ×1 | ×1,25 |
+|  | Hastighet för en forskning | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 | :--- | :--- | ---: | ---: |
 | **Utvinning** (Instinkt) | Vad Skylab tillverkar | ×1 | ×1,3 |
 | **Logistik** (Tyngd) | Vad Resurslagrets bank rymmer | ×1 | ×1,4 |
+|  | Bärgräns för varje raket | ×1 | ×2 |
 | **Tillverkning** (Reflexer) | Tid för en tillverkning | ×1 | ×0,65 |
 |  | Integritetskostnad för en omläggning | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 
 - **Lasrar.** Laserteknik ändrar skadan i varje salva och chansen att den träffar; en salva som går fel visar ett svävande ”Miss” och förbrukar ändå sin ammunition ([Strid](/wiki/03-Mechanics/Combat.md#laser-tech)). Räckvidden på dina lasrar är skeppets egen: Skytte stiger av dina träffar med annan ammunition än vanlig x1, men verkar bara på Mine (nedan).
 - **Raketer.** Raketteknik ändrar skadan i varje raket och chansen att en blir en blindgångare ([Raketteknik](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Att ta träffar.** Seghet tar en andel av varje träff du får, Undanmanöver ökar chansen att en direktträff inte gör något, och Sköldabsorption ökar den andel av en träff som dina sköldar tar ([Strid](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Tyngd ökar ditt skrov.
+- **Att ta träffar.** Seghet tar en andel av varje träff du får, Undanmanöver ökar chansen att en direktträff inte gör något, och Sköldteknik ökar den andel av en träff som dina sköldar tar och får din sköld att laddas upp snabbare ([Strid](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Tyngd ökar ditt skrov.
 - **Läkning.** Läkning gör läkningen från din egen utrustning starkare: reparationen från din Repair Drone, en Emergency Repair samt den Heal Pod, Channel Heal och Channel Shield du använder ([Förmågor](/wiki/03-Mechanics/Abilities.md#pilot-skills)). På Miyuki väntar de tre förmågorna också kortare mellan två användningar. Den tränas av skrovet som dina läkningar återställer; att läka ett skepp i en säker zon räknas inte. Support Rocket läker alltid samma fasta mängd, på alla nivåer, och ger ändå XP för Läkning.
 - **Kamouflage.** Smygande förkortar väntan när ett kamouflage tar slut, både för en Cloaking CPU ([Extrautrustning](/wiki/06-Items/Extras.md#cloaking-cpu)) och för Chameleon ([Förmågor](/wiki/03-Mechanics/Abilities.md)). Den tränas av de sekunder du är kamouflerad; ingen räknas i en säker zon eller medan du inte ger några order och ditt skepp inte flyger till platsen du skickade det till (en flygning räknas i upp till 5 minuter efter din senaste order).
 - **Förmågor.** Reflexer förkortar nedkylningen av dina förmågor och Taktik får dem att vara längre ([Förmågor](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotage förstärker gifterna.
 - **Mine.** Sabotage ökar skadan av en Mine, och Skytte kastar den snabbare och längre ([Extrautrustning](/wiki/06-Items/Extras.md#mine)).
-- **Hastighet.** Thrusterteori lägger till din hastighet, utöver motorerna och en Afterburner ([Hastighet](/wiki/03-Mechanics/Speed.md)).
+- **Hastighet.** Thrusterteori lägger till din hastighet, utöver motorerna och en Afterburner ([Hastighet](/wiki/03-Mechanics/Speed.md)). Den dämpar också en nedbromsning: en Freeze Rocket eller en Recons Slow tar mindre av din hastighet.
 - **Plock.** Instinkt ökar chansen för varje bytesrad, som en Loot Luck Booster gör, och de två läggs ihop; Antimateria ökar den Dark Matter du plockar upp ([Last](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Strålning.** Strålningsteknik sänker dosen från det svarta hålet, strålningszonerna efter N.U.K.E. och Gravitational N.U.K.E., grävmaskinernas cirklar, pulsarerna och Unwakened-auran ([Svart hål](/wiki/03-Mechanics/Black-Hole.md)).
-- **Hemma.** Utvinning och Logistik ändrar vad [Skylab](/wiki/03-Mechanics/Skylab.md) tillverkar och rymmer, Instinkt ökar dess två samlare, Tillverkning förkortar tillverkningarna i Montering, Vetenskap fyller [Forskningscentrum](/wiki/03-Mechanics/Research.md) snabbare, och Handel sänker priserna i butiken och krediterna och Thulium för tillverkningarna i Montering, höjer vad butiken betalar vid återköp och sänker depositionen för en annons på [Auktionen](/wiki/03-Mechanics/Auction.md). I [Smedjan](/wiki/06-Items/Forge.md) sänker Handel krediterna och Thulium för ett steg och krediterna för en sammanslagning ([Nivå upp](/wiki/06-Items/Forge.md#tier-up)), och Tillverkning sänker den integritet som en omläggning tar från en del ([Integritet och sprickor](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **Hemma.** Utvinning och Logistik ändrar vad [Skylab](/wiki/03-Mechanics/Skylab.md) tillverkar och rymmer (Logistik höjer också hur många av varje [raket](/wiki/06-Items/Rockets.md) du får bära), Instinkt ökar dess två samlare, Tillverkning förkortar tillverkningarna i Montering, Vetenskap fyller [Forskningscentrum](/wiki/03-Mechanics/Research.md) snabbare och gör forskningar du startar klara tidigare, och Handel sänker priserna i butiken och krediterna och Thulium för tillverkningarna i Montering, höjer vad butiken betalar vid återköp och sänker depositionen för en annons på [Auktionen](/wiki/03-Mechanics/Auction.md). I [Smedjan](/wiki/06-Items/Forge.md) sänker Handel krediterna och Thulium för ett steg och krediterna för en sammanslagning ([Nivå upp](/wiki/06-Items/Forge.md#tier-up)), och Tillverkning sänker den integritet som en omläggning tar från en del ([Integritet och sprickor](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Hur XP betalas {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ Tabellen listar vad som betalar XP, värde för värde. XP:n gäller för varje 
 
 | Värde | Vad som betalar XP | XP | Mjuk timgräns |
 | :--- | :--- | ---: | ---: |
-| **Tyngd** | Var 10 s flygning med en order given de senaste 1 min: skeppets skrovnivå, plus 0,2 för varje monterad plåt, ×1,5 med fullt lastrum | 1 | Ingen |
+| **Tyngd** | Var 10 s flygning med en order given de senaste 1 min: skeppets skrovnivå, plus 0,2 för varje monterad plåt, ×1,5 med fullt lastrum | 0,8 | Ingen |
 | **Seghet** | Varje 1 % av ditt maximala skrov som går förlorat till en fiende eller en fara | 1 | 300 XP i timmen |
 |  | Var 10 s under 25 % av ditt maximala skrov | 5 |  |
 | **Reflexer** | Varje kommando som spelet tar emot: en förmåga, ett extra, ett nytt mål, ett plock, en tillverkning, ett formationsbyte, en raket eller ett hopp. Ett nytt mål betalar högst en gång per 4 s, ett plock högst en gång per 1 s och en raket högst en gång per 1 s | 1 | 600 kommandon i timmen |
@@ -153,8 +157,8 @@ Tabellen listar vad som betalar XP, värde för värde. XP:n gäller för varje 
 |  | Första gången du plockar upp ett föremål av kvaliteten Sällsynt eller bättre (en gång för varje föremål, för alltid) | 25 |  |
 | **Laserteknik** (Reflexer) | Varje salva du avfyrar | 0,1 | 1 800 skott i timmen |
 |  | Varje salva som träffar ett skepp | 0,1 |  |
-| **Raketteknik** (Reflexer) | Varje raket du skjuter upp | 0,15 | 130 raketer i timmen |
-|  | Varje raket som träffar ett skepp (en gång för varje raket, hur många skepp dess explosion än skadar) | 0,3 |  |
+| **Raketteknik** (Reflexer) | Varje raket du skjuter upp | 0,1875 | 130 raketer i timmen |
+|  | Varje raket som träffar ett skepp (en gång för varje raket, hur många skepp dess explosion än skadar) | 0,375 |  |
 | **Antimateria** (Instinkt) | Varje enhet Dark Matter du får vid ett plock | 2,2 | Ingen |
 | **Skytte** (Reflexer) | Varje träff av en salva avfyrad med annan ammunition än vanlig x1 (×1,5 under de första 10 min av varje ammunitionstyp i en klocktimme) | 0,1 | 3 000 träffar i timmen |
 |  | Varje träff av en Mine, och varje sekund en fiende tillbringar i din Energetic Wall | 0,1 |  |
@@ -162,14 +166,14 @@ Tabellen listar vad som betalar XP, värde för värde. XP:n gäller för varje 
 |  | Varje sekund ett gift från dig verkar på en fiende | 0,05 |  |
 | **Undanmanöver** (Reflexer) | Varje fientlig attack mot dig som missar eller väjs för | 1 | 600 XP i timmen |
 | **Taktik** (Reflexer) | Varje förmåga du trycker på med en fiende inom laserräckvidd | 2 | 600 XP i timmen |
-| **Sköldabsorption** (Seghet) | Varje 1 % av din maximala sköld som fiendens träffar tar | 0,1 | 300 XP i timmen |
-| **Läkning** (Tyngd) | Varje 1 % av ett skepps maximala skrov som en läkning av dig återställer | 0,1 | 300 XP i timmen |
+| **Sköldteknik** (Seghet) | Varje 1 % av din maximala sköld som fiendens träffar tar | 0,2 | 300 XP i timmen |
+| **Läkning** (Tyngd) | Varje 1 % av ett skepps maximala skrov som en läkning av dig återställer | 0,2 | 300 XP i timmen |
 | **Smygande** (Reflexer) | Varje sekund du är kamouflerad med en order given de senaste 1 min eller medan ditt skepp flyger till platsen du skickade det till (upp till 5 min efter din senaste order), utanför säkra zoner | 0,1 | Ingen |
 | **Strålningsteknik** (Seghet) | Varje sekund inne i ett strålningsband | 0,2 | Ingen |
 |  | Varje 1 % av ditt maximala skrov som strålningen tar | 1 |  |
 | **Thrusterteori** (Tyngd) | Varje sekund flugen över 80 % av ditt skepps hastighet, dubbelt så mycket under en Afterburner | 0,1 | Ingen |
-| **Vetenskap** (Instinkt) | Varje enhet vetenskap som Forskningscentrum bränner | 0,1 | Ingen |
-|  | Varje teknologi du slutför | 50 |  |
+| **Vetenskap** (Instinkt) | Varje enhet vetenskap som Forskningscentrum bränner | 0,05 | Ingen |
+|  | Varje teknologi du slutför | 25 |  |
 | **Utvinning** (Instinkt) | Varje resursenhet din Skylab tillverkar, betald när du samlar in | 0,1 | Ingen |
 | **Logistik** (Tyngd) | Varje resursenhet du sätter in i Skylab-banken | 0,05 | Ingen |
 | **Tillverkning** (Reflexer) | Varje sekund tillverkningstid du slutför, betald när du samlar in | 0,1 | Ingen |

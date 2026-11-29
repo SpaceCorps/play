@@ -78,7 +78,7 @@ The last column is the number of units that run one hour of research without the
 
 <!-- research-fuel:end -->
 
-Your **Science** skill raises the science of every unit you feed, and the tank counts the science with the same figure. The table above is the figure of a pilot at the first level. Every technology the Centre finishes trains the skill.
+Your **Science** skill raises the science of every unit you feed, and the tank counts the science with the same figure. The table above is the figure of a pilot at the first level. Every technology the Centre finishes trains the skill. It also makes every research you start finish sooner, up to a quarter faster at the last level, for the same science in all.
 
 ## The Thulium boost
 

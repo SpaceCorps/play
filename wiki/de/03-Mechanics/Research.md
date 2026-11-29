@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Forschung -->
 # Forschung {#research}
 
@@ -80,7 +80,7 @@ Die letzte Spalte zeigt, wie viele Einheiten eine Stunde Forschung ohne Boost an
 
 <!-- research-fuel:end -->
 
-Deine Fähigkeit **Science** erhöht die Wissenschaft jeder eingespeisten Einheit, und der Tank zählt die Wissenschaft mit derselben Zahl. Die Tabelle oben zeigt den Wert eines Piloten auf dem ersten Level. Jede Technologie, die das Zentrum fertigstellt, trainiert die Fähigkeit.
+Deine Fähigkeit **Science** erhöht die Wissenschaft jeder eingespeisten Einheit, und der Tank zählt die Wissenschaft mit derselben Zahl. Die Tabelle oben zeigt den Wert eines Piloten auf dem ersten Level. Jede Technologie, die das Zentrum fertigstellt, trainiert die Fähigkeit. Außerdem schließt sie jede Forschung, die du startest, früher ab, auf der letzten Stufe bis zu einem Viertel schneller, bei gleichem Gesamtverbrauch an Forschungspunkten.
 
 ## Der Thulium-Boost {#the-thulium-boost}
 

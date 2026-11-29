@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter y Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **Recoge las cajas.** Cada N.I.K.E. que llega al agujero devuelve **1, 2 o 3 Dark Matter** (1 una cuarta parte de las veces, 2 la mitad, 3 una cuarta parte), en una caja por unidad, es decir, de una a tres cajas. Caen en el borde de la zona del agujero, a entre 3.050 y 3.950 unidades del centro, cerca de la línea de tu disparo. Acércate a menos de 200 unidades de cada una: recogerla tarda medio segundo.
 6. **Llévala a casa.** La Dark Matter va a tu inventario. En la estación, con la nave aterrizada, puedes añadirla al Centro de investigación o usarla en el Ensamblaje.
 
-Unos **5 cohetes dan 10 Dark Matter**. El Resource Magnet Booster no le suma nada, así que es igual para todos los que no hayan entrenado la habilidad Antimatter: esa suma hasta +100 % en el nivel 100.
+Unos **5 cohetes dan 10 Dark Matter**. El Resource Magnet Booster no le suma nada, así que es igual para todos los que no hayan entrenado la habilidad Antimatter: esa suma hasta +75 % en el nivel 100.
 
 ### Cómo ir sobre seguro {#keeping-it-safe}
 

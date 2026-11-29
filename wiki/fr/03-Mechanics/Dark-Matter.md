@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter et Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@ La **Dark Matter** est la ressource qui se cache derrière le haut de l’arbre 
 5. **Ramassez les caisses.** Chaque N.I.K.E. qui atteint le trou rend **1, 2 ou 3 Dark Matter** (1 une fois sur quatre, 2 une fois sur deux, 3 une fois sur quatre), dans une caisse par unité, soit une à trois caisses. Elles tombent au bord de la zone du trou, entre 3 050 et 3 950 unités du centre, près de la ligne de votre tir. Approchez-vous à moins de 200 unités de chacune : le ramassage dure une demi-seconde.
 6. **Rapportez-la.** La Dark Matter va dans votre inventaire. À la station, vaisseau posé, vous pouvez l’ajouter au Centre de recherche ou l’utiliser à l’Assemblage.
 
-Environ **5 roquettes font 10 Dark Matter**. Le Resource Magnet Booster n’y ajoute rien, c’est donc pareil pour tout le monde, sauf pour qui a entraîné la compétence Antimatter : elle ajoute jusqu’à +100 % au niveau 100.
+Environ **5 roquettes font 10 Dark Matter**. Le Resource Magnet Booster n’y ajoute rien, c’est donc pareil pour tout le monde, sauf pour qui a entraîné la compétence Antimatter : elle ajoute jusqu’à +75 % au niveau 100.
 
 ### Rester en vie {#keeping-it-safe}
 

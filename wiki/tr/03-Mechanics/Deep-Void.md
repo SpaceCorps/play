@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@
 - [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) artık ölebilir. Her dünyada **sezonun ilk öldürülüşü**, o dünyanın **Threshold**'unu `DS-4`'ün sağ üst köşesinde açar.
 - Dünyanın pilotları **Void Gate**'i **20 Dark Matter Plate** ve **200.000 Thulium** ile doldurur; ardından kapı **24 saat** boyunca inşa edilir, **hızlandırma Thulium**'u ile daha hızlı.
 - **Dormant Keycard**'ı olan bir pilot (son [Sinyal](/wiki/03-Mechanics/Signals.md)'in ödülü) kapıyı **5.000 Thulium** karşılığında açar: **120 saniye** sonra halkasının içindeki herkes birlikte **Breach**'e geçer.
-- `DV-1`'de geminin önünde bir koni görürsün. **Gerçek ışık** (yanan Fenerler, Last Light, Breach) Void'in uzaylılarını uzak tutar ve Korkunu azaltır. Bir işaret fişeği gerçek ışık değildir.
+- `DV-1`'de geminin önünde bir koni görürsün. **Gerçek ışık** (yanan Fenerler, Last Light, Breach) Void'in uzaylılarını uzak tutar ve Korkunu azaltır. Bir işaret fişeği gerçek ışık değildir: kimseyi uzak tutmaz, ama Korkun içinde artmaz ve yarı hızla azalır.
 - Deep Void'de ölmek seni üssüne gönderir. Güvenli bölgelerin dışında her yerde PvP vardır.
 
 ## Threshold ve Void Gate {#the-threshold-and-the-void-gate}
 
-- **Unwakened ölümlüdür.** Ölümünden 24 saat sonra geri gelir ve bataklığın üç topunun (bir roket tareti ve iki lazer tareti) artık can puanı vardır: yok edilen bir top, Unwakened geri gelene kadar devre dışı kalır. Bkz. [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **Unwakened ölümlüdür.** Ölümünden 24 saat sonra geri gelir ve bataklığın üç topunun (bir roket tareti ve iki lazer tareti) artık can puanı vardır: yok edilen bir top, Unwakened geri gelene kadar devre dışı kalır. Ona ya da toplarından birine ateş eden pilota karşılık verir. Bkz. [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **Threshold.** Bir dünyanın Unwakened'ı bir sezonda ilk kez öldüğünde, o dünyanın `DS-4`'ünün sağ üst köşesinde, yaklaşık **27.400 / 4.800** civarında bir yer açılır: **Seed**, minicik bir kara delik (yalnızca dekor: çekim yok, radyasyon yok), **Void Gate**'in boş çerçevesinin içinde, tabanında yirmi karanlık yuvayla. Slumbering Void'ler ve Dormant Sentinel'ler etrafında 2.500 ile 4.100 birim arasındaki bir halkada devriye gezer. Wipe'a kadar kalır. `DS-4` PvP'dir, Threshold da öyle.
 - **Her dünya kendi kapısını inşa eder.** Alpha, Beta ve Gamma'nın her birinin kendi Threshold'u, kapısı ve havuzu vardır; üç kapı da sunucunun tek `DV-1`'ine çıkar. Bir dünyanın kapısı inşa edilmeye başladığında ve açıldığında sunucuya bildirilir.
 - **Panel.** Çerçeveye **800 birim** mesafe içinde, paneli kargo bölümünden **Dark Matter Plate** ve cüzdanından **Thulium** alır (1.000'lik adımlarla); dünyanın herhangi bir pilotundan, istediği miktarda, istediği zaman. Koyduğun şey çerçevede kalır: hiçbir şey geri verilmez. Gizlenmiş gemiler paneli kullanamaz. Panel en çok katkı yapanları ve diğer dünyaların kapılarının durumunu gösterir.
@@ -115,7 +115,7 @@ Lattice'in soluk kristal duvarları atışla parçalanabilir; diğer tüm duvarl
 
 - **Void'in hiçbir uzaylısı içeri girmez** ve lazerleri ışığın kenarında durur. Seni kovalayan bir uzaylı vazgeçer ve karanlığa geri döner.
 - **Ona oradan ateş etmediğin sürece.** Gerçek ışıkta dururken vurduğun bir uzaylı, son vuruşundan sonra kısa bir süre seni hedef alır: o ışığın içine girer ve sana saldırır, bir Revenant de orada donmaz. Karanlıktan yapılan bir vuruş hiçbir şeyi değiştirmez ve ona ateş etmemiş yanındaki pilota dokunulmaz. **Last Light'ın ve Breach'in ışığı asla geri çekilmez**: oradan ateş ettiğin hiçbir şey tahrik olmaz. Deep Mass'ler, Dormant Swarm'ın gemileri ve boss'lar tahrik olmaz.
-- **Korkun azalır** (aşağıya bak), yalnızca burada.
+- **Korkun azalır** (aşağıya bak), burada tam hızla. Bir işaret fişeğinin ışığı onu bunun yarı hızıyla azaltır.
 - **Diğer pilotlar sana hâlâ saldırabilir.** Işık Void'i uzak tutar, rakiplerini değil; üstelik seni onlara gösterir.
 
 Bir geminin konisi, bir işaret fişeği, bir Void Bloom ve Angler'ın yemi gerçek ışık değildir.
@@ -147,6 +147,7 @@ Solgun, güveye benzeyen ve zayıf olan **Snuffer**'lar pilotları tamamen yok s
 | Bir lazer salvosu | +0,15 |
 | Bir roket | +4; özel bir roket +8; bir N.U.K.E. ya da N.I.K.E. +15 |
 | **Gerçek ışıkta olmak** | **saniyede −10** ve hiçbir şey eklenmez |
+| **İşaret fişeği ışığında olmak** | **saniyede −5** (gerçek ışığın yarısı) ve hiçbir şey eklenmez |
 
 Dört [pilot becerisi](/wiki/03-Mechanics/Pilot-Skills.md) her biri bir kaynağı 100. seviyede %20'ye kadar azaltır: **Grit** karanlığınkini, **Thruster theory** hızlı uçuşunkini, **Laser tech** salvolarınkini ve **Rocket tech** roketlerinkini.
 
@@ -162,7 +163,7 @@ Dört [pilot becerisi](/wiki/03-Mechanics/Pilot-Skills.md) her biri bir kaynağ�
 
 ### İşaret fişekleri {#flares}
 
-Bir **işaret fişeği** (Mağaza'nın özel roketi, Davidski'ninki ve Quartermaster'ınki) imlecine doğru, en fazla 1.000 birime atılır ve **orada 10 saniye boyunca yanarak asılı kalır**. Yanarken, ona 800 birim mesafe içinde kilitlenmiş her güdümlü roket ona döner ve zararsızca patlar, her haritada. Deep Void'de **700 birimlik ışığı görmek için bir ışıktır, gerçek ışık değildir**: içinde duranı sana gösterir ve **hiçbir şeyi durdurmaz**. Void'in uzaylıları ve patronları yanan bir işaret fişeğinin altında da sana, o yokmuş gibi saldırır; Void Mite'lar ona çekilmez, Korkun içinde azalmaz ve Canavar ondan yön değiştirmez. Bir işaret fişeği 10 saniyelik bir ışık ve güdümlü roketler için bir yemdir, sığınak değildir.
+Bir **işaret fişeği** (Mağaza'nın özel roketi, Davidski'ninki ve Quartermaster'ınki) imlecine doğru, en fazla 1.000 birime atılır ve **orada 10 saniye boyunca yanarak asılı kalır**. Yanarken, ona 800 birim mesafe içinde kilitlenmiş her güdümlü roket ona döner ve zararsızca patlar, her haritada. Deep Void'de **700 birimlik ışığı görmek için bir ışıktır, gerçek ışık değildir**: içinde duranı sana gösterir ve **hiçbir uzaylıyı durdurmaz**. Void'in uzaylıları ve patronları yanan bir işaret fişeğinin altında da sana, o yokmuş gibi saldırır; Void Mite'lar ona çekilmez ve Canavar ondan yön değiştirmez. Yardım ettiği tek şey Korkundur: ışığında durduğun sürece Korkun artmaz ve gerçek ışığın yarı hızıyla azalır (saniyede 5). Bir işaret fişeği 10 saniyelik bir ışık, güdümlü roketler için bir yem ve Korkun için kısa bir dinlenmedir, sığınak değildir.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Her geçiş **Breach**'e iner; [Davidski](/wiki/03-Mechanics/Davidski.md) altın
 
 ## Uzaylılar {#the-aliens}
 
-Deep Void'in her uzaylısı karanlıkta yalnız bir pilot için tehlikelidir ve hiçbiri sana gerçek ışıkta ulaşamaz, tâ ki ona oradan ateş etmedikçe (bkz. [Karanlığa karşı ışık](#light-against-dark)). Çoğu, haritanın sıradan ganimeti olan **Karanlık Madde** düşürür: Fenerlerde yakmadığını eve götürürsün. Sayıları [Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md)'nde: bu viki onları yalnızca öğrendiklerin ve araştırdıkların için gösterir.
+Deep Void'in her uzaylısı karanlıkta yalnız bir pilot için tehlikelidir ve hiçbiri sana gerçek ışıkta ulaşamaz, tâ ki ona oradan ateş etmedikçe (bkz. [Karanlığa karşı ışık](#light-against-dark)). Çoğu, haritanın sıradan ganimeti olan **Karanlık Madde** düşürür: Fenerlerde yakmadığını eve götürürsün. Slumbering Void'ler, Deep Mass'ler, Lurker'lar, Shade'ler, Revenant'lar, Angler'lar ve üç patron da Dormant Swamp'un uzaylıları gibi **lazer cephanesi** ve **epik roketler** düşürür; Snuffer'lar ve Void Mite'lar düşürmez. Sayıları [Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md)'nde: bu viki onları yalnızca öğrendiklerin ve araştırdıkların için gösterir.
 
 - Dormant Swamp'tan gelen **Slumbering Void**'ler üssün dışında her yerde dolaşır. **Deep Mass**'ler mevzilerinde kalır: bunlar, çok daha kalın bir kalkanı olan Dormant Swamp'ın Inert Mass'idir, ayrı bir türdür.
 - **Lurker**'lar yan geçitlerde ve Lattice'in yuvalarında ışıksız bekler. Biri, bir gemi yaklaştığında uyanır, atılır ve sertçe ısırır, sonra savaşmaya devam eder.

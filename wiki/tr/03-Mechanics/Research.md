@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Araştırma -->
 # Araştırma {#research}
 
@@ -80,7 +80,7 @@ Son sütun, hızlandırma olmadan bir saatlik araştırmayı yürüten birim say
 
 <!-- research-fuel:end -->
 
-**Science** becerin, beslediğin her birimin bilim puanını artırır ve depo bilimi aynı sayıyla sayar. Yukarıdaki tablo ilk seviyedeki bir pilotun değeridir. Araştırma Merkezi’nin bitirdiği her teknoloji bu beceriyi geliştirir.
+**Science** becerin, beslediğin her birimin bilim puanını artırır ve depo bilimi aynı sayıyla sayar. Yukarıdaki tablo ilk seviyedeki bir pilotun değeridir. Araştırma Merkezi’nin bitirdiği her teknoloji bu beceriyi geliştirir. Ayrıca başlattığın her araştırmayı daha erken bitirir; son seviyede en çok dörtte bir daha hızlıdır, toplamda aynı bilim puanı harcanır.
 
 ## Thulium hızlandırması {#the-thulium-boost}
 

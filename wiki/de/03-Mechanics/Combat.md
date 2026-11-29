@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Kampf -->
 # Kampfmechanik {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Drei [Pilotenfertigkeiten](/wiki/03-Mechanics/Pilot-Skills.md) verändern, was e
 
 - **Zähigkeit** nimmt von dem Schaden jedes Treffers, den du einsteckst, einen Anteil weg, bevor Schild und Rumpf ihn unter sich aufteilen, und senkt so beides. Der Anteil wächst mit der Stufe der Fertigkeit.
 - **Ausweichen** erhöht die Chance, dass ein direkter Treffer überhaupt keinen Schaden macht (ein schwebendes „Miss“ erscheint). Jedes Pilotenschiff hat schon eine kleine Chance von sich aus; Ausweichen kommt dazu, und eine [Drohnenformation](/wiki/03-Mechanics/Formations.md) mit Ausweichchance kommt zu beidem dazu. Die Chance kann 100 % nicht übersteigen. Eine Flächenexplosion hat kein Ziel und wird nie ausgewichen.
-- **Schildabsorption** fügt der [Absorption](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) deiner Schilde Punkte hinzu, also dem Anteil jedes Treffers, den sie statt deiner Hülle nehmen.
+- **Schildtechnik** fügt der [Absorption](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) deiner Schilde Punkte hinzu, also dem Anteil jedes Treffers, den sie statt deiner Hülle nehmen, und lässt sie schneller aufladen.
 
 Die Werte jeder Stufe stehen in der Tabelle der [Pilotenfertigkeiten](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

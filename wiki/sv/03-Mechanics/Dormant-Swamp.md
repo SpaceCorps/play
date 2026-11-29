@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3c07d568f3af3aab -->
+<!-- wiki-i18n source: acba9fe9702bfe69 -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -28,7 +28,7 @@ Träsket är också dit [Dormant-svärmen](/wiki/05-Swarms/Dormant-Swarm.md) kom
 
 ## Kanonerna {#the-guns}
 
-Träskets torn skjuter på det **närmaste skepp de kan se** inom sin räckvidd, och på inget annat: zonen är den cirkel som den av dem som når längst når. De är inga skepp, men sedan Deep Void öppnades har vart och ett av dem träffpoäng: klicka på ett torn för att skjuta på det med dina lasrar, och en raket som spricker nära det skadar det också. Ett förstört torn förblir förstört tills Unwakened kommer tillbaka. Deras skott är verkliga, och världen skalar deras skada som den skalar varje utomjordings vapen.
+Träskets torn skjuter på det **närmaste skepp de kan se** inom sin räckvidd, och på inget annat: zonen är den cirkel som den av dem som når längst når. De är inga skepp, men sedan Deep Void öppnades har vart och ett av dem träffpoäng: klicka på ett torn för att skjuta på det med dina lasrar, och en raket som spricker nära det skadar det också. Ett torns träffpoängsmätare visas bara medan du har det som mål, som en utomjordings. Ett förstört torn exploderar som en utomjording och försvinner från kartan tills Unwakened kommer tillbaka. Deras skott är verkliga, och världen skalar deras skada som den skalar varje utomjordings vapen.
 
 <!-- swamp-guns:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -61,7 +61,7 @@ Tre utomjordingar från den försvunna civilisationen lever här, var och en med
 
 - **Slumbering Void.** Den smäckra jägaren, den snabbaste utomjordingen i spelet (snabbare än en Storm med Afterburner III). Några patrullerar alltid träskets omgivning, och andra kommer i vågor till grävmaskinerna. Den är aggressiv, jagar den närmaste pilot den kan se och ser aldrig ett kamouflerat skepp.
 - **Inert Mass.** Ett dött vrak med violetta sprickor, stort som en liten station. De håller sig inom ett fast avstånd från träskets mitt och lämnar det inte just nu. Den skjuter **Dormant Lances**: styrda raketer med mycket lång räckvidd som följer ett skepp tills det kamouflerar sig, öppnar ett EMP-fönster, går in i en säker ring, hoppar eller dör. Den är snabbare än varje skepp, så bara de avbrotten hjälper. En asteroid i vägen för en Dormant Lance stoppar den, och Lance skadar asteroiden med sin egen skada (ingen får betalt för det); en sten ger alltså bara skydd mot en Inert Mass i några träffar.
-- **Unwakened.** En monolit som sover i träskets mitt, det största på någon karta, så långsam att den aldrig hinner ikapp ett skepp. Den skjuter ingenting, men varje skepp inom dess aura brinner, **kamouflerat eller inte**. Sedan [Deep Void](/wiki/03-Mechanics/Deep-Void.md) öppnades kan den förstöras: den betalar efter skadan man gjort, kommer tillbaka en dag efter sin död, och säsongens första döda i varje värld öppnar den världens Threshold. En pilots **Strålningsteknik** sänker bränningen till 0,40 av den på nivå 100.
+- **Unwakened.** En monolit som sover i träskets mitt, det största på någon karta, så långsam att den aldrig hinner ikapp ett skepp. Varje skepp inom dess aura brinner, **kamouflerat eller inte**, och den **skjuter tillbaka**: en pilot som har skjutit på den eller på en av dess kanoner får en lasersalva i sekunden (var och en slumpad mellan 80 och 100 % av dess salva: Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}) så länge han är inom {{guide:vitals.aggro@The Unwakened}} enheter, till tio sekunder efter sitt sista skott. Den skjuter inte på någon annan, och aldrig på ett kamouflerat skepp. Sedan [Deep Void](/wiki/03-Mechanics/Deep-Void.md) öppnades kan den förstöras: den betalar efter skadan man gjort, kommer tillbaka en dag efter sin död, och säsongens första döda i varje värld öppnar den världens Threshold. En pilots **Strålningsteknik** sänker bränningen till 0,40 av den på nivå 100.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,8 +147,8 @@ Det finns en, i träskets mitt och ingen annanstans; den kommer tillbaka {{guide
 
 Vad Deep Void ändrade här, i korthet:
 
-- **Unwakened kan förstöras.** Den är inte längre osårbar: den betalar efter skadan man gjort, som de andra utomjordingarna här, och kommer tillbaka en dag efter sin död.
-- **Kanonerna kan förstöras.** Var och en av de tre kanonerna (raketkanonen, som skjuter både N.I.K.E. och N.U.K.E., och de två laserkanonerna) har träffpoäng nu, och lasrar och raketer skadar dem. En förstörd kanon förblir förstörd tills Unwakened kommer tillbaka.
+- **Unwakened kan förstöras.** Den är inte längre osårbar: den betalar efter skadan man gjort, som de andra utomjordingarna här, och kommer tillbaka en dag efter sin död. Den skjuter tillbaka på en pilot som skjuter på den eller på en av dess kanoner.
+- **Kanonerna kan förstöras.** Var och en av de tre kanonerna (raketkanonen, som skjuter både N.I.K.E. och N.U.K.E., och de två laserkanonerna) har träffpoäng nu, och lasrar och raketer skadar dem. En kanons träffpoängsmätare visas bara medan du har den som mål; en förstörd kanon exploderar och förblir förstörd tills Unwakened kommer tillbaka.
 - **Första döda öppnar Threshold.** I varje värld öppnar säsongens första döda av Unwakened den världens Threshold i det motsatta hörnet av `DS-4`, där [Deep Void](/wiki/03-Mechanics/Deep-Void.md) börjar.
 
 ## Vad du kan göra här {#what-to-do-here}

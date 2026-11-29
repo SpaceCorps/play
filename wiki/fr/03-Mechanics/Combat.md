@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Combat -->
 # Mécaniques de combat {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Trois [aptitudes de pilote](/wiki/03-Mechanics/Pilot-Skills.md) changent ce qu�
 
 - **Ténacité** retire une part des dégâts de chaque coup que vous encaissez, avant que le bouclier et la coque ne se le partagent, et réduit donc les deux. La part grandit avec le niveau de l’aptitude.
 - **Esquive** s’ajoute à la chance qu’un coup direct ne fasse aucun dégât (un « Miss » flottant s’affiche). Le vaisseau de tout pilote a déjà une petite chance à lui ; l’Esquive s’y ajoute, et une [formation de drones](/wiki/03-Mechanics/Formations.md) dotée d’esquive s’ajoute aux deux. La chance ne peut pas dépasser 100 %. Une explosion de zone ne vise personne et n’est jamais esquivée.
-- **Absorption du bouclier** ajoute des points à l’[absorption](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) de vos boucliers, la part de chaque coup qu’ils prennent à la place de votre coque.
+- **Technologie des boucliers** ajoute des points à l’[absorption](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) de vos boucliers, la part de chaque coup qu’ils prennent à la place de votre coque, et les fait se recharger plus vite.
 
 Les chiffres de chaque niveau figurent dans le tableau des [Aptitudes de pilote](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

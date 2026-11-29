@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter ve Dark Matter plakaları {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **Kutuları topla.** Deliğe ulaşan her N.I.K.E. **1, 2 veya 3 Dark Matter** geri verir (zamanın dörtte birinde 1, yarısında 2, dörtte birinde 3), her birim için bir kutuda, yani bir ila üç kutuda. Kutular, deliğin bölgesinin kenarına, merkezden 3.050 ile 3.950 birim uzağa, atışının hattının yakınına düşer. Her birine 200 birimden daha yakına uç: toplama yarım saniye sürer.
 6. **Eve götür.** Dark Matter envanterine girer. İstasyonda, geminin park halindeyken, onu Araştırma Merkezi’ne ekleyebilir ya da Montaj’da kullanabilirsin.
 
-Yaklaşık **5 roket 10 Dark Matter eder**. Resource Magnet Booster ona hiçbir şey eklemez, bu yüzden Antimatter yeteneğini geliştirmemiş herkes için aynıdır: bu yetenek 100. seviyede en çok %100 ekler.
+Yaklaşık **5 roket 10 Dark Matter eder**. Resource Magnet Booster ona hiçbir şey eklemez, bu yüzden Antimatter yeteneğini geliştirmemiş herkes için aynıdır: bu yetenek 100. seviyede en çok %75 ekler.
 
 ### Güvende tutmak {#keeping-it-safe}
 

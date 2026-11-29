@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter és Dark Matter Plate-ek {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@ A **Dark Matter** az az erőforrás, amely a technológiafa csúcsa, a Kovácsm�
 5. **Szedd fel a ládákat.** Minden N.I.K.E., amely eléri a lyukat, **1, 2 vagy 3 Dark Mattert** ad vissza (az esetek negyedében 1-et, felében 2-t, negyedében 3-at), egységenként egy ládában, vagyis egy-három ládában. A lyuk zónájának peremén landolnak, a középponttól 3 050–3 950 egységre, a lövésed vonalának közelében. Menj mindegyikhez 200 egységen belülre: a felszedés fél másodpercig tart.
 6. **Vidd haza.** A Dark Matter a leltáradba kerül. Az állomáson, leszállt hajóval hozzáadhatod a Kutatóközponthoz, vagy felhasználhatod a Gyártásban.
 
-Nagyjából **5 rakéta ad 10 Dark Mattert**. A Resource Magnet Booster nem tesz hozzá semmit, így mindenkinek ugyanannyi, aki nem képezte az Antimatter képességet: az a 100. szinten legfeljebb +100%-ot ad hozzá.
+Nagyjából **5 rakéta ad 10 Dark Mattert**. A Resource Magnet Booster nem tesz hozzá semmit, így mindenkinek ugyanannyi, aki nem képezte az Antimatter képességet: az a 100. szinten legfeljebb +75%-ot ad hozzá.
 
 ### Hogyan maradj életben {#keeping-it-safe}
 

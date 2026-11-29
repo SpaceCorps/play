@@ -9,12 +9,12 @@ The **Deep Void** is the dark beyond the Dormant Swamp. Its first map, **`DV-1` 
 - The [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) can die now. Each world's **first kill of the season** opens that world's **Threshold** in the top-right corner of `DS-4`.
 - The pilots of the world fill its **Void Gate** with **20 Dark Matter Plates** and **200,000 Thulium**; it then builds for **24 hours**, faster with **speed-up Thulium**.
 - A pilot with the **Dormant Keycard** (the last [Signal](/wiki/03-Mechanics/Signals.md)'s reward) opens the gate for **5,000 Thulium**: after **120 seconds** everyone inside its ring crosses to the **Breach**, together.
-- In `DV-1` you see a cone in front of your ship. **True light** (lit Lanterns, Last Light, the Breach) keeps the Void's aliens out and drains your Fear. A flare is not true light.
+- In `DV-1` you see a cone in front of your ship. **True light** (lit Lanterns, Last Light, the Breach) keeps the Void's aliens out and drains your Fear. A flare is not true light: it keeps nothing out, but your Fear stops growing in it and drains at half the speed.
 - Dying in the Deep Void sends you to your base. PvP is on everywhere outside the safe zones.
 
 ## The Threshold and the Void Gate
 
-- **The Unwakened is mortal.** It comes back 24 hours after its death, and the swamp's three guns (a rocket turret and two laser turrets) now have hit points: a destroyed gun stays down until the Unwakened returns. See [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **The Unwakened is mortal.** It comes back 24 hours after its death, and the swamp's three guns (a rocket turret and two laser turrets) now have hit points: a destroyed gun stays down until the Unwakened returns. It fires back at a pilot who shoots it or one of its guns. See [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **The Threshold.** The first time a world's Unwakened dies in a season, a place opens in the top-right corner of that world's `DS-4`, around **27,400 / 4,800**: the **Seed**, a tiny black hole (scenery: no pull, no radiation), inside the empty frame of the **Void Gate**, with twenty dark sockets on its base. Slumbering Voids and Dormant Sentinels patrol a ring 2,500 to 4,100 units round it. It stays until the wipe. `DS-4` is PvP, and so is the Threshold.
 - **Each world builds its own gate.** Alpha, Beta and Gamma each have their own Threshold, gate and pool; all three gates lead to the server's one `DV-1`. The server is told when a world's gate begins to build and when it opens.
 - **The panel.** Within **800 units** of the frame, its panel takes **Dark Matter Plates** from your cargo and **Thulium** from your wallet (in steps of 1,000), any amount, any time, by any pilot of the world. What you add stays in the frame: nothing is given back. Cloaked ships cannot use the panel. The panel lists the top contributors and how the other worlds' gates stand.
@@ -113,7 +113,7 @@ The Lattice's pale crystal walls can be shot apart; every other wall holds.
 
 - **No Void alien enters it**, and their lasers stop at its edge. An alien that was chasing you breaks off and goes back into the dark.
 - **Unless you shoot it from there.** A creature you hit while you stand in true light takes you as its target for a short while after your last hit: it comes into that light and attacks you, and a Revenant is not frozen by it. A hit from the dark changes nothing, and a pilot beside you who did not shoot it is left alone. **Last Light's and the Breach's light never give way**: nothing you shoot from them is provoked. Deep Masses, the Dormant Swarm's ships and the bosses are not provoked.
-- **Your Fear drains** (see below), and only here.
+- **Your Fear drains** here at full speed (see below). A flare's light drains it at half that speed.
 - **Other pilots can still attack you.** The light keeps the Void off, not your rivals, and it shows you to them.
 
 A ship's cone, a flare, a Void Bloom and the Angler's lure are not true light.
@@ -145,6 +145,7 @@ Pale, moth-like and weak, the **Snuffers** ignore pilots completely: they never 
 | A laser volley | +0.15 |
 | A rocket | +4; a special rocket +8; a N.U.K.E. or N.I.K.E. +15 |
 | **Being in true light** | **−10 a second**, and nothing adds to it |
+| **Being in a flare's light** | **−5 a second** (half of true light's), and nothing adds to it |
 
 Four [Pilot Skills](/wiki/03-Mechanics/Pilot-Skills.md) each cut one source, by up to 20 % at level 100: **Grit** the dark's, **Thruster theory** flight's, **Laser tech** the volleys' and **Rocket tech** the rockets'.
 
@@ -160,7 +161,7 @@ Four [Pilot Skills](/wiki/03-Mechanics/Pilot-Skills.md) each cut one source, by 
 
 ### Flares
 
-A **flare** (the special rocket of the Shop, Davidski's and the Quartermaster's) is fired toward your cursor, up to 1,000 units, and **hangs there burning for 10 seconds**. While it burns, every guided rocket locked within 800 units of it turns to it and bursts harmlessly, on every map. In the Deep Void its **700 units of light are a light to see by, not true light**: they show you what stands in them and **stop nothing**. The Void's aliens and bosses attack you under a burning flare exactly as if it were not there, Void Mites are not drawn to it, your Fear does not drain in it and the Monster does not turn away from it. A flare is a 10-second light and a decoy for guided rockets, not a refuge.
+A **flare** (the special rocket of the Shop, Davidski's and the Quartermaster's) is fired toward your cursor, up to 1,000 units, and **hangs there burning for 10 seconds**. While it burns, every guided rocket locked within 800 units of it turns to it and bursts harmlessly, on every map. In the Deep Void its **700 units of light are a light to see by, not true light**: they show you what stands in them and **stop no alien**. The Void's aliens and bosses attack you under a burning flare exactly as if it were not there, Void Mites are not drawn to it and the Monster does not turn away from it. Your Fear is the one thing it helps: while you stand in its light your Fear does not grow and drains at half the speed of true light (5 a second). A flare is a 10-second light, a decoy for guided rockets and a short rest for your Fear, not a refuge.
 
 ## Last Light
 
@@ -187,7 +188,7 @@ Every crossing lands at the **Breach**, where [Davidski](/wiki/03-Mechanics/Davi
 
 ## The aliens
 
-Every alien of the Deep Void is a threat to a lone pilot in the dark, and none of them can reach you in true light, unless you shot it from there (see [Light against dark](#light-against-dark)). Most of them drop **Dark Matter**, the map's common drop: what you do not burn in Lanterns you take home. Their numbers are in your [Traveler's Guide](/wiki/03-Mechanics/Travelers-Guide.md): this wiki shows them only for what you have learned or researched.
+Every alien of the Deep Void is a threat to a lone pilot in the dark, and none of them can reach you in true light, unless you shot it from there (see [Light against dark](#light-against-dark)). Most of them drop **Dark Matter**, the map's common drop: what you do not burn in Lanterns you take home. The Slumbering Voids, Deep Masses, Lurkers, Shades, Revenants and Anglers and the three bosses also drop **laser ammo** and **epic rockets**, as the Dormant Swamp's aliens do; the Snuffers and the Void Mites drop none. Their numbers are in your [Traveler's Guide](/wiki/03-Mechanics/Travelers-Guide.md): this wiki shows them only for what you have learned or researched.
 
 - **Slumbering Voids** from the Dormant Swamp roam everywhere outside the base. **Deep Masses** keep to their posts: they are the Dormant Swamp's Inert Mass with a far thicker shield, a kind of their own.
 - **Lurkers** wait unlit in side passages and in the nests of the Lattice. One wakes when a ship comes close, lunges and bites hard, then fights on.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3c07d568f3af3aab -->
+<!-- wiki-i18n source: acba9fe9702bfe69 -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -28,7 +28,7 @@ Bataklıkta 11. günden itibaren [Dormant sürüsü](/wiki/05-Swarms/Dormant-Swa
 
 ## Toplar {#the-guns}
 
-Bataklığın taretleri, menzillerinin içinde **gördükleri en yakın gemiye** ateş eder, başka hiçbirine etmez: bölge, en uzağa erişen taretin menzilinin çizdiği dairedir. Bunlar gemi değildir, ama Deep Void açıldığından beri her birinin can puanı vardır: lazerlerinle ateş etmek için bir tarete tıkla; yakınında patlayan bir roket de ona hasar verir. Yok edilen bir taret, Unwakened geri gelene kadar devre dışı kalır. Atışları gerçektir ve dünya, her uzaylının silahını ölçeklediği gibi onların hasarını da ölçekler.
+Bataklığın taretleri, menzillerinin içinde **gördükleri en yakın gemiye** ateş eder, başka hiçbirine etmez: bölge, en uzağa erişen taretin menzilinin çizdiği dairedir. Bunlar gemi değildir, ama Deep Void açıldığından beri her birinin can puanı vardır: lazerlerinle ateş etmek için bir tarete tıkla; yakınında patlayan bir roket de ona hasar verir. Bir taretin can puanı çubuğu, bir uzaylınınki gibi, yalnızca onu hedef aldığın sürece görünür. Yok edilen bir taret bir uzaylı gibi patlar ve Unwakened geri gelene kadar haritadan kaybolur. Atışları gerçektir ve dünya, her uzaylının silahını ölçeklediği gibi onların hasarını da ölçekler.
 
 <!-- swamp-guns:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -61,7 +61,7 @@ Kayıp uygarlığın üç uzaylısı burada yaşar, her birinin kendi sayıları
 
 - **Slumbering Void.** Zarif avcı, oyundaki en hızlı uzaylı (Afterburner III açıkken bir Storm’dan daha hızlı). Bazıları bataklığın çevresinde her zaman devriye gezer, diğerleri ekskavatörlere dalgalar hâlinde gelir. Saldırgandır, görebildiği en yakın pilotu avlar ve gizlenmiş bir gemiyi asla görmez.
 - **Inert Mass.** Mor çatlaklı, küçük bir istasyon boyutunda ölü bir gövde. Bataklığın ortasından belirli bir mesafenin içinde kalır ve şimdilik ondan ayrılmaz. **Dormant Lance** ateşler: çok uzun menzilli güdümlü roketler; bir gemi gizlenene, EMP kullanana, güvenli halkaya girene, sıçrayana ya da ölene kadar onu takip ederler. Lance her gemiden hızlıdır, bu yüzden yalnızca bu kesintiler işe yarar. Bir Lance roketinin yoluna giren bir asteroit onu durdurur ve Lance o asteroite kendi hasarı kadar zarar verir (bunun için kimseye ödeme yapılmaz); yani bir kaya, bir Inert Mass uzaylısına karşı yalnızca birkaç vuruşluk bir barınaktır.
-- **The Unwakened.** Bataklığın ortasında uyuyan bir monolit; herhangi bir haritadaki en büyük şey ve o kadar yavaş ki hiçbir gemiyi yakalayamaz. Hiçbir şey ateşlemez ama aurasının içindeki her gemi yanar, **gizlenmiş olsun ya da olmasın**. [Deep Void](/wiki/03-Mechanics/Deep-Void.md) açıldığından beri yok edilebilir: verilen hasara göre öder, ölümünden bir gün sonra geri gelir ve her dünyada sezonun ilk öldürülüşü o dünyanın Threshold'unu açar. Bir pilotun **Radyasyon tekniği** yanmayı düşürür; 100. seviyede 0,40 katına iner.
+- **The Unwakened.** Bataklığın ortasında uyuyan bir monolit; herhangi bir haritadaki en büyük şey ve o kadar yavaş ki hiçbir gemiyi yakalayamaz. Aurasının içindeki her gemi yanar, **gizlenmiş olsun ya da olmasın**, ve o **karşılık verir**: ona ya da toplarından birine ateş etmiş bir pilot, {{guide:vitals.aggro@The Unwakened}} birim içinde olduğu sürece, son atışından on saniye sonrasına kadar saniyede bir lazer salvosu yer (her biri, salvosunun %80 ile %100'ü arasında çekilir; Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}). Başka kimseye ateş etmez, gizlenmiş bir gemiye ise asla. [Deep Void](/wiki/03-Mechanics/Deep-Void.md) açıldığından beri yok edilebilir: verilen hasara göre öder, ölümünden bir gün sonra geri gelir ve her dünyada sezonun ilk öldürülüşü o dünyanın Threshold'unu açar. Bir pilotun **Radyasyon tekniği** yanmayı düşürür; 100. seviyede 0,40 katına iner.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,8 +147,8 @@ Tek bir tane vardır, bataklığın ortasında ve başka hiçbir yerde değil; y
 
 Deep Void'in burada değiştirdikleri, kısaca:
 
-- **Unwakened yok edilebilir.** Artık ölümsüz değildir: buradaki diğer uzaylılar gibi verilen hasara göre öder ve ölümünden bir gün sonra geri gelir.
-- **Toplar yok edilebilir.** Üç topun (hem N.I.K.E. hem N.U.K.E. ateşleyen roket tareti ve iki lazer tareti) her birinin artık can puanı vardır; lazerler ve roketler onlara hasar verir. Yok edilen bir top, Unwakened geri gelene kadar devre dışı kalır.
+- **Unwakened yok edilebilir.** Artık ölümsüz değildir: buradaki diğer uzaylılar gibi verilen hasara göre öder ve ölümünden bir gün sonra geri gelir. Ona ya da toplarından birine ateş eden pilota karşılık verir.
+- **Toplar yok edilebilir.** Üç topun (hem N.I.K.E. hem N.U.K.E. ateşleyen roket tareti ve iki lazer tareti) her birinin artık can puanı vardır; lazerler ve roketler onlara hasar verir. Bir topun can puanı çubuğu yalnızca onu hedef aldığın sürece görünür; yok edilen bir top patlar ve Unwakened geri gelene kadar devre dışı kalır.
 - **İlk öldürülüş Threshold'u açar.** Her dünyada Unwakened'ın sezondaki ilk öldürülüşü, o dünyanın Threshold'unu `DS-4`'ün karşı köşesinde açar; [Deep Void](/wiki/03-Mechanics/Deep-Void.md) orada başlar.
 
 ## Burada ne yapmalı {#what-to-do-here}

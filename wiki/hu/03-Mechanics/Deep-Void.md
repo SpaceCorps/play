@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@ A **Deep Void** a sötétség a Dormant Swampon túl. Első térképe, a **`DV-1
 - Az [Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) már meghalhat. Minden világban a **szezon első leölése** megnyitja annak a világnak a **Thresholdját** a `DS-4` jobb felső sarkában.
 - A világ pilótái **20 Dark Matter Plate**-tel és **200 000 Thuliummal** töltik meg a **Void Gate**-et; ezután **24 órán** át épül, **gyorsító Thuliummal** gyorsabban.
 - Egy **Dormant Keycard**-dal rendelkező pilóta (az utolsó [Jel](/wiki/03-Mechanics/Signals.md) jutalma) **5 000 Thuliumért** nyitja ki a kaput: **120 másodperc** után mindenki, aki a gyűrűjén belül van, együtt kel át a **Breachre**.
-- A `DV-1`-ben egy kúpot látsz a hajód előtt. Az **igazi fény** (égő Lámpások, Last Light, a Breach) távol tartja a Void idegenjeit, és csökkenti a Félelmedet. A fényrakéta nem igazi fény.
+- A `DV-1`-ben egy kúpot látsz a hajód előtt. Az **igazi fény** (égő Lámpások, Last Light, a Breach) távol tartja a Void idegenjeit, és csökkenti a Félelmedet. A fényrakéta nem igazi fény: senkit sem tart távol, de a Félelmed nem nő benne, és fele olyan gyorsan csökken.
 - Aki a Deep Voidban hal meg, a bázisára kerül vissza. A biztonságos zónákon kívül mindenhol PvP van.
 
 ## A Threshold és a Void Gate {#the-threshold-and-the-void-gate}
 
-- **Az Unwakened halandó.** 24 órával a halála után tér vissza, és a mocsár három lövegének (egy rakétatoronynak és két lézertoronynak) most már van életereje: egy elpusztított löveg addig marad lent, amíg az Unwakened vissza nem tér. Lásd: [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **Az Unwakened halandó.** 24 órával a halála után tér vissza, és a mocsár három lövegének (egy rakétatoronynak és két lézertoronynak) most már van életereje: egy elpusztított löveg addig marad lent, amíg az Unwakened vissza nem tér. Visszalő arra a pilótára, aki rá vagy valamelyik lövegére lő. Lásd: [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **A Threshold.** Amikor egy világ Unwakenedje először hal meg egy szezonban, a világ `DS-4`-ének jobb felső sarkában megnyílik egy hely, nagyjából a **27 400 / 4 800** pontnál: a **Seed**, egy apró fekete lyuk (csak díszlet: se vonzás, se sugárzás), a **Void Gate** üres keretében, alján húsz sötét foglalattal. Slumbering Voidok és Dormant Sentinelek járőröznek körülötte egy 2 500–4 100 egység sugarú gyűrűben. A wipe-ig megmarad. A `DS-4` PvP, és a Threshold is az.
 - **Minden világ a saját kapuját építi.** Alphának, Betának és Gammának mind saját Thresholdja, kapuja és készlete van; mindhárom kapu a szerver egyetlen `DV-1`-ére vezet. A szerver hírt kap, amikor egy világ kapuja épülni kezd, és amikor kinyílik.
 - **A panel.** A kerettől **800 egységen** belül a panele **Dark Matter Plate**-eket vesz el a raktéredből és **Thuliumot** a pénztárcádból (1 000-es lépésekben), bármennyit, bármikor, a világ bármely pilótájától. Amit beteszel, a keretben marad: semmit nem kapsz vissza. Álcázott hajók nem használhatják a panelt. A panel mutatja a legnagyobb hozzájárulókat és azt, hogy állnak a többi világ kapui.
@@ -115,7 +115,7 @@ Az **igazi fény** az a fény, amely életben tart: egy égő **Lámpás** (2 50
 
 - **A Void egyetlen idegenje sem lép be**, és a lézereik megállnak a szélén. Egy idegen, amely üldözött, feladja, és visszatér a sötétbe.
 - **Hacsak onnan nem lősz rá.** Az az idegen, amelyet akkor találsz el, amikor igazi fényben állsz, az utolsó találatod után még egy rövid ideig téged vesz célba: belép abba a fénybe és megtámad, a Revenantot pedig ott nem dermeszti meg. A sötétből leadott találat semmit sem változtat, és a melletted álló pilótát, aki nem lőtt rá, békén hagyja. **Last Light és a Breach fénye soha nem enged**: ami onnan kapja a lövést, azt nem lehet felbőszíteni. A Deep Massek, a Dormant Swarm hajói és a főellenségek nem bőszíthetők fel.
-- **A Félelmed csökken** (lásd lent), és csak itt.
+- **A Félelmed csökken** itt teljes sebességgel (lásd lent). A fényrakéta fénye fele olyan gyorsan csökkenti.
 - **Más pilóták továbbra is megtámadhatnak.** A fény a Voidot tartja távol, nem a riválisaidat, és meg is mutat nekik.
 
 Egy hajó kúpja, egy fényrakéta, egy Void Bloom és az Angler csalija nem igazi fény.
@@ -147,6 +147,7 @@ A **Félelem** egy 0–100 %-os sáv a burkolatod és a pajzsod mellett, csak a 
 | Egy lézersortűz | +0,15 |
 | Egy rakéta | +4; egy különleges rakéta +8; egy N.U.K.E. vagy N.I.K.E. +15 |
 | **Igazi fényben vagy** | **−10 másodpercenként**, és semmi sem növeli |
+| **Fényrakéta fényében vagy** | **−5 másodpercenként** (az igazi fény fele), és semmi sem növeli |
 
 Négy [pilótaképesség](/wiki/03-Mechanics/Pilot-Skills.md) csökkent egy-egy forrást, a 100. szinten legfeljebb 20 %-kal: a **Grit** a sötétét, a **Thruster theory** a gyors repülését, a **Laser tech** a sortüzekét és a **Rocket tech** a rakétákét.
 
@@ -162,7 +163,7 @@ A **suttogások és az alakok** csak a saját képernyődön jelennek meg, az ig
 
 ### Fényrakéták {#flares}
 
-Egy **fényrakétát** (a Bolt különleges rakétája, Davidskié és a Quartermasteré) a kurzorod felé lősz ki, legfeljebb 1 000 egységre, és **ott ég 10 másodpercig**. Amíg ég, minden tőle 800 egységen belül célt befogott irányított rakéta felé fordul, és ártalmatlanul szétrobban, minden térképen. A Deep Voidban a **700 egységnyi fénye látásra való fény, nem igazi fény**: megmutatja, ami benne áll, és **semmit nem állít meg**. A Void idegenei és főellenségei az égő fényrakéta alatt is pontosan úgy támadnak rád, mintha ott sem lenne, a Void Mite-okat nem vonzza, a Félelmed nem csökken benne, és a Szörny nem fordul el tőle. A fényrakéta 10 másodperces fény és csalétek az irányított rakéták ellen, nem menedék.
+Egy **fényrakétát** (a Bolt különleges rakétája, Davidskié és a Quartermasteré) a kurzorod felé lősz ki, legfeljebb 1 000 egységre, és **ott ég 10 másodpercig**. Amíg ég, minden tőle 800 egységen belül célt befogott irányított rakéta felé fordul, és ártalmatlanul szétrobban, minden térképen. A Deep Voidban a **700 egységnyi fénye látásra való fény, nem igazi fény**: megmutatja, ami benne áll, és **egyetlen idegent sem állít meg**. A Void idegenei és főellenségei az égő fényrakéta alatt is pontosan úgy támadnak rád, mintha ott sem lenne, a Void Mite-okat nem vonzza, és a Szörny nem fordul el tőle. A Félelmed az egyetlen, amin segít: amíg a fényében állsz, a Félelmed nem nő, és fele olyan gyorsan csökken, mint igazi fényben (másodpercenként 5). A fényrakéta 10 másodperces fény, csalétek az irányított rakéták ellen és rövid pihenő a Félelmednek, nem menedék.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Minden átkelés a **Breachnél** ér földet, ahol [Davidski](/wiki/03-Mechanic
 
 ## Az idegenek {#the-aliens}
 
-A Deep Void minden idegene veszélyes egy magányos pilótára a sötétben, és egyik sem érhet el az igazi fényben, hacsak nem onnan lőttél rá (lásd [Fény a sötétség ellen](#light-against-dark)). A legtöbb **Sötét Anyagot** ejt, a térkép szokásos zsákmányát: amit nem égetsz el a Lámpásokban, azt hazaviszed. A számaik az [Utazó kalauzában](/wiki/03-Mechanics/Travelers-Guide.md) vannak: ez a wiki csak azt mutatja, amit megtanultál vagy kikutattál.
+A Deep Void minden idegene veszélyes egy magányos pilótára a sötétben, és egyik sem érhet el az igazi fényben, hacsak nem onnan lőttél rá (lásd [Fény a sötétség ellen](#light-against-dark)). A legtöbb **Sötét Anyagot** ejt, a térkép szokásos zsákmányát: amit nem égetsz el a Lámpásokban, azt hazaviszed. A Slumbering Voidok, a Deep Massek, a Lurkerek, a Shade-ek, a Revenantok és az Anglerek, valamint a három főellenség **lézerlőszert** és **epikus rakétákat** is ejt, ahogy a Dormant Swamp idegenei; a Snufferek és a Void Mite-ok nem ejtenek ilyet. A számaik az [Utazó kalauzában](/wiki/03-Mechanics/Travelers-Guide.md) vannak: ez a wiki csak azt mutatja, amit megtanultál vagy kikutattál.
 
 - A Dormant Swamp **Slumbering Voidjai** mindenhol kóborolnak a bázison kívül. A **Deep Mass** a posztján marad: a Dormant Swamp Inert Massa sokkal vastagabb pajzzsal, önálló fajként.
 - A **Lurkerek** fény nélkül várnak a mellékjáratokban és a Lattice fészkeiben. Egy felébred, ha egy hajó közel ér, rárontva erősen harap, aztán harcol tovább.

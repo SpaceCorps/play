@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Combate -->
 # Mecânica de combate {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Três [perícias do piloto](/wiki/03-Mechanics/Pilot-Skills.md) mudam o que um a
 
 - **Tenacidade** tira uma parte do dano de cada acerto que você recebe, antes que o escudo e o casco o dividam entre si, e por isso reduz os dois. A parte cresce com o nível da perícia.
 - **Evasão** soma-se à chance de um acerto direto não causar nenhum dano (aparece um “Miss” flutuante). A nave de todo piloto já tem uma pequena chance própria; a Evasão se soma a ela, e uma [formação de drones](/wiki/03-Mechanics/Formations.md) com evasão se soma às duas. A chance não pode passar de 100%. Uma explosão em área não tem mira e nunca é esquivada.
-- **Absorção de escudo** soma pontos à [absorção](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) dos seus escudos, a parte de cada acerto que eles recebem no lugar do seu casco.
+- **Tecnologia de escudos** soma pontos à [absorção](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) dos seus escudos, a parte de cada acerto que eles recebem no lugar do seu casco, e faz com que recarreguem mais rápido.
 
 Os números de cada nível estão na tabela de [Perícias do piloto](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

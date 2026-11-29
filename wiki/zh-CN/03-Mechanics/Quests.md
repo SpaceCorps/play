@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 89633965f3a91690 -->
+<!-- wiki-i18n source: 69cc003279a6c021 -->
 <!-- wiki-i18n title: 任务 -->
 # 任务 {#quests}
 
@@ -258,6 +258,7 @@ Mission Control 的**星门任务线**标签页会列出八个关于[单人星�
 - 你[小队](/wiki/03-Mechanics/Groups.md)成员的击杀，在你与他在同一张地图上、且最近 15 秒内对任何目标用激光或火箭开过火时，也会计入你的等级任务。对于挑战任务线和信号，队友还必须在击杀地点 8,000 单位以内。
 - **Skylab 的远征对部分步骤计数。** 你的 [Skylab](/wiki/03-Mechanics/Skylab.md#expedition-kills) 在远征中打出的击杀，只会推进**没有指明星区**的击杀步骤，每天最多 **250 次**（UTC），而且只计该步骤所指明的外星人的击杀。单元格不是星区，所以指明了星区的步骤（`x-1` 到 `x-4`、`DS-x` 或 `rival x-4`）从不计入它们，即使在同样难度的单元格里也一样。实际上，这指的是挑战任务线中外星人栖息在单元格里的大型猎杀（Seeker 瘟疫、Phantasm 浪潮、Bulwark 之墙，以及其余针对 Seeker、Phantasm、Bulwark、Goombah、Crystalys 或 Dormant Force 的猎杀），1 到 8 级的任务一个也不算。有时间限制或船体限制的任务也不计入。它们不会带来重置点数、战队战线或排名积分。
 - **单人星门对部分步骤计数。** 你在[单人星门](/wiki/03-Mechanics/Solo-Gates.md#the-aliens)中击杀的外星人，只会推进**没有指明星区**的击杀步骤，而且只计该步骤所指明的外星人的击杀。星门的竞技场不是星区，所以指明了星区的步骤（`x-1` 到 `x-4`、`DS-x` 或 `rival x-4`）从不计入它们，尽管星门的外星人就是那些星区里的外星人。实际上，这指的是针对 Seeker、Phantasm、Bulwark、Goombah 或 Crystalys 的挑战任务线大型猎杀（Seeker 瘟疫、Phantasm 浪潮、Bulwark 之墙等），1 到 8 级的任务一个也不算。它们在你击杀的当下计入，有时间限制或船体限制的任务也和其他地方一样计入它们，但**一波每局只计一次**：在一波中途离开、回来后再次击杀同样的外星人，不会计两次。唯一的例外是你在星门内时服务器重启：当时进行中的那一波会重新开始，并再次计入。首领召唤的援军不计入任何东西，星门的首领则按它所仿的外星人计入。它们不会带来重置点数、战队战线、击杀统计或排名积分。
+- **Dungeon Goombah 也是 Goombah，Dungeon Crystalys 也是 Crystalys。** 你在[战队地下城](/wiki/03-Mechanics/Dungeons.md#dungeon-goombah)中击毁的 Dungeon Goombah，会像单人星门里的 Goombah 一样，推进**没有指明星区**的 Goombah 击杀步骤；Dungeon Crystalys 及其 Twin 也以同样的方式推进 Crystalys 击杀步骤。指明了星区的步骤从不计入它们。击毁的计数方式与在[小队](/wiki/03-Mechanics/Groups.md)中的任何击毁相同：计入对该外星人造成至少 5% 伤害的飞行员或小队，以及该小队中距残骸 8,000 单位以内、且最近 15 秒内用激光或火箭开过火的成员。战争领主召唤的 Goombah 虽然不支付报酬，但计数方式相同；Dungeon Pirate 不算作游戏中的任何外星人。要求 **Dungeon Goombah** 的步骤（“第一座地下城”的第一步）则相反：只计入地下城自身的 Goombah，星区或单人星门里的 Goombah 从不计入。当天阶段已不再向其发放报酬的飞行员（阶段今天已经向其发放过报酬，或其本周的有报酬通关次数已用完：见上文“完成地下城阶段”）仍会把这些击毁计入除[信号](/wiki/03-Mechanics/Signals.md)以外的所有任务；信号的地下城步骤只对该阶段仍发放报酬的飞行员计数。
 
 ## 时间限制 {#time-limits}
 
@@ -500,7 +501,7 @@ Mission Control 的**星门任务线**标签页会列出八个关于[单人星�
 | 沼泽守夜 | 侦察 | DS-x：停留 15 分钟 → DS-x：摧毁 1 架 Boss Crystalys → DS-x：停留 15 分钟 → DS-x：摧毁 1 架 Boss Crystalys → DS-x：停留 15 分钟（从赛季第 4 天起） | – | 1,250,000 | 3,100,000 | 12,500 | 6,250 | – |
 | Gamma 废铁 | 行动 | 摧毁 20 架 Bulwark → rival x-4：摧毁 10 架 Goombah → 摧毁 4 架 Crystalys → 摧毁 1 架 Boss Crystalys（从赛季第 4 天起） | 2 小时 | 1,250,000 | 3,100,000 | 12,500 | 6,250 | – |
 | 三重王冠 | 行动 | DS-x：摧毁 1 架 Boss Crystalys → x-3：摧毁 1 架 Boss Goombah → x-4：摧毁 1 架 Boss Phantasm → x-3：摧毁 1 架 Pirate Boss → rival x-4：摧毁 1 架 Boss Goombah（从赛季第 4 天起） | 1 小时 15 分钟 | 1,250,000 | 3,100,000 | 12,500 | 6,250 | – |
-| 第一座地下城 | 行动 | 摧毁 60 架 Goombah → 完成战队地下城阶段 1（有报酬的通关） → x-3：摧毁 3 架 Boss Goombah（从赛季第 4 天起） | – | 1,550,000 | 3,900,000 | 15,500 | 7,750 | – |
+| 第一座地下城 | 行动 | 摧毁 60 架 Dungeon Goombah → 完成战队地下城阶段 1（有报酬的通关） → x-3：摧毁 3 架 Boss Goombah（从赛季第 4 天起） | – | 1,550,000 | 3,900,000 | 15,500 | 7,750 | – |
 | **破口指挥部**（特别任务） | 行动 | x-4：摧毁 3 架 Boss Goombah → rival x-4：摧毁 3 架 Boss Goombah → DS-x：摧毁 3 架 Boss Crystalys → x-3：摧毁 3 架 Pirate Boss → 把 Breach Seal 送到 Mission Control（在 x-4 击毁 3 架 Boss Goombah：最后一架带有它）（整个任务期间：不得被击毁）（从赛季第 4 天起） | – | 3,475,000 | 8,700,000 | 34,750 | 17,375 | – |
 
 ### 13 级：铸造厂 {#level-13-the-foundry}

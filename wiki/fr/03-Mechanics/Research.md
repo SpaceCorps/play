@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Recherche -->
 # Recherche {#research}
 
@@ -80,7 +80,7 @@ La dernière colonne donne le nombre d’unités qui font tourner une heure de r
 
 <!-- research-fuel:end -->
 
-Votre compétence **Science** augmente la science de chaque unité que vous injectez, et le réservoir compte la science avec le même chiffre. Le tableau ci-dessus donne le chiffre d’un pilote du premier niveau. Chaque technologie que le Centre termine entraîne la compétence.
+Votre compétence **Science** augmente la science de chaque unité que vous injectez, et le réservoir compte la science avec le même chiffre. Le tableau ci-dessus donne le chiffre d’un pilote du premier niveau. Chaque technologie que le Centre termine entraîne la compétence. Elle fait aussi terminer plus tôt chaque recherche que vous lancez, jusqu’à un quart plus vite au dernier niveau, pour la même science au total.
 
 ## Le boost de Thulium {#the-thulium-boost}
 

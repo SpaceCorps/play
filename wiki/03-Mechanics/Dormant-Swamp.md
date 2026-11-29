@@ -26,7 +26,7 @@ The swamp is also where the [Dormant Swarm](/wiki/05-Swarms/Dormant-Swarm.md) ap
 
 ## The guns
 
-The swamp's turrets fire on the **nearest ship they can see** inside their reach, and at no other: the zone is the circle that the farthest of them reaches. They are no ships, but since the Deep Void opened each of them has hit points: click a gun to fire your lasers at it, and a rocket that bursts near it hurts it too. A destroyed gun stays down until the Unwakened comes back. Their shots are real, and the world scales their damage as it scales every alien's weapon.
+The swamp's turrets fire on the **nearest ship they can see** inside their reach, and at no other: the zone is the circle that the farthest of them reaches. They are no ships, but since the Deep Void opened each of them has hit points: click a gun to fire your lasers at it, and a rocket that bursts near it hurts it too. A gun shows its hit-point bar only while you have it targeted, as an alien does. A destroyed gun blows up like an alien and is gone from the map until the Unwakened comes back. Their shots are real, and the world scales their damage as it scales every alien's weapon.
 
 <!-- swamp-guns:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -59,7 +59,7 @@ Three aliens of the lost civilisation live here, each with its own numbers. They
 
 - **Slumbering Void.** The sleek hunter, the fastest alien in the game (faster than a Storm on Afterburner III). Some patrol the swamp's surroundings, always, and others come in waves to the excavators. It is aggressive, hunts the nearest pilot it can see and never sees a cloaked ship.
 - **Inert Mass.** A dead hulk with violet cracks, the size of a small station. They stay within a set distance of the swamp's middle and do not leave it for now. It fires **Dormant Lances**: guided rockets with a very long reach that follow a ship until it cloaks, opens an EMP window, enters a safe ring, jumps or dies. It outruns every ship, so only those breaks help. An asteroid in a Lance's way stops it, and the Lance damages that asteroid by its own damage (nobody is paid for it), so a rock is shelter from a Mass for a few hits only.
-- **The Unwakened.** A monolith that sleeps in the swamp's middle, the biggest thing on any map, so slow that it never catches a ship. It fires nothing, but every ship within its aura burns, **cloaked or not**. Since the [Deep Void](/wiki/03-Mechanics/Deep-Void.md) opened it can be destroyed: it is paid by the damage dealt, comes back a day after its death, and each world's first kill of a season opens that world's Threshold. A pilot's **Radiation tech** lowers its burn, to 0.40 of it at level 100.
+- **The Unwakened.** A monolith that sleeps in the swamp's middle, the biggest thing on any map, so slow that it never catches a ship. Every ship within its aura burns, **cloaked or not**, and it **fires back**: a pilot who has shot it or one of its guns takes one laser volley a second (each rolled between 80 and 100 % of his volley: Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}) while he is within {{guide:vitals.aggro@The Unwakened}} units, until ten seconds after his last shot. It fires at nobody else, and never at a cloaked ship. Since the [Deep Void](/wiki/03-Mechanics/Deep-Void.md) opened it can be destroyed: it is paid by the damage dealt, comes back a day after its death, and each world's first kill of a season opens that world's Threshold. A pilot's **Radiation tech** lowers its burn, to 0.40 of it at level 100.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -145,8 +145,8 @@ There is one, in the middle of the swamp and nowhere else; it comes back {{guide
 
 What the Deep Void changed here, in short:
 
-- **The Unwakened can be destroyed.** It is no longer immune: it is paid by the damage dealt, like the other aliens here, and comes back a day after its death.
-- **The guns can be destroyed.** Each of the three guns (the rocket turret, which fires both the N.I.K.E. and the N.U.K.E., and the two laser turrets) has hit points now, and lasers and rockets hurt them. A destroyed gun stays down until the Unwakened comes back.
+- **The Unwakened can be destroyed.** It is no longer immune: it is paid by the damage dealt, like the other aliens here, and comes back a day after its death. It fires back at a pilot who shoots it or one of its guns.
+- **The guns can be destroyed.** Each of the three guns (the rocket turret, which fires both the N.I.K.E. and the N.U.K.E., and the two laser turrets) has hit points now, and lasers and rockets hurt them. A gun shows its hit-point bar only while you have it targeted; a destroyed gun blows up and stays down until the Unwakened comes back.
 - **The first kill opens the Threshold.** Each world's first kill of the Unwakened in a season opens that world's Threshold in the opposite corner of `DS-4`, where the [Deep Void](/wiki/03-Mechanics/Deep-Void.md) begins.
 
 ## What to do here

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter und Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **Sammle die Kisten ein.** Jede N.I.K.E., die das Loch erreicht, bringt **1, 2 oder 3 Dark Matter** zurück (zu einem Viertel 1, zur Hälfte 2, zu einem Viertel 3), in je einer Kiste pro Einheit, also in einer bis drei Kisten. Sie landen am Rand der Zone des Lochs, 3.050 bis 3.950 Einheiten von der Mitte, nahe der Linie deines Schusses. Fliege bis auf 200 Einheiten an jede heran: Das Einsammeln dauert eine halbe Sekunde.
 6. **Bring es nach Hause.** Dark Matter kommt in dein Inventar. An der Station kannst du es bei gelandetem Schiff dem Forschungszentrum hinzufügen oder in der Montage verwenden.
 
-Etwa **5 Raketen machen 10 Dark Matter**. Der Resource Magnet Booster fügt nichts hinzu, also ist es für alle gleich, die die Fähigkeit Antimatter nicht trainiert haben: Sie fügt auf Stufe 100 bis zu +100 % hinzu.
+Etwa **5 Raketen machen 10 Dark Matter**. Der Resource Magnet Booster fügt nichts hinzu, also ist es für alle gleich, die die Fähigkeit Antimatter nicht trainiert haben: Sie fügt auf Stufe 100 bis zu +75 % hinzu.
 
 ### Heil davonkommen {#keeping-it-safe}
 

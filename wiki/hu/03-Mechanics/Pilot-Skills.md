@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Pilótakészségek -->
 # Pilótakészségek {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; készségek; pilótakészségek; készségfa; tapasztalat; szintlépés; értékek; attribútumok; tömeg; szívósság; reflexek; ösztön; lézertechnika; rakétatechnika; antianyag; lövészet; szabotázs; kitérés; taktika; sugárzásvédelem; hajtóműelmélet; tudomány; kitermelés; logisztika; gyártás; kereskedelem; óránkénti plafon; raktér -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; készségek; pilótakészségek; készségfa; tapasztalat; szintlépés; értékek; attribútumok; tömeg; szívósság; reflexek; ösztön; lézertechnika; rakétatechnika; antianyag; lövészet; szabotázs; kitérés; taktika; sugárzásvédelem; hajtóműelmélet; tudomány; kitermelés; logisztika; gyártás; kereskedelem; óránkénti plafon; raktér; shields tech; shield absorption; pajzstechnika -->
 
 A pilótádnak van egy **készségfája**: olyan értékek halmaza, amelyek attól lépnek szintet, amit csinálsz. Harcolj, és nő a Lézertechnikád és a Szívósságod; gyűjts a Skylabodból, és nő a Kitermelésed. Minden szint egy kis, tartós buffot ad valamire, amit amúgy is csinálsz, és semmit sem költesz el, semmit sem választasz: nincs elosztandó pont, és nincs mit újraosztani. Azt fejleszted, amit használsz.
 
@@ -54,7 +54,7 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 | **Tömeg** | Hajótest | +0% | +20% |
 | **Szívósság** | Elszenvedett sebzés | ×1 | ×0,92 |
 |  | Félelem a sötétből (Deep Void) | ×1 | ×0,8 |
-| **Reflexek** | A képességek töltődési sebessége | ×1 | ×1,1 |
+| **Reflexek** | A képességek töltődési sebessége | ×1 | ×1,15 |
 | **Ösztön** | Minden zsákmánysor esélye | +0 pont | +7,5 pont |
 |  | Orvium és Velkonite a gyűjtőkből | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 | Érték | Mit változtat | 1. szint | 100. szint |
 | :--- | :--- | ---: | ---: |
 | **Lézertechnika** (Reflexek) | Lézersebzés | ×1 | ×1,3 |
-|  | Az esély, hogy egy lézersorozat talál | 80% | 89% |
+|  | Az esély, hogy egy lézersorozat talál | 80% | 94% |
 |  | Félelem a lézersortüzekből (Deep Void) | ×1 | ×0,8 |
 | **Rakétatechnika** (Reflexek) | Rakétasebzés | ×1 | ×1,3 |
 |  | Az esély, hogy egy rakéta hibás gyújtású | 10% | 1% |
 |  | Félelem a rakétákból (Deep Void) | ×1 | ×0,8 |
-| **Antianyag** (Ösztön) | Dark Matter a felvételekből | ×1 | ×2 |
+| **Antianyag** (Ösztön) | Dark Matter a felvételekből | ×1 | ×1,75 |
 
 ### Harc {#combat}
 
@@ -80,7 +80,8 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 |  | A mérgek időtartama | ×1 | ×1,2 |
 | **Kitérés** (Reflexek) | A találat elől kitérés esélye, a hajó sajátjához adva | 0% | 15% |
 | **Taktika** (Reflexek) | A képességek időtartama | ×1 | ×1,2 |
-| **Pajzselnyelés** (Szívósság) | A pajzsaid elnyelése | +0 pont | +5 pont |
+| **Pajzstechnika** (Szívósság) | A pajzsaid elnyelése | +0 pont | +5 pont |
+|  | A pajzsod töltődési sebessége | +0% | +50% |
 | **Gyógyítás** (Tömeg) | A saját javításaid és gyógyításaid ereje | ×1 | ×1,3 |
 |  | A Miyuki gyógyító képességeinek újratöltési ideje | ×1 | ×0,9 |
 | **Lopakodás** (Reflexek) | Az álcázás újratöltési ideje | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 | Érték | Mit változtat | 1. szint | 100. szint |
 | :--- | :--- | ---: | ---: |
 | **Sugárzásvédelem** (Szívósság) | Sugárzási dózis | ×1 | ×0,4 |
-| **Hajtóműelmélet** (Tömeg) | Sebesség | +0% | +10% |
+| **Hajtóműelmélet** (Tömeg) | Sebesség | +0% | +5% |
+|  | A lassításnak az a része, amelyet a hajód kivéd | +0% | +50% |
 |  | Félelem a gyors repülésből (Deep Void) | ×1 | ×0,8 |
 | **Tudomány** (Ösztön) | Tudomány az üzemanyag minden egységéből | ×1 | ×1,25 |
+|  | Egy kutatás sebessége | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 | :--- | :--- | ---: | ---: |
 | **Kitermelés** (Ösztön) | Mit termel a Skylab | ×1 | ×1,3 |
 | **Logisztika** (Tömeg) | Mennyit tart az Erőforrás-raktár bankja | ×1 | ×1,4 |
+|  | Minden rakéta szállítási korlátja | ×1 | ×2 |
 | **Gyártás** (Reflexek) | Egy gyártás ideje | ×1 | ×0,65 |
 |  | Egy újrarendezés integritásköltsége | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 
 - **Lézerek.** A Lézertechnika megváltoztatja minden sorozat sebzését és találati esélyét; a mellémenő sorozat lebegő „Miss” feliratot mutat, és a lőszerét így is elhasználja ([Harc](/wiki/03-Mechanics/Combat.md#laser-tech)). A lézereid hatótávja a hajód sajátja: a Lövészet az egyszerű x1-től eltérő lőszerrel elért találataidtól lép szintet, de csak a Mine-ra hat (lent).
 - **Rakéták.** A Rakétatechnika megváltoztatja minden rakéta sebzését és az esélyt, hogy egy rakéta hibás gyújtású lesz ([Rakétatechnika](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Találatok elviselése.** A Szívósság levesz egy részt minden találatból, amelyet kapsz, a Kitérés növeli az esélyt, hogy egy egyenes találat semmit sem tesz, a Pajzselnyelés pedig növeli a találatnak azt a részét, amelyet a pajzsaid felfognak ([Harc](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). A Tömeg növeli a hajótestedet.
+- **Találatok elviselése.** A Szívósság levesz egy részt minden találatból, amelyet kapsz, a Kitérés növeli az esélyt, hogy egy egyenes találat semmit sem tesz, a Pajzstechnika pedig növeli a találatnak azt a részét, amelyet a pajzsaid felfognak, és gyorsabban tölti újra a pajzsodat ([Harc](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). A Tömeg növeli a hajótestedet.
 - **Gyógyítás.** A Gyógyítás erősebbé teszi a saját felszerelésed gyógyításait: a Repair Drone javítását, egy Emergency Repairt, valamint az általad használt Heal Podot, Channel Healt és Channel Shieldet ([Képességek](/wiki/03-Mechanics/Abilities.md#pilot-skills)). A Miyukin ez a három képesség ezenkívül kevesebbet vár két használat között. Azzal a hajótesttel edződik, amit a gyógyításaid helyreállítanak; biztonságos zónában lévő hajó gyógyítása nem számít. A Support Rocket minden szinten ugyanazt a fix mennyiséget gyógyítja, és mégis ad Gyógyítás-XP-t.
 - **Álcázás.** A Lopakodás lerövidíti a várakozást, miután egy álcázás véget ért, a Cloaking CPU-nál ([Extrák](/wiki/06-Items/Extras.md#cloaking-cpu)) és a Chameleonnál ([Képességek](/wiki/03-Mechanics/Abilities.md)) is. Az álcázva töltött másodpercekből edződik; biztonságos zónában egy sem számít, és akkor sem, ha nem adsz parancsot, és a hajód sem repül oda, ahová küldted (a repülés az utolsó parancsod után legfeljebb 5 percig számít).
 - **Képességek.** A Reflexek rövidítik a képességeid töltődési idejét, a Taktika pedig tovább tartja őket ([Képességek](/wiki/03-Mechanics/Abilities.md#pilot-skills)). A Szabotázs erősíti a mérgeket.
 - **Mine.** A Szabotázs növeli a Mine sebzését, a Lövészet pedig gyorsabban és messzebbre dobja ([Extrák](/wiki/06-Items/Extras.md#mine)).
-- **Sebesség.** A Hajtóműelmélet hozzátesz a sebességedhez, a hajtóművek és az Afterburner mellett ([Sebesség](/wiki/03-Mechanics/Speed.md)).
+- **Sebesség.** A Hajtóműelmélet hozzátesz a sebességedhez, a hajtóművek és az Afterburner mellett ([Sebesség](/wiki/03-Mechanics/Speed.md)). Mérsékli a lassítást is: egy Freeze Rocket vagy egy Recon Slow képessége kevesebbet vesz el a sebességedből.
 - **Felvétel.** Az Ösztön növeli minden zsákmánysor esélyét, ahogy egy Loot Luck Booster is, és a kettő összeadódik; az Antianyag növeli a felvett Dark Mattert ([Rakomány](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Sugárzás.** A Sugárzásvédelem csökkenti a sugárzás dózisát a fekete lyuknál, a N.U.K.E. és a Gravitational N.U.K.E. sugárzási zónáiban, a kotrók köreiben, a pulzároknál és az Unwakened aurájában ([Feketelyuk](/wiki/03-Mechanics/Black-Hole.md)).
-- **Otthon.** A Kitermelés és a Logisztika megváltoztatja, mit termel és mennyit tárol a [Skylab](/wiki/03-Mechanics/Skylab.md), az Ösztön növeli a két gyűjtőjét, a Gyártás rövidíti az állomáson zajló gyártásokat, a Tudomány gyorsabban tölti a [Kutatóközpontot](/wiki/03-Mechanics/Research.md), a Kereskedelem pedig csökkenti a Bolt árait, valamint az állomáson zajló gyártások kredit- és Thulium-költségét, növeli, amennyit a Bolt visszavásárláskor fizet, és csökkenti egy hirdetés letétjét az [Aukción](/wiki/03-Mechanics/Auction.md). A [Kovácsműhelyben](/wiki/06-Items/Forge.md) a Kereskedelem csökkenti egy lépés kreditjét és Thuliumát, valamint egy összevonás kreditjét ([Fokozatemelés](/wiki/06-Items/Forge.md#tier-up)), a Gyártás pedig csökkenti az integritást, amelyet egy újrarendezés elvesz egy darabból ([Integritás és repedések](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **Otthon.** A Kitermelés és a Logisztika megváltoztatja, mit termel és mennyit tárol a [Skylab](/wiki/03-Mechanics/Skylab.md) (a Logisztika emellett növeli, hányat vihetsz minden [rakétából](/wiki/06-Items/Rockets.md)), az Ösztön növeli a két gyűjtőjét, a Gyártás rövidíti az állomáson zajló gyártásokat, a Tudomány gyorsabban tölti a [Kutatóközpontot](/wiki/03-Mechanics/Research.md) és hamarabb befejezi az általad indított kutatásokat, a Kereskedelem pedig csökkenti a Bolt árait, valamint az állomáson zajló gyártások kredit- és Thulium-költségét, növeli, amennyit a Bolt visszavásárláskor fizet, és csökkenti egy hirdetés letétjét az [Aukción](/wiki/03-Mechanics/Auction.md). A [Kovácsműhelyben](/wiki/06-Items/Forge.md) a Kereskedelem csökkenti egy lépés kreditjét és Thuliumát, valamint egy összevonás kreditjét ([Fokozatemelés](/wiki/06-Items/Forge.md#tier-up)), a Gyártás pedig csökkenti az integritást, amelyet egy újrarendezés elvesz egy darabból ([Integritás és repedések](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Hogyan fizet az XP {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ A táblázat felsorolja, mi fizet XP-t, értékenként. Az XP a második oszlopb
 
 | Érték | Mi fizet XP-t | XP | Óránkénti puha plafon |
 | :--- | :--- | ---: | ---: |
-| **Tömeg** | Minden 10 mp repülés, ha az utolsó 1 perc alatt adtál parancsot: a hajó hajótestszintje, plusz 0,2 minden beszerelt lemezért, ×1,5 teli raktérnél | 1 | Nincs |
+| **Tömeg** | Minden 10 mp repülés, ha az utolsó 1 perc alatt adtál parancsot: a hajó hajótestszintje, plusz 0,2 minden beszerelt lemezért, ×1,5 teli raktérnél | 0,8 | Nincs |
 | **Szívósság** | A maximális hajótestedből minden 1%, amelyet ellenségnek vagy veszélynek veszítesz | 1 | 300 XP óránként |
 |  | Minden 10 mp, amíg a maximális hajótested 25%-a alatt vagy | 5 |  |
 | **Reflexek** | Minden parancs, amelyet a játék elfogad: egy képesség, egy extra, egy új célpont, egy felvétel, egy gyártás, egy formációcsere, egy rakéta vagy egy ugrás. Egy új célpont legfeljebb 4 mp alatt egyszer fizet, egy felvétel legfeljebb 1 mp alatt egyszer, egy rakéta legfeljebb 1 mp alatt egyszer | 1 | 600 parancs óránként |
@@ -153,8 +157,8 @@ A táblázat felsorolja, mi fizet XP-t, értékenként. Az XP a második oszlopb
 |  | Az első alkalom, amikor Ritka vagy jobb minőségű tárgyat veszel fel (tárgyanként egyszer, örökre) | 25 |  |
 | **Lézertechnika** (Reflexek) | Minden sorozat, amelyet leadsz | 0,1 | 1 800 lövés óránként |
 |  | Minden sorozat, amely hajót talál el | 0,1 |  |
-| **Rakétatechnika** (Reflexek) | Minden rakéta, amelyet kilősz | 0,15 | 130 rakéta óránként |
-|  | Minden rakéta, amely hajót talál el (rakétánként egyszer, akárhány hajót sebez a robbanása) | 0,3 |  |
+| **Rakétatechnika** (Reflexek) | Minden rakéta, amelyet kilősz | 0,1875 | 130 rakéta óránként |
+|  | Minden rakéta, amely hajót talál el (rakétánként egyszer, akárhány hajót sebez a robbanása) | 0,375 |  |
 | **Antianyag** (Ösztön) | Minden Dark Matter egység, amelyet egy felvételnél kapsz | 2,2 | Nincs |
 | **Lövészet** (Reflexek) | Minden találat egy olyan sorozatból, amelyet az egyszerű x1-től eltérő lőszerrel lőttek (×1,5 minden lőszerfajta első 10 perc idejére egy óra szerinti órában) | 0,1 | 3 000 találat óránként |
 |  | A Mine minden találata és minden másodperc, amelyet egy ellenség az Energetic Wallodban tölt | 0,1 |  |
@@ -162,14 +166,14 @@ A táblázat felsorolja, mi fizet XP-t, értékenként. Az XP a második oszlopb
 |  | Minden másodperc, amíg egy méregod hat egy ellenségen | 0,05 |  |
 | **Kitérés** (Reflexek) | Minden rád irányuló ellenséges támadás, amely célt téveszt, vagy amely elől kitérsz | 1 | 600 XP óránként |
 | **Taktika** (Reflexek) | Minden képesség, amelyet lézerhatótávon belüli ellenséggel nyomsz meg | 2 | 600 XP óránként |
-| **Pajzselnyelés** (Szívósság) | A maximális pajzsodból minden 1%, amelyet az ellenséges találatok elvisznek | 0,1 | 300 XP óránként |
-| **Gyógyítás** (Tömeg) | Egy hajó maximális hajótestéből minden 1%, amelyet egy gyógyításod helyreállít | 0,1 | 300 XP óránként |
+| **Pajzstechnika** (Szívósság) | A maximális pajzsodból minden 1%, amelyet az ellenséges találatok elvisznek | 0,2 | 300 XP óránként |
+| **Gyógyítás** (Tömeg) | Egy hajó maximális hajótestéből minden 1%, amelyet egy gyógyításod helyreállít | 0,2 | 300 XP óránként |
 | **Lopakodás** (Reflexek) | Minden álcázva töltött másodperc, ha az utolsó 1 perc alatt adtál parancsot, vagy amíg a hajód oda repül, ahová küldted (az utolsó parancs után legfeljebb 5 perc ideig), biztonságos zónán kívül | 0,1 | Nincs |
 | **Sugárzásvédelem** (Szívósság) | Minden másodperc egy sugárzási sávban | 0,2 | Nincs |
 |  | A maximális hajótestedből minden 1%, amelyet a sugárzás elvesz | 1 |  |
 | **Hajtóműelmélet** (Tömeg) | Minden másodperc a hajód sebességének 80%-a fölötti repülésből, Afterburner alatt kétszer annyi | 0,1 | Nincs |
-| **Tudomány** (Ösztön) | Minden tudományegység, amelyet a Kutatóközpont eléget | 0,1 | Nincs |
-|  | Minden technológia, amelyet befejezel | 50 |  |
+| **Tudomány** (Ösztön) | Minden tudományegység, amelyet a Kutatóközpont eléget | 0,05 | Nincs |
+|  | Minden technológia, amelyet befejezel | 25 |  |
 | **Kitermelés** (Ösztön) | Minden erőforrás-egység, amelyet a Skylabod termel, begyűjtéskor fizetve | 0,1 | Nincs |
 | **Logisztika** (Tömeg) | Minden erőforrás-egység, amelyet a Skylab bankjába betéteszel | 0,05 | Nincs |
 | **Gyártás** (Reflexek) | Minden másodpercnyi gyártási idő, amelyet befejezel, begyűjtéskor fizetve | 0,1 | Nincs |

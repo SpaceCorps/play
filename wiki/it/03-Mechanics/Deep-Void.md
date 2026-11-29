@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 341cd6798817181e -->
+<!-- wiki-i18n source: 65c4f10ef1e5e233 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -11,12 +11,12 @@ Il **Deep Void** è il buio oltre il Dormant Swamp. La sua prima mappa, **`DV-1`
 - L'[Unwakened](/wiki/03-Mechanics/Dormant-Swamp.md) ora può morire. La **prima uccisione della stagione** in ogni mondo apre il **Threshold** di quel mondo nell'angolo in alto a destra di `DS-4`.
 - I piloti del mondo riempiono il suo **Void Gate** con **20 Dark Matter Plates** e **200.000 Thulium**; poi si costruisce per **24 ore**, più in fretta con il **Thulium di accelerazione**.
 - Un pilota con la **Dormant Keycard** (la ricompensa dell'ultimo [Segnale](/wiki/03-Mechanics/Signals.md)) apre il portale per **5.000 Thulium**: dopo **120 secondi** tutti quelli dentro il suo anello attraversano insieme fino al **Breach**.
-- In `DV-1` vedi un cono davanti alla tua nave. La **luce vera** (Lanterne accese, Last Light, il Breach) tiene lontani gli alieni del Void e fa calare la tua Paura. Un razzo illuminante non è luce vera.
+- In `DV-1` vedi un cono davanti alla tua nave. La **luce vera** (Lanterne accese, Last Light, il Breach) tiene lontani gli alieni del Void e fa calare la tua Paura. Un razzo illuminante non è luce vera: non tiene lontano nessuno, ma la tua Paura non cresce al suo interno e cala a metà velocità.
 - Morire nel Deep Void ti rimanda alla tua base. Il PvP è attivo ovunque fuori dalle zone sicure.
 
 ## Il Threshold e il Void Gate {#the-threshold-and-the-void-gate}
 
-- **L'Unwakened è mortale.** Torna 24 ore dopo la sua morte, e i tre cannoni della palude (una torretta lanciarazzi e due torrette laser) ora hanno punti vita: un cannone distrutto resta giù finché l'Unwakened non torna. Vedi [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
+- **L'Unwakened è mortale.** Torna 24 ore dopo la sua morte, e i tre cannoni della palude (una torretta lanciarazzi e due torrette laser) ora hanno punti vita: un cannone distrutto resta giù finché l'Unwakened non torna. Risponde al fuoco a un pilota che spara a lui o a uno dei suoi cannoni. Vedi [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md).
 - **Il Threshold.** La prima volta che l'Unwakened di un mondo muore in una stagione, si apre un luogo nell'angolo in alto a destra del `DS-4` di quel mondo, intorno a **27.400 / 4.800**: il **Seed**, un minuscolo buco nero (solo scenografia: niente attrazione, niente radiazione), dentro la cornice vuota del **Void Gate**, con venti alloggiamenti scuri alla base. Slumbering Void e Dormant Sentinel pattugliano un anello da 2.500 a 4.100 unità intorno. Resta fino al reset. `DS-4` è PvP, e anche il Threshold.
 - **Ogni mondo costruisce il proprio portale.** Alpha, Beta e Gamma hanno ciascuno il proprio Threshold, portale e riserva; tutti e tre i portali portano all'unico `DV-1` del server. Il server viene avvisato quando il portale di un mondo inizia a costruirsi e quando si apre.
 - **Il pannello.** Entro **800 unità** dalla cornice, il suo pannello prende **Dark Matter Plates** dalla tua stiva e **Thulium** dal tuo portafoglio (a passi di 1.000), in qualsiasi quantità e momento, da qualsiasi pilota del mondo. Ciò che aggiungi resta nella cornice: non viene restituito nulla. Le navi occultate non possono usare il pannello. Il pannello elenca i maggiori contributori e come stanno i portali degli altri mondi.
@@ -115,7 +115,7 @@ La **luce vera** è la luce che ti tiene in vita: una **Lanterna** accesa (2.500
 
 - **Nessun alieno del Void entra**, e i loro laser si fermano al bordo. Un alieno che ti inseguiva rinuncia e torna nel buio.
 - **A meno che tu non gli spari da lì.** Un alieno che colpisci mentre sei nella luce vera ti prende di mira per un breve tempo dopo il tuo ultimo colpo: entra in quella luce e ti attacca, e un Revenant lì non si immobilizza. Un colpo dal buio non cambia nulla, e un pilota accanto a te che non gli ha sparato viene lasciato in pace. **La luce di Last Light e del Breach non cede mai**: nulla di ciò che spari da lì viene provocato. Le Deep Mass, le navi del Dormant Swarm e i boss non vengono provocati.
-- **La tua Paura cala** (vedi sotto), e solo qui.
+- **La tua Paura cala** qui a piena velocità (vedi sotto). La luce di un razzo illuminante la fa calare a metà di quella velocità.
 - **Gli altri piloti possono ancora attaccarti.** La luce tiene lontano il Void, non i tuoi rivali, e ti mostra a loro.
 
 Il cono di una nave, un razzo illuminante, un Void Bloom e l'esca dell'Angler non sono luce vera.
@@ -147,6 +147,7 @@ La **Paura** è una barra da 0 a 100 % accanto allo scafo e allo scudo, solo sul
 | Una raffica laser | +0,15 |
 | Un razzo | +4; un razzo speciale +8; un N.U.K.E. o N.I.K.E. +15 |
 | **Stare nella luce vera** | **−10 al secondo**, e niente la aumenta |
+| **Stare nella luce di un razzo illuminante** | **−5 al secondo** (la metà della luce vera), e niente la aumenta |
 
 Quattro [abilità del pilota](/wiki/03-Mechanics/Pilot-Skills.md) riducono ciascuna una fonte, fino al 20 % al livello 100: **Grit** quella del buio, **Thruster theory** quella del volo veloce, **Laser tech** quella delle raffiche e **Rocket tech** quella dei razzi.
 
@@ -162,7 +163,7 @@ I **sussurri e le forme** vengono disegnati solo sul tuo schermo, fuori dalla lu
 
 ### I razzi illuminanti {#flares}
 
-Un **razzo illuminante** (il razzo speciale del Negozio, quello di Davidski e quello del Quartermaster) viene sparato verso il cursore, fino a 1.000 unità, e **resta lì a bruciare per 10 secondi**. Mentre brucia, ogni razzo guidato agganciato entro 800 unità da lui si gira verso di lui ed esplode senza danni, su ogni mappa. Nel Deep Void le sue **700 unità di luce sono una luce per vedere, non luce vera**: ti mostrano ciò che vi si trova e **non fermano nulla**. Gli alieni e i boss del Void ti attaccano sotto un razzo illuminante acceso esattamente come se non ci fosse, i Void Mite non ne sono attirati, la tua Paura non cala al suo interno e il Mostro non si allontana. Un razzo illuminante è una luce di 10 secondi e un'esca per i razzi guidati, non un rifugio.
+Un **razzo illuminante** (il razzo speciale del Negozio, quello di Davidski e quello del Quartermaster) viene sparato verso il cursore, fino a 1.000 unità, e **resta lì a bruciare per 10 secondi**. Mentre brucia, ogni razzo guidato agganciato entro 800 unità da lui si gira verso di lui ed esplode senza danni, su ogni mappa. Nel Deep Void le sue **700 unità di luce sono una luce per vedere, non luce vera**: ti mostrano ciò che vi si trova e **non fermano nessun alieno**. Gli alieni e i boss del Void ti attaccano sotto un razzo illuminante acceso esattamente come se non ci fosse, i Void Mite non ne sono attirati e il Mostro non si allontana. La tua Paura è l'unica cosa che aiuta: finché stai nella sua luce, la tua Paura non cresce e cala a metà della velocità della luce vera (5 al secondo). Un razzo illuminante è una luce di 10 secondi, un'esca per i razzi guidati e un breve riposo per la tua Paura, non un rifugio.
 
 ## Last Light
 
@@ -189,7 +190,7 @@ Ogni attraversamento arriva al **Breach**, dove [Davidski](/wiki/03-Mechanics/Da
 
 ## Gli alieni {#the-aliens}
 
-Ogni alieno del Deep Void è una minaccia per un pilota solo al buio, e nessuno può raggiungerti nella luce vera, a meno che tu non gli abbia sparato da lì (vedi [Luce contro buio](#light-against-dark)). La maggior parte lascia cadere **Materia Oscura**, il bottino comune della mappa: ciò che non bruci nelle Lanterne lo porti a casa. I loro numeri sono nella tua [Guida del Viaggiatore](/wiki/03-Mechanics/Travelers-Guide.md): questa wiki li mostra solo per ciò che hai appreso o ricercato.
+Ogni alieno del Deep Void è una minaccia per un pilota solo al buio, e nessuno può raggiungerti nella luce vera, a meno che tu non gli abbia sparato da lì (vedi [Luce contro buio](#light-against-dark)). La maggior parte lascia cadere **Materia Oscura**, il bottino comune della mappa: ciò che non bruci nelle Lanterne lo porti a casa. I Slumbering Void, le Deep Mass, i Lurker, gli Shade, i Revenant e gli Angler, e i tre boss, lasciano cadere anche **munizioni laser** e **razzi epici**, come gli alieni del Dormant Swamp; gli Snuffer e i Void Mite non ne lasciano. I loro numeri sono nella tua [Guida del Viaggiatore](/wiki/03-Mechanics/Travelers-Guide.md): questa wiki li mostra solo per ciò che hai appreso o ricercato.
 
 - I **Slumbering Void** del Dormant Swamp vagano ovunque fuori dalla base. Le **Deep Mass** restano ai loro posti: sono le Inert Mass del Dormant Swamp con uno scudo molto più spesso, una specie a sé.
 - I **Lurker** aspettano senza luce nei passaggi laterali e nei nidi del Lattice. Uno si sveglia quando una nave si avvicina, scatta e morde forte, poi continua a combattere.

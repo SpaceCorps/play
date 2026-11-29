@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Pilot Becerileri -->
 # Pilot Becerileri {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; beceriler; pilot becerileri; beceri ağacı; deneyim; seviye atlama; değerler; nitelikler; kütle; dayanıklılık; refleks; içgüdü; lazer teknolojisi; roket teknolojisi; antimadde; nişancılık; sabotaj; kaçınma; taktik; radyasyon teknolojisi; itici teorisi; bilim; çıkarma; lojistik; imalat; ticaret; saatlik yumuşak sınır; kargo bölmesi -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; beceriler; pilot becerileri; beceri ağacı; deneyim; seviye atlama; değerler; nitelikler; kütle; dayanıklılık; refleks; içgüdü; lazer teknolojisi; roket teknolojisi; antimadde; nişancılık; sabotaj; kaçınma; taktik; radyasyon teknolojisi; itici teorisi; bilim; çıkarma; lojistik; imalat; ticaret; saatlik yumuşak sınır; kargo bölmesi; shields tech; shield absorption; kalkan teknolojisi -->
 
 Pilotunun bir **beceri ağacı** var: yaptığın şeylere göre seviye atlayan değerler kümesi. Savaşırsan Lazer teknolojin ve Dayanıklılığın yükselir; Skylab’ından toplarsan Çıkarma yükselir. Her seviye zaten yaptığın bir şeye küçük, kalıcı bir buff verir ve hiçbir şey harcanmaz ya da seçilmez: dağıtılacak puan ve sıfırlanacak bir şey yoktur. Kullandığını geliştirirsin.
 
@@ -54,7 +54,7 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 | **Kütle** | Gövde | +%0 | +%20 |
 | **Dayanıklılık** | Alınan hasar | ×1 | ×0,92 |
 |  | Karanlıktan korku (Deep Void) | ×1 | ×0,8 |
-| **Refleks** | Yeteneklerin dolum hızı | ×1 | ×1,1 |
+| **Refleks** | Yeteneklerin dolum hızı | ×1 | ×1,15 |
 | **İçgüdü** | Her ganimet satırının şansı | +0 puan | +7,5 puan |
 |  | Toplayıcılardan Orvium ve Velkonite | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 | Değer | Neyi değiştirir | Seviye 1 | Seviye 100 |
 | :--- | :--- | ---: | ---: |
 | **Lazer teknolojisi** (Refleks) | Lazer hasarı | ×1 | ×1,3 |
-|  | Bir lazer salvosunun isabet şansı | %80 | %89 |
+|  | Bir lazer salvosunun isabet şansı | %80 | %94 |
 |  | Lazer salvolarından korku (Deep Void) | ×1 | ×0,8 |
 | **Roket teknolojisi** (Refleks) | Roket hasarı | ×1 | ×1,3 |
 |  | Bir roketin ateşlenmeme şansı | %10 | %1 |
 |  | Roketlerden korku (Deep Void) | ×1 | ×0,8 |
-| **Antimadde** (İçgüdü) | Toplamalardan Dark Matter | ×1 | ×2 |
+| **Antimadde** (İçgüdü) | Toplamalardan Dark Matter | ×1 | ×1,75 |
 
 ### Savaş {#combat}
 
@@ -80,7 +80,8 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 |  | Zehirlerin süresi | ×1 | ×1,2 |
 | **Kaçınma** (Refleks) | Bir darbeden kaçınma şansı, geminin kendi şansına eklenir | %0 | %15 |
 | **Taktik** (Refleks) | Yeteneklerin süresi | ×1 | ×1,2 |
-| **Kalkan soğurması** (Dayanıklılık) | Kalkanlarının soğurması | +0 puan | +5 puan |
+| **Kalkan teknolojisi** (Dayanıklılık) | Kalkanlarının soğurması | +0 puan | +5 puan |
+|  | Kalkanının dolum hızı | +%0 | +%50 |
 | **İyileştirme** (Kütle) | Kendi onarımlarının ve iyileştirmelerinin gücü | ×1 | ×1,3 |
 |  | Miyuki’nin iyileştirme yeteneklerinin dolum süresi | ×1 | ×0,9 |
 | **Gizlilik** (Refleks) | Gizlenme dolum süresi | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 | Değer | Neyi değiştirir | Seviye 1 | Seviye 100 |
 | :--- | :--- | ---: | ---: |
 | **Radyasyon teknolojisi** (Dayanıklılık) | Radyasyon dozu | ×1 | ×0,4 |
-| **İtici teorisi** (Kütle) | Hız | +%0 | +%10 |
+| **İtici teorisi** (Kütle) | Hız | +%0 | +%5 |
+|  | Gemin yavaşlatmanın ne kadarını görmezden gelir | +%0 | +%50 |
 |  | Hızlı uçuştan korku (Deep Void) | ×1 | ×0,8 |
 | **Bilim** (İçgüdü) | Her yakıt birimi başına bilim | ×1 | ×1,25 |
+|  | Bir araştırmanın hızı | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 | :--- | :--- | ---: | ---: |
 | **Çıkarma** (İçgüdü) | Skylab’ın ürettiği | ×1 | ×1,3 |
 | **Lojistik** (Kütle) | Kaynak Deposu’nun bankasının tuttuğu | ×1 | ×1,4 |
+|  | Her roketin taşıma sınırı | ×1 | ×2 |
 | **İmalat** (Refleks) | Bir üretimin süresi | ×1 | ×0,65 |
 |  | Yeniden düzenlemenin bütünlük maliyeti | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 
 - **Lazerler.** Lazer teknolojisi her salvonun hasarını ve isabet şansını değiştirir; ıskalayan bir salvo uçuşan bir “Miss” gösterir ve yine de cephanesini harcar ([Savaş](/wiki/03-Mechanics/Combat.md#laser-tech)). Lazerlerinin menzili geminin kendi menzilidir: Nişancılık, düz x1 dışındaki cephaneyle yaptığın isabetlerle seviye atlar, ancak yalnızca Mine’lara etki eder (aşağıda).
 - **Roketler.** Roket teknolojisi her roketin hasarını ve bir roketin ateşlenmeme şansını değiştirir ([Roket teknolojisi](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Darbe almak.** Dayanıklılık aldığın her darbeden bir pay çıkarır, Kaçınma doğrudan bir darbenin hiçbir şey yapmama şansını artırır, Kalkan soğurması da bir vuruşun kalkanlarının aldığı payı artırır ([Savaş](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Kütle gövdeni artırır.
+- **Darbe almak.** Dayanıklılık aldığın her darbeden bir pay çıkarır, Kaçınma doğrudan bir darbenin hiçbir şey yapmama şansını artırır, Kalkan teknolojisi de bir vuruşun kalkanlarının aldığı payı artırır ve kalkanının daha hızlı dolmasını sağlar ([Savaş](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Kütle gövdeni artırır.
 - **İyileştirme.** İyileştirme, kendi ekipmanının iyileştirmelerini güçlendirir: Repair Drone’unun onarımı, bir Emergency Repair ile kullandığın Heal Pod, Channel Heal ve Channel Shield ([Yetenekler](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Miyuki’de bu üç yetenek ayrıca bir sonraki kullanıma kadar daha az bekler. İyileştirmelerinin geri getirdiği gövdeyle gelişir; güvenli bölgedeki bir gemiyi iyileştirmek sayılmaz. Support Rocket her seviyede hep aynı sabit miktarı iyileştirir ve yine de İyileştirme XP’si verir.
 - **Gizlenme.** Gizlilik, bir gizlenme bittikten sonraki bekleme süresini hem Cloaking CPU için ([Ekstralar](/wiki/06-Items/Extras.md#cloaking-cpu)) hem de Chameleon için ([Yetenekler](/wiki/03-Mechanics/Abilities.md)) kısaltır. Gizlenmiş geçirdiğin saniyelerle gelişir; güvenli bölgede ya da hiç komut vermediğin ve geminin gönderdiğin yere uçmadığı sürece hiçbiri sayılmaz. Bir uçuş, son komutundan sonra en çok 5 dakika sayılır.
 - **Yetenekler.** Refleks yeteneklerinin bekleme süresini kısaltır, Taktik de onları daha uzun sürdürür ([Yetenekler](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotaj zehirleri güçlendirir.
 - **Mine.** Sabotaj bir Mine’ın hasarını artırır, Nişancılık da onu daha hızlı ve daha uzağa fırlatır ([Ekstralar](/wiki/06-Items/Extras.md#mine)).
-- **Hız.** İtici teorisi hızına, motorların ve bir Afterburner’ın üstüne ekler ([Hız](/wiki/03-Mechanics/Speed.md)).
+- **Hız.** İtici teorisi hızına, motorların ve bir Afterburner’ın üstüne ekler ([Hız](/wiki/03-Mechanics/Speed.md)). Ayrıca yavaşlatmayı da hafifletir: bir Freeze Rocket ya da bir Recon’un Slow yeteneği hızından daha az alır.
 - **Toplama.** İçgüdü her ganimet satırının şansını bir Loot Luck Booster gibi artırır ve ikisi toplanır; Antimadde topladığın Dark Matter’ı artırır ([Kargo](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Radyasyon.** Radyasyon teknolojisi kara deliğin, N.U.K.E. ve Gravitational N.U.K.E. radyasyon bölgelerinin, ekskavatörlerin dairelerinin, pulsarların ve Unwakened’in aurasının dozunu düşürür ([Kara delik](/wiki/03-Mechanics/Black-Hole.md)).
-- **Ev.** Çıkarma ve Lojistik [Skylab](/wiki/03-Mechanics/Skylab.md)’ın ürettiğini ve tuttuğunu değiştirir, İçgüdü iki toplayıcısını artırır, İmalat Montaj’ın üretimlerini kısaltır, Bilim [Araştırma](/wiki/03-Mechanics/Research.md) Merkezi’ni daha hızlı doldurur, Ticaret de Mağaza’nın fiyatlarını ve Montaj’ın üretimlerinin kredi ile Thulium bedelini düşürür, Mağaza’nın geri alırken ödediğini artırır ve bir [Açık Artırma](/wiki/03-Mechanics/Auction.md) ilanının teminatını düşürür. [Demirhane](/wiki/06-Items/Forge.md)’de Ticaret, bir adımın kredisini ve Thulium’unu ve bir birleştirmenin kredisini düşürür ([Kademe yükselt](/wiki/06-Items/Forge.md#tier-up)); İmalat ise bir yeniden düzenlemenin bir parçadan aldığı bütünlüğü düşürür ([Bütünlük ve çatlaklar](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **Ev.** Çıkarma ve Lojistik [Skylab](/wiki/03-Mechanics/Skylab.md)’ın ürettiğini ve tuttuğunu değiştirir (Lojistik ayrıca her [roketten](/wiki/06-Items/Rockets.md) kaç tane taşıyabileceğini artırır), İçgüdü iki toplayıcısını artırır, İmalat Montaj’ın üretimlerini kısaltır, Bilim [Araştırma](/wiki/03-Mechanics/Research.md) Merkezi’ni daha hızlı doldurur ve başlattığın araştırmaları daha erken bitirir, Ticaret de Mağaza’nın fiyatlarını ve Montaj’ın üretimlerinin kredi ile Thulium bedelini düşürür, Mağaza’nın geri alırken ödediğini artırır ve bir [Açık Artırma](/wiki/03-Mechanics/Auction.md) ilanının teminatını düşürür. [Demirhane](/wiki/06-Items/Forge.md)’de Ticaret, bir adımın kredisini ve Thulium’unu ve bir birleştirmenin kredisini düşürür ([Kademe yükselt](/wiki/06-Items/Forge.md#tier-up)); İmalat ise bir yeniden düzenlemenin bir parçadan aldığı bütünlüğü düşürür ([Bütünlük ve çatlaklar](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## XP nasıl ödenir {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ Tablo, XP’yi neyin ödediğini değer değer sıralar. XP, ikinci sütunda ad�
 
 | Değer | XP’yi neyin ödediği | XP | Saatlik yumuşak sınır |
 | :--- | :--- | ---: | ---: |
-| **Kütle** | Son 1 dk içinde emir verilmiş her 10 sn uçuş için: geminin gövde kademesi, takılı her plaka için 0,2 ek, dolu kargo bölmesinde ×1,5 | 1 | Yok |
+| **Kütle** | Son 1 dk içinde emir verilmiş her 10 sn uçuş için: geminin gövde kademesi, takılı her plaka için 0,2 ek, dolu kargo bölmesinde ×1,5 | 0,8 | Yok |
 | **Dayanıklılık** | Bir düşman ya da tehlike yüzünden kaybedilen azami gövdenin her %1’i için | 1 | saatte 300 XP |
 |  | Azami gövdenin %25 kadarının altındaki her 10 sn için | 5 |  |
 | **Refleks** | Oyunun kabul ettiği her komut için: bir yetenek, bir ekstra, yeni bir hedef, bir toplama, bir üretim, bir diziliş değişimi, bir roket ya da bir sıçrama. Yeni bir hedef en çok 4 sn içinde bir kez, bir toplama en çok 1 sn içinde bir kez ve bir roket en çok 1 sn içinde bir kez öder | 1 | saatte 600 komut |
@@ -153,8 +157,8 @@ Tablo, XP’yi neyin ödediğini değer değer sıralar. XP, ikinci sütunda ad�
 |  | Nadir ya da daha iyi kalitede bir eşyayı ilk kez toplayışın için (her eşya için bir kez, sonsuza dek) | 25 |  |
 | **Lazer teknolojisi** (Refleks) | Ateşlediğin her salvo için | 0,1 | saatte 1.800 atış |
 |  | Bir gemiye isabet eden her salvo için | 0,1 |  |
-| **Roket teknolojisi** (Refleks) | Fırlattığın her roket için | 0,15 | saatte 130 roket |
-|  | Bir gemiye isabet eden her roket için (patlaması kaç gemiye zarar verirse versin roket başına bir kez) | 0,3 |  |
+| **Roket teknolojisi** (Refleks) | Fırlattığın her roket için | 0,1875 | saatte 130 roket |
+|  | Bir gemiye isabet eden her roket için (patlaması kaç gemiye zarar verirse versin roket başına bir kez) | 0,375 |  |
 | **Antimadde** (İçgüdü) | Bir toplamada aldığın her Dark Matter birimi için | 2,2 | Yok |
 | **Nişancılık** (Refleks) | Düz x1 dışındaki cephaneyle ateşlenen bir salvonun her isabeti için (bir saat içinde her cephane türünün ilk 10 dk süresinde ×1,5) | 0,1 | saatte 3.000 isabet |
 |  | Bir Mine’ın her isabeti ve bir düşmanın Energetic Wall’unda geçirdiği her saniye için | 0,1 |  |
@@ -162,14 +166,14 @@ Tablo, XP’yi neyin ödediğini değer değer sıralar. XP, ikinci sütunda ad�
 |  | Senin bir zehrinin bir düşman üzerinde işlediği her saniye için | 0,05 |  |
 | **Kaçınma** (Refleks) | Sana yönelik, ıskalayan ya da kaçınılan her düşman saldırısı için | 1 | saatte 600 XP |
 | **Taktik** (Refleks) | Lazer menzilinde bir düşman varken bastığın her yetenek için | 2 | saatte 600 XP |
-| **Kalkan soğurması** (Dayanıklılık) | Düşman vuruşlarının aldığı azami kalkanın her %1’i için | 0,1 | saatte 300 XP |
-| **İyileştirme** (Kütle) | Senin bir iyileştirmenin geri getirdiği geminin azami gövdesinin her %1’i için | 0,1 | saatte 300 XP |
+| **Kalkan teknolojisi** (Dayanıklılık) | Düşman vuruşlarının aldığı azami kalkanın her %1’i için | 0,2 | saatte 300 XP |
+| **İyileştirme** (Kütle) | Senin bir iyileştirmenin geri getirdiği geminin azami gövdesinin her %1’i için | 0,2 | saatte 300 XP |
 | **Gizlilik** (Refleks) | Son 1 dk içinde emir verilmişken ya da geminin gönderdiğin yere uçtuğu sürece (son emirden sonra en çok 5 dk) gizlenmiş geçirilen her saniye için, güvenli bölgeler dışında | 0,1 | Yok |
 | **Radyasyon teknolojisi** (Dayanıklılık) | Bir radyasyon bandının içindeki her saniye için | 0,2 | Yok |
 |  | Radyasyonun aldığı azami gövdenin her %1’i için | 1 |  |
 | **İtici teorisi** (Kütle) | Geminin hızının %80 kadarını aşarak uçulan her saniye için, Afterburner altında iki katı | 0,1 | Yok |
-| **Bilim** (İçgüdü) | Araştırma Merkezi’nin yaktığı her bilim birimi için | 0,1 | Yok |
-|  | Bitirdiğin her teknoloji için | 50 |  |
+| **Bilim** (İçgüdü) | Araştırma Merkezi’nin yaktığı her bilim birimi için | 0,05 | Yok |
+|  | Bitirdiğin her teknoloji için | 25 |  |
 | **Çıkarma** (İçgüdü) | Skylab’ının ürettiği her kaynak birimi için, topladığında ödenir | 0,1 | Yok |
 | **Lojistik** (Kütle) | Skylab bankasına yatırdığın her kaynak birimi için | 0,05 | Yok |
 | **İmalat** (Refleks) | Tamamladığın her saniyelik üretim süresi için, topladığında ödenir | 0,1 | Yok |

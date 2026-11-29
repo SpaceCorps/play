@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Harc -->
 # Harci mechanika {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Három [pilótakészség](/wiki/03-Mechanics/Pilot-Skills.md) változtatja meg, 
 
 - A **Szívósság** levon egy részt minden találat sebzéséből, mielőtt a pajzs és a hajótest szétosztaná egymás közt, így mindkettőből levon. A rész a készség szintjével nő.
 - A **Kitérés** növeli az esélyét, hogy egy közvetlen találat egyáltalán nem okoz sebzést (lebegő „Miss” jelenik meg). Minden pilóta hajójának van már egy kis saját esélye; a Kitérés ehhez adódik, a kitéréssel bíró [drónformáció](/wiki/03-Mechanics/Formations.md) pedig mindkettőhöz. Az esély nem mehet 100% fölé. A területi robbanás nem céloz, és soha nem lehet kitérni előle.
-- A **Pajzselnyelés** pontokat ad a pajzsaid [elnyeléséhez](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), vagyis a találatnak ahhoz a részéhez, amelyet a hajótest helyett ők vesznek fel.
+- A **Pajzstechnika** pontokat ad a pajzsaid [elnyeléséhez](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), vagyis a találatnak ahhoz a részéhez, amelyet a hajótest helyett ők vesznek fel, és gyorsabban tölti őket újra.
 
 Az egyes szintek értékei a [Pilótakészségek](/wiki/03-Mechanics/Pilot-Skills.md#the-stats) táblázatában vannak.
 

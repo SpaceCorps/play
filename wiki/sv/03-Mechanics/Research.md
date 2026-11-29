@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Forskning -->
 # Forskning {#research}
 
@@ -80,7 +80,7 @@ Sista kolumnen är antalet enheter som driver en timmes forskning utan boosten, 
 
 <!-- research-fuel:end -->
 
-Din förmåga **Science** ökar vetenskapen i varje enhet du matar in, och tanken räknar vetenskapen med samma tal. Tabellen ovan visar talet för en pilot på första nivån. Varje teknologi som forskningscentrumet blir klart med tränar förmågan.
+Din förmåga **Science** ökar vetenskapen i varje enhet du matar in, och tanken räknar vetenskapen med samma tal. Tabellen ovan visar talet för en pilot på första nivån. Varje teknologi som forskningscentrumet blir klart med tränar förmågan. Den gör också att varje forskning du startar blir klar tidigare, upp till en fjärdedel snabbare på sista nivån, för samma vetenskap totalt.
 
 ## Thulium-boosten {#the-thulium-boost}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter och Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **Plocka upp lådorna.** Varje N.I.K.E. som når hålet ger tillbaka **1, 2 eller 3 Dark Matter** (1 en gång av fyra, 2 varannan gång, 3 en gång av fyra), i en låda per enhet, alltså en till tre lådor. De landar vid kanten av hålets zon, 3 050 till 3 950 enheter från mitten, nära linjen för ditt skott. Flyg till inom 200 enheter från varje låda: upplockningen tar en halv sekund.
 6. **Ta den hem.** Dark Matter hamnar i ditt inventarie. På stationen, med landat skepp, kan du lägga till den i forskningscentrumet eller använda den i Monteringen.
 
-Ungefär **5 raketer ger 10 Dark Matter**. Resource Magnet Booster lägger inte till något, så det är lika för alla som inte har tränat färdigheten Antimatter: den lägger till upp till +100 % på nivå 100.
+Ungefär **5 raketer ger 10 Dark Matter**. Resource Magnet Booster lägger inte till något, så det är lika för alla som inte har tränat färdigheten Antimatter: den lägger till upp till +75 % på nivå 100.
 
 ### Så klarar du dig {#keeping-it-safe}
 

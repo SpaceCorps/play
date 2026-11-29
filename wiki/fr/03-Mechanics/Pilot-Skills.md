@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Aptitudes de pilote -->
 # Aptitudes de pilote {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; aptitudes; aptitudes de pilote; arbre d’aptitudes; expérience; monter de niveau; statistiques; attributs; masse; ténacité; réflexes; instinct; technique laser; technique des roquettes; antimatière; précision de tir; esquive; tactique; technique anti-radiations; théorie des propulseurs; commerce; plafond horaire; soute -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; aptitudes; aptitudes de pilote; arbre d’aptitudes; expérience; monter de niveau; statistiques; attributs; masse; ténacité; réflexes; instinct; technique laser; technique des roquettes; antimatière; précision de tir; esquive; tactique; technique anti-radiations; théorie des propulseurs; commerce; plafond horaire; soute; shields tech; shield absorption; technologie des boucliers -->
 
 Votre pilote a un **arbre d’aptitudes** : un ensemble de statistiques qui montent de niveau selon ce que vous faites. Combattez, et votre Technique laser et votre Ténacité montent ; collectez dans votre Skylab, et votre Extraction monte. Chaque niveau donne un petit bonus permanent à quelque chose que vous faites déjà, et rien n’est dépensé ni choisi : il n’y a aucun point à répartir et rien à réinitialiser. Vous faites monter ce que vous utilisez.
 
@@ -54,7 +54,7 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 | **Masse** | Coque | +0 % | +20 % |
 | **Ténacité** | Dégâts subis | ×1 | ×0,92 |
 |  | Peur due au noir (Deep Void) | ×1 | ×0,8 |
-| **Réflexes** | Vitesse de recharge des compétences | ×1 | ×1,1 |
+| **Réflexes** | Vitesse de recharge des compétences | ×1 | ×1,15 |
 | **Instinct** | Chance de chaque ligne de butin | +0 points | +7,5 points |
 |  | Orvium et Velkonite des collecteurs | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 | Statistique | Ce qu’elle change | Niveau 1 | Niveau 100 |
 | :--- | :--- | ---: | ---: |
 | **Technique laser** (Réflexes) | Dégâts laser | ×1 | ×1,3 |
-|  | Chance qu’une salve laser touche | 80 % | 89 % |
+|  | Chance qu’une salve laser touche | 80 % | 94 % |
 |  | Peur due aux salves laser (Deep Void) | ×1 | ×0,8 |
 | **Technique des roquettes** (Réflexes) | Dégâts de roquette | ×1 | ×1,3 |
 |  | Chance qu’une roquette soit un raté | 10 % | 1 % |
 |  | Peur due aux roquettes (Deep Void) | ×1 | ×0,8 |
-| **Antimatière** (Instinct) | Dark Matter des ramassages | ×1 | ×2 |
+| **Antimatière** (Instinct) | Dark Matter des ramassages | ×1 | ×1,75 |
 
 ### Combat
 
@@ -80,7 +80,8 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 |  | Durée des poisons | ×1 | ×1,2 |
 | **Esquive** (Réflexes) | Chance d’esquiver un coup, ajoutée à celle du vaisseau | 0 % | 15 % |
 | **Tactique** (Réflexes) | Durée des compétences | ×1 | ×1,2 |
-| **Absorption du bouclier** (Ténacité) | Absorption de vos boucliers | +0 points | +5 points |
+| **Technologie des boucliers** (Ténacité) | Absorption de vos boucliers | +0 points | +5 points |
+|  | Vitesse de recharge de votre bouclier | +0 % | +50 % |
 | **Soins** (Masse) | Force de vos propres réparations et soins | ×1 | ×1,3 |
 |  | Temps de recharge des compétences de soin du Miyuki | ×1 | ×0,9 |
 | **Furtivité** (Réflexes) | Temps de recharge de l’occultation | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 | Statistique | Ce qu’elle change | Niveau 1 | Niveau 100 |
 | :--- | :--- | ---: | ---: |
 | **Technique anti-radiations** (Ténacité) | Dose de radiation | ×1 | ×0,4 |
-| **Théorie des propulseurs** (Masse) | Vitesse | +0 % | +10 % |
+| **Théorie des propulseurs** (Masse) | Vitesse | +0 % | +5 % |
+|  | Part d’un ralentissement que votre vaisseau ignore | +0 % | +50 % |
 |  | Peur due au vol rapide (Deep Void) | ×1 | ×0,8 |
 | **Science** (Instinct) | Science par unité de carburant | ×1 | ×1,25 |
+|  | Vitesse d’une recherche | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 | :--- | :--- | ---: | ---: |
 | **Extraction** (Instinct) | Ce que produit le Skylab | ×1 | ×1,3 |
 | **Logistique** (Masse) | Ce que contient la banque de l’Entrepôt de ressources | ×1 | ×1,4 |
+|  | Limite de transport de chaque roquette | ×1 | ×2 |
 | **Fabrication** (Réflexes) | Durée d’une fabrication | ×1 | ×0,65 |
 |  | Coût d’intégrité d’un réagencement | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 
 - **Lasers.** La Technique laser change les dégâts de chaque salve et sa chance de toucher ; une salve qui part à côté affiche un « Miss » flottant et consomme quand même ses munitions ([Combat](/wiki/03-Mechanics/Combat.md#laser-tech)). La portée de vos lasers est celle de votre vaisseau : la Précision de tir progresse grâce à vos coups portés avec une autre munition que le x1 simple, mais elle n’agit que sur les Mines (ci-dessous).
 - **Roquettes.** La Technique des roquettes change les dégâts de chaque roquette et la chance qu’une soit un raté ([Technique des roquettes](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Encaisser les coups.** La Ténacité retire une part de chaque coup que vous encaissez, l’Esquive augmente la chance qu’un coup direct ne fasse rien, et l’Absorption du bouclier augmente la part d’un coup que prennent vos boucliers ([Combat](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Masse augmente votre coque.
+- **Encaisser les coups.** La Ténacité retire une part de chaque coup que vous encaissez, l’Esquive augmente la chance qu’un coup direct ne fasse rien, et la Technologie des boucliers augmente la part d’un coup que prennent vos boucliers et fait se recharger votre bouclier plus vite ([Combat](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Masse augmente votre coque.
 - **Soins.** Les Soins renforcent les soins de votre propre équipement : la réparation de votre Repair Drone, une Emergency Repair, ainsi que le Heal Pod, le Channel Heal et le Channel Shield que vous utilisez ([Compétences](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sur le Miyuki, ces trois compétences attendent aussi moins entre deux utilisations. Ils s’entraînent avec la coque que vos soins restaurent ; soigner un vaisseau dans une zone sûre ne compte pas. Le Support Rocket soigne toujours la même quantité fixe, quel que soit le niveau, et paie quand même de l’XP de Soins.
 - **Occultation.** Furtivité raccourcit l’attente quand une occultation prend fin, pour un Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) comme pour le Chameleon ([Compétences](/wiki/03-Mechanics/Abilities.md)). Elle s’entraîne avec les secondes passées occulté ; aucune ne compte dans une zone sûre ni quand vous ne donnez aucun ordre et que votre vaisseau ne vole pas vers l’endroit où vous l’avez envoyé (un vol compte jusqu’à 5 minutes après votre dernier ordre).
 - **Compétences.** Les Réflexes raccourcissent le temps de recharge de vos compétences et la Tactique les fait durer plus longtemps ([Compétences](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Le Sabotage renforce les poisons.
 - **Mines.** Le Sabotage augmente les dégâts d’une Mine, et la Précision de tir la lance plus vite et plus loin ([Extras](/wiki/06-Items/Extras.md#mine)).
-- **Vitesse.** La Théorie des propulseurs s’ajoute à votre vitesse, en plus des moteurs et d’un Afterburner ([Vitesse](/wiki/03-Mechanics/Speed.md)).
+- **Vitesse.** La Théorie des propulseurs s’ajoute à votre vitesse, en plus des moteurs et d’un Afterburner ([Vitesse](/wiki/03-Mechanics/Speed.md)). Elle adoucit aussi un ralentissement : une Freeze Rocket ou le Slow d’un Recon vous retire moins de vitesse.
 - **Ramassages.** L’Instinct augmente la chance de chaque ligne de butin, comme le fait un Loot Luck Booster, et les deux s’additionnent ; l’Antimatière augmente la Dark Matter que vous ramassez ([Cargaison](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Radiations.** La Technique anti-radiations réduit la dose du trou noir, des zones de radiation de la N.U.K.E. et de la Gravitational N.U.K.E., des cercles des excavateurs, des pulsars et de l’aura des Unwakened ([Trou noir](/wiki/03-Mechanics/Black-Hole.md)).
-- **À la maison.** L’Extraction et la Logistique changent ce que le [Skylab](/wiki/03-Mechanics/Skylab.md) produit et contient, l’Instinct augmente ses deux collecteurs, la Fabrication raccourcit les fabrications de l’Assemblage, la Science remplit plus vite le Centre de [recherche](/wiki/03-Mechanics/Research.md), et le Commerce baisse les prix de la boutique ainsi que les crédits et le Thulium des fabrications de l’Assemblage, augmente ce que la boutique paie au rachat et baisse la caution d’une annonce aux [Enchères](/wiki/03-Mechanics/Auction.md). Dans la [Forge](/wiki/06-Items/Forge.md), le Commerce baisse les crédits et le Thulium d’une étape et les crédits d’une fusion ([Monter de rang](/wiki/06-Items/Forge.md#tier-up)), et la Fabrication baisse l’intégrité qu’un réagencement retire à une pièce ([Intégrité et fractures](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **À la maison.** L’Extraction et la Logistique changent ce que le [Skylab](/wiki/03-Mechanics/Skylab.md) produit et contient (la Logistique relève aussi le nombre de [roquettes](/wiki/06-Items/Rockets.md) de chaque sorte que vous pouvez transporter), l’Instinct augmente ses deux collecteurs, la Fabrication raccourcit les fabrications de l’Assemblage, la Science remplit plus vite le Centre de [recherche](/wiki/03-Mechanics/Research.md) et termine plus tôt les recherches que vous lancez, et le Commerce baisse les prix de la boutique ainsi que les crédits et le Thulium des fabrications de l’Assemblage, augmente ce que la boutique paie au rachat et baisse la caution d’une annonce aux [Enchères](/wiki/03-Mechanics/Auction.md). Dans la [Forge](/wiki/06-Items/Forge.md), le Commerce baisse les crédits et le Thulium d’une étape et les crédits d’une fusion ([Monter de rang](/wiki/06-Items/Forge.md#tier-up)), et la Fabrication baisse l’intégrité qu’un réagencement retire à une pièce ([Intégrité et fractures](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Comment l’XP est payée {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ Le tableau liste ce qui paie de l’XP, statistique par statistique. L’XP vaut
 
 | Statistique | Ce qui paie de l’XP | XP | Plafond horaire souple |
 | :--- | :--- | ---: | ---: |
-| **Masse** | Toutes les 10 s de vol avec un ordre donné dans les 1 min précédentes : le niveau de coque du vaisseau, plus 0,2 par plaque installée, ×1,5 avec une soute pleine | 1 | Aucun |
+| **Masse** | Toutes les 10 s de vol avec un ordre donné dans les 1 min précédentes : le niveau de coque du vaisseau, plus 0,2 par plaque installée, ×1,5 avec une soute pleine | 0,8 | Aucun |
 | **Ténacité** | Chaque 1 % de votre coque maximale perdu face à un ennemi ou un danger | 1 | 300 XP par heure |
 |  | Toutes les 10 s sous 25 % de votre coque maximale | 5 |  |
 | **Réflexes** | Chaque ordre que prend le jeu : une compétence, un extra, une nouvelle cible, un ramassage, une fabrication, un changement de formation, une roquette ou un saut. Une nouvelle cible paie au plus une fois en 4 s, un ramassage au plus une fois en 1 s et une roquette au plus une fois en 1 s | 1 | 600 ordres par heure |
@@ -153,8 +157,8 @@ Le tableau liste ce qui paie de l’XP, statistique par statistique. L’XP vaut
 |  | La première fois que vous ramassez un objet de qualité Rare ou mieux (une fois par objet, pour toujours) | 25 |  |
 | **Technique laser** (Réflexes) | Chaque salve que vous tirez | 0,1 | 1 800 tirs par heure |
 |  | Chaque salve qui touche un vaisseau | 0,1 |  |
-| **Technique des roquettes** (Réflexes) | Chaque roquette que vous lancez | 0,15 | 130 roquettes par heure |
-|  | Chaque roquette qui touche un vaisseau (une fois par roquette, quel que soit le nombre de vaisseaux que son explosion blesse) | 0,3 |  |
+| **Technique des roquettes** (Réflexes) | Chaque roquette que vous lancez | 0,1875 | 130 roquettes par heure |
+|  | Chaque roquette qui touche un vaisseau (une fois par roquette, quel que soit le nombre de vaisseaux que son explosion blesse) | 0,375 |  |
 | **Antimatière** (Instinct) | Chaque unité de Dark Matter que vous recevez à un ramassage | 2,2 | Aucun |
 | **Précision de tir** (Réflexes) | Chaque coup d’une salve tirée avec une autre munition que le x1 simple (×1,5 pendant les 10 min premières de chaque sorte de munition dans une heure d’horloge) | 0,1 | 3 000 coups par heure |
 |  | Chaque coup d’une Mine, et chaque seconde qu’un ennemi passe dans votre Energetic Wall | 0,1 |  |
@@ -162,14 +166,14 @@ Le tableau liste ce qui paie de l’XP, statistique par statistique. L’XP vaut
 |  | Chaque seconde qu’un poison à vous agit sur un ennemi | 0,05 |  |
 | **Esquive** (Réflexes) | Chaque attaque hostile contre vous qui rate ou est esquivée | 1 | 600 XP par heure |
 | **Tactique** (Réflexes) | Chaque compétence que vous activez avec un hostile à portée du laser | 2 | 600 XP par heure |
-| **Absorption du bouclier** (Ténacité) | Chaque 1 % de votre bouclier maximal pris par les tirs ennemis | 0,1 | 300 XP par heure |
-| **Soins** (Masse) | Chaque 1 % de la coque maximale d’un vaisseau que restaure un soin de votre part | 0,1 | 300 XP par heure |
+| **Technologie des boucliers** (Ténacité) | Chaque 1 % de votre bouclier maximal pris par les tirs ennemis | 0,2 | 300 XP par heure |
+| **Soins** (Masse) | Chaque 1 % de la coque maximale d’un vaisseau que restaure un soin de votre part | 0,2 | 300 XP par heure |
 | **Furtivité** (Réflexes) | Chaque seconde passée occulté avec un ordre donné dans les 1 min précédentes ou pendant que votre vaisseau vole vers l’endroit où vous l’avez envoyé (jusqu’à 5 min après votre dernier ordre), hors des zones sûres | 0,1 | Aucun |
 | **Technique anti-radiations** (Ténacité) | Chaque seconde dans une bande de radiation | 0,2 | Aucun |
 |  | Chaque 1 % de votre coque maximale que prend la radiation | 1 |  |
 | **Théorie des propulseurs** (Masse) | Chaque seconde de vol au-dessus de 80 % de la vitesse de votre vaisseau, le double sous un Afterburner | 0,1 | Aucun |
-| **Science** (Instinct) | Chaque unité de science que brûle le Centre de recherche | 0,1 | Aucun |
-|  | Chaque technologie que vous terminez | 50 |  |
+| **Science** (Instinct) | Chaque unité de science que brûle le Centre de recherche | 0,05 | Aucun |
+|  | Chaque technologie que vous terminez | 25 |  |
 | **Extraction** (Instinct) | Chaque unité de ressource que produit votre Skylab, payée à la collecte | 0,1 | Aucun |
 | **Logistique** (Masse) | Chaque unité de ressource que vous déposez dans la banque du Skylab | 0,05 | Aucun |
 | **Fabrication** (Réflexes) | Chaque seconde de temps de fabrication que vous terminez, payée à la collecte | 0,1 | Aucun |

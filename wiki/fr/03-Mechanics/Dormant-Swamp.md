@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3c07d568f3af3aab -->
+<!-- wiki-i18n source: acba9fe9702bfe69 -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -28,7 +28,7 @@ Le marais est aussi l’endroit où l’[Essaim Dormant](/wiki/05-Swarms/Dormant
 
 ## Les canons {#the-guns}
 
-Les tourelles du marais tirent sur le **vaisseau le plus proche qu’elles peuvent voir** dans leur portée, et sur aucun autre : la zone est le cercle qu’atteint la plus lointaine d’entre elles. Ce ne sont pas des vaisseaux, mais depuis l’ouverture du Deep Void chacune a des points de vie : cliquez sur une tourelle pour tirer vos lasers dessus, et une roquette qui éclate près d’elle l’endommage aussi. Une tourelle détruite le reste jusqu’au retour de l’Unwakened. Leurs tirs sont réels, et le monde met leurs dégâts à l’échelle comme il le fait pour l’arme de n’importe quel alien.
+Les tourelles du marais tirent sur le **vaisseau le plus proche qu’elles peuvent voir** dans leur portée, et sur aucun autre : la zone est le cercle qu’atteint la plus lointaine d’entre elles. Ce ne sont pas des vaisseaux, mais depuis l’ouverture du Deep Void chacune a des points de vie : cliquez sur une tourelle pour tirer vos lasers dessus, et une roquette qui éclate près d’elle l’endommage aussi. La barre de points de vie d’une tourelle ne s’affiche que tant que vous l’avez ciblée, comme celle d’un alien. Une tourelle détruite explose comme un alien et disparaît de la carte jusqu’au retour de l’Unwakened. Leurs tirs sont réels, et le monde met leurs dégâts à l’échelle comme il le fait pour l’arme de n’importe quel alien.
 
 <!-- swamp-guns:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -61,7 +61,7 @@ Trois aliens de la civilisation perdue vivent ici, chacun avec ses propres chiff
 
 - **Slumbering Void.** Le chasseur élancé, l’alien le plus rapide du jeu (plus rapide qu’un Storm avec Afterburner III). Certains patrouillent toujours aux abords du marais, et d’autres arrivent par vagues aux excavatrices. Il est agressif, traque le pilote le plus proche qu’il peut voir et ne voit jamais un vaisseau occulté.
 - **Inert Mass.** Une carcasse morte aux fissures violettes, de la taille d’une petite station. Elles restent à une distance fixe du milieu du marais et ne le quittent pas pour l’instant. Elle tire des **Dormant Lances** : des roquettes guidées à très longue portée qui suivent un vaisseau jusqu’à ce qu’il s’occulte, ouvre une fenêtre d’EMP, entre dans un anneau sûr, saute ou meure. Elle est plus rapide que n’importe quel vaisseau, donc seules ces ruptures aident. Un astéroïde sur la trajectoire d’une Dormant Lance l’arrête, et la Lance l’endommage de son propre dégât (personne n’est payé pour cela) ; un rocher ne protège donc d’une Inert Mass que pour quelques coups.
-- **L’Unwakened.** Un monolithe qui dort au milieu du marais, la plus grande chose de toutes les cartes, si lent qu’il n’attrape jamais un vaisseau. Il ne tire rien, mais tout vaisseau dans son aura brûle, **occulté ou non**. Depuis l’ouverture du [Deep Void](/wiki/03-Mechanics/Deep-Void.md), il peut être détruit : il paie selon les dégâts infligés, revient un jour après sa mort, et dans chaque monde la première mise à mort de la saison ouvre le Threshold de ce monde. La **Technique de radiation** d’un pilote réduit sa brûlure, jusqu’à 0,40 de celle-ci au niveau 100.
+- **L’Unwakened.** Un monolithe qui dort au milieu du marais, la plus grande chose de toutes les cartes, si lent qu’il n’attrape jamais un vaisseau. Tout vaisseau dans son aura brûle, **occulté ou non**, et il **riposte** : un pilote qui lui a tiré dessus, ou sur l’un de ses canons, reçoit une salve laser par seconde (chacune tirée au hasard entre 80 et 100 % de sa salve : Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}) tant qu’il est à moins de {{guide:vitals.aggro@The Unwakened}} unités, jusqu’à dix secondes après son dernier tir. Il ne tire sur personne d’autre, et jamais sur un vaisseau occulté. Depuis l’ouverture du [Deep Void](/wiki/03-Mechanics/Deep-Void.md), il peut être détruit : il paie selon les dégâts infligés, revient un jour après sa mort, et dans chaque monde la première mise à mort de la saison ouvre le Threshold de ce monde. La **Technique de radiation** d’un pilote réduit sa brûlure, jusqu’à 0,40 de celle-ci au niveau 100.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,8 +147,8 @@ Il y en a un, au milieu du marais et nulle part ailleurs ; il revient {{guide:v
 
 Ce que le Deep Void a changé ici, en bref :
 
-- **L’Unwakened peut être détruit.** Il n’est plus invulnérable : il paie selon les dégâts infligés, comme les autres aliens d’ici, et revient un jour après sa mort.
-- **Les canons peuvent être détruits.** Chacun des trois canons (la tourelle de roquettes, qui tire à la fois la N.I.K.E. et la N.U.K.E., et les deux tourelles laser) a maintenant des points de vie, et les lasers comme les roquettes les endommagent. Un canon détruit le reste jusqu’au retour de l’Unwakened.
+- **L’Unwakened peut être détruit.** Il n’est plus invulnérable : il paie selon les dégâts infligés, comme les autres aliens d’ici, et revient un jour après sa mort. Il riposte à un pilote qui lui tire dessus, ou sur l’un de ses canons.
+- **Les canons peuvent être détruits.** Chacun des trois canons (la tourelle de roquettes, qui tire à la fois la N.I.K.E. et la N.U.K.E., et les deux tourelles laser) a maintenant des points de vie, et les lasers comme les roquettes les endommagent. La barre de points de vie d’un canon ne s’affiche que tant que vous l’avez ciblé ; un canon détruit explose et le reste jusqu’au retour de l’Unwakened.
 - **La première mise à mort ouvre le Threshold.** Dans chaque monde, la première mise à mort de l’Unwakened de la saison ouvre le Threshold de ce monde dans le coin opposé de `DS-4`, là où commence le [Deep Void](/wiki/03-Mechanics/Deep-Void.md).
 
 ## Que faire ici {#what-to-do-here}

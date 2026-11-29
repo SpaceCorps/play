@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Kutatás -->
 # Kutatás {#research}
 
@@ -80,7 +80,7 @@ Az utolsó oszlop azt mutatja, hány egység fedez egy óra kutatást boost nél
 
 <!-- research-fuel:end -->
 
-A **Science** képességed növeli minden betáplált egység tudományát, és a tartály ugyanezzel a számmal számolja a tudományt. A fenti táblázat egy első szintű pilóta értékét mutatja. Minden technológia, amelyet a Kutatóközpont befejez, edzi a képességet.
+A **Science** képességed növeli minden betáplált egység tudományát, és a tartály ugyanezzel a számmal számolja a tudományt. A fenti táblázat egy első szintű pilóta értékét mutatja. Minden technológia, amelyet a Kutatóközpont befejez, edzi a képességet. Emellett minden elindított kutatást hamarabb fejez be, az utolsó szinten akár egynegyeddel gyorsabban, ugyanannyi tudománypontból összesen.
 
 ## A Thulium-boost {#the-thulium-boost}
 

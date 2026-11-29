@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: a1d69f436602c5d1 -->
+<!-- wiki-i18n source: da273a9fc95ad09d -->
 <!-- wiki-i18n title: Competenze del pilota -->
 # Competenze del pilota {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; competenze; competenze del pilota; albero delle competenze; esperienza; salire di livello; statistiche; attributi; massa; tenacia; riflessi; istinto; tecnica laser; tecnica dei razzi; antimateria; mira; sabotaggio; evasione; tattica; tecnica antiradiazioni; teoria dei propulsori; scienza; estrazione; logistica; fabbricazione; commercio; limite orario; stiva -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; competenze; competenze del pilota; albero delle competenze; esperienza; salire di livello; statistiche; attributi; massa; tenacia; riflessi; istinto; tecnica laser; tecnica dei razzi; antimateria; mira; sabotaggio; evasione; tattica; tecnica antiradiazioni; teoria dei propulsori; scienza; estrazione; logistica; fabbricazione; commercio; limite orario; stiva; shields tech; shield absorption; tecnologia degli scudi -->
 
 Il tuo pilota ha un **albero delle competenze**: un insieme di statistiche che salgono di livello in base a quello che fai. Combatti, e salgono la tua Tecnica laser e la tua Tenacia; raccogli dal tuo Skylab, e sale la tua Estrazione. Ogni livello dà un piccolo bonus permanente a qualcosa che già fai, e non si spende né si sceglie nulla: non ci sono punti da assegnare e niente da azzerare. Fai salire ciò che usi.
 
@@ -54,7 +54,7 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 | **Massa** | Scafo | +0% | +20% |
 | **Tenacia** | Danni subiti | ×1 | ×0,92 |
 |  | Paura dal buio (Deep Void) | ×1 | ×0,8 |
-| **Riflessi** | Velocità di ricarica delle abilità | ×1 | ×1,1 |
+| **Riflessi** | Velocità di ricarica delle abilità | ×1 | ×1,15 |
 | **Istinto** | Probabilità di ogni riga di bottino | +0 punti | +7,5 punti |
 |  | Orvium e Velkonite dai collettori | ×1 | ×1,5 |
 
@@ -63,12 +63,12 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 | Statistica | Cosa cambia | Livello 1 | Livello 100 |
 | :--- | :--- | ---: | ---: |
 | **Tecnica laser** (Riflessi) | Danno laser | ×1 | ×1,3 |
-|  | Probabilità che una raffica laser colpisca | 80% | 89% |
+|  | Probabilità che una raffica laser colpisca | 80% | 94% |
 |  | Paura dalle raffiche laser (Deep Void) | ×1 | ×0,8 |
 | **Tecnica dei razzi** (Riflessi) | Danno dei razzi | ×1 | ×1,3 |
 |  | Probabilità che un razzo sia un fallimento | 10% | 1% |
 |  | Paura dai razzi (Deep Void) | ×1 | ×0,8 |
-| **Antimateria** (Istinto) | Dark Matter dalle raccolte | ×1 | ×2 |
+| **Antimateria** (Istinto) | Dark Matter dalle raccolte | ×1 | ×1,75 |
 
 ### Combattimento {#combat}
 
@@ -80,7 +80,8 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 |  | Durata dei veleni | ×1 | ×1,2 |
 | **Evasione** (Riflessi) | Probabilità di schivare un colpo, aggiunta a quella della nave | 0% | 15% |
 | **Tattica** (Riflessi) | Durata delle abilità | ×1 | ×1,2 |
-| **Assorbimento scudo** (Tenacia) | Assorbimento dei tuoi scudi | +0 punti | +5 punti |
+| **Tecnologia degli scudi** (Tenacia) | Assorbimento dei tuoi scudi | +0 punti | +5 punti |
+|  | Velocità di ricarica del tuo scudo | +0% | +50% |
 | **Guarigione** (Massa) | Forza delle tue riparazioni e cure | ×1 | ×1,3 |
 |  | Tempo di ricarica delle abilità di cura del Miyuki | ×1 | ×0,9 |
 | **Furtività** (Riflessi) | Tempo di ricarica dell’occultamento | ×1 | ×0,5 |
@@ -90,9 +91,11 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 | Statistica | Cosa cambia | Livello 1 | Livello 100 |
 | :--- | :--- | ---: | ---: |
 | **Tecnica antiradiazioni** (Tenacia) | Dose di radiazioni | ×1 | ×0,4 |
-| **Teoria dei propulsori** (Massa) | Velocità | +0% | +10% |
+| **Teoria dei propulsori** (Massa) | Velocità | +0% | +5% |
+|  | Quota di un rallentamento che la tua nave ignora | +0% | +50% |
 |  | Paura dal volo veloce (Deep Void) | ×1 | ×0,8 |
 | **Scienza** (Istinto) | Scienza per ogni unità di carburante | ×1 | ×1,25 |
+|  | Velocità di una ricerca | ×1 | ×1,25 |
 
 ### Skylab
 
@@ -100,6 +103,7 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 | :--- | :--- | ---: | ---: |
 | **Estrazione** (Istinto) | Cosa produce lo Skylab | ×1 | ×1,3 |
 | **Logistica** (Massa) | Cosa contiene la banca del Magazzino risorse | ×1 | ×1,4 |
+|  | Limite di trasporto di ogni razzo | ×1 | ×2 |
 | **Fabbricazione** (Riflessi) | Tempo di una fabbricazione | ×1 | ×0,65 |
 |  | Costo di integrità di una ridisposizione | ×1 | ×0,7 |
 
@@ -118,15 +122,15 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 
 - **Laser.** La Tecnica laser cambia il danno di ogni raffica e la probabilità che colpisca; una raffica che va a vuoto mostra un “Miss” fluttuante e consuma comunque le munizioni ([Combattimento](/wiki/03-Mechanics/Combat.md#laser-tech)). La portata dei tuoi laser è quella della tua nave: la Mira sale con i tuoi colpi a segno con munizioni diverse dalle semplici x1, ma agisce solo sulle Mine (sotto).
 - **Razzi.** La Tecnica dei razzi cambia il danno di ogni razzo e la probabilità che uno sia un fallimento ([Tecnica dei razzi](/wiki/06-Items/Rockets.md#rocket-tech)).
-- **Subire colpi.** La Tenacia toglie una parte a ogni colpo che subisci, l’Evasione aumenta la probabilità che un colpo diretto non faccia nulla e l’Assorbimento scudo aumenta la quota di un colpo che prendono i tuoi scudi ([Combattimento](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Massa aumenta il tuo scafo.
+- **Subire colpi.** La Tenacia toglie una parte a ogni colpo che subisci, l’Evasione aumenta la probabilità che un colpo diretto non faccia nulla e la Tecnologia degli scudi aumenta la quota di un colpo che prendono i tuoi scudi e fa ricaricare più in fretta il tuo scudo ([Combattimento](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Massa aumenta il tuo scafo.
 - **Guarigione.** La Guarigione rende più forti le cure del tuo equipaggiamento: la riparazione del tuo Repair Drone, una Emergency Repair, più il Heal Pod, il Channel Heal e il Channel Shield che usi ([Abilità](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sul Miyuki queste tre abilità aspettano anche meno tra un uso e l’altro. Si allena con lo scafo che le tue cure ripristinano; curare una nave in una zona sicura non conta. Il Support Rocket cura sempre la stessa quantità fissa, a qualsiasi livello, e dà comunque XP di Guarigione.
 - **Occultamento.** Furtività accorcia l’attesa quando un occultamento finisce, per una Cloaking CPU ([Extra](/wiki/06-Items/Extras.md#cloaking-cpu)) e per il Chameleon ([Abilità](/wiki/03-Mechanics/Abilities.md)). Si allena con i secondi passati occultato; nessuno conta in una zona sicura o mentre non dai ordini e la tua nave non sta volando verso il punto in cui l’hai mandata (un volo conta fino a 5 minuti dopo il tuo ultimo ordine).
 - **Abilità.** I Riflessi accorciano il tempo di ricarica delle tue abilità e la Tattica le fa durare di più ([Abilità](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Il Sabotaggio rafforza i veleni.
 - **Mine.** Il Sabotaggio aumenta il danno di una Mine, e la Mira la lancia più veloce e più lontano ([Extra](/wiki/06-Items/Extras.md#mine)).
-- **Velocità.** La Teoria dei propulsori si aggiunge alla tua velocità, oltre ai motori e a un Afterburner ([Velocità](/wiki/03-Mechanics/Speed.md)).
+- **Velocità.** La Teoria dei propulsori si aggiunge alla tua velocità, oltre ai motori e a un Afterburner ([Velocità](/wiki/03-Mechanics/Speed.md)). Attenua anche un rallentamento: un Freeze Rocket o lo Slow di un Recon ti toglie meno velocità.
 - **Raccolte.** L’Istinto aumenta la probabilità di ogni riga di bottino, come fa un Loot Luck Booster, e i due si sommano; l’Antimateria aumenta la Dark Matter che raccogli ([Carico](/wiki/03-Mechanics/Cargo.md), [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)).
 - **Radiazioni.** La Tecnica antiradiazioni riduce la dose del buco nero, delle zone di radiazioni della N.U.K.E. e della Gravitational N.U.K.E., dei cerchi degli escavatori, delle pulsar e dell’aura degli Unwakened ([Buco nero](/wiki/03-Mechanics/Black-Hole.md)).
-- **A casa.** L’Estrazione e la Logistica cambiano ciò che lo [Skylab](/wiki/03-Mechanics/Skylab.md) produce e contiene, l’Istinto aumenta i suoi due collettori, la Fabbricazione accorcia le fabbricazioni dell’Assemblaggio, la Scienza riempie più in fretta il Centro [ricerche](/wiki/03-Mechanics/Research.md), e il Commercio abbassa i prezzi del Negozio e i crediti e il Thulium delle fabbricazioni dell’Assemblaggio, alza ciò che il Negozio paga quando ricompra e abbassa la caparra di un annuncio all’[Asta](/wiki/03-Mechanics/Auction.md). Nella [Forgia](/wiki/06-Items/Forge.md), il Commercio abbassa i crediti e il Thulium di un passo e i crediti di un’unione ([Sali di grado](/wiki/06-Items/Forge.md#tier-up)), e la Fabbricazione abbassa l’integrità che una ridisposizione toglie a un pezzo ([Integrità e fratture](/wiki/06-Items/Forge.md#integrity-and-fractures)).
+- **A casa.** L’Estrazione e la Logistica cambiano ciò che lo [Skylab](/wiki/03-Mechanics/Skylab.md) produce e contiene (la Logistica alza anche quanti [razzi](/wiki/06-Items/Rockets.md) di ogni tipo puoi trasportare), l’Istinto aumenta i suoi due collettori, la Fabbricazione accorcia le fabbricazioni dell’Assemblaggio, la Scienza riempie più in fretta il Centro [ricerche](/wiki/03-Mechanics/Research.md) e completa prima le ricerche che avvii, e il Commercio abbassa i prezzi del Negozio e i crediti e il Thulium delle fabbricazioni dell’Assemblaggio, alza ciò che il Negozio paga quando ricompra e abbassa la caparra di un annuncio all’[Asta](/wiki/03-Mechanics/Auction.md). Nella [Forgia](/wiki/06-Items/Forge.md), il Commercio abbassa i crediti e il Thulium di un passo e i crediti di un’unione ([Sali di grado](/wiki/06-Items/Forge.md#tier-up)), e la Fabbricazione abbassa l’integrità che una ridisposizione toglie a un pezzo ([Integrità e fratture](/wiki/06-Items/Forge.md#integrity-and-fractures)).
 
 ## Come si paga l’XP {#how-xp-is-paid}
 
@@ -144,7 +148,7 @@ La tabella elenca cosa paga XP, statistica per statistica. L’XP è per ogni un
 
 | Statistica | Cosa paga XP | XP | Limite orario morbido |
 | :--- | :--- | ---: | ---: |
-| **Massa** | Ogni 10 s di volo con un ordine dato negli ultimi 1 min: il livello dello scafo della nave, più 0,2 per ogni piastra montata, ×1,5 con la stiva piena | 1 | Nessuno |
+| **Massa** | Ogni 10 s di volo con un ordine dato negli ultimi 1 min: il livello dello scafo della nave, più 0,2 per ogni piastra montata, ×1,5 con la stiva piena | 0,8 | Nessuno |
 | **Tenacia** | Ogni 1 % del tuo scafo massimo perso a causa di un nemico o di un pericolo | 1 | 300 XP all’ora |
 |  | Ogni 10 s sotto il 25% del tuo scafo massimo | 5 |  |
 | **Riflessi** | Ogni comando che il gioco accetta: un’abilità, un extra, un nuovo bersaglio, una raccolta, una fabbricazione, uno scambio di formazione, un razzo o un salto. Un nuovo bersaglio paga al massimo una volta ogni 4 s, una raccolta al massimo una volta ogni 1 s e un razzo al massimo una volta ogni 1 s | 1 | 600 comandi all’ora |
@@ -153,8 +157,8 @@ La tabella elenca cosa paga XP, statistica per statistica. L’XP è per ogni un
 |  | La prima volta che raccogli un oggetto di qualità Raro o migliore (una volta per oggetto, per sempre) | 25 |  |
 | **Tecnica laser** (Riflessi) | Ogni raffica che spari | 0,1 | 1.800 colpi all’ora |
 |  | Ogni raffica che colpisce una nave | 0,1 |  |
-| **Tecnica dei razzi** (Riflessi) | Ogni razzo che lanci | 0,15 | 130 razzi all’ora |
-|  | Ogni razzo che colpisce una nave (una volta per razzo, quante navi ferisca la sua esplosione) | 0,3 |  |
+| **Tecnica dei razzi** (Riflessi) | Ogni razzo che lanci | 0,1875 | 130 razzi all’ora |
+|  | Ogni razzo che colpisce una nave (una volta per razzo, quante navi ferisca la sua esplosione) | 0,375 |  |
 | **Antimateria** (Istinto) | Ogni unità di Dark Matter che ricevi a una raccolta | 2,2 | Nessuno |
 | **Mira** (Riflessi) | Ogni colpo di una raffica sparata con munizioni diverse dalle semplici x1 (×1,5 per i primi 10 min di ogni tipo di munizioni in un’ora dell’orologio) | 0,1 | 3.000 colpi all’ora |
 |  | Ogni colpo di una Mine, e ogni secondo che un nemico passa nel tuo Energetic Wall | 0,1 |  |
@@ -162,14 +166,14 @@ La tabella elenca cosa paga XP, statistica per statistica. L’XP è per ogni un
 |  | Ogni secondo in cui un tuo veleno agisce su un nemico | 0,05 |  |
 | **Evasione** (Riflessi) | Ogni attacco ostile contro di te che manca o viene schivato | 1 | 600 XP all’ora |
 | **Tattica** (Riflessi) | Ogni abilità che premi con un ostile nella portata del laser | 2 | 600 XP all’ora |
-| **Assorbimento scudo** (Tenacia) | Ogni 1 % del tuo scudo massimo consumato dai colpi nemici | 0,1 | 300 XP all’ora |
-| **Guarigione** (Massa) | Ogni 1 % dello scafo massimo di una nave che una tua cura ripristina | 0,1 | 300 XP all’ora |
+| **Tecnologia degli scudi** (Tenacia) | Ogni 1 % del tuo scudo massimo consumato dai colpi nemici | 0,2 | 300 XP all’ora |
+| **Guarigione** (Massa) | Ogni 1 % dello scafo massimo di una nave che una tua cura ripristina | 0,2 | 300 XP all’ora |
 | **Furtività** (Riflessi) | Ogni secondo passato occultato con un ordine dato negli ultimi 1 min o mentre la tua nave vola verso il punto in cui l’hai mandata (fino a 5 min dopo il tuo ultimo ordine), fuori dalle zone sicure | 0,1 | Nessuno |
 | **Tecnica antiradiazioni** (Tenacia) | Ogni secondo dentro una banda di radiazioni | 0,2 | Nessuno |
 |  | Ogni 1 % del tuo scafo massimo che le radiazioni tolgono | 1 |  |
 | **Teoria dei propulsori** (Massa) | Ogni secondo volato oltre il 80% della velocità della tua nave, il doppio sotto un Afterburner | 0,1 | Nessuno |
-| **Scienza** (Istinto) | Ogni unità di scienza che il Centro ricerche brucia | 0,1 | Nessuno |
-|  | Ogni tecnologia che completi | 50 |  |
+| **Scienza** (Istinto) | Ogni unità di scienza che il Centro ricerche brucia | 0,05 | Nessuno |
+|  | Ogni tecnologia che completi | 25 |  |
 | **Estrazione** (Istinto) | Ogni unità di risorsa che il tuo Skylab produce, pagata alla raccolta | 0,1 | Nessuno |
 | **Logistica** (Massa) | Ogni unità di risorsa che depositi nella banca dello Skylab | 0,05 | Nessuno |
 | **Fabbricazione** (Riflessi) | Ogni secondo di tempo di fabbricazione che completi, pagato alla raccolta | 0,1 | Nessuno |

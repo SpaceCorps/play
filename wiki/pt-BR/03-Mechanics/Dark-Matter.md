@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter e Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@ A **Dark Matter** é o recurso por trás do topo da árvore de tecnologias, dos 
 5. **Recolha as caixas.** Cada N.I.K.E. que chega ao buraco devolve **1, 2 ou 3 Dark Matter** (1 uma vez em quatro, 2 uma vez em duas, 3 uma vez em quatro), em uma caixa por unidade, ou seja, de uma a três caixas. Elas caem na borda da zona do buraco, entre 3.050 e 3.950 unidades do centro, perto da linha do seu disparo. Chegue a menos de 200 unidades de cada uma: a coleta leva meio segundo.
 6. **Leve para casa.** A Dark Matter vai para o seu inventário. Na estação, com a nave pousada, você pode adicioná-la ao Centro de Pesquisa ou usá-la na Montagem.
 
-Cerca de **5 foguetes fazem 10 Dark Matter**. O Resource Magnet Booster não soma nada, então é igual para todos que não treinaram a habilidade Antimatter: ela soma até +100% no nível 100.
+Cerca de **5 foguetes fazem 10 Dark Matter**. O Resource Magnet Booster não soma nada, então é igual para todos que não treinaram a habilidade Antimatter: ela soma até +75% no nível 100.
 
 ### Como se manter a salvo {#keeping-it-safe}
 

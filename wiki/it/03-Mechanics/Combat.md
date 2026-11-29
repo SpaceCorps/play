@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Combattimento -->
 # Meccaniche di combattimento {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Tre [competenze del pilota](/wiki/03-Mechanics/Pilot-Skills.md) cambiano quello 
 
 - **Tenacia** toglie una parte del danno di ogni colpo che subisci, prima che scudo e scafo se lo dividano, e quindi riduce entrambi. La parte cresce con il livello della competenza.
 - **Evasione** si somma alla probabilità che un colpo diretto non faccia alcun danno (compare un “Miss” fluttuante). La nave di ogni pilota ha già una piccola probabilità propria; l’Evasione si aggiunge a quella, e una [formazione di droni](/wiki/03-Mechanics/Formations.md) con evasione si aggiunge a entrambe. La probabilità non può superare il 100%. Un’esplosione ad area non ha una mira e non si schiva mai.
-- **Assorbimento scudo** aggiunge punti all’[assorbimento](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) dei tuoi scudi, la quota di ogni colpo che prendono al posto del tuo scafo.
+- **Tecnologia degli scudi** aggiunge punti all’[assorbimento](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-) dei tuoi scudi, la quota di ogni colpo che prendono al posto del tuo scafo, e li fa ricaricare più in fretta.
 
 Le cifre di ogni livello sono nella tabella delle [Competenze del pilota](/wiki/03-Mechanics/Pilot-Skills.md#the-stats).
 

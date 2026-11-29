@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: Savaş -->
 # Savaş mekaniği {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Bir portaldan sıçrama 3 saniye sürer (bkz. [Uzay haritası yolculuğu](/wiki/
 
 - **Dayanıklılık**, yediğin her vuruşun hasarından, kalkanla gövde onu aralarında bölüşmeden önce bir pay düşer; yani ikisini de azaltır. Pay becerinin seviyesiyle büyür.
 - **Kaçınma**, doğrudan bir vuruşun hiç hasar vermeme şansına eklenir (süzülen bir “Iska” yazısı çıkar). Her pilotun gemisinin kendi küçük bir şansı zaten vardır; Kaçınma ona eklenir, kaçınması olan bir [dron formasyonu](/wiki/03-Mechanics/Formations.md) ise ikisine birden eklenir. Şans %100’ü geçemez. Bir alan patlamasının nişanı yoktur ve ondan hiç kaçınılmaz.
-- **Kalkan soğurması**, kalkanlarının [soğurmasına](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), yani bir vuruşun gövde yerine kalkanların aldığı kısmına puan ekler.
+- **Kalkan teknolojisi**, kalkanlarının [soğurmasına](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), yani bir vuruşun gövde yerine kalkanların aldığı kısmına puan ekler ve daha hızlı dolmalarını sağlar.
 
 Her seviyenin değerleri [Pilot Becerileri](/wiki/03-Mechanics/Pilot-Skills.md#the-stats) tablosundadır.
 

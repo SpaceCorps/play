@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 549a7ed0ceccbb12 -->
+<!-- wiki-i18n source: d44bc5d8d42f6189 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter와 Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -38,7 +38,7 @@
 5. **상자를 줍습니다.** 블랙홀에 닿은 N.I.K.E. 한 발마다 **Dark Matter 1개, 2개 또는 3개**(네 번에 한 번은 1개, 두 번에 한 번은 2개, 네 번에 한 번은 3개)가 한 개당 상자 하나씩, 곧 상자 한 개에서 세 개에 담겨 돌아옵니다. 상자는 블랙홀 영역 가장자리, 중심에서 3,050~3,950유닛 지점의 내가 쏜 선 근처에 떨어집니다. 각 상자에서 200유닛 이내로 다가가세요. 줍는 데는 0.5초가 걸립니다.
 6. **가져옵니다.** Dark Matter는 인벤토리에 들어갑니다. 정거장에서 함선이 착륙한 상태라면 연구 센터에 추가하거나 어셈블리에서 쓸 수 있습니다.
 
-**로켓 약 5발이면 Dark Matter 10개**입니다. Resource Magnet Booster은 아무것도 더하지 않으므로 Antimatter 스킬을 키우지 않은 사람에게는 누구에게나 같습니다. 이 스킬은 100레벨에서 최대 +100%를 더합니다.
+**로켓 약 5발이면 Dark Matter 10개**입니다. Resource Magnet Booster은 아무것도 더하지 않으므로 Antimatter 스킬을 키우지 않은 사람에게는 누구에게나 같습니다. 이 스킬은 100레벨에서 최대 +75%를 더합니다.
 
 ### 안전하게 지키려면 {#keeping-it-safe}
 

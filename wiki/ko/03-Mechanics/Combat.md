@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 531f7ff456c227e9 -->
+<!-- wiki-i18n source: d8c3ccdb239ab865 -->
 <!-- wiki-i18n title: 전투 -->
 # 전투 시스템 {#combat-mechanics}
 
@@ -145,7 +145,7 @@ Seeker와 Goombah는 먼저 싸움을 걸지 않습니다. 각각 자신을 명�
 
 - **근성**은 당신이 받는 모든 공격의 피해량에서 일정 비율을 덜어 냅니다. 실드와 선체가 피해를 나누기 전에 덜어 내므로 둘 다 줄어듭니다. 비율은 스킬 레벨과 함께 커집니다.
 - **회피**는 직격이 피해를 전혀 주지 않을 확률(떠오르는 “Miss”가 표시됩니다)에 더해집니다. 모든 파일럿의 함선에는 이미 작은 확률이 있습니다. 회피는 거기에 더해지고, 회피가 있는 [드론 편대](/wiki/03-Mechanics/Formations.md)는 둘 모두에 더해집니다. 확률은 100%를 넘을 수 없습니다. 범위 폭발은 조준이 없어서 절대 피할 수 없습니다.
-- **실드 흡수**는 실드의 [흡수율](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), 곧 공격 중 선체 대신 실드가 받는 몫에 포인트를 더합니다.
+- **실드 기술**는 실드의 [흡수율](/wiki/03-Mechanics/Shields.md#2-shield-absorbance-damage-split-), 곧 공격 중 선체 대신 실드가 받는 몫에 포인트를 더하고, 재충전도 빠르게 합니다.
 
 레벨별 수치는 [파일럿 스킬](/wiki/03-Mechanics/Pilot-Skills.md#the-stats)의 표에 있습니다.
 

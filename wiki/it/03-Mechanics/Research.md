@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 634c9ffbf340dec7 -->
+<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
 <!-- wiki-i18n title: Ricerca -->
 # Ricerca {#research}
 
@@ -80,7 +80,7 @@ L’ultima colonna è il numero di unità che alimentano un’ora di ricerca sen
 
 <!-- research-fuel:end -->
 
-La tua abilità **Science** aumenta la scienza di ogni unità che immetti, e il serbatoio conta la scienza con la stessa cifra. La tabella qui sopra mostra la cifra di un pilota al primo livello. Ogni tecnologia che il Centro ricerche completa allena l’abilità.
+La tua abilità **Science** aumenta la scienza di ogni unità che immetti, e il serbatoio conta la scienza con la stessa cifra. La tabella qui sopra mostra la cifra di un pilota al primo livello. Ogni tecnologia che il Centro ricerche completa allena l’abilità. Fa anche terminare prima ogni ricerca che avvii, fino a un quarto più in fretta all’ultimo livello, con la stessa scienza in tutto.
 
 ## Il boost di Thulium {#the-thulium-boost}
 

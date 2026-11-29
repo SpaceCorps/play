@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3c07d568f3af3aab -->
+<!-- wiki-i18n source: acba9fe9702bfe69 -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -28,7 +28,7 @@ A mocsárnál jelenik meg a 11. naptól a [Dormant-raj](/wiki/05-Swarms/Dormant-
 
 ## A lövegek {#the-guns}
 
-A mocsár lövegtornyai a **legközelebbi hajóra tüzelnek, amelyet látnak**, a hatótávolságukon belül, és semmilyen másikra: a zóna az a kör, amelyet a legtávolabbra érő közülük elér. Nem hajók, de amióta megnyílt a Deep Void, mindegyiknek van életereje: kattints egy lövegtoronyra, hogy a lézereiddel tüzelj rá, és a közelében szétrobbanó rakéta is sebzi. Egy elpusztított lövegtorony addig marad lent, amíg az Unwakened vissza nem tér. A lövéseik valódiak, és a világ úgy skálázza a sebzésüket, ahogy bármely idegen fegyverét.
+A mocsár lövegtornyai a **legközelebbi hajóra tüzelnek, amelyet látnak**, a hatótávolságukon belül, és semmilyen másikra: a zóna az a kör, amelyet a legtávolabbra érő közülük elér. Nem hajók, de amióta megnyílt a Deep Void, mindegyiknek van életereje: kattints egy lövegtoronyra, hogy a lézereiddel tüzelj rá, és a közelében szétrobbanó rakéta is sebzi. Egy lövegtorony életerő-sávja csak addig látszik, amíg célpontnak jelölted, ahogy egy idegené is. Egy elpusztított lövegtorony úgy robban fel, mint egy idegen, és eltűnik a térképről, amíg az Unwakened vissza nem tér. A lövéseik valódiak, és a világ úgy skálázza a sebzésüket, ahogy bármely idegen fegyverét.
 
 <!-- swamp-guns:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -61,7 +61,7 @@ Az elveszett civilizáció három idegene él itt, mindegyiknek megvannak a saj�
 
 - **Slumbering Void.** A karcsú vadász, a játék leggyorsabb idegene (gyorsabb, mint egy Storm Afterburner III-mal). Néhány mindig a mocsár környékét járőrözi, mások hullámokban érkeznek a kotrógépekhez. Agresszív, a legközelebbi pilótára vadászik, akit lát, és soha nem lát álcázott hajót.
 - **Inert Mass.** Egy holt roncsóriás ibolya repedésekkel, egy kis állomás méretű. Állandó távolságon belül maradnak a mocsár közepétől, és egyelőre nem hagyják el. **Dormant Lance-eket** lő: nagyon nagy hatótávú, irányított rakétákat, amelyek követik a hajót, amíg az nem álcázza magát, nem nyit EMP-ablakot, nem lép biztonsági gyűrűbe, nem ugrik, vagy meg nem hal. Minden hajónál gyorsabb, ezért csak ezek a megszakítások segítenek. Egy aszteroida a Dormant Lance útjában megállítja azt, a Lance pedig a saját sebzésével rongálja az aszteroidát (ezért senki nem kap fizetséget), így egy szikla csak néhány találatig véd egy Inert Mass ellen.
-- **Az Unwakened.** Egy monolit, amely a mocsár közepén alszik, a legnagyobb dolog bármely térképen, olyan lassú, hogy soha nem ér utol hajót. Semmit nem lő, de minden hajó, amely az aurájában van, elég, **álcázva vagy sem**. Amióta megnyílt a [Deep Void](/wiki/03-Mechanics/Deep-Void.md), elpusztítható: az okozott sebzés szerint fizet, egy nappal a halála után tér vissza, és minden világban a szezon első leölése megnyitja annak a világnak a Thresholdját. A pilóta **Sugárzástechnikája** csökkenti az égetést, a 100. szinten annak 0,40-szeresére.
+- **Az Unwakened.** Egy monolit, amely a mocsár közepén alszik, a legnagyobb dolog bármely térképen, olyan lassú, hogy soha nem ér utol hajót. Minden hajó, amely az aurájában van, elég, **álcázva vagy sem**, és **visszalő**: az a pilóta, aki rá vagy valamelyik lövegére lőtt, másodpercenként egy lézersortüzet kap (mindegyiket a sortüze 80 és 100 %-a között sorsolják: Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}), amíg {{guide:vitals.aggro@The Unwakened}} egységen belül van, az utolsó lövése utáni tíz másodpercig. Senki másra nem lő, és álcázott hajóra soha. Amióta megnyílt a [Deep Void](/wiki/03-Mechanics/Deep-Void.md), elpusztítható: az okozott sebzés szerint fizet, egy nappal a halála után tér vissza, és minden világban a szezon első leölése megnyitja annak a világnak a Thresholdját. A pilóta **Sugárzástechnikája** csökkenti az égetést, a 100. szinten annak 0,40-szeresére.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,8 +147,8 @@ Egy van belőle, a mocsár közepén és sehol máshol; megsemmisítése után {
 
 Amit a Deep Void itt megváltoztatott, röviden:
 
-- **Az Unwakened elpusztítható.** Már nem sebezhetetlen: a többi itteni idegenhez hasonlóan az okozott sebzés szerint fizet, és egy nappal a halála után tér vissza.
-- **A lövegek elpusztíthatók.** A három löveg (a rakétatorony, amely a N.I.K.E.-t és a N.U.K.E.-t is kilövi, és a két lézertorony) mindegyikének most már van életereje, és a lézerek és a rakéták sebzik őket. Egy elpusztított löveg addig marad lent, amíg az Unwakened vissza nem tér.
+- **Az Unwakened elpusztítható.** Már nem sebezhetetlen: a többi itteni idegenhez hasonlóan az okozott sebzés szerint fizet, és egy nappal a halála után tér vissza. Visszalő arra a pilótára, aki rá vagy valamelyik lövegére lő.
+- **A lövegek elpusztíthatók.** A három löveg (a rakétatorony, amely a N.I.K.E.-t és a N.U.K.E.-t is kilövi, és a két lézertorony) mindegyikének most már van életereje, és a lézerek és a rakéták sebzik őket. Egy löveg életerő-sávja csak addig látszik, amíg célpontnak jelölted; egy elpusztított löveg felrobban, és addig marad lent, amíg az Unwakened vissza nem tér.
 - **Az első leölés megnyitja a Thresholdot.** Minden világban az Unwakened szezonbeli első leölése megnyitja annak a világnak a Thresholdját a `DS-4` átellenes sarkában, ahol a [Deep Void](/wiki/03-Mechanics/Deep-Void.md) kezdődik.
 
 ## Mit csinálj itt {#what-to-do-here}
