@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Rangok -->
 # Rangok {#ranks}
 
@@ -93,7 +93,7 @@ Egy pilóta akkor van a vállalata ranglistáján, ha **mindhárom** igaz:
 Az a pilóta, aki nincs a ranglistán, mindenhol **Junior pilóta**, ahol rang látszik, nincs helye, és nincs rajta a vállalat listáján. A szabály azért van, hogy az a pilóta, aki egyszer kipróbálta a játékot, majd elment, ne üljön örökre alul, és hogy az a pilóta, aki távol van, ne tarthasson meg hónapokig egyet a kevés legjobb hely közül, sem a koronát.
 
 > [!TIP]
-> Semmi sem vész el, amíg távol vagy. A pontjaid megmaradnak, és amikor újra elindulsz, vagy csak megnyitod a Vállalat oldalt, azokkal a pontokkal sorolnak vissza, amelyekkel elmentél, abba a rangba, amelyet ezek a pontok és a vállalatod helyei akkor adnak.
+> Semmi sem vész el, amíg távol vagy. A pontjaid megmaradnak, és amikor újra repülsz, vagy csak megnyitod a Vállalat oldalt, azokkal a pontokkal sorolnak vissza, amelyekkel elmentél, abba a rangba, amelyet ezek a pontok és a vállalatod helyei akkor adnak.
 
 Ha vállalatot váltasz, a pontjaid veled mennek, és az új vállalat ranglistájára kerülsz, azzal a ranggal, amelyet az ottani helyek adnak.
 
@@ -149,7 +149,7 @@ Az első öt sor a hétköznapi idegen, a következő tizenkettő a hat raj haj�
 
 Például egy 4. szintű pilóta, akinek 12 500 tapasztalata és 900 becsülete van, és 300 Seekert, 80 Phantasmot és 10 Bulwarkot semmisített meg, 400 + 12 + 9 + 300 + 160 + 40 = **921** pontot kap. Ezzel Őrmester: a minimum 800, a következő rang, a Senior őrmester pedig 1 000 pontot kér. A Senior ezredes rangig csak a pontok számítanak.
 
-A **Rangsor** oldal (Közösség › Rangsor) megmutatja, miből áll össze a pontszámod, és az ott lévő **Dicsőségcsarnok** a legjobb pilótákat sorolja fel. Az ottani PvE-pontok melletti **(i)** felsorolja az öt idegent, azt, hogy egy lelövés mennyit ér az egyes [rajokban](/wiki/05-Swarms/Swarms.md), a legkisebb hajótól a főnökig, ugyanezt a [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) idegeneinél, valamint a [klánőrzőket](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) egyik rangsorban sem szerepel: a lelövése nem ér pontot, nincs sora a Dicsőségcsarnokban, és nem tartozik vállalathoz, ezért egyik ranglistán sincs rajta.
+A **Rangsor** oldal (Pilóta › Rangsor) megmutatja, miből áll össze a pontszámod, és az ott lévő **Dicsőségcsarnok** a legjobb pilótákat sorolja fel. Az ottani PvE-pontok melletti **(i)** felsorolja az öt idegent, azt, hogy egy lelövés mennyit ér az egyes [rajokban](/wiki/05-Swarms/Swarms.md), a legkisebb hajótól a főnökig, ugyanezt a [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) idegeneinél, valamint a [klánőrzőket](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) egyik rangsorban sem szerepel: a lelövése nem ér pontot, nincs sora a Dicsőségcsarnokban, és nem tartozik vállalathoz, ezért egyik ranglistán sincs rajta.
 
 ## A jelek {#the-symbols}
 
@@ -187,7 +187,7 @@ A **szavak** (Junior őrmester, Százados …) a Vállalat oldalon és egy súg�
 
 ## A vállalati ranglista {#the-company-ranking}
 
-Nyisd meg a **Gazdaság › Vállalat** oldalt. A **Vállalati ranglista** szakasz fentről lefelé ezt mutatja:
+Nyisd meg a **Pilóta › Vállalat** oldalt. A **Vállalati ranglista** szakasz fentről lefelé ezt mutatja:
 
 - **A rangod**: a jele (a koronával, ha a tiéd) és a neve, a helyed („Helyezés: 16 / 31”) és egy kis címke a százalékos helyezéseddel („Top 52%”).
 - **Egy sáv és alatta egy sor**, amely megmondja, mit kér a következő rang. Egy olyan sor, mint „2 500 PvE-pont a következőig: Junior tábornok”, megmondja, mennyi PvE-pont hiányzik még a következő rang minimumához. Ha a következő rangból nincs szabad hely, a sor megnevezi azt a pilótát, aki az utolsót birtokolja: „3 100 PvE-pont kell, hogy megelőzd Sable pilótát, és elérd a következőt: Junior tábornok”. Elég a pontjaival egyenlőt elérni, mert az egyenlő pontok ugyanazt a rangot adják. A Senior admirális rangnál ez áll: „A legmagasabb rang.”
@@ -195,12 +195,12 @@ Nyisd meg a **Gazdaság › Vállalat** oldalt. A **Vállalati ranglista** szaka
 - **Minden rang**, összecsukva, amíg ki nem nyitod: a 24 rang, a legjobb elöl, vállalatonkénti **Helyek** (kötőjel: nincs korlát) oszloppal, a most birtokló **Pilóták** oszloppal – sávval, amely olyan széles, mint a legtöbb pilótával rendelkező rang –, és a **Min. pont** oszloppal. A saját rangod ki van emelve, és egy sor súgója ezt mondja: „Senior admirális: vállalatonként 1 hely, 50 000 PvE-ponttól.” A táblázat alatti sor megmondja, ki van a ranglistán.
 - **A lista**: a vállalatod legjobb **50 pilótája mindhárom világból**, hellyel, jellel, névvel és PvE-pontokkal. A saját sorod ki van emelve.
 
-- Akinek még nincs PvE-pontja, az nincs a ranglistán és a listán sem: pusztíts el egy idegent, hogy felkerülj. Aki 30 napja távol van, az sincs rajta, amíg újra el nem indul, vagy meg nem nyitja az oldalt.
+- Akinek még nincs PvE-pontja, az nincs a ranglistán és a listán sem: pusztíts el egy idegent, hogy felkerülj. Aki 30 napja távol van, az sincs rajta, amíg újra nem repül, vagy meg nem nyitja az oldalt.
 - Csak nevek és nyilvános számok látszanak.
 
 ## Előléptetések {#promotions}
 
-- Amikor új legjobb rangot érsz el, kapsz egy értesítést („Előléptetés: Senior őrmester”) és egy rövid, halk hangot. A „legjobb” azt jelenti: a legjobb rang, amelyről az utolsó indulásod óta értesítettek; ha egy szintet esel, majd visszanyered, nincs második üzenet. Egy rangot, amelyet távollétedben értél el, egyszer közölnek veled, a következő bejelentkezéskor. A visszaesést sosem közlik.
+- Amikor új legjobb rangot érsz el, kapsz egy értesítést („Előléptetés: Senior őrmester”) és egy rövid, halk hangot. A „legjobb” azt jelenti: a legjobb rang, amelyről az utolsó repülésed kezdete óta értesítettek; ha egy szintet esel, majd visszanyered, nincs második üzenet. Egy rangot, amelyet távollétedben értél el, egyszer közölnek veled, a következő bejelentkezéskor. A visszaesést sosem közlik.
 - **Junior őrnagytól** kezdve az előléptetés a chat **Rendszer** fülén is megjelenik a vállalatod azon pilótáinak, akik a világodban repülnek: „Nova előléptetést kapott: Junior őrnagy.” A vállalat csak akkor értesül, ha a saját PvE-pontjaid emeltek fel; ha azért léptél följebb, mert más pilóták lekerültek a ranglistáról, megkapod az értesítésed, és senki más nem tud róla.
 
 ## Rangok és a wipe {#ranks-and-the-wipe}

@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: f77c8c8ae352b4a0 -->
+<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
 <!-- wiki-i18n title: Szerverek -->
 # Szerverek {#servers}
 
-<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; szerverek; szerver; szerverlista; regionális szerver; fő szerver; régió; észak-amerika; ázsia; európa; késleltetés; indulás; dokkolás; vissza a bázisra; hozd haza a hajómat; nem érhető el; tele; frissül; karbantartás; csak személyzet -->
+<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; szerverek; szerver; szerverlista; regionális szerver; fő szerver; régió; észak-amerika; ázsia; európa; késleltetés; indulás; játék; dokkolás; vissza a bázisra; hozd haza a hajómat; nem érhető el; tele; frissül; karbantartás; csak személyzet -->
 
 A SpaceCorps három játékszerveren fut: **Helsinki** (Európa), **Singapore** (Ázsia) és **US East** (Észak-Amerika). Helsinki a **fő szerver**: a fiókod, az állomásod, a hajód, a tárgyaid és a jutalmaid ott vannak. Singapore és US East **regionális szerverek**: onnan repülhetsz, hogy közelebb legyél a játékhoz és kisebb legyen a késleltetés, a repülésed pedig dokkoláskor hazamegy Helsinkibe. Minden szervernek saját égboltja és saját pilótái vannak; a szabályok, az idegenek, a rajok és az évadóra mindegyiken ugyanazok.
 
@@ -17,7 +17,7 @@ A SpaceCorps három játékszerveren fut: **Helsinki** (Európa), **Singapore** 
 
 ## Hogyan zajlik a repülés regionális szerverről {#how-a-flight-goes}
 
-1. **Indulás.** Válaszd ki a szervert a listában ([lent](#choosing-a-server)), és nyomd meg az Indulás gombot. A fő szerver átküld a regionális szerverre, és a hajód ott úgy áll, ahogy abban a pillanatban az állomásodon áll.
+1. **Játék.** Válaszd ki a szervert a listában ([lent](#choosing-a-server)), és nyomd meg a Játék gombot. A fő szerver átküld a regionális szerverre, és a hajód ott úgy áll, ahogy abban a pillanatban az állomásodon áll.
 2. **Repülés.** Harcolsz, bányászol és zsákmányolsz, mint bárhol máshol. Amit megkeresel, az egyelőre a regionális szerveren marad: kreditek, Thulium, tapasztalat, becsület, a statisztikáid, valamint a drónjaid, kedvenceid és pilótakészségeid tapasztalata. Nagyjából **30 másodpercenként** hazamegy Helsinkibe, így kevés vész el, ha valami elromlik.
 3. **Dokkolás.** Amikor dokkolsz (**Vissza a bázisra**, vagy egy állomáson való dokkolás), a repülés véget ér, a megkeresett többi rész hazamegy, te pedig újra az állomásodon vagy. A rangsorpontjaid, a rangjaid és a ranglisták Helsinkiben számítódnak ki, ezért dokkoláskor mozdulnak, nem repülés közben.
 
@@ -42,26 +42,26 @@ Ha a játék bezárul vagy megszakad a kapcsolat, a regionális szerver egy röv
 
 ## Szerver választása {#choosing-a-server}
 
-A **Szerverek** lista a bejelentkezési képernyőn és az indulási lapon található. Minden sorban ott a szerver neve és régiója (Európa, Ázsia, Észak-Amerika), a **Ping** (mennyi ideig tart a kapcsolat vele: minél kisebb, annál közelebb van), hogy hányan vannak ott **Repülésben**, és az **Állapot**. Kattints egy sorra a kiválasztásához: a választás megmarad ezen a számítógépen, és az Indulás onnan repül. Ha a választott szerver induláskor nincs nyitva, Helsinkiből repülsz helyette, és a játék szól erről. Egy regionális szerver 60 pilótát fogad egyszerre.
+A **Szerverek** lista a bejelentkezési képernyőn és a Játék lapon található. Minden sorban ott a szerver neve és régiója (Európa, Ázsia, Észak-Amerika), a **Ping** (mennyi ideig tart a kapcsolat vele: minél kisebb, annál közelebb van), hogy hányan vannak ott **Repülésben**, és az **Állapot**. Kattints egy sorra a kiválasztásához: a választás megmarad ezen a számítógépen, és a Játék onnan repül. Ha a választott szerver a Játék megnyomásakor nincs nyitva, Helsinkiből repülsz helyette, és a játék szól erről. Egy regionális szerver 60 pilótát fogad egyszerre.
 
 ### Az állapotszavak {#status-words}
 
 | Állapot | Mit jelent |
 | :--- | :--- |
-| Nyitva | indulhatsz onnan |
+| Nyitva | repülhetsz onnan |
 | Tele | minden helye foglalt: próbáld újra egy pillanat múlva, vagy válassz másik szervert |
 | Frissül, Frissítés alatt | a szerver a játék másik verzióján van, miközben frissítés érkezik: várj egy kicsit |
 | Frissítsd a játékot | a szerver újabb verzión fut, mint a játékod: frissítsd a játékot |
 | Nem elérhető | a szerver éppen nem válaszol Helsinkinek: próbáld később |
-| Karbantartás | senki sem indulhat onnan most: egy wipe visszaszámlál, vagy a szervert munka miatt kapcsolták le |
+| Karbantartás | senki sem repülhet onnan most: egy wipe visszaszámlál, vagy a szervert munka miatt kapcsolták le |
 | Csak személyzet | a játékosok számára még nincs nyitva |
 | Nem érhető el | a számítógéped nem éri el: lásd lent |
 
 ## Ha egy szerver nem érhető el {#unreachable}
 
-A **Nem érhető el** azt jelenti, hogy a számítógéped nem tudott csatlakozni ahhoz a szerverhez, a zárójeles szavak (a sor tippjében, és az üzenetben, ha egy indulás meghiúsul) pedig megmondják, hogyan: a neve nem található, nem válaszolt időben, elutasította a kapcsolatot, vagy a biztonságos kapcsolat sikertelen volt. Egyes hálózatok blokkolják egy szerver címét, és egy szerver az egyik pilótának elérhető lehet, a másiknak nem. **Addig repülj Helsinkiből**: semmi sem vész el, és az állomásod ott van. Ha ez újra meg újra előfordul, írd meg, melyik szerverről van szó, mik a zárójeles szavak, és melyik országból játszol; ebből megtudjuk, mit kell javítani.
+A **Nem érhető el** azt jelenti, hogy a számítógéped nem tudott csatlakozni ahhoz a szerverhez, a zárójeles szavak (a sor tippjében, és az üzenetben, ha egy repülés nem tud elkezdődni) pedig megmondják, hogyan: a neve nem található, nem válaszolt időben, elutasította a kapcsolatot, vagy a biztonságos kapcsolat sikertelen volt. Egyes hálózatok blokkolják egy szerver címét, és egy szerver az egyik pilótának elérhető lehet, a másiknak nem. **Addig repülj Helsinkiből**: semmi sem vész el, és az állomásod ott van. Ha ez újra meg újra előfordul, írd meg, melyik szerverről van szó, mik a zárójeles szavak, és melyik országból játszol; ebből megtudjuk, mit kell javítani.
 
-Egy szervernek lehet **tartalék útvonala** is, ugyanannak a szervernek egy második címe. Ha a számítógéped nem éri el a szerver saját címét, de eléri a tartalék útvonalát, a sor nyitott, a Pingje a tartalék útvonalé, a tippje azt mondja: „A tartalék útvonalon keresztül érhető el.”, és az indulás is ezen megy. Nem neked kell kiválasztanod, és semmi más nem változik.
+Egy szervernek lehet **tartalék útvonala** is, ugyanannak a szervernek egy második címe. Ha a számítógéped nem éri el a szerver saját címét, de eléri a tartalék útvonalát, a sor nyitott, a Pingje a tartalék útvonalé, a tippje azt mondja: „A tartalék útvonalon keresztül érhető el.”, és a repülés is ezen megy. Nem neked kell kiválasztanod, és semmi más nem változik.
 
 ## Hozd haza a hajómat {#bring-my-ship-home}
 
@@ -69,7 +69,7 @@ Ha bezárod a játékot, miközben regionális szerverről repülsz, a hajód m�
 
 ## Frissítések és a wipe {#updates-and-the-wipe}
 
-A szervereket együtt frissítik: frissítés előtt megkérik a regionális szervereket, hogy küldjék haza a repüléseket, és amíg az egyik más verzión van, a sorában Frissül áll. Minden szerver a fő szerver évadóráját követi. Egy [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) előtti utolsó öt percben senki sem indulhat regionális szerverről (Karbantartás), fél perccel előtte a regionális szerverek mindenkit hazaküldenek, és akkor nyitnak újra, amikor az égboltjuk újraépült az új évadra.
+A szervereket együtt frissítik: frissítés előtt megkérik a regionális szervereket, hogy küldjék haza a repüléseket, és amíg az egyik más verzión van, a sorában Frissül áll. Minden szerver a fő szerver évadóráját követi. Egy [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) előtti utolsó öt percben senki sem repülhet regionális szerverről (Karbantartás), fél perccel előtte a regionális szerverek mindenkit hazaküldenek, és akkor nyitnak újra, amikor az égboltjuk újraépült az új évadra.
 
 ## Az adataid {#your-data}
 

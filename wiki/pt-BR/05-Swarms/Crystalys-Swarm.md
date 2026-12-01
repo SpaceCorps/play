@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Enxame Crystalys -->
 # Enxame Crystalys {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ A luta tem três etapas ([como funcionam](/wiki/03-Mechanics/Special-Abilities.m
 
 ## Recompensas e saque {#rewards-and-drops}
 
-O Boss Crystalys paga pela luta que ele é: um minuto de luta contra ele paga mais do que um minuto contra um Crystalys, o alienígena mais bem pago. O pagamento é dividido pelo dano entre os pilotos que lutaram contra ele ([como o abate de um chefe paga](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A caixa dele é do piloto que mais causou dano e contém Cataclysite e Quorvium, de vez em quando um Power Core, uma Ancient Control Unit ou Dark Matter, munição x3 e x4 e foguetes Épicos. Os Guards pagam pouco e não largam nada; abatê-los não é farm, porque eles voltam com o chefe.
+O Boss Crystalys paga pela luta que ele é: um minuto de luta contra ele paga mais do que um minuto contra um Crystalys, o alienígena mais bem pago. O pagamento é dividido pelo dano entre os pilotos que lutaram contra ele ([como o abate de um chefe paga](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A caixa dele é do piloto que mais causou dano e contém Cataclysite e Quorvium, sempre uma Ancient Control Unit, de vez em quando um Power Core ou Dark Matter, munição x3 e x4 e foguetes Épicos. Os Guards pagam pouco e não largam nada; abatê-los não é farm, porque eles voltam com o chefe.
 
 ## Os números {#the-numbers}
 

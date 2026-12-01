@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Ränge -->
 # Ränge {#ranks}
 
@@ -93,7 +93,7 @@ Ein Pilot steht in der Rangliste seines Konzerns, wenn **alle drei** Punkte zutr
 Ein Pilot, der nicht in der Rangliste steht, ist überall, wo ein Rang erscheint, ein **Junior-Pilot**, hat keinen Platz und steht nicht in der Liste des Konzerns. Die Regel gibt es, damit ein Pilot, der das Spiel einmal ausprobiert hat und gegangen ist, nicht für immer unten sitzt, und damit ein Pilot, der weg ist, keinen der wenigen besten Plätze und nicht die Krone monatelang behalten kann.
 
 > [!TIP]
-> Solange du weg bist, geht nichts verloren. Deine Punkte bleiben, und wenn du wieder startest oder nur die Konzernseite öffnest, wirst du mit den Punkten, mit denen du gegangen bist, wieder eingeordnet, in dem Rang, den dir diese Punkte und die Plätze deines Konzerns dann geben.
+> Solange du weg bist, geht nichts verloren. Deine Punkte bleiben, und wenn du wieder fliegst oder nur die Konzernseite öffnest, wirst du mit den Punkten, mit denen du gegangen bist, wieder eingeordnet, in dem Rang, den dir diese Punkte und die Plätze deines Konzerns dann geben.
 
 Wenn du den Konzern wechselst, gehen deine Punkte mit, und du stehst in der Rangliste des neuen Konzerns, mit dem Rang, den dir seine Plätze dort geben.
 
@@ -149,7 +149,7 @@ Die ersten fünf Zeilen sind die gewöhnlichen Aliens, die nächsten zwölf die 
 
 Ein Beispiel: Ein Pilot auf Level 4 mit 12.500 Erfahrung und 900 Ehre, der 300 Seeker, 80 Phantasms und 10 Bulwarks zerstört hat, hat 400 + 12 + 9 + 300 + 160 + 40 = **921** Punkte. Damit ist er Sergeant: Das Minimum liegt bei 800, und der nächste Rang, Senior-Sergeant, verlangt 1.000. Bis einschließlich Senior-Oberst zählen nur die Punkte.
 
-Die Seite **Ranglisten** (Community › Ranglisten) zeigt, woraus sich deine Punkte zusammensetzen, und die **Ruhmeshalle** dort listet die besten Piloten. Das **(i)** neben den PvE-Punkten dort nennt die fünf Aliens, was ein Abschuss in jedem der Schwärme ([Schwärme](/wiki/05-Swarms/Swarms.md)) wert ist, vom kleinsten Schiff bis zum Boss, dasselbe für die Aliens des [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), und die [Clan-Wächter](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) steht in keiner Rangliste: Ein Abschuss von ihm bringt keine Punkte, er hat keine Zeile in der Ruhmeshalle, und er gehört keinem Konzern an, also steht er auf keiner der Leitern.
+Die Seite **Ranglisten** (Pilot › Ranglisten) zeigt, woraus sich deine Punkte zusammensetzen, und die **Ruhmeshalle** dort listet die besten Piloten. Das **(i)** neben den PvE-Punkten dort nennt die fünf Aliens, was ein Abschuss in jedem der Schwärme ([Schwärme](/wiki/05-Swarms/Swarms.md)) wert ist, vom kleinsten Schiff bis zum Boss, dasselbe für die Aliens des [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), und die [Clan-Wächter](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) steht in keiner Rangliste: Ein Abschuss von ihm bringt keine Punkte, er hat keine Zeile in der Ruhmeshalle, und er gehört keinem Konzern an, also steht er auf keiner der Leitern.
 
 ## Die Symbole {#the-symbols}
 
@@ -187,7 +187,7 @@ Die **Wörter** (Junior-Sergeant, Hauptmann …) stehen auf der Konzernseite und
 
 ## Die Konzernrangliste {#the-company-ranking}
 
-Öffne **Wirtschaft › Konzern**. Der Abschnitt **Konzernrangliste** zeigt von oben nach unten:
+Öffne **Pilot › Konzern**. Der Abschnitt **Konzernrangliste** zeigt von oben nach unten:
 
 - **Deinen Rang**: sein Symbol (mit der Krone, wenn sie dir gehört) und Name, deinen Platz („Platz 16 von 31“) und ein kleines Etikett mit deinem Prozentrang („Top 52 %“).
 - **Einen Balken und darunter eine Zeile**, die sagt, was der nächste Rang verlangt. Eine Zeile wie „2.500 PvE-Punkte bis Junior-General“ sagt, wie viele PvE-Punkte dir zum Minimum des nächsten Rangs noch fehlen. Hat der nächste Rang keinen freien Platz, nennt die Zeile den Piloten, der den letzten hält: „3.100 PvE-Punkte, um Sable zu überholen und Junior-General zu erreichen“. Seine Punktzahl zu erreichen genügt, denn gleiche Punkte haben denselben Rang. Beim Rang Senior-Admiral steht „Der höchste Rang.“
@@ -195,12 +195,12 @@ Die **Wörter** (Junior-Sergeant, Hauptmann …) stehen auf der Konzernseite und
 - **Alle Ränge**, zugeklappt, bis du sie öffnest: die 24 Ränge, der beste zuerst, mit den Spalten **Plätze** pro Konzern (ein Strich: keine Begrenzung), **Piloten** (wer den Rang gerade hat, mit einem Balken so breit wie beim Rang mit den meisten von ihnen) und **Mindestpunkte**. Dein eigener Rang ist markiert, und ein Tooltip an einer Zeile sagt: „Senior-Admiral: 1 Platz pro Konzern, ab 50.000 PvE-Punkten.“ Eine Zeile unter der Tabelle sagt, wer in der Rangliste steht.
 - **Die Liste**: die besten **50 Piloten deines Konzerns in allen drei Welten**, mit Platz, Symbol, Name und PvE-Punkten. Deine eigene Zeile ist markiert.
 
-- Ein Pilot ohne PvE-Punkte steht nicht in der Rangliste und nicht in der Liste: Zerstöre ein Alien, um auf sie zu kommen. Ein Pilot, der 30 Tage weg war, steht auch nicht darin, bis er wieder startet oder die Seite öffnet.
+- Ein Pilot ohne PvE-Punkte steht nicht in der Rangliste und nicht in der Liste: Zerstöre ein Alien, um auf sie zu kommen. Ein Pilot, der 30 Tage weg war, steht auch nicht darin, bis er wieder fliegt oder die Seite öffnet.
 - Es werden nur Namen und öffentliche Zahlen gezeigt.
 
 ## Beförderungen {#promotions}
 
-- Wenn du einen neuen besten Rang erreichst, bekommst du eine Meldung („Befördert: Senior-Sergeant“) und einen kurzen, leisen Ton. „Bester“ heißt: der beste Rang, der dir seit deinem letzten Start gemeldet wurde; fällst du einen Grad und gewinnst ihn zurück, gibt es keine zweite Meldung. Ein Rang, den du in deiner Abwesenheit erreicht hast, wird dir einmal beim nächsten Login gemeldet. Ein Abstieg wird nie gemeldet.
+- Wenn du einen neuen besten Rang erreichst, bekommst du eine Meldung („Befördert: Senior-Sergeant“) und einen kurzen, leisen Ton. „Bester“ heißt: der beste Rang, der dir seit deinem letzten Flugbeginn gemeldet wurde; fällst du einen Grad und gewinnst ihn zurück, gibt es keine zweite Meldung. Ein Rang, den du in deiner Abwesenheit erreicht hast, wird dir einmal beim nächsten Login gemeldet. Ein Abstieg wird nie gemeldet.
 - Ab **Junior-Major** erscheint eine Beförderung auch im Reiter **System** des Chats für die Piloten deines Konzerns, die in deiner Welt fliegen: „Nova wurde zum Rang Junior-Major befördert.“ Der Konzern erfährt es nur, wenn deine eigenen PvE-Punkte dich nach oben gebracht haben; stiegst du, weil andere Piloten die Rangliste verlassen haben, bekommst du deine Meldung, und niemand sonst erfährt etwas.
 
 ## Ränge und der Wipe {#ranks-and-the-wipe}

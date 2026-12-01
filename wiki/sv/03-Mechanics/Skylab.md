@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ac91029328d1c571 -->
+<!-- wiki-i18n source: 741f6d447e64e731 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -190,7 +190,7 @@ Museum är sidans femte vy, vid sidan av Forskning. Det är hit **delarna** du h
 
 - **Ett kort för varje sådan post** du har öppnat, har forskat fram en del av eller bär på en del av, i guidens ordning, i en sektion för varje plats där utomjordingarna lever (företagens sektorer, svärmarna, Dormant Swamp, klanväktarna, klanernas fängelsehålor, sologrindarna, Davidski och Deep Void). Ett kort visar utomjordingens bild och namn med bokstaven för dess nivå (β Goombah; en krona markerar en boss), en pillerform med bonusen du har nu, fem platser, ”Forskade delar 2 / 5”, bonusen nu (”+15 % skada mot den här sorten”) och vad nästa del ger (”Nästa del: +18,3 %”; ”Setet är komplett.” med alla fem).
 - **En plats** visas med sin bild, aldrig bara med färg: en del du har forskat fram är en guldbricka med ett ben, en del du bär på och inte har forskat fram än en guldkontur med ett ben och dess antal (forska fram den i Xenolab), en del du inte har hittat än en tom kontur, och en del din skanner inte kan hitta ett lås märkt **II**: den kräver en Organic Scanner II. Organic Scanner I hittar bara del 1 och 2; II hittar alla 5, och del 3 till 5 hittar bara den.
-- **Överst** står posterna du har öppnat, delarna du har forskat fram (”Forskade delar: 4 av 20”), delarna i din last (”I din last: 2”), dina kompletta set och Organic Scanner på skeppet du flyger (vid dockning den som din aktiva konfiguration skulle lyfta med; ingen monterad: ingen del tappas). Under dem finns en sökning på namn, en rullgardinslista för gruppen och filtren **Alla**, **Med delar** och **Ofullständiga**.
+- **Överst** står posterna du har öppnat, delarna du har forskat fram (”Forskade delar: 4 av 20”), delarna i din last (”I din last: 2”), dina kompletta set och Organic Scanner på skeppet du flyger (vid dockning den som din aktiva konfiguration skulle flyga med; ingen monterad: ingen del tappas). Under dem finns en sökning på namn, en rullgardinslista för gruppen och filtren **Alla**, **Med delar** och **Ofullständiga**.
 - **På en Deep Void-karta** kräver varje del Organic Scanner II, också de två första, som ett kort visar som öppna för Scanner I: korten säger vad de andra kartorna kräver.
 
 ## Bron och Kärna 2 {#the-bridge-and-core-2}
@@ -344,7 +344,7 @@ Trofélagret förvarar det ditt Skylabs nedgjorda fiender ger tills du hämtar d
 
 - **Vad det rymmer**: krediter, Thulium, erfarenhet, heder och bytet från de nedgjorda.
 - **Kapaciteten** räknas i **föremål ur bytet**: bara bytet tar plats. Krediter, Thulium, erfarenhet och heder tar ingen, hur mycket av dem nedgörningarna än ger (sedan 0.4.27; förut fyllde en nedgörnings prispeng lagret). Det rymmer 1 300 föremål på nivå 1 och 91 000 på nivå 20. En Seeker ger ungefär ett föremål per nedgörning, så ett lager fylls ungefär tio gånger långsammare än förut.
-- **Fullt**: ett fullt lager får Skylab att **sluta skjuta**: inget skjuts ned, betalas eller räknas och ingen ammunition går åt förrän du hämtar (skrovet återhämtar sig ändå). Ett meddelande, en kort pop-up, en bärnstensfärgad etikett **Lagret fullt** i stationens fält, en notis på Skylab-sidan och tipset på sidofältets Skylab-rad säger det, i samma ögonblick som det fylls, även medan Skylab är på väg.
+- **Fullt**: ett fullt lager får Skylab att **sluta skjuta**: inget skjuts ned, betalas eller räknas och ingen ammunition går åt förrän du hämtar (skrovet återhämtar sig ändå). Ett meddelande, en kort pop-up, en bärnstensfärgad etikett **Lagret fullt** i stationens fält, en notis på Skylab-sidan och tipset på sidofältets Verkstad-rad säger det, i samma ögonblick som det fylls, även medan Skylab är på väg.
 - **Hämta** i fönstret Universum, med skeppet landat: krediter och Thulium går till ditt konto, erfarenhet och heder till din pilot och bytet till ditt inventarie. Två hämtningar samtidigt betalar en gång.
 - **Bytet** lottas för varje nedgörning ur det utomjordingen tappar, aldrig Dark Matter, Ancient Control Units, N.I.K.E. eller N.U.K.E. Det är **inte säljbart**: det kan inte säljas i [Auktionen](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energi**: 20 på nivå 1, och det ökar med 10 % per nivå. Det går att stänga av, men inte medan Skylab är på väg.
@@ -507,7 +507,7 @@ Skylab har ett **skrov**, en pool av träffpoäng, som **återhämtar 5 % av si
 
 - **Förstört**: när skrovet är slut förstörs Skylab där det stod, i det ögonblicket, och resan är över. Det Trofélagret höll finns kvar i det. Alla stationens producenter stannar från det ögonblicket: farmerna, samlarna, Skrivaren, Fabriken och Malmviken tillverkar ingenting, Smedjan startar ingen ny sats och Forskningscentrumet ingen ny forskning (en sats eller forskning som redan pågår fortsätter), och radarns skanningar står stilla.
 - **Reparation**: tryck på **Reparera** i fönstret Universum. Den är gratis och tar **60 sekunder**; sedan är skrovet helt och Skylab är tillbaka i den cell där resan började. Produktionen börjar igen från reparationens slut. Inget går förlorat utom tiden.
-- **Meddelanden**: Skylab-sidan visar en notis och en bricka på stationens fält medan Skylab är förstört eller repareras, och tipset på sidofältets Skylab-rad säger det också.
+- **Meddelanden**: Skylab-sidan visar en notis och en bricka på stationens fält medan Skylab är förstört eller repareras, och kortet på sidofältets Verkstad-rad säger det också.
 
 ### Montering och ammunition {#fits-and-ammunition}
 
@@ -695,7 +695,7 @@ Varje farm och samlare har ett lager för ungefär 72 timmars produktion. Du hä
 - **Pilotförmågor**: en insamling betalar vad timmarna är värda med de förmågor du har när du samlar in. **Extraction** ökar det som farmarna, samlarna, ammunitionsskrivaren och raketfabriken tillverkar, **Instinct** ökar malmen från de två samlarna ytterligare, och **Logistics** ökar det som resurslagrets bank rymmer.
 - **Trofélager**: hämtas i fönstret Universum, med skeppet landat: krediter och Thulium går till ditt konto, erfarenhet och heder till din pilot och bytet till ditt inventarie. Det behåller det det håller tills du hämtar, men ett fullt lager får Skylab att sluta skjuta (se [Trofélager](#trophies-bay)).
 - **Hämta allt** tar allt på en gång, även från avstängda moduler och moduler under uppgradering, men inte Trofélagret, som du hämtar i fönstret Universum.
-- Ett **(!)**-märke pekar ut ett fullt lager du kan tömma, och plåtar som väntar i Smedjan, på Skylab-sidan och på sidofältets Skylab-rad.
+- Ett **(!)**-märke pekar ut ett fullt lager du kan tömma, och plåtar som väntar i Smedjan, på Skylab-sidan och på sidofältets Verkstad-rad.
 
 ### Wipen {#the-wipe}
 

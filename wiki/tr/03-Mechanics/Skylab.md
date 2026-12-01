@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ac91029328d1c571 -->
+<!-- wiki-i18n source: 741f6d447e64e731 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -190,7 +190,7 @@ Müze, sayfanın beşinci görünümüdür ve Araştırma’nın yanındadır. A
 
 - **Açtığın, parçasını araştırdığın ya da parçasını taşıdığın bu kayıtların her biri için bir kart**, rehberin sırasıyla, uzaylıların yaşadığı her yer için bir bölümde (şirketlerin sektörleri, sürüler, Dormant Swamp, klan Muhafızları, klan zindanları, solo kapılar, Davidski ve Deep Void). Bir kart, uzaylının resmini ve kademesinin harfiyle adını (β Goombah; taç bir bossu işaretler), şu an sahip olduğun bonusu gösteren bir hap, beş yuva, “Araştırılan parçalar 2 / 5”, şimdiki bonusu (“Bu türe +%15 hasar”) ve sonraki parçanın verdiğini (“Sonraki parça: +%18,3”; beşi de varsa “Set tamam.”) gösterir.
 - **Bir yuva** yalnızca renkle değil, resmiyle anlatılır: araştırdığın parça kemikli altın bir karo, taşıdığın ama henüz araştırmadığın parça kemikli ve adetli altın bir çerçeve (Xenolab'da araştır), henüz bulmadığın parça boş bir çerçeve, tarayıcının bulamayacağı parça ise **II** işaretli bir kilittir: bir Organic Scanner II gerekir. Organic Scanner I yalnızca 1. ve 2. parçaları bulur; II ise 5 parçanın hepsini bulur ve 3. ile 5. parçaları yalnızca o bulur.
-- **Üstte** açtığın kayıtlar, araştırdığın parçalar (“Araştırılan parçalar: 4 / 20”), kargondaki parçalar (“Kargonda: 2”), tamamladığın setler ve uçtuğun geminin Organic Scanner’ı yer alır (rıhtımdayken, etkin yapılandırmanın kalkacağı tarayıcı; hiçbiri takılı değilse parça düşmez). Altında ada göre arama, grup için açılır liste ve **Tümü**, **Parçalı** ve **Eksik** filtreleri vardır.
+- **Üstte** açtığın kayıtlar, araştırdığın parçalar (“Araştırılan parçalar: 4 / 20”), kargondaki parçalar (“Kargonda: 2”), tamamladığın setler ve uçtuğun geminin Organic Scanner’ı yer alır (rıhtımdayken, etkin yapılandırmanın uçacağı tarayıcı; hiçbiri takılı değilse parça düşmez). Altında ada göre arama, grup için açılır liste ve **Tümü**, **Parçalı** ve **Eksik** filtreleri vardır.
 - **Bir Deep Void haritasında** her parça için Organic Scanner II gerekir; bir kartın Scanner I’e açık gösterdiği ilk iki parça için de: kartlar diğer haritaların istediğini söyler.
 
 ## Köprü ve Çekirdek 2 {#the-bridge-and-core-2}
@@ -344,7 +344,7 @@ Trofe Bölmesi, Skylab’ının öldürmelerinin getirdiklerini sen toplayana ka
 
 - **Ne tutar**: kredi, Thulium, deneyim, onur ve öldürmelerin ganimeti.
 - **Kapasite**, **ganimet eşyası** cinsinden sayılır: yalnızca ganimet yer kaplar. Kredi, Thulium, deneyim ve onur, öldürmeler ne kadarını getirirse getirsin hiç yer kaplamaz (0.4.27’den beri; önceden bir öldürmenin ödülü Bölmeyi doldururdu). 1. seviyede 1.300, 20. seviyede 91.000 eşya tutar. Bir Seeker öldürme başına yaklaşık bir eşya getirir; bu yüzden bir Bölme eskisinden yaklaşık on kat daha yavaş dolar.
-- **Dolu**: dolu bir Bölme Skylab’ın **ateşi kesmesine** yol açar: sen toplayana kadar hiçbir şey öldürülmez, ödenmez ya da sayılmaz ve hiç cephane harcanmaz (gövde yine de onarılır). Bir mesaj, bir bildirim, istasyon çubuğunda kehribar renkli **Bölme dolu** rozeti, Skylab sayfasında bir uyarı ve kenar çubuğundaki Skylab satırının ipucu bunu söyler; dolduğu anda, Skylab yoldayken de.
+- **Dolu**: dolu bir Bölme Skylab’ın **ateşi kesmesine** yol açar: sen toplayana kadar hiçbir şey öldürülmez, ödenmez ya da sayılmaz ve hiç cephane harcanmaz (gövde yine de onarılır). Bir mesaj, bir bildirim, istasyon çubuğunda kehribar renkli **Bölme dolu** rozeti, Skylab sayfasında bir uyarı ve kenar çubuğundaki Atölye satırının ipucu bunu söyler; dolduğu anda, Skylab yoldayken de.
 - **Topla** Evren penceresinde, geminin park halindeyken yapılır: kredi ve Thulium hesabına, deneyim ve onur pilotuna, ganimet envanterine gider. Aynı anda iki toplama bir kez öder.
 - **Ganimet** her öldürme için uzaylının düşürdüklerinden çekilir; asla Dark Matter, Ancient Control Unit, N.I.K.E. veya N.U.K.E. çıkmaz. **Satılabilir değil**: [pazarda](/wiki/03-Mechanics/Auction.md#marketable-items) satılamaz.
 - **Güç**: 1. seviyede 20, seviye başına %10 artar. Kapatılabilir, ama Skylab yoldayken değil.
@@ -507,7 +507,7 @@ Skylab’ın bir **gövdesi**, yani bir gövde puanı havuzu vardır; gövde, at
 
 - **Yok edilme**: gövde tükenince Skylab durduğu yerde, o anda yok edilir ve sefer biter. Trofe Bölmesi’nin tuttukları içinde kalır. İstasyonun her üreticisi o andan itibaren durur: çiftlikler, toplayıcılar, Yazıcı, Fabrika ve Cevher Bölmesi hiçbir şey üretmez, Dökümhane yeni parti başlatmaz ve Araştırma Merkezi yeni araştırma başlatmaz (zaten çalışan bir parti veya araştırma sürer); Radar’ın taramaları da durur.
 - **Onarım**: Evren penceresinde **Onar** düğmesine bas. Ücretsizdir ve **60 saniye** sürer; sonra gövde tamamdır ve Skylab seferinin başladığı hücreye geri döner. Üretim onarımın bitişinden itibaren yeniden başlar. Süreden başka hiçbir şey kaybolmaz.
-- **Haber verilir**: Skylab yok edilmişken veya onarılırken Skylab sayfası bir bildirim ve istasyonun çubuğunda bir etiket gösterir; kenar çubuğundaki Skylab satırının ipucu da bunu söyler.
+- **Haber verilir**: Skylab yok edilmişken veya onarılırken Skylab sayfası bir bildirim ve istasyonun çubuğunda bir etiket gösterir; kenar çubuğundaki Atölye satırının kartı da bunu söyler.
 
 ### Takılanlar ve cephane {#fits-and-ammunition}
 
@@ -695,7 +695,7 @@ Her çiftlik ve toplayıcının ürettiğinin yaklaşık 72 saati için bir hazn
 - **Pilot becerileri**: bir toplama, topladığın anda sahip olduğun becerilerle saatlerin değeri kadar öder. **Extraction**, çiftliklerin, toplayıcıların, Cephane Yazıcısı’nın ve Roket Fabrikası’nın ürettiğini artırır, **Instinct**, iki toplayıcının cevherini daha da artırır, **Logistics** ise Kaynak Deposu’nun bankasının alabildiğini artırır.
 - **Trofe Bölmesi**: Evren penceresinde, geminin park halindeyken toplanır: kredi ve Thulium hesabına, deneyim ve onur pilotuna, ganimet envanterine gider. Tuttuklarını sen toplayana kadar saklar, ama dolu bir Bölme Skylab’ın ateşi kesmesine yol açar (bkz. [Trofe Bölmesi](#trophies-bay)).
 - **Hepsini topla** her şeyi tek seferde alır, kapalı ve yükseltilen modüller dahil; ama Evren penceresinde topladığın Trofe Bölmesi’ni almaz.
-- Bir **(!)** rozeti, Skylab sayfasında ve kenar çubuğundaki Skylab satırında, boşaltabileceğin dolu bir hazneyi ve Dökümhane’de bekleyen plakaları gösterir.
+- Bir **(!)** rozeti, Skylab sayfasında ve kenar çubuğundaki Atölye satırında, boşaltabileceğin dolu bir hazneyi ve Dökümhane’de bekleyen plakaları gösterir.
 
 ### Sıfırlama {#the-wipe}
 

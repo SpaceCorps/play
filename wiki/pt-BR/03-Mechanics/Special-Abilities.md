@@ -120,7 +120,7 @@ Em 3 s ele dispara 4 / 6 / 8 (β / γ / δ) [foguetes Rivet](/wiki/06-Items/Rock
 
 ### Véu {#veil}
 
-Por 6 s / 8 s (γ / δ) uma nave a mais de 700 unidades dele não consegue travar mira nele, e uma mira já travada é perdida. Mais perto que isso ele é visto como de costume. Ele continua lutando, e uma explosão ainda o atinge.
+Por 6 s / 8 s (γ / δ) uma nave a mais de 700 unidades dele não consegue travar mira nele. Mais perto que isso ele é visto como de costume. Uma mira já travada continua, e os lasers da nave seguram o fogo até a nave chegar mais perto ou o Véu acabar, depois voltam a atirar sozinhos. Ele continua lutando, e uma explosão ainda o atinge.
 
 - **Aviso**: nenhum, começa na hora.
 - **A palavra sobre a nave**: SUMINDO

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: acba9fe9702bfe69 -->
+<!-- wiki-i18n source: bc2ee37a4b3a8b2f -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -61,7 +61,7 @@
 
 - **Slumbering Void.** 날렵한 사냥꾼으로, 게임에서 가장 빠른 외계인입니다(Afterburner III를 쓴 Storm보다 빠릅니다). 일부는 늘 늪 주변을 순찰하고, 나머지는 웨이브로 굴착기에 옵니다. 공격적이며 보이는 가장 가까운 파일럿을 사냥하고, 은폐 중인 함선은 결코 보지 못합니다.
 - **Inert Mass.** 보랏빛 금이 간 죽은 거체로, 작은 정거장만 합니다. 늪 중심에서 정해진 거리 안에 머물며 지금은 그곳을 떠나지 않습니다. **Dormant Lance**를 쏩니다. 사거리가 매우 긴 유도 로켓으로, 함선이 은폐하거나, EMP 효과를 열거나, 안전 링에 들어가거나, 점프하거나, 죽을 때까지 따라갑니다. 어떤 함선보다 빠르므로 이런 끊기만이 통합니다. Dormant Lance의 진로에 있는 소행성은 그것을 막아 내며, Lance는 자신의 피해량으로 그 소행성을 손상시킵니다(그로 인해 보상을 받는 사람은 없습니다). 그래서 바위는 Inert Mass로부터 몇 발 동안만 몸을 지켜 줍니다.
-- **Unwakened.** 늪의 중심에서 잠든 모놀리스로, 어느 맵에서든 가장 큰 존재입니다. 너무 느려서 함선을 따라잡는 일이 없습니다. 오라 안의 함선은 **은폐 여부와 관계없이** 모두 타며, **반격도 합니다**. Unwakened나 그 포대를 쏜 파일럿은 {{guide:vitals.aggro@The Unwakened}} 유닛 안에 있는 동안, 마지막으로 쏜 뒤 10초까지 초당 한 번 레이저 일제 사격을 맞습니다(각각 그 일제 사격의 80~100 % 사이에서 정해집니다. Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}). 다른 누구도 쏘지 않으며, 은폐한 함선은 절대 쏘지 않습니다. [Deep Void](/wiki/03-Mechanics/Deep-Void.md)가 열린 뒤로 파괴할 수 있습니다. 입힌 피해에 따라 보상이 지급되고, 죽은 지 하루 뒤에 돌아오며, 각 월드에서 시즌 첫 처치가 그 월드의 Threshold를 엽니다. 파일럿의 **방사선 기술**은 이 피해를 줄여 레벨 100에서는 0.40배가 됩니다.
+- **Unwakened.** 늪의 중심에서 잠든 모놀리스로, 어느 맵에서든 가장 큰 존재입니다. 너무 느려서 함선을 따라잡는 일이 없습니다. 오라 안의 함선은 **은폐 여부와 관계없이** 모두 타며, **반격도 합니다**. Unwakened나 그 포대를 쏜 파일럿은 {{guide:vitals.aggro@The Unwakened}} 유닛 안에 있는 동안, 마지막으로 쏜 뒤 10초까지 초당 한 번 레이저 일제 사격을 맞습니다(각각 그 일제 사격의 80~100 % 사이에서 정해집니다. Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}). 다른 누구도 쏘지 않으며, 은폐한 함선은 절대 쏘지 않습니다. [Deep Void](/wiki/03-Mechanics/Deep-Void.md)가 열린 뒤로 파괴할 수 있습니다. 입힌 피해에 따라 보상이 지급되고, 죽은 지 약 하루 뒤에 돌아오며, 각 월드에서 시즌 첫 처치가 그 월드의 Threshold를 엽니다. 파일럿의 **방사선 기술**은 이 피해를 줄여 레벨 100에서는 0.40배가 됩니다.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,7 +147,7 @@ Inert Mass 5기가 중심에서 2,400 유닛 이내에 서 있습니다. 격파�
 
 Deep Void로 이곳에서 바뀐 점을 요약하면 다음과 같습니다.
 
-- **Unwakened를 파괴할 수 있습니다.** 더 이상 무적이 아닙니다. 이곳의 다른 외계인처럼 입힌 피해에 따라 보상이 지급되며, 죽은 지 하루 뒤에 돌아옵니다. Unwakened나 그 포대를 쏜 파일럿에게는 반격합니다.
+- **Unwakened를 파괴할 수 있습니다.** 더 이상 무적이 아닙니다. 이곳의 다른 외계인처럼 입힌 피해에 따라 보상이 지급되며, 죽은 지 약 하루 뒤에 돌아옵니다. Unwakened나 그 포대를 쏜 파일럿에게는 반격합니다.
 - **포대를 파괴할 수 있습니다.** 포대 3기(N.I.K.E.와 N.U.K.E.를 모두 쏘는 로켓 포탑 1기와 레이저 포탑 2기) 모두 이제 내구도가 있으며, 레이저와 로켓으로 피해를 줄 수 있습니다. 포대의 체력 바는 그 포대를 대상으로 지정한 동안에만 표시되며, 파괴된 포대는 폭발하고 Unwakened가 돌아올 때까지 멈춰 있습니다.
 - **첫 처치가 Threshold를 엽니다.** 각 월드에서 시즌 첫 Unwakened 처치가 일어나면 `DS-4`의 반대쪽 구석에 그 월드의 Threshold가 열리고, 그곳에서 [Deep Void](/wiki/03-Mechanics/Deep-Void.md)가 시작됩니다.
 

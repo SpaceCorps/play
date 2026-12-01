@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Klánok -->
 # Klánok {#clans}
 
@@ -48,7 +48,7 @@ A [wipe](/wiki/03-Mechanics/Wipe-Timeline.md)-nál minden klán feloszlik, mind 
 
 ## A klánoldal {#the-clan-page}
 
-Minden klánnak van egy oldala, amelyet **a világának bármelyik pilótája megnyithat**, akár klánban van, akár nem. Kattints a klán nevére a **flottanyilvántartásban** (Közösség › Klán, amíg nem vagy klánban), valamelyik **ranglistán** vagy egy **pilóta profilján**; a Kezelés fül **A klánoldal előnézete** gombja azt mutatja, hogyan látja a saját klánodat egy kívülálló pilóta. Az oldal ezt mutatja:
+Minden klánnak van egy oldala, amelyet **a világának bármelyik pilótája megnyithat**, akár klánban van, akár nem. Kattints a klán nevére a **flottanyilvántartásban** (Klán, amíg nem vagy klánban), valamelyik **ranglistán** vagy egy **pilóta profilján**; a Kezelés fül **A klánoldal előnézete** gombja azt mutatja, hogyan látja a saját klánodat egy kívülálló pilóta. Az oldal ezt mutatja:
 
 - **A klánt**: a nevét és a címkéjét, a szintjét, a mostani pilótákat és hogy a szintje hányat fogad („2. szint · 14/25 pilóta”), a Vezért (a nevére kattintva megnyílik a profilja), a világát, hogyan csatlakoznak a pilóták (Nyitott, Jelentkezéssel vagy Csak meghívással), a **leírást** (legfeljebb 200 karakter, a Vezér vagy egy Alvezér írja) és a **Discord-linket** egy **Discord megnyitása** gombbal. Csak a `discord.gg` és a `discord.com/invite` linkek fogadhatók el, és a játék semmi mást nem nyit meg.
 - **Összesített pontok**: a klánban éppen lévő összes pilóta tapasztalati, becsület-, PvE- és PvP-rangpontja összeadva.
@@ -208,7 +208,7 @@ A chat **Klán** lapja ([Chatcsatornák](/wiki/03-Mechanics/Groups.md#chat-chann
 
 ## Napi vonal {#daily-line}
 
-Minden klán naponta egy **napi vonalat** kap: öt lépést, amelyeket az egész klán együtt, **sorrendben** teljesít. Az első négy küldetés: annyi idegen lelövése, annyi távolság megtétele, vagy néhány napon rajvezérek legyőzése. Az ötödik egy **klánőrző**, egy boss, akit megidézel és elpusztítasz. Nyisd meg a **Közösség › Klán** oldalt és a **Műveletek** fület, hogy lásd a mai vonalat, a nyitott lépést a sávjával, a saját részedet és a hátralévő időt.
+Minden klán naponta egy **napi vonalat** kap: öt lépést, amelyeket az egész klán együtt, **sorrendben** teljesít. Az első négy küldetés: annyi idegen lelövése, annyi távolság megtétele, vagy néhány napon rajvezérek legyőzése. Az ötödik egy **klánőrző**, egy boss, akit megidézel és elpusztítasz. Nyisd meg a **Klán** oldalt és a **Műveletek** fület, hogy lásd a mai vonalat, a nyitott lépést a sávjával, a saját részedet és a hátralévő időt.
 
 ### Az öt lépés {#the-five-steps}
 
@@ -470,7 +470,7 @@ A klánpontok a klánéi. Minden lépés, amelyet a klán befejez, növeli az eg
 | **Flotta Thulium** | 10 | +1% | +10% | Thulium lelövésekből és küldetésjutalmakból |
 | **Flotta kredit** | 10 | +1% | +10% | Kredit lelövésekből és küldetésjutalmakból |
 
-**Hol látod őket.** Repülés közben a **Boosterek** ablak a hajód bónuszait a boosterekkel együtt számolja: a **Flotta sebzés** a **Sebzés** kategória egy sora, a **Flotta Thulium** a **Thulium** kategóriáé, a **Flotta kredit** a **Kreditek** kategóriáé, és mindegyik beleszámít a kategória összegébe, így az összeg az, amit a hajód kap. Nyiss meg egy kategóriát, hogy lásd a sort: a bónuszát és, ahol egy booster az időzítőjét mutatja, a szintjét (Szint 3/10), mert a klánbónusznak nincs időzítője, és addig tart, amíg a klánban vagy. Vidd az egeret a sor fölé, hogy lásd, mire hat. Az a klán, amely még nem vett semmit, egy **Flottabónuszok** kártyát mutat ezzel: „A flottádnak még nincs bónusza”, a klán nélküli pilóta pedig nem lát kártyát. Az **Irányítópult** Boosterek kártyája ugyanezeket az összegeket mutatja a futó boosterek alatt, és egy pilóta profilja is listázza őket. A számok azt mutatják, amit a hajód alkalmaz, ahogy a szerver közli a játékkal, így egy szint, amelyet a tisztek épp most vettek, azonnal megjelenik. A 0.4.12-nél régebbi játék alkalmazza a bónuszokat, de ebből semmit sem mutat; a 0.4.27 előtt a bónuszok külön kártyán álltak, és kimaradtak az összegekből.
+**Hol látod őket.** Repülés közben a **Boosterek** ablak a hajód bónuszait a boosterekkel együtt számolja: a **Flotta sebzés** a **Sebzés** kategória egy sora, a **Flotta Thulium** a **Thulium** kategóriáé, a **Flotta kredit** a **Kreditek** kategóriáé, és mindegyik beleszámít a kategória összegébe, így az összeg az, amit a hajód kap. Nyiss meg egy kategóriát, hogy lásd a sort: a bónuszát és, ahol egy booster az időzítőjét mutatja, a szintjét (Szint 3/10), mert a klánbónusznak nincs időzítője, és addig tart, amíg a klánban vagy. Vidd az egeret a sor fölé, hogy lásd, mire hat. Az a klán, amely még nem vett semmit, egy **Flottabónuszok** kártyát mutat ezzel: „A flottádnak még nincs bónusza”, a klán nélküli pilóta pedig nem lát kártyát. Egy pilóta profilja is listázza őket. A számok azt mutatják, amit a hajód alkalmaz, ahogy a szerver közli a játékkal, így egy szint, amelyet a tisztek épp most vettek, azonnal megjelenik. A 0.4.12-nél régebbi játék alkalmazza a bónuszokat, de ebből semmit sem mutat; a 0.4.27 előtt a bónuszok külön kártyán álltak, és kimaradtak az összegekből.
 
 ### Árak {#boost-prices}
 

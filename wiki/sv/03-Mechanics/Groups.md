@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 61fa5f21bae46a15 -->
+<!-- wiki-i18n source: 138f7ace55e8e976 -->
 <!-- wiki-i18n title: Grupper -->
 # Grupper {#groups}
 
@@ -15,7 +15,7 @@ En grupp är upp till **10 piloter** som flyger tillsammans, från vilka koncern
 - **Stör ej** stänger av inbjudningar: klockan i gruppfönstrets titelrad, eller Inställningar › Allmänt › Grupper. Ingen kan bjuda in dig medan det är på, och du blir inte tillfrågad.
 - Den vars inbjudan accepteras först blir **ledare**. Ledaren bjuder in, tar bort medlemmar och gör en annan medlem till ledare. Vem som helst kan lämna. En grupp med en enda pilot upphör av sig själv. När ledaren lämnar leder den medlem som har varit med i gruppen längst.
 - Du är med i **en grupp i taget**. [Att byta koncern](/wiki/01-General/Getting-Started.md#changing-your-company) tar dig inte ur din grupp (du visas under din nya koncern); säsongens wipe gör det.
-- Om din anslutning bryts, eller du dockar och flyger ut igen, behålls din plats i **2 minuter**. En medlem som är borta längre än så tas bort. En serveruppdatering avslutar alla grupper: bjud in varandra igen.
+- Om din anslutning bryts, eller du dockar och börjar flyga igen, behålls din plats i **2 minuter**. En medlem som är borta längre än så tas bort. En serveruppdatering avslutar alla grupper: bjud in varandra igen.
 
 ## Se din grupp {#seeing-your-group}
 
@@ -83,7 +83,7 @@ Chattens regler är desamma som för varje rad: 200 tecken (kommandot och namnet
 
 På stationen är chatten ett **fält längst ned på varje sida**, så att inget som sägs går förbi medan du kontrollerar forskningen eller köper ammunition. Ihopfällt, vilket är hur det börjar, är det en rad högt: chattens namn, antalet rader du inte har läst (alla flikar tillsammans) och den senaste raden. **Klicka** på det för att öppna chatten. Öppet har det flikarna, historiken och inmatningsfältet från chattfönstret, med samma teckenräknare, paus och avvisningar under fältet, och du kan dra i dess övre kant för att göra det högre eller lägre. Klicka på dess titelrad eller tryck **Escape** för att fälla ihop det igen. **Enter** ger tangentbordet till fältet så länge fältet är öppet och inget annat textfält har det. En flik du tittar på räknas som läst.
 
-Det är samma chatt som fönstrets. Det som sägs medan du är dockad finns i fönstret efter att du startat, och det som sades i flykten finns i fältet när du dockar; **Dölj Global-chatten**, ignorerade piloter och rapporter fungerar likadant (högerklicka på ett namn). På stationen kan du skriva i **Global** och **Grupp** och skicka privata meddelanden. **Lokal** är en kartas kanal: dess flik visar vad som sades i flykten, och en rad som skrivs med `/l` skickas inte. En spelserver från före 0.4.21 kan inte ta emot en rad från stationen: fältet visar då bara chatten.
+Det är samma chatt som fönstrets. Det som sägs medan du är dockad finns i fönstret efter att du börjat flyga, och det som sades i flykten finns i fältet när du dockar; **Dölj Global-chatten**, ignorerade piloter och rapporter fungerar likadant (högerklicka på ett namn). På stationen kan du skriva i **Global** och **Grupp** och skicka privata meddelanden. **Lokal** är en kartas kanal: dess flik visar vad som sades i flykten, och en rad som skrivs med `/l` skickas inte. En spelserver från före 0.4.21 kan inte ta emot en rad från stationen: fältet visar då bara chatten.
 
 Om fältet är öppet och hur högt det är sparas till nästa gång. Stäng av det med **Chattfält på stationens sidor** under **Inställningar › Gränssnitt › Chatt**; chattfönstret i flykten påverkas inte.
 

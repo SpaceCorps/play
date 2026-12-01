@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 61fa5f21bae46a15 -->
+<!-- wiki-i18n source: 138f7ace55e8e976 -->
 <!-- wiki-i18n title: Grupos -->
 # Grupos {#groups}
 
@@ -15,7 +15,7 @@ Um grupo reúne até **10 pilotos** que voam juntos, de qualquer corporação: a
 - O **Não perturbe** desativa os convites: o sino na barra de título da janela do grupo, ou Configurações › Geral › Grupos. Enquanto ele estiver ativado, ninguém pode convidar você, e você nem é consultado.
 - Quem tiver o convite aceito primeiro se torna o **líder**. O líder convida, remove membros e torna outro membro o líder. Qualquer um pode sair. Um grupo de um só piloto se desfaz sozinho. Quando o líder sai, passa a liderar o membro que está há mais tempo no grupo.
 - Você está em **um grupo por vez**. [Mudar de corporação](/wiki/01-General/Getting-Started.md#changing-your-company) não tira você do grupo (você aparece sob a sua nova corporação); o reset da temporada tira.
-- Se a sua conexão cair, ou se você atracar e decolar de novo, o seu lugar é mantido por **2 minutos**. Um membro ausente por mais tempo que isso é removido. Uma atualização do servidor encerra todos os grupos: convidem-se de novo.
+- Se a sua conexão cair, ou se você atracar e iniciar um voo de novo, o seu lugar é mantido por **2 minutos**. Um membro ausente por mais tempo que isso é removido. Uma atualização do servidor encerra todos os grupos: convidem-se de novo.
 
 ## Vendo o seu grupo {#seeing-your-group}
 
@@ -83,7 +83,7 @@ As regras do chat são as mesmas de qualquer linha: 200 caracteres (o comando e 
 
 Na estação, o chat é uma **barra no pé de cada página**, para que nada do que se diz passe despercebido enquanto você confere a pesquisa ou compra munição. Recolhida, que é como começa, ela tem uma linha de altura: o nome do chat, o número de linhas que você não leu (todas as abas juntas) e a linha mais recente. **Clique** nela para abrir o chat. Aberta, ela tem as abas, o histórico e o campo de entrada da janela de chat, com o mesmo contador de caracteres, a mesma pausa e as mesmas recusas sob o campo; você pode arrastar a borda superior para deixá-la mais alta ou mais baixa. Clique na barra de título ou pressione **Escape** para recolhê-la de novo. **Enter** dá o teclado ao campo enquanto a barra está aberta e nenhum outro campo de texto o tem. Uma aba que você está olhando conta como lida.
 
-É o mesmo chat da janela. O que se diz enquanto você está acoplado está na janela depois que você lança a nave, e o que se disse em voo está na barra quando você acopla; **Ocultar o chat Global**, os pilotos ignorados e as denúncias funcionam do mesmo jeito (clique com o botão direito em um nome). Na estação você pode escrever em **Global** e em **Grupo** e enviar mensagens privadas. **Local** é o canal de um mapa: a aba dele mostra o que se disse em voo, e uma linha digitada com `/l` não é enviada. Um servidor de jogo anterior à 0.4.21 não consegue receber uma linha da estação: a barra então só mostra o chat.
+É o mesmo chat da janela. O que se diz enquanto você está acoplado está na janela depois que você começa a voar, e o que se disse em voo está na barra quando você acopla; **Ocultar o chat Global**, os pilotos ignorados e as denúncias funcionam do mesmo jeito (clique com o botão direito em um nome). Na estação você pode escrever em **Global** e em **Grupo** e enviar mensagens privadas. **Local** é o canal de um mapa: a aba dele mostra o que se disse em voo, e uma linha digitada com `/l` não é enviada. Um servidor de jogo anterior à 0.4.21 não consegue receber uma linha da estação: a barra então só mostra o chat.
 
 Se a barra está aberta e qual é a altura dela ficam guardados para a próxima vez. Desligue-a com **Barra de chat nas páginas da estação** em **Configurações › Interface › Chat**; a janela de chat em voo não muda.
 

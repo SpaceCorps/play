@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys sürüsü -->
 # Crystalys sürüsü {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Bu savaşın üç aşaması vardır ([nasıl işlediği](/wiki/03-Mechanics/Spec
 
 ## Ödüller ve ganimet {#rewards-and-drops}
 
-Boss Crystalys, olduğu savaşın karşılığını öder: onunla bir dakikalık savaş, en çok ödeyen uzaylı olan bir Crystalys ile bir dakikalık savaştan daha çok öder. Ödeme, onunla savaşan pilotlar arasında hasara göre bölüşülür ([patron öldürmesi nasıl öder](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Kutusu en çok hasar veren pilota aittir ve Cataclysite ile Quorvium içerir; ara sıra bir Power Core, bir Ancient Control Unit ya da Dark Matter, x3 ve x4 cephane ve Destansı roketler de çıkar. Guard gemileri az öder ve hiçbir şey düşürmez; onları öldürmek farm yapmanın yolu değildir, çünkü patronla birlikte geri gelirler.
+Boss Crystalys, olduğu savaşın karşılığını öder: onunla bir dakikalık savaş, en çok ödeyen uzaylı olan bir Crystalys ile bir dakikalık savaştan daha çok öder. Ödeme, onunla savaşan pilotlar arasında hasara göre bölüşülür ([patron öldürmesi nasıl öder](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Kutusu en çok hasar veren pilota aittir ve Cataclysite ile Quorvium içerir; her seferinde bir Ancient Control Unit, ara sıra bir Power Core ya da Dark Matter, x3 ve x4 cephane ve Destansı roketler de çıkar. Guard gemileri az öder ve hiçbir şey düşürmez; onları öldürmek farm yapmanın yolu değildir, çünkü patronla birlikte geri gelirler.
 
 ## Değerler {#the-numbers}
 

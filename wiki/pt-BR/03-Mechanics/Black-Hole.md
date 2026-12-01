@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7eff93dbf21a42a1 -->
+<!-- wiki-i18n source: 611f765de763d43a -->
 <!-- wiki-i18n title: Buraco negro -->
 # O buraco negro {#the-black-hole}
 
@@ -35,10 +35,10 @@ O buraco negro não tem o mesmo tamanho durante toda a temporada. Nas últimas *
 
 O que não muda é a dureza na mesma fração do caminho para dentro: uma nave a 3.600 unidades do centro, com o buraco em 1,8 vez, sente o que uma nave a 2.000 unidades sente num dia normal (uma atração de 96 unidades por segundo e 2 % do seu casco por segundo). O buraco crescido não é mais forte, é mais largo, e uma nave leva 1,8 vez mais tempo para atravessá-lo. O ponto sem retorno de cada nave fica 1,8 vez mais longe. Todas as distâncias desta página são do tamanho normal: multiplique-as pelo tamanho do buraco para ler o buraco crescido.
 
-- **Como você vê.** Nas últimas 72 horas, o Painel tem um cartão no alto, e a vista de voo uma etiqueta sobre o buraco negro, que contam regressivamente até o reset («Reset do universo em 1d 05:12:33») e dizem quantas vezes o seu tamanho o buraco tem agora; nos últimos cinco minutos, a contagem regressiva do próprio reset assume. A dica do minimapa nomeia os anéis do tamanho que o buraco tem agora.
+- **Como você vê.** Nas últimas 72 horas, o Início tem um cartão, e a vista de voo uma etiqueta sobre o buraco negro, que contam regressivamente até o reset («Reset do universo em 1d 05:12:33») e dizem quantas vezes o seu tamanho o buraco tem agora; nos últimos cinco minutos, a contagem regressiva do próprio reset assume. A dica do minimapa nomeia os anéis do tamanho que o buraco tem agora.
 - **Quando.** O tamanho depende só do relógio da temporada, então é o mesmo em todos os mundos. Enquanto um administrador mantém a temporada em um dia, nada está agendado e o buraco fica no tamanho normal; se o dia da temporada é movido, o buraco o acompanha na hora; a próxima temporada começa com um buraco normal.
 - **Os portais.** Os dois portais nos cantos de `DS-4`, a 17.000 unidades do centro, e o portal de cima, a 8.000 unidades do centro, ficam fora até da radiação crescida (7.200) e do anel de guiagem crescido (7.560). A rota do portal de cima a um portal de canto passa a 5.472 unidades do centro e fica dentro da radiação a partir de cerca de 50 horas antes do reset; a que liga os dois portais de canto (8.000 unidades no ponto mais próximo) continua livre.
-- **O resto do setor.** Os alienígenas nunca caçam, vagueiam nem aparecem dentro do anel de guiagem, então são empurrados para a frente dele, e nada é deixado dentro dele; com 1,8 vez o tamanho, ele cobre cerca de um terço do setor. Um piloto que sai do jogo dentro da radiação crescida, fora da atração, volta no lugar livre mais próximo do mapa, fora do anel. Um alienígena que o horizonte ou a radiação alcança é destruído, como uma nave. Uma ordem de movimento que cruzaria o anel é guiada ao redor dele; uma ordem que termina dentro do anel é cumprida como foi dada.
+- **O resto do setor.** Os alienígenas nunca caçam, vagueiam nem aparecem dentro do anel de guiagem, então são empurrados para a frente dele, e nada é deixado dentro dele; com 1,8 vez o tamanho, ele cobre cerca de um terço do setor. Um piloto que sai do jogo dentro da radiação crescida, fora da atração, volta no lugar livre mais próximo do mapa, fora do anel. Um alienígena que o horizonte ou a radiação alcança é destruído, como uma nave, exceto que um alienígena com mais de 1.000.000 de pontos de casco (um chefe, o Delta Crystalys) não sofre radiação nenhuma (a atração e o horizonte ainda o pegam). Uma ordem de movimento que cruzaria o anel é guiada ao redor dele; uma ordem que termina dentro do anel é cumprida como foi dada.
 
 ## Radiação {#radiation}
 

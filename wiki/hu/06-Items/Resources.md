@@ -737,7 +737,7 @@ Egy adag ércét az egész adagra számolják, felfelé kerekítve, és az adag 
 
 **Így szerezheted meg**
 
-- **Küldetések**: Angler-csapda (napi szerződés) 12; Őrizd a fényt (napi szerződés) 8; Leviathan-vadászat (napi szerződés) 12; Világítsd meg az utat (napi szerződés) 8; Mite-irtás (napi szerződés) 8; Fészekirtás (napi szerződés) 5; Revenant-vadászat (napi szerződés) 8; Shade-vadászat (napi szerződés) 12; Snuffer-irtás (napi szerződés) 5; Void-ritkítás (napi szerződés) 5.
+- **Küldetések**: Angler-csapda (napi szerződés) 18; Csillagkép (napi szerződés) 12; Hamis fények (napi szerződés) 18; Nehéz alvók (napi szerződés) 12; Őrizd a fényt (napi szerződés) 12; Leviathan-vadászat (napi szerződés) 18; Világítsd meg az utat (napi szerződés) 12; Hosszú őrjárat (napi szerződés) 8; Mite-irtás (napi szerződés) 12; Fészekirtás (napi szerződés) 8; Revenant-vadászat (napi szerződés) 12; Shade-vadászat (napi szerződés) 18; Snuffer-irtás (napi szerződés) 8; Void-ritkítás (napi szerződés) 8.
 - **A feketelyuk**: a Veszélyes szektor 4 közepén lévő feketelyuk eseményhorizontját átlépő [N.I.K.E.](/wiki/06-Items/Rockets.md) rakétát a lyuk elnyeli, és **1, 2 vagy 3** Dark Mattert ad vissza (átlagosan 2) a zónája peremén lévő ládákban, amelyek egyenként legfeljebb 1 Dark Mattert tartalmaznak, a középponttól 3 050–3 950 egységre. A ládák 60 másodpercig a tieid és a klánodé, és 240 másodpercig maradnak meg. Az a N.I.K.E., amely útközben hajóval találkozik, ehelyett azt találja el, és elhasználódik. Lásd: [Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md) és [A feketelyuk](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - A Dormant Swamp **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)**-e: a szezon 11. napjától ládáinak {{guide:spoils.box.chance=Dark Matter@Inert Mass}} része tartalmaz {{guide:spoils.box.amount=Dark Matter@Inert Mass}} egységet. A mocsár lövegei alatt él.
 - **Egyébként**: a Boltban nem kapható.
@@ -759,7 +759,7 @@ Egy adag ércét az egész adagra számolják, felfelé kerekítve, és az adag 
 
 **Így szerezheted meg**
 
-- **Küldetések**: Fekete dobozok (5. szint) 1; Első fény (5. szint) 1; A falakban (5. szint) 1; Tartsd őket égve (5. szint) 1; Lámpagyújtogató (5. szint) 1; Lámpásnapló (5. szint) 1; A vízbe fúltak (5. szint) 1; Az utolsó napló (5. szint) 1; A hosszú úszás (5. szint) 1; A torok (5. szint) 1; Angler-csapda (napi szerződés) 1; Leviathan-vadászat (napi szerződés) 1; Shade-vadászat (napi szerződés) 1.
+- **Küldetések**: Fekete dobozok (5. szint) 1; Első fény (5. szint) 1; A falakban (5. szint) 1; Tartsd őket égve (5. szint) 1; Lámpagyújtogató (5. szint) 1; Lámpásnapló (5. szint) 1; A vízbe fúltak (5. szint) 2; Az utolsó napló (5. szint) 2; A hosszú úszás (5. szint) 2; A torok (5. szint) 1; Angler-csapda (napi szerződés) 1; Hamis fények (napi szerződés) 1; Leviathan-vadászat (napi szerződés) 1; Shade-vadászat (napi szerződés) 1.
 - **Gyártás**: 5 Dark Matter, 1 Orvium Reinforced Plate és 1 Velkonite Reinforced Plate felhasználásával préselik; költsége: 250 Thulium és 120 másodperc. Az idegenek nem dobják.
 - **Egyébként**: a Boltban nem kapható.
 
@@ -1074,7 +1074,7 @@ A tapasztalat és a becsület pontszám, nem pénz: semmit nem vásárolnak vel�
 Ezek egy energiával ellátott állomás értékei: az energiahiány minden farmot és gyűjtőt leállít, és egy modul nem fejleszthető a Mag fölé, amelynek legmagasabb szintje 20 (lásd: [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **[Klán](/wiki/03-Mechanics/Clans.md)-kifizetések**: a klán vezetői kreditet fizethetnek ki a klánbankból a tagoknak.
-- **Bónuszkódok**: egy eseményen vagy a Discordunkon kiosztott kód kreditet adhat, nyersanyagot, felszerelést, boostert vagy akár hajót is. Add meg a Thulium oldal Bónuszkód kártyáján; minden kód pilótánként egyszer működik.
+- **Bónuszkódok**: egy eseményen vagy a Discordunkon kiosztott kód kreditet adhat, nyersanyagot, felszerelést, boostert vagy akár hajót is. Add meg a Támogatás › Prémium Bónuszkód kártyáján (a Steam- és a telefonos változatban Támogatás › Bónuszkód); minden kód pilótánként egyszer működik.
 
 **Mire jó**
 
@@ -1106,7 +1106,7 @@ Ezek egy energiával ellátott állomás értékei: az energiahiány minden farm
 
 Ezek egy energiával ellátott állomás értékei: az energiahiány minden farmot és gyűjtőt leállít, és egy modul nem fejleszthető a Mag fölé, amelynek legmagasabb szintje 20 (lásd: [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Bónuszkódok**: egy eseményen vagy a Discordunkon kiosztott kód Thuliumot adhat, nyersanyagot, felszerelést, boostert vagy akár hajót is. Add meg a Thulium oldal Bónuszkód kártyáján; minden kód pilótánként egyszer működik.
+- **Bónuszkódok**: egy eseményen vagy a Discordunkon kiosztott kód Thuliumot adhat, nyersanyagot, felszerelést, boostert vagy akár hajót is. Add meg a Támogatás › Prémium Bónuszkód kártyáján (a Steam- és a telefonos változatban Támogatás › Bónuszkód); minden kód pilótánként egyszer működik.
 
 **Mire jó**
 

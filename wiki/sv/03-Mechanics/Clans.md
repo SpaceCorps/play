@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Klaner -->
 # Klaner {#clans}
 
@@ -208,7 +208,7 @@ Fliken **Klan** i chatten ([Chattkanaler](/wiki/03-Mechanics/Groups.md#chat-chan
 
 ## Dagslinje {#daily-line}
 
-Varje klan får en **dagslinje** per dag: fem steg som hela klanen gör tillsammans, **i ordning**. De fyra första är uppdrag: skjuta ned så många utomjordingar, flyga så långt eller, vissa dagar, fälla svärmbossar. Det femte är en **klanväktare**, en boss som du kallar fram och förgör. Öppna **Gemenskap › Klan** och fliken **Operationer** för att se dagens linje, det öppna steget med sin stapel, din egen andel och tiden som är kvar.
+Varje klan får en **dagslinje** per dag: fem steg som hela klanen gör tillsammans, **i ordning**. De fyra första är uppdrag: skjuta ned så många utomjordingar, flyga så långt eller, vissa dagar, fälla svärmbossar. Det femte är en **klanväktare**, en boss som du kallar fram och förgör. Öppna **Klan** och fliken **Operationer** för att se dagens linje, det öppna steget med sin stapel, din egen andel och tiden som är kvar.
 
 ### De fem stegen {#the-five-steps}
 
@@ -470,7 +470,7 @@ Klanpoängen tillhör klanen. Varje steg som klanen gör klart ökar dess saldo.
 | **Flott-Thulium** | 10 | +1 % | +10 % | Thulium från nedskjutningar och uppdragsbelöningar |
 | **Flottkrediter** | 10 | +1 % | +10 % | Krediter från nedskjutningar och uppdragsbelöningar |
 
-**Var du ser dem.** Under flygning räknar fönstret **Boosters** de bonusar ditt skepp har tillsammans med boostersen: **Flottskada** är en rad i kategorin **Skada**, **Flott-Thulium** en i **Thulium**, **Flottkrediter** en i **Krediter**, och var och en ingår i kategorins summa, så summan är vad ditt skepp får. Öppna en kategori för att se raden: dess värde och, där en booster visar sin timer, dess nivå (Nivå 3/10), eftersom en klanbonus saknar timer och gäller så länge du är med i klanen. För musen över raden för att se vad den verkar på. En klan som inte köpt något än visar ett kort **Flottbonusar** med ”Din flotta har inga bonusar än”, och en pilot utan klan ser inget kort. **Översiktens** Boosters-kort visar samma summor under de pågående boostersen, och en pilots profil listar dem också. Siffrorna är vad ditt skepp tillämpar, så som servern säger det till spelet, så en nivå som officerarna just köpt syns direkt. Ett spel äldre än 0.4.12 tillämpar bonusarna men visar inget av detta; före 0.4.27 satt bonusarna på ett eget kort och räknades inte med i summorna.
+**Var du ser dem.** Under flygning räknar fönstret **Boosters** de bonusar ditt skepp har tillsammans med boostersen: **Flottskada** är en rad i kategorin **Skada**, **Flott-Thulium** en i **Thulium**, **Flottkrediter** en i **Krediter**, och var och en ingår i kategorins summa, så summan är vad ditt skepp får. Öppna en kategori för att se raden: dess värde och, där en booster visar sin timer, dess nivå (Nivå 3/10), eftersom en klanbonus saknar timer och gäller så länge du är med i klanen. För musen över raden för att se vad den verkar på. En klan som inte köpt något än visar ett kort **Flottbonusar** med ”Din flotta har inga bonusar än”, och en pilot utan klan ser inget kort. En pilots profil listar dem också. Siffrorna är vad ditt skepp tillämpar, så som servern säger det till spelet, så en nivå som officerarna just köpt syns direkt. Ett spel äldre än 0.4.12 tillämpar bonusarna men visar inget av detta; före 0.4.27 satt bonusarna på ett eget kort och räknades inte med i summorna.
 
 ### Priser {#boost-prices}
 

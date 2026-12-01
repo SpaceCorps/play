@@ -120,7 +120,7 @@ Uyarı sırasında etrafındaki zeminde bir halka büyür. Halka dolunca içinde
 
 ### Perde {#veil}
 
-6 sn / 8 sn (γ / δ) boyunca ondan 700 birimden uzaktaki bir gemi ona kilitlenemez ve elindeki kilit kaybolur. Bundan yakınsa her zamanki gibi görülür. Savaşmaya devam eder ve patlama yine ona zarar verir.
+6 sn / 8 sn (γ / δ) boyunca ondan 700 birimden uzaktaki bir gemi ona kilitlenemez. Bundan yakınsa her zamanki gibi görülür. Gemide zaten olan kilit kalır, geminin lazerleri gemi yaklaşana ya da Perde bitene kadar ateşi tutar, sonra kendiliğinden yeniden ateşler. Savaşmaya devam eder ve patlama yine ona zarar verir.
 
 - **Uyarı**: yok, hemen başlar.
 - **Geminin üzerindeki sözcük**: GİZLENİYOR

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Pilotenfertigkeiten -->
 # Pilotenfertigkeiten {#pilot-skills}
 
@@ -124,7 +124,7 @@ Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen
 - **Raketen.** Raketentechnik ändert den Schaden jeder Rakete und die Chance, dass eine ein Blindgänger ist ([Raketentechnik](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Treffer einstecken.** Zähigkeit nimmt von jedem Treffer, den du einsteckst, einen Anteil ab, Ausweichen erhöht die Chance, dass ein direkter Treffer nichts bewirkt, und Schildtechnik erhöht den Anteil eines Treffers, den deine Schilde nehmen, und lässt dein Schild schneller aufladen ([Kampf](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Masse erhöht deine Hülle.
 - **Heilung.** Heilung macht die Heilungen deiner eigenen Ausrüstung stärker: die Reparatur deiner Repair Drone, eine Emergency Repair sowie den Heal Pod, den Channel Heal und den Channel Shield, die du einsetzt ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Auf der Miyuki haben diese drei Fähigkeiten außerdem eine kürzere Wartezeit. Sie trainiert an der Hülle, die deine Heilungen wiederherstellen; die Heilung eines Schiffs in einer Schutzzone zählt nicht. Die Support Rocket heilt auf jedem Level immer dieselbe feste Menge und zahlt trotzdem EP für Heilung.
-- **Tarnung.** Tarnung verkürzt die Wartezeit, nachdem eine Tarnung endet, bei einer Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) und beim Chameleon ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md)). Sie trainiert an den Sekunden, die du getarnt verbringst; in einer Schutzzone zählt keine, ebenso wenig ohne Befehle von dir, solange dein Schiff nicht zu dem Ort fliegt, den du angegeben hast (ein Flug zählt bis zu 5 Minuten nach deinem letzten Befehl).
+- **Tarnung.** Tarnung verkürzt die Wartezeit, nachdem eine Tarnung endet, bei einer Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) und beim Chameleon ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md)). Sie trainiert an den Sekunden, die du getarnt verbringst; in einer Schutzzone zählt keine. Jeder Flug zählt, ganz ohne Befehl, auch wenn etwas dein Schiff mitzieht; ein Schiff, das an seinem Platz bleibt, zählt nur, solange du Befehle gibst.
 - **Fähigkeiten.** Reflexe verkürzen die Abklingzeit deiner Fähigkeiten, und Taktik lässt sie länger wirken ([Fähigkeiten](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotage verstärkt die Gifte.
 - **Minen.** Sabotage erhöht den Schaden einer Mine, und Treffsicherheit wirft sie schneller und weiter ([Extras](/wiki/06-Items/Extras.md#mine)).
 - **Tempo.** Triebwerkstheorie erhöht dein Tempo, zusätzlich zu den Triebwerken und einem Afterburner ([Tempo](/wiki/03-Mechanics/Speed.md)). Außerdem mildert sie eine Verlangsamung: Eine Freeze Rocket oder das Slow eines Recon nimmt dir weniger Tempo.
@@ -163,12 +163,13 @@ Die Tabelle nennt, was EP bringt, Wert für Wert. Die EP gelten für jede Einhei
 | **Treffsicherheit** (Reflexe) | Je Treffer einer Salve mit anderer Munition als dem einfachen x1 (×1,5 in den ersten 10 min jeder Munitionsart in einer Uhrzeitstunde) | 0,1 | 3.000 Treffer pro Stunde |
 |  | Je Treffer einer Mine und je Sekunde, die ein Feind in deiner Energetic Wall verbringt | 0,1 |  |
 | **Sabotage** (Reflexe) | Je Treffer einer Mine und je Sekunde, die ein Feind in deiner Energetic Wall verbringt | 0,5 | 1.200 EP pro Stunde |
-|  | Je Sekunde, die ein Gift von dir auf einem Feind wirkt | 0,05 |  |
+|  | Je Sekunde, die ein Gift von dir auf einem Feind wirkt | 0,3333 |  |
+|  | Je Mine, die du wirfst (einmal bezahlt, wenn der Wurf angenommen wird) | 5 |  |
 | **Ausweichen** (Reflexe) | Je feindlichen Angriff auf dich, der danebengeht oder dem du ausweichst | 1 | 600 EP pro Stunde |
 | **Taktik** (Reflexe) | Je Fähigkeit, die du mit einem Feind in Laserreichweite drückst | 2 | 600 EP pro Stunde |
 | **Schildtechnik** (Zähigkeit) | Je 1 % deiner maximalen Schildpunkte, die Treffer von Feinden aufnehmen | 0,2 | 300 EP pro Stunde |
 | **Heilung** (Masse) | Je 1 % der maximalen Hülle eines Schiffs, die eine Heilung von dir wiederherstellt | 0,2 | 300 EP pro Stunde |
-| **Tarnung** (Reflexe) | Je Sekunde, die du getarnt verbringst, mit einem Befehl in den letzten 1 min oder solange dein Schiff zu dem Ort fliegt, den du angegeben hast (bis zu 5 min nach deinem letzten Befehl), außerhalb von Schutzzonen | 0,1 | Keine |
+| **Tarnung** (Reflexe) | Je Sekunde, die du getarnt verbringst, mit einem Befehl in den letzten 1 min oder solange dein Schiff fliegt, außerhalb von Schutzzonen | 0,1 | Keine |
 | **Strahlungstechnik** (Zähigkeit) | Je Sekunde in einem Strahlungsband | 0,2 | Keine |
 |  | Je 1 % deiner maximalen Hülle, den die Strahlung nimmt | 1 |  |
 | **Triebwerkstheorie** (Masse) | Je Sekunde Flug über 80 % der Geschwindigkeit deines Schiffs, doppelt so viel unter einem Afterburner | 0,1 | Keine |
@@ -177,7 +178,7 @@ Die Tabelle nennt, was EP bringt, Wert für Wert. Die EP gelten für jede Einhei
 | **Gewinnung** (Instinkt) | Je Ressourceneinheit, die dein Skylab herstellt, ausgezahlt beim Einsammeln | 0,1 | Keine |
 | **Logistik** (Masse) | Je Ressourceneinheit, die du in die Bank des Skylab einzahlst | 0,05 | Keine |
 | **Fertigung** (Reflexe) | Je Sekunde Herstellungszeit, die du abschließt, ausgezahlt beim Einsammeln | 0,1 | Keine |
-| **Handel** (Instinkt) | Je Handel in der Auktion oder im Shop, gezählt als der dekadische Logarithmus von 1 plus seinem Wert in Credits (ein Thulium ist so viel wert, wie die Auktion es bewertet) | 2 | 600 EP pro Stunde |
+| **Handel** (Instinkt) | Je 10.000 Credits Wert eines Handels in der Auktion oder im Shop, wobei ein Handel höchstens 1.000.000 Credits zählt (ein Thulium ist so viel wert, wie die Auktion es bewertet) | 1 | 600 EP pro Stunde |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Ein Level kostet mehr EP als das davor, um einen festen Anteil, die ersten Level
 
 ## Die Seite Pilotenfertigkeiten {#the-pilot-skills-page}
 
-Die Seite **Pilotenfertigkeiten** ist eine Seite der Station mit einer eigenen Zeile in der Seitenleiste. Sie ist ein Blatt für den ganzen Baum: Die Attribute und die fünf Gruppen von Fertigkeiten sind **Karten**, die nebeneinander liegen (drei auf einem breiten Bildschirm, auf einem schmalen weniger; hat das Blatt Platz für vier Spalten, stehen die sechs Fertigkeiten von Kampf in zwei Spalten innerhalb ihrer Karte). Eine Fertigkeit ist eine Zeile mit einem Symbol auf einer Kachel links, ihrem Namen und ihrem Level in einem **Ring** am rechten Rand, der sich füllt, wie die EP des Levels wachsen. Kachel und Ring tragen die Farbe des Attributs, das die Fertigkeit bestimmt (Masse grün, Zähigkeit blau, Reflexe gold, Instinkt violett), der Baum lässt sich also an den Farben ablesen. Eine Fertigkeit, die noch keine EP verdient hat, ist grau und hat einen Strich als Level in einem leeren Ring (Lasertechnik und Raketentechnik zeigen ihr Level immer). Halte den Mauszeiger auf eine Zeile, um zu sehen, was die Fertigkeit tut, welches Attribut sie bestimmt oder welche Fertigkeiten es trainiert, ihre EP und was sie wachsen lässt; das Attribut, das sie bestimmt, oder die Fertigkeiten, die es trainiert, leuchten dabei auf.
+Die Seite **Pilotenfertigkeiten** ist eine Seite der Station, der erste Reiter der Zeile **Pilot** in der Seitenleiste. Sie ist ein Blatt für den ganzen Baum: Die Attribute und die fünf Gruppen von Fertigkeiten sind **Karten**, die nebeneinander liegen (drei auf einem breiten Bildschirm, auf einem schmalen weniger; hat das Blatt Platz für vier Spalten, stehen die sechs Fertigkeiten von Kampf in zwei Spalten innerhalb ihrer Karte). Eine Fertigkeit ist eine Zeile mit einem Symbol auf einer Kachel links, ihrem Namen und ihrem Level in einem **Ring** am rechten Rand, der sich füllt, wie die EP des Levels wachsen. Kachel und Ring tragen die Farbe des Attributs, das die Fertigkeit bestimmt (Masse grün, Zähigkeit blau, Reflexe gold, Instinkt violett), der Baum lässt sich also an den Farben ablesen. Eine Fertigkeit, die noch keine EP verdient hat, ist grau und hat einen Strich als Level in einem leeren Ring (Lasertechnik und Raketentechnik zeigen ihr Level immer). Halte den Mauszeiger auf eine Zeile, um zu sehen, was die Fertigkeit tut, welches Attribut sie bestimmt oder welche Fertigkeiten es trainiert, ihre EP und was sie wachsen lässt; das Attribut, das sie bestimmt, oder die Fertigkeiten, die es trainiert, leuchten dabei auf.
 
 Die Details einer Fertigkeit sind dieselben Worte, die EP-Leiste und ein Regler, um jedes Level von 1 bis zum letzten vorab anzusehen, mit einer kleinen Tabelle, was die Fertigkeit auf Level 1, auf deinem Level jetzt, auf dem Level, das du ansiehst, und auf dem letzten Level ändert. **Auf einer Seite, die breit genug ist** (die beiden Hälften der Details stehen dann nebeneinander), stehen die Details der gewählten Fertigkeit immer am Fuß der Seite: die erste Fertigkeit des Blatts, bis du eine andere anklickst, dann die angeklickte. Ein Klick wählt aus, es gibt keine Schaltfläche zum Schließen, und Esc schließt sie nicht. **Auf einer schmaleren Seite und im Flugfenster** öffnet ein Klick auf eine Zeile die Details stattdessen als Streifen unter ihrer Reihe von Karten, immer nur für eine Fertigkeit: Klicke die Zeile erneut an, nutze die Schaltfläche zum Schließen oder drücke Esc, um ihn wegzulegen. Die Zeile in der Seitenleiste trägt ein Abzeichen, wenn eine Fertigkeit aufgestiegen ist, seit du die Seite zuletzt geöffnet hast, und eine Karte im Booster-Fenster fasst zusammen, was deine Fertigkeiten ändern.
 

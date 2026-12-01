@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Competenze del pilota -->
 # Competenze del pilota {#pilot-skills}
 
@@ -124,7 +124,7 @@ Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bo
 - **Razzi.** La Tecnica dei razzi cambia il danno di ogni razzo e la probabilità che uno sia un fallimento ([Tecnica dei razzi](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Subire colpi.** La Tenacia toglie una parte a ogni colpo che subisci, l’Evasione aumenta la probabilità che un colpo diretto non faccia nulla e la Tecnologia degli scudi aumenta la quota di un colpo che prendono i tuoi scudi e fa ricaricare più in fretta il tuo scudo ([Combattimento](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Massa aumenta il tuo scafo.
 - **Guarigione.** La Guarigione rende più forti le cure del tuo equipaggiamento: la riparazione del tuo Repair Drone, una Emergency Repair, più il Heal Pod, il Channel Heal e il Channel Shield che usi ([Abilità](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sul Miyuki queste tre abilità aspettano anche meno tra un uso e l’altro. Si allena con lo scafo che le tue cure ripristinano; curare una nave in una zona sicura non conta. Il Support Rocket cura sempre la stessa quantità fissa, a qualsiasi livello, e dà comunque XP di Guarigione.
-- **Occultamento.** Furtività accorcia l’attesa quando un occultamento finisce, per una Cloaking CPU ([Extra](/wiki/06-Items/Extras.md#cloaking-cpu)) e per il Chameleon ([Abilità](/wiki/03-Mechanics/Abilities.md)). Si allena con i secondi passati occultato; nessuno conta in una zona sicura o mentre non dai ordini e la tua nave non sta volando verso il punto in cui l’hai mandata (un volo conta fino a 5 minuti dopo il tuo ultimo ordine).
+- **Occultamento.** Furtività accorcia l’attesa quando un occultamento finisce, per una Cloaking CPU ([Extra](/wiki/06-Items/Extras.md#cloaking-cpu)) e per il Chameleon ([Abilità](/wiki/03-Mechanics/Abilities.md)). Si allena con i secondi passati occultato; nessuno conta in una zona sicura. Conta ogni volo, senza bisogno di ordini, anche mentre qualcosa trascina la tua nave; una nave che resta ferma conta solo finché dai ordini.
 - **Abilità.** I Riflessi accorciano il tempo di ricarica delle tue abilità e la Tattica le fa durare di più ([Abilità](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Il Sabotaggio rafforza i veleni.
 - **Mine.** Il Sabotaggio aumenta il danno di una Mine, e la Mira la lancia più veloce e più lontano ([Extra](/wiki/06-Items/Extras.md#mine)).
 - **Velocità.** La Teoria dei propulsori si aggiunge alla tua velocità, oltre ai motori e a un Afterburner ([Velocità](/wiki/03-Mechanics/Speed.md)). Attenua anche un rallentamento: un Freeze Rocket o lo Slow di un Recon ti toglie meno velocità.
@@ -163,12 +163,13 @@ La tabella elenca cosa paga XP, statistica per statistica. L’XP è per ogni un
 | **Mira** (Riflessi) | Ogni colpo di una raffica sparata con munizioni diverse dalle semplici x1 (×1,5 per i primi 10 min di ogni tipo di munizioni in un’ora dell’orologio) | 0,1 | 3.000 colpi all’ora |
 |  | Ogni colpo di una Mine, e ogni secondo che un nemico passa nel tuo Energetic Wall | 0,1 |  |
 | **Sabotaggio** (Riflessi) | Ogni colpo di una Mine, e ogni secondo che un nemico passa nel tuo Energetic Wall | 0,5 | 1.200 XP all’ora |
-|  | Ogni secondo in cui un tuo veleno agisce su un nemico | 0,05 |  |
+|  | Ogni secondo in cui un tuo veleno agisce su un nemico | 0,3333 |  |
+|  | Ogni Mine che lanci (pagata una volta, quando il lancio viene accettato) | 5 |  |
 | **Evasione** (Riflessi) | Ogni attacco ostile contro di te che manca o viene schivato | 1 | 600 XP all’ora |
 | **Tattica** (Riflessi) | Ogni abilità che premi con un ostile nella portata del laser | 2 | 600 XP all’ora |
 | **Tecnologia degli scudi** (Tenacia) | Ogni 1 % del tuo scudo massimo consumato dai colpi nemici | 0,2 | 300 XP all’ora |
 | **Guarigione** (Massa) | Ogni 1 % dello scafo massimo di una nave che una tua cura ripristina | 0,2 | 300 XP all’ora |
-| **Furtività** (Riflessi) | Ogni secondo passato occultato con un ordine dato negli ultimi 1 min o mentre la tua nave vola verso il punto in cui l’hai mandata (fino a 5 min dopo il tuo ultimo ordine), fuori dalle zone sicure | 0,1 | Nessuno |
+| **Furtività** (Riflessi) | Ogni secondo passato occultato con un ordine dato negli ultimi 1 min o mentre la tua nave vola, fuori dalle zone sicure | 0,1 | Nessuno |
 | **Tecnica antiradiazioni** (Tenacia) | Ogni secondo dentro una banda di radiazioni | 0,2 | Nessuno |
 |  | Ogni 1 % del tuo scafo massimo che le radiazioni tolgono | 1 |  |
 | **Teoria dei propulsori** (Massa) | Ogni secondo volato oltre il 80% della velocità della tua nave, il doppio sotto un Afterburner | 0,1 | Nessuno |
@@ -177,7 +178,7 @@ La tabella elenca cosa paga XP, statistica per statistica. L’XP è per ogni un
 | **Estrazione** (Istinto) | Ogni unità di risorsa che il tuo Skylab produce, pagata alla raccolta | 0,1 | Nessuno |
 | **Logistica** (Massa) | Ogni unità di risorsa che depositi nella banca dello Skylab | 0,05 | Nessuno |
 | **Fabbricazione** (Riflessi) | Ogni secondo di tempo di fabbricazione che completi, pagato alla raccolta | 0,1 | Nessuno |
-| **Commercio** (Istinto) | Ogni scambio all’Asta o al Negozio, contato come il logaritmo decimale di 1 più il suo valore in Crediti (un Thulium vale quanto lo valuta l’Asta) | 2 | 600 XP all’ora |
+| **Commercio** (Istinto) | Ogni 10.000 Crediti di valore di uno scambio all’Asta o al Negozio, contando al massimo 1.000.000 Crediti per scambio (un Thulium vale quanto lo valuta l’Asta) | 1 | 600 XP all’ora |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Un livello costa più XP del precedente, di una quota fissa, quindi i primi live
 
 ## La pagina Competenze del pilota {#the-pilot-skills-page}
 
-La pagina **Competenze del pilota** è una pagina della stazione, con una riga tutta sua nella barra laterale. È un foglio di tutto l’albero: gli attributi e i cinque gruppi di competenze sono **schede** affiancate (tre su uno schermo largo, meno su uno stretto; quando il foglio ha spazio per quattro colonne, le sei competenze di Combattimento stanno su due colonne dentro la loro scheda). Una competenza è una riga con un’icona su una tessera a sinistra, il suo nome e il suo livello in un **anello** al bordo destro che si riempie man mano che cresce l’XP del livello. La tessera e l’anello portano il colore dell’attributo che governa la competenza (Massa verde, Tenacia blu, Riflessi oro, Istinto viola), così l’albero si legge dai colori. Una competenza che non ha ancora guadagnato XP è grigia, con un trattino al posto del livello in un anello vuoto (Tecnica laser e Tecnica dei razzi mostrano sempre il loro). Fermati con il puntatore su una riga per vedere cosa fa la competenza, quale attributo la governa o quali competenze allena, il suo XP e cosa la fa crescere; nel frattempo si illumina l’attributo che la governa, o le competenze che allena.
+La pagina **Competenze del pilota** è una pagina della stazione, la prima scheda della riga **Pilota** nella barra laterale. È un foglio di tutto l’albero: gli attributi e i cinque gruppi di competenze sono **schede** affiancate (tre su uno schermo largo, meno su uno stretto; quando il foglio ha spazio per quattro colonne, le sei competenze di Combattimento stanno su due colonne dentro la loro scheda). Una competenza è una riga con un’icona su una tessera a sinistra, il suo nome e il suo livello in un **anello** al bordo destro che si riempie man mano che cresce l’XP del livello. La tessera e l’anello portano il colore dell’attributo che governa la competenza (Massa verde, Tenacia blu, Riflessi oro, Istinto viola), così l’albero si legge dai colori. Una competenza che non ha ancora guadagnato XP è grigia, con un trattino al posto del livello in un anello vuoto (Tecnica laser e Tecnica dei razzi mostrano sempre il loro). Fermati con il puntatore su una riga per vedere cosa fa la competenza, quale attributo la governa o quali competenze allena, il suo XP e cosa la fa crescere; nel frattempo si illumina l’attributo che la governa, o le competenze che allena.
 
 I dettagli di una competenza sono le stesse parole, la barra dell’XP e un cursore per vedere in anteprima qualsiasi livello dal 1 all’ultimo, con una piccola tabella di ciò che la competenza cambia al livello 1, al tuo livello attuale, al livello in anteprima e all’ultimo livello. **In una pagina abbastanza larga** (le due metà dei dettagli stanno allora una accanto all’altra) i dettagli della competenza selezionata stanno sempre in fondo alla pagina: la prima competenza del foglio finché non ne scegli un’altra, poi quella che hai scelto. Un clic seleziona, non c’è un pulsante di chiusura e Esc non li chiude. **In una pagina più stretta e nella finestra di volo** un clic su una riga apre invece i dettagli come una striscia sotto la sua fila di schede, per una sola competenza alla volta: fai di nuovo clic sulla riga, usa il pulsante di chiusura o premi Esc per metterla via. La riga nella barra laterale porta un badge quando una competenza è salita di livello da quando hai aperto la pagina l’ultima volta, e una scheda della finestra dei Booster riassume ciò che le tue competenze cambiano.
 

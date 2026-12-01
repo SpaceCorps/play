@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: f77c8c8ae352b4a0 -->
+<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
 <!-- wiki-i18n title: Servrar -->
 # Servrar {#servers}
 
-<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; servrar; server; serverlista; regional server; hemserver; region; nordamerika; asien; europa; fördröjning; flyg ut; docka; tillbaka till basen; hämta hem mitt skepp; kan inte nås; full; uppdateras; underhåll; endast personal -->
+<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; servrar; server; serverlista; regional server; hemserver; region; nordamerika; asien; europa; fördröjning; flyg ut; spela; docka; tillbaka till basen; hämta hem mitt skepp; kan inte nås; full; uppdateras; underhåll; endast personal -->
 
 SpaceCorps körs på tre spelservrar: **Helsinki** (Europa), **Singapore** (Asien) och **US East** (Nordamerika). Helsinki är **hemservern**: ditt konto, din station, ditt skepp, dina föremål och dina belöningar finns där. Singapore och US East är **regionala servrar**: du kan flyga från dem för att vara närmare spelet och få kortare fördröjning, och flygningen skickas hem till Helsinki när du dockar. Varje server har sin egen himmel och sina egna piloter; reglerna, utomjordingarna, svärmarna och säsongsklockan är desamma på alla.
 
@@ -17,7 +17,7 @@ SpaceCorps körs på tre spelservrar: **Helsinki** (Europa), **Singapore** (Asie
 
 ## Så går en flygning från en regional server till {#how-a-flight-goes}
 
-1. **Flyg ut.** Välj servern i listan ([nedan](#choosing-a-server)) och tryck på Flyg ut. Hemservern skickar dig till den regionala servern, och ditt skepp är där som det står på din station i just det ögonblicket.
+1. **Spela.** Välj servern i listan ([nedan](#choosing-a-server)) och tryck på Spela. Hemservern skickar dig till den regionala servern, och ditt skepp är där som det står på din station i just det ögonblicket.
 2. **Flyg.** Du strider, bryter och plundrar som överallt annars. Det du tjänar stannar tills vidare på den regionala servern: krediter, Thulium, erfarenhet, heder, din statistik och erfarenheten hos dina drönare, husdjur och pilotfärdigheter. Ungefär var **30:e sekund** skickas det hem till Helsinki, så att lite går förlorat om något går fel.
 3. **Docka.** När du dockar (**Tillbaka till basen**, eller en dockning vid en station) tar flygningen slut, resten av det du tjänat skickas hem och du är tillbaka på din station. Dina rankingpoäng, grader och topplistor räknas ut i Helsinki, så de rör sig när du dockar, inte under flygningen.
 
@@ -42,26 +42,26 @@ Om spelet stängs eller anslutningen bryts väntar den regionala servern på dig
 
 ## Välja en server {#choosing-a-server}
 
-Listan **Servrar** finns på inloggningsskärmen och på utflygningsbladet. Varje rad har serverns namn och region (Europa, Asien, Nordamerika), dess **Ping** (hur lång tid en anslutning dit tar: ju lägre, desto närmare), hur många som är **I flykt** där och dess **Status**. Klicka på en rad för att välja den: valet kommer ihåg på den här datorn, och Flyg ut flyger därifrån. Om servern du valde inte är öppen när du flyger ut flyger du från Helsinki i stället, och spelet säger det. En regional server tar emot 60 piloter åt gången.
+Listan **Servrar** finns på inloggningsskärmen och på bladet Spela. Varje rad har serverns namn och region (Europa, Asien, Nordamerika), dess **Ping** (hur lång tid en anslutning dit tar: ju lägre, desto närmare), hur många som är **I flykt** där och dess **Status**. Klicka på en rad för att välja den: valet kommer ihåg på den här datorn, och Spela flyger därifrån. Om servern du valde inte är öppen när du trycker på Spela flyger du från Helsinki i stället, och spelet säger det. En regional server tar emot 60 piloter åt gången.
 
 ### Statusorden {#status-words}
 
 | Status | Vad den betyder |
 | :--- | :--- |
-| Öppen | du kan flyga ut därifrån |
+| Öppen | du kan flyga därifrån |
 | Full | alla platser är tagna: försök igen om en stund, eller välj en annan server |
 | Uppdateras, Håller på att uppdateras | servern är på en annan version av spelet medan en uppdatering är på väg: vänta en stund |
 | Uppdatera spelet | servern kör en nyare version än ditt spel: uppdatera spelet |
 | Nere | servern svarar inte Helsinki just nu: försök igen senare |
-| Underhåll | ingen kan flyga ut därifrån just nu: en wipe räknar ner, eller servern är avstängd för arbete |
+| Underhåll | ingen kan flyga därifrån just nu: en wipe räknar ner, eller servern är avstängd för arbete |
 | Endast personal | inte öppen för spelare än |
 | Kan inte nås | din dator kan inte nå den: se nedan |
 
 ## När en server inte kan nås {#unreachable}
 
-**Kan inte nås** betyder att din dator inte kunde ansluta till den servern, och orden inom parentes (i radens tips och i meddelandet när en utflygning misslyckas) säger hur: dess namn hittades inte, den svarade inte i tid, den avvisade anslutningen eller den säkra anslutningen misslyckades. Vissa nätverk blockerar en servers adress, och en server kan vara nåbar för en pilot och inte för en annan. **Flyg från Helsinki under tiden**: inget går förlorat, och din station finns där. Om det fortsätter att hända, berätta vilken server, orden inom parentes och vilket land du spelar från; det visar oss vad som ska fixas.
+**Kan inte nås** betyder att din dator inte kunde ansluta till den servern, och orden inom parentes (i radens tips och i meddelandet när en flygning inte kan börja) säger hur: dess namn hittades inte, den svarade inte i tid, den avvisade anslutningen eller den säkra anslutningen misslyckades. Vissa nätverk blockerar en servers adress, och en server kan vara nåbar för en pilot och inte för en annan. **Flyg från Helsinki under tiden**: inget går förlorat, och din station finns där. Om det fortsätter att hända, berätta vilken server, orden inom parentes och vilket land du spelar från; det visar oss vad som ska fixas.
 
-En server kan också ha en **reservväg**, en andra adress till samma server. När din dator inte når serverns egen adress men når dess reservväg är raden öppen, dess ping är reservvägens, tipset säger ”Nås via reservvägen.” och utflygningen går den vägen. Du behöver inte välja den, och inget annat ändras.
+En server kan också ha en **reservväg**, en andra adress till samma server. När din dator inte når serverns egen adress men når dess reservväg är raden öppen, dess ping är reservvägens, tipset säger ”Nås via reservvägen.” och flygningen går den vägen. Du behöver inte välja den, och inget annat ändras.
 
 ## Hämta hem mitt skepp {#bring-my-ship-home}
 
@@ -69,7 +69,7 @@ Om du stänger spelet medan du flyger från en regional server kan ditt skepp fo
 
 ## Uppdateringar och wipen {#updates-and-the-wipe}
 
-Servrarna uppdateras tillsammans: före en uppdatering ombeds de regionala servrarna skicka hem sina flygningar, och så länge en är på en annan version står det Uppdateras på dess rad. Alla servrar följer hemserverns säsongsklocka. Under de sista fem minuterna före en [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) kan ingen flyga ut från en regional server (Underhåll), en halv minut före skickar de regionala servrarna hem alla, och de öppnar igen när deras himmel har byggts upp på nytt för den nya säsongen.
+Servrarna uppdateras tillsammans: före en uppdatering ombeds de regionala servrarna skicka hem sina flygningar, och så länge en är på en annan version står det Uppdateras på dess rad. Alla servrar följer hemserverns säsongsklocka. Under de sista fem minuterna före en [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) kan ingen flyga från en regional server (Underhåll), en halv minut före skickar de regionala servrarna hem alla, och de öppnar igen när deras himmel har byggts upp på nytt för den nya säsongen.
 
 ## Dina uppgifter {#your-data}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2798052e95f7b704 -->
+<!-- wiki-i18n source: 81b7e6b939647ea1 -->
 <!-- wiki-i18n title: Hangár -->
 # A hangár repülés közben {#the-hangar-in-flight}
 
@@ -19,7 +19,7 @@ A folyamatban lévő javítások nem akadályoznak. Bárhol máshol a hangár ab
 ## Mit módosíthatsz {#what-you-can-change}
 
 - **Bármit felszerelhetsz és leszerelhetsz**, mindenféle foglalatban: lézerek, generátorok (pajzsok, hajtóművek, adaptív magok), extrák, képességfoglalatok, drónfoglalatok és páncélzatfoglalatok, és a beléjük szerelt erősítők, cellák és fúvókák. Húzd a tárgyakat a foglalatokra, vagy kattints rájuk, pontosan úgy, mint az állomáson. A hajód azonnal követi: az értékek, a lézerek, a képességek és a gyorssáv.
-- **Összes leszerelése.** A hangár bal oszlopának legalján álló **Összes leszerelése** gomb (az állomáson szándékosan messze van az **Indulás** gombtól, hogy egy Indulásra szánt kattintás soha ne ürítse ki a hajódat) egy lépésben kiüríti az **Űrhajó** nézetben mutatott konfigurációt: a lézereket, pajzsokat, hajtóműveket, adaptív magokat, extrákat és képességfoglalatokat **és a drónjaid foglalataiban lévő lézereket és pajzsokat**, a beléjük szerelt erősítőkkel, cellákkal és fúvókákkal együtt. Minden visszakerül a készletedbe, vagy mind, vagy semmi. A **drónjaid a tieid maradnak** (drónt soha nem szerelnek hajóra, így nincs mit róla leszerelni), és a **drónformáció**, amelyet viselsz, rajta marad. A másik konfigurációhoz nem nyúl. Repülés közben minden változtatás szabályai érvényesek: biztonságos zónából, harcon kívül. A **Drónok** nézetnek saját gombja van, amely csak a drónok foglalatait üríti ki.
+- **Összes leszerelése.** A hangár bal oszlopának legalján álló **Összes leszerelése** gomb (az állomáson szándékosan messze van a **Játék** gombtól, hogy egy a Játék gombra szánt kattintás soha ne ürítse ki a hajódat) egy lépésben kiüríti az **Űrhajó** nézetben mutatott konfigurációt: a lézereket, pajzsokat, hajtóműveket, adaptív magokat, extrákat és képességfoglalatokat **és a drónjaid foglalataiban lévő lézereket és pajzsokat**, a beléjük szerelt erősítőkkel, cellákkal és fúvókákkal együtt. Minden visszakerül a készletedbe, vagy mind, vagy semmi. A **drónjaid a tieid maradnak** (drónt soha nem szerelnek hajóra, így nincs mit róla leszerelni), és a **drónformáció**, amelyet viselsz, rajta marad. A másik konfigurációhoz nem nyúl. Repülés közben minden változtatás szabályai érvényesek: biztonságos zónából, harcon kívül. A **Drónok** nézetnek saját gombja van, amely csak a drónok foglalatait üríti ki.
 - **Bármelyik konfiguráció.** Előkészítheted a Konfig 2-t, miközben a Konfig 1-gyel repülsz, aztán átválthatsz a **Konfigváltás** billentyűvel. A hangár **Repülés: Konfig** gombja ugyanezt a váltást végzi.
 - **Bármelyik hajó.** Állíts be egy másik hajót aktívnak, és onnan repülsz vele, ahol vagy. A hajód modellje megváltozik a közelben lévők előtt.
 - **Egy új pajzs, hajtómű vagy adaptív mag üresen indul**, mint az állomáson: a konfigurációjának pajzstöltése üres, amíg újra nem töltődik.
@@ -35,7 +35,7 @@ A Könyvtár **Buildek** oldala be tudja importálni, ami az egyik hajódon fel 
 
 ## Hajócsere {#changing-ship}
 
-A hajónak, amelyre váltasz, **ugyanaz a hajóteste és ugyanazok a pajzsai** vannak, **mint amikor** utoljára repültél vele, pontosan úgy, mintha elindítottad volna. A gyűrű nem javít, így a hajócsere sosem gyógyít: a hajó, amelyet elhagysz, megtartja a sérülését, és azzal tér vissza. Egy megsemmisült hajóval nem repülhetsz, amíg újra nem éleszted; ez ingyen van, és az újraéledéshez hasonlóan legfeljebb 10 000 hajótesttel és pajzs nélkül hozza vissza.
+A hajónak, amelyre váltasz, **ugyanaz a hajóteste és ugyanazok a pajzsai** vannak, **mint amikor** utoljára repültél vele, pontosan úgy, mintha repülést kezdtél volna vele. A gyűrű nem javít, így a hajócsere sosem gyógyít: a hajó, amelyet elhagysz, megtartja a sérülését, és azzal tér vissza. Egy megsemmisült hajóval nem repülhetsz, amíg újra nem éleszted; ez ingyen van, és az újraéledéshez hasonlóan legfeljebb 10 000 hajótesttel és pajzs nélkül hozza vissza.
 
 Ami a tiéd, a tiéd marad: a lőszered, a rakétáid és az időzítőjük, a képességeid töltődései, a boosterid, az XP-d és a Slave Drone-jaid. Ami a hajóhoz tartozott, véget ér: egy futó Shield Surge vagy Afterburner, a javítások, a célzásod, a támadásod és az irány, amelyen repültél. A felszerelések azon a hajón maradnak, amelyre fel vannak szerelve.
 

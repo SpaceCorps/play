@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: Statistik -->
 # Statistik {#statistics}
 
-Sidan **Statistik** (**Gemenskap › Statistik**) är ditt register. Den visar vad du gjorde i den wipe du flyger i nu, vad du gjorde i alla dina wipes tillsammans, vad du gjorde i varje wipe som har tagit slut och, i sin **Loggbok**, en dagbok över vad som hänt din pilot. Sektionerna ligger i ett fält högst upp: **Sammanfattning**, **Loggbok**, **Ranking**, **Hedersgalleri** och **Sektorinfo**. Knappen längst till höger i fältet hämtar sektionen igen.
+Sidan **Statistik** (**Pilot › Statistik**) är ditt register. Den visar vad du gjorde i den wipe du flyger i nu, vad du gjorde i alla dina wipes tillsammans, vad du gjorde i varje wipe som har tagit slut och, i sin **Loggbok**, en dagbok över vad som hänt din pilot. Sektionerna ligger i ett fält högst upp: **Sammanfattning**, **Loggbok**, **Ranking**, **Hedersgalleri** och **Sektorinfo**. Knappen längst till höger i fältet hämtar sektionen igen.
 
 ## Denna wipe, Totalt och Tidigare wipes {#this-wipe-total-and-past-wipes}
 

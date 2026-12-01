@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 61fa5f21bae46a15 -->
+<!-- wiki-i18n source: 138f7ace55e8e976 -->
 <!-- wiki-i18n title: Gruplar -->
 # Gruplar {#groups}
 
@@ -15,7 +15,7 @@ Grup, birlikte uçan en fazla **10 pilottan** oluşur; hangi şirketten olurlars
 - **Rahatsız etme** davetleri kapatır: Grup penceresinin başlık çubuğundaki zil ya da Ayarlar › Genel › Gruplar. Açıkken kimse seni davet edemez ve sana sorulmaz.
 - Daveti ilk kabul edilen pilot grubun **lideri** olur. Lider davet eder, üyeleri çıkarır ve başka bir üyeyi lider yapar. Herkes ayrılabilir. Tek pilotluk bir grup kendiliğinden sona erer. Lider ayrılınca gruptaki en eski üye liderlik eder.
 - Aynı anda **tek bir grupta** olabilirsin. [Şirket değiştirmek](/wiki/01-General/Getting-Started.md#changing-your-company) seni grubundan çıkarmaz (yeni şirketinin altında görünürsün); sezonun sıfırlaması çıkarır.
-- Bağlantın kopsa ya da istasyona kenetlenip yeniden uçuşa çıksan yerin **2 dakika** boyunca korunur. Bundan uzun süre uzakta kalan üye gruptan çıkarılır. Bir sunucu güncellemesi her grubu sona erdirir; gruplar yeniden kurulmalıdır.
+- Bağlantın kopsa ya da istasyona kenetlenip yeniden uçmaya başlasan yerin **2 dakika** boyunca korunur. Bundan uzun süre uzakta kalan üye gruptan çıkarılır. Bir sunucu güncellemesi her grubu sona erdirir; gruplar yeniden kurulmalıdır.
 
 ## Grubunu görme {#seeing-your-group}
 
@@ -83,7 +83,7 @@ Sohbetin kuralları her satır için aynıdır: 200 karakter (komut ve ad sayıl
 
 İstasyonda sohbet, **her sayfanın altındaki bir çubuktur**; böylece araştırmana bakarken ya da cephane alırken söylenen hiçbir şey gözden kaçmaz. Küçültülmüşken, başlangıçta böyledir, bir satır yüksekliğindedir: sohbetin adı, okumadığın satırların sayısı (tüm sekmeler birlikte) ve en yeni satır. Sohbeti açmak için ona **tıkla**. Açıkken sohbet penceresinin sekmelerine, geçmişine ve giriş kutusuna sahiptir; giriş kutusunun altında aynı karakter sayacı, duraklatma ve ret bildirimleri bulunur ve üst kenarı sürüklenerek daha uzun ya da kısa yapılabilir. Yeniden küçültmek için başlık çubuğuna tıkla ya da **Escape** tuşuna bas. Çubuk açıkken ve başka hiçbir metin alanı klavyeyi tutmuyorken **Enter** klavyeyi giriş kutusuna verir. Baktığın sekme okunmuş sayılır.
 
-Bu, penceredeki sohbetin aynısıdır. İstasyondayken söylenenler uçuşa çıktıktan sonra pencerede, uçuşta söylenenler ise istasyona kenetlendiğinde çubukta görünür; **Genel sohbeti gizle**, yoksayılan pilotlar ve bildirimler de aynı şekilde çalışır (bir ada sağ tıkla). İstasyonda **Genel** ve **Grup** kanallarına yazabilir ve özel mesaj gönderebilirsin. **Yerel** bir haritanın kanalıdır: sekmesi uçuşta söylenenleri gösterir ve `/l` ile yazılan bir satır gönderilmez. 0.4.21 öncesi bir oyun sunucusu istasyondan satır kabul edemez: çubuk o zaman yalnızca sohbeti gösterir.
+Bu, penceredeki sohbetin aynısıdır. İstasyondayken söylenenler uçmaya başladıktan sonra pencerede, uçuşta söylenenler ise istasyona kenetlendiğinde çubukta görünür; **Genel sohbeti gizle**, yoksayılan pilotlar ve bildirimler de aynı şekilde çalışır (bir ada sağ tıkla). İstasyonda **Genel** ve **Grup** kanallarına yazabilir ve özel mesaj gönderebilirsin. **Yerel** bir haritanın kanalıdır: sekmesi uçuşta söylenenleri gösterir ve `/l` ile yazılan bir satır gönderilmez. 0.4.21 öncesi bir oyun sunucusu istasyondan satır kabul edemez: çubuk o zaman yalnızca sohbeti gösterir.
 
 Çubuğun açık olup olmadığı ve ne kadar yüksek olduğu bir sonraki oturum için saklanır. **Ayarlar › Arayüz › Sohbet** altındaki **İstasyon sayfalarında sohbet çubuğu** seçeneğiyle kapatabilirsin; uçuştaki sohbet penceresi bundan etkilenmez.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys 虫群 -->
 # Crystalys 虫群 {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Crystalys 虫群由一个 **Boss Crystalys** 和它的 **Crystalys Guard** 组�
 
 ## 奖励与掉落 {#rewards-and-drops}
 
-Boss Crystalys 的奖励与这场战斗的分量相称：与它战斗一分钟的收益高于与 Crystalys（报酬最高的外星人）战斗一分钟。奖励按伤害在与它战斗的飞行员之间分配（[Boss 击杀如何支付奖励](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。它的货箱归造成伤害最多的飞行员，里面有 Cataclysite 和 Quorvium，偶尔还有 Power Core、Ancient Control Unit 或 Dark Matter，以及 x3 和 x4 弹药和史诗级火箭。Guard 的奖励很少，也不掉落任何东西；击杀它们不算刷资源，因为它们会随 Boss 一起回来。
+Boss Crystalys 的奖励与这场战斗的分量相称：与它战斗一分钟的收益高于与 Crystalys（报酬最高的外星人）战斗一分钟。奖励按伤害在与它战斗的飞行员之间分配（[Boss 击杀如何支付奖励](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。它的货箱归造成伤害最多的飞行员，里面有 Cataclysite 和 Quorvium，每次都有一个 Ancient Control Unit，偶尔还有 Power Core 或 Dark Matter，以及 x3 和 x4 弹药和史诗级火箭。Guard 的奖励很少，也不掉落任何东西；击杀它们不算刷资源，因为它们会随 Boss 一起回来。
 
 ## 数值 {#the-numbers}
 

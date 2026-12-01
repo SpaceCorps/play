@@ -19,7 +19,7 @@ L’essaim Dormant est une **Dormant Force** avec ses **Dormant Pulses** : un g
 - **Meneur détruit** : Les suivants partent 30 s après la destruction du meneur, qu’ils attaquent ou non
 - **Déplacements** : Reste 8 à 15 min sur une carte, puis vole vers le portail d’un autre secteur dangereux. Il ne prend jamais les portails qui sortent des secteurs dangereux et n’entre jamais dans l’anneau du trou noir
 - **Revient** : {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} après la destruction de tout l’essaim, dans un secteur dangereux tiré au hasard
-- **Dès le jour 11 de la saison** : Il apparaît au [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) de `DS-4` au lieu d’un secteur dangereux tiré au hasard, revient 30 min après la destruction de tout l’essaim, et chaque vaisseau paie ×2 (crédits, Thulium, XP et honneur ; le butin reste le même)
+- **Dès le jour 11 de la saison** : Il apparaît au [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) de `DS-4` au lieu d’un secteur dangereux tiré au hasard, revient environ 30 min après la destruction de tout l’essaim, et chaque vaisseau paie ×2 (crédits, Thulium, XP et honneur ; le butin reste le même)
 - **Annonces** : Les pilotes du monde entier sont prévenus quand l’essaim apparaît et quand il est détruit. Ce sont des lignes Système : elles apparaissent dans l’onglet **Système** du chat, avec un compteur de lignes non lues, et pas dans **Global** ni **Local**. Un marqueur le montre sur les cartes des secteurs dangereux et sur la carte de la galaxie. Le fil des éliminations nomme le pilote à qui l’élimination est créditée.
 
 <!-- dormant-glance:end -->

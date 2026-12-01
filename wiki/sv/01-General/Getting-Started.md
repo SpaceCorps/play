@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Kom igång -->
 # Kom igång i SpaceCorps {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@ Välkommen till den ultimata rymdkrigsupplevelsen. Som pilot i SpaceCorps repres
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ För att överleva och klara dig måste du hushålla med två valutor och hålla
 - **Thulium**: Den sällsynta radioaktiva malmen och högvärdesvalutan, som varje utomjording du besegrar och varje slutfört uppdrag betalar ut, och som Thuliumfarmen i din Skylab tillverkar. Används för att köpa elitvapen, motorer, hybridsköldar och kraftfulla boosterpaket, för att uppgradera moduler i Monteringen, för att byta koncern (5 000), för att boosta Forskningscentrumet (5 000) och för varje hopp med en Jump CPU (500).
 - **Heder**: Ett poängvärde, inte pengar: ett mått på din lojalitet och ställning i fraktionen. Varje 100 heder räknas som en PvE-poäng för din [grad](/wiki/03-Mechanics/Ranks.md), som kommer från dina PvE-poäng för säsongen och, för de sex bästa graderna, från din koncerns platser, och att angripa piloter i din egen fraktion straffar din hedersrating hårt: att förstöra en pilot i din egen koncern, en spelares skepp eller en av dess [koncernpiloter](/wiki/03-Mechanics/Company-Pilots.md), kostar 100 heder. Det gör även att träffa en under de 15 sekunderna innan något annat förstör den: att mjuka upp en koncernkamrat åt en utomjording som ska göra slut på den kostar lika mycket som själva nedskjutningen. Att skjuta ner en koncernkamrat räknas inte som en PvP-nedskjutning och ger inga PvP-poäng. Att byta koncern tar hälften av din heder, avrundat nedåt; en heder på 0 eller lägre ligger kvar som den är ([Byta koncern](#changing-your-company)).
 
-På stationen står dina krediter, ditt Thulium och din heder uppe till höger på varje sida, bredvid din sektor och knappen **Flyg ut**. Är fönstret för smalt för ett långt belopp förkortas det (987,7M); peka på det för att läsa hela talet.
+På stationen står dina krediter, ditt Thulium och din heder uppe till höger på varje sida, bredvid din sektor och knappen **Spela**. Är fönstret för smalt för ett långt belopp förkortas det (987,7M); peka på det för att läsa hela talet.
 
 ## Pilotprofiler {#pilot-profiles}
 
-Klicka på en pilots namn i Hedersgalleriet (**Gemenskap › Ranking**), på sidan **Statistik** eller i en klans medlemslista, så öppnas pilotens **profil**: koncern, värld och klan, nivå, erfarenhet, heder och rankingpoäng, de aliens och piloter piloten har förstört och skeppet piloten flyger, med dess utrustning och värden (om inte piloten håller dem privata). Två rutor visar hur länge piloten har spelat:
+Klicka på en pilots namn i Hedersgalleriet (**Pilot › Ranking**), på sidan **Statistik** eller i en klans medlemslista, så öppnas pilotens **profil**: koncern, värld och klan, nivå, erfarenhet, heder och rankingpoäng, de aliens och piloter piloten har förstört och skeppet piloten flyger, med dess utrustning och värden (om inte piloten håller dem privata). Två rutor visar hur länge piloten har spelat:
 
 - **Första inloggning.** Den dag då piloten loggade in för första gången, som ett datum i din egen tidszon. En pilot som spelade före 0.4.12 visar dagen då piloten först loggade in efter den uppdateringen, och ett streck står för en pilot som inte har loggat in sedan dess.
 - **Speltid.** Hur länge pilotens spel har varit anslutet till servern, i timmar och minuter (”128 h 15 min”, ”45 min”), under flygning eller på stationen. Tid då du står still räknas också. Räkningen började med 0.4.12, så för en pilot som spelade före det är det tiden sedan uppdateringen.
@@ -33,15 +33,15 @@ Båda är offentliga, som nivå och grad: varje inloggad pilot kan läsa dem på
 
 En pilot kan hålla sin utrustning privat. Under **Inställningar › Konto › Integritet** finns en strömbrytare, **Dölj min utrustning**. Medan den är på ser andra piloter fortfarande pilotens skepp snurra och resten av profilen, men inte föremålen som är monterade på skeppet och dess drönare, eller stridssiffrorna de ger, och profilen säger att piloten håller sin utrustning privat. Administratörer ser den alltid, och din egen profil visar alltid din (med en notis medan strömbrytaren är på).
 
-Utöver din profil håller **Gemenskap › Prestationer** reda på dina karriärmål, med belöningar och titlar: se [Prestationer](/wiki/03-Mechanics/Achievements.md).
+Utöver din profil håller **Pilot › Prestationer** reda på dina karriärmål, med belöningar och titlar: se [Prestationer](/wiki/03-Mechanics/Achievements.md).
 
 ## Byta koncern {#changing-your-company}
 
-Du väljer din koncern första gången du spelar, och det är gratis. Senare kan du byta den på stationen: **Ekonomi › Koncern** visar de andra två koncernerna, var och en med en knapp **Byt koncern**. Ett byte kostar **5 000 Thulium** och hälften av din heder (avrundat nedåt; en heder på 0 eller lägre ligger kvar som den är). Ditt skepp repareras helt och du flyttar till den nya koncernens hemsektor (`M-1`, `T-1` eller `G-1`). Din klan, din grupp, dina skepp, dina föremål och din Skylab förblir som de är, och dina uppdrag fortsätter: deras officerare är nu din nya koncerns, och en uppgift `rival x-4` betyder de andra två koncernernas gränssektorer (se [Uppdrag](/wiki/03-Mechanics/Quests.md#where-it-counts)). Dina PvE-poäng följer med, minus en för varje 100 heder du ger upp, och din [grad](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) räknas ut på nytt bland piloterna i din nya koncern, med de platser den har. Du kan inte byta koncern medan ditt skepp flyger: docka först.
+Du väljer din koncern första gången du spelar, och det är gratis. Senare kan du byta den på stationen: **Pilot › Koncern** visar de andra två koncernerna, var och en med en knapp **Byt koncern**. Ett byte kostar **5 000 Thulium** och hälften av din heder (avrundat nedåt; en heder på 0 eller lägre ligger kvar som den är). Ditt skepp repareras helt och du flyttar till den nya koncernens hemsektor (`M-1`, `T-1` eller `G-1`). Din klan, din grupp, dina skepp, dina föremål och din Skylab förblir som de är, och dina uppdrag fortsätter: deras officerare är nu din nya koncerns, och en uppgift `rival x-4` betyder de andra två koncernernas gränssektorer (se [Uppdrag](/wiki/03-Mechanics/Quests.md#where-it-counts)). Dina PvE-poäng följer med, minus en för varje 100 heder du ger upp, och din [grad](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) räknas ut på nytt bland piloterna i din nya koncern, med de platser den har. Du kan inte byta koncern medan ditt skepp flyger: docka först.
 
 ## Spela med vänner {#playing-with-friends}
 
-Gå med i en [klan](/wiki/03-Mechanics/Clans.md) eller flyg i en [grupp](/wiki/03-Mechanics/Groups.md) med upp till tio piloter, och ta med nya vänner med din personliga kod: under **Gemenskap › Bjud in vänner** får de ett startpaket och du en belöning i Thulium när de når nivå 5. Se [Bjud in vänner](/wiki/03-Mechanics/Invite-Friends.md).
+Gå med i en [klan](/wiki/03-Mechanics/Clans.md) eller flyg i en [grupp](/wiki/03-Mechanics/Groups.md) med upp till tio piloter, och ta med nya vänner med din personliga kod: under **Stöd › Bjud in vänner** får de ett startpaket och du en belöning i Thulium när de når nivå 5. Se [Bjud in vänner](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Uppdrag {#missions}
 
@@ -93,6 +93,8 @@ SpaceCorps har anpassningsbar tangentbordsstyrning (du når den via panelen Inst
 | **Välj var du återvänder** | `Keys 1 - 3` | På dödsskärmen: `1` vid basen, `2` vid närmaste portal, `3` på platsen (inte i en farosektor). Se *Förstörelse och återkomst* ovan. |
 | **Målfönster** | `Key V` | Visar eller döljer målfönstret. Den första knappen i verktygsfältet uppe till vänster gör detsamma. |
 | **Gruppfönster** | `Key B` | Visar eller döljer gruppfönstret: din grupps skepp, skrov och sköld. Medan en gruppinbjudan väntar accepterar `Y` den och `Escape` avböjer den. Se [Grupper](/wiki/03-Mechanics/Groups.md). |
+
+**Musknappar som tangenter.** En tangentbindning kan också vara en musknapp: hjulklicket (**Mus 3**), sidoknapparna (**Mus 4**, bakåtknappen, och **Mus 5**, framåtknappen) och de övriga knapparna på en gamingmus (**Mus 6** och uppåt). Under **Inställningar › Styrning** klickar du på en handlings tangent och trycker på knappen; håll ned Skift, Ctrl eller Alt först om du vill ha med den i bindningen. Handlingen fungerar sedan som med en tangent. Vänster och höger knapp förblir spelets pekare och kan inte bindas, och hjulets rullning förblir zoomen. I webbversionen kan webbläsaren också använda sidoknapparna till sina egna bakåt och framåt.
 
 ## Målfönstret {#the-target-window}
 

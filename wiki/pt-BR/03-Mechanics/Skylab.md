@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ac91029328d1c571 -->
+<!-- wiki-i18n source: 741f6d447e64e731 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -190,7 +190,7 @@ O Museu é a quinta visão da página, ao lado de Pesquisa. É onde ficam guarda
 
 - **Um cartão para cada um desses verbetes** que você abriu, de que pesquisou uma peça ou de que carrega uma peça, na ordem do guia, em uma seção para cada lugar onde os alienígenas vivem (os setores das companhias, os enxames, o Dormant Swamp, os Guardiões de clã, as masmorras de clã, os portões solo, Davidski e o Deep Void). Um cartão mostra a imagem e o nome do alienígena com a letra do seu nível (β Goombah; uma coroa marca um chefe), uma pílula com o bônus que você tem agora, cinco slots, “Peças pesquisadas 2 / 5”, o bônus atual (“+15 % de dano a este tipo”) e o que a próxima peça dá (“Próxima peça: +18,3 %”; “Conjunto completo.” com as cinco).
 - **Um slot** é reconhecido pela imagem, nunca só pela cor: uma peça pesquisada é um ladrilho dourado com um osso, uma peça que você carrega e ainda não pesquisou um contorno dourado com um osso e a sua quantidade (pesquise-a no Xenolab), uma peça ainda não encontrada um contorno vazio, e uma peça que o seu scanner não consegue encontrar um cadeado marcado com **II**: é preciso um Organic Scanner II. O Organic Scanner I só encontra as peças 1 e 2; o II encontra todas as 5, e as peças 3 a 5 só ele encontra.
-- **No alto** estão os verbetes que você abriu, as peças pesquisadas (“Peças pesquisadas: 4 de 20”), as peças na sua carga (“Na sua carga: 2”), os seus conjuntos completos e o Organic Scanner da nave que você pilota (na doca, aquele com que a sua configuração ativa decolaria; nenhum montado: nenhuma peça cai). Abaixo há uma busca por nome, uma lista suspensa para o grupo e os filtros **Todas**, **Com peças** e **Incompletas**.
+- **No alto** estão os verbetes que você abriu, as peças pesquisadas (“Peças pesquisadas: 4 de 20”), as peças na sua carga (“Na sua carga: 2”), os seus conjuntos completos e o Organic Scanner da nave que você pilota (na doca, aquele com que a sua configuração ativa voaria; nenhum montado: nenhuma peça cai). Abaixo há uma busca por nome, uma lista suspensa para o grupo e os filtros **Todas**, **Com peças** e **Incompletas**.
 - **Em um mapa do Deep Void** toda peça exige o Organic Scanner II, também as duas primeiras, que um cartão mostra abertas ao Scanner I: os cartões dizem o que os outros mapas pedem.
 
 ## A ponte e o Núcleo 2 {#the-bridge-and-core-2}
@@ -344,7 +344,7 @@ A Baía de troféus guarda o que os abates do seu Skylab rendem até você colet
 
 - **O que guarda**: créditos, Thulium, experiência, honra e o espólio dos abates.
 - **A capacidade** é contada em **itens de espólio**: só o espólio ocupa espaço. Créditos, Thulium, experiência e honra não ocupam nenhum, por mais que os abates tragam deles (desde a 0.4.27; antes, a recompensa de um abate enchia a baía). Ela guarda 1.300 itens no nível 1 e 91.000 no nível 20. Um Seeker rende cerca de um item por abate, então uma baía enche cerca de dez vezes mais devagar do que enchia.
-- **Cheia**: uma baía cheia faz o Skylab **parar de atirar**: nada é abatido, pago nem contado e nenhuma munição é gasta até você coletar (o casco continua se regenerando). Uma mensagem, um aviso rápido, uma etiqueta âmbar **Baía cheia** na barra da estação, um aviso na página do Skylab e a dica da linha do Skylab na barra lateral avisam, no momento em que ela enche, também enquanto o Skylab está em viagem.
+- **Cheia**: uma baía cheia faz o Skylab **parar de atirar**: nada é abatido, pago nem contado e nenhuma munição é gasta até você coletar (o casco continua se regenerando). Uma mensagem, um aviso rápido, uma etiqueta âmbar **Baía cheia** na barra da estação, um aviso na página do Skylab e a dica da linha Oficina na barra lateral avisam, no momento em que ela enche, também enquanto o Skylab está em viagem.
 - **Coletar** na janela Universo, com a nave pousada: créditos e Thulium vão para a sua conta, experiência e honra para o seu piloto e o espólio para o seu inventário. Duas coletas ao mesmo tempo pagam uma vez só.
 - **O espólio** é sorteado a cada abate a partir do que o alienígena solta, nunca Dark Matter, Ancient Control Units, N.I.K.E.s ou N.U.K.E.s. Ele é **não vendável**: não pode ser vendido no [Leilão](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energia**: 20 no nível 1, crescendo 10% por nível. Pode ser desligada, mas não enquanto o Skylab está em viagem.
@@ -507,7 +507,7 @@ O Skylab tem um **casco**, uma reserva de pontos de vida, que **se regenera 5% d
 
 - **Destruído**: quando o casco acaba, o Skylab é destruído onde estava, naquele momento, e a viagem termina. O que a Baía de troféus guardava fica nela. Todo produtor da estação para a partir desse momento: as minas, os coletores, a Impressora, a Fábrica e a Baía de minério não produzem nada, a Forja não começa nenhum lote novo e o Centro de Pesquisa nenhuma pesquisa nova (um lote ou uma pesquisa que já está em andamento continua), e os escaneamentos do radar ficam parados.
 - **Reparo**: aperte **Reparar** na janela Universo. É de graça e leva **60 segundos**; depois disso o casco está inteiro e o Skylab volta para a célula em que a viagem dele começou. A produção recomeça a partir do fim do reparo. Nada se perde além do tempo.
-- **Avisos**: a página do Skylab mostra um aviso e uma etiqueta na barra da estação enquanto o Skylab está destruído ou em reparo, e a dica da linha do Skylab na barra lateral também avisa.
+- **Avisos**: a página do Skylab mostra um aviso e uma etiqueta na barra da estação enquanto o Skylab está destruído ou em reparo, e o cartão da linha da Oficina na barra lateral também avisa.
 
 ### Montagem e munição {#fits-and-ammunition}
 
@@ -695,7 +695,7 @@ Cada mina e cada coletor tem um armazenamento para cerca de 72 horas do que prod
 - **Habilidades de piloto**: uma coleta paga o que as horas valem com as habilidades que você tem na hora de coletar. **Extraction** aumenta o que as minas, os coletores, a Impressora de munição e a Fábrica de foguetes produzem, **Instinct** aumenta ainda mais o minério dos dois coletores, e **Logistics** amplia o que o banco do Depósito de recursos comporta.
 - **Baía de troféus**: coletada na janela Universo, com a nave pousada: créditos e Thulium vão para a sua conta, experiência e honra para o seu piloto e o espólio para o seu inventário. Ela guarda o que contém até você coletar, mas uma baía cheia faz o Skylab parar de atirar (veja [Baía de troféus](#trophies-bay)).
 - **Coletar tudo** leva tudo de uma vez, também de módulos desligados ou em melhoria, mas não a Baía de troféus, que você coleta na janela Universo.
-- Um selo **(!)** aponta um armazenamento cheio que você pode esvaziar, e as placas que esperam na Forja, na página do Skylab e na linha do Skylab da barra lateral.
+- Um selo **(!)** aponta um armazenamento cheio que você pode esvaziar, e as placas que esperam na Forja, na página do Skylab e na linha da Oficina da barra lateral.
 
 ### O reset {#the-wipe}
 

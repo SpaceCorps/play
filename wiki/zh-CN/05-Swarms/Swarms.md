@@ -24,7 +24,7 @@
 | 虫群 | 位置 | 数量 | 头领 | 随从 | 回归 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [**Pirate 虫群**](/wiki/05-Swarms/Pirate-Swarm.md) | 每个企业的 `x-2` 和 `x-3` 星区 | 每个星区 一个， 每个世界 共 6 个 | **Pirate Boss** | 最多 5 × Pirate Scout， 每 10 秒 出现 一个新的 | 头领 被击毁 {{guide:vitals.respawn@Pirate Boss#1;Pirate Boss#2;Pirate Boss#3}} 后， 在同一星区 |
-| [**Dormant 虫群**](/wiki/05-Swarms/Dormant-Swarm.md) | 危险星区 `DS-1`, `DS-2`, `DS-3`, `DS-4`， 在它们之间 飞行 | 每个世界一个 | **Dormant Force** | 2 × Dormant Pulse， 与头领 一同飞行 | 整个虫群 被击毁 {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} 后， 在随机的 危险星区。从赛季第 11 天起：30 分钟，在 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)，每艘飞船的奖励为 ×2 |
+| [**Dormant 虫群**](/wiki/05-Swarms/Dormant-Swarm.md) | 危险星区 `DS-1`, `DS-2`, `DS-3`, `DS-4`， 在它们之间 飞行 | 每个世界一个 | **Dormant Force** | 2 × Dormant Pulse， 与头领 一同飞行 | 整个虫群 被击毁 {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} 后， 在随机的 危险星区。从赛季第 11 天起：约 30 分钟，在 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)，每艘飞船的奖励为 ×2 |
 | [**Seeker 虫群**](/wiki/05-Swarms/Seeker-Swarm.md) | 每个企业的 `x-1` 和 `x-2` 星区 | 每个星区 一个， 每个世界 共 6 个 | **Boss Seeker** | 最多 4 × Seeker Slave， 每 10 秒 出现 一个新的 | 头领 被击毁 {{guide:vitals.respawn@Boss Seeker#1;Boss Seeker#2;Boss Seeker#3}} 后， 在同一星区 |
 | [**Phantasm 虫群**](/wiki/05-Swarms/Phantasm-Swarm.md) | 每个企业的 `x-3` 和 `x-4` 星区 | 每个星区 一个， 每个世界 共 6 个 | **Boss Phantasm** | 最多 4 × Phantasm Guard， 每 10 秒 出现 一个新的 | 头领 被击毁 {{guide:vitals.respawn@Boss Phantasm#1;Boss Phantasm#2;Boss Phantasm#3}} 后， 在同一星区 |
 | [**Goombah 虫群**](/wiki/05-Swarms/Goombah-Swarm.md) | 每个企业的 `x-3` 和 `x-4` 星区 | 每个星区 一个， 每个世界 共 6 个 | **Boss Goombah** | 最多 4 × Goombah Guard， 每 10 秒 出现 一个新的 | 头领 被击毁 {{guide:vitals.respawn@Boss Goombah#1;Boss Goombah#2;Boss Goombah#3}} 后， 在同一星区 |

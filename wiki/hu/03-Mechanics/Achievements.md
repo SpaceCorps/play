@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Eredmények -->
 # Eredmények {#achievements}
 
@@ -6,7 +6,7 @@ Az eredmények egy pilóta egész pályafutásának céljai: pusztítsd el az el
 
 **Egy perc alatt**
 
-- Nyisd meg az állomáson a **Közösség › Eredmények** oldalt, és láthatod az összes célt, hogy hol tartasz, és mit fizet.
+- Nyisd meg az állomáson a **Pilóta › Eredmények** oldalt, és láthatod az összes célt, hogy hol tartasz, és mit fizet.
 - A fokozat (Gyakori, Szokatlan, Ritka, Epikus vagy Legendás) szabja meg a krediteket: minél nehezebb a cél, annál magasabb a fokozat.
 - Abban a pillanatban fizetnek, amikor eléred a célt, repülés közben vagy az állomáson. Egy kártya mutatja az eredményt és a jutalmát, a Játéknapló pedig egy sort őriz belőle.
 - A 65-ből **5** rejtett: az oldal zárt kártyaként mutatja őket, amíg fel nem oldod. A 65-be beleszámítanak, de itt nincsenek megnevezve.
@@ -132,7 +132,7 @@ A 60 nem rejtett eredmény csoportonként. Ahol egy cél valamit számol, ott a 
 
 ## A haladásod {#your-progress}
 
-A **Közösség › Eredmények** oldal a játék minden eredményét felsorolja, a fokozata színével jelölt jelvénnyel. A kártya mutatja a nevet, a célt, egy sávot arról, hol tartasz (a számláló célnál például 4 212 a 10 000-ből), a jutalmat, és ha már a tiéd, a feloldás napját, valamint hogy a pilóták mekkora hányada rendelkezik vele. A felső szűrők mindet, a feloldottakat, a megkezdetteket vagy a még zártakat mutatják.
+A **Pilóta › Eredmények** oldal a játék minden eredményét felsorolja, a fokozata színével jelölt jelvénnyel. A kártya mutatja a nevet, a célt, egy sávot arról, hol tartasz (a számláló célnál például 4 212 a 10 000-ből), a jutalmat, és ha már a tiéd, a feloldás napját, valamint hogy a pilóták mekkora hányada rendelkezik vele. A felső szűrők mindet, a feloldottakat, a megkezdetteket vagy a még zártakat mutatják.
 
 A rejtett, még zárt eredmény egy zárt kártya cél és sáv nélkül. Ha feloldod, úgy jelenik meg, mint bármelyik másik.
 

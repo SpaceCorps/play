@@ -64,7 +64,7 @@ A raj hajóinak értékei mindhárom világban ([Világok](/wiki/05-Swarms/Swarm
 
 ### Tesseract
 
-Alapja: Crystalys, hajótestének 625%-a; nincs fegyvere, a pajzsa és a sebessége saját.
+Alapja: Crystalys, hajótestének 1 250%-a; nincs fegyvere, a pajzsa és a sebessége saját.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Alapja: Crystalys, hajótestének 625%-a; nincs fegyvere, a pajzsa és a sebess�
 
 ### Facet
 
-Alapja: Seeker, hajótestének 2 500%-a és lézersebzésének 463%-a; a pajzsa, a sebessége és a hatótávja saját.
+Alapja: Seeker, hajótestének 2 500%-a és lézersebzésének 556%-a; a pajzsa, a sebessége és a hatótávja saját.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Alapja: Seeker, hajótestének 2 500%-a és lézersebzésének 463%-a; a pajzsa
 | Pajzs | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Sebesség | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Lézer hatótávja | 600 | 600 | 600 |
+| Lézer hatótávja | 900 | 900 | 900 |
 | Aggrósugár | csak ha megtámadják | csak ha megtámadják | csak ha megtámadják |
 | Kredit | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

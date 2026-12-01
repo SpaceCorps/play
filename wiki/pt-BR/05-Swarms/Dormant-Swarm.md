@@ -19,7 +19,7 @@ O enxame Dormant é uma **Dormant Force** com suas **Dormant Pulses**: um grupo 
 - **Líder destruído**: Os seguidores vão embora 30 s depois que o líder é destruído, estejam atacando ou não
 - **Deslocamento**: Fica 8 a 15 min num mapa, depois voa até o portão de outro setor de perigo. Nunca usa os portões que saem dos setores de perigo e nunca entra no anel do buraco negro
 - **Volta**: {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} depois que o enxame inteiro é destruído, num setor de perigo aleatório
-- **A partir do dia 11 da temporada**: Aparece no [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) de `DS-4` em vez de num setor de perigo aleatório, volta 30 min depois que o enxame inteiro é destruído, e cada nave paga ×2 (créditos, Thulium, XP e honra; o espólio continua o mesmo)
+- **A partir do dia 11 da temporada**: Aparece no [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) de `DS-4` em vez de num setor de perigo aleatório, volta cerca de 30 min depois que o enxame inteiro é destruído, e cada nave paga ×2 (créditos, Thulium, XP e honra; o espólio continua o mesmo)
 - **Avisos**: Os pilotos do mundo inteiro são avisados quando o enxame aparece e quando é destruído. São linhas do Sistema: aparecem na aba **Sistema** do chat, com uma contagem de linhas não lidas, e não em **Global** nem em **Local**. Um marcador o mostra nos mapas dos setores de perigo e no mapa da galáxia. O registro de baixas nomeia o piloto a quem o abate é creditado.
 
 <!-- dormant-glance:end -->

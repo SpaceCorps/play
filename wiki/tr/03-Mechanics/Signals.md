@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: Sinyaller -->
 # Sinyaller {#the-signals}
 
@@ -22,7 +22,7 @@ Mission Control tuhaf bir ses yakalıyor: **Parazit**. Parazit yirmi görev gön
 - **Her biri bir harf.** Ödülünü aldığın her sinyal, 20 harflik kişisel bir kodun **bir harfini** gösterir.
 - **Kod yalnızca senin.** Her pilotta farklıdır, bu yüzden bir arkadaşının harfleri ya da cevapları sana yardım etmez.
 - **Karışık sırayla.** Harfler kodun sırasıyla gelmez. Bulduklarını not al ve birleştir.
-- **Kod kutusu.** Yirmisini de al, sonra kodunu Thulium sayfasındaki Bonus kodu kartına gir. Oraya kadar gelen pilotları bir şey bekliyor.
+- **Kod kutusu.** Yirmisini de al, sonra kodunu **Destek** altındaki Bonus kodu kartına gir. Oraya kadar gelen pilotları bir şey bekliyor.
 - **Ödeme.** Her sinyal bir görev gibi deneyim, kredi, Thulium ve onur öder, üstüne **10 Orvium Reinforced Plate** verir: toplam 200.
 
 ## Bilmekte fayda var {#good-to-know}

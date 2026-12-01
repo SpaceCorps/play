@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: Os sinais -->
 # Os sinais {#the-signals}
 
@@ -22,7 +22,7 @@ O Mission Control capta um ruído estranho, **a Estática**, que envia vinte mis
 - **Uma letra cada.** Cada sinal que você resgata mostra **uma letra** de um código pessoal de 20 letras.
 - **Seu código é só seu.** Ele é diferente para cada piloto, então as letras ou as respostas de um amigo não ajudam.
 - **Fora de ordem.** As letras não chegam na ordem do código. Anote o que você encontrar e monte o quebra-cabeça.
-- **O campo do código.** Resgate os vinte e digite seu código no cartão Código bônus da página Thulium. Algo espera os pilotos que chegam até lá.
+- **O campo do código.** Resgate os vinte e digite seu código no cartão Código bônus de **Apoio**. Algo espera os pilotos que chegam até lá.
 - **O pagamento.** Cada sinal paga experiência, créditos, Thulium e honra como uma missão, e ainda **10 Orvium Reinforced Plates**: 200 no total.
 
 ## Bom saber {#good-to-know}

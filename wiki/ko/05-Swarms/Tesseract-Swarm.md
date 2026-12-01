@@ -64,7 +64,7 @@ Tesseract의 보상은 그 전투의 무게에 걸맞습니다. 수많은 Crysta
 
 ### Tesseract
 
-바탕은 Crystalys이며, 선체는 그 625%입니다. 무기는 없고, 실드와 속도는 자체 값입니다.
+바탕은 Crystalys이며, 선체는 그 1,250%입니다. 무기는 없고, 실드와 속도는 자체 값입니다.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Tesseract의 보상은 그 전투의 무게에 걸맞습니다. 수많은 Crysta
 
 ### Facet
 
-바탕은 Seeker이며, 선체는 그 2,500%, 레이저 피해량은 그 463%입니다. 실드와 속도와 사거리는 자체 값입니다.
+바탕은 Seeker이며, 선체는 그 2,500%, 레이저 피해량은 그 556%입니다. 실드와 속도와 사거리는 자체 값입니다.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Tesseract의 보상은 그 전투의 무게에 걸맞습니다. 수많은 Crysta
 | 실드 | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | 속도 | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| 레이저 사거리 | 600 | 600 | 600 |
+| 레이저 사거리 | 900 | 900 | 900 |
 | 어그로 반경 | 공격받을 때만 | 공격받을 때만 | 공격받을 때만 |
 | 크레딧 | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

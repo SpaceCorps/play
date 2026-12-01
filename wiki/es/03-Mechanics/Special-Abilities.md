@@ -120,7 +120,7 @@ Durante 3 s dispara 4 / 6 / 8 (β / γ / δ) [cohetes Rivet](/wiki/06-Items/Roc
 
 ### Velo {#veil}
 
-Durante 6 s / 8 s (γ / δ), una nave a más de 700 unidades de él no puede fijarlo, y pierde una fijación que tuviera. Más cerca, se le ve como siempre. Sigue luchando, y una explosión aún lo daña.
+Durante 6 s / 8 s (γ / δ), una nave a más de 700 unidades de él no puede fijarlo. Más cerca, se le ve como siempre. Una fijación que una nave ya tenía se mantiene, y sus láseres contienen el fuego hasta que la nave esté más cerca o termine el Velo, y luego vuelven a disparar solos. Sigue luchando, y una explosión aún lo daña.
 
 - **Aviso**: ninguno, empieza de inmediato.
 - **La palabra sobre la nave**: OCULTÁNDOSE

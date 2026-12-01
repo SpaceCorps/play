@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 61fa5f21bae46a15 -->
+<!-- wiki-i18n source: 138f7ace55e8e976 -->
 <!-- wiki-i18n title: Gruppen -->
 # Gruppen {#groups}
 
@@ -15,7 +15,7 @@ Eine Gruppe besteht aus bis zu **10 Piloten**, die zusammen fliegen, egal welche
 - **Bitte nicht stören** schaltet Einladungen aus: die Glocke in der Titelleiste des Gruppenfensters oder Einstellungen › Allgemein › Gruppen. Solange es an ist, kann dich niemand einladen, und du wirst nicht gefragt.
 - Wessen Einladung zuerst angenommen wird, wird der **Anführer**. Der Anführer lädt ein, entfernt Mitglieder und macht ein anderes Mitglied zum Anführer. Jeder kann gehen. Eine Gruppe aus einem einzigen Piloten endet von selbst. Verlässt der Anführer die Gruppe, führt das Mitglied, das am längsten in der Gruppe ist.
 - Du bist immer nur in **einer Gruppe**. [Ein Konzernwechsel](/wiki/01-General/Getting-Started.md#changing-your-company) nimmt dich nicht aus deiner Gruppe (du erscheinst unter deinem neuen Konzern); der Wipe der Saison tut es.
-- Bricht deine Verbindung ab oder dockst du an und startest wieder, bleibt dein Platz **2 Minuten** lang erhalten. Ein Mitglied, das länger weg ist, wird entfernt. Ein Server-Update beendet jede Gruppe: Ladet euch gegenseitig neu ein.
+- Bricht deine Verbindung ab oder dockst du an und beginnst wieder einen Flug, bleibt dein Platz **2 Minuten** lang erhalten. Ein Mitglied, das länger weg ist, wird entfernt. Ein Server-Update beendet jede Gruppe: Ladet euch gegenseitig neu ein.
 
 ## Deine Gruppe sehen {#seeing-your-group}
 
@@ -83,7 +83,7 @@ Für private Nachrichten gelten dieselben Chat-Regeln wie für jede Zeile: 200 Z
 
 An der Station ist der Chat eine **Leiste am Fuß jeder Seite**, damit dir nichts entgeht, während du die Forschung prüfst oder Munition kaufst. Eingeklappt, so beginnt sie, ist sie eine Zeile hoch: der Name des Chats, die Zahl der Zeilen, die du noch nicht gelesen hast (alle Tabs zusammen), und die neueste Zeile. **Klicke** darauf, um den Chat zu öffnen. Geöffnet hat sie die Tabs, den Verlauf und das Eingabefeld des Chatfensters, mit demselben Zeichenzähler, derselben Pause und denselben Ablehnungen unter dem Feld; ihren oberen Rand kannst du ziehen, um sie höher oder niedriger zu machen. Klicke auf ihre Titelleiste oder drücke **Escape**, um sie wieder einzuklappen. **Enter** gibt dem Feld die Tastatur, solange die Leiste offen ist und kein anderes Textfeld sie hat. Ein Tab, den du ansiehst, gilt als gelesen.
 
-Es ist derselbe Chat wie der des Fensters. Was gesagt wird, während du angedockt bist, steht nach dem Start im Fenster, und was im Flug gesagt wurde, steht beim Andocken in der Leiste; **Global-Chat ausblenden**, ignorierte Piloten und Meldungen funktionieren genauso (Rechtsklick auf einen Namen). An der Station kannst du in **Global** und **Gruppe** schreiben und private Nachrichten senden. **Lokal** ist der Kanal einer Karte: Sein Tab zeigt, was im Flug gesagt wurde, und eine mit `/l` getippte Zeile wird nicht gesendet. Ein Spielserver von vor 0.4.21 kann keine Zeile von der Station annehmen: Die Leiste zeigt den Chat dann nur an.
+Es ist derselbe Chat wie der des Fensters. Was gesagt wird, während du angedockt bist, steht nach Flugbeginn im Fenster, und was im Flug gesagt wurde, steht beim Andocken in der Leiste; **Global-Chat ausblenden**, ignorierte Piloten und Meldungen funktionieren genauso (Rechtsklick auf einen Namen). An der Station kannst du in **Global** und **Gruppe** schreiben und private Nachrichten senden. **Lokal** ist der Kanal einer Karte: Sein Tab zeigt, was im Flug gesagt wurde, und eine mit `/l` getippte Zeile wird nicht gesendet. Ein Spielserver von vor 0.4.21 kann keine Zeile von der Station annehmen: Die Leiste zeigt den Chat dann nur an.
 
 Ob die Leiste offen ist und wie hoch sie ist, wird für das nächste Mal gemerkt. Schalte sie mit **Chat-Leiste auf Stationsseiten** unter **Einstellungen › Oberfläche › Chat** aus; das Chatfenster im Flug bleibt unberührt.
 

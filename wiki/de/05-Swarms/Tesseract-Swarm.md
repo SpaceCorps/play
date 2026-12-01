@@ -64,7 +64,7 @@ Die Werte der Schwarmschiffe in den drei Welten ([Welten](/wiki/05-Swarms/Swarms
 
 ### Tesseract
 
-Basis: Crystalys mit 625 % der Hülle; ohne Waffe, Schild und Tempo sind eigene Werte.
+Basis: Crystalys mit 1.250 % der Hülle; ohne Waffe, Schild und Tempo sind eigene Werte.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Basis: Crystalys mit 625 % der Hülle; ohne Waffe, Schild und Tempo sind eigene
 
 ### Facet
 
-Basis: Seeker mit 2.500 % der Hülle und 463 % des Laserschadens; Schild, Tempo und Reichweite sind eigene Werte.
+Basis: Seeker mit 2.500 % der Hülle und 556 % des Laserschadens; Schild, Tempo und Reichweite sind eigene Werte.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Basis: Seeker mit 2.500 % der Hülle und 463 % des Laserschadens; Schild, Temp
 | Schild | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Tempo | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Laserreichweite | 600 | 600 | 600 |
+| Laserreichweite | 900 | 900 | 900 |
 | Aggro-Radius | nur wenn angegriffen | nur wenn angegriffen | nur wenn angegriffen |
 | Credits | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

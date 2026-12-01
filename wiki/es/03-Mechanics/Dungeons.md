@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Mazmorras -->
 # Mazmorras {#dungeons}
 
@@ -18,7 +18,7 @@ Una mazmorra no es una [puerta en solitario](/wiki/03-Mechanics/Solo-Gates.md). 
 - **Se abre**: Desde el día 1 de la temporada
 - **Quién abre una mazmorra**: Un colíder o el líder, que paga el precio con cargo al banco del clan
 - **Grupo**: De 3 a 10 miembros del clan, en un mismo grupo
-- **Mazmorras al día**: 3 por clan y día UTC, una abierta a la vez
+- **Mazmorras al día**: 6 por clan y día UTC, una abierta a la vez
 - **Mazmorras a la vez**: 6 en un mundo
 - **Mapas**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Laberintos**: 8; se elige una al abrir una mazmorra
@@ -44,7 +44,7 @@ Una mazmorra no es una [puerta en solitario](/wiki/03-Mechanics/Solo-Gates.md). 
 
 ## Entrar {#entering}
 
-Para entrar en una mazmorra necesitas una **nave en vuelo**, así que despega primero y abre después la ventana del Clan, y un [grupo](/wiki/03-Mechanics/Groups.md) con suficientes miembros del clan. También necesitas el **nivel** que pide la fase, y no puedes estar dentro de otra mazmorra. El grupo de la mazmorra tiene un tamaño máximo: cuando está lleno, nadie más puede entrar.
+Para entrar en una mazmorra necesitas una **nave en vuelo**, así que pulsa **Jugar** primero y abre después la ventana del Clan, y un [grupo](/wiki/03-Mechanics/Groups.md) con suficientes miembros del clan. También necesitas el **nivel** que pide la fase, y no puedes estar dentro de otra mazmorra. El grupo de la mazmorra tiene un tamaño máximo: cuando está lleno, nadie más puede entrar.
 
 Un colíder o el líder abre una mazmorra, de una en una para el clan, y solo hasta el número de mazmorras al día. El banco del clan tiene que tener el precio. Un clan solo puede abrir una fase después de haber superado la anterior.
 

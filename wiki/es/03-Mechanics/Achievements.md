@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Logros -->
 # Logros {#achievements}
 
@@ -6,7 +6,7 @@ Los logros son las metas de toda la carrera de un piloto: destruir a tu primer a
 
 **En un minuto**
 
-- Abre **Comunidad › Logros** en la estación para ver cada meta, cuánto llevas y qué paga.
+- Abre **Piloto › Logros** en la estación para ver cada meta, cuánto llevas y qué paga.
 - La categoría (Común, Poco común, Raro, Épico o Legendario) fija los créditos: cuanto más difícil es la meta, más alta es la categoría.
 - Cobras en el momento en que alcanzas una meta, en vuelo o en la estación. Una tarjeta muestra el logro y su recompensa, y el Registro de juego guarda una línea.
 - **5** de los 65 están ocultos: la página los muestra como tarjetas cerradas hasta que los desbloqueas. Cuentan entre los 65 y aquí no se nombran.
@@ -132,7 +132,7 @@ Los 60 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo c
 
 ## Tu progreso {#your-progress}
 
-**Comunidad › Logros** enumera todos los logros del juego con una insignia del color de su categoría. Una tarjeta muestra el nombre, la meta, una barra con lo que llevas (en una meta que cuenta, por ejemplo 4.212 de 10.000), la recompensa y, cuando ya es tuyo, el día en que lo desbloqueaste y qué parte de los pilotos lo tiene. Los filtros de arriba muestran todos, los desbloqueados, los que has empezado o los que siguen bloqueados.
+**Piloto › Logros** enumera todos los logros del juego con una insignia del color de su categoría. Una tarjeta muestra el nombre, la meta, una barra con lo que llevas (en una meta que cuenta, por ejemplo 4.212 de 10.000), la recompensa y, cuando ya es tuyo, el día en que lo desbloqueaste y qué parte de los pilotos lo tiene. Los filtros de arriba muestran todos, los desbloqueados, los que has empezado o los que siguen bloqueados.
 
 Un logro oculto que sigue bloqueado es una tarjeta cerrada, sin meta y sin barra. Cuando lo desbloqueas, se ve como cualquier otro.
 

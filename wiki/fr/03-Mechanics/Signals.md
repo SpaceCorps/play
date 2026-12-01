@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: Les signaux -->
 # Les signaux {#the-signals}
 
@@ -22,7 +22,7 @@ Mission Control capte un bruit étrange, **le Brouillage**, qui envoie vingt mis
 - **Une lettre chacun.** Chaque signal que vous réclamez vous montre **une lettre** d’un code personnel de 20 lettres.
 - **Votre code n’est qu’à vous.** Il est différent pour chaque pilote : les lettres ou les réponses d’un ami ne vous aideront pas.
 - **Dans le désordre.** Les lettres n’arrivent pas dans l’ordre du code. Notez ce que vous trouvez et assemblez-le.
-- **La case du code.** Réclamez les vingt, puis saisissez votre code dans la carte Code bonus de la page Thulium. Quelque chose attend les pilotes qui y arrivent.
+- **La case du code.** Réclamez les vingt, puis saisissez votre code dans la carte Code bonus de **Soutien**. Quelque chose attend les pilotes qui y arrivent.
 - **La paie.** Chaque signal paie de l’expérience, des crédits, du Thulium et de l’honneur comme une mission, et **10 Orvium Reinforced Plates** en plus : 200 au total.
 
 ## Bon à savoir {#good-to-know}

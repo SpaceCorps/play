@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys-svärm -->
 # Crystalys-svärm {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Striden har tre steg ([hur de fungerar](/wiki/03-Mechanics/Special-Abilities.md#
 
 ## Belöningar och byte {#rewards-and-drops}
 
-Boss Crystalys betalar för den strid den är: en minuts strid mot den betalar mer än en minuts strid mot en Crystalys, den bäst betalda utomjordingen. Betalningen delas efter skada mellan piloterna som stred mot den ([hur nedskjutningen av en boss betalar](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Dess låda går till piloten som gjorde mest skada och innehåller Cataclysite och Quorvium, då och då en Power Core, en Ancient Control Unit eller Dark Matter, ammunition x3 och x4 samt episka raketer. Guards betalar lite och tappar ingenting; att skjuta ner dem är ingen farmning, eftersom de kommer tillbaka med bossen.
+Boss Crystalys betalar för den strid den är: en minuts strid mot den betalar mer än en minuts strid mot en Crystalys, den bäst betalda utomjordingen. Betalningen delas efter skada mellan piloterna som stred mot den ([hur nedskjutningen av en boss betalar](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Dess låda går till piloten som gjorde mest skada och innehåller Cataclysite och Quorvium, alltid en Ancient Control Unit, då och då en Power Core eller Dark Matter, ammunition x3 och x4 samt episka raketer. Guards betalar lite och tappar ingenting; att skjuta ner dem är ingen farmning, eftersom de kommer tillbaka med bossen.
 
 ## Värdena {#the-numbers}
 

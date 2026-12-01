@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: 新手入门 -->
 # SpaceCorps 新手入门 {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@
 - **Thulium**：稀有的放射性矿石，也是高价值货币，击败每个外星人和完成任务都会发放，你的 Skylab 的 Thulium 农场也会产出。用于购买精英武器、引擎、混合护盾和强力增益包，在装配站升级模块，更换企业（5,000），为研究中心加速（5,000），以及支付 Jump CPU 的每次跳跃（500）。
 - **荣誉**：一种分数，而不是金钱：衡量你的忠诚与声望。每 100 点荣誉计为 1 点 PvE 积分，计入你的[军衔](/wiki/03-Mechanics/Ranks.md)，军衔取决于你本赛季的 PvE 积分，前六个军衔还取决于本企业的名额；而攻击本阵营的友方飞行员会严重扣减你的荣誉评级：摧毁本企业的飞行员（无论是玩家的舰船，还是该企业的[企业飞行员](/wiki/03-Mechanics/Company-Pilots.md)）会损失 100 荣誉。在其被别的东西摧毁前 15 秒内击中它，代价也一样：把一名企业队友打残再让外星人补刀，损失与亲手击杀相当。击杀企业队友不算 PvP 击杀，也不获得 PvP 积分。更换企业会扣掉你一半的荣誉（向下取整）；荣誉为 0 或更低时保持不变（[更换企业](#changing-your-company)）。
 
-在空间站中，你的信用点、Thulium 和荣誉位于每个页面的右上角，就在你所在的星区和“出击”按钮旁边。窗口太窄、放不下很长的数字时会缩写显示（987.7M）；把鼠标指向它即可看到完整数字。
+在空间站中，你的信用点、Thulium 和荣誉位于每个页面的右上角，就在你所在的星区和“开始游戏”按钮旁边。窗口太窄、放不下很长的数字时会缩写显示（987.7M）；把鼠标指向它即可看到完整数字。
 
 ## 飞行员档案 {#pilot-profiles}
 
-在名人堂（**社区 › 排行榜**）、**统计**页面或战队成员列表中点击飞行员的名字，就会打开该飞行员的**档案**：企业、世界和战队、等级、经验值、荣誉和排名积分，击毁的外星人和飞行员数量，以及他驾驶的飞船及其装备和数值（除非该飞行员将其设为私密）。两个方块说明这位飞行员玩了多久：
+在名人堂（**飞行员 › 排行榜**）、**统计**页面或战队成员列表中点击飞行员的名字，就会打开该飞行员的**档案**：企业、世界和战队、等级、经验值、荣誉和排名积分，击毁的外星人和飞行员数量，以及他驾驶的飞船及其装备和数值（除非该飞行员将其设为私密）。两个方块说明这位飞行员玩了多久：
 
 - **首次登录。** 飞行员第一次登录的日期，按你自己的时区显示。在 0.4.12 之前就玩过的飞行员，显示的是该更新之后他第一次登录的日期；此后没有登录过的飞行员显示为破折号。
 - **游戏时长。** 飞行员的游戏连接到服务器的时间，以小时和分钟表示（“128 小时 15 分钟”“45 分钟”），不论在飞行中还是在空间站。挂机不动的时间也会计入。计时从 0.4.12 开始，所以对更早就玩过的飞行员来说，这是该更新以来的时间。
@@ -33,15 +33,15 @@
 
 飞行员可以将自己的装备设为私密。**设置 › 账号 › 隐私**里有一个开关，**隐藏我的装备**。开启期间，其他飞行员仍能看到该飞行员旋转的飞船和档案的其余内容，但看不到装在飞船和无人机上的物品，也看不到它们带来的战斗数值，档案会说明该飞行员将装备设为私密。管理员始终可以看到，你自己的档案也始终显示你的装备（开关开启期间会有一行说明）。
 
-除了个人资料，**社区 › 成就**还记录着你的职业生涯目标，以及对应的奖励和头衔：参见[成就](/wiki/03-Mechanics/Achievements.md)。
+除了个人资料，**飞行员 › 成就**还记录着你的职业生涯目标，以及对应的奖励和头衔：参见[成就](/wiki/03-Mechanics/Achievements.md)。
 
 ## 更换企业 {#changing-your-company}
 
-你在第一次游玩时选择企业，这是免费的。之后你可以在空间站里更换：**经济 › 企业**会显示另外两家企业，每家都有一个**更换企业**按钮。更换需要 **5,000 Thulium**，并扣掉你一半的荣誉（向下取整；荣誉为 0 或更低时保持不变）。你的舰船会被完全修复，你会移到新企业的主星区（`M-1`、`T-1` 或 `G-1`）。你的战队、小队、舰船、物品和 Skylab 都保持原样，你的任务也会继续：任务的军官现在是新企业的，而 `rival x-4` 任务指的是另外两家企业的边境星区（见[任务](/wiki/03-Mechanics/Quests.md#where-it-counts)）。你的 PvE 积分会随你而去，但你放弃的每 100 点荣誉会扣去 1 积分，你的[军衔](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder)会在新企业的飞行员中按其名额重新计算。你的舰船在飞行中时不能更换企业：请先停靠。
+你在第一次游玩时选择企业，这是免费的。之后你可以在空间站里更换：**飞行员 › 企业**会显示另外两家企业，每家都有一个**更换企业**按钮。更换需要 **5,000 Thulium**，并扣掉你一半的荣誉（向下取整；荣誉为 0 或更低时保持不变）。你的舰船会被完全修复，你会移到新企业的主星区（`M-1`、`T-1` 或 `G-1`）。你的战队、小队、舰船、物品和 Skylab 都保持原样，你的任务也会继续：任务的军官现在是新企业的，而 `rival x-4` 任务指的是另外两家企业的边境星区（见[任务](/wiki/03-Mechanics/Quests.md#where-it-counts)）。你的 PvE 积分会随你而去，但你放弃的每 100 点荣誉会扣去 1 积分，你的[军衔](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder)会在新企业的飞行员中按其名额重新计算。你的舰船在飞行中时不能更换企业：请先停靠。
 
 ## 与好友一起游玩 {#playing-with-friends}
 
-加入[战队](/wiki/03-Mechanics/Clans.md)，或组成最多十名飞行员的[小队](/wiki/03-Mechanics/Groups.md)一起飞行，还可以用你的专属邀请码带新朋友入伙：**社区 › 邀请好友**会在他们达到 5 级时给他们一份新手礼包，并给你 Thulium 奖励。参见[邀请好友](/wiki/03-Mechanics/Invite-Friends.md)。
+加入[战队](/wiki/03-Mechanics/Clans.md)，或组成最多十名飞行员的[小队](/wiki/03-Mechanics/Groups.md)一起飞行，还可以用你的专属邀请码带新朋友入伙：**支持 › 邀请好友**会在他们达到 5 级时给他们一份新手礼包，并给你 Thulium 奖励。参见[邀请好友](/wiki/03-Mechanics/Invite-Friends.md)。
 
 ## 任务 {#missions}
 
@@ -93,6 +93,8 @@ SpaceCorps 支持自定义键位操作（可在游戏内的设置面板中修改
 | **选择重生地点** | `Keys 1 - 3` | 在死亡界面上：`1` 在基地，`2` 在最近的传送门，`3` 就地（危险星区内不可）。参见上文的 *被摧毁与重生*。 |
 | **目标窗口** | `Key V` | 显示或隐藏目标窗口。左上角工具栏的第一个按钮作用相同。 |
 | **小队窗口** | `Key B` | 显示或隐藏小队窗口：你的小队的舰船、船体和护盾。小队邀请待处理期间，`Y` 接受，`Escape` 拒绝。参见[小队](/wiki/03-Mechanics/Groups.md)。 |
+
+**把鼠标按键当作按键。** 键位也可以设为鼠标按键：滚轮点击（**鼠标3**）、侧键（后退键 **鼠标4** 和前进键 **鼠标5**）以及游戏鼠标上的其他按键（**鼠标6** 及以上）。在**设置 › 操作**中点击某个动作的按键，然后按下该鼠标按键；如果想在键位中加入 Shift、Ctrl 或 Alt，请先按住它。之后该动作的工作方式与按键相同。鼠标左键和右键仍是游戏的指针，不能被设置，滚轮的转动仍是缩放。在网页版中，浏览器也可能把侧键用于它自己的后退和前进。
 
 ## 目标窗口 {#the-target-window}
 

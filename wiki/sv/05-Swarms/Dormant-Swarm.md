@@ -19,7 +19,7 @@ Dormant-svärmen är en **Dormant Force** med sina **Dormant Pulses**: en grupp 
 - **När ledaren förstörs**: Följeslagarna försvinner 30 s efter att ledaren förstörts, även om de just attackerar
 - **Förflyttning**: Stannar 8 till 15 min på en karta och flyger sedan till porten till en annan farosektor. Den tar aldrig portarna ut ur farosektorerna och flyger aldrig in i det svarta hålets ring
 - **Kommer tillbaka**: {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} efter att hela svärmen förstörts, i en slumpmässig farosektor
-- **Från säsongsdag 11**: Den dyker upp vid [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) på `DS-4` i stället för i en slumpmässig farosektor, kommer tillbaka 30 min efter att hela svärmen förstörts, och varje skepp betalar ×2 (krediter, Thulium, XP och heder; bytet förblir detsamma)
+- **Från säsongsdag 11**: Den dyker upp vid [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) på `DS-4` i stället för i en slumpmässig farosektor, kommer tillbaka cirka 30 min efter att hela svärmen förstörts, och varje skepp betalar ×2 (krediter, Thulium, XP och heder; bytet förblir detsamma)
 - **Meddelanden**: Piloterna i hela världen får veta när svärmen dyker upp och när den förstörs. Det är systemrader: de syns på chattens flik **System**, med en räknare för olästa rader, och inte i **Global** eller **Lokal**. En markering visar den på kartorna över farosektorerna och på galaxkartan. Dödsloggen nämner piloten som nedskjutningen tillskrivs.
 
 <!-- dormant-glance:end -->

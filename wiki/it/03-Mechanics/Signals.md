@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: I segnali -->
 # I segnali {#the-signals}
 
@@ -22,7 +22,7 @@ Mission Control capta uno strano rumore, **la Statica**, che manda venti mission
 - **Una lettera ciascuno.** Ogni segnale che riscuoti ti mostra **una lettera** di un codice personale di 20 lettere.
 - **Il tuo codice è solo tuo.** È diverso per ogni pilota, quindi le lettere o le risposte di un amico non ti aiutano.
 - **Fuori ordine.** Le lettere non arrivano nell’ordine del codice. Tieni nota di ciò che trovi e mettilo insieme.
-- **Il campo del codice.** Riscuoti tutti e venti, poi scrivi il tuo codice nella scheda Codice bonus della pagina Thulium. Qualcosa aspetta i piloti che arrivano fin lì.
+- **Il campo del codice.** Riscuoti tutti e venti, poi scrivi il tuo codice nella scheda Codice bonus di **Supporto**. Qualcosa aspetta i piloti che arrivano fin lì.
 - **La paga.** Ogni segnale paga esperienza, crediti, Thulium e onore come una missione, e in più **10 Orvium Reinforced Plates**: 200 in tutto.
 
 ## Da sapere {#good-to-know}

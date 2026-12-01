@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Clan -->
 # Clan {#clans}
 
@@ -48,7 +48,7 @@ Al [reset](/wiki/03-Mechanics/Wipe-Timeline.md) ogni clan viene sciolto, in tutt
 
 ## La pagina del clan {#the-clan-page}
 
-Ogni clan ha una pagina che **può aprire qualsiasi pilota del suo mondo**, sia che sia in un clan o no. Clicca sul nome del clan nel **registro delle flotte** (Comunità › Clan, finché non sei in nessun clan), in una delle due **classifiche** o sul **profilo di un pilota**; il pulsante **Anteprima della pagina del clan** in Gestione ti mostra il tuo clan come lo vede un pilota esterno. La pagina mostra:
+Ogni clan ha una pagina che **può aprire qualsiasi pilota del suo mondo**, sia che sia in un clan o no. Clicca sul nome del clan nel **registro delle flotte** (Clan, finché non sei in nessun clan), in una delle due **classifiche** o sul **profilo di un pilota**; il pulsante **Anteprima della pagina del clan** in Gestione ti mostra il tuo clan come lo vede un pilota esterno. La pagina mostra:
 
 - **Il clan**: nome e tag, livello, i piloti di adesso e quanti ne contiene il suo livello («Livello 2 · 14/25 piloti»), il Leader (clicca sul nome per il suo profilo), il suo mondo, come entrano i piloti (Aperto, Su richiesta o Solo su invito), la **descrizione** (fino a 200 caratteri, scritta dal Leader o da un Co-leader) e il **link Discord** con un pulsante **Apri Discord**. Sono accettati solo link `discord.gg` e `discord.com/invite`, e il gioco non ne apre altri.
 - **Punti complessivi**: i punti esperienza, onore, classifica PvE e classifica PvP di tutti i piloti che sono nel clan adesso, sommati.
@@ -208,7 +208,7 @@ La scheda **Clan** della chat ([Canali della chat](/wiki/03-Mechanics/Groups.md#
 
 ## Linea giornaliera {#daily-line}
 
-Ogni clan riceve una **linea giornaliera** al giorno: cinque fasi, da fare **in ordine**, da tutto il clan insieme. Le prime quattro sono missioni: abbattere tanti alieni, percorrere tanta distanza o, in alcuni giorni, sconfiggere boss degli sciami. La quinta è un **Custode del clan**, un boss che convochi e distruggi. Apri **Comunità › Clan** e la sua scheda **Operazioni** per vedere la linea di oggi, la fase aperta con la sua barra, la tua parte e il tempo che resta.
+Ogni clan riceve una **linea giornaliera** al giorno: cinque fasi, da fare **in ordine**, da tutto il clan insieme. Le prime quattro sono missioni: abbattere tanti alieni, percorrere tanta distanza o, in alcuni giorni, sconfiggere boss degli sciami. La quinta è un **Custode del clan**, un boss che convochi e distruggi. Apri **Clan** e la sua scheda **Operazioni** per vedere la linea di oggi, la fase aperta con la sua barra, la tua parte e il tempo che resta.
 
 ### Le cinque fasi {#the-five-steps}
 
@@ -470,7 +470,7 @@ I punti clan appartengono al clan. Ogni fase che il clan completa si aggiunge al
 | **Thulium flotta** | 10 | +1% | +10% | Thulium da abbattimenti e ricompense delle missioni |
 | **Crediti flotta** | 10 | +1% | +10% | Crediti da abbattimenti e ricompense delle missioni |
 
-**Dove vederli.** In volo, la finestra **Booster** conta i potenziamenti che ha la tua nave insieme ai booster: **Danno flotta** è una riga della categoria **Danno**, **Thulium flotta** una di **Thulium**, **Crediti flotta** una di **Crediti**, e ognuna rientra nel totale della categoria, così il totale è ciò che ottiene la tua nave. Apri una categoria per vedere la riga: il suo bonus e, dove un booster mostra il suo timer, il suo livello (Liv. 3/10), perché un potenziamento del clan non ha timer e dura finché sei nel clan. Passa il mouse sulla riga per vedere su cosa agisce. Un clan che non ha ancora comprato nulla mostra una scheda **Potenziamenti della flotta** con «La tua flotta non ha ancora potenziamenti», e un pilota senza clan non vede la scheda. La scheda Booster della **Dashboard** mostra gli stessi totali sotto i booster attivi, e li elenca anche il profilo di un pilota. I numeri sono ciò che la tua nave applica, come il server li comunica al gioco, quindi un livello che gli ufficiali hanno appena comprato compare subito. Un gioco precedente alla 0.4.12 applica i potenziamenti e non mostra nulla di tutto questo; prima della 0.4.27 i potenziamenti stavano su una scheda a parte e non rientravano nei totali.
+**Dove vederli.** In volo, la finestra **Booster** conta i potenziamenti che ha la tua nave insieme ai booster: **Danno flotta** è una riga della categoria **Danno**, **Thulium flotta** una di **Thulium**, **Crediti flotta** una di **Crediti**, e ognuna rientra nel totale della categoria, così il totale è ciò che ottiene la tua nave. Apri una categoria per vedere la riga: il suo bonus e, dove un booster mostra il suo timer, il suo livello (Liv. 3/10), perché un potenziamento del clan non ha timer e dura finché sei nel clan. Passa il mouse sulla riga per vedere su cosa agisce. Un clan che non ha ancora comprato nulla mostra una scheda **Potenziamenti della flotta** con «La tua flotta non ha ancora potenziamenti», e un pilota senza clan non vede la scheda. Li elenca anche il profilo di un pilota. I numeri sono ciò che la tua nave applica, come il server li comunica al gioco, quindi un livello che gli ufficiali hanno appena comprato compare subito. Un gioco precedente alla 0.4.12 applica i potenziamenti e non mostra nulla di tutto questo; prima della 0.4.27 i potenziamenti stavano su una scheda a parte e non rientravano nei totali.
 
 ### Prezzi {#boost-prices}
 

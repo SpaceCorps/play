@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Destrezas de piloto -->
 # Destrezas de piloto {#pilot-skills}
 
@@ -124,7 +124,7 @@ Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos
 - **Cohetes.** La Tecnología de cohetes cambia el daño de cada cohete y la probabilidad de que uno falle al encenderse ([Tecnología de cohetes](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Recibir golpes.** El Temple quita una parte de cada golpe que recibes, la Evasión aumenta la probabilidad de que un impacto directo no haga nada y la Tecnología de escudos aumenta la parte de un impacto que se llevan tus escudos y hace que tu escudo se recargue más rápido ([Combate](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Masa aumenta tu casco.
 - **Curación.** La Curación hace más fuertes las curaciones de tu propio equipo: la reparación de tu Repair Drone, una Emergency Repair y el Heal Pod, el Channel Heal y el Channel Shield que usas ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). En el Miyuki, esas tres habilidades también esperan menos entre usos. Se entrena con el casco que restauran tus curaciones; curar una nave dentro de una zona segura no cuenta. El Support Rocket siempre cura la misma cantidad fija, a cualquier nivel, y aun así da XP de Curación.
-- **Camuflaje.** Sigilo acorta la espera cuando termina un camuflaje, tanto con una Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) como con el Chameleon ([Habilidades](/wiki/03-Mechanics/Abilities.md)). Se entrena con los segundos que pasas camuflado; no cuenta ninguno dentro de una zona segura ni mientras no des órdenes y tu nave no esté volando al lugar al que la enviaste (un vuelo cuenta hasta 5 minutos después de tu última orden).
+- **Camuflaje.** Sigilo acorta la espera cuando termina un camuflaje, tanto con una Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) como con el Chameleon ([Habilidades](/wiki/03-Mechanics/Abilities.md)). Se entrena con los segundos que pasas camuflado; no cuenta ninguno dentro de una zona segura. Cuenta cualquier vuelo, sin necesidad de órdenes, incluso mientras algo arrastra tu nave; una nave que se queda donde está cuenta solo mientras des órdenes.
 - **Habilidades.** Los Reflejos acortan el enfriamiento de tus habilidades y la Táctica hace que duren más ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). El Sabotaje refuerza los venenos.
 - **Mines.** El Sabotaje aumenta el daño de una Mine, y la Puntería la lanza más rápido y más lejos ([Extras](/wiki/06-Items/Extras.md#mine)).
 - **Velocidad.** La Teoría de propulsores suma a tu velocidad, además de los motores y un Afterburner ([Velocidad](/wiki/03-Mechanics/Speed.md)). También suaviza una ralentización: un Freeze Rocket o el Slow de un Recon te quita menos velocidad.
@@ -163,12 +163,13 @@ La tabla indica qué paga XP, estadística por estadística. La XP es por cada u
 | **Puntería** (Reflejos) | Cada impacto de una ráfaga disparada con munición distinta de la simple x1 (×1,5 durante los primeros 10 min de cada tipo de munición en una hora del reloj) | 0,1 | 3.000 impactos por hora |
 |  | Cada impacto de una Mine y cada segundo que un enemigo pasa en tu Energetic Wall | 0,1 |  |
 | **Sabotaje** (Reflejos) | Cada impacto de una Mine y cada segundo que un enemigo pasa en tu Energetic Wall | 0,5 | 1.200 XP por hora |
-|  | Cada segundo que un veneno tuyo actúa sobre un enemigo | 0,05 |  |
+|  | Cada segundo que un veneno tuyo actúa sobre un enemigo | 0,3333 |  |
+|  | Cada Mine que lanzas (se paga una vez, cuando se acepta el lanzamiento) | 5 |  |
 | **Evasión** (Reflejos) | Cada ataque hostil contra ti que falla o es esquivado | 1 | 600 XP por hora |
 | **Táctica** (Reflejos) | Cada habilidad que pulsas con un hostil al alcance del láser | 2 | 600 XP por hora |
 | **Tecnología de escudos** (Temple) | Cada 1 % de tu escudo máximo que absorben los impactos enemigos | 0,2 | 300 XP por hora |
 | **Curación** (Masa) | Cada 1 % del casco máximo de una nave que restaura una curación tuya | 0,2 | 300 XP por hora |
-| **Sigilo** (Reflejos) | Cada segundo que pasas camuflado con una orden dada en los últimos 1 min o mientras tu nave vuela al lugar al que la enviaste (hasta 5 min después de tu última orden), fuera de las zonas seguras | 0,1 | Ninguno |
+| **Sigilo** (Reflejos) | Cada segundo que pasas camuflado con una orden dada en los últimos 1 min o mientras tu nave vuela, fuera de las zonas seguras | 0,1 | Ninguno |
 | **Tecnología de radiación** (Temple) | Cada segundo dentro de una banda de radiación | 0,2 | Ninguno |
 |  | Cada 1 % de tu casco máximo que quita la radiación | 1 |  |
 | **Teoría de propulsores** (Masa) | Cada segundo volado por encima del 80 % de la velocidad de tu nave, el doble con un Afterburner | 0,1 | Ninguno |
@@ -177,7 +178,7 @@ La tabla indica qué paga XP, estadística por estadística. La XP es por cada u
 | **Extracción** (Instinto) | Cada unidad de recurso que produce tu Skylab, pagada al recoger | 0,1 | Ninguno |
 | **Logística** (Masa) | Cada unidad de recurso que depositas en el banco del Skylab | 0,05 | Ninguno |
 | **Fabricación** (Reflejos) | Cada segundo de tiempo de fabricación que completas, pagado al recoger | 0,1 | Ninguno |
-| **Comercio** (Instinto) | Cada operación en la Subasta o la tienda, contada como el logaritmo decimal de 1 más su valor en Credits (un Thulium vale lo que la Subasta lo valora) | 2 | 600 XP por hora |
+| **Comercio** (Instinto) | Cada 10.000 Credits de valor de una operación en la Subasta o la tienda, contando como máximo 1.000.000 Credits por operación (un Thulium vale lo que la Subasta lo valora) | 1 | 600 XP por hora |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Un nivel cuesta más XP que el anterior, en una proporción fija, así que los p
 
 ## La página Destrezas de piloto {#the-pilot-skills-page}
 
-La página **Destrezas de piloto** es una página de la estación, con una fila propia en la barra lateral. Es una hoja de todo el árbol: los atributos y los cinco grupos de destrezas son **tarjetas** colocadas una junto a otra (tres en una pantalla ancha, menos en una estrecha; cuando la hoja tiene sitio para cuatro columnas, las seis destrezas de Combate se colocan en dos columnas dentro de su tarjeta). Una destreza es una línea con un icono sobre una ficha a la izquierda, su nombre y su nivel en un **anillo** en el borde derecho que se llena a medida que crece el XP del nivel. La ficha y el anillo llevan el color del atributo que rige la destreza (Masa verde, Temple azul, Reflejos dorado, Instinto violeta), así que el árbol se lee por los colores. Una destreza que aún no ha ganado XP aparece en gris, con un guion como nivel en un anillo vacío (Tecnología láser y Tecnología de cohetes muestran siempre el suyo). Deja el puntero sobre una línea para ver qué hace la destreza, qué atributo la rige o qué destrezas entrena, su XP y qué la hace crecer; el atributo que la rige, o las destrezas que entrena, se iluminan mientras tanto.
+La página **Destrezas de piloto** es una página de la estación, la primera pestaña de la fila **Piloto** en la barra lateral. Es una hoja de todo el árbol: los atributos y los cinco grupos de destrezas son **tarjetas** colocadas una junto a otra (tres en una pantalla ancha, menos en una estrecha; cuando la hoja tiene sitio para cuatro columnas, las seis destrezas de Combate se colocan en dos columnas dentro de su tarjeta). Una destreza es una línea con un icono sobre una ficha a la izquierda, su nombre y su nivel en un **anillo** en el borde derecho que se llena a medida que crece el XP del nivel. La ficha y el anillo llevan el color del atributo que rige la destreza (Masa verde, Temple azul, Reflejos dorado, Instinto violeta), así que el árbol se lee por los colores. Una destreza que aún no ha ganado XP aparece en gris, con un guion como nivel en un anillo vacío (Tecnología láser y Tecnología de cohetes muestran siempre el suyo). Deja el puntero sobre una línea para ver qué hace la destreza, qué atributo la rige o qué destrezas entrena, su XP y qué la hace crecer; el atributo que la rige, o las destrezas que entrena, se iluminan mientras tanto.
 
 Los detalles de una destreza son las mismas palabras, la barra de XP y un control deslizante para previsualizar cualquier nivel del 1 al último, con una pequeña tabla de lo que la destreza cambia en el nivel 1, en tu nivel actual, en el nivel que previsualizas y en el último nivel. **En una página lo bastante ancha** (las dos mitades de los detalles quedan entonces una al lado de la otra), los detalles de la destreza seleccionada están siempre al pie de la página: la primera destreza de la hoja hasta que haces clic en otra, y luego la que pulsaste. Un clic selecciona, no hay botón de cerrar y Esc no los cierra. **En una página más estrecha y en la ventana de vuelo**, un clic en una línea abre los detalles como una tira bajo su fila de tarjetas, de una destreza cada vez: haz clic otra vez en la línea, usa el botón de cerrar o pulsa Esc para guardarla. La fila de la barra lateral lleva una insignia cuando una destreza ha subido de nivel desde la última vez que abriste la página, y una tarjeta de la ventana de Potenciadores resume lo que cambian tus destrezas.
 

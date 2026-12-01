@@ -19,7 +19,7 @@ A Dormant-raj egy **Dormant Force** a **Dormant Pulse-aival**: hajók csoportja,
 - **A vezér megsemmisül**: A kísérők a vezér megsemmisülése után 30 mp múlva eltűnnek, akkor is, ha éppen támadnak
 - **Útvonal**: 8–15 perc ideig marad egy térképen, aztán egy másik veszélyes szektor kapujához repül. Soha nem vesz igénybe veszélyes szektorokból kivezető kaput, és soha nem lép be a fekete lyuk gyűrűjébe
 - **Visszatér**: {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} azután, hogy az egész raj megsemmisült, egy véletlenszerű veszélyes szektorban
-- **A szezon 11. napjától**: A `DS-4` [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)-jánál jelenik meg egy véletlenszerű veszélyes szektor helyett, 30 perc azután tér vissza, hogy az egész raj megsemmisült, és minden hajó ×2-szeresét fizeti (kredit, Thulium, XP és becsület; a zsákmány ugyanaz marad)
+- **A szezon 11. napjától**: A `DS-4` [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)-jánál jelenik meg egy véletlenszerű veszélyes szektor helyett, kb. 30 perc azután tér vissza, hogy az egész raj megsemmisült, és minden hajó ×2-szeresét fizeti (kredit, Thulium, XP és becsület; a zsákmány ugyanaz marad)
 - **Értesítés**: Az egész világ pilótái értesülnek arról, mikor jelenik meg a raj, és mikor semmisül meg. Ezek rendszersorok: a chat **Rendszer** lapján jelennek meg, olvasatlan sorok számlálójával, és nem a **Globális** vagy a **Helyi** lapon. Egy jelölő mutatja a veszélyes szektorok térképén és a galaxistérképen. A kill feed megnevezi a pilótát, akinek a kilövést jóváírják.
 
 <!-- dormant-glance:end -->

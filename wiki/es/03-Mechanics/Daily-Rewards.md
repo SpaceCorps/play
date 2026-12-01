@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Recompensas diarias -->
 # Recompensas diarias {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; recompensa diaria; recompensas diarias; inicio de sesión diario; calendario; cofre; premio de temporada; recuerdo; plano; racha -->
 
-Cada temporada tiene un **calendario de recompensas diarias**: un regalo por cada día de la temporada, siempre de munición o cohetes. En la estación, pulsa **Recoger** y el regalo del día es tuyo. Cuantos más días recojas, más consigues: cuatro **cofres** llegan a los 7, 14, 21 y 28 días recogidos, y en los últimos tres días de la temporada puedes llevarte el **premio de temporada**. Un día que se te pasa solo te cuesta el regalo de ese día y nada más. El calendario está en el **Panel** (la tarjeta **Recompensas diarias**) y en **Temporada y perfil › Calendario**.
+Cada temporada tiene un **calendario de recompensas diarias**: un regalo por cada día de la temporada, siempre de munición o cohetes. En la estación, pulsa **Recoger** y el regalo del día es tuyo. Cuantos más días recojas, más consigues: cuatro **cofres** llegan a los 7, 14, 21 y 28 días recogidos, y en los últimos tres días de la temporada puedes llevarte el **premio de temporada**. Un día que se te pasa solo te cuesta el regalo de ese día y nada más. El calendario está en **Inicio** (la tarjeta **Recompensas diarias**) y en **Piloto › Temporada › Calendario**.
 
 ## En un minuto {#in-one-minute}
 
@@ -37,7 +37,7 @@ La tarjeta y la pestaña dicen las dos cuándo se abre la próxima recompensa **
 
 ## Las casillas {#the-tiles}
 
-La pestaña Calendario muestra una cuadrícula con una casilla por cada día: el número del día, el regalo y un estado en palabras. Todos los regalos de la temporada se ven desde el primer día, así que puedes ver lo que viene. También cuenta tus días (por ejemplo «11 de 29 días recogidos») y dice cuándo llega el próximo cofre. La tarjeta del Panel muestra el regalo de hoy y un solo botón **Recoger**.
+La pestaña Calendario muestra una cuadrícula con una casilla por cada día: el número del día, el regalo y un estado en palabras. Todos los regalos de la temporada se ven desde el primer día, así que puedes ver lo que viene. También cuenta tus días (por ejemplo «11 de 29 días recogidos») y dice cuándo llega el próximo cofre. La tarjeta de Inicio muestra el regalo de hoy y un solo botón **Recoger**.
 
 | Estado | Qué significa |
 | :--- | :--- |
@@ -48,7 +48,7 @@ La pestaña Calendario muestra una cuadrícula con una casilla por cada día: el
 | **Se abre en …** | Un día por venir. Puedes ver su regalo, pero aún no recogerlo. |
 | **Antes de unirte** | Un día anterior a tu primer inicio de sesión. No se puede recoger. |
 
-Mientras espera una recompensa, aparece un pequeño **(!)** en **Temporada y perfil** en la barra lateral y en **Volver a la base** en vuelo, y un aviso al iniciar sesión te lo dice (una vez por día y por ordenador).
+Mientras espera una recompensa, aparece un pequeño **(!)** en **Piloto** en la barra lateral y en **Volver a la base** en vuelo, y un aviso al iniciar sesión te lo dice (una vez por día y por ordenador).
 
 ## Margen de gracia y días perdidos {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Una temporada nueva es un calendario nuevo. En el [Reinicio](/wiki/03-Mechanics/
 
 **Si te unes a mitad de temporada,** las casillas anteriores a tu primer inicio de sesión muestran **Antes de unirte** y no se pueden recoger. Los cofres y el premio de temporada piden los mismos días a todos, así que un piloto que llega tarde puede alcanzar menos. Un piloto que inicia sesión por primera vez el día 16 tiene 14 casillas por delante, así que 14 días es lo máximo que puede recoger: los dos primeros cofres y el paso 1 del premio de temporada están a su alcance; el paso 2 (20 días), no.
 
-**Un calendario también puede empezar tarde.** Lo normal es que se abra con la temporada. Puede abrirse más tarde, por ejemplo cuando el juego recibe las Recompensas diarias a mitad de una temporada. Ese calendario tiene solo los días que quedan, y todo se ajusta: uno que se abre el día 14 tiene 16 casillas («de 16»), cofres a los 4, 8, 12 y 15 días recogidos y pasos del premio de temporada a los 6 y 11. La tarjeta del Panel dice en qué día se abrió. Si quedan menos de 10 días, la temporada en curso se queda sin calendario (**Esta temporada no hay calendario**) y el siguiente empieza con el reinicio.
+**Un calendario también puede empezar tarde.** Lo normal es que se abra con la temporada. Puede abrirse más tarde, por ejemplo cuando el juego recibe las Recompensas diarias a mitad de una temporada. Ese calendario tiene solo los días que quedan, y todo se ajusta: uno que se abre el día 14 tiene 16 casillas («de 16»), cofres a los 4, 8, 12 y 15 días recogidos y pasos del premio de temporada a los 6 y 11. La tarjeta de Inicio dice en qué día se abrió. Si quedan menos de 10 días, la temporada en curso se queda sin calendario (**Esta temporada no hay calendario**) y el siguiente empieza con el reinicio.
 
 ## Preguntas {#questions}
 

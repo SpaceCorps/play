@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Wipe-Zeitleiste -->
 # Wipe-Zeitleiste & Saisons {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ Der Kalender der [Täglichen Belohnungen](/wiki/03-Mechanics/Daily-Rewards.md) h
 | **Techschub** | Tag 11–18 | Event 2 | Die [Gefahrensektoren](/wiki/01-General/Danger-Sectors.md) verändern sich: ein [Riesenbagger](/wiki/03-Mechanics/Giant-Excavator.md) neben jedem Pulsar auf `DS-1` bis `DS-3`, der [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) auf `DS-4`, Slumbering Voids und ein Dormant-Schwarm, der früher zurückkommt und doppelt zahlt. Das alles bleibt bis zum Wipe. Die Phase gibt keine eigenen Belohnungen. In Beta und Gamma stehen die Riesenbagger ab dem ersten Tag der Saison. |
 | **Kriegsspiele** | Tag 19–25 | Event 3 | Noch keine besonderen Effekte: PvP funktioniert wie in jeder Phase nach dem Friedensprotokoll. |
 | **Finaler Countdown** | Tag 26–30 | Event 4 | Die Phase des finalen Countdowns. Alle Piloten wetteifern darum, ihre mitzunehmende Fracht zusammenzustellen, bevor die Eruption kommt. |
-| **Der Reset** | Tag 30 | Schwarzloch-Eruption | Das Universum wird zerstört und neu geboren, jeder [Clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) wird aufgelöst und deine Saison wird abgeschlossen: Dein Rang wird festgehalten und zahlt seine Belohnungen aus ([Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Die Piloten wechseln in die Welt, die sie als Ziel für die nächste Saison gewählt haben. In den letzten 72 Stunden davor wächst das [Schwarze Loch](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) auf das 1,8-Fache seiner Größe, und das Dashboard zählt bis zum Wipe herunter. |
+| **Der Reset** | Tag 30 | Schwarzloch-Eruption | Das Universum wird zerstört und neu geboren, jeder [Clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) wird aufgelöst und deine Saison wird abgeschlossen: Dein Rang wird festgehalten und zahlt seine Belohnungen aus ([Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Die Piloten wechseln in die Welt, die sie als Ziel für die nächste Saison gewählt haben. In den letzten 72 Stunden davor wächst das [Schwarze Loch](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) auf das 1,8-Fache seiner Größe, und die Startseite zählt bis zum Wipe herunter. |
 
-Abgesehen vom Wipe selbst folgen nur fünf Dinge dem Kalender: Das Friedensprotokoll (Tage 1–3) ändert eine Regel, ab Tag 4 erscheinen die [Schwärme](/wiki/05-Swarms/Swarms.md) und bleiben bis zum Wipe, ab Tag 11 bekommen die [Gefahrensektoren](/wiki/01-General/Danger-Sectors.md) ihre Riesenbagger (neben den Pulsaren, die ab Tag 1 leuchten) und den Dormant Swamp, die bis zum Wipe bleiben, und das [Auktionshaus](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) erhebt ab Tag 28 keine Gebühren mehr und ist ab Tag 30 geschlossen. Dazu kommt: In den letzten 72 Stunden vor dem Wipe wächst das [Schwarze Loch](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) auf das 1,8-Fache seiner Größe. Die vier Events sind benannte Phasen der Saison: Sie erscheinen auf der Seite „Saison & Profil“ und im Dashboard des Spiels. Event 2 verändert die Gefahrensektoren wie oben; keines der anderen gibt bisher eigene besondere Belohnungen, Spawns oder Boni. Das sind die Tage von Alpha: Beta und Gamma kennen kein Friedensprotokoll, und ihre Schwärme, die Asteroiden der Gefahrensektoren und die Riesenbagger sind ab Tag 1 da.
+Abgesehen vom Wipe selbst folgen nur fünf Dinge dem Kalender: Das Friedensprotokoll (Tage 1–3) ändert eine Regel, ab Tag 4 erscheinen die [Schwärme](/wiki/05-Swarms/Swarms.md) und bleiben bis zum Wipe, ab Tag 11 bekommen die [Gefahrensektoren](/wiki/01-General/Danger-Sectors.md) ihre Riesenbagger (neben den Pulsaren, die ab Tag 1 leuchten) und den Dormant Swamp, die bis zum Wipe bleiben, und das [Auktionshaus](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) erhebt ab Tag 28 keine Gebühren mehr und ist ab Tag 30 geschlossen. Dazu kommt: In den letzten 72 Stunden vor dem Wipe wächst das [Schwarze Loch](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) auf das 1,8-Fache seiner Größe. Die vier Events sind benannte Phasen der Saison: Sie erscheinen auf der Seite „Saison“ und auf der Startseite des Spiels. Event 2 verändert die Gefahrensektoren wie oben; keines der anderen gibt bisher eigene besondere Belohnungen, Spawns oder Boni. Das sind die Tage von Alpha: Beta und Gamma kennen kein Friedensprotokoll, und ihre Schwärme, die Asteroiden der Gefahrensektoren und die Riesenbagger sind ab Tag 1 da.
 
 ---
 
@@ -31,7 +31,7 @@ Abgesehen vom Wipe selbst folgen nur fünf Dinge dem Kalender: Das Friedensproto
 
 Der Wipe beginnt, sobald Saisontag 30 anbricht. Zuerst läuft ein **5-Minuten-Countdown**: Ein rotes Banner zeigt die verbleibende Zeit, der Chat meldet es, ein Warnton erklingt bei 5:00, bei 1:00 und in den letzten zehn Sekunden, und das Schwarze Loch in `DS-4` brennt heller. Bei null werden alle von den Karten genommen, und der Server wiped das ganze Universum in einem Zug. Du landest im Heimatsektor deines Konzerns in der Welt, die du gewählt hast, und an der Basis öffnet sich ein **Saisonbericht**: dein Rang und Platz, deine Zahlen des Wipes, was behalten wurde, was verloren ging und was du bekommen hast. Warst du offline, wartet er auf deine nächste Anmeldung.
 
-Die **Wipe-Vorschau** zeigt dir schon vorher, was der Wipe mit *dir* macht: die Schiffe und die Ausrüstung, die er behält, die Gegenstände, die er löscht, und wie viel von deinen Credits und deinem Thulium die Obergrenzen nehmen würden. Es ist der Plan, den der Server selbst ausführt, du siehst also, was wirklich geschieht. Öffne sie über das Banner während des Countdowns oder über das Dashboard und die Saison-Seite, ab Saisontag 24 oder schon ab der Ankündigung der Obergrenzen.
+Die **Wipe-Vorschau** zeigt dir schon vorher, was der Wipe mit *dir* macht: die Schiffe und die Ausrüstung, die er behält, die Gegenstände, die er löscht, und wie viel von deinen Credits und deinem Thulium die Obergrenzen nehmen würden. Es ist der Plan, den der Server selbst ausführt, du siehst also, was wirklich geschieht. Öffne sie über das Banner während des Countdowns oder über die Startseite und die Saison-Seite, ab Saisontag 24 oder schon ab der Ankündigung der Obergrenzen.
 
 Bevor der Countdown endet:
 
@@ -63,6 +63,8 @@ Alles Folgende gehört nach dem Wipe weiter dir.
 
 Munition und Kampfraketen bleiben ebenfalls erhalten, ohne Platz im Cache zu belegen: bis zu **1.000** von jeder Kampfrakete und bis zu **1.000.000** von jeder Sorte Lasermunition ([Einzelheiten](#ammo-and-rockets)).
 
+Deine besten **3 Rocket Launcher** und deine besten **3 Extra CPUs jedes Typs** bleiben ebenfalls erhalten, auch ohne Platz im Cache zu belegen ([Einzelheiten](#launchers-and-cpus)).
+
 Deine ungeöffneten Container, deine [Spezialgegenstände](/wiki/06-Items/Special-Items.md) und deine Titel bleiben vom Wipe immer unberührt: Sie liegen in eigenen Tabellen.
 
 ---
@@ -93,8 +95,8 @@ Sobald alle Teile gesammelt sind und das Chrono-Gate vollständig stabilisiert i
 
 Du kannst im Cache **ein Schiff** sperren. Ein gesperrtes Schiff **behält alles, was daran ausgerüstet ist**, in beiden Konfigurationen, samt den Amps, Zellen und Schubdüsen in den Teilen: Rüste es mit deiner besten Ausrüstung. Nach dem Wipe ist es dein aktives Schiff.
 
-* **Die Sperre ist endgültig.** Ein gesperrtes Schiff lässt sich bis zum Wipe nicht starten, ausrüsten, entrüsten, umbauen oder panzern, und du kannst es nicht selbst entsperren; nur ein Administrator kann eine Sperre aufheben.
-* **Du brauchst ein anderes Schiff zum Fliegen.** Das Schiff muss angedockt, nicht zerstört und ohne wartenden Umbau sein, und du musst ein weiteres startfähiges Schiff besitzen. Sperrst du dein aktives Schiff, wird das beste deiner anderen Schiffe das aktive, und das Spiel sagt dir, welches.
+* **Die Sperre ist endgültig.** Ein gesperrtes Schiff lässt sich bis zum Wipe nicht fliegen, ausrüsten, entrüsten, umbauen oder panzern, und du kannst es nicht selbst entsperren; nur ein Administrator kann eine Sperre aufheben.
+* **Du brauchst ein anderes Schiff zum Fliegen.** Das Schiff muss angedockt, nicht zerstört und ohne wartenden Umbau sein, und du musst ein weiteres flugfähiges Schiff besitzen. Sperrst du dein aktives Schiff, wird das beste deiner anderen Schiffe das aktive, und das Spiel sagt dir, welches.
 * **Skins, Drohnen und P.E.T.s sind nicht gesperrt.** Ein Look lässt sich auch auf einem gesperrten Schiff noch ändern.
 * Der Hangar markiert das gesperrte Schiff mit einem Schloss, und ab Saisontag 26 sagt jede Schiffskarte, ob das Schiff beim Wipe seine Ausrüstung behält oder abgerüstet wird.
 
@@ -113,6 +115,14 @@ Du musst kein Schiff sperren. Ist keines gesperrt, **behält dein aktives Schiff
 Munition und Kampfraketen, die nicht im Cache liegen, werden bis zu einer Grenze von selbst übernommen: bis zu **1.000** von jeder Kampfrakete (jede Lancet, Rivet, Ember und Scatter) und bis zu **1.000.000** von jeder Sorte Lasermunition. Sie belegen keine Kapazität im Cache.
 
 Sonst wird nichts dieser Art von selbst übernommen: die N.I.K.E., die N.U.K.E., die EMP Charge und alles über diesen Grenzen gehen verloren, wenn du sie nicht in den Transport-Cache legst, wo sie nach Gewicht zählen. Was im Cache liegt, bleibt ganz erhalten und zählt nicht gegen die Grenze: Hast du 3.000 einer Rakete und liegen 1.500 davon im Cache, behältst du diese 1.500 und 1.000 der anderen 1.500 und verlierst 500. Der Reiter Transport-Cache und die Wipe-Vorschau listen für jede Sorte, die du hast, was bleibt, was im Cache liegt und was verloren ginge.
+
+### Rocket Launcher und CPUs {#launchers-and-cpus}
+
+Der Wipe nimmt dir nie deine besten Rocket Launcher und Extra CPUs. Von denen, die die obigen Regeln nicht schon bewahren, bleiben die **3 besten Rocket Launcher** erhalten, die du besitzt, egal welcher Stufe (ein Rocket Launcher V kommt vor einem IV und so weiter), und die **3 besten Extra CPUs jedes Typs**. Ein Typ ist eine CPU-Familie: Die Cloaking CPUs S, M und L sind ein Typ (die L ist die beste), die Base CPUs I und II ein weiterer, und die Jump CPU, die Auto-Repair CPU und die Auto-Rocket CPU sind je ein eigener Typ. Von zwei gleichen Stücken kommt das mit mehr verbleibenden Einsätzen zuerst.
+
+Was schon bewahrt wird, zählt nicht mit: Ein Rocket Launcher oder eine CPU, die am Schiff montiert ist, das seine Ausrüstung behält (dein Cache-Schiff, oder dein aktives Schiff, wenn keines gesperrt ist), bleibt montiert, und deine 3 besten losen werden zusätzlich behalten. Dasselbe gilt für das, was im Cache liegt. Ein Stück an einem Schiff, das seine Ausrüstung nicht behält, konkurriert wie ein loses, und die behaltenen kommen von diesem Schiff herunter. Rocket Launcher und CPUs, die du in der [Auktion](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) eingestellt hast, kommen vor dem Wipe zu dir zurück und zählen als lose Stücke. Sie belegen keine Kapazität im Cache.
+
+Die Laser Optics, die Organic Scanner und die Repair Drones sind keine CPUs und gehen wie bisher verloren, wenn sie nicht im Cache liegen; die Extra Slots CPUs sind installiert, nicht getragen, und bleiben ohnehin. Die Wipe-Vorschau listet für jeden Typ, den du hast, wie viele bleiben und wie viele verloren gingen.
 
 ### Gewicht der Gegenstände {#item-weight}
 
@@ -173,7 +183,7 @@ Beim Wipe gehen **Credits über 5.000.000.000 (5 Milliarden)** und **Thulium üb
 * **Nur dein Konto beim Wipe wird gekappt.** Während einer Saison wird nichts genommen: Du kannst im Spiel über die Obergrenzen hinaus verdienen.
 * **Alles, was nach Hause kommt, zählt.** Das Geld, das beim Wipe zurückkommt ([oben](#what-resets)), wird vor den Obergrenzen gutgeschrieben; prüfe also deine Gebote und Kaufaufträge in der Auktion, wenn du nahe an einer Obergrenze bist.
 * **Belohnungen werden nach den Obergrenzen gezahlt**, eine Belohnung wird also nie gekappt.
-* **Du siehst es kommen.** Ab dem Tag, an dem die Ankündigung öffentlich ist, zeigen das Dashboard, die Saison-Seite und die Seite Galaxietore eine Zeile zu den Obergrenzen. Sie wird rot, wenn du über einer Obergrenze liegst und die Obergrenzen für den nächsten Wipe gelten, und die [Wipe-Vorschau](#the-wipe-at-a-glance) nennt die genauen Zahlen.
+* **Du siehst es kommen.** Ab dem Tag, an dem die Ankündigung öffentlich ist, zeigen die Startseite, die Saison-Seite und die Seite Galaxietore eine Zeile zu den Obergrenzen. Sie wird rot, wenn du über einer Obergrenze liegst und die Obergrenzen für den nächsten Wipe gelten, und die [Wipe-Vorschau](#the-wipe-at-a-glance) nennt die genauen Zahlen.
 
 ---
 
@@ -243,7 +253,7 @@ Wipe-Punkte kommen aus Meilensteinen, die du selbst einlöst, im Spiel unter **S
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 WP, bei 2.500 Abschüssen |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 WP, bei 2.500 Abschüssen |
 
-Es zählen nur Abschüsse, für die du bezahlt wirst (siehe [Kampf](/wiki/03-Mechanics/Combat.md)). Ein Meilenstein zahlt erst, wenn er voll ist: 99 Seeker zahlen nichts, der 100. zahlt 1 WP, und die Abschüsse danach zählen für den 200. Die fünf Aliens zusammen zahlen 750 Wipe-Punkte pro Wipe.
+Es zählen nur Abschüsse, für die du bezahlt wirst (siehe [Kampf](/wiki/03-Mechanics/Combat.md)), und ebenso die fünf Aliens, die du in einem [Solo-Tor](/wiki/03-Mechanics/Solo-Gates.md#the-aliens) abschießt, eine Welle einmal je Lauf. Ein Meilenstein zahlt erst, wenn er voll ist: 99 Seeker zahlen nichts, der 100. zahlt 1 WP, und die Abschüsse danach zählen für den 200. Die fünf Aliens zusammen zahlen 750 Wipe-Punkte pro Wipe.
 
 **Missionen.** Die erste Mission, die du abschließt, zahlt 5 WP, danach zahlt jede 5. (die 5., 10., 15. und so weiter, bis zur 100.) 5 WP mehr, insgesamt 105 WP. Es zählen nur die Level-Missionen (88 insgesamt, nicht die Station-Missionen und nicht die Linie der Herausforderungen, siehe [Quests](/wiki/03-Mechanics/Quests.md)), und eine überarbeitete Level-Mission, die du erneut machst, wird nicht ein zweites Mal gezählt. Die 88, je einmal erledigt, zahlen 90 WP. Deine Missionen bleiben durch den Wipe erledigt, gleich danach **lassen sich die 90 WP wieder einlösen**. Die [Wiederholung](/wiki/03-Mechanics/Quests.md#repeating-missions) einer Level-Mission zählt wie ein erstes Erledigen, einmal pro Mission und Saison, bis zur 100. Mission: Wer alle 88 hat, zählt 12 Wiederholungen und gewinnt dadurch 15 WP.
 

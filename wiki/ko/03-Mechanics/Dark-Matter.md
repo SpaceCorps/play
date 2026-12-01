@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d44bc5d8d42f6189 -->
+<!-- wiki-i18n source: bab75bbd4c6e7139 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter와 Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -45,7 +45,7 @@
 - **상자는 60초 동안 내 것**이며 내 클랜의 것이기도 합니다. 그 뒤에는 맵의 누구나 가져갈 수 있고, 240초가 지나면 사라집니다. 한 맵에는 Dark Matter 상자가 최대 52개까지 있을 수 있으며, 새 상자가 생기면 그중 가장 오래된 것이 밀려납니다.
 - **가장자리는 방사선 안입니다.** 그곳에서는 매초 함선 선체의 0.3~0.8%를 잃으며, 블랙홀에 가까울수록 더 많이 잃습니다. 가득 찬 함선은 약 2~5분을 버팁니다. 띠의 한가운데에서 1분을 보내면 3분의 1을 잃습니다. 인력은 3,000유닛에서 끝나므로 나도 상자도 끌려가지 않습니다.
 - **위험 섹터 4는 PvP입니다.** 적이 내 사선 위에서 기다릴 수 있습니다. N.I.K.E.는 처음 닿은 함선에 명중하고(피해 67,500~75,000) 블랙홀은 아무것도 얻지 못합니다. 60초가 지난 뒤 상자를 노리는 적도 있을 수 있습니다. 가장자리에서 쏘고, 쏜 순서대로 상자를 줍고, 동료와 함께 가세요.
-- **다른 출처.** [Dormant 무리](/wiki/05-Swarms/Dormant-Swarm.md)의 Dormant Pulse는 다섯 번에 한 번, 가장 많은 피해를 준 파일럿에게 Dark Matter 1~5개를 떨어뜨립니다. 이 무리는 큰 그룹이 필요합니다. [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)의 Inert Mass도 가끔 떨어뜨리지만, 늪의 포대 아래에 있습니다. 큰 출처는 위험 섹터 4의 [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md)입니다. 처치로 보상을 받는 파일럿은 각자 개인 상자를 받고, 처치의 Dark Matter 10~20개는 피해에 따라 나뉘며 파일럿당 최대 5개라서, 4명 이상의 그룹은 처치 한 번에 약 15개를 가져갑니다. PvP 섹터에서 아주 큰 그룹이 필요하고, 파괴된 지 30분 뒤에 돌아옵니다.
+- **다른 출처.** [Dormant 무리](/wiki/05-Swarms/Dormant-Swarm.md)의 Dormant Pulse는 다섯 번에 한 번, 가장 많은 피해를 준 파일럿에게 Dark Matter 1~5개를 떨어뜨립니다. 이 무리는 큰 그룹이 필요합니다. [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)의 Inert Mass도 가끔 떨어뜨리지만, 늪의 포대 아래에 있습니다. 큰 출처는 위험 섹터 4의 [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md)입니다. 처치로 보상을 받는 파일럿은 각자 개인 상자를 받고, 처치의 Dark Matter 10~20개는 피해에 따라 나뉘며 파일럿당 최대 5개라서, 4명 이상의 그룹은 처치 한 번에 약 15개를 가져갑니다. PvP 섹터에서 아주 큰 그룹이 필요하고, 파괴된 지 약 30분 뒤에 돌아옵니다.
 
 ## 연구 센터의 Dark Matter {#in-the-research-centre}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: Signalerna -->
 # Signalerna {#the-signals}
 
@@ -22,7 +22,7 @@ Mission Control fångar upp ett märkligt ljud, **Bruset**, och det skickar tjug
 - **En bokstav var.** Varje signal du hämtar visar dig **en bokstav** av en personlig kod på 20 bokstäver.
 - **Din kod är bara din.** Den är olika för varje pilot, så en väns bokstäver eller svar hjälper dig inte.
 - **I fel ordning.** Bokstäverna kommer inte i kodens ordning. Håll reda på det du hittar och pussla ihop det.
-- **Kodrutan.** Hämta alla tjugo och skriv sedan in din kod i kortet Bonuskod på sidan Thulium. Något väntar på de piloter som tar sig dit.
+- **Kodrutan.** Hämta alla tjugo och skriv sedan in din kod i kortet Bonuskod under **Stöd**. Något väntar på de piloter som tar sig dit.
 - **Betalningen.** Varje signal betalar erfarenhet, krediter, Thulium och heder som ett uppdrag, och dessutom **10 Orvium Reinforced Plates**: 200 sammanlagt.
 
 ## Bra att veta {#good-to-know}

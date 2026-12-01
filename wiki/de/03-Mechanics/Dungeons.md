@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Dungeons -->
 # Dungeons
 
@@ -18,7 +18,7 @@ Ein Dungeon ist kein [Solo-Tor](/wiki/03-Mechanics/Solo-Gates.md). Ein Solo-Tor 
 - **Öffnet**: Ab Saisontag 1
 - **Wer einen Dungeon öffnet**: Ein Stellvertreter oder der Anführer, der den Preis aus der Clan-Bank zahlt
 - **Gruppe**: 3 bis 10 Mitglieder des Clans in einer Gruppe
-- **Dungeons pro Tag**: 3 pro Clan und UTC-Tag, immer nur eines gleichzeitig offen
+- **Dungeons pro Tag**: 6 pro Clan und UTC-Tag, immer nur eines gleichzeitig offen
 - **Dungeons gleichzeitig**: 6 in einer Welt
 - **Instanzen**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labyrinthe**: 8; beim Öffnen eines Dungeons wird einer ausgewählt
@@ -44,7 +44,7 @@ Ein Dungeon ist kein [Solo-Tor](/wiki/03-Mechanics/Solo-Gates.md). Ein Solo-Tor 
 
 ## Betreten {#entering}
 
-Um einen Dungeon zu betreten, brauchst du ein **Schiff im Flug**, starte also zuerst und öffne dann das Clan-Fenster, und eine [Gruppe](/wiki/03-Mechanics/Groups.md) mit genug Mitgliedern des Clans. Außerdem brauchst du das **Level**, das die Stufe verlangt, und du darfst nicht schon in einem anderen Dungeon sein. Die Gruppe eines Dungeons hat eine Größengrenze: Ist sie voll, kann niemand mehr hinein.
+Um einen Dungeon zu betreten, brauchst du ein **Schiff im Flug**, drücke also zuerst auf **Spielen** und öffne dann das Clan-Fenster, und eine [Gruppe](/wiki/03-Mechanics/Groups.md) mit genug Mitgliedern des Clans. Außerdem brauchst du das **Level**, das die Stufe verlangt, und du darfst nicht schon in einem anderen Dungeon sein. Die Gruppe eines Dungeons hat eine Größengrenze: Ist sie voll, kann niemand mehr hinein.
 
 Ein Stellvertreter oder der Anführer öffnet einen Dungeon, für den Clan immer nur eines auf einmal und nur bis zur Zahl der Dungeons pro Tag. Die Clan-Bank muss den Preis haben. Ein Clan kann eine Stufe erst öffnen, wenn er die Stufe davor geschafft hat.
 

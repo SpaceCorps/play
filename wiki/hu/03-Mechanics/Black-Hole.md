@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7eff93dbf21a42a1 -->
+<!-- wiki-i18n source: 611f765de763d43a -->
 <!-- wiki-i18n title: Feketelyuk -->
 # A feketelyuk {#the-black-hole}
 
@@ -35,10 +35,10 @@ A feketelyuk nem egész szezonban ugyanakkora. Az [univerzum-wipe](/wiki/03-Mech
 
 Ami nem változik, az az, hogy milyen kemény a hely a befelé vezető út ugyanazon hányadánál: egy hajó, amely 3 600 egységre van a középponttól, 1,8-szeres lyuk mellett azt érzi, amit egy hajó 2 000 egységre egy normál napon (másodpercenként 96 egységnyi vonzást és a hajótestének másodpercenként 2 %-át). A megnőtt lyuk nem erősebb, hanem szélesebb, és egy hajónak 1,8-szer annyi idő átkelni rajta. Minden hajó „nincs visszaút” pontja 1,8-szer olyan messze van. Az oldalon minden távolság a normál méretre vonatkozik: szorozd meg a lyuk méretével, hogy a megnőtt lyukat olvasd le.
 
-- **Hogyan látod.** Az utolsó 72 órában az Irányítópult tetején egy kártya, a repülési nézetben pedig egy felirat a feketelyuk fölött visszaszámol a wipe-ig („Univerzum-wipe 1n 05:12:33 múlva”), és megmondja, hányszorosa a lyuk a méretének; az utolsó öt percben a wipe saját visszaszámlálója veszi át. A kistérkép buboréka a lyuk mostani méretének gyűrűit nevezi meg.
+- **Hogyan látod.** Az utolsó 72 órában a Kezdőlapon egy kártya, a repülési nézetben pedig egy felirat a feketelyuk fölött visszaszámol a wipe-ig („Univerzum-wipe 1n 05:12:33 múlva”), és megmondja, hányszorosa a lyuk a méretének; az utolsó öt percben a wipe saját visszaszámlálója veszi át. A kistérkép buboréka a lyuk mostani méretének gyűrűit nevezi meg.
 - **Mikor.** A méret csak a szezon órájától függ, ezért minden világban ugyanaz. Amíg egy admin egy napon tartja a szezont, semmi nincs ütemezve, és a lyuk a normál méretén marad; ha a szezon napját átállítják, a lyuk azonnal követi; a következő szezon normál lyukkal indul.
 - **A portálok.** A `DS-4` sarkaiban lévő két portál, a középponttól 17 000 egységre, és a felső portál, a középponttól 8 000 egységre, még a megnőtt sugárzáson (7 200) és terelőgyűrűn (7 560) is kívül marad. A felső portáltól egy sarokportálig vezető útvonal a középponthoz 5 472 egységre kerül, és a wipe előtt nagyjából 50 órától sugárzásban van; a két sarokportál közötti (legközelebbi pontján 8 000 egység) szabad marad.
-- **A szektor többi része.** Az idegenek soha nem vadásznak, kóborolnak vagy jelennek meg a terelőgyűrűn belül, ezért maguk előtt hajtja őket, és semmi sem kerül le benne; 1,8-szeres méretnél a szektor nagyjából egyharmadát fedi le. Aki a megnőtt sugárzásban, a vonzáson kívül lép ki a játékból, a térkép legközelebbi szabad helyén tér vissza, a gyűrűn kívül. Az idegen, akit az eseményhorizont vagy a sugárzás elér, megsemmisül, mint egy hajó. Az a mozgásparancs, amely átvágna a gyűrűn, megkerüli azt; a gyűrűn belül végződő parancsot a hajó úgy repüli, ahogy kiadták.
+- **A szektor többi része.** Az idegenek soha nem vadásznak, kóborolnak vagy jelennek meg a terelőgyűrűn belül, ezért maguk előtt hajtja őket, és semmi sem kerül le benne; 1,8-szeres méretnél a szektor nagyjából egyharmadát fedi le. Aki a megnőtt sugárzásban, a vonzáson kívül lép ki a játékból, a térkép legközelebbi szabad helyén tér vissza, a gyűrűn kívül. Az idegen, akit az eseményhorizont vagy a sugárzás elér, megsemmisül, mint egy hajó, kivéve, hogy az 1 000 000-nél több hajótestpontú idegen (egy boss, a Delta Crystalys) egyáltalán nem kap sugárzást (a vonzás és az eseményhorizont azért elkapja). Az a mozgásparancs, amely átvágna a gyűrűn, megkerüli azt; a gyűrűn belül végződő parancsot a hajó úgy repüli, ahogy kiadták.
 
 ## Sugárzás {#radiation}
 

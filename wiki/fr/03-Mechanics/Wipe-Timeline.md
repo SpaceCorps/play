@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Chronologie des réinitialisations -->
 # Chronologie des réinitialisations et saisons {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ Le calendrier des [Récompenses quotidiennes](/wiki/03-Mechanics/Daily-Rewards.m
 | **Essor technologique** | Jours 11–18 | Événement 2 | Les [secteurs dangereux](/wiki/01-General/Danger-Sectors.md) changent : une [excavatrice géante](/wiki/03-Mechanics/Giant-Excavator.md) à côté de chaque pulsar sur `DS-1` à `DS-3`, le [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) sur `DS-4`, des Slumbering Voids, et un Essaim Dormant qui revient plus tôt et paie le double. Tout reste jusqu’à la réinitialisation. La phase ne donne pas de récompenses propres. Dans Beta et Gamma, les excavatrices géantes se dressent dès le premier jour de la saison. |
 | **Jeux de guerre** | Jours 19–25 | Événement 3 | Pas encore d’effets spéciaux : le PvP fonctionne comme dans toutes les phases qui suivent le Protocole de paix. |
 | **Compte à rebours** | Jours 26–30 | Événement 4 | La phase du compte à rebours final. Tous les pilotes se pressent pour compléter la cargaison qu’ils emportent avant l’éruption. |
-| **La réinitialisation** | Jour 30 | Éruption du trou noir | L’univers est détruit et renaît, tous les [clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) sont dissous et votre saison est close : votre grade est consigné et verse ses récompenses ([Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Les pilotes passent dans le monde qu’ils ont choisi comme destination pour la saison suivante. Dans les 72 dernières heures avant elle, le [trou noir](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grandit jusqu’à 1,8 fois sa taille et le Dashboard compte à rebours jusqu’à la réinitialisation. |
+| **La réinitialisation** | Jour 30 | Éruption du trou noir | L’univers est détruit et renaît, tous les [clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) sont dissous et votre saison est close : votre grade est consigné et verse ses récompenses ([Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Les pilotes passent dans le monde qu’ils ont choisi comme destination pour la saison suivante. Dans les 72 dernières heures avant elle, le [trou noir](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grandit jusqu’à 1,8 fois sa taille et l’Accueil compte à rebours jusqu’à la réinitialisation. |
 
-En dehors de la réinitialisation elle-même, seules cinq choses suivent le calendrier : le Protocole de paix (jours 1–3) change une règle, dès le jour 4 les [essaims](/wiki/05-Swarms/Swarms.md) apparaissent et restent jusqu’à la réinitialisation, dès le jour 11 les [secteurs dangereux](/wiki/01-General/Danger-Sectors.md) reçoivent leurs excavatrices géantes (à côté des pulsars, qui brillent dès le jour 1) et le Dormant Swamp, qui restent jusqu’à la réinitialisation, et les [Enchères](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) ne prélèvent plus de frais dès le jour 28 et sont fermées dès le jour 30. Et dans les 72 dernières heures avant la réinitialisation, le [trou noir](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grandit jusqu’à 1,8 fois sa taille. Les quatre événements sont des phases nommées de la saison : ils s’affichent sur la page Saison et profil et sur le Tableau de bord du jeu. L’événement 2 change les secteurs dangereux comme ci-dessus ; aucun des autres ne donne encore de récompenses, d’apparitions ou de bonus spéciaux qui lui soient propres. Ce sont les jours d’Alpha : Beta et Gamma n’ont pas de protocole de paix, et leurs essaims, les astéroïdes des secteurs dangereux et les excavatrices géantes sont là dès le jour 1.
+En dehors de la réinitialisation elle-même, seules cinq choses suivent le calendrier : le Protocole de paix (jours 1–3) change une règle, dès le jour 4 les [essaims](/wiki/05-Swarms/Swarms.md) apparaissent et restent jusqu’à la réinitialisation, dès le jour 11 les [secteurs dangereux](/wiki/01-General/Danger-Sectors.md) reçoivent leurs excavatrices géantes (à côté des pulsars, qui brillent dès le jour 1) et le Dormant Swamp, qui restent jusqu’à la réinitialisation, et les [Enchères](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) ne prélèvent plus de frais dès le jour 28 et sont fermées dès le jour 30. Et dans les 72 dernières heures avant la réinitialisation, le [trou noir](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grandit jusqu’à 1,8 fois sa taille. Les quatre événements sont des phases nommées de la saison : ils s’affichent sur la page Saison et sur l’Accueil du jeu. L’événement 2 change les secteurs dangereux comme ci-dessus ; aucun des autres ne donne encore de récompenses, d’apparitions ou de bonus spéciaux qui lui soient propres. Ce sont les jours d’Alpha : Beta et Gamma n’ont pas de protocole de paix, et leurs essaims, les astéroïdes des secteurs dangereux et les excavatrices géantes sont là dès le jour 1.
 
 ---
 
@@ -31,7 +31,7 @@ En dehors de la réinitialisation elle-même, seules cinq choses suivent le cale
 
 La réinitialisation commence quand le jour 30 de la saison commence. D’abord vient un **compte à rebours de 5 minutes** : une bannière rouge affiche le temps restant, le chat l’annonce, une alarme retentit à 5:00, à 1:00 et pendant les dix dernières secondes, et le trou noir de `DS-4` brûle plus fort. À zéro, tout le monde est retiré des cartes et le serveur réinitialise l’univers entier d’un seul coup. Vous atterrissez au secteur d’origine de votre corporation, dans le monde que vous avez choisi, et un **Rapport de saison** s’ouvre à la base : votre grade et votre place, vos chiffres de la réinitialisation, ce qui a été gardé, ce qui a été perdu et ce que vous avez touché. Si vous étiez hors ligne, il vous attend à votre prochaine connexion.
 
-L’**aperçu de la réinitialisation** vous montre d’avance ce que la réinitialisation fera de *vous* : les vaisseaux et l’équipement qu’elle garde, les objets qu’elle supprime et la part de vos crédits et de votre Thulium que les plafonds emporteraient. C’est le plan que le serveur exécute lui-même, donc ce qu’il montre est ce qui arrive. Ouvrez-le depuis la bannière pendant le compte à rebours, ou depuis le Tableau de bord et la page Saison à partir du jour 24 de la saison, ou dès l’annonce des plafonds.
+L’**aperçu de la réinitialisation** vous montre d’avance ce que la réinitialisation fera de *vous* : les vaisseaux et l’équipement qu’elle garde, les objets qu’elle supprime et la part de vos crédits et de votre Thulium que les plafonds emporteraient. C’est le plan que le serveur exécute lui-même, donc ce qu’il montre est ce qui arrive. Ouvrez-le depuis la bannière pendant le compte à rebours, ou depuis l’Accueil et la page Saison à partir du jour 24 de la saison, ou dès l’annonce des plafonds.
 
 Avant la fin du compte à rebours :
 
@@ -63,6 +63,8 @@ Tout ce qui suit reste à vous après la réinitialisation.
 
 Les munitions et les roquettes de combat sont conservées aussi, sans utiliser de capacité de la cache : jusqu’à **1 000** de chaque roquette de combat et jusqu’à **1 000 000** de chaque type de munitions laser ([détails](#ammo-and-rockets)).
 
+Vos **3 meilleurs Rocket Launcher** et vos **3 meilleurs Extra CPU de chaque type** sont conservés aussi, sans utiliser de capacité de la cache ([détails](#launchers-and-cpus)).
+
 Vos conteneurs non ouverts, vos [objets spéciaux](/wiki/06-Items/Special-Items.md) et vos titres ne sont jamais touchés par la réinitialisation : ils vivent dans des tables à part.
 
 ---
@@ -93,8 +95,8 @@ Une fois toutes les pièces rassemblées et le Chrono-Gate entièrement stabilis
 
 Vous pouvez verrouiller **un vaisseau** dans la cache. Un vaisseau verrouillé **garde tout ce qui y est monté**, dans les deux configurations, avec les amplificateurs, cellules et propulseurs montés dans les pièces : équipez-le de votre meilleur matériel. Après la réinitialisation, c’est votre vaisseau actif.
 
-* **Le verrouillage est définitif.** Un vaisseau verrouillé ne peut pas être lancé, équipé, déséquipé, converti ni blindé jusqu’à la réinitialisation, et vous ne pouvez pas le déverrouiller vous-même ; seul un administrateur peut lever un verrouillage.
-* **Il vous faut un autre vaisseau pour voler.** Le vaisseau doit être arrimé, non détruit et sans conversion en attente, et vous devez posséder un autre vaisseau que vous pouvez lancer. Si vous verrouillez votre vaisseau actif, le meilleur de vos autres vaisseaux devient le vaisseau actif et le jeu vous dit lequel.
+* **Le verrouillage est définitif.** Un vaisseau verrouillé ne peut pas être piloté, équipé, déséquipé, converti ni blindé jusqu’à la réinitialisation, et vous ne pouvez pas le déverrouiller vous-même ; seul un administrateur peut lever un verrouillage.
+* **Il vous faut un autre vaisseau pour voler.** Le vaisseau doit être arrimé, non détruit et sans conversion en attente, et vous devez posséder un autre vaisseau que vous pouvez piloter. Si vous verrouillez votre vaisseau actif, le meilleur de vos autres vaisseaux devient le vaisseau actif et le jeu vous dit lequel.
 * **Les skins, les drones et les P.E.T.s ne sont pas verrouillés.** Un look peut encore être changé sur un vaisseau verrouillé.
 * Le Hangar marque le vaisseau verrouillé d’un cadenas et, à partir du jour 26 de la saison, chaque carte de vaisseau indique s’il garde son équipement à la réinitialisation ou s’il en est dépouillé.
 
@@ -113,6 +115,14 @@ Vous n’êtes pas obligé de verrouiller un vaisseau. Si aucun ne l’est, votr
 Les munitions et les roquettes de combat qui ne sont pas dans la cache sont conservées d’office, jusqu’à une limite : jusqu’à **1 000** de chaque roquette de combat (chaque Lancet, Rivet, Ember et Scatter) et jusqu’à **1 000 000** de chaque type de munitions laser. Elles n’utilisent aucune capacité de la cache.
 
 Rien d’autre de ce genre n’est conservé d’office : les N.I.K.E., les N.U.K.E., l’EMP Charge et tout ce qui dépasse ces limites sont perdus, sauf si vous les mettez dans la cache de transport, où ils comptent au poids. Ce qui est dans la cache est conservé en entier et ne compte pas dans la limite : avec 3 000 d’une roquette dont 1 500 dans la cache, vous gardez ces 1 500 et 1 000 des 1 500 autres, et vous en perdez 500. L’onglet de la cache de transport et l’aperçu de la réinitialisation indiquent, pour chaque type que vous avez, ce qui est conservé, ce qui est dans la cache et ce qui serait perdu.
+
+### Rocket Launcher et CPU {#launchers-and-cpus}
+
+La réinitialisation ne prend jamais vos meilleurs Rocket Launcher et Extra CPU. Parmi ceux que les règles ci-dessus ne conservent pas déjà, elle conserve vos **3 meilleurs Rocket Launcher**, de n’importe quel niveau (un Rocket Launcher V passe avant un IV, et ainsi de suite), et vos **3 meilleurs Extra CPU de chaque type**. Un type est une famille de CPU : les Cloaking CPU S, M et L forment un type (la L est la meilleure), les Base CPU I et II en forment un autre, et la Jump CPU, l’Auto-Repair CPU et l’Auto-Rocket CPU forment chacune un type. À égalité, la pièce qui a le plus d’utilisations restantes passe en premier.
+
+Ce qui est déjà conservé ne compte pas : un Rocket Launcher ou un CPU monté sur le vaisseau qui garde son équipement (votre vaisseau de la cache, ou votre vaisseau actif si aucun n’est verrouillé) reste monté, et vos 3 meilleures pièces libres sont conservées en plus. Il en va de même de ce qui est dans la cache. Une pièce montée sur un vaisseau qui ne garde pas son équipement concourt comme une pièce libre, et celles qui sont conservées quittent ce vaisseau. Les Rocket Launcher et les CPU que vous avez mis aux [Enchères](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vous reviennent avant la réinitialisation et comptent comme des pièces libres. Ils n’utilisent aucune capacité de la cache.
+
+Les Laser Optics, les Organic Scanner et les Repair Drone ne sont pas des CPU et sont perdus comme avant s’ils ne sont pas dans la cache ; les Extra Slots CPU sont installés, pas transportés, et restent de toute façon. L’aperçu de la réinitialisation indique, pour chaque type que vous avez, combien sont conservés et combien seraient perdus.
 
 ### Poids des objets {#item-weight}
 
@@ -173,7 +183,7 @@ Vous êtes payé si vous aviez un monde à la réinitialisation, au moins 150 po
 * **Seul votre portefeuille à la réinitialisation est plafonné.** Rien n’est pris pendant une saison : vous pouvez gagner au-delà des plafonds en jouant.
 * **Tout ce qui rentre compte.** L’argent rendu à la réinitialisation ([ci-dessus](#what-resets)) est ajouté avant les plafonds ; vérifiez donc vos enchères et vos ordres d’achat de l’Hôtel des ventes quand vous approchez d’un plafond.
 * **Les récompenses sont versées après les plafonds**, donc une récompense n’est jamais rognée.
-* **Vous le voyez venir.** Dès le jour où l’annonce est publique, le Tableau de bord, la page Saison et la page Portes galactiques affichent une ligne sur les plafonds. Elle devient rouge quand vous dépassez un plafond et que les plafonds s’appliquent à la prochaine réinitialisation, et l’[aperçu de la réinitialisation](#the-wipe-at-a-glance) donne les chiffres exacts.
+* **Vous le voyez venir.** Dès le jour où l’annonce est publique, l’Accueil, la page Saison et la page Portes galactiques affichent une ligne sur les plafonds. Elle devient rouge quand vous dépassez un plafond et que les plafonds s’appliquent à la prochaine réinitialisation, et l’[aperçu de la réinitialisation](#the-wipe-at-a-glance) donne les chiffres exacts.
 
 ---
 
@@ -243,7 +253,7 @@ Les points de réinitialisation proviennent de paliers que vous réclamez vous-m
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 PR, à 2 500 éliminations |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 PR, à 2 500 éliminations |
 
-Seules comptent les éliminations pour lesquelles vous êtes payé (voir [Combat](/wiki/03-Mechanics/Combat.md)). Un palier paie quand il est complet : 99 Seekers ne rapportent rien, le 100e rapporte 1 PR, et les éliminations suivantes comptent pour le 200e. Les cinq aliens ensemble rapportent 750 points de réinitialisation par réinitialisation.
+Seules comptent les éliminations pour lesquelles vous êtes payé (voir [Combat](/wiki/03-Mechanics/Combat.md)), et aussi les cinq aliens que vous éliminez dans une [porte solo](/wiki/03-Mechanics/Solo-Gates.md#the-aliens), une vague une fois par partie. Un palier paie quand il est complet : 99 Seekers ne rapportent rien, le 100e rapporte 1 PR, et les éliminations suivantes comptent pour le 200e. Les cinq aliens ensemble rapportent 750 points de réinitialisation par réinitialisation.
 
 **Missions.** La première mission que vous accomplissez rapporte 5 PR, puis chaque 5e (la 5e, la 10e, la 15e, etc., jusqu’à la 100e) rapporte 5 PR de plus, 105 PR en tout. Seules comptent les missions de niveau (88 en tout, pas les missions de station ni la ligne des Défis, voir [Quêtes](/wiki/03-Mechanics/Quests.md)), et une mission de niveau remaniée que vous refaites n’est pas comptée une seconde fois. Les 88, faites une fois, rapportent 90 PR. Vos missions restent accomplies après la réinitialisation : juste après, **les 90 PR peuvent être réclamés à nouveau**. La [Répétition](/wiki/03-Mechanics/Quests.md#repeating-missions) d’une mission de niveau compte comme une première réussite, une fois par mission et par saison, jusqu’à la 100e mission : qui a les 88 compte 12 Répétitions et gagne 15 PR.
 

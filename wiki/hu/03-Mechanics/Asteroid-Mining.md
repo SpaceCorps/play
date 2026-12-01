@@ -75,7 +75,7 @@ Egy dokkolt **Mole** (a [P.E.T.](/wiki/03-Mechanics/Pets.md#the-mole)-ek egyik t
 - A területi robbanás 1,6-szor annyit sebez egy törékeny aszteroidán, mint bármely máson.
 - Az aszteroida sosem áll 1 550 egységnél közelebb egy biztonságos gyűrű széléhez, 5 000 egységnél közelebb a fekete lyuk közepéhez, sem 600 egységnél közelebb a térkép széléhez, és sosem jelenik meg 1 200 egységnél közelebb egy pilótához.
 - Egy szétlövés után ugyanolyan fajtájú aszteroida nő ki a térkép egy másik pontján a szektor sorában megadott idő múlva, 25% eltéréssel.
-- Motherlode: 1 óra múlva tér vissza, minden szektorban.
+- Motherlode: kb. 1 óra múlva tér vissza, minden szektorban.
 
 <!-- asteroids-rules:end -->
 

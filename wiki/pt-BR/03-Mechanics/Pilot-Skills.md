@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Perícias do piloto -->
 # Perícias do piloto {#pilot-skills}
 
@@ -124,7 +124,7 @@ As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o b�
 - **Foguetes.** A Tecnologia de foguetes muda o dano de cada foguete e a chance de um falhar ao acender ([Tecnologia de foguetes](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Levar golpes.** A Tenacidade tira uma parte de cada golpe que você leva, a Evasão aumenta a chance de um acerto direto não fazer nada e a Tecnologia de escudos aumenta a parte de um acerto que os seus escudos recebem e faz o seu escudo recarregar mais rápido ([Combate](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). A Massa aumenta o seu casco.
 - **Cura.** A Cura fortalece as curas do seu próprio equipamento: o reparo do seu Repair Drone, um Emergency Repair, além do Heal Pod, do Channel Heal e do Channel Shield que você usa ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Na Miyuki, essas três habilidades também esperam menos entre um uso e outro. Ela treina com o casco que as suas curas restauram; curar uma nave dentro de uma zona segura não conta. O Support Rocket sempre cura a mesma quantidade fixa, em qualquer nível, e ainda assim paga XP de Cura.
-- **Camuflagem.** Furtividade encurta a espera depois que uma camuflagem termina, tanto para uma Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) quanto para o Chameleon ([Habilidades](/wiki/03-Mechanics/Abilities.md)). Treina com os segundos que você passa camuflado; nenhum conta dentro de uma zona segura ou enquanto você não der ordens e a sua nave não estiver voando para o lugar para onde você a enviou (um voo conta até 5 minutos depois da sua última ordem).
+- **Camuflagem.** Furtividade encurta a espera depois que uma camuflagem termina, tanto para uma Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) quanto para o Chameleon ([Habilidades](/wiki/03-Mechanics/Abilities.md)). Treina com os segundos que você passa camuflado; nenhum conta dentro de uma zona segura. Qualquer voo conta, sem precisar de ordens, mesmo enquanto algo arrasta a sua nave; uma nave parada no lugar só conta enquanto você der ordens.
 - **Habilidades.** Os Reflexos encurtam o tempo de recarga das suas habilidades e a Tática as faz durar mais ([Habilidades](/wiki/03-Mechanics/Abilities.md#pilot-skills)). A Sabotagem fortalece os venenos.
 - **Mines.** A Sabotagem aumenta o dano de uma Mine, e a Pontaria a lança mais rápido e mais longe ([Extras](/wiki/06-Items/Extras.md#mine)).
 - **Velocidade.** A Teoria de propulsores soma à sua velocidade, além dos motores e de um Afterburner ([Velocidade](/wiki/03-Mechanics/Speed.md)). Ela também suaviza uma lentidão: um Freeze Rocket ou o Slow de um Recon tira menos da sua velocidade.
@@ -163,12 +163,13 @@ A tabela lista o que paga XP, estatística por estatística. O XP é por cada un
 | **Pontaria** (Reflexos) | A cada acerto de uma rajada disparada com munição diferente da simples x1 (×1,5 nos primeiros 10 min de cada tipo de munição em uma hora do relógio) | 0,1 | 3.000 acertos por hora |
 |  | A cada acerto de uma Mine, e a cada segundo que um inimigo passa na sua Energetic Wall | 0,1 |  |
 | **Sabotagem** (Reflexos) | A cada acerto de uma Mine, e a cada segundo que um inimigo passa na sua Energetic Wall | 0,5 | 1.200 XP por hora |
-|  | A cada segundo em que um veneno seu age sobre um inimigo | 0,05 |  |
+|  | A cada segundo em que um veneno seu age sobre um inimigo | 0,3333 |  |
+|  | Cada Mine que você lança (paga uma vez, quando o lançamento é aceito) | 5 |  |
 | **Evasão** (Reflexos) | A cada ataque hostil contra você que erra ou é esquivado | 1 | 600 XP por hora |
 | **Tática** (Reflexos) | A cada habilidade que você aciona com um hostil ao alcance do laser | 2 | 600 XP por hora |
 | **Tecnologia de escudos** (Tenacidade) | A cada 1% do seu escudo máximo consumido por acertos de inimigos | 0,2 | 300 XP por hora |
 | **Cura** (Massa) | A cada 1% do casco máximo de uma nave que uma cura sua restaura | 0,2 | 300 XP por hora |
-| **Furtividade** (Reflexos) | A cada segundo que você passa camuflado com uma ordem dada nos últimos 1 min ou enquanto a sua nave voa para o lugar para onde você a enviou (até 5 min depois da sua última ordem), fora das zonas seguras | 0,1 | Nenhum |
+| **Furtividade** (Reflexos) | A cada segundo que você passa camuflado com uma ordem dada nos últimos 1 min ou enquanto a sua nave voa, fora das zonas seguras | 0,1 | Nenhum |
 | **Tecnologia de radiação** (Tenacidade) | A cada segundo dentro de uma faixa de radiação | 0,2 | Nenhum |
 |  | A cada 1% do seu casco máximo que a radiação tira | 1 |  |
 | **Teoria de propulsores** (Massa) | A cada segundo voado acima de 80% da velocidade da sua nave, o dobro sob um Afterburner | 0,1 | Nenhum |
@@ -177,7 +178,7 @@ A tabela lista o que paga XP, estatística por estatística. O XP é por cada un
 | **Extração** (Instinto) | A cada unidade de recurso que o seu Skylab produz, paga na coleta | 0,1 | Nenhum |
 | **Logística** (Massa) | A cada unidade de recurso que você deposita no banco do Skylab | 0,05 | Nenhum |
 | **Fabricação** (Reflexos) | A cada segundo de tempo de criação que você conclui, pago na coleta | 0,1 | Nenhum |
-| **Comércio** (Instinto) | A cada negociação no Leilão ou na Loja, contada como o logaritmo decimal de 1 mais o valor dela em Créditos (um Thulium vale o que o Leilão o avalia) | 2 | 600 XP por hora |
+| **Comércio** (Instinto) | A cada 10.000 Créditos de valor de uma negociação no Leilão ou na Loja, contando no máximo 1.000.000 Créditos por negociação (um Thulium vale o que o Leilão o avalia) | 1 | 600 XP por hora |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Um nível custa mais XP que o anterior, por uma proporção fixa, então os prim
 
 ## A página Perícias do piloto {#the-pilot-skills-page}
 
-A página **Perícias do piloto** é uma página da estação, com uma linha própria na barra lateral. É uma folha de toda a árvore: os atributos e os cinco grupos de perícias são **cartões** lado a lado (três em uma tela larga, menos em uma estreita; quando a folha tem espaço para quatro colunas, as seis perícias de Combate ficam em duas colunas dentro do cartão). Uma perícia é uma linha com um ícone em uma peça à esquerda, o seu nome e o seu nível em um **anel** na borda direita que se enche conforme o XP do nível cresce. A peça e o anel têm a cor do atributo que rege a perícia (Massa verde, Tenacidade azul, Reflexos dourado, Instinto violeta), então a árvore se lê pelas cores. Uma perícia que ainda não ganhou XP fica cinza, com um traço no lugar do nível em um anel vazio (Tecnologia laser e Tecnologia de foguetes sempre mostram o seu). Deixe o ponteiro sobre uma linha para ver o que a perícia faz, qual atributo a rege ou quais perícias ele treina, o seu XP e o que a faz crescer; enquanto isso, o atributo que a rege, ou as perícias que ele treina, se acendem.
+A página **Perícias do piloto** é uma página da estação, a primeira aba da linha **Piloto** na barra lateral. É uma folha de toda a árvore: os atributos e os cinco grupos de perícias são **cartões** lado a lado (três em uma tela larga, menos em uma estreita; quando a folha tem espaço para quatro colunas, as seis perícias de Combate ficam em duas colunas dentro do cartão). Uma perícia é uma linha com um ícone em uma peça à esquerda, o seu nome e o seu nível em um **anel** na borda direita que se enche conforme o XP do nível cresce. A peça e o anel têm a cor do atributo que rege a perícia (Massa verde, Tenacidade azul, Reflexos dourado, Instinto violeta), então a árvore se lê pelas cores. Uma perícia que ainda não ganhou XP fica cinza, com um traço no lugar do nível em um anel vazio (Tecnologia laser e Tecnologia de foguetes sempre mostram o seu). Deixe o ponteiro sobre uma linha para ver o que a perícia faz, qual atributo a rege ou quais perícias ele treina, o seu XP e o que a faz crescer; enquanto isso, o atributo que a rege, ou as perícias que ele treina, se acendem.
 
 Os detalhes de uma perícia são as mesmas palavras, a barra de XP e um controle deslizante para pré-visualizar qualquer nível do 1 ao último, com uma pequena tabela do que a perícia muda no nível 1, no seu nível atual, no nível pré-visualizado e no último nível. **Em uma página larga o bastante** (as duas metades dos detalhes ficam então lado a lado), os detalhes da perícia selecionada ficam sempre no pé da página: a primeira perícia da folha até você clicar em outra, e depois a que você clicou. Um clique seleciona, não há botão de fechar e o Esc não os fecha. **Em uma página mais estreita e na janela de voo**, um clique em uma linha abre os detalhes como uma faixa embaixo da sua fileira de cartões, de uma perícia por vez: clique de novo na linha, use o botão de fechar ou pressione Esc para guardá-la. A linha da barra lateral ganha um selo quando uma perícia subiu de nível desde a última vez que você abriu a página, e um cartão da janela de Boosters resume o que as suas perícias mudam.
 

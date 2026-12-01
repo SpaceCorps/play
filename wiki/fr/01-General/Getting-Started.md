@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Premiers pas -->
 # Premiers pas dans SpaceCorps {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@ Bienvenue dans l’expérience ultime de la guerre spatiale. En tant que pilote 
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ Pour survivre et prospérer, vous devez gérer deux monnaies et garder un œil s
 - **Thulium** : le minerai radioactif rare et la monnaie de grande valeur, versé par chaque alien que vous battez et par les missions terminées, et produit par la Ferme à Thulium de votre Skylab. Il sert à acheter des armes d’élite, des moteurs, des boucliers hybrides et de puissants packs de boosters, à améliorer des modules à l’Assemblage, à changer de corporation (5 000), à booster le Centre de recherche (5 000) et à chaque saut d’un Jump CPU (500).
 - **Honneur** : un score, et non de l’argent, qui mesure votre loyauté et votre réputation. Chaque tranche de 100 d’honneur compte pour un point PvE dans votre [grade](/wiki/03-Mechanics/Ranks.md), qui découle de vos points PvE de la saison et, pour les six meilleurs grades, des places de votre corporation, et attaquer des pilotes alliés de votre propre faction pénalise lourdement votre honneur : détruire un pilote de votre propre corporation, qu’il s’agisse du vaisseau d’un joueur ou de l’un de ses [pilotes de corporation](/wiki/03-Mechanics/Company-Pilots.md), coûte 100 points d’honneur. Il en va de même si vous le touchez dans les 15 secondes avant que quelque chose d’autre ne le détruise : affaiblir un pilote de votre corporation pour qu’un alien l’achève coûte autant que l’élimination. Éliminer un pilote de votre corporation n’est pas une élimination PvP et ne rapporte aucun point PvP. Changer de corporation vous prend la moitié de votre honneur, arrondie vers le bas ; un honneur de 0 ou moins reste tel quel ([Changer de corporation](#changing-your-company)).
 
-À la station, vos Crédits, votre Thulium et votre Honneur se trouvent en haut à droite de chaque page, à côté de votre secteur et du bouton **Décoller**. Quand la fenêtre est trop étroite pour un montant long, il est abrégé (987,7 M) ; pointez-le pour lire le nombre entier.
+À la station, vos Crédits, votre Thulium et votre Honneur se trouvent en haut à droite de chaque page, à côté de votre secteur et du bouton **Jouer**. Quand la fenêtre est trop étroite pour un montant long, il est abrégé (987,7 M) ; pointez-le pour lire le nombre entier.
 
 ## Profils de pilote {#pilot-profiles}
 
-Cliquez sur le nom d’un pilote dans le Panthéon (**Communauté › Classements**), sur la page **Statistiques** ou dans la liste des membres d’un clan, et le **profil** du pilote s’ouvre : corporation, monde et clan, niveau, expérience, honneur et points de classement, les aliens et les pilotes qu’il a détruits, et le vaisseau qu’il pilote avec son équipement et ses valeurs (sauf si le pilote les garde privés). Deux cases indiquent depuis combien de temps le pilote est là :
+Cliquez sur le nom d’un pilote dans le Panthéon (**Pilote › Classements**), sur la page **Statistiques** ou dans la liste des membres d’un clan, et le **profil** du pilote s’ouvre : corporation, monde et clan, niveau, expérience, honneur et points de classement, les aliens et les pilotes qu’il a détruits, et le vaisseau qu’il pilote avec son équipement et ses valeurs (sauf si le pilote les garde privés). Deux cases indiquent depuis combien de temps le pilote est là :
 
 - **Première connexion.** Le jour où le pilote s’est connecté pour la première fois, sous forme de date dans votre propre fuseau horaire. Un pilote qui jouait avant la 0.4.12 affiche le jour de sa première connexion depuis cette mise à jour, et un tiret indique un pilote qui ne s’est pas connecté depuis.
 - **Temps de jeu.** Combien de temps le jeu du pilote a été connecté au serveur, en heures et minutes ( « 128 h 15 min » ,  « 45 min » ), en vol ou à la station. Le temps passé à ne rien faire compte aussi. Le décompte a commencé avec la 0.4.12 : pour un pilote qui jouait avant, c’est donc le temps écoulé depuis cette mise à jour.
@@ -33,15 +33,15 @@ Les deux sont publics, comme le niveau et le grade : tout pilote connecté peut
 
 Un pilote peut garder son équipement privé. **Paramètres › Compte › Confidentialité** propose un interrupteur, **Masquer mon équipement**. Tant qu’il est activé, les autres pilotes voient toujours le vaisseau du pilote tourner et le reste du profil, mais pas les objets montés sur le vaisseau et sur ses drones ni les chiffres de combat qu’ils donnent, et le profil indique que le pilote garde son équipement privé. Les administrateurs le voient toujours, et votre propre profil montre toujours le vôtre (avec une note tant que l’interrupteur est activé).
 
-Au-delà de votre profil, **Communauté › Succès** garde les objectifs de votre carrière, avec leurs récompenses et leurs titres : voir [Succès](/wiki/03-Mechanics/Achievements.md).
+Au-delà de votre profil, **Pilote › Succès** garde les objectifs de votre carrière, avec leurs récompenses et leurs titres : voir [Succès](/wiki/03-Mechanics/Achievements.md).
 
 ## Changer de corporation {#changing-your-company}
 
-Vous choisissez votre corporation la première fois que vous jouez, et c’est gratuit. Plus tard, vous pouvez en changer à la station : **Économie › Corporation** montre les deux autres corporations, chacune avec un bouton **Changer de corporation**. Un changement coûte **5 000 Thulium** et la moitié de votre honneur (arrondie vers le bas ; un honneur de 0 ou moins reste tel quel). Votre vaisseau est réparé en entier et vous partez dans le secteur d’origine de votre nouvelle corporation (`M-1`, `T-1` ou `G-1`). Votre clan, votre groupe, vos vaisseaux, vos objets et votre Skylab restent comme ils sont, et vos missions continuent : leurs officiers sont désormais ceux de votre nouvelle corporation, et une tâche `rival x-4` désigne les secteurs frontaliers des deux autres corporations (voir [Quêtes](/wiki/03-Mechanics/Quests.md#where-it-counts)). Vos points PvE vous suivent, moins un par tranche de 100 d’honneur que vous abandonnez, et votre [grade](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) est recalculé parmi les pilotes de votre nouvelle corporation, avec les places qu’elle a. Vous ne pouvez pas changer de corporation tant que votre vaisseau est en vol : amarrez-vous d’abord.
+Vous choisissez votre corporation la première fois que vous jouez, et c’est gratuit. Plus tard, vous pouvez en changer à la station : **Pilote › Corporation** montre les deux autres corporations, chacune avec un bouton **Changer de corporation**. Un changement coûte **5 000 Thulium** et la moitié de votre honneur (arrondie vers le bas ; un honneur de 0 ou moins reste tel quel). Votre vaisseau est réparé en entier et vous partez dans le secteur d’origine de votre nouvelle corporation (`M-1`, `T-1` ou `G-1`). Votre clan, votre groupe, vos vaisseaux, vos objets et votre Skylab restent comme ils sont, et vos missions continuent : leurs officiers sont désormais ceux de votre nouvelle corporation, et une tâche `rival x-4` désigne les secteurs frontaliers des deux autres corporations (voir [Quêtes](/wiki/03-Mechanics/Quests.md#where-it-counts)). Vos points PvE vous suivent, moins un par tranche de 100 d’honneur que vous abandonnez, et votre [grade](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) est recalculé parmi les pilotes de votre nouvelle corporation, avec les places qu’elle a. Vous ne pouvez pas changer de corporation tant que votre vaisseau est en vol : amarrez-vous d’abord.
 
 ## Jouer avec des amis {#playing-with-friends}
 
-Rejoignez un [clan](/wiki/03-Mechanics/Clans.md) ou volez en [groupe](/wiki/03-Mechanics/Groups.md) de dix pilotes au plus, et faites venir de nouveaux amis grâce à votre code personnel : **Communauté › Inviter des amis** leur offre un pack de départ, et à vous une récompense en Thulium quand ils atteignent le niveau 5. Voir [Inviter des amis](/wiki/03-Mechanics/Invite-Friends.md).
+Rejoignez un [clan](/wiki/03-Mechanics/Clans.md) ou volez en [groupe](/wiki/03-Mechanics/Groups.md) de dix pilotes au plus, et faites venir de nouveaux amis grâce à votre code personnel : **Soutien › Inviter des amis** leur offre un pack de départ, et à vous une récompense en Thulium quand ils atteignent le niveau 5. Voir [Inviter des amis](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Missions
 
@@ -93,6 +93,8 @@ SpaceCorps permet de personnaliser les commandes clavier (dans le panneau Param�
 | **Choisir où réapparaître** | `Keys 1 - 3` | Sur l’écran de destruction : `1` à la base, `2` au portail le plus proche, `3` sur place (pas dans un secteur dangereux). Voir *Destruction et réapparition* plus haut. |
 | **Fenêtre cible** | `Key V` | Affiche ou masque la fenêtre Cible. Le premier bouton de la barre d’outils en haut à gauche fait de même. |
 | **Fenêtre groupe** | `Key B` | Affiche ou masque la fenêtre Groupe : les vaisseaux de votre groupe, leur coque et leur bouclier. Quand une invitation de groupe est en attente, `Y` l’accepte et `Escape` la refuse. Voir [Groupes](/wiki/03-Mechanics/Groups.md). |
+
+**Boutons de la souris comme touches.** Une commande peut aussi être un bouton de la souris : le clic de la molette (**Souris 3**), les boutons latéraux (**Souris 4**, le bouton Précédent, et **Souris 5**, le bouton Suivant) et les autres boutons d’une souris de jeu (**Souris 6** et suivants). Dans **Paramètres › Commandes**, cliquez sur la touche d’une action et appuyez sur le bouton, en maintenant au préalable Maj, Ctrl ou Alt si vous le voulez dans la commande ; l’action fonctionne alors comme avec une touche. Les boutons gauche et droit restent le pointeur du jeu et ne peuvent pas être attribués, et la rotation de la molette reste le zoom. Dans la version web, le navigateur peut aussi utiliser les boutons latéraux pour son propre Précédent et Suivant.
 
 ## La fenêtre Cible {#the-target-window}
 

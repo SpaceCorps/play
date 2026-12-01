@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: Die Signale -->
 # Die Signale {#the-signals}
 
@@ -22,7 +22,7 @@ Mission Control empfängt ein seltsames Geräusch, **das Rauschen**, und es schi
 - **Je ein Buchstabe.** Jedes Signal, das du abholst, zeigt dir **einen Buchstaben** eines persönlichen Codes aus 20 Buchstaben.
 - **Dein Code gehört nur dir.** Er ist für jeden Piloten anders, also helfen dir die Buchstaben oder Antworten eines Freundes nicht.
 - **Durcheinander.** Die Buchstaben kommen nicht in der Reihenfolge des Codes. Behalte im Blick, was du findest, und setze es zusammen.
-- **Das Codefeld.** Hol alle zwanzig ab und gib deinen Code dann in der Karte „Bonuscode“ auf der Thulium-Seite ein. Auf Piloten, die so weit kommen, wartet etwas.
+- **Das Codefeld.** Hol alle zwanzig ab und gib deinen Code dann in der Karte „Bonuscode“ unter **Unterstützung** ein. Auf Piloten, die so weit kommen, wartet etwas.
 - **Die Bezahlung.** Jedes Signal zahlt Erfahrung, Credits, Thulium und Ehre wie eine Mission und obendrein **10 Orvium Reinforced Plates**: 200 insgesamt.
 
 ## Gut zu wissen {#good-to-know}

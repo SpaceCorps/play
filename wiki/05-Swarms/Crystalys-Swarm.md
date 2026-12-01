@@ -48,7 +48,7 @@ Its fight has three steps ([how they work](/wiki/03-Mechanics/Special-Abilities.
 
 ## Rewards and drops
 
-The Boss Crystalys pays for the fight it is: a minute of fighting it pays more than a minute of fighting a Crystalys, the best-paid alien. The pay is split by damage among the pilots who fought it ([how a boss kill pays](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Its box is for the pilot who dealt the most damage and holds Cataclysite and Quorvium, now and then a Power Core, an Ancient Control Unit or Dark Matter, x3 and x4 ammo and Epic rockets. The guards pay a small amount and drop nothing; killing them is no way to farm, since they come back with the boss.
+The Boss Crystalys pays for the fight it is: a minute of fighting it pays more than a minute of fighting a Crystalys, the best-paid alien. The pay is split by damage among the pilots who fought it ([how a boss kill pays](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Its box is for the pilot who dealt the most damage and holds Cataclysite and Quorvium, an Ancient Control Unit every time, now and then a Power Core or Dark Matter, x3 and x4 ammo and Epic rockets. The guards pay a small amount and drop nothing; killing them is no way to farm, since they come back with the boss.
 
 ## The numbers
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Per iniziare -->
 # Per iniziare in SpaceCorps {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@ Ti diamo il benvenuto nell’esperienza definitiva di guerra spaziale. Come pilo
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ Per sopravvivere e prosperare devi gestire due valute e tenere d’occhio il tuo
 - **Thulium**: il raro minerale radioattivo e valuta di grande valore, pagata da ogni alieno che abbatti e dalle missioni completate, e prodotta dalla Fattoria Thulium del tuo Skylab. Serve per acquistare armi d’élite, motori, scudi ibridi e potenti pacchetti di booster, per potenziare i moduli in Assemblaggio, per cambiare corporazione (5.000), per dare un boost al Centro ricerche (5.000) e per ogni salto di una Jump CPU (500).
 - **Onore**: un punteggio, non denaro: la misura della tua lealtà e della tua reputazione. Ogni 100 di onore valgono un punto PvE per il tuo [grado](/wiki/03-Mechanics/Ranks.md), che deriva dai tuoi punti PvE della stagione e, per i sei gradi migliori, dai posti della tua corporazione, e attaccare i piloti alleati della tua stessa fazione penalizza pesantemente il tuo onore: distruggere un pilota della tua corporazione, cioè la nave di un giocatore o uno dei suoi [piloti di corporazione](/wiki/03-Mechanics/Company-Pilots.md), costa 100 onore. Lo stesso vale se ne colpisci uno nei 15 secondi prima che qualcos’altro lo distrugga: indebolire un pilota della tua corporazione perché un alieno lo finisca costa quanto l’abbattimento. Abbattere un pilota della tua corporazione non è un abbattimento PvP e non dà punti PvP. Cambiare corporazione ti toglie metà del tuo onore, arrotondata per difetto; un onore pari o inferiore a 0 resta com’è ([Cambiare corporazione](#changing-your-company)).
 
-Alla stazione, i tuoi Crediti, il tuo Thulium e il tuo Onore si trovano in alto a destra in ogni pagina, accanto al tuo settore e al pulsante **Decolla**. Se la finestra è troppo stretta per una cifra lunga, questa viene abbreviata (987,7M); punta il cursore su di essa per leggere il numero intero.
+Alla stazione, i tuoi Crediti, il tuo Thulium e il tuo Onore si trovano in alto a destra in ogni pagina, accanto al tuo settore e al pulsante **Gioca**. Se la finestra è troppo stretta per una cifra lunga, questa viene abbreviata (987,7M); punta il cursore su di essa per leggere il numero intero.
 
 ## Profili dei piloti {#pilot-profiles}
 
-Clicca sul nome di un pilota nell’Albo d’oro (**Comunità › Classifiche**), nella pagina **Statistiche** o nell’elenco dei membri di un clan, e si apre il **profilo** del pilota: corporazione, mondo e clan, livello, esperienza, onore e punti classifica, gli alieni e i piloti che ha distrutto e la nave che pilota, con il suo equipaggiamento e i suoi numeri (a meno che il pilota non li tenga privati). Due riquadri dicono da quanto tempo il pilota gioca:
+Clicca sul nome di un pilota nell’Albo d’oro (**Pilota › Classifiche**), nella pagina **Statistiche** o nell’elenco dei membri di un clan, e si apre il **profilo** del pilota: corporazione, mondo e clan, livello, esperienza, onore e punti classifica, gli alieni e i piloti che ha distrutto e la nave che pilota, con il suo equipaggiamento e i suoi numeri (a meno che il pilota non li tenga privati). Due riquadri dicono da quanto tempo il pilota gioca:
 
 - **Primo accesso.** Il giorno in cui il pilota ha effettuato il primo accesso, come data nel tuo fuso orario. Un pilota che giocava prima della 0.4.12 mostra il giorno del suo primo accesso dopo quell’aggiornamento, e un trattino indica un pilota che da allora non ha più effettuato l’accesso.
 - **Tempo di gioco.** Per quanto tempo il gioco del pilota è stato collegato al server, in ore e minuti (“128 h 15 min”, “45 min”), in volo o alla stazione. Conta anche il tempo passato fermo. Il conteggio è iniziato con la 0.4.12, quindi per un pilota che giocava prima è il tempo trascorso da quell’aggiornamento.
@@ -33,15 +33,15 @@ Entrambi sono pubblici, come livello e grado: qualsiasi pilota connesso può leg
 
 Un pilota può tenere privato il proprio equipaggiamento. **Impostazioni › Account › Privacy** ha un interruttore, **Nascondi il mio equipaggiamento**. Finché è attivo, gli altri piloti continuano a vedere la nave del pilota che ruota e il resto del profilo, ma non gli oggetti montati sulla nave e sui suoi droni né i valori di combattimento che ne derivano, e il profilo dice che il pilota tiene privato il proprio equipaggiamento. Gli amministratori lo vedono sempre, e il tuo profilo mostra sempre il tuo (con una nota finché l’interruttore è attivo).
 
-Oltre al tuo profilo, **Comunità › Obiettivi** tiene le mete della tua carriera, con ricompense e titoli: vedi [Obiettivi](/wiki/03-Mechanics/Achievements.md).
+Oltre al tuo profilo, **Pilota › Obiettivi** tiene le mete della tua carriera, con ricompense e titoli: vedi [Obiettivi](/wiki/03-Mechanics/Achievements.md).
 
 ## Cambiare corporazione {#changing-your-company}
 
-Scegli la tua corporazione la prima volta che giochi, e non costa nulla. In seguito puoi cambiarla alla stazione: **Economia › Corporazione** mostra le altre due corporazioni, ciascuna con un pulsante **Cambia corporazione**. Un cambio costa **5.000 Thulium** e metà del tuo onore (arrotondata per difetto; un onore pari o inferiore a 0 resta com’è). La tua nave viene riparata del tutto e ti trasferisci nel settore base della tua nuova corporazione (`M-1`, `T-1` o `G-1`). Il tuo clan, il tuo gruppo, le tue navi, i tuoi oggetti e il tuo Skylab restano come sono, e le tue missioni proseguono: i loro ufficiali sono ora quelli della tua nuova corporazione, e un compito `rival x-4` indica i settori di confine delle altre due corporazioni (vedi [Missioni](/wiki/03-Mechanics/Quests.md#where-it-counts)). I tuoi punti PvE vengono con te, meno uno ogni 100 di onore che cedi, e il tuo [grado](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) viene calcolato di nuovo tra i piloti della tua nuova corporazione, con i posti che ha. Non puoi cambiare corporazione mentre la tua nave è in volo: attracca prima.
+Scegli la tua corporazione la prima volta che giochi, e non costa nulla. In seguito puoi cambiarla alla stazione: **Pilota › Corporazione** mostra le altre due corporazioni, ciascuna con un pulsante **Cambia corporazione**. Un cambio costa **5.000 Thulium** e metà del tuo onore (arrotondata per difetto; un onore pari o inferiore a 0 resta com’è). La tua nave viene riparata del tutto e ti trasferisci nel settore base della tua nuova corporazione (`M-1`, `T-1` o `G-1`). Il tuo clan, il tuo gruppo, le tue navi, i tuoi oggetti e il tuo Skylab restano come sono, e le tue missioni proseguono: i loro ufficiali sono ora quelli della tua nuova corporazione, e un compito `rival x-4` indica i settori di confine delle altre due corporazioni (vedi [Missioni](/wiki/03-Mechanics/Quests.md#where-it-counts)). I tuoi punti PvE vengono con te, meno uno ogni 100 di onore che cedi, e il tuo [grado](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) viene calcolato di nuovo tra i piloti della tua nuova corporazione, con i posti che ha. Non puoi cambiare corporazione mentre la tua nave è in volo: attracca prima.
 
 ## Giocare con gli amici {#playing-with-friends}
 
-Entra in un [clan](/wiki/03-Mechanics/Clans.md) o vola in un [gruppo](/wiki/03-Mechanics/Groups.md) di massimo dieci piloti, e porta con te nuovi amici con il tuo codice personale: **Comunità › Invita amici** dà loro un pacchetto iniziale e a te una ricompensa in Thulium quando raggiungono il livello 5. Vedi [Invita amici](/wiki/03-Mechanics/Invite-Friends.md).
+Entra in un [clan](/wiki/03-Mechanics/Clans.md) o vola in un [gruppo](/wiki/03-Mechanics/Groups.md) di massimo dieci piloti, e porta con te nuovi amici con il tuo codice personale: **Supporto › Invita amici** dà loro un pacchetto iniziale e a te una ricompensa in Thulium quando raggiungono il livello 5. Vedi [Invita amici](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Missioni {#missions}
 
@@ -93,6 +93,8 @@ SpaceCorps supporta comandi da tastiera personalizzabili (si trovano nel pannell
 | **Scegli dove fare respawn** | `Keys 1 - 3` | Nella schermata di distruzione: `1` alla base, `2` al portale più vicino, `3` sul posto (non in un settore pericoloso). Vedi *Distruzione e respawn* sopra. |
 | **Finestra bersaglio** | `Key V` | Mostra o nasconde la finestra Bersaglio. Il primo pulsante della barra degli strumenti in alto a sinistra fa lo stesso. |
 | **Finestra gruppo** | `Key B` | Mostra o nasconde la finestra Gruppo: le navi del tuo gruppo, con scafo e scudo. Finché un invito al gruppo è in attesa, `Y` lo accetta ed `Escape` lo rifiuta. Vedi [Gruppi](/wiki/03-Mechanics/Groups.md). |
+
+**I pulsanti del mouse come tasti.** Un comando può essere anche un pulsante del mouse: il clic della rotellina (**Mouse 3**), i pulsanti laterali (**Mouse 4**, il pulsante Indietro, e **Mouse 5**, il pulsante Avanti) e gli altri pulsanti di un mouse da gaming (**Mouse 6** e oltre). In **Impostazioni › Comandi** clicca il tasto di un’azione e premi il pulsante, tenendo prima premuto Maiusc, Ctrl o Alt se lo vuoi nel comando; l’azione funziona poi come con un tasto. Il pulsante sinistro e quello destro restano il puntatore del gioco e non si possono assegnare, e la rotazione della rotellina resta lo zoom. Nella versione web il browser può usare i pulsanti laterali anche per i propri Indietro e Avanti.
 
 ## La finestra Bersaglio {#the-target-window}
 

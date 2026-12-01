@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Kazamaták -->
 # Kazamaták {#dungeons}
 
@@ -18,7 +18,7 @@ A kazamata nem [szólókapu](/wiki/03-Mechanics/Solo-Gates.md). A szólókapu eg
 - **Nyílik**: A szezon 1. napjától
 - **Ki nyithat kazamatát**: Egy alvezér vagy a vezér, aki a klánbankból fizeti az árat
 - **Csoport**: 3–10 klántag, egy csoportban
-- **Kazamata naponta**: 3 klánonként és UTC-naponként, egyszerre csak egy nyitva
+- **Kazamata naponta**: 6 klánonként és UTC-naponként, egyszerre csak egy nyitva
 - **Kazamata egyszerre**: 6 egy világban
 - **Térképek**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labirintusok**: 8; a kazamata megnyitásakor az egyiket választja a játék
@@ -44,7 +44,7 @@ A kazamata nem [szólókapu](/wiki/03-Mechanics/Solo-Gates.md). A szólókapu eg
 
 ## Belépés {#entering}
 
-A kazamatába lépéshez **repülő hajó** kell, tehát előbb szállj fel, és utána nyisd meg a Klán ablakot, valamint egy [csoport](/wiki/03-Mechanics/Groups.md), amelyben elég klántag van. Kell még a fokozat által kért **szint**, és nem lehetsz egy másik kazamatában. A kazamata csoportjának van méretkorlátja: ha megtelt, senki más nem léphet be.
+A kazamatába lépéshez **repülő hajó** kell, tehát előbb nyomd meg a **Játék** gombot, és utána nyisd meg a Klán ablakot, valamint egy [csoport](/wiki/03-Mechanics/Groups.md), amelyben elég klántag van. Kell még a fokozat által kért **szint**, és nem lehetsz egy másik kazamatában. A kazamata csoportjának van méretkorlátja: ha megtelt, senki más nem léphet be.
 
 Egy alvezér vagy a vezér nyit kazamatát, a klánnak egyszerre csak egyet, és legfeljebb napi kazamataszámig. A klánbanknak rendelkeznie kell az árral. Egy klán csak akkor nyithat meg egy fokozatot, ha az előzőt már teljesítette.
 

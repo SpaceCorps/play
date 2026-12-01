@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Primeiros passos -->
 # Primeiros passos no SpaceCorps {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@ Boas-vindas à experiência definitiva de guerra espacial. Como piloto do SpaceC
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ Para sobreviver e prosperar, você precisa administrar duas moedas e ficar de ol
 - **Thulium**: O minério radioativo raro e moeda de alto valor, paga por todo alienígena que você derrota e pelas missões concluídas, e produzida pela Mina de Thulium do seu Skylab. Serve para comprar armamento de elite, motores, escudos híbridos e pacotes de boosters poderosos, para melhorar módulos na Montagem, para trocar de corporação (5.000), para dar um impulso ao Centro de Pesquisa (5.000) e a cada salto de uma Jump CPU (500).
 - **Honra**: Uma pontuação, não dinheiro: uma medida da sua lealdade e do seu prestígio na corporação. Cada 100 de honra valem um ponto PvE para a sua [patente](/wiki/03-Mechanics/Ranks.md), que vem dos seus pontos PvE da temporada e, nas seis melhores patentes, das vagas da sua corporação, e atacar pilotos aliados da sua própria corporação penaliza muito a sua honra: destruir um piloto da sua própria corporação, seja a nave de um jogador ou um dos [Pilotos de corporação](/wiki/03-Mechanics/Company-Pilots.md) dela, custa 100 de honra. Atingir um deles nos 15 segundos antes de outra coisa destruí-lo custa o mesmo: enfraquecer um colega de corporação para um alienígena terminar sai tão caro quanto o abate. Matar um colega de corporação não é um abate PvP e não rende pontos PvP. Trocar de corporação tira metade da sua honra, arredondada para baixo; uma honra de 0 ou menos fica como está ([Trocar de corporação](#changing-your-company)).
 
-Na estação, seus Créditos, seu Thulium e sua Honra ficam no canto superior direito de cada página, ao lado do seu setor e do botão **Decolar**. Quando a janela é estreita demais para um valor longo, ele aparece abreviado (987,7M); passe o mouse sobre ele para ler o número inteiro.
+Na estação, seus Créditos, seu Thulium e sua Honra ficam no canto superior direito de cada página, ao lado do seu setor e do botão **Jogar**. Quando a janela é estreita demais para um valor longo, ele aparece abreviado (987,7M); passe o mouse sobre ele para ler o número inteiro.
 
 ## Perfis de piloto {#pilot-profiles}
 
-Clique no nome de um piloto no Hall da Fama (**Comunidade › Rankings**), na página **Estatísticas** ou na lista de membros de um clã, e o **perfil** do piloto se abre: corporação, mundo e clã, nível, experiência, honra e pontos de ranking, os alienígenas e pilotos que ele destruiu e a nave que ele pilota, com o equipamento e os números dela (a menos que o piloto os mantenha privados). Dois blocos dizem há quanto tempo o piloto joga:
+Clique no nome de um piloto no Hall da Fama (**Piloto › Rankings**), na página **Estatísticas** ou na lista de membros de um clã, e o **perfil** do piloto se abre: corporação, mundo e clã, nível, experiência, honra e pontos de ranking, os alienígenas e pilotos que ele destruiu e a nave que ele pilota, com o equipamento e os números dela (a menos que o piloto os mantenha privados). Dois blocos dizem há quanto tempo o piloto joga:
 
 - **Primeiro login.** O dia em que o piloto entrou pela primeira vez, como uma data no seu próprio fuso horário. Um piloto que jogava antes da 0.4.12 mostra o dia em que entrou pela primeira vez desde essa atualização, e um traço indica um piloto que não entrou desde então.
 - **Tempo de jogo.** Por quanto tempo o jogo do piloto ficou conectado ao servidor, em horas e minutos (“128 h 15 min”, “45 min”), em voo ou na estação. O tempo parado também conta. A contagem começou com a 0.4.12; para um piloto que jogava antes, é o tempo desde essa atualização.
@@ -33,15 +33,15 @@ Os dois são públicos, como o nível e a patente: qualquer piloto conectado pod
 
 Um piloto pode manter o equipamento privado. **Configurações › Conta › Privacidade** tem um interruptor, **Ocultar meu equipamento**. Enquanto ele está ativado, os outros pilotos continuam vendo a nave do piloto girando e o restante do perfil, mas não os itens instalados na nave e nos drones dela, nem os números de combate que eles dão, e o perfil informa que o piloto mantém o equipamento privado. Os administradores sempre veem, e o seu próprio perfil sempre mostra o seu (com um aviso enquanto o interruptor estiver ativado).
 
-Além do seu perfil, **Comunidade › Conquistas** guarda as metas da sua carreira, com recompensas e títulos: veja [Conquistas](/wiki/03-Mechanics/Achievements.md).
+Além do seu perfil, **Piloto › Conquistas** guarda as metas da sua carreira, com recompensas e títulos: veja [Conquistas](/wiki/03-Mechanics/Achievements.md).
 
 ## Trocar de corporação {#changing-your-company}
 
-Você escolhe a sua corporação na primeira vez que joga, e isso é grátis. Depois você pode trocá-la na estação: **Economia › Corporação** mostra as outras duas corporações, cada uma com um botão **Trocar de corporação**. A troca custa **5.000 Thulium** e metade da sua honra (arredondada para baixo; uma honra de 0 ou menos fica como está). A sua nave é totalmente reparada e você se muda para o setor-base da sua nova corporação (`M-1`, `T-1` ou `G-1`). O seu clã, o seu grupo, as suas naves, os seus itens e o seu Skylab continuam como estão, e as suas missões seguem: os oficiais delas agora são os da sua nova corporação, e uma tarefa `rival x-4` quer dizer os setores de fronteira das outras duas corporações (veja [Missões](/wiki/03-Mechanics/Quests.md#where-it-counts)). Os seus pontos PvE vão com você, menos um para cada 100 de honra que você entrega, e a sua [patente](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) é calculada de novo entre os pilotos da sua nova corporação, com as vagas que ela tem. Você não pode trocar de corporação enquanto a sua nave está em voo: atraque primeiro.
+Você escolhe a sua corporação na primeira vez que joga, e isso é grátis. Depois você pode trocá-la na estação: **Piloto › Corporação** mostra as outras duas corporações, cada uma com um botão **Trocar de corporação**. A troca custa **5.000 Thulium** e metade da sua honra (arredondada para baixo; uma honra de 0 ou menos fica como está). A sua nave é totalmente reparada e você se muda para o setor-base da sua nova corporação (`M-1`, `T-1` ou `G-1`). O seu clã, o seu grupo, as suas naves, os seus itens e o seu Skylab continuam como estão, e as suas missões seguem: os oficiais delas agora são os da sua nova corporação, e uma tarefa `rival x-4` quer dizer os setores de fronteira das outras duas corporações (veja [Missões](/wiki/03-Mechanics/Quests.md#where-it-counts)). Os seus pontos PvE vão com você, menos um para cada 100 de honra que você entrega, e a sua [patente](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) é calculada de novo entre os pilotos da sua nova corporação, com as vagas que ela tem. Você não pode trocar de corporação enquanto a sua nave está em voo: atraque primeiro.
 
 ## Jogando com amigos {#playing-with-friends}
 
-Entre em um [clã](/wiki/03-Mechanics/Clans.md) ou voe em um [grupo](/wiki/03-Mechanics/Groups.md) de até dez pilotos e traga novos amigos com o seu código pessoal: **Comunidade › Convidar amigos** dá a eles um pacote inicial e a você uma recompensa em Thulium quando eles chegam ao nível 5. Veja [Convidar amigos](/wiki/03-Mechanics/Invite-Friends.md).
+Entre em um [clã](/wiki/03-Mechanics/Clans.md) ou voe em um [grupo](/wiki/03-Mechanics/Groups.md) de até dez pilotos e traga novos amigos com o seu código pessoal: **Apoio › Convidar amigos** dá a eles um pacote inicial e a você uma recompensa em Thulium quando eles chegam ao nível 5. Veja [Convidar amigos](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Missões {#missions}
 
@@ -93,6 +93,8 @@ O SpaceCorps oferece controles de teclado personalizáveis (acessíveis pelo pai
 | **Escolher onde reaparecer** | `Keys 1 - 3` | Na tela de destruição: `1` na base, `2` no portal mais próximo, `3` no local (não em um setor de perigo). Veja *Destruição e reaparecimento* acima. |
 | **Janela do alvo** | `Key V` | Mostra ou oculta a janela do alvo. O primeiro botão da barra de ferramentas, no canto superior esquerdo, faz o mesmo. |
 | **Janela do grupo** | `Key B` | Mostra ou oculta a janela do grupo: as naves do seu grupo, com casco e escudo. Enquanto um convite de grupo aguarda, `Y` aceita e `Escape` recusa. Veja [Grupos](/wiki/03-Mechanics/Groups.md). |
+
+**Botões do mouse como teclas.** Uma atribuição também pode ser um botão do mouse: o clique da roda (**Mouse 3**), os botões laterais (**Mouse 4**, o botão Voltar, e **Mouse 5**, o botão Avançar) e os demais botões de um mouse gamer (**Mouse 6** em diante). Em **Configurações › Controles**, clique na tecla de uma ação e pressione o botão, segurando antes Shift, Ctrl ou Alt se quiser que façam parte da atribuição; a ação passa a funcionar como com uma tecla. Os botões esquerdo e direito continuam sendo o ponteiro do jogo e não podem ser atribuídos, e girar a roda continua sendo o zoom. Na versão web, o navegador também pode usar os botões laterais para o próprio Voltar e Avançar.
 
 ## A janela do alvo {#the-target-window}
 

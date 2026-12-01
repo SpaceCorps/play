@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: e8b6cbecdd8efe54 -->
+<!-- wiki-i18n source: a10908c090a0ef8b -->
 <!-- wiki-i18n title: Dron formasyonları -->
 # Dron formasyonları {#drone-formations}
 
@@ -36,9 +36,9 @@ Bir **dron formasyonu**, dronlarının geminin çevresinde aldığı bir düzend
 - **Kısayol çubuğunda.** Kısayol çubuğunun üstündeki **Formasyonlar** düğmesi sahip olduğun formasyonların listesini açar. Birini, cephanede ya da roketteki gibi, iki sıranın herhangi birindeki bir yuvaya sürükle. Yuva formasyonun resmini ve üç harfini gösterir ve o yuvanın tuşunu korur.
 - **Kuşanmak.** Yuvaya tıkla ya da tuşuna bas. Yanan yuvaya yeniden basmak bir şey yapmaz: hiçbirini kuşanmamak için listedeki **Standart** girdisini bir yuvaya koy ve ona bas. Kuşandığın formasyonun yuvası yanar. Gemi penceresinin başlık çubuğu, kuşandığın formasyonun adını söyler.
 - **Tuşlar.** Bir formasyonun tuşu, koyduğun yuvanın tuşudur (başlangıçta 1’den 9’a ve Shift+1’den Shift+9’a). Yuvaları Ayarlar › Kontroller bölümünde yeniden atayabilirsin.
-- **Her 2 saniyede bir, her yerde.** Savaş kilidi ve yerleşme süresi yoktur: yeni değerler hemen, bir sonraki salvodan itibaren geçerli olur ve 2 saniye yalnızca bir sonraki değişikliği geciktirir. Bir değişiklikten sonra bir sonrakini 2 saniye beklersin; savaşta, açık uzayda ve güvenli bölgede aynı şekilde. Kalkıştan ya da yeniden doğmadan sonraki ilk değişiklik hemen gider ve 2 saniyeyi başlatır.
+- **Her 2 saniyede bir, her yerde.** Savaş kilidi ve yerleşme süresi yoktur: yeni değerler hemen, bir sonraki salvodan itibaren geçerli olur ve 2 saniye yalnızca bir sonraki değişikliği geciktirir. Bir değişiklikten sonra bir sonrakini 2 saniye beklersin; savaşta, açık uzayda ve güvenli bölgede aynı şekilde. Uçuşa başladıktan ya da yeniden doğduktan sonraki ilk değişiklik hemen gider ve 2 saniyeyi başlatır.
 - **Beklemeyi görürsün.** Bir değişiklikten sonraki 2 saniye boyunca diğer her formasyon yuvası, kalan saniyeyle birlikte süpürülüp giden koyu bir kamayla karartılır (1,8, 1,5, 0,4…); Formasyonlar listesinin her girdisi de öyle. Bir yuvaya çok erken basarsan hiçbir şey gönderilmez: yuva kırmızı yanıp söner, yumuşak bir ret sesi çalar ve bir not “Formasyon 1,2sn sonra hazır” der. Tuşu basılı tutarsan saniyeler aynı notta değişir. **Hareketi azalt** açıkken yuvalar yalnızca sönük kalır, tam saniyelerle ve süpürme olmadan. Bir istek yine de, yavaş bir bağlantıda, çok erken ulaşırsa sohbet “Formasyon 1,4sn sonra tekrar değiştirilebilir.” der.
-- **Seni izler.** Oyun en son kuşandığın formasyonu hatırlar ve kalkışta ya da yeniden doğduğunda onu yeniden ister. Bu, ilk değişikliğin sayılır: hemen gider ve 2 saniyeyi başlatır; bu yüzden kalkıştan hemen sonra elle yapılan bir değişiklik onları beklemek zorundadır. Konfigürasyon değiştirmek (`C` tuşu) onu açık bırakır, beklemeden.
+- **Seni izler.** Oyun en son kuşandığın formasyonu hatırlar ve uçuşa başlarken ya da yeniden doğduğunda onu yeniden ister. Bu, ilk değişikliğin sayılır: hemen gider ve 2 saniyeyi başlatır; bu yüzden uçuşa başladıktan hemen sonra elle yapılan bir değişiklik onları beklemek zorundadır. Konfigürasyon değiştirmek (`C` tuşu) onu açık bırakır, beklemeden.
 - **Bir dron ister.** Elinde hiç Slave Drone ya da Master Drone yoksa formasyon hiçbir şey yapmaz. Bir tane yeter: dron sayısı, seviyeleri ve taşıdıkları fark etmez.
 - **Başkaları da görebilir.** Gemini gören her pilot, dronlarının formasyonunun şeklinde uçtuğunu görür. Bir pilotu seçersen Hedef penceresi “Formasyon:” ve adını söyler. Grubunla hiçbir şey paylaşılmaz.
 

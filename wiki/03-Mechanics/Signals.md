@@ -20,7 +20,7 @@ Mission Control picks up a strange noise, **the Static**, and it sends twenty mi
 - **One letter each.** Every Signal you claim shows you **one letter** of a personal 20-letter code.
 - **Your code is yours alone.** It is different for every pilot, so a friend's letters or answers will not help you.
 - **Out of order.** The letters do not arrive in the order of the code. Keep track of what you find and piece it together.
-- **The code box.** Claim all twenty, then type your code into the Bonus code card on the Thulium page. Something is waiting for the pilots who get there.
+- **The code box.** Claim all twenty, then type your code into the Bonus code card under **Support**. Something is waiting for the pilots who get there.
 - **The pay.** Every Signal pays experience, Credits, Thulium and honor like a mission, and **10 Orvium Reinforced Plates** on top: 200 in all.
 
 ## Good to Know

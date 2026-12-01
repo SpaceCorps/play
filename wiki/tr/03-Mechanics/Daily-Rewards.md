@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Günlük ödüller -->
 # Günlük ödüller {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; günlük ödül; günlük ödüller; günlük giriş; takvim; sandık; sezon ödülü; hatıra; plan; seri -->
 
-Her sezonun bir **günlük ödül takvimi** vardır: sezonun her günü için bir hediye, her zaman cephane ya da roket. İstasyonda **Ödülü al** düğmesine bas, günün hediyesi senin olsun. Ne kadar çok gün toplarsan o kadar çok şey kazanırsın: dört **sandık** 7, 14, 21 ve 28 toplanan günde gelir, sezonun son üç gününde de **sezon ödülü**nü alabilirsin. Kaçırdığın bir gün sana yalnızca o günün hediyesine mal olur, başka bir şeye değil. Takvimi **Gösterge Paneli**nde (**Günlük ödüller** kartı) ve **Sezon ve Profil › Takvim** altında bulursun.
+Her sezonun bir **günlük ödül takvimi** vardır: sezonun her günü için bir hediye, her zaman cephane ya da roket. İstasyonda **Ödülü al** düğmesine bas, günün hediyesi senin olsun. Ne kadar çok gün toplarsan o kadar çok şey kazanırsın: dört **sandık** 7, 14, 21 ve 28 toplanan günde gelir, sezonun son üç gününde de **sezon ödülü**nü alabilirsin. Kaçırdığın bir gün sana yalnızca o günün hediyesine mal olur, başka bir şeye değil. Takvimi **Ana sayfa**da (**Günlük ödüller** kartı) ve **Pilot › Sezon › Takvim** altında bulursun.
 
 ## Bir dakikada {#in-one-minute}
 
@@ -37,7 +37,7 @@ Kart da sekme de bir sonraki ödülün **kendi saat diliminde** ne zaman açıla
 
 ## Kutucuklar {#the-tiles}
 
-Takvim sekmesi her gün için bir kutucuğu olan bir ızgara gösterir: gün numarası, hediye ve sözcüklerle yazılmış bir durum. Sezonun her hediyesi ilk günden itibaren görünür, böylece neyin geleceğini görürsün. Sekme ayrıca günlerini sayar (örneğin “29 günden 11’i alındı”) ve bir sonraki sandığın ne zaman geleceğini söyler. Gösterge Panelindeki kart bugünün hediyesini ve tek bir **Ödülü al** düğmesini gösterir.
+Takvim sekmesi her gün için bir kutucuğu olan bir ızgara gösterir: gün numarası, hediye ve sözcüklerle yazılmış bir durum. Sezonun her hediyesi ilk günden itibaren görünür, böylece neyin geleceğini görürsün. Sekme ayrıca günlerini sayar (örneğin “29 günden 11’i alındı”) ve bir sonraki sandığın ne zaman geleceğini söyler. Ana sayfadaki kart bugünün hediyesini ve tek bir **Ödülü al** düğmesini gösterir.
 
 | Durum | Ne anlama gelir |
 | :--- | :--- |
@@ -48,7 +48,7 @@ Takvim sekmesi her gün için bir kutucuğu olan bir ızgara gösterir: gün num
 | **… sonra açılır** | Gelecek bir gün. Hediyesini görebilirsin ama henüz toplayamazsın. |
 | **Katılmadan önce** | İlk girişinden önceki bir gün. Toplanamaz. |
 
-Bir ödül beklerken kenar çubuğunda **Sezon ve Profil** satırında ve uçuşta **Üsse dön** düğmesinde küçük bir **(!)** görünür, girişte de bir mesaj sana haber verir (her gün için her bilgisayarda bir kez).
+Bir ödül beklerken kenar çubuğunda **Pilot** satırında ve uçuşta **Üsse dön** düğmesinde küçük bir **(!)** görünür, girişte de bir mesaj sana haber verir (her gün için her bilgisayarda bir kez).
 
 ## Ek süre ve kaçırılan günler {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Yeni bir sezon yeni bir takvimdir. [Sıfırlamada](/wiki/03-Mechanics/Wipe-Timel
 
 **Bir sezonun ortasında katılırsan,** ilk girişinden önceki kutucuklar **Katılmadan önce** yazar ve toplanamaz. Sandıklar ve sezon ödülü herkesten aynı sayıda gün ister, bu yüzden geç gelen bir pilot bunların daha azına ulaşabilir. İlk kez 16. günde giriş yapan bir pilotun 14 kutucuğu kalır, yani toplayabileceği en çok gün 14’tür: ilk iki sandık ve sezon ödülünün 1. basamağı erişilebilir, 2. basamak (20 gün) değildir.
 
-**Bir takvim de geç başlayabilir.** Genellikle sezonla birlikte açılır. Daha sonra da açılabilir, örneğin oyuna Günlük ödüller bir sezonun ortasında geldiğinde. Böyle bir takvimin yalnızca kalan günleri vardır ve her şey onunla birlikte ölçeklenir: 14. günde açılanın 16 kutucuğu (“16 günden”), 4, 8, 12 ve 15 toplanan günde sandıkları ve 6 ile 11’de sezon ödülü basamakları olur. Gösterge Panelindeki kart hangi günde açıldığını söyler. 10 günden az kaldıysa süren sezonun hiç takvimi olmaz (**Bu sezon takvim yok**) ve bir sonraki sıfırlamayla başlar.
+**Bir takvim de geç başlayabilir.** Genellikle sezonla birlikte açılır. Daha sonra da açılabilir, örneğin oyuna Günlük ödüller bir sezonun ortasında geldiğinde. Böyle bir takvimin yalnızca kalan günleri vardır ve her şey onunla birlikte ölçeklenir: 14. günde açılanın 16 kutucuğu (“16 günden”), 4, 8, 12 ve 15 toplanan günde sandıkları ve 6 ile 11’de sezon ödülü basamakları olur. Ana sayfadaki kart hangi günde açıldığını söyler. 10 günden az kaldıysa süren sezonun hiç takvimi olmaz (**Bu sezon takvim yok**) ve bir sonraki sıfırlamayla başlar.
 
 ## Sorular {#questions}
 

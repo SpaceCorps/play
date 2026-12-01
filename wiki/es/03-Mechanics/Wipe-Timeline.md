@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Cronología del reinicio -->
 # Cronología del reinicio y temporadas {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ El calendario de [Recompensas diarias](/wiki/03-Mechanics/Daily-Rewards.md) tien
 | **Auge Tecnológico** | Días 11–18 | Evento 2 | Los [sectores de peligro](/wiki/01-General/Danger-Sectors.md) cambian: una [excavadora gigante](/wiki/03-Mechanics/Giant-Excavator.md) junto a cada púlsar en `DS-1` a `DS-3`, el [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) en `DS-4`, Slumbering Voids, y un Enjambre Dormant que vuelve antes y paga el doble. Todo se queda hasta el reinicio. La fase no da recompensas propias. En Beta y Gamma, las excavadoras gigantes están desde el primer día de la temporada. |
 | **Juegos de Guerra** | Días 19–25 | Evento 3 | Aún sin efectos especiales: el PvP funciona como en todas las fases posteriores al Protocolo de paz. |
 | **Recta Final** | Días 26–30 | Evento 4 | La fase de la cuenta regresiva final. Todos los pilotos se apresuran a completar la carga que se llevan antes de la erupción. |
-| **El Reinicio** | Día 30 | Erupción del agujero negro | El universo se destruye y renace, todos los [clanes](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) se disuelven y tu temporada se cierra: tu rango queda anotado y paga sus recompensas ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Los pilotos pasan al mundo que eligieron como destino para la próxima temporada. En las últimas 72 horas antes de él, el [agujero negro](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) crece hasta 1,8 veces su tamaño y el Dashboard cuenta hacia atrás hasta el reinicio. |
+| **El Reinicio** | Día 30 | Erupción del agujero negro | El universo se destruye y renace, todos los [clanes](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) se disuelven y tu temporada se cierra: tu rango queda anotado y paga sus recompensas ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Los pilotos pasan al mundo que eligieron como destino para la próxima temporada. En las últimas 72 horas antes de él, el [agujero negro](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) crece hasta 1,8 veces su tamaño e Inicio cuenta hacia atrás hasta el reinicio. |
 
-Aparte del propio reinicio, solo cinco cosas siguen el calendario: el Protocolo de paz (días 1–3) cambia una regla, desde el día 4 los [enjambres](/wiki/05-Swarms/Swarms.md) aparecen y se quedan hasta el reinicio, desde el día 11 los [sectores de peligro](/wiki/01-General/Danger-Sectors.md) reciben sus excavadoras gigantes (junto a los púlsares, que brillan desde el día 1) y el Dormant Swamp, que se quedan hasta el reinicio, y la [Subasta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) no cobra comisiones desde el día 28 y está cerrada desde el día 30. Y en las últimas 72 horas antes del reinicio el [agujero negro](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) crece hasta 1,8 veces su tamaño. Los cuatro eventos son fases con nombre de la temporada: aparecen en la página Temporada y en el Panel del juego. El evento 2 cambia los sectores de peligro como se ha dicho; ninguno de los demás da todavía recompensas, apariciones ni bonificaciones propias. Estos son los días de Alpha: Beta y Gamma no tienen Protocolo de paz, y sus enjambres, los asteroides de los sectores de peligro y las excavadoras gigantes están desde el día 1.
+Aparte del propio reinicio, solo cinco cosas siguen el calendario: el Protocolo de paz (días 1–3) cambia una regla, desde el día 4 los [enjambres](/wiki/05-Swarms/Swarms.md) aparecen y se quedan hasta el reinicio, desde el día 11 los [sectores de peligro](/wiki/01-General/Danger-Sectors.md) reciben sus excavadoras gigantes (junto a los púlsares, que brillan desde el día 1) y el Dormant Swamp, que se quedan hasta el reinicio, y la [Subasta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) no cobra comisiones desde el día 28 y está cerrada desde el día 30. Y en las últimas 72 horas antes del reinicio el [agujero negro](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) crece hasta 1,8 veces su tamaño. Los cuatro eventos son fases con nombre de la temporada: aparecen en la página Temporada y en la página Inicio del juego. El evento 2 cambia los sectores de peligro como se ha dicho; ninguno de los demás da todavía recompensas, apariciones ni bonificaciones propias. Estos son los días de Alpha: Beta y Gamma no tienen Protocolo de paz, y sus enjambres, los asteroides de los sectores de peligro y las excavadoras gigantes están desde el día 1.
 
 ---
 
@@ -31,7 +31,7 @@ Aparte del propio reinicio, solo cinco cosas siguen el calendario: el Protocolo 
 
 El reinicio empieza cuando empieza el día 30 de la temporada. Primero hay una **cuenta atrás de 5 minutos**: un cartel rojo muestra el tiempo que queda, el chat lo anuncia, suena una alarma a los 5:00, a 1:00 y en los últimos diez segundos, y el agujero negro de `DS-4` arde con más fuerza. Al llegar a cero, todos salen de los mapas y el servidor reinicia todo el universo de una vez. Aterrizas en el sector base de tu corporación, en el mundo que elegiste, y en la base se abre un **Informe de temporada**: tu rango y tu puesto, tus cifras del reinicio, lo que se conservó, lo que se perdió y lo que te pagaron. Si estabas desconectado, te espera en tu próximo inicio de sesión.
 
-La **vista previa del reinicio** te muestra de antemano qué hará el reinicio contigo: las naves y el equipo que conserva, los objetos que borra y cuántos de tus créditos y de tu Thulium se llevarían los topes. Es el plan que ejecuta el propio servidor, así que lo que muestra es lo que pasa. Ábrela desde el cartel durante la cuenta atrás, o desde el Panel y la página Temporada y perfil a partir del día 24 de la temporada o desde que se anuncien los topes.
+La **vista previa del reinicio** te muestra de antemano qué hará el reinicio contigo: las naves y el equipo que conserva, los objetos que borra y cuántos de tus créditos y de tu Thulium se llevarían los topes. Es el plan que ejecuta el propio servidor, así que lo que muestra es lo que pasa. Ábrela desde el cartel durante la cuenta atrás, o desde Inicio y la página Temporada a partir del día 24 de la temporada o desde que se anuncien los topes.
 
 Antes de que termine la cuenta atrás:
 
@@ -63,6 +63,8 @@ Todo lo que sigue es tuyo después del reinicio.
 
 La munición y los cohetes de combate también se conservan, sin usar capacidad del Alijo: hasta **1.000** de cada cohete de combate y hasta **1.000.000** de cada tipo de munición láser ([detalles](#ammo-and-rockets)).
 
+Tus mejores **3 Rocket Launcher** y tus mejores **3 Extra CPU de cada tipo** también se conservan, sin usar capacidad del Alijo ([detalles](#launchers-and-cpus)).
+
 Tus contenedores sin abrir, tus [objetos especiales](/wiki/06-Items/Special-Items.md) y tus títulos nunca los toca el reinicio: viven en tablas propias.
 
 ---
@@ -93,8 +95,8 @@ Una vez reunidas todas las piezas y estabilizado por completo el Chrono-Gate, el
 
 Puedes bloquear **una nave** en el Alijo. Una nave bloqueada **conserva todo lo que lleva montado**, en las dos configuraciones, con los amplificadores, las células y los propulsores montados en las piezas: ponle tu mejor equipo. Tras el reinicio es tu nave activa.
 
-* **El bloqueo es definitivo.** Una nave bloqueada no se puede lanzar, equipar, desequipar, convertir ni blindar hasta el reinicio, y tú no puedes desbloquearla; solo un administrador puede quitar un bloqueo.
-* **Necesitas otra nave para volar.** La nave debe estar atracada, no destruida y sin ninguna conversión en cola, y debes tener otra nave que puedas lanzar. Si bloqueas tu nave activa, la mejor de tus otras naves pasa a ser la activa y el juego te dice cuál.
+* **El bloqueo es definitivo.** Una nave bloqueada no se puede pilotar, equipar, desequipar, convertir ni blindar hasta el reinicio, y tú no puedes desbloquearla; solo un administrador puede quitar un bloqueo.
+* **Necesitas otra nave para volar.** La nave debe estar atracada, no destruida y sin ninguna conversión en cola, y debes tener otra nave que puedas pilotar. Si bloqueas tu nave activa, la mejor de tus otras naves pasa a ser la activa y el juego te dice cuál.
 * **Los skins, los drones y los P.E.T.s no se bloquean.** Un aspecto se puede cambiar incluso en una nave bloqueada.
 * El Hangar marca la nave bloqueada con un candado y, desde el día 26 de la temporada, cada tarjeta de nave dice si la nave conserva su equipo en el reinicio o se queda sin él.
 
@@ -113,6 +115,14 @@ No tienes que bloquear ninguna nave. Si no hay ninguna bloqueada, tu **nave acti
 La munición y los cohetes de combate que no están en el Alijo pasan por sí solos hasta un límite: hasta **1.000** de cada cohete de combate (cada Lancet, Rivet, Ember y Scatter) y hasta **1.000.000** de cada tipo de munición láser. No usan capacidad del Alijo.
 
 Nada más de este tipo pasa por sí solo: los N.I.K.E., los N.U.K.E., la EMP Charge y todo lo que supere esos límites se pierden salvo que los pongas en el Alijo de Transporte, donde cuentan por peso. Lo que está en el alijo se conserva entero y no cuenta para el límite: con 3.000 de un cohete y 1.500 de ellos en el alijo conservas esos 1.500 y 1.000 de los otros 1.500, y pierdes 500. La pestaña del Alijo de Transporte y la vista previa del reinicio enumeran, de cada tipo que tienes, lo que se conserva, lo que está en el alijo y lo que se perdería.
+
+### Rocket Launcher y CPU {#launchers-and-cpus}
+
+El reinicio nunca se lleva tus mejores Rocket Launcher y Extra CPU. De los que las reglas anteriores no conservan ya, se conservan los **3 mejores Rocket Launcher** que tengas, de cualquier nivel (un Rocket Launcher V va antes que un IV, y así sucesivamente), y las **3 mejores Extra CPU de cada tipo**. Un tipo es una familia de CPU: las Cloaking CPU S, M y L son un tipo (la L es la mejor), las Base CPU I y II son otro, y la Jump CPU, la Auto-Repair CPU y la Auto-Rocket CPU son un tipo cada una. De dos piezas iguales va primero la que tiene más usos restantes.
+
+Lo que ya se conserva no cuenta: un Rocket Launcher o una CPU montados en la nave que conserva su equipo (tu nave del alijo, o tu nave activa si no hay ninguna bloqueada) siguen montados, y además se conservan tus 3 mejores sueltos. Lo mismo vale para lo que está en el Alijo. Una pieza montada en una nave que no conserva su equipo compite como una suelta, y las que se conservan salen de esa nave. Los Rocket Launcher y las CPU que pusiste en la [Subasta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vuelven a ti antes del reinicio y cuentan como piezas sueltas. No usan capacidad del Alijo.
+
+Los Laser Optics, los Organic Scanner y los Repair Drone no son CPU y se pierden como antes si no están en el Alijo; las Extra Slots CPU se instalan, no se llevan, y se quedan de todos modos. La vista previa del reinicio lista, de cada tipo que tengas, cuántas se conservan y cuántas se perderían.
 
 ### Peso de los objetos {#item-weight}
 
@@ -173,7 +183,7 @@ En el reinicio, los **créditos por encima de 5.000.000.000 (5 mil millones)** y
 * **Solo se recorta tu cartera en el reinicio.** No se quita nada durante una temporada: puedes ganar por encima de los topes mientras juegas.
 * **Cuenta todo lo que vuelve a casa.** El dinero que vuelve en el reinicio ([arriba](#what-resets)) se suma antes de los topes, así que revisa tus pujas y órdenes de compra en el Mercado cuando estés cerca de un tope.
 * **Las recompensas se pagan después de los topes**, así que una recompensa nunca se recorta.
-* **Lo ves venir.** Desde el día en que el aviso es público, el Panel, la página Temporada y la página Puertas Galácticas muestran una línea sobre los topes. Se pone roja si estás por encima de un tope y los topes rigen en el próximo reinicio, y la [vista previa del reinicio](#the-wipe-at-a-glance) da las cifras exactas.
+* **Lo ves venir.** Desde el día en que el aviso es público, Inicio, la página Temporada y la página Puertas Galácticas muestran una línea sobre los topes. Se pone roja si estás por encima de un tope y los topes rigen en el próximo reinicio, y la [vista previa del reinicio](#the-wipe-at-a-glance) da las cifras exactas.
 
 ---
 
@@ -243,7 +253,7 @@ Los puntos de reinicio vienen de hitos que reclamas tú mismo, en el juego en **
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 PR, con 2.500 derribos |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 PR, con 2.500 derribos |
 
-Solo cuentan los derribos por los que cobras (consulta [Combate](/wiki/03-Mechanics/Combat.md)). Un hito paga cuando está completo: 99 Seekers no pagan nada, el 100.º paga 1 PR, y los derribos siguientes cuentan para el 200.º. Los cinco alienígenas juntos pagan 750 puntos de reinicio por reinicio.
+Solo cuentan los derribos por los que cobras (consulta [Combate](/wiki/03-Mechanics/Combat.md)), y también los cinco alienígenas que derribas en una [puerta en solitario](/wiki/03-Mechanics/Solo-Gates.md#the-aliens), una oleada una vez por partida. Un hito paga cuando está completo: 99 Seekers no pagan nada, el 100.º paga 1 PR, y los derribos siguientes cuentan para el 200.º. Los cinco alienígenas juntos pagan 750 puntos de reinicio por reinicio.
 
 **Misiones.** La primera misión que completas paga 5 PR, y luego cada 5.ª (la 5.ª, la 10.ª, la 15.ª, etc., hasta la 100.ª) paga 5 PR más, 105 PR en total. Solo cuentan las misiones de nivel (88 en total, no las misiones de la estación ni la línea de Desafíos, mira [Misiones](/wiki/03-Mechanics/Quests.md)), y una misión de nivel rehecha que haces de nuevo no se cuenta por segunda vez. Las 88, hechas una vez, pagan 90 PR. Tus misiones siguen hechas tras el reinicio, así que justo después **se pueden reclamar otra vez los 90 PR**. La [Repetición](/wiki/03-Mechanics/Quests.md#repeating-missions) de una misión de nivel cuenta como una primera vez, una vez por misión y temporada, hasta la misión 100: quien tiene las 88 cuenta 12 Repeticiones y gana 15 PR con ellas.
 

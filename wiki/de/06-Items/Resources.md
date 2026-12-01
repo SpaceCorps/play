@@ -737,7 +737,7 @@ Das Erz einer Charge wird für die ganze Charge berechnet, aufgerundet, und beim
 
 **So bekommst du es**
 
-- **Missionen**: Anglerfalle (Tagesauftrag) 12; Lichtwache (Tagesauftrag) 8; Leviathan-Jagd (Tagesauftrag) 12; Den Weg erleuchten (Tagesauftrag) 8; Mite-Säuberung (Tagesauftrag) 8; Nester räumen (Tagesauftrag) 5; Revenant-Jagd (Tagesauftrag) 8; Shade-Jagd (Tagesauftrag) 12; Snuffer-Säuberung (Tagesauftrag) 5; Voids ausdünnen (Tagesauftrag) 5.
+- **Missionen**: Anglerfalle (Tagesauftrag) 18; Sternbild (Tagesauftrag) 12; Falsche Lichter (Tagesauftrag) 18; Schwere Schläfer (Tagesauftrag) 12; Lichtwache (Tagesauftrag) 12; Leviathan-Jagd (Tagesauftrag) 18; Den Weg erleuchten (Tagesauftrag) 12; Lange Patrouille (Tagesauftrag) 8; Mite-Säuberung (Tagesauftrag) 12; Nester räumen (Tagesauftrag) 8; Revenant-Jagd (Tagesauftrag) 12; Shade-Jagd (Tagesauftrag) 18; Snuffer-Säuberung (Tagesauftrag) 8; Voids ausdünnen (Tagesauftrag) 8.
 - **Das Schwarze Loch**: Eine [N.I.K.E.](/wiki/06-Items/Rockets.md)-Rakete, die den Ereignishorizont des Schwarzen Lochs in der Mitte von Gefahrensektor 4 überquert, wird verschluckt, und das Loch gibt **1, 2 oder 3** Dark Matter zurück (im Durchschnitt 2), in Kisten zu höchstens 1 am Rand seiner Zone, 3.050 bis 3.950 Einheiten von seinem Zentrum. Die Kisten gehören 60 Sekunden lang dir und deinem Clan und bleiben 240 Sekunden liegen. Eine N.I.K.E., die unterwegs auf ein Schiff trifft, trifft stattdessen dieses und ist verbraucht. Siehe [Dark Matter und Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) und [Das Schwarze Loch](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)** des Dormant Swamp: ab Saisontag 11 enthalten {{guide:spoils.box.chance=Dark Matter@Inert Mass}} ihrer Kisten {{guide:spoils.box.amount=Dark Matter@Inert Mass}}. Sie lebt unter den Geschützen des Sumpfs.
 - **Sonst**: nicht im Shop erhältlich.
@@ -759,7 +759,7 @@ Das Erz einer Charge wird für die ganze Charge berechnet, aufgerundet, und beim
 
 **So bekommst du es**
 
-- **Missionen**: Flugschreiber (Level 5) 1; Erstes Licht (Level 5) 1; In den Wänden (Level 5) 1; Im Licht halten (Level 5) 1; Laternenanzünder (Level 5) 1; Laternenlogbuch (Level 5) 1; Die Ertrunkenen (Level 5) 1; Das letzte Logbuch (Level 5) 1; Das lange Schwimmen (Level 5) 1; Die Kehle (Level 5) 1; Anglerfalle (Tagesauftrag) 1; Leviathan-Jagd (Tagesauftrag) 1; Shade-Jagd (Tagesauftrag) 1.
+- **Missionen**: Flugschreiber (Level 5) 1; Erstes Licht (Level 5) 1; In den Wänden (Level 5) 1; Im Licht halten (Level 5) 1; Laternenanzünder (Level 5) 1; Laternenlogbuch (Level 5) 1; Die Ertrunkenen (Level 5) 2; Das letzte Logbuch (Level 5) 2; Das lange Schwimmen (Level 5) 2; Die Kehle (Level 5) 1; Anglerfalle (Tagesauftrag) 1; Falsche Lichter (Tagesauftrag) 1; Leviathan-Jagd (Tagesauftrag) 1; Shade-Jagd (Tagesauftrag) 1.
 - **Montage**: gepresst aus 5 Dark Matter, 1 Orvium Reinforced Plate und 1 Velkonite Reinforced Plate, für 250 Thulium und 120 Sekunden. Aliens lassen sie nicht fallen.
 - **Sonst**: nicht im Shop erhältlich.
 
@@ -1074,7 +1074,7 @@ Erfahrung und Ehre sind Punktestände, kein Geld: Man kauft nichts damit. Erfahr
 Das sind die Raten einer Station mit genug Energie: Ein Energiedefizit hält jede Farm und jeden Kollektor an, und kein Modul lässt sich über den Kern hinaus ausbauen, der bei Level 20 endet (siehe [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **[Clan](/wiki/03-Mechanics/Clans.md)-Auszahlungen**: Die Anführer eines Clans können Credits aus der Clankasse an seine Mitglieder auszahlen.
-- **Bonuscodes**: Ein Code von einem Event oder aus unserem Discord kann Credits geben, dazu Materialien, Ausrüstung, Booster oder ein Schiff. Gib ihn in der Karte „Bonuscode“ auf der Thulium-Seite ein; jeder Code wirkt einmal pro Pilot.
+- **Bonuscodes**: Ein Code von einem Event oder aus unserem Discord kann Credits geben, dazu Materialien, Ausrüstung, Booster oder ein Schiff. Gib ihn in der Karte „Bonuscode“ unter Unterstützung › Premium ein (in der Steam- und der Handy-Version Unterstützung › Bonuscode); jeder Code wirkt einmal pro Pilot.
 
 **Wofür es gebraucht wird**
 
@@ -1106,7 +1106,7 @@ Das sind die Raten einer Station mit genug Energie: Ein Energiedefizit hält jed
 
 Das sind die Raten einer Station mit genug Energie: Ein Energiedefizit hält jede Farm und jeden Kollektor an, und kein Modul lässt sich über den Kern hinaus ausbauen, der bei Level 20 endet (siehe [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Bonuscodes**: Ein Code von einem Event oder aus unserem Discord kann Thulium geben, dazu Materialien, Ausrüstung, Booster oder ein Schiff. Gib ihn in der Karte „Bonuscode“ auf der Thulium-Seite ein; jeder Code wirkt einmal pro Pilot.
+- **Bonuscodes**: Ein Code von einem Event oder aus unserem Discord kann Thulium geben, dazu Materialien, Ausrüstung, Booster oder ein Schiff. Gib ihn in der Karte „Bonuscode“ unter Unterstützung › Premium ein (in der Steam- und der Handy-Version Unterstützung › Bonuscode); jeder Code wirkt einmal pro Pilot.
 
 **Wofür es gebraucht wird**
 

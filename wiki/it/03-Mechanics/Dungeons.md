@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Dungeon -->
 # Dungeon {#dungeons}
 
@@ -18,7 +18,7 @@ Un dungeon non è una [porta solo](/wiki/03-Mechanics/Solo-Gates.md). Una porta 
 - **Apre**: Dal giorno 1 della stagione
 - **Chi apre un dungeon**: Un co-leader o il leader, che paga il prezzo con la banca del clan
 - **Gruppo**: Da 3 a 10 membri del clan, in un solo gruppo
-- **Dungeon al giorno**: 3 per clan in un giorno UTC, una sola aperta alla volta
+- **Dungeon al giorno**: 6 per clan in un giorno UTC, una sola aperta alla volta
 - **Dungeon contemporanei**: 6 in un mondo
 - **Mappe**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labirinti**: 8; uno viene scelto all’apertura di un dungeon
@@ -44,7 +44,7 @@ Un dungeon non è una [porta solo](/wiki/03-Mechanics/Solo-Gates.md). Una porta 
 
 ## Entrare {#entering}
 
-Per entrare in un dungeon ti serve una **nave in volo**, quindi decolla prima e poi apri la finestra del Clan, e un [gruppo](/wiki/03-Mechanics/Groups.md) con abbastanza membri del clan. Ti serve anche il **livello** richiesto dalla fase, e non puoi essere già dentro un altro dungeon. Il gruppo di un dungeon ha un limite di dimensione: quando è pieno, nessun altro può entrare.
+Per entrare in un dungeon ti serve una **nave in volo**, quindi premi **Gioca** prima e poi apri la finestra del Clan, e un [gruppo](/wiki/03-Mechanics/Groups.md) con abbastanza membri del clan. Ti serve anche il **livello** richiesto dalla fase, e non puoi essere già dentro un altro dungeon. Il gruppo di un dungeon ha un limite di dimensione: quando è pieno, nessun altro può entrare.
 
 Un Co-leader o il Leader apre un dungeon, uno alla volta per il clan, e solo fino al numero di dungeon al giorno. La banca del clan deve avere il prezzo. Un clan può aprire una fase solo dopo aver completato quella precedente.
 

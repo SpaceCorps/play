@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: A jelek -->
 # A jelek {#the-signals}
 
@@ -22,7 +22,7 @@ A Küldetésirányítás furcsa zajt fog, **a Zajt**, és húsz küldetést kül
 - **Mindegyik egy betű.** Minden átvett jel **egy betűt** mutat egy személyes, 20 betűs kódból.
 - **A kódod csak a tiéd.** Minden pilótának más, ezért egy barát betűi vagy válaszai nem segítenek.
 - **Összevissza.** A betűk nem a kód sorrendjében érkeznek. Jegyezd fel, amit találsz, és rakd össze.
-- **A kódmező.** Vedd át mind a húszat, majd írd be a kódod a Thulium oldal Bónuszkód kártyájába. Valami vár azokra a pilótákra, akik idáig eljutnak.
+- **A kódmező.** Vedd át mind a húszat, majd írd be a kódod a **Támogatás** Bónuszkód kártyájába. Valami vár azokra a pilótákra, akik idáig eljutnak.
 - **A jutalom.** Minden jel tapasztalatot, kreditet, Thuliumot és becsületet fizet, mint egy küldetés, és ráadásul **10 Orvium Reinforced Plate**-et: összesen 200-at.
 
 ## Jó tudni {#good-to-know}

@@ -64,7 +64,7 @@ I valori delle navi dello sciame nei tre mondi ([Mondi](/wiki/05-Swarms/Swarms.m
 
 ### Tesseract
 
-Base: Crystalys, con 625% dello scafo; non ha armi, e scudo e velocità sono propri.
+Base: Crystalys, con 1.250% dello scafo; non ha armi, e scudo e velocità sono propri.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Base: Crystalys, con 625% dello scafo; non ha armi, e scudo e velocità sono pro
 
 ### Facet
 
-Base: Seeker, con 2.500% dello scafo e 463% del danno dei laser; scudo, velocità e portata sono propri.
+Base: Seeker, con 2.500% dello scafo e 556% del danno dei laser; scudo, velocità e portata sono propri.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Base: Seeker, con 2.500% dello scafo e 463% del danno dei laser; scudo, velocit�
 | Scudo | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Danno dei laser (una raffica al secondo) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Velocità | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Portata dei laser | 600 | 600 | 600 |
+| Portata dei laser | 900 | 900 | 900 |
 | Raggio di aggressione | solo se attaccato | solo se attaccato | solo se attaccato |
 | Crediti | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

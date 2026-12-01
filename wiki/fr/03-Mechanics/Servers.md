@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: f77c8c8ae352b4a0 -->
+<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
 <!-- wiki-i18n title: Serveurs -->
 # Serveurs {#servers}
 
-<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; serveurs; serveur; liste des serveurs; serveur régional; serveur d’origine; région; amérique du nord; asie; europe; latence; décoller; s’amarrer; retour à la base; ramener mon vaisseau à la maison; injoignable; complet; mise à jour; maintenance; équipe uniquement -->
+<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; serveurs; serveur; liste des serveurs; serveur régional; serveur d’origine; région; amérique du nord; asie; europe; latence; décoller; jouer; s’amarrer; retour à la base; ramener mon vaisseau à la maison; injoignable; complet; mise à jour; maintenance; équipe uniquement -->
 
 SpaceCorps tourne sur trois serveurs de jeu : **Helsinki** (Europe), **Singapore** (Asie) et **US East** (Amérique du Nord). Helsinki est le **serveur d’origine** : votre compte, votre station, votre vaisseau, vos objets et vos récompenses y sont. Singapore et US East sont des **serveurs régionaux** : vous pouvez voler depuis eux pour être plus près du jeu et avoir un délai plus court, et le vol est renvoyé à Helsinki quand vous vous amarrez. Chaque serveur a son propre ciel et ses propres pilotes ; les règles, les aliens, les essaims et l’horloge de la saison sont les mêmes partout.
 
@@ -17,7 +17,7 @@ SpaceCorps tourne sur trois serveurs de jeu : **Helsinki** (Europe), **Singapor
 
 ## Comment se passe un vol depuis un serveur régional {#how-a-flight-goes}
 
-1. **Décoller.** Choisissez le serveur dans la liste ([ci-dessous](#choosing-a-server)) et appuyez sur Décoller. Le serveur d’origine vous envoie au serveur régional, et votre vaisseau y est tel qu’il se trouve dans votre station à ce moment-là.
+1. **Jouer.** Choisissez le serveur dans la liste ([ci-dessous](#choosing-a-server)) et appuyez sur Jouer. Le serveur d’origine vous envoie au serveur régional, et votre vaisseau y est tel qu’il se trouve dans votre station à ce moment-là.
 2. **Voler.** Vous combattez, minez et récupérez du butin comme partout. Ce que vous gagnez reste pour l’instant sur le serveur régional : crédits, Thulium, expérience, honneur, vos statistiques et l’expérience de vos drones, de vos familiers et de vos aptitudes de pilote. Environ toutes les **30 secondes**, cela est envoyé à Helsinki, pour que peu de choses soient perdues si quelque chose tourne mal.
 3. **S’amarrer.** Quand vous vous amarrez (**Retour à la base**, ou un amarrage à une station), le vol se termine, le reste de vos gains est envoyé à Helsinki et vous êtes de retour dans votre station. Vos points de classement, vos rangs et les classements sont calculés à Helsinki : ils bougent donc à l’amarrage, pas pendant le vol.
 
@@ -42,26 +42,26 @@ Si le jeu se ferme ou si la connexion est perdue, le serveur régional vous atte
 
 ## Choisir un serveur {#choosing-a-server}
 
-La liste des **Serveurs** se trouve sur l’écran de connexion et sur la fiche de décollage. Chaque ligne indique le nom et la région du serveur (Europe, Asie, Amérique du Nord), son **Ping** (le temps que prend une connexion avec lui : plus il est bas, plus le serveur est proche), combien de pilotes y sont **En vol** et son **État**. Cliquez sur une ligne pour la choisir : le choix est mémorisé sur cet ordinateur, et Décoller vole depuis lui. Si le serveur choisi n’est pas ouvert au moment du décollage, vous volez depuis Helsinki à la place, et le jeu vous le dit. Un serveur régional accueille 60 pilotes à la fois.
+La liste des **Serveurs** se trouve sur l’écran de connexion et sur la fiche Jouer. Chaque ligne indique le nom et la région du serveur (Europe, Asie, Amérique du Nord), son **Ping** (le temps que prend une connexion avec lui : plus il est bas, plus le serveur est proche), combien de pilotes y sont **En vol** et son **État**. Cliquez sur une ligne pour la choisir : le choix est mémorisé sur cet ordinateur, et Jouer vole depuis lui. Si le serveur choisi n’est pas ouvert au moment où vous appuyez sur Jouer, vous volez depuis Helsinki à la place, et le jeu vous le dit. Un serveur régional accueille 60 pilotes à la fois.
 
 ### Les mots d’état {#status-words}
 
 | État | Ce que cela signifie |
 | :--- | :--- |
-| Ouvert | vous pouvez décoller de là |
+| Ouvert | vous pouvez voler depuis là |
 | Complet | toutes ses places sont prises : réessayez dans un instant, ou choisissez un autre serveur |
 | Mise à jour, En cours de mise à jour | le serveur est sur une autre version du jeu pendant qu’une mise à jour arrive : patientez un peu |
 | Mettez le jeu à jour | le serveur tourne sur une version plus récente que votre jeu : mettez le jeu à jour |
 | Hors service | le serveur ne répond pas à Helsinki pour le moment : réessayez plus tard |
-| Maintenance | personne ne peut décoller de là pour le moment : une réinitialisation est en compte à rebours, ou le serveur est coupé pour travaux |
+| Maintenance | personne ne peut voler depuis là pour le moment : une réinitialisation est en compte à rebours, ou le serveur est coupé pour travaux |
 | Équipe uniquement | pas encore ouvert aux joueurs |
 | Injoignable | votre ordinateur ne peut pas l’atteindre : voir ci-dessous |
 
 ## Quand un serveur est injoignable {#unreachable}
 
-**Injoignable** signifie que votre ordinateur n’a pas pu se connecter à ce serveur, et les mots entre parenthèses (dans l’info-bulle de la ligne et dans le message quand un décollage échoue) disent comment : son nom est introuvable, il n’a pas répondu à temps, il a refusé la connexion, ou la connexion sécurisée a échoué. Certains réseaux bloquent l’adresse d’un serveur, et un serveur peut être joignable pour un pilote et pas pour un autre. **Volez depuis Helsinki en attendant** : rien n’est perdu, et votre station est là. Si cela se répète, dites-nous quel serveur, les mots entre parenthèses et le pays d’où vous jouez ; cela nous indique ce qu’il faut corriger.
+**Injoignable** signifie que votre ordinateur n’a pas pu se connecter à ce serveur, et les mots entre parenthèses (dans l’info-bulle de la ligne et dans le message quand un vol ne peut pas commencer) disent comment : son nom est introuvable, il n’a pas répondu à temps, il a refusé la connexion, ou la connexion sécurisée a échoué. Certains réseaux bloquent l’adresse d’un serveur, et un serveur peut être joignable pour un pilote et pas pour un autre. **Volez depuis Helsinki en attendant** : rien n’est perdu, et votre station est là. Si cela se répète, dites-nous quel serveur, les mots entre parenthèses et le pays d’où vous jouez ; cela nous indique ce qu’il faut corriger.
 
-Un serveur peut aussi avoir une **voie de secours**, une seconde adresse du même serveur. Quand votre ordinateur ne peut pas se connecter à l’adresse propre du serveur mais peut atteindre sa voie de secours, la ligne est ouverte, son Ping est celui de la voie de secours, son info-bulle dit « Joint par sa voie de secours. » et le décollage passe par là. Vous n’avez pas à la choisir et rien d’autre ne change.
+Un serveur peut aussi avoir une **voie de secours**, une seconde adresse du même serveur. Quand votre ordinateur ne peut pas se connecter à l’adresse propre du serveur mais peut atteindre sa voie de secours, la ligne est ouverte, son Ping est celui de la voie de secours, son info-bulle dit « Joint par sa voie de secours. » et le vol passe par là. Vous n’avez pas à la choisir et rien d’autre ne change.
 
 ## Ramener mon vaisseau à la maison {#bring-my-ship-home}
 
@@ -69,7 +69,7 @@ Si vous fermez le jeu pendant que vous volez depuis un serveur régional, votre 
 
 ## Mises à jour et réinitialisation {#updates-and-the-wipe}
 
-Les serveurs sont mis à jour ensemble : avant une mise à jour, on demande aux serveurs régionaux de renvoyer leurs vols à Helsinki, et tant que l’un est sur une autre version, sa ligne indique Mise à jour. Tous les serveurs suivent l’horloge de saison du serveur d’origine. Pendant les cinq dernières minutes avant une [réinitialisation](/wiki/03-Mechanics/Wipe-Timeline.md), personne ne peut décoller d’un serveur régional (Maintenance), une demi-minute avant, les serveurs régionaux renvoient tout le monde à la maison, et ils rouvrent une fois leur ciel reconstruit pour la nouvelle saison.
+Les serveurs sont mis à jour ensemble : avant une mise à jour, on demande aux serveurs régionaux de renvoyer leurs vols à Helsinki, et tant que l’un est sur une autre version, sa ligne indique Mise à jour. Tous les serveurs suivent l’horloge de saison du serveur d’origine. Pendant les cinq dernières minutes avant une [réinitialisation](/wiki/03-Mechanics/Wipe-Timeline.md), personne ne peut voler depuis un serveur régional (Maintenance), une demi-minute avant, les serveurs régionaux renvoient tout le monde à la maison, et ils rouvrent une fois leur ciel reconstruit pour la nouvelle saison.
 
 ## Vos données {#your-data}
 

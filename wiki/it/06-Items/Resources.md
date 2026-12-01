@@ -737,7 +737,7 @@ Il minerale di un lotto si calcola per l’intero lotto, arrotondato per eccesso
 
 **Dove si ottiene**
 
-- **Missioni**: La trappola dell’Angler (contratto giornaliero) 12; Custodisci la luce (contratto giornaliero) 8; Caccia al Leviathan (contratto giornaliero) 12; Illumina la via (contratto giornaliero) 8; Disinfestazione (contratto giornaliero) 8; Nidi da ripulire (contratto giornaliero) 5; Caccia ai Revenant (contratto giornaliero) 8; Caccia agli Shade (contratto giornaliero) 12; Via gli Snuffer (contratto giornaliero) 5; Sfoltire i Void (contratto giornaliero) 5.
+- **Missioni**: La trappola dell’Angler (contratto giornaliero) 18; Costellazione (contratto giornaliero) 12; Luci false (contratto giornaliero) 18; Dormienti pesanti (contratto giornaliero) 12; Custodisci la luce (contratto giornaliero) 12; Caccia al Leviathan (contratto giornaliero) 18; Illumina la via (contratto giornaliero) 12; Lunga pattuglia (contratto giornaliero) 8; Disinfestazione (contratto giornaliero) 12; Nidi da ripulire (contratto giornaliero) 8; Caccia ai Revenant (contratto giornaliero) 12; Caccia agli Shade (contratto giornaliero) 18; Via gli Snuffer (contratto giornaliero) 8; Sfoltire i Void (contratto giornaliero) 8.
 - **Il buco nero**: un razzo [N.I.K.E.](/wiki/06-Items/Rockets.md) che attraversa l’orizzonte degli eventi del buco nero al centro del Settore pericoloso 4 viene inghiottito, e il buco restituisce **1, 2 o 3** Dark Matter (2 in media) in casse da 1 al massimo sul bordo della sua zona, da 3.050 a 3.950 unità dal suo centro. Le casse sono tue, e del tuo clan, per 60 secondi e durano 240 secondi. Un N.I.K.E. che incontra una nave lungo il percorso colpisce quella nave e si esaurisce. Vedi [Dark Matter e Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md) e [Il buco nero](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)** del Dormant Swamp: dal giorno 11 della stagione, {{guide:spoils.box.chance=Dark Matter@Inert Mass}} delle sue casse contiene {{guide:spoils.box.amount=Dark Matter@Inert Mass}}. Vive sotto i cannoni della palude.
 - **Altrimenti**: non si vende nel Negozio.
@@ -759,7 +759,7 @@ Il minerale di un lotto si calcola per l’intero lotto, arrotondato per eccesso
 
 **Dove si ottiene**
 
-- **Missioni**: Scatole nere (livello 5) 1; Prima luce (livello 5) 1; Nei muri (livello 5) 1; Tienile accese (livello 5) 1; Accenditore (livello 5) 1; Registro delle Lanterne (livello 5) 1; Gli annegati (livello 5) 1; L’ultimo registro (livello 5) 1; La lunga nuotata (livello 5) 1; La gola (livello 5) 1; La trappola dell’Angler (contratto giornaliero) 1; Caccia al Leviathan (contratto giornaliero) 1; Caccia agli Shade (contratto giornaliero) 1.
+- **Missioni**: Scatole nere (livello 5) 1; Prima luce (livello 5) 1; Nei muri (livello 5) 1; Tienile accese (livello 5) 1; Accenditore (livello 5) 1; Registro delle Lanterne (livello 5) 1; Gli annegati (livello 5) 2; L’ultimo registro (livello 5) 2; La lunga nuotata (livello 5) 2; La gola (livello 5) 1; La trappola dell’Angler (contratto giornaliero) 1; Luci false (contratto giornaliero) 1; Caccia al Leviathan (contratto giornaliero) 1; Caccia agli Shade (contratto giornaliero) 1.
 - **Assemblaggio**: pressata da 5 Dark Matter, 1 Orvium Reinforced Plate e 1 Velkonite Reinforced Plate, per 250 Thulium e 120 secondi. Gli alieni non la rilasciano.
 - **Altrimenti**: non si vende nel Negozio.
 
@@ -1074,7 +1074,7 @@ Esperienza e onore sono punteggi, non denaro: non si compra nulla con essi. L’
 Sono i valori di una stazione alimentata: un deficit di energia ferma ogni fattoria e collettore, e un modulo non può essere potenziato oltre il Nucleo, che si ferma al livello 20 (vedi [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **Pagamenti del [clan](/wiki/03-Mechanics/Clans.md)**: i leader di un clan possono pagare crediti dalla banca del clan ai suoi membri.
-- **Codici bonus**: un codice distribuito a un evento o sul nostro Discord può dare crediti, ma anche materiali, equipaggiamento, booster o una nave. Inseriscilo nella scheda Codice bonus della pagina Thulium; ogni codice funziona una volta per pilota.
+- **Codici bonus**: un codice distribuito a un evento o sul nostro Discord può dare crediti, ma anche materiali, equipaggiamento, booster o una nave. Inseriscilo nella scheda Codice bonus di Supporto › Premium (Supporto › Codice bonus nelle versioni Steam e per telefono); ogni codice funziona una volta per pilota.
 
 **A cosa serve**
 
@@ -1106,7 +1106,7 @@ Sono i valori di una stazione alimentata: un deficit di energia ferma ogni fatto
 
 Sono i valori di una stazione alimentata: un deficit di energia ferma ogni fattoria e collettore, e un modulo non può essere potenziato oltre il Nucleo, che si ferma al livello 20 (vedi [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Codici bonus**: un codice distribuito a un evento o sul nostro Discord può dare Thulium, ma anche materiali, equipaggiamento, booster o una nave. Inseriscilo nella scheda Codice bonus della pagina Thulium; ogni codice funziona una volta per pilota.
+- **Codici bonus**: un codice distribuito a un evento o sul nostro Discord può dare Thulium, ma anche materiali, equipaggiamento, booster o una nave. Inseriscilo nella scheda Codice bonus di Supporto › Premium (Supporto › Codice bonus nelle versioni Steam e per telefono); ogni codice funziona una volta per pilota.
 
 **A cosa serve**
 

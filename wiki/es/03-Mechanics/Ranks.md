@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Rangos -->
 # Rangos {#ranks}
 
@@ -93,7 +93,7 @@ Un piloto está en la clasificación de su corporación cuando se cumplen **las 
 Un piloto que no está en la clasificación es un **Piloto júnior** allí donde aparezca un rango, no tiene puesto y no está en la lista de la corporación. La regla existe para que un piloto que probó el juego una vez y se fue no se quede abajo para siempre, y para que un piloto ausente no pueda conservar durante meses una de las pocas mejores plazas ni la corona.
 
 > [!TIP]
-> No se pierde nada mientras estás fuera. Tus puntos se conservan, y cuando vuelves a despegar, o solo abres la página Corporación, te colocan de nuevo con los puntos con los que te fuiste, en el rango que esos puntos y las plazas de tu corporación te dan entonces.
+> No se pierde nada mientras estás fuera. Tus puntos se conservan, y cuando vuelves a volar, o solo abres la página Corporación, te colocan de nuevo con los puntos con los que te fuiste, en el rango que esos puntos y las plazas de tu corporación te dan entonces.
 
 Si cambias de corporación, tus puntos van contigo y entras en la clasificación de la nueva corporación, con el rango que sus plazas te dan allí.
 
@@ -149,7 +149,7 @@ Las cinco primeras filas son los alienígenas normales, las doce siguientes las 
 
 Por ejemplo, un piloto de nivel 4 con 12.500 de experiencia y 900 de honor que ha destruido 300 Seekers, 80 Phantasm y 10 Bulwarks tiene 400 + 12 + 9 + 300 + 160 + 40 = **921** puntos. Eso lo hace Sargento: el mínimo es 800, y el siguiente rango, Sargento sénior, pide 1.000. Hasta Coronel sénior solo cuentan los puntos.
 
-La página **Clasificaciones** (Comunidad › Clasificaciones) muestra cómo se componen tus puntos, y el **Salón de la Fama** de esa página lista a los mejores pilotos. La **(i)** junto a los puntos PvE de esa página nombra los cinco alienígenas, lo que vale un derribo en cada uno de los [enjambres](/wiki/05-Swarms/Swarms.md), de su nave más pequeña a su jefe, lo mismo para los alienígenas del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), y los [guardianes del clan](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) no figura en ninguna clasificación: una baja suya no vale ningún punto, no tiene fila en el Salón de la Fama y no pertenece a ninguna corporación, así que no está en ninguna de las escalas.
+La página **Clasificaciones** (Piloto › Clasificaciones) muestra cómo se componen tus puntos, y el **Salón de la Fama** de esa página lista a los mejores pilotos. La **(i)** junto a los puntos PvE de esa página nombra los cinco alienígenas, lo que vale un derribo en cada uno de los [enjambres](/wiki/05-Swarms/Swarms.md), de su nave más pequeña a su jefe, lo mismo para los alienígenas del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), y los [guardianes del clan](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) no figura en ninguna clasificación: una baja suya no vale ningún punto, no tiene fila en el Salón de la Fama y no pertenece a ninguna corporación, así que no está en ninguna de las escalas.
 
 ## Los símbolos {#the-symbols}
 
@@ -187,7 +187,7 @@ Las **palabras** (Sargento júnior, Capitán …) están en la página Corporaci
 
 ## La clasificación de la corporación {#the-company-ranking}
 
-Abre **Economía › Corporación**. Su sección **Clasificación de la corporación** muestra, de arriba abajo:
+Abre **Piloto › Corporación**. Su sección **Clasificación de la corporación** muestra, de arriba abajo:
 
 - **Tu rango**: su símbolo (con la corona, si es tuya) y su nombre, tu puesto («Puesto 16 de 31») y una pequeña etiqueta con tu percentil («Top 52 %»).
 - **Una barra y una línea debajo** que dicen lo que pide el siguiente rango. Una línea como «2.500 puntos PvE para General júnior» dice cuántos puntos PvE más pide el mínimo del siguiente rango. Cuando el siguiente rango no tiene plaza libre, la línea nombra al piloto que ocupa la última: «3.100 puntos PvE para superar a Sable y llegar a General júnior». Basta con igualar sus puntos, porque los mismos puntos tienen el mismo rango. En el rango Almirante sénior se lee «El rango más alto.»
@@ -195,12 +195,12 @@ Abre **Economía › Corporación**. Su sección **Clasificación de la corporac
 - **Todos los rangos**, plegado hasta que lo abres: los 24 rangos, el mejor primero, con sus **Plazas** por corporación (un guion: sin límite), los **Pilotos** que lo tienen ahora, con una barra tan ancha como el rango que más tiene, y los **Mín. puntos**. Tu propio rango está marcado, y una sugerencia en una fila dice: «Almirante sénior: 1 plaza por corporación, desde 50.000 puntos PvE.» Una línea bajo la tabla dice quién está en la clasificación.
 - **La lista**: los **50 mejores pilotos de tu corporación en los tres mundos**, con puesto, símbolo, nombre y puntos PvE. Tu propia fila está marcada.
 
-- Un piloto sin puntos PvE todavía no está en la clasificación ni en la lista: destruye un alienígena para entrar. Un piloto que lleva 30 días fuera tampoco está, hasta que despega o abre la página de nuevo.
+- Un piloto sin puntos PvE todavía no está en la clasificación ni en la lista: destruye un alienígena para entrar. Un piloto que lleva 30 días fuera tampoco está, hasta que vuela o abre la página de nuevo.
 - Solo se muestran nombres y cifras públicas.
 
 ## Ascensos {#promotions}
 
-- Cuando alcanzas un nuevo mejor rango recibes un aviso («Ascenso: Sargento sénior») y un sonido breve y suave. «Mejor» significa el mejor rango que se te ha comunicado desde que despegaste por última vez: si bajas un grado y lo recuperas, no hay un segundo mensaje. Un rango que alcanzaste mientras estabas fuera se te comunica una vez, en tu siguiente inicio de sesión. Una bajada nunca se comunica.
+- Cuando alcanzas un nuevo mejor rango recibes un aviso («Ascenso: Sargento sénior») y un sonido breve y suave. «Mejor» significa el mejor rango que se te ha comunicado desde que iniciaste un vuelo por última vez: si bajas un grado y lo recuperas, no hay un segundo mensaje. Un rango que alcanzaste mientras estabas fuera se te comunica una vez, en tu siguiente inicio de sesión. Una bajada nunca se comunica.
 - Desde **Mayor júnior**, un ascenso también aparece en la pestaña **Sistema** del chat para los pilotos de tu corporación que vuelan en tu mundo: «Nova ha ascendido a Mayor júnior.» La corporación solo lo oye cuando te subieron tus propios puntos PvE; si subiste porque otros pilotos salieron de la clasificación, recibes tu aviso y nadie más se entera.
 
 ## Rangos y reinicio {#ranks-and-the-wipe}

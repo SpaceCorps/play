@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: acba9fe9702bfe69 -->
+<!-- wiki-i18n source: bc2ee37a4b3a8b2f -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -61,7 +61,7 @@ Aquí viven tres alienígenas de la civilización perdida, cada uno con sus prop
 
 - **Slumbering Void.** El cazador esbelto, el alienígena más rápido del juego (más rápido que una Storm con Afterburner III). Algunos patrullan siempre los alrededores del pantano, y otros llegan en oleadas a las excavadoras. Es agresivo, caza al piloto más cercano que pueda ver y nunca ve una nave camuflada.
 - **Inert Mass.** Un casco muerto con grietas violetas, del tamaño de una estación pequeña. Se quedan a una distancia fija del centro del pantano y por ahora no se alejan de él. Dispara **Dormant Lances**: cohetes guiados de larguísimo alcance que siguen a una nave hasta que se camufla, abre una ventana de EMP, entra en un anillo seguro, salta o muere. Es más rápida que cualquier nave, así que solo esas interrupciones sirven. Un asteroide en el camino de una Dormant Lance la detiene, y la Lance daña ese asteroide con su propio daño (nadie cobra por ello), así que una roca protege de una Inert Mass solo durante unos pocos impactos.
-- **El Unwakened.** Un monolito que duerme en el centro del pantano, lo más grande de cualquier mapa, tan lento que nunca alcanza a una nave. Toda nave dentro de su aura se quema, **camuflada o no**, y **devuelve el fuego**: un piloto que le ha disparado a él o a uno de sus cañones recibe una salva láser por segundo (cada una sorteada entre el 80 y el 100 % de su salva: Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}) mientras esté a menos de {{guide:vitals.aggro@The Unwakened}} unidades, hasta diez segundos después de su último disparo. No dispara a nadie más, y nunca a una nave camuflada. Desde que se abrió el [Deep Void](/wiki/03-Mechanics/Deep-Void.md) puede ser destruido: se paga por el daño causado, vuelve un día después de su muerte, y la primera muerte de la temporada en cada mundo abre el Threshold de ese mundo. La **Tecnología de radiación** de un piloto reduce su quemadura, hasta 0,40 de ella en el nivel 100.
+- **El Unwakened.** Un monolito que duerme en el centro del pantano, lo más grande de cualquier mapa, tan lento que nunca alcanza a una nave. Toda nave dentro de su aura se quema, **camuflada o no**, y **devuelve el fuego**: un piloto que le ha disparado a él o a uno de sus cañones recibe una salva láser por segundo (cada una sorteada entre el 80 y el 100 % de su salva: Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}) mientras esté a menos de {{guide:vitals.aggro@The Unwakened}} unidades, hasta diez segundos después de su último disparo. No dispara a nadie más, y nunca a una nave camuflada. Desde que se abrió el [Deep Void](/wiki/03-Mechanics/Deep-Void.md) puede ser destruido: se paga por el daño causado, vuelve aproximadamente un día después de su muerte, y la primera muerte de la temporada en cada mundo abre el Threshold de ese mundo. La **Tecnología de radiación** de un piloto reduce su quemadura, hasta 0,40 de ella en el nivel 100.
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,7 +147,7 @@ Hay uno, en el centro del pantano y en ningún otro sitio; vuelve {{guide:vitals
 
 Lo que el Deep Void cambió aquí, en resumen:
 
-- **El Unwakened puede ser destruido.** Ya no es inmune: se paga por el daño causado, como los demás alienígenas de aquí, y vuelve un día después de su muerte. Devuelve el fuego a un piloto que le dispara a él o a uno de sus cañones.
+- **El Unwakened puede ser destruido.** Ya no es inmune: se paga por el daño causado, como los demás alienígenas de aquí, y vuelve aproximadamente un día después de su muerte. Devuelve el fuego a un piloto que le dispara a él o a uno de sus cañones.
 - **Los cañones pueden ser destruidos.** Cada uno de los tres cañones (la torreta de cohetes, que dispara tanto el N.I.K.E. como el N.U.K.E., y las dos torretas láser) tiene ahora puntos de vida, y los láseres y los cohetes los dañan. La barra de puntos de vida de un cañón solo se ve mientras lo tienes fijado como objetivo; un cañón destruido explota y sigue destruido hasta que vuelve el Unwakened.
 - **La primera muerte abre el Threshold.** La primera muerte del Unwakened en una temporada abre, en cada mundo, el Threshold de ese mundo en la esquina opuesta de `DS-4`, donde empieza el [Deep Void](/wiki/03-Mechanics/Deep-Void.md).
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Erste Schritte -->
 # Erste Schritte in SpaceCorps {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@ Willkommen zum ultimativen Erlebnis im Weltraumkrieg. Als Pilot in SpaceCorps k�
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ Um zu überleben und voranzukommen, musst du zwei Währungen verwalten und deine
 - **Thulium**: Das seltene radioaktive Erz und die wertvolle Währung. Jedes Alien, das du besiegst, und jede abgeschlossene Mission zahlt es aus, und die Thulium-Farm deines Skylab produziert es. Damit kaufst du Elitewaffen, Triebwerke, Hybridschilde und starke Booster-Pakete, rüstest Module in der Montage auf, wechselst den Konzern (5.000), boostest das Forschungszentrum (5.000) und bezahlst jeden Sprung einer Jump CPU (500).
 - **Ehre**: Ein Punktestand, kein Geld: das Maß für deine Loyalität und dein Ansehen. Je 100 Ehre zählen als ein PvE-Punkt für deinen [Rang](/wiki/03-Mechanics/Ranks.md), der sich aus deinen PvE-Punkten der Saison und, bei den sechs besten Rängen, aus den Plätzen deines Konzerns ergibt, und Angriffe auf befreundete Piloten deiner eigenen Fraktion kosten dich viel Ehre: Einen Piloten deines eigenen Konzerns zu zerstören, also das Schiff eines Spielers oder einen seiner [Konzernpiloten](/wiki/03-Mechanics/Company-Pilots.md), kostet 100 Ehre. Dasselbe gilt, wenn du einen in den 15 Sekunden triffst, bevor etwas anderes ihn zerstört: Einen Konzernkameraden für ein Alien sturmreif zu schießen kostet so viel wie der Abschuss selbst. Der Abschuss eines Konzernkameraden ist kein PvP-Abschuss und bringt keine PvP-Punkte. Ein Konzernwechsel nimmt dir die Hälfte deiner Ehre, abgerundet; eine Ehre von 0 oder weniger bleibt, wie sie ist ([Den Konzern wechseln](#changing-your-company)).
 
-Auf der Station stehen deine Credits, dein Thulium und deine Ehre auf jeder Seite oben rechts, neben deinem Sektor und der Schaltfläche **Starten**. Ist das Fenster für einen langen Betrag zu schmal, wird er gekürzt (987,7 Mio.); zeige darauf, um die ganze Zahl zu lesen.
+Auf der Station stehen deine Credits, dein Thulium und deine Ehre auf jeder Seite oben rechts, neben deinem Sektor und der Schaltfläche **Spielen**. Ist das Fenster für einen langen Betrag zu schmal, wird er gekürzt (987,7 Mio.); zeige darauf, um die ganze Zahl zu lesen.
 
 ## Pilotenprofile {#pilot-profiles}
 
-Klicke auf den Namen eines Piloten in der Ruhmeshalle (**Community › Ranglisten**), auf der Seite **Statistik** oder in der Mitgliederliste eines Clans, und das **Profil** des Piloten öffnet sich: Konzern, Welt und Clan, Level, Erfahrung, Ehre und Rangpunkte, die zerstörten Aliens und Piloten und das Schiff, das er fliegt, samt Ausrüstung und Werten (sofern der Pilot sie nicht privat hält). Zwei Felder zeigen, wie lange der Pilot schon dabei ist:
+Klicke auf den Namen eines Piloten in der Ruhmeshalle (**Pilot › Ranglisten**), auf der Seite **Statistik** oder in der Mitgliederliste eines Clans, und das **Profil** des Piloten öffnet sich: Konzern, Welt und Clan, Level, Erfahrung, Ehre und Rangpunkte, die zerstörten Aliens und Piloten und das Schiff, das er fliegt, samt Ausrüstung und Werten (sofern der Pilot sie nicht privat hält). Zwei Felder zeigen, wie lange der Pilot schon dabei ist:
 
 - **Erster Login.** Der Tag, an dem sich der Pilot zum ersten Mal angemeldet hat, als Datum in deiner eigenen Zeitzone. Bei einem Piloten, der vor 0.4.12 gespielt hat, steht der Tag, an dem er sich seit diesem Update zum ersten Mal angemeldet hat; ein Strich steht für einen Piloten, der sich seitdem nicht angemeldet hat.
 - **Spielzeit.** Wie lange das Spiel des Piloten mit dem Server verbunden war, in Stunden und Minuten („128 Std. 15 Min.“, „45 Min.“), im Flug oder auf der Station. Auch Zeit, in der du nur dastehst, zählt mit. Gezählt wird seit 0.4.12; bei einem Piloten, der davor gespielt hat, ist es also die Zeit seit diesem Update.
@@ -33,15 +33,15 @@ Beides ist öffentlich, wie Level und Rang: Jeder angemeldete Pilot kann es in e
 
 Ein Pilot kann seine Ausrüstung privat halten. Unter **Einstellungen › Konto › Datenschutz** gibt es dafür den Schalter **Meine Ausrüstung verbergen**. Solange er an ist, sehen andere Piloten weiterhin das sich drehende Schiff und den Rest des Profils, aber nicht die Gegenstände an Schiff und Drohnen und nicht die Kampfwerte, die sie ergeben; das Profil sagt, dass der Pilot die Ausrüstung privat hält. Administratoren sehen sie immer, und dein eigenes Profil zeigt deine immer (mit einem Hinweis, solange der Schalter an ist).
 
-Über dein Profil hinaus hält **Community › Erfolge** deine Karriereziele mit ihren Belohnungen und Titeln fest: siehe [Erfolge](/wiki/03-Mechanics/Achievements.md).
+Über dein Profil hinaus hält **Pilot › Erfolge** deine Karriereziele mit ihren Belohnungen und Titeln fest: siehe [Erfolge](/wiki/03-Mechanics/Achievements.md).
 
 ## Den Konzern wechseln {#changing-your-company}
 
-Deinen Konzern wählst du beim ersten Spielen, und das kostet nichts. Später kannst du ihn auf der Station wechseln: **Wirtschaft › Konzern** zeigt die beiden anderen Konzerne, jeden mit einer Schaltfläche **Konzern wechseln**. Ein Wechsel kostet **5.000 Thulium** und die Hälfte deiner Ehre (abgerundet; eine Ehre von 0 oder weniger bleibt, wie sie ist). Dein Schiff wird vollständig repariert, und du ziehst in den Heimatsektor deines neuen Konzerns um (`M-1`, `T-1` oder `G-1`). Dein Clan, deine Gruppe, deine Schiffe, deine Gegenstände und dein Skylab bleiben, wie sie sind, und deine Missionen laufen weiter: Ihre Offiziere gehören jetzt zu deinem neuen Konzern, und eine Aufgabe `rival x-4` meint die Grenzsektoren der beiden anderen Konzerne (siehe [Quests](/wiki/03-Mechanics/Quests.md#where-it-counts)). Deine PvE-Punkte gehen mit, abzüglich eines Punktes für je 100 Ehre, die du abgibst, und dein [Rang](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) wird unter den Piloten deines neuen Konzerns neu berechnet, mit den Plätzen, die er hat. Solange dein Schiff im Flug ist, kannst du den Konzern nicht wechseln: Dock zuerst an.
+Deinen Konzern wählst du beim ersten Spielen, und das kostet nichts. Später kannst du ihn auf der Station wechseln: **Pilot › Konzern** zeigt die beiden anderen Konzerne, jeden mit einer Schaltfläche **Konzern wechseln**. Ein Wechsel kostet **5.000 Thulium** und die Hälfte deiner Ehre (abgerundet; eine Ehre von 0 oder weniger bleibt, wie sie ist). Dein Schiff wird vollständig repariert, und du ziehst in den Heimatsektor deines neuen Konzerns um (`M-1`, `T-1` oder `G-1`). Dein Clan, deine Gruppe, deine Schiffe, deine Gegenstände und dein Skylab bleiben, wie sie sind, und deine Missionen laufen weiter: Ihre Offiziere gehören jetzt zu deinem neuen Konzern, und eine Aufgabe `rival x-4` meint die Grenzsektoren der beiden anderen Konzerne (siehe [Quests](/wiki/03-Mechanics/Quests.md#where-it-counts)). Deine PvE-Punkte gehen mit, abzüglich eines Punktes für je 100 Ehre, die du abgibst, und dein [Rang](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) wird unter den Piloten deines neuen Konzerns neu berechnet, mit den Plätzen, die er hat. Solange dein Schiff im Flug ist, kannst du den Konzern nicht wechseln: Dock zuerst an.
 
 ## Mit Freunden spielen {#playing-with-friends}
 
-Tritt einem [Clan](/wiki/03-Mechanics/Clans.md) bei oder fliege in einer [Gruppe](/wiki/03-Mechanics/Groups.md) mit bis zu zehn Piloten, und hol mit deinem persönlichen Code neue Freunde ins Spiel: **Community › Freunde einladen** gibt ihnen ein Startpaket und dir eine Thulium-Belohnung, sobald sie Level 5 erreichen. Siehe [Freunde einladen](/wiki/03-Mechanics/Invite-Friends.md).
+Tritt einem [Clan](/wiki/03-Mechanics/Clans.md) bei oder fliege in einer [Gruppe](/wiki/03-Mechanics/Groups.md) mit bis zu zehn Piloten, und hol mit deinem persönlichen Code neue Freunde ins Spiel: **Unterstützung › Freunde einladen** gibt ihnen ein Startpaket und dir eine Thulium-Belohnung, sobald sie Level 5 erreichen. Siehe [Freunde einladen](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Missionen {#missions}
 
@@ -93,6 +93,8 @@ SpaceCorps unterstützt eine anpassbare Tastenbelegung (erreichbar über die Ein
 | **Wähle, wo du zurückkehrst** | `Keys 1 - 3` | Auf dem Zerstörungsbildschirm: `1` an der Basis, `2` am nächsten Portal, `3` an Ort und Stelle (nicht in einem Gefahrensektor). Siehe *Zerstörung und Rückkehr* oben. |
 | **Zielfenster** | `Key V` | Blendet das Zielfenster ein oder aus. Die erste Schaltfläche der Symbolleiste oben links macht dasselbe. |
 | **Gruppenfenster** | `Key B` | Blendet das Gruppenfenster ein oder aus: die Schiffe deiner Gruppe mit Hülle und Schild. Solange eine Gruppeneinladung wartet, nimmt `Y` sie an und `Escape` lehnt sie ab. Siehe [Gruppen](/wiki/03-Mechanics/Groups.md). |
+
+**Maustasten als Tasten.** Eine Belegung kann auch eine Maustaste sein: der Klick auf das Mausrad (**Maus 3**), die Seitentasten (**Maus 4**, die Zurück-Taste, und **Maus 5**, die Vorwärts-Taste) und die weiteren Tasten einer Gaming-Maus (**Maus 6** und höher). Klicke unter **Einstellungen › Steuerung** auf die Taste einer Aktion und drücke die Maustaste, auf Wunsch mit zuvor gehaltener Umschalt-, Strg- oder Alt-Taste; die Aktion funktioniert dann wie auf einer Taste. Die linke und die rechte Maustaste bleiben der Zeiger des Spiels und lassen sich nicht belegen, und das Drehen des Mausrads bleibt der Zoom. In der Web-Version kann der Browser die Seitentasten auch für sein eigenes Zurück und Vorwärts verwenden.
 
 ## Das Zielfenster {#the-target-window}
 

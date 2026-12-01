@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 61fa5f21bae46a15 -->
+<!-- wiki-i18n source: 138f7ace55e8e976 -->
 <!-- wiki-i18n title: Csoportok -->
 # Csoportok {#groups}
 
@@ -15,7 +15,7 @@ A csoport legfeljebb **10 pilóta**, akik együtt repülnek, bármelyik vállala
 - A **Ne zavarjanak** kikapcsolja a meghívásokat: a harang a csoportablak címsorában, vagy a Beállítások › Általános › Csoportok. Amíg be van kapcsolva, senki sem hívhat meg, és téged sem kérdeznek meg.
 - Akinek a meghívását először fogadják el, az lesz a **vezető**. A vezető meghív, eltávolít tagokat, és egy másik tagot tehet vezetővé. Bárki kiléphet. Az egy pilótából álló csoport magától megszűnik. Ha a vezető kilép, a csoportban legrégebb óta lévő tag vezet.
 - Egyszerre **egy csoportban** lehetsz. [A vállalatváltás](/wiki/01-General/Getting-Started.md#changing-your-company) nem vesz ki a csoportodból (az új vállalatod alatt jelensz meg); a szezon wipe-ja igen.
-- Ha megszakad a kapcsolatod, vagy dokkolsz és újra elindulsz, a helyed **2 percig** megmarad. Az ennél tovább távol lévő tagot eltávolítják. A szerverfrissítés minden csoportot megszüntet: hívjátok meg újra egymást.
+- Ha megszakad a kapcsolatod, vagy dokkolsz és újra repülni kezdesz, a helyed **2 percig** megmarad. Az ennél tovább távol lévő tagot eltávolítják. A szerverfrissítés minden csoportot megszüntet: hívjátok meg újra egymást.
 
 ## Így látod a csoportodat {#seeing-your-group}
 
@@ -83,7 +83,7 @@ A chat szabályai ugyanazok, mint bármely sorra: 200 karakter (a parancs és a 
 
 Az állomáson a chat egy **sáv minden oldal alján**, hogy semmi ne kerülje el a figyelmedet, amíg a kutatást nézed vagy lőszert veszel. Összecsukva, így indul, egy sor magas: a chat neve, a még el nem olvasott sorok száma (az összes lap együtt) és a legfrissebb sor. **Kattints** rá a chat megnyitásához. Megnyitva megvannak benne a chatablak lapjai, előzményei és beviteli mezője, ugyanazzal a karakterszámlálóval, szünettel és elutasításokkal a mező alatt; a felső szélét megfoghatod és húzhatod, hogy magasabb vagy alacsonyabb legyen. Kattints a címsorára, vagy nyomd meg az **Escape** billentyűt az újbóli összecsukáshoz. Az **Enter** a mezőnek adja a billentyűzetet, amíg a sáv nyitva van, és más szövegmező nem birtokolja. Egy lap, amelyet nézel, olvasottnak számít.
 
-Ugyanaz a chat, mint az ablaké. Ami dokkolt állapotban elhangzik, az indulás után ott van az ablakban, ami pedig repülés közben, az dokkoláskor a sávban; a **Globális chat elrejtése**, a mellőzött pilóták és a jelentések ugyanígy működnek (jobb kattintás egy néven). Az állomáson a **Globális** és a **Csoport** csatornába írhatsz, és privát üzeneteket küldhetsz. A **Helyi** egy térkép csatornája: a lapja azt mutatja, ami repülés közben elhangzott, a `/l` paranccsal beírt sort pedig nem küldi el. A 0.4.21 előtti játékszerver nem tud sort fogadni az állomásról: a sáv ilyenkor csak megmutatja a chatet.
+Ugyanaz a chat, mint az ablaké. Ami dokkolt állapotban elhangzik, a repülés megkezdése után ott van az ablakban, ami pedig repülés közben, az dokkoláskor a sávban; a **Globális chat elrejtése**, a mellőzött pilóták és a jelentések ugyanígy működnek (jobb kattintás egy néven). Az állomáson a **Globális** és a **Csoport** csatornába írhatsz, és privát üzeneteket küldhetsz. A **Helyi** egy térkép csatornája: a lapja azt mutatja, ami repülés közben elhangzott, a `/l` paranccsal beírt sort pedig nem küldi el. A 0.4.21 előtti játékszerver nem tud sort fogadni az állomásról: a sáv ilyenkor csak megmutatja a chatet.
 
 Azt, hogy a sáv nyitva van-e, és milyen magas, megjegyzi a következő alkalomra. A **Chatsáv az állomás oldalain** kapcsolóval kapcsolhatod ki a **Beállítások › Felület › Chat** alatt; a repülés közbeni chatablakot ez nem érinti.
 

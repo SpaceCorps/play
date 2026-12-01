@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2798052e95f7b704 -->
+<!-- wiki-i18n source: 81b7e6b939647ea1 -->
 <!-- wiki-i18n title: Hangar -->
 # L’Hangar in volo {#the-hangar-in-flight}
 
@@ -19,7 +19,7 @@ Le riparazioni in corso non ti fermano. In qualsiasi altro posto la finestra Han
 ## Cosa puoi cambiare {#what-you-can-change}
 
 - **Equipaggia e rimuovi qualsiasi cosa**, in ogni tipo di slot: laser, generatori (scudi, motori, Nuclei adattivi), extra, slot abilità, slot drone e slot corazza, e gli amp, le celle e i propulsori montati al loro interno. Trascina gli oggetti sugli slot, o cliccaci sopra, esattamente come alla stazione. La tua nave si adegua subito: statistiche, laser, abilità e barra rapida.
-- **Rimuovi tutto.** Il pulsante **Rimuovi tutto**, in fondo alla colonna di sinistra dell’Hangar (nella stazione sta lontano da **Decolla** di proposito, perché un clic diretto a Decolla non svuoti mai la tua nave), svuota in un colpo la configurazione mostrata nella vista **Astronave**: laser, scudi, motori, Nuclei adattivi, extra e slot abilità **e i laser e gli scudi negli slot dei tuoi droni**, con gli amp, le celle e i propulsori montati al loro interno. Tutto torna nel tuo inventario, tutto o niente. I tuoi **droni restano tuoi** (un drone non viene mai montato su una nave, quindi non c’è nulla da togliere) e la **formazione di droni** che indossi resta addosso. L’altra configurazione non viene toccata. In volo valgono le regole di ogni modifica: da una zona sicura, fuori dal combattimento. La vista **Droni** ha un pulsante tutto suo che svuota solo gli slot dei droni.
+- **Rimuovi tutto.** Il pulsante **Rimuovi tutto**, in fondo alla colonna di sinistra dell’Hangar (nella stazione sta lontano da **Gioca** di proposito, perché un clic diretto a Gioca non svuoti mai la tua nave), svuota in un colpo la configurazione mostrata nella vista **Astronave**: laser, scudi, motori, Nuclei adattivi, extra e slot abilità **e i laser e gli scudi negli slot dei tuoi droni**, con gli amp, le celle e i propulsori montati al loro interno. Tutto torna nel tuo inventario, tutto o niente. I tuoi **droni restano tuoi** (un drone non viene mai montato su una nave, quindi non c’è nulla da togliere) e la **formazione di droni** che indossi resta addosso. L’altra configurazione non viene toccata. In volo valgono le regole di ogni modifica: da una zona sicura, fuori dal combattimento. La vista **Droni** ha un pulsante tutto suo che svuota solo gli slot dei droni.
 - **Entrambe le configurazioni.** Puoi preparare la Config 2 mentre voli con la Config 1, poi passare all’altra con il tasto Cambia conf.; un pulsante **Usa config** nell’Hangar fa lo stesso cambio.
 - **Qualsiasi nave.** Imposta attiva un’altra nave e voli con essa da dove ti trovi. Il modello della tua nave cambia davanti a tutti quelli nelle vicinanze.
 - **Un nuovo scudo, motore o Nucleo adattivo parte vuoto**, come alla stazione: la carica di scudo della sua configurazione è vuota finché non si ricarica.
@@ -35,7 +35,7 @@ La pagina **Build** della Biblioteca può importare ciò che è montato su una d
 
 ## Cambiare nave {#changing-ship}
 
-La nave a cui passi ha **lo scafo e gli scudi che aveva** l’ultima volta che l’hai pilotata, esattamente come se l’avessi fatta decollare. L’anello non ripara, quindi cambiare nave non ti cura mai: la nave che lasci conserva i danni che ha, e torna con essi. Una nave distrutta non può volare finché non la ripristini; è gratis e la riporta con al massimo 10.000 di scafo e senza scudo, come un respawn.
+La nave a cui passi ha **lo scafo e gli scudi che aveva** l’ultima volta che l’hai pilotata, esattamente come se avessi iniziato un volo con essa. L’anello non ripara, quindi cambiare nave non ti cura mai: la nave che lasci conserva i danni che ha, e torna con essi. Una nave distrutta non può volare finché non la ripristini; è gratis e la riporta con al massimo 10.000 di scafo e senza scudo, come un respawn.
 
 Ciò che è tuo resta tuo: le tue munizioni, i tuoi razzi e il loro timer, le ricariche delle tue abilità, i tuoi booster, i tuoi XP e i tuoi Slave Drone. Ciò che apparteneva alla nave finisce: uno Shield Surge o un Afterburner in corso, le riparazioni, il tuo aggancio del bersaglio, il tuo attacco e la rotta che stavi seguendo. Gli equipaggiamenti restano sulla nave su cui sono montati.
 

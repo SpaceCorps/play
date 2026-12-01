@@ -4,7 +4,7 @@ Achievements are the goals of a pilot's whole career: destroy your first alien, 
 
 **In one minute**
 
-- Open **Community › Achievements** in the station to see every goal, how far you are and what it pays.
+- Open **Pilot › Achievements** in the station to see every goal, how far you are and what it pays.
 - The tier (Common, Uncommon, Rare, Epic or Legendary) sets the credits: the harder the goal, the higher the tier.
 - You are paid the moment you reach a goal, in flight or at the station. A card shows the achievement and its reward, and the Game Log keeps a line.
 - **5** of the 65 are hidden: the page shows them as closed cards until you unlock them. They count in the 65 and are not named here.
@@ -130,7 +130,7 @@ The 60 achievements that are not hidden, by group. Where a goal counts something
 
 ## Your progress
 
-**Community › Achievements** lists every achievement of the game with a badge in the colour of its tier. A card shows the name, the goal, a bar for how far you are (for a goal that counts, such as 4,212 of 10,000), the reward, and, once it is yours, the day you unlocked it and what share of the pilots have it. The filters at the top show all of them, the unlocked ones, the ones you have started or the ones still locked.
+**Pilot › Achievements** lists every achievement of the game with a badge in the colour of its tier. A card shows the name, the goal, a bar for how far you are (for a goal that counts, such as 4,212 of 10,000), the reward, and, once it is yours, the day you unlocked it and what share of the pilots have it. The filters at the top show all of them, the unlocked ones, the ones you have started or the ones still locked.
 
 A hidden achievement that is still locked is a closed card with no goal and no bar. When you unlock it, it shows like any other.
 

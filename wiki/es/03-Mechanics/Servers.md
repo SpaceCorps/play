@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: f77c8c8ae352b4a0 -->
+<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
 <!-- wiki-i18n title: Servidores -->
 # Servidores {#servers}
 
-<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; servidores; servidor; lista de servidores; servidor regional; servidor de origen; región; norteamérica; asia; europa; latencia; retraso; despegar; atracar; volver a la base; traer mi nave a casa; inaccesible; lleno; actualizando; mantenimiento; solo personal -->
+<!-- wiki-search: servers; server; server list; regional server; regional servers; home server; region; helsinki; singapore; us east; north america; asia; europe; ping; latency; delay; lag; launch; dock; return to base; bring my ship home; unreachable; full; updating; maintenance; staff only; servidores; servidor; lista de servidores; servidor regional; servidor de origen; región; norteamérica; asia; europa; latencia; retraso; despegar; jugar; atracar; volver a la base; traer mi nave a casa; inaccesible; lleno; actualizando; mantenimiento; solo personal -->
 
 SpaceCorps funciona en tres servidores de juego: **Helsinki** (Europa), **Singapore** (Asia) y **US East** (Norteamérica). Helsinki es el **servidor de origen**: allí viven tu cuenta, tu estación, tu nave, tus objetos y tus recompensas. Singapore y US East son **servidores regionales**: puedes volar desde ellos para estar más cerca del juego y ver un retraso menor, y el vuelo se envía a casa, a Helsinki, cuando atracas. Cada servidor tiene su propio cielo y sus propios pilotos; las reglas, los alienígenas, los enjambres y el reloj de la temporada son los mismos en todos.
 
@@ -17,7 +17,7 @@ SpaceCorps funciona en tres servidores de juego: **Helsinki** (Europa), **Singap
 
 ## Cómo es un vuelo desde un servidor regional {#how-a-flight-goes}
 
-1. **Despegar.** Elige el servidor en la lista ([abajo](#choosing-a-server)) y pulsa Despegar. El servidor de origen te envía al servidor regional, y tu nave está allí tal como está en tu estación en ese momento.
+1. **Jugar.** Elige el servidor en la lista ([abajo](#choosing-a-server)) y pulsa Jugar. El servidor de origen te envía al servidor regional, y tu nave está allí tal como está en tu estación en ese momento.
 2. **Volar.** Combates, minas y saqueas como en cualquier sitio. Lo que ganas se queda por ahora en el servidor regional: créditos, Thulium, experiencia, honor, tus estadísticas y la experiencia de tus drones, mascotas y destrezas de piloto. Cada **30 segundos**, más o menos, se envía a casa, a Helsinki, para que se pierda poco si algo sale mal.
 3. **Atracar.** Cuando atracas (**Volver a la base**, o un atraque en una estación), el vuelo termina, el resto de lo que ganaste se envía a casa y vuelves a estar en tu estación. Tus puntos de clasificación, tus rangos y las clasificaciones se calculan en Helsinki, así que se mueven al atracar, no durante el vuelo.
 
@@ -42,26 +42,26 @@ Si el juego se cierra o se pierde la conexión, el servidor regional te espera u
 
 ## Elegir un servidor {#choosing-a-server}
 
-La lista de **Servidores** está en la pantalla de inicio de sesión y en la hoja de despegue. Cada fila tiene el nombre y la región del servidor (Europa, Asia, Norteamérica), su **Ping** (lo que tarda una conexión con él: cuanto menos, más cerca), cuántos están **En vuelo** allí y su **Estado**. Haz clic en una fila para elegirla: la elección se recuerda en este ordenador, y Despegar vuela desde ella. Si el servidor que elegiste no está abierto cuando despegas, vuelas desde Helsinki y el juego te lo dice. Un servidor regional admite 60 pilotos a la vez.
+La lista de **Servidores** está en la pantalla de inicio de sesión y en la hoja «Jugar». Cada fila tiene el nombre y la región del servidor (Europa, Asia, Norteamérica), su **Ping** (lo que tarda una conexión con él: cuanto menos, más cerca), cuántos están **En vuelo** allí y su **Estado**. Haz clic en una fila para elegirla: la elección se recuerda en este ordenador, y Jugar vuela desde ella. Si el servidor que elegiste no está abierto cuando pulsas Jugar, vuelas desde Helsinki y el juego te lo dice. Un servidor regional admite 60 pilotos a la vez.
 
 ### Las palabras de estado {#status-words}
 
 | Estado | Qué significa |
 | :--- | :--- |
-| Abierto | puedes despegar allí |
+| Abierto | puedes volar desde allí |
 | Lleno | todas sus plazas están ocupadas: prueba de nuevo en un momento o elige otro servidor |
 | Actualizando, En actualización | el servidor tiene otra versión del juego mientras llega una actualización: espera un poco |
 | Actualiza el juego | el servidor tiene una versión más nueva que tu juego: actualiza el juego |
 | Caído | el servidor no responde a Helsinki ahora mismo: inténtalo más tarde |
-| Mantenimiento | nadie puede despegar desde él ahora: un reinicio está en cuenta atrás, o el servidor está apagado por trabajos |
+| Mantenimiento | nadie puede volar desde él ahora: un reinicio está en cuenta atrás, o el servidor está apagado por trabajos |
 | Solo personal | aún no está abierto a los jugadores |
 | Inaccesible | tu ordenador no puede alcanzarlo: mira más abajo |
 
 ## Cuando un servidor no se puede alcanzar {#unreachable}
 
-**Inaccesible** significa que tu ordenador no pudo conectar con ese servidor, y las palabras entre paréntesis (en el consejo de la fila y en el mensaje cuando falla un despegue) dicen cómo: no se encontró su nombre, no respondió a tiempo, rechazó la conexión o falló la conexión segura. Algunas redes bloquean la dirección de un servidor, y un servidor puede ser accesible para un piloto y para otro no. **Mientras tanto, vuela desde Helsinki**: no se pierde nada y tu estación está allí. Si sigue ocurriendo, cuéntanos qué servidor, las palabras entre paréntesis y desde qué país juegas; nos dice qué arreglar.
+**Inaccesible** significa que tu ordenador no pudo conectar con ese servidor, y las palabras entre paréntesis (en el consejo de la fila y en el mensaje cuando no puede empezar un vuelo) dicen cómo: no se encontró su nombre, no respondió a tiempo, rechazó la conexión o falló la conexión segura. Algunas redes bloquean la dirección de un servidor, y un servidor puede ser accesible para un piloto y para otro no. **Mientras tanto, vuela desde Helsinki**: no se pierde nada y tu estación está allí. Si sigue ocurriendo, cuéntanos qué servidor, las palabras entre paréntesis y desde qué país juegas; nos dice qué arreglar.
 
-Un servidor también puede tener una **ruta alternativa**, una segunda dirección del mismo servidor. Cuando tu ordenador no puede conectar con la dirección propia del servidor pero sí llegar a su ruta alternativa, la fila está abierta, su Ping es el de la ruta alternativa, su consejo dice «Se accede por su ruta alternativa.» y el despegue va por ese camino. No tienes que elegirla y no cambia nada más.
+Un servidor también puede tener una **ruta alternativa**, una segunda dirección del mismo servidor. Cuando tu ordenador no puede conectar con la dirección propia del servidor pero sí llegar a su ruta alternativa, la fila está abierta, su Ping es el de la ruta alternativa, su consejo dice «Se accede por su ruta alternativa.» y el vuelo va por ese camino. No tienes que elegirla y no cambia nada más.
 
 ## Traer mi nave a casa {#bring-my-ship-home}
 
@@ -69,7 +69,7 @@ Si cierras el juego mientras vuelas desde un servidor regional, tu nave puede se
 
 ## Actualizaciones y el reinicio {#updates-and-the-wipe}
 
-Los servidores se actualizan a la vez: antes de una actualización se pide a los servidores regionales que envíen sus vuelos a casa, y mientras uno tiene otra versión su fila dice Actualizando. Todos los servidores siguen el reloj de temporada del servidor de origen. En los últimos cinco minutos antes de un [reinicio](/wiki/03-Mechanics/Wipe-Timeline.md) nadie puede despegar desde un servidor regional (Mantenimiento), medio minuto antes los servidores regionales mandan a todos a casa, y vuelven a abrir cuando su cielo se ha reconstruido para la nueva temporada.
+Los servidores se actualizan a la vez: antes de una actualización se pide a los servidores regionales que envíen sus vuelos a casa, y mientras uno tiene otra versión su fila dice Actualizando. Todos los servidores siguen el reloj de temporada del servidor de origen. En los últimos cinco minutos antes de un [reinicio](/wiki/03-Mechanics/Wipe-Timeline.md) nadie puede volar desde un servidor regional (Mantenimiento), medio minuto antes los servidores regionales mandan a todos a casa, y vuelven a abrir cuando su cielo se ha reconstruido para la nueva temporada.
 
 ## Tus datos {#your-data}
 

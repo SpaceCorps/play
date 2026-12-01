@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Sıfırlama zaman çizelgesi -->
 # Sıfırlama zaman çizelgesi ve sezonlar {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ Her sezon 1. günden 30. güne kadar sürer (sıfırlama, 30. gün başlarken 5 
 | **Teknoloji Atılımı** | 11–18. günler | Etkinlik 2 | [Tehlike Sektörleri](/wiki/01-General/Danger-Sectors.md) değişir: `DS-1` ile `DS-3` arasındaki her pulsarın yanında bir [dev ekskavatör](/wiki/03-Mechanics/Giant-Excavator.md), `DS-4` sektöründe [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) bölgesi, Slumbering Void uzaylıları ve daha çabuk geri gelen, iki kat ödeyen bir Dormant sürüsü. Hepsi sıfırlamaya kadar kalır. Evre kendi başına ödül vermez. Beta ve Gamma’da dev ekskavatörler sezonun ilk gününden itibaren yerindedir. |
 | **Savaş Oyunları** | 19–25. günler | Etkinlik 3 | Henüz özel bir etkisi yok: PvP, Barış Protokolü’nden sonraki her evrede olduğu gibi çalışır. |
 | **Son Geri Sayım** | 26–30. günler | Etkinlik 4 | Son geri sayım evresi. Tüm pilotlar, patlamadan önce taşıdıkları kargoyu tamamlamak için yarışır. |
-| **Sıfırlama** | 30. gün | Kara Delik Patlaması | Evren yok olur ve yeniden doğar, her [klan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) dağıtılır ve sezonun kapanır: rütben kaydedilir ve ödüllerini verir ([Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Pilotlar, bir sonraki sezon için hedef olarak seçtikleri dünyaya geçer. Ondan önceki son 72 saatte [kara delik](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) boyutunun 1,8 katına büyür ve Dashboard sıfırlamaya kadar geri sayar. |
+| **Sıfırlama** | 30. gün | Kara Delik Patlaması | Evren yok olur ve yeniden doğar, her [klan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) dağıtılır ve sezonun kapanır: rütben kaydedilir ve ödüllerini verir ([Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Pilotlar, bir sonraki sezon için hedef olarak seçtikleri dünyaya geçer. Ondan önceki son 72 saatte [kara delik](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) boyutunun 1,8 katına büyür ve Ana sayfa sıfırlamaya kadar geri sayar. |
 
-Sıfırlamanın kendisi dışında takvimi yalnızca beş şey izler: Barış Protokolü (1–3. günler) bir kuralı değiştirir, 4. günden itibaren [sürüler](/wiki/05-Swarms/Swarms.md) belirir ve sıfırlamaya kadar kalır, 11. günden itibaren [Tehlike Sektörleri](/wiki/01-General/Danger-Sectors.md) dev ekskavatörlerini (1. günden itibaren parlayan pulsarların yanında) ve Dormant Swamp bölgesini alır, bunlar da sıfırlamaya kadar kalır ve [Açık Artırma](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) 28. günden itibaren ücret almaz, 30. günden itibaren kapalıdır. Ve sıfırlamadan önceki son 72 saatte [kara delik](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) boyutunun 1,8 katına büyür. Dört etkinlik, sezonun adlandırılmış evreleridir: oyunun Sezon ve Profil sayfasında ve Gösterge Paneli’nde görünürler. Etkinlik 2, Tehlike Sektörleri’ni yukarıdaki gibi değiştirir; ötekilerin hiçbiri henüz kendine ait özel bir ödül, doğuş ya da bonus vermez. Bunlar Alpha’nın günleridir: Beta ve Gamma’da Barış Protokolü yoktur; sürüler, Tehlike Sektörleri’nin asteroitleri ve dev ekskavatörler orada 1. günden itibaren vardır.
+Sıfırlamanın kendisi dışında takvimi yalnızca beş şey izler: Barış Protokolü (1–3. günler) bir kuralı değiştirir, 4. günden itibaren [sürüler](/wiki/05-Swarms/Swarms.md) belirir ve sıfırlamaya kadar kalır, 11. günden itibaren [Tehlike Sektörleri](/wiki/01-General/Danger-Sectors.md) dev ekskavatörlerini (1. günden itibaren parlayan pulsarların yanında) ve Dormant Swamp bölgesini alır, bunlar da sıfırlamaya kadar kalır ve [Açık Artırma](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) 28. günden itibaren ücret almaz, 30. günden itibaren kapalıdır. Ve sıfırlamadan önceki son 72 saatte [kara delik](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) boyutunun 1,8 katına büyür. Dört etkinlik, sezonun adlandırılmış evreleridir: oyunun Sezon sayfasında ve Ana sayfada görünürler. Etkinlik 2, Tehlike Sektörleri’ni yukarıdaki gibi değiştirir; ötekilerin hiçbiri henüz kendine ait özel bir ödül, doğuş ya da bonus vermez. Bunlar Alpha’nın günleridir: Beta ve Gamma’da Barış Protokolü yoktur; sürüler, Tehlike Sektörleri’nin asteroitleri ve dev ekskavatörler orada 1. günden itibaren vardır.
 
 ---
 
@@ -31,7 +31,7 @@ Sıfırlamanın kendisi dışında takvimi yalnızca beş şey izler: Barış Pr
 
 Sıfırlama, sezonun 30. günü başlayınca başlar. Önce **5 dakikalık bir geri sayım** gelir: kırmızı bir pano kalan süreyi gösterir, sohbet de haber verir, 5:00’te, 1:00’de ve son on saniyede bir uyarı sesi çalar ve `DS-4`’teki kara delik daha parlak yanar. Sıfır olunca herkes haritalardan alınır ve sunucu bütün evreni tek seferde sıfırlar. Seçtiğin dünyada şirketinin ana sektörüne inersin ve üste bir **Sezon Raporu** açılır: rütben ve yerin, sıfırlamadaki sayıların, nelerin korunduğu, nelerin kaybolduğu ve sana neyin ödendiği. Çevrim dışıysan, bir sonraki girişine kadar bekler.
 
-**Sıfırlama önizlemesi**, sıfırlamanın *sana* ne yapacağını önceden gösterir: koruduğu gemiler ve teçhizat, sildiği eşyalar ve üst sınırların kredinden ve Thulium’undan ne kadarını alacağı. Sunucunun kendisinin uyguladığı plandır, bu yüzden gösterdiği şey olacak olan şeydir. Geri sayım sırasında panodan, sezonun 24. gününden itibaren ya da üst sınırlar duyurulur duyurulmaz Gösterge Paneli’nden ve Sezon sayfasından açabilirsin.
+**Sıfırlama önizlemesi**, sıfırlamanın *sana* ne yapacağını önceden gösterir: koruduğu gemiler ve teçhizat, sildiği eşyalar ve üst sınırların kredinden ve Thulium’undan ne kadarını alacağı. Sunucunun kendisinin uyguladığı plandır, bu yüzden gösterdiği şey olacak olan şeydir. Geri sayım sırasında panodan, sezonun 24. gününden itibaren ya da üst sınırlar duyurulur duyurulmaz Ana sayfadan ve Sezon sayfasından açabilirsin.
 
 Geri sayım bitmeden:
 
@@ -63,6 +63,8 @@ Aşağıdakilerin hepsi sıfırlamadan sonra da senindir.
 
 Cephane ve savaş roketleri de depo kapasitesi harcamadan korunur: her savaş roketinden en fazla **1.000**, her lazer cephanesi türünden en fazla **1.000.000** tanesi ([ayrıntılar](#ammo-and-rockets)).
 
+En iyi **3 Rocket Launcher** ile her türden en iyi **3 Extra CPU** de depo kapasitesi harcamadan korunur ([ayrıntılar](#launchers-and-cpus)).
+
 Açılmamış konteynerlerine, [özel eşyalarına](/wiki/06-Items/Special-Items.md) ve unvanlarına sıfırlama asla dokunmaz: onlar kendi tablolarında durur.
 
 ---
@@ -93,8 +95,8 @@ Tüm parçalar toplandığında ve Chrono-Gate geçidi tamamen dengelendiğinde 
 
 Depoda **bir gemiyi** kilitleyebilirsin. Kilitli gemi, **üzerindeki her şeyi korur**, iki konfigürasyonda da, parçalara takılı yükselticiler, hücreler ve iticilerle birlikte: en iyi teçhizatını ona tak. Sıfırlamadan sonra aktif geminin olur.
 
-* **Kilit kesindir.** Kilitli bir gemi, sıfırlamaya kadar fırlatılamaz, donatılamaz, söküp alınamaz, dönüştürülemez ya da zırhlanamaz ve kilidi kendin açamazsın; bir kilidi ancak bir yönetici kaldırabilir.
-* **Uçmak için başka bir gemiye ihtiyacın var.** Gemi yanaşmış olmalı, yok edilmemiş olmalı ve sırada bekleyen bir dönüşümü olmamalı; ayrıca fırlatabileceğin başka bir gemin olmalı. Aktif gemini kilitlersen, diğer gemilerinin en iyisi aktif gemi olur ve oyun hangisi olduğunu söyler.
+* **Kilit kesindir.** Kilitli bir gemi, sıfırlamaya kadar uçurulamaz, donatılamaz, söküp alınamaz, dönüştürülemez ya da zırhlanamaz ve kilidi kendin açamazsın; bir kilidi ancak bir yönetici kaldırabilir.
+* **Uçmak için başka bir gemiye ihtiyacın var.** Gemi yanaşmış olmalı, yok edilmemiş olmalı ve sırada bekleyen bir dönüşümü olmamalı; ayrıca uçurabileceğin başka bir gemin olmalı. Aktif gemini kilitlersen, diğer gemilerinin en iyisi aktif gemi olur ve oyun hangisi olduğunu söyler.
 * **Skinler, dronlar ve P.E.T.’ler kilitlenmez.** Bir görünüm, kilitli bir gemide de değiştirilebilir.
 * Hangar kilitli gemiyi bir kilitle işaretler ve sezonun 26. gününden itibaren her gemi kartı, geminin sıfırlamada teçhizatını koruyup korumadığını ya da boşaltılıp boşaltılmadığını söyler.
 
@@ -113,6 +115,14 @@ Bir gemiyi kilitlemek zorunda değilsin. Hiçbiri kilitli değilse **aktif gemin
 Cephane ve savaş roketleri, depoda değillerse bir sınıra kadar kendiliğinden aktarılır: her savaş roketinden (her Lancet, Rivet, Ember ve Scatter) en fazla **1.000**, her lazer cephanesi türünden en fazla **1.000.000** tanesi. Bunlar depo kapasitesi harcamaz.
 
 Bu türden başka hiçbir şey kendiliğinden aktarılmaz: N.I.K.E., N.U.K.E., EMP Charge ve bu sınırların üzerindeki her şey, Nakliye Deposu’na koymadıkça kaybolur; orada ağırlığa göre sayılırlar. Depodakiler olduğu gibi korunur ve sınıra sayılmaz: bir roketten 3.000 tanen varsa ve 1.500’ü depodaysa, o 1.500’ü ve kalan 1.500’ün 1.000’ini korursun, 500’ü kaybedersin. Nakliye Deposu sekmesi ve sıfırlama önizlemesi, sahip olduğun her tür için nelerin korunduğunu, nelerin depoda olduğunu ve nelerin kaybolacağını listeler.
+
+### Rocket Launcher ve CPU’lar {#launchers-and-cpus}
+
+Sıfırlama, en iyi Rocket Launcher ve Extra CPU’larını asla almaz. Yukarıdaki kuralların zaten korumadıkları arasından, sahip olduğun **en iyi 3 Rocket Launcher** (seviyesi ne olursa olsun; Rocket Launcher V, IV’ten önce gelir) ve **her türden en iyi 3 Extra CPU** korunur. Tür, bir CPU ailesidir: Cloaking CPU S, M ve L tek bir türdür (en iyisi L), Base CPU I ve II bir başkasıdır; Jump CPU, Auto-Repair CPU ve Auto-Rocket CPU ise ayrı birer türdür. Eşit iki parçadan, kalan kullanımı fazla olan önce gelir.
+
+Zaten korunan sayılmaz: ekipmanını koruyan gemiye (depo geminize, kilitli gemi yoksa aktif geminize) takılı bir Rocket Launcher veya CPU takılı kalır ve boştaki en iyi 3 parçan ayrıca korunur. Depodakiler için de aynısı geçerlidir. Ekipmanını korumayan bir gemiye takılı parça, boştaki gibi yarışır ve korunanlar o gemiden çıkarılır. [Açık Artırma](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe)’ya koyduğun Rocket Launcher ve CPU’lar sıfırlamadan önce sana döner ve boştaki parça sayılır. Depo kapasitesi kullanmazlar.
+
+Laser Optics, Organic Scanner ve Repair Drone CPU değildir ve depoda değilse eskisi gibi kaybolur; Extra Slots CPU’lar taşınmaz, kurulur ve zaten kalır. Sıfırlama önizlemesi, sahip olduğun her tür için kaç tanesinin korunduğunu ve kaç tanesinin kaybolacağını listeler.
 
 ### Eşyaların ağırlığı {#item-weight}
 
@@ -173,7 +183,7 @@ Sıfırlamada **5.000.000.000’u (5 milyar) aşan kredi** ve **10.000.000’u (
 * **Yalnızca sıfırlama anındaki cüzdanın kesilir.** Bir sezon boyunca hiçbir şey alınmaz: oynarken üst sınırların ötesinde de kazanabilirsin.
 * **Eve dönen her şey sayılır.** Sıfırlamada iade edilen para ([yukarıda](#what-resets)) üst sınırlardan önce eklenir; bu yüzden bir üst sınıra yakınsan Açık Artırma’daki tekliflerine ve alım emirlerine bak.
 * **Ödüller üst sınırlardan sonra ödenir**, bu yüzden bir ödül asla kesilmez.
-* **Geldiğini görürsün.** Duyurunun herkese açıldığı günden itibaren Gösterge Paneli, Sezon sayfası ve Galaksi Geçitleri sayfası üst sınırlarla ilgili bir satır gösterir. Üst sınırlar bir sonraki sıfırlamada geçerliyse ve bir üst sınırın üzerindeysen satır kırmızıya döner, [sıfırlama önizlemesi](#the-wipe-at-a-glance) de tam sayıları verir.
+* **Geldiğini görürsün.** Duyurunun herkese açıldığı günden itibaren Ana sayfa, Sezon sayfası ve Galaksi Geçitleri sayfası üst sınırlarla ilgili bir satır gösterir. Üst sınırlar bir sonraki sıfırlamada geçerliyse ve bir üst sınırın üzerindeysen satır kırmızıya döner, [sıfırlama önizlemesi](#the-wipe-at-a-glance) de tam sayıları verir.
 
 ---
 
@@ -243,7 +253,7 @@ Sıfırlama puanları, oyunda **Sezon ve Profil › WP kaynakları** altında ke
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 WP, 2.500 öldürmede |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 WP, 2.500 öldürmede |
 
-Yalnızca karşılığını aldığın öldürmeler sayılır (bkz. [Savaş](/wiki/03-Mechanics/Combat.md)). Bir kilometre taşı tamamlandığında öder: 99 Seeker bir şey ödemez, 100.’sü 1 WP öder ve sonrasındaki öldürmeler 200.’ye sayılır. Beş uzaylı birlikte sıfırlama başına 750 sıfırlama puanı öder.
+Yalnızca karşılığını aldığın öldürmeler sayılır (bkz. [Savaş](/wiki/03-Mechanics/Combat.md)), ve bir [solo geçitte](/wiki/03-Mechanics/Solo-Gates.md#the-aliens) öldürdüğün beş uzaylı da, bir dalga bir tur boyunca bir kez. Bir kilometre taşı tamamlandığında öder: 99 Seeker bir şey ödemez, 100.’sü 1 WP öder ve sonrasındaki öldürmeler 200.’ye sayılır. Beş uzaylı birlikte sıfırlama başına 750 sıfırlama puanı öder.
 
 **Görevler.** Tamamladığın ilk görev 5 WP öder, sonra her 5. görev (5., 10., 15. ve böyle devam ederek 100.’ye kadar) 5 WP daha öder, toplam 105 WP. Yalnızca seviye görevleri sayılır (toplam 88: istasyon görevleri ve meydan okuma hattı sayılmaz, bkz. [Görevler](/wiki/03-Mechanics/Quests.md)) ve yeniden düzenlenmiş bir seviye görevini tekrar yaparsan ikinci kez sayılmaz. Her biri bir kez yapılan 88 görev 90 WP öder. Görevlerin sıfırlamadan sonra da tamamlanmış kalır, bu yüzden hemen sonrasında **90 WP yeniden alınabilir**. Bir seviye görevinin [Tekrarı](/wiki/03-Mechanics/Quests.md#repeating-missions) ilk tamamlama gibi sayılır, görev ve sezon başına bir kez, 100. göreve kadar: 88’inin hepsini yapmış olanın 12 Tekrarı sayılır ve 15 WP kazanır.
 

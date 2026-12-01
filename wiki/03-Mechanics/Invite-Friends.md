@@ -1,16 +1,16 @@
 # Invite Friends
 
-Every pilot has one personal **invite code**. A friend who is new to the game uses it once and gets a starter pack; when that friend reaches level 5, you collect a Thulium reward, and more as more of your friends get there. It is all on one page: **Community › Invite Friends**.
+Every pilot has one personal **invite code**. A friend who is new to the game uses it once and gets a starter pack; when that friend reaches level 5, you collect a Thulium reward, and more as more of your friends get there. It is all on one page: **Support › Invite Friends**.
 
 ## Your Code
 
-- Open **Community › Invite Friends** to see your code, written like `BCDF-GHJK`. It is made the first time you look and is yours for good: it never changes, and nobody else sees it.
+- Open **Support › Invite Friends** to see your code, written like `BCDF-GHJK`. It is made the first time you look and is yours for good: it never changes, and nobody else sees it.
 - **Copy code** puts the code in your clipboard; **Copy invite message** puts a short text in it, ready to paste to a friend: the game's name, your code and where to enter it (and, outside Steam and iOS, where to get the game). In the Steam build and in the iOS app the message leaves the download address out.
 - You can type a code in upper or lower case, with or without the hyphen.
 
 ## What a Friend Gets
 
-A friend enters your code under **Community › Invite Friends** (the page shows a **Have a code from a friend?** card to any pilot who can still use one) and gets, at once and in one go:
+A friend enters your code under **Support › Invite Friends** (the page shows a **Have a code from a friend?** card to any pilot who can still use one) and gets, at once and in one go:
 
 | Starter pack | |
 | :--- | :--- |
@@ -45,7 +45,7 @@ A friend shows one of three states, in words as well as colour:
 - **Reached level 5**: the reward waits for you.
 - **Collected**: you have collected it.
 
-The **Invite Friends** entry in the sidebar's Community group carries a small **(!)** while something waits to be collected, and so does **Return to Base** in flight.
+The **Support** row of the sidebar (and its **Invite Friends** tab) carries a small **(!)** while something waits to be collected, and so does **Return to Base** in flight.
 
 ## Milestones
 

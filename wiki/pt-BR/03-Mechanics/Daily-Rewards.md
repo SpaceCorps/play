@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Recompensas diárias -->
 # Recompensas diárias {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; recompensa diária; recompensas diárias; login diário; calendário; baú; prêmio da temporada; lembrança; projeto; sequência -->
 
-Cada temporada tem um **calendário de recompensas diárias**: um presente para cada dia da temporada, sempre de munição ou foguetes. Na estação, aperte **Coletar** e o presente do dia é seu. Quanto mais dias você coleta, mais você ganha: quatro **baús** chegam com 7, 14, 21 e 28 dias coletados e, nos últimos três dias da temporada, você pode levar o **prêmio da temporada**. Um dia perdido custa o presente daquele dia e mais nada. O calendário fica no **Painel** (o cartão **Recompensas diárias**) e em **Temporada e perfil › Calendário**.
+Cada temporada tem um **calendário de recompensas diárias**: um presente para cada dia da temporada, sempre de munição ou foguetes. Na estação, aperte **Coletar** e o presente do dia é seu. Quanto mais dias você coleta, mais você ganha: quatro **baús** chegam com 7, 14, 21 e 28 dias coletados e, nos últimos três dias da temporada, você pode levar o **prêmio da temporada**. Um dia perdido custa o presente daquele dia e mais nada. O calendário fica no **Início** (o cartão **Recompensas diárias**) e em **Piloto › Temporada › Calendário**.
 
 ## Em um minuto {#in-one-minute}
 
@@ -37,7 +37,7 @@ O cartão e a aba dizem os dois quando a próxima recompensa abre **no seu próp
 
 ## Os blocos {#the-tiles}
 
-A aba Calendário mostra uma grade com um bloco para cada dia: o número do dia, o presente e um estado em palavras. Todos os presentes da temporada ficam visíveis desde o primeiro dia, então você vê o que vem pela frente. Ela também conta os seus dias (por exemplo, «11 de 29 dias coletados») e diz quando chega o próximo baú. O cartão do Painel mostra o presente de hoje e um único botão **Coletar**.
+A aba Calendário mostra uma grade com um bloco para cada dia: o número do dia, o presente e um estado em palavras. Todos os presentes da temporada ficam visíveis desde o primeiro dia, então você vê o que vem pela frente. Ela também conta os seus dias (por exemplo, «11 de 29 dias coletados») e diz quando chega o próximo baú. O cartão do Início mostra o presente de hoje e um único botão **Coletar**.
 
 | Estado | O que significa |
 | :--- | :--- |
@@ -48,7 +48,7 @@ A aba Calendário mostra uma grade com um bloco para cada dia: o número do dia,
 | **Abre em …** | Um dia que ainda vai chegar. Você vê o presente, mas ainda não pode coletar. |
 | **Antes de entrar** | Um dia anterior ao seu primeiro login. Não pode ser coletado. |
 
-Enquanto uma recompensa espera, aparece um pequeno **(!)** em **Temporada e perfil** na barra lateral e em **Voltar à base** em voo, e uma mensagem ao entrar avisa você (uma vez por dia em cada computador).
+Enquanto uma recompensa espera, aparece um pequeno **(!)** em **Piloto** na barra lateral e em **Voltar à base** em voo, e uma mensagem ao entrar avisa você (uma vez por dia em cada computador).
 
 ## Tolerância e dias perdidos {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Uma temporada nova é um calendário novo. No [Reset](/wiki/03-Mechanics/Wipe-Ti
 
 **Se você entra no meio de uma temporada,** os blocos anteriores ao seu primeiro login mostram **Antes de entrar** e não podem ser coletados. Os baús e o prêmio da temporada pedem o mesmo número de dias de todos, então um piloto que chega tarde alcança menos deles. Um piloto que faz o primeiro login no dia 16 tem 14 blocos pela frente, então 14 dias é o máximo que ele pode coletar: os dois primeiros baús e a etapa 1 do prêmio da temporada estão ao alcance, a etapa 2 (20 dias) não.
 
-**Um calendário também pode começar tarde.** Em geral ele abre com a temporada. Pode abrir mais tarde, por exemplo quando o jogo ganha as Recompensas diárias no meio de uma temporada. Um calendário assim tem só os dias que restam, e tudo se ajusta: um que abre no dia 14 tem 16 blocos («de 16»), baús com 4, 8, 12 e 15 dias coletados e etapas do prêmio da temporada com 6 e 11. O cartão do Painel diz em que dia ele abriu. Se restam menos de 10 dias, a temporada em curso fica sem calendário (**Esta temporada não tem calendário**) e o próximo começa com o reset.
+**Um calendário também pode começar tarde.** Em geral ele abre com a temporada. Pode abrir mais tarde, por exemplo quando o jogo ganha as Recompensas diárias no meio de uma temporada. Um calendário assim tem só os dias que restam, e tudo se ajusta: um que abre no dia 14 tem 16 blocos («de 16»), baús com 4, 8, 12 e 15 dias coletados e etapas do prêmio da temporada com 6 e 11. O cartão do Início diz em que dia ele abriu. Se restam menos de 10 dias, a temporada em curso fica sem calendário (**Esta temporada não tem calendário**) e o próximo começa com o reset.
 
 ## Perguntas {#questions}
 

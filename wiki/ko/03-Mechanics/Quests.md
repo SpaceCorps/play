@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 69cc003279a6c021 -->
+<!-- wiki-i18n source: d822e4ee45d8e2b8 -->
 <!-- wiki-i18n title: 퀘스트 -->
 # 퀘스트 {#quests}
 
@@ -124,7 +124,7 @@
 
 - **시즌 4일째에 열립니다.** 무리가 나타나는 날입니다([30일 시즌 일정](/wiki/03-Mechanics/Wipe-Timeline.md#30-day-season-schedule)). 그 전에는 Mission Control이 "이 미션은 시즌 4일째에 열립니다"라며 거절합니다. Beta와 Gamma에서는 무리가 첫날에 나타나고 이 미션들도 함께 열립니다. 이 페이지 표의 날짜는 Alpha의 것입니다.
 - 무리의 함선은 **자기 이름으로** 집계됩니다. Boss Seeker나 Seeker Slave는 Seeker가 아니고, Pirate Scout는 Phantasm이 아닙니다.
-- 무리는 돌아다니므로 이 단계에는 섹터 지정이 없습니다. [Seeker 무리](/wiki/05-Swarms/Seeker-Swarm.md)는 `x-1`과 `x-2`에, [Pirate 무리](/wiki/05-Swarms/Pirate-Swarm.md)는 `x-2`와 `x-3`에, [Dormant 무리](/wiki/05-Swarms/Dormant-Swarm.md)는 위험 섹터에 있습니다. Boss Seeker나 Pirate Boss는 쓰러뜨리고 2분 뒤에 돌아옵니다. 시즌 11일차부터 Dormant 무리는 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)에서 시작합니다.
+- 무리는 돌아다니므로 이 단계에는 섹터 지정이 없습니다. [Seeker 무리](/wiki/05-Swarms/Seeker-Swarm.md)는 `x-1`과 `x-2`에, [Pirate 무리](/wiki/05-Swarms/Pirate-Swarm.md)는 `x-2`와 `x-3`에, [Dormant 무리](/wiki/05-Swarms/Dormant-Swarm.md)는 위험 섹터에 있습니다. Boss Seeker나 Pirate Boss는 쓰러뜨리고 약 2분 뒤에 돌아옵니다. 시즌 11일차부터 Dormant 무리는 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)에서 시작합니다.
 - Dormant 미션은 승무원 단위로 하는 미션입니다. 월드마다 Dormant 무리가 하나 있고, 강한 함선들의 그룹이 처치합니다([전투의 흐름](/wiki/05-Swarms/Dormant-Swarm.md#how-the-fight-goes)). 다음 티어가 기다리지 않는 미션은 **Dormant의 새벽**, **Dormant의 황혼**입니다([도전 과제 라인](#challenge-line)).
 - Boss Seeker는 신입 파일럿의 함선이 버티지 못할 만큼 강하게 때립니다. 시작하기 전에 [전투가 어떻게 흘러가는지](/wiki/05-Swarms/Seeker-Swarm.md#how-the-fight-goes) 읽어 보세요.
 
@@ -165,7 +165,7 @@
 
 ## 정거장 미션 {#station-missions}
 
-- 내 [Skylab](/wiki/03-Mechanics/Skylab.md)에 관한 미션 10개가 미션 페이지 맨 위의 **정거장** 섹션에 있습니다. 첫 번째 미션 **정거장에 불 밝히기**는 레벨 1부터 열려 있으며 Skylab이 어디에 있는지 알려 줍니다: 메뉴 › 경제 › Skylab. 이 미션을 수락하거나 태양광을 건설할 때까지 정거장 메뉴의 Skylab 항목이 깜박입니다.
+- 내 [Skylab](/wiki/03-Mechanics/Skylab.md)에 관한 미션 10개가 미션 페이지 맨 위의 **정거장** 섹션에 있습니다. 첫 번째 미션 **정거장에 불 밝히기**는 레벨 1부터 열려 있으며 Skylab이 어디에 있는지 알려 줍니다: 메뉴 › 작업장 › Skylab. 이 미션을 수락하거나 태양광을 건설할 때까지 정거장 메뉴의 작업장 항목이 깜박입니다.
 - 다른 미션과 똑같이 수락하고, 추적하고, 포기하고, 보상을 받을 수 있지만 5개 한도에는 포함되지 않습니다. 다른 미션 5개와 별개로 **정거장 미션을 동시에 3개**까지 진행할 수 있습니다. 정거장 미션이 몇 시간짜리 업그레이드 타이머를 기다리는 동안에도 전투 미션이 막히는 일은 없습니다.
 - 비행으로 진행할 수 있는 미션이 있을 때 정거장 미션을 수락해도 추적 중인 미션은 바뀌지 않습니다. **진행 중인 퀘스트** 창에는 계속 전투 미션이 표시되고, 정거장 미션은 창 제목 표시줄의 점 하나로 나타납니다(마우스를 올리면 진행 상황이 보이고, 클릭하면 그 미션이 표시됩니다).
 - 각 미션은 저마다 정해진 **파일럿 레벨**에 열리며, 그 미션보다 앞서는 정거장 미션을 먼저 완료해 보상까지 받아야 합니다(잠긴 카드에 어느 미션인지 표시됩니다). 처음 세 개는 레벨 1부터 열립니다. 마지막 **Core Ten**은 코어를 레벨 10으로 올리는 미션이며, 이 레벨에서 Skylab의 [연구 센터](/wiki/03-Mechanics/Research.md)가 열립니다.
@@ -257,7 +257,7 @@ Mission Control의 **게이트 라인** 탭에는 [솔로 게이트](/wiki/03-Me
 - 내가 싸우고 있는 외계인을 소속 [기업 파일럿](/wiki/03-Mechanics/Company-Pilots.md)이 마무리해도 내 처치로 집계되며, 내 미션에도 반영됩니다.
 - [그룹](/wiki/03-Mechanics/Groups.md) 멤버의 처치는 같은 맵에 있고 최근 15초 안에 무엇이든 레이저나 로켓을 쐈다면 내 레벨 미션에도 집계됩니다. 도전 과제 라인과 신호에서는 멤버가 처치 지점에서 8,000유닛 이내에 있어야 합니다.
 - **Skylab 원정은 일부 단계에 집계됩니다.** [Skylab](/wiki/03-Mechanics/Skylab.md#expedition-kills)이 원정에서 처치한 적은 **섹터를 지정하지 않는** 처치 단계만 진행시키며, 하루 최대 **250기**(UTC)까지이고, 그 단계가 지정한 적의 처치만 집계됩니다. 셀은 섹터가 아니므로 섹터를 지정하는 단계(`x-1`~`x-4`, `DS-x`, `rival x-4`)는 같은 난이도의 셀에서도 이를 절대 집계하지 않습니다. 실제로는 적이 셀에 사는 도전 과제 라인의 큰 사냥(Seeker 재앙, Phantasm 해일, Bulwark의 벽과 Seeker, Phantasm, Bulwark, Goombah, Crystalys, Dormant Force를 노리는 나머지 사냥)이 해당하며, 레벨 1~8 미션은 해당하지 않습니다. 시간 제한이나 선체 제한이 있는 미션도 집계하지 않습니다. Wipe 포인트, 클랜 라인, 랭킹 포인트는 오르지 않습니다.
-- **솔로 게이트는 일부 단계에 집계됩니다.** [솔로 게이트](/wiki/03-Mechanics/Solo-Gates.md#the-aliens)에서 처치한 외계인은 **섹터를 지정하지 않는** 처치 단계만 진행시키며, 그 단계가 지정한 외계인의 처치만 집계됩니다. 게이트의 아레나는 섹터가 아니므로 섹터를 지정하는 단계(`x-1`~`x-4`, `DS-x`, `rival x-4`)는 게이트의 외계인이 그 섹터들의 외계인이더라도 이를 절대 집계하지 않습니다. 실제로는 Seeker, Phantasm, Bulwark, Goombah, Crystalys를 노리는 도전 과제 라인의 큰 사냥(Seeker 재앙, Phantasm 해일, Bulwark의 벽 등)이 해당하며, 레벨 1~8 미션은 해당하지 않습니다. 처치하는 순간 집계되고, 시간 제한이나 선체 제한이 있는 미션도 다른 곳과 똑같이 집계합니다. 다만 **웨이브는 런마다 한 번만** 집계됩니다. 웨이브 도중에 나갔다가 돌아와 같은 외계인을 다시 처치해도 두 번 집계되지 않습니다. 유일한 예외는 안에 있는 동안 서버가 재시작되는 경우로, 진행 중이던 웨이브가 처음부터 다시 시작되어 다시 집계됩니다. 보스가 부르는 증원군은 아무 데도 집계되지 않으며, 게이트의 보스는 그 모습의 바탕이 된 외계인으로 집계됩니다. Wipe 포인트, 클랜 라인, 처치 통계, 랭킹 포인트는 오르지 않습니다.
+- **솔로 게이트는 일부 단계에 집계됩니다.** [솔로 게이트](/wiki/03-Mechanics/Solo-Gates.md#the-aliens)에서 처치한 외계인은 **섹터를 지정하지 않는** 처치 단계만 진행시키며, 그 단계가 지정한 외계인의 처치만 집계됩니다. 게이트의 아레나는 섹터가 아니므로 섹터를 지정하는 단계(`x-1`~`x-4`, `DS-x`, `rival x-4`)는 게이트의 외계인이 그 섹터들의 외계인이더라도 이를 절대 집계하지 않습니다. 실제로는 Seeker, Phantasm, Bulwark, Goombah, Crystalys를 노리는 도전 과제 라인의 큰 사냥(Seeker 재앙, Phantasm 해일, Bulwark의 벽 등)이 해당하며, 레벨 1~8 미션은 해당하지 않습니다. 처치하는 순간 집계되고, 시간 제한이나 선체 제한이 있는 미션도 다른 곳과 똑같이 집계합니다. 다만 **웨이브는 런마다 한 번만** 집계됩니다. 웨이브 도중에 나갔다가 돌아와 같은 외계인을 다시 처치해도 두 번 집계되지 않습니다. 유일한 예외는 안에 있는 동안 서버가 재시작되는 경우로, 진행 중이던 웨이브가 처음부터 다시 시작되어 다시 집계됩니다. 보스가 부르는 증원군은 아무 데도 집계되지 않으며, 게이트의 보스는 그 모습의 바탕이 된 외계인으로 집계됩니다. 클랜 라인, 처치 통계, 랭킹 포인트는 오르지 않지만, 다섯 외계인은 맵에서처럼 [Wipe 포인트 마일스톤](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)에는 집계됩니다.
 - **Dungeon Goombah는 Goombah이고, Dungeon Crystalys는 Crystalys입니다.** [클랜 던전](/wiki/03-Mechanics/Dungeons.md#dungeon-goombah)에서 처치한 Dungeon Goombah는 솔로 게이트의 Goombah와 마찬가지로 **섹터를 지정하지 않는** Goombah 처치 단계를 진행시킵니다. Dungeon Crystalys와 그 Twin도 같은 방식으로 Crystalys 처치 단계를 진행시킵니다. 섹터를 지정하는 단계는 이를 절대 집계하지 않습니다. 처치는 [그룹](/wiki/03-Mechanics/Groups.md)에서의 모든 처치와 같은 방식으로 집계됩니다. 그 외계인에게 피해의 5% 이상을 입힌 파일럿이나 그룹, 그리고 잔해에서 8,000유닛 이내에 있고 최근 15초 안에 레이저나 로켓을 쏜 그 그룹의 멤버에게 집계됩니다. 워로드가 부르는 Goombah는 보상을 주지 않지만 똑같이 집계되며, Dungeon Pirate는 게임의 어떤 외계인으로도 집계되지 않습니다. **Dungeon Goombah**를 요구하는 단계(첫 번째 던전의 첫 단계)는 반대입니다. 던전 자체의 Goombah만 집계되고, 섹터나 솔로 게이트의 Goombah는 절대 집계되지 않습니다. 그날 스테이지가 더 이상 보상을 주지 않는 파일럿(스테이지가 오늘 이미 보상을 지급했거나 그 주의 보상 지급 클리어를 모두 채운 경우: 위의 “던전 스테이지 클리어” 참고)도 [신호](/wiki/03-Mechanics/Signals.md)를 제외한 모든 미션에는 이 처치가 집계됩니다. 신호의 던전 단계는 스테이지가 아직 보상을 주는 파일럿에게만 집계됩니다.
 
 ## 시간 제한 {#time-limits}
@@ -664,7 +664,7 @@ Skylab에 관한 미션 10개, 총 경험치 8,300. 표의 수치는 기본값�
 
 ### 잃어버린 원정대 {#lost-expedition-table}
 
-Deep Void의 12단계, 총 경험치 3,885,000. 한 번에 하나씩, 각 단계는 파일럿의 일생에 한 번뿐이다. 처음 두 단계는 Breach에서 Davidski가, 나머지는 Last Light의 Void Control이 준다. Davidski의 단계 이후 모든 단계는 Dark Matter Plate 1개를 지급한다.
+Deep Void의 12단계, 총 경험치 3,885,000. 한 번에 하나씩, 각 단계는 파일럿의 일생에 한 번뿐이다. 처음 두 단계는 Breach에서 Davidski가, 나머지는 Last Light의 Void Control이 준다. Davidski의 단계 이후 모든 단계는 Dark Matter Plate 1개를 지급하며, 보스의 죽음으로 끝나는 세 단계는 2개를 지급한다.
 
 | 단계 | 미션 | 과제 | 경험치 | 크레딧 | Thulium | 명예 | 아이템 |
 | :--- | :--- | :--- | --: | --: | --: | --: | :--- |
@@ -672,13 +672,13 @@ Deep Void의 12단계, 총 경험치 3,885,000. 한 번에 하나씩, 각 단계
 | D2 | 하나를 밝혀라 | 꺼진 랜턴 하나 밝히기 | 92,500 | 397,500 | 2,975 | 1,110 | – |
 | 1 | 첫 번째 빛 | Last Light에 도착 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
 | 2 | 랜턴 일지 | DV-1의 10 % 탐사 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 3 | 점등원 | 서로 다른 랜턴 5개 밝히기 → 켜진 랜턴의 빛 안에서 30분 동안 머무르기 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 3 | 점등원 | 서로 다른 랜턴 5개 밝히기; DV-1에서 Snuffer 12기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
 | 4 | 벽 속에서 | Hollows에서 Lurker 20기 파괴 → DV-1에서 Angler 3기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 5 | 긴 유영 | DV-1에서 The Leviathan 1기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 5 | 긴 유영 | DV-1에서 The Leviathan 1기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×2 |
 | 6 | 블랙박스 | Flight Recorder을(를) Mission Control로 가져오기(DV-1의 Revenant / Shade이(가) 떨어뜨릴 수 있음: 격파당 15%, 10번째 격파에서 확정) ×3 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
 | 7 | 불을 꺼뜨리지 마라 | DV-1에서 Revenant 10기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 8 | 익사한 자 | DV-1에서 The Drowned Flagship 1기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 8 | 익사한 자 | DV-1에서 The Drowned Flagship 1기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×2 |
 | 9 | 목구멍 | DV-1의 50 % 탐사 → Throat의 문에 도착: 수정이 당신을 위해 열린다 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 10 | 마지막 기록 | DV-1에서 The Listener 1기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 10 | 마지막 기록 | DV-1에서 The Listener 1기 파괴 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×2 |
 
 <!-- quests:end -->

@@ -120,7 +120,7 @@ Ein Ring wächst während der Warnung auf dem Boden um es. Ist der Ring voll, tr
 
 ### Verschleierung {#veil}
 
-Für 6 s / 8 s (γ / δ) kann ein Schiff, das weiter als 700 Einheiten von ihm entfernt ist, es nicht anvisieren, und eine gehaltene Zielerfassung geht verloren. Näher als das wird es wie gewohnt gesehen. Es kämpft weiter, und eine Explosion trifft es trotzdem.
+Für 6 s / 8 s (γ / δ) kann ein Schiff, das weiter als 700 Einheiten von ihm entfernt ist, es nicht anvisieren. Näher als das wird es wie gewohnt gesehen. Eine Zielerfassung, die ein Schiff schon hält, bleibt bestehen. Seine Laser halten das Feuer zurück, bis das Schiff näher ist oder die Verschleierung vorbei ist, und feuern dann von selbst weiter. Es kämpft weiter, und eine Explosion trifft es trotzdem.
 
 - **Warnung**: keine, es beginnt sofort.
 - **Das Wort über dem Schiff**: TARNT

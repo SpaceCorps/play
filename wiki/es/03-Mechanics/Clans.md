@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Clanes -->
 # Clanes {#clans}
 
@@ -48,7 +48,7 @@ En el [reinicio](/wiki/03-Mechanics/Wipe-Timeline.md) se disuelven todos los cla
 
 ## La página del clan {#the-clan-page}
 
-Cada clan tiene una página que **puede abrir cualquier piloto de su mundo**, esté o no en un clan. Haz clic en el nombre del clan en el **registro de flotas** (Comunidad › Clan, mientras no estés en ningún clan), en cualquiera de las dos **clasificaciones** o en el **perfil de un piloto**; el botón **Vista previa de la página del clan** de Gestión te muestra tu propio clan tal como lo ve un piloto de fuera. La página muestra:
+Cada clan tiene una página que **puede abrir cualquier piloto de su mundo**, esté o no en un clan. Haz clic en el nombre del clan en el **registro de flotas** (Clan, mientras no estés en ningún clan), en cualquiera de las dos **clasificaciones** o en el **perfil de un piloto**; el botón **Vista previa de la página del clan** de Gestión te muestra tu propio clan tal como lo ve un piloto de fuera. La página muestra:
 
 - **El clan**: su nombre y etiqueta, el nivel, los pilotos que tiene ahora y los que admite su nivel («Nivel 2 · 14/25 pilotos»), el líder (haz clic en el nombre para ver su perfil), su mundo, cómo se unen los pilotos (Abierto, Por solicitud o Solo invitación), la **descripción** (hasta 200 caracteres, escrita por el líder o un colíder) y el **enlace de Discord** con un botón **Abrir Discord**. Solo se aceptan enlaces `discord.gg` y `discord.com/invite`, y el juego no abre ninguno más.
 - **Puntos combinados**: los puntos de experiencia, honor, clasificación PvE y clasificación PvP de todos los pilotos que están ahora en el clan, sumados.
@@ -208,7 +208,7 @@ La pestaña **Clan** del chat ([Canales de chat](/wiki/03-Mechanics/Groups.md#ch
 
 ## Línea diaria {#daily-line}
 
-Cada clan recibe una **línea diaria** al día: cinco pasos, hechos **en orden**, por todo el clan junto. Los cuatro primeros son misiones: derribar tantos alienígenas, volar tanta distancia o, algunos días, abatir jefes de enjambre. El quinto es un **guardián del clan**, un jefe al que invocas y destruyes. Abre **Comunidad › Clan** y su pestaña **Operaciones** para ver la línea de hoy, el paso abierto con su barra, tu propia parte y el tiempo que queda.
+Cada clan recibe una **línea diaria** al día: cinco pasos, hechos **en orden**, por todo el clan junto. Los cuatro primeros son misiones: derribar tantos alienígenas, volar tanta distancia o, algunos días, abatir jefes de enjambre. El quinto es un **guardián del clan**, un jefe al que invocas y destruyes. Abre **Clan** y su pestaña **Operaciones** para ver la línea de hoy, el paso abierto con su barra, tu propia parte y el tiempo que queda.
 
 ### Los cinco pasos {#the-five-steps}
 
@@ -470,7 +470,7 @@ Los puntos de clan pertenecen al clan. Cada paso que el clan termina suma a su s
 | **Thulium de flota** | 10 | +1 % | +10 % | Thulium de derribos y recompensas de misiones |
 | **Créditos de flota** | 10 | +1 % | +10 % | Créditos de derribos y recompensas de misiones |
 
-**Dónde verlas.** En vuelo, la ventana **Potenciadores** cuenta las mejoras que tiene tu nave junto con los potenciadores: **Daño de flota** es una línea de la categoría **Daño**, **Thulium de flota** una de **Thulium**, **Créditos de flota** una de **Créditos**, y cada una entra en el total de la categoría, así que el total es lo que recibe tu nave. Abre una categoría para ver la línea: su bonificación y, donde un potenciador muestra su temporizador, su nivel (Nv. 3/10), porque una mejora de clan no tiene temporizador y dura mientras estés en el clan. Pasa el cursor por la línea para ver sobre qué actúa. Un clan que aún no ha comprado nada muestra una tarjeta **Mejoras de la flota** con «Tu flota aún no tiene mejoras», y un piloto sin clan no ve la tarjeta. La tarjeta de Potenciadores del **Panel** muestra los mismos totales bajo los potenciadores activos, y el perfil de un piloto también los lista. Los números son lo que aplica tu nave, tal como el servidor se lo dice al juego, así que un nivel que los oficiales acaban de comprar aparece al instante. Un juego anterior a la 0.4.12 aplica las mejoras y no muestra nada de esto; antes de la 0.4.27 las mejoras estaban en una tarjeta propia y no entraban en los totales.
+**Dónde verlas.** En vuelo, la ventana **Potenciadores** cuenta las mejoras que tiene tu nave junto con los potenciadores: **Daño de flota** es una línea de la categoría **Daño**, **Thulium de flota** una de **Thulium**, **Créditos de flota** una de **Créditos**, y cada una entra en el total de la categoría, así que el total es lo que recibe tu nave. Abre una categoría para ver la línea: su bonificación y, donde un potenciador muestra su temporizador, su nivel (Nv. 3/10), porque una mejora de clan no tiene temporizador y dura mientras estés en el clan. Pasa el cursor por la línea para ver sobre qué actúa. Un clan que aún no ha comprado nada muestra una tarjeta **Mejoras de la flota** con «Tu flota aún no tiene mejoras», y un piloto sin clan no ve la tarjeta. El perfil de un piloto también los lista. Los números son lo que aplica tu nave, tal como el servidor se lo dice al juego, así que un nivel que los oficiales acaban de comprar aparece al instante. Un juego anterior a la 0.4.12 aplica las mejoras y no muestra nada de esto; antes de la 0.4.27 las mejoras estaban en una tarjeta propia y no entraban en los totales.
 
 ### Precios {#boost-prices}
 

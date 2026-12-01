@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: Statisztika -->
 # Statisztika {#statistics}
 
-A **Statisztika** oldal (**Közösség › Statisztika**) a nyilvántartásod. Megmutatja, mit tettél abban a wipe-ban, amelyben éppen repülsz, mit tettél az összes wipe-odban együtt, mit tettél minden befejezett wipe-ban, és a **Napló**ban egy naplót arról, mi történt a pilótáddal. A szakaszok egy sávban állnak fent: **Áttekintés**, **Napló**, **Rangsor**, **Dicsőségcsarnok** és **Szektorinfó**. A sáv jobb szélén lévő gomb újra betölti a szakaszt.
+A **Statisztika** oldal (**Pilóta › Statisztika**) a nyilvántartásod. Megmutatja, mit tettél abban a wipe-ban, amelyben éppen repülsz, mit tettél az összes wipe-odban együtt, mit tettél minden befejezett wipe-ban, és a **Napló**ban egy naplót arról, mi történt a pilótáddal. A szakaszok egy sávban állnak fent: **Áttekintés**, **Napló**, **Rangsor**, **Dicsőségcsarnok** és **Szektorinfó**. A sáv jobb szélén lévő gomb újra betölti a szakaszt.
 
 ## Ez a wipe, Összes és Korábbi wipe-ok {#this-wipe-total-and-past-wipes}
 

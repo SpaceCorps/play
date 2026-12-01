@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8dbe8dc047c34c1c -->
+<!-- wiki-i18n source: 0af778079d495955 -->
 <!-- wiki-i18n title: Las señales -->
 # Las señales {#the-signals}
 
@@ -22,7 +22,7 @@ Mission Control capta un ruido extraño, **la Estática**, que envía veinte mis
 - **Una letra cada una.** Cada señal que reclamas te muestra **una letra** de un código personal de 20 letras.
 - **Tu código es solo tuyo.** Es distinto para cada piloto, así que las letras o las respuestas de un amigo no te ayudarán.
 - **Sin orden.** Las letras no llegan en el orden del código. Apunta lo que encuentres y júntalo.
-- **La casilla del código.** Reclama las veinte y escribe tu código en la tarjeta Código de bonificación de la página Thulium. Algo espera a los pilotos que llegan hasta ahí.
+- **La casilla del código.** Reclama las veinte y escribe tu código en la tarjeta Código de bonificación de **Apoyo**. Algo espera a los pilotos que llegan hasta ahí.
 - **La paga.** Cada señal paga experiencia, créditos, Thulium y honor como una misión, y además **10 Orvium Reinforced Plates**: 200 en total.
 
 ## Conviene saber {#good-to-know}

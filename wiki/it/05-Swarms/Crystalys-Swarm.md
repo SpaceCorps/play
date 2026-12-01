@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Sciame Crystalys -->
 # Sciame Crystalys {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Il suo scontro ha tre fasi ([come funzionano](/wiki/03-Mechanics/Special-Abiliti
 
 ## Ricompense e bottino {#rewards-and-drops}
 
-Il Boss Crystalys paga per lo scontro che è: un minuto di scontro con lui paga più di un minuto di scontro con un Crystalys, l’alieno meglio pagato. La ricompensa si divide in base al danno tra i piloti che lo hanno combattuto ([come paga l’abbattimento di un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). La sua cassa va al pilota che ha inflitto più danno e contiene Cataclysite e Quorvium, ogni tanto un Power Core, un’Ancient Control Unit o Dark Matter, munizioni x3 e x4 e razzi Epici. I Guard pagano poco e non lasciano nulla; abbatterli non è un buon farming, perché tornano insieme al boss.
+Il Boss Crystalys paga per lo scontro che è: un minuto di scontro con lui paga più di un minuto di scontro con un Crystalys, l’alieno meglio pagato. La ricompensa si divide in base al danno tra i piloti che lo hanno combattuto ([come paga l’abbattimento di un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). La sua cassa va al pilota che ha inflitto più danno e contiene Cataclysite e Quorvium, sempre un’Ancient Control Unit, ogni tanto un Power Core o Dark Matter, munizioni x3 e x4 e razzi Epici. I Guard pagano poco e non lasciano nulla; abbatterli non è un buon farming, perché tornano insieme al boss.
 
 ## I valori {#the-numbers}
 

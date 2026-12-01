@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys-raj -->
 # Crystalys-raj {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ A harcának három lépése van ([hogyan működnek](/wiki/03-Mechanics/Special-
 
 ## Jutalmak és zsákmány {#rewards-and-drops}
 
-A Boss Crystalys annyit fizet, amennyi a harc, amit jelent: egy perc harc vele többet fizet, mint egy perc harc egy Crystalys ellen, a legjobban fizető idegen ellen. A fizetést a sebzés szerint osztják el a vele harcoló pilóták között ([hogyan fizet egy boss megölése](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A ládája annak a pilótának jár, aki a legtöbb sebzést okozta, és Cataclysite-ot és Quorviumot tartalmaz, időnként egy Power Core-t, egy Ancient Control Unitot vagy Dark Mattert, x3 és x4 lőszert és Epikus rakétákat. A Guardok keveset fizetnek, és nem ejtenek semmit; a kilövésük nem farmolás, mert a bossal együtt visszatérnek.
+A Boss Crystalys annyit fizet, amennyi a harc, amit jelent: egy perc harc vele többet fizet, mint egy perc harc egy Crystalys ellen, a legjobban fizető idegen ellen. A fizetést a sebzés szerint osztják el a vele harcoló pilóták között ([hogyan fizet egy boss megölése](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A ládája annak a pilótának jár, aki a legtöbb sebzést okozta, és Cataclysite-ot és Quorviumot tartalmaz, mindig egy Ancient Control Unitot, időnként egy Power Core-t vagy Dark Mattert, x3 és x4 lőszert és Epikus rakétákat. A Guardok keveset fizetnek, és nem ejtenek semmit; a kilövésük nem farmolás, mert a bossal együtt visszatérnek.
 
 ## A számok {#the-numbers}
 

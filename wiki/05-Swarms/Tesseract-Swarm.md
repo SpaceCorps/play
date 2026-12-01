@@ -62,7 +62,7 @@ The numbers of the swarm's ships in the three worlds ([Worlds](/wiki/05-Swarms/S
 
 ### Tesseract
 
-Built from the Crystalys at 625% of its hull; it has no weapon, and its shield and speed are its own.
+Built from the Crystalys at 1,250% of its hull; it has no weapon, and its shield and speed are its own.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -87,7 +87,7 @@ Built from the Crystalys at 625% of its hull; it has no weapon, and its shield a
 
 ### Facet
 
-Built from the Seeker at 2,500% of its hull and 463% of its laser damage; its shield, speed and range are its own.
+Built from the Seeker at 2,500% of its hull and 556% of its laser damage; its shield, speed and range are its own.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -95,7 +95,7 @@ Built from the Seeker at 2,500% of its hull and 463% of its laser damage; its sh
 | Shield | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Laser damage (a volley a second) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Speed | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Laser range | 600 | 600 | 600 |
+| Laser range | 900 | 900 | 900 |
 | Aggro radius | only when attacked | only when attacked | only when attacked |
 | Credits | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

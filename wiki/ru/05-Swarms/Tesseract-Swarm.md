@@ -64,7 +64,7 @@ Tesseract платит соразмерно бою, которым он явля
 
 ### Tesseract
 
-Основа: Crystalys, 625% корпуса; оружия нет, щит и скорость собственные.
+Основа: Crystalys, 1 250% корпуса; оружия нет, щит и скорость собственные.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Tesseract платит соразмерно бою, которым он явля
 
 ### Facet
 
-Основа: Seeker, 2 500% корпуса и 463% урона лазеров; щит, скорость и дальность собственные.
+Основа: Seeker, 2 500% корпуса и 556% урона лазеров; щит, скорость и дальность собственные.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Tesseract платит соразмерно бою, которым он явля
 | Щит | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Урон лазеров (залп в секунду) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Скорость | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Дальность лазеров | 600 | 600 | 600 |
+| Дальность лазеров | 900 | 900 | 900 |
 | Радиус агрессии | только если напали | только если напали | только если напали |
 | Кредиты | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

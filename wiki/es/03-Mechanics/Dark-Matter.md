@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d44bc5d8d42f6189 -->
+<!-- wiki-i18n source: bab75bbd4c6e7139 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter y Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -45,7 +45,7 @@ Unos **5 cohetes dan 10 Dark Matter**. El Resource Magnet Booster no le suma nad
 - **Las cajas son tuyas durante 60 segundos**, y de tu clan. Después, cualquiera que esté en el mapa puede tomarlas, y desaparecen a los 240 segundos. Un mapa admite como máximo 52 cajas de Dark Matter, y una nueva desplaza a la más antigua de ellas.
 - **El borde está dentro de la radiación.** Allí cuesta de 0,3 a 0,8 % del casco de tu nave cada segundo, más cuanto más cerca del agujero. Una nave completa aguanta unos 2 a 5 minutos; un minuto en medio de la banda cuesta un tercio. La atracción termina a 3.000 unidades, así que nada te arrastra a ti ni a las cajas.
 - **El Sector de peligro 4 es PvP.** Un rival puede esperar en tu línea: una N.I.K.E. golpea la primera nave que toca (de 67.500 a 75.000 de daño) y el agujero no recibe nada. Un rival también puede esperar a las cajas cuando se acaben tus 60 segundos. Dispara desde el borde, recoge las cajas en el orden de tus disparos y ve acompañado.
-- **Otras fuentes.** Una Dormant Pulse del [Enjambre Dormant](/wiki/05-Swarms/Dormant-Swarm.md) suelta de 1 a 5 Dark Matter una vez de cada cinco, para el piloto que más daño le hizo. El enjambre exige un grupo grande. Una Inert Mass del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) también suelta algo de vez en cuando, pero vive bajo los cañones del pantano. La grande es el [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) del sector de peligro 4: cada piloto al que paga su derribo recibe una caja privada, y el bote del derribo, de 10 a 20 Dark Matter, se reparte entre ellos según el daño, con 5 como máximo para cada piloto, así que un grupo de cuatro o más se lleva unos 15 por derribo. Exige un grupo muy grande en un sector PvP y vuelve 30 minutos después de ser destruido.
+- **Otras fuentes.** Una Dormant Pulse del [Enjambre Dormant](/wiki/05-Swarms/Dormant-Swarm.md) suelta de 1 a 5 Dark Matter una vez de cada cinco, para el piloto que más daño le hizo. El enjambre exige un grupo grande. Una Inert Mass del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) también suelta algo de vez en cuando, pero vive bajo los cañones del pantano. La grande es el [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) del sector de peligro 4: cada piloto al que paga su derribo recibe una caja privada, y el bote del derribo, de 10 a 20 Dark Matter, se reparte entre ellos según el daño, con 5 como máximo para cada piloto, así que un grupo de cuatro o más se lleva unos 15 por derribo. Exige un grupo muy grande en un sector PvP y vuelve aproximadamente 30 minutos después de ser destruido.
 
 ## Dark Matter en el Centro de investigación {#in-the-research-centre}
 

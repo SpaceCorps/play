@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Pilótakészségek -->
 # Pilótakészségek {#pilot-skills}
 
@@ -124,7 +124,7 @@ A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük
 - **Rakéták.** A Rakétatechnika megváltoztatja minden rakéta sebzését és az esélyt, hogy egy rakéta hibás gyújtású lesz ([Rakétatechnika](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Találatok elviselése.** A Szívósság levesz egy részt minden találatból, amelyet kapsz, a Kitérés növeli az esélyt, hogy egy egyenes találat semmit sem tesz, a Pajzstechnika pedig növeli a találatnak azt a részét, amelyet a pajzsaid felfognak, és gyorsabban tölti újra a pajzsodat ([Harc](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). A Tömeg növeli a hajótestedet.
 - **Gyógyítás.** A Gyógyítás erősebbé teszi a saját felszerelésed gyógyításait: a Repair Drone javítását, egy Emergency Repairt, valamint az általad használt Heal Podot, Channel Healt és Channel Shieldet ([Képességek](/wiki/03-Mechanics/Abilities.md#pilot-skills)). A Miyukin ez a három képesség ezenkívül kevesebbet vár két használat között. Azzal a hajótesttel edződik, amit a gyógyításaid helyreállítanak; biztonságos zónában lévő hajó gyógyítása nem számít. A Support Rocket minden szinten ugyanazt a fix mennyiséget gyógyítja, és mégis ad Gyógyítás-XP-t.
-- **Álcázás.** A Lopakodás lerövidíti a várakozást, miután egy álcázás véget ért, a Cloaking CPU-nál ([Extrák](/wiki/06-Items/Extras.md#cloaking-cpu)) és a Chameleonnál ([Képességek](/wiki/03-Mechanics/Abilities.md)) is. Az álcázva töltött másodpercekből edződik; biztonságos zónában egy sem számít, és akkor sem, ha nem adsz parancsot, és a hajód sem repül oda, ahová küldted (a repülés az utolsó parancsod után legfeljebb 5 percig számít).
+- **Álcázás.** A Lopakodás lerövidíti a várakozást, miután egy álcázás véget ért, a Cloaking CPU-nál ([Extrák](/wiki/06-Items/Extras.md#cloaking-cpu)) és a Chameleonnál ([Képességek](/wiki/03-Mechanics/Abilities.md)) is. Az álcázva töltött másodpercekből edződik; biztonságos zónában egy sem számít. Minden repülés számít, parancs nélkül is, akkor is, ha valami magával húzza a hajódat; a helyben maradó hajó csak addig számít, amíg parancsokat adsz.
 - **Képességek.** A Reflexek rövidítik a képességeid töltődési idejét, a Taktika pedig tovább tartja őket ([Képességek](/wiki/03-Mechanics/Abilities.md#pilot-skills)). A Szabotázs erősíti a mérgeket.
 - **Mine.** A Szabotázs növeli a Mine sebzését, a Lövészet pedig gyorsabban és messzebbre dobja ([Extrák](/wiki/06-Items/Extras.md#mine)).
 - **Sebesség.** A Hajtóműelmélet hozzátesz a sebességedhez, a hajtóművek és az Afterburner mellett ([Sebesség](/wiki/03-Mechanics/Speed.md)). Mérsékli a lassítást is: egy Freeze Rocket vagy egy Recon Slow képessége kevesebbet vesz el a sebességedből.
@@ -163,12 +163,13 @@ A táblázat felsorolja, mi fizet XP-t, értékenként. Az XP a második oszlopb
 | **Lövészet** (Reflexek) | Minden találat egy olyan sorozatból, amelyet az egyszerű x1-től eltérő lőszerrel lőttek (×1,5 minden lőszerfajta első 10 perc idejére egy óra szerinti órában) | 0,1 | 3 000 találat óránként |
 |  | A Mine minden találata és minden másodperc, amelyet egy ellenség az Energetic Wallodban tölt | 0,1 |  |
 | **Szabotázs** (Reflexek) | A Mine minden találata és minden másodperc, amelyet egy ellenség az Energetic Wallodban tölt | 0,5 | 1 200 XP óránként |
-|  | Minden másodperc, amíg egy méregod hat egy ellenségen | 0,05 |  |
+|  | Minden másodperc, amíg egy méregod hat egy ellenségen | 0,3333 |  |
+|  | Minden eldobott Mine (egyszer fizet, amikor a dobást a játék elfogadja) | 5 |  |
 | **Kitérés** (Reflexek) | Minden rád irányuló ellenséges támadás, amely célt téveszt, vagy amely elől kitérsz | 1 | 600 XP óránként |
 | **Taktika** (Reflexek) | Minden képesség, amelyet lézerhatótávon belüli ellenséggel nyomsz meg | 2 | 600 XP óránként |
 | **Pajzstechnika** (Szívósság) | A maximális pajzsodból minden 1%, amelyet az ellenséges találatok elvisznek | 0,2 | 300 XP óránként |
 | **Gyógyítás** (Tömeg) | Egy hajó maximális hajótestéből minden 1%, amelyet egy gyógyításod helyreállít | 0,2 | 300 XP óránként |
-| **Lopakodás** (Reflexek) | Minden álcázva töltött másodperc, ha az utolsó 1 perc alatt adtál parancsot, vagy amíg a hajód oda repül, ahová küldted (az utolsó parancs után legfeljebb 5 perc ideig), biztonságos zónán kívül | 0,1 | Nincs |
+| **Lopakodás** (Reflexek) | Minden álcázva töltött másodperc, ha az utolsó 1 perc alatt adtál parancsot, vagy amíg a hajód repül, biztonságos zónán kívül | 0,1 | Nincs |
 | **Sugárzásvédelem** (Szívósság) | Minden másodperc egy sugárzási sávban | 0,2 | Nincs |
 |  | A maximális hajótestedből minden 1%, amelyet a sugárzás elvesz | 1 |  |
 | **Hajtóműelmélet** (Tömeg) | Minden másodperc a hajód sebességének 80%-a fölötti repülésből, Afterburner alatt kétszer annyi | 0,1 | Nincs |
@@ -177,7 +178,7 @@ A táblázat felsorolja, mi fizet XP-t, értékenként. Az XP a második oszlopb
 | **Kitermelés** (Ösztön) | Minden erőforrás-egység, amelyet a Skylabod termel, begyűjtéskor fizetve | 0,1 | Nincs |
 | **Logisztika** (Tömeg) | Minden erőforrás-egység, amelyet a Skylab bankjába betéteszel | 0,05 | Nincs |
 | **Gyártás** (Reflexek) | Minden másodpercnyi gyártási idő, amelyet befejezel, begyűjtéskor fizetve | 0,1 | Nincs |
-| **Kereskedelem** (Ösztön) | Minden kereskedés az Aukción vagy a Boltban, az 1 plusz Credit-értéke tízes alapú logaritmusaként számolva (egy Thulium annyit ér, amennyire az Aukció értékeli) | 2 | 600 XP óránként |
+| **Kereskedelem** (Ösztön) | Egy kereskedés értékének minden 10 000 Creditje az Aukción vagy a Boltban, kereskedésenként legfeljebb 1 000 000 Creditig számolva (egy Thulium annyit ér, amennyire az Aukció értékeli) | 1 | 600 XP óránként |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Egy szint több XP-be kerül, mint az előző, egy rögzített aránnyal, így a
 
 ## A Pilótakészségek oldal {#the-pilot-skills-page}
 
-A **Pilótakészségek** oldal az állomás egyik oldala, saját sorral az oldalsávban. Az egész fát egyetlen lapon mutatja: az attribútumok és a készségek öt csoportja **kártyák**, egymás mellett (széles képernyőn három, keskenyen kevesebb; ha a lapon négy oszlopnak van hely, a Harc hat készsége két oszlopban áll a kártyáján belül). Egy készség egy sor: bal oldalt egy ikon egy csempén, a neve, a jobb szélen pedig a szintje egy **gyűrűben**, amely az adott szint XP-jével töltődik. A csempe és a gyűrű a készséget irányító attribútum színét viseli (Tömeg zöld, Szívósság kék, Reflexek arany, Ösztön lila), így a fa a színekről leolvasható. Az a készség, amely még nem keresett XP-t, szürke, a szintje helyén kötőjellel, üres gyűrűben (a Lézertechnika és a Rakétatechnika mindig mutatja a sajátját). Tartsd az egérmutatót egy soron, hogy lásd, mit csinál a készség, melyik attribútum irányítja vagy mely készségeket edzi, az XP-jét és mitől nő; eközben kivilágosodik az attribútum, amely irányítja, vagy a készségek, amelyeket edz.
+A **Pilótakészségek** oldal az állomás egyik oldala, az oldalsáv **Pilóta** sorának első füle. Az egész fát egyetlen lapon mutatja: az attribútumok és a készségek öt csoportja **kártyák**, egymás mellett (széles képernyőn három, keskenyen kevesebb; ha a lapon négy oszlopnak van hely, a Harc hat készsége két oszlopban áll a kártyáján belül). Egy készség egy sor: bal oldalt egy ikon egy csempén, a neve, a jobb szélen pedig a szintje egy **gyűrűben**, amely az adott szint XP-jével töltődik. A csempe és a gyűrű a készséget irányító attribútum színét viseli (Tömeg zöld, Szívósság kék, Reflexek arany, Ösztön lila), így a fa a színekről leolvasható. Az a készség, amely még nem keresett XP-t, szürke, a szintje helyén kötőjellel, üres gyűrűben (a Lézertechnika és a Rakétatechnika mindig mutatja a sajátját). Tartsd az egérmutatót egy soron, hogy lásd, mit csinál a készség, melyik attribútum irányítja vagy mely készségeket edzi, az XP-jét és mitől nő; eközben kivilágosodik az attribútum, amely irányítja, vagy a készségek, amelyeket edz.
 
 Egy készség részletei ugyanazok a szavak, az XP-sáv és egy csúszka, amellyel bármelyik szintet megnézheted az 1-től az utolsóig, egy kis táblázattal arról, mit változtat a készség az 1. szinten, a mostani szintedén, az előnézett szinten és az utolsón. **Elég széles oldalon** (a részletek két fele ilyenkor egymás mellett áll) a kiválasztott készség részletei mindig az oldal alján állnak: a lap első készségéé, amíg másikra nem kattintasz, aztán azé, amelyre kattintottál. A kattintás kiválaszt, nincs bezárás gomb, és az Esc nem zárja be. **Keskenyebb oldalon és a repülési ablakban** egy sorra kattintva a részletek ehelyett csíkként nyílnak meg a kártyasora alatt, egyszerre egy készségé: kattints újra a sorra, használd a bezárás gombot, vagy nyomd meg az Esc-et az elrakásához. Az oldalsáv sora jelvényt kap, ha egy készség szintet lépett azóta, hogy utoljára megnyitottad az oldalt, és a Boosterek ablak egy kártyája összegzi, mit változtatnak a készségeid.
 

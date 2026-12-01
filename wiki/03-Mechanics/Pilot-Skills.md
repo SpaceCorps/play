@@ -122,7 +122,7 @@ The tables give every buff at level 1 and at the last level; between them a buff
 - **Rockets.** Rocket tech changes the damage of every rocket and the chance that one is a dud ([Rocket tech](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Taking hits.** Grit takes a share off every hit you take, Evasion adds to the chance that a direct hit does nothing, and Shields Tech adds to the share of a hit that your shields take and makes your shield recharge faster ([Combat](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Heft adds to your hull.
 - **Healing.** Healing makes the heals of your own gear stronger: the repair of your Repair Drone, an Emergency Repair, and the Heal Pod, Channel Heal and Channel Shield you use ([Abilities](/wiki/03-Mechanics/Abilities.md#pilot-skills)). On the Miyuki, those three abilities also wait less before the next use. It trains on the hull your heals restore; healing a ship in a safe zone does not count. The Support Rocket always heals the same fixed amount, at any level, and still pays Healing XP.
-- **Cloaking.** Stealth shortens the wait after a cloak ends, for a Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) and for the Chameleon ([Abilities](/wiki/03-Mechanics/Abilities.md)). It trains on the seconds you spend cloaked; none count in a safe zone, or while you give no orders and your ship is not flying to the place you sent it (a flight counts for up to 5 minutes after your last order).
+- **Cloaking.** Stealth shortens the wait after a cloak ends, for a Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) and for the Chameleon ([Abilities](/wiki/03-Mechanics/Abilities.md)). It trains on the seconds you spend cloaked; none count in a safe zone. Any flight counts, with no order needed, even while something carries your ship; a ship that stays where it is counts only while you give orders.
 - **Abilities.** Reflex shortens the cooldown of your abilities and Tactics makes them last longer ([Abilities](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotage strengthens the poisons.
 - **Mines.** Sabotage adds to the damage of a Mine, and Marksmanship throws it faster and farther ([Extras](/wiki/06-Items/Extras.md#mine)).
 - **Speed.** Thruster theory adds to your speed, on top of the engines and an Afterburner ([Speed](/wiki/03-Mechanics/Speed.md)). It also softens a slow: a Freeze Rocket or the Slow of a Recon takes less of your speed.
@@ -161,12 +161,13 @@ The table lists what pays XP, stat by stat. The XP is for each unit of what is n
 | **Marksmanship** (Reflex) | Each hit of a volley fired with ammo other than plain x1 (×1.5 for the first 10 min of each kind of ammo in a clock hour) | 0.1 | 3,000 hits an hour |
 |  | Each hit of a Mine, and each second an enemy spends in your Energetic Wall | 0.1 |  |
 | **Sabotage** (Reflex) | Each hit of a Mine, and each second an enemy spends in your Energetic Wall | 0.5 | 1,200 XP an hour |
-|  | Each second a poison of yours runs on an enemy | 0.05 |  |
+|  | Each second a poison of yours runs on an enemy | 0.3333 |  |
+|  | Each Mine you throw (paid once, when the throw is taken) | 5 |  |
 | **Evasion** (Reflex) | Each hostile attack on you that misses or is dodged | 1 | 600 XP an hour |
 | **Tactics** (Reflex) | Each ability you press with a hostile in laser range | 2 | 600 XP an hour |
 | **Shields Tech** (Grit) | Each 1% of your maximum shield that enemy hits take | 0.2 | 300 XP an hour |
 | **Healing** (Heft) | Each 1% of a ship's maximum hull that a heal of yours restores | 0.2 | 300 XP an hour |
-| **Stealth** (Reflex) | Each second you spend cloaked with an order given in the last 1 min or while your ship flies to the place you sent it (up to 5 min after your last order), outside the safe zones | 0.1 | None |
+| **Stealth** (Reflex) | Each second you spend cloaked with an order given in the last 1 min or while your ship is flying, outside the safe zones | 0.1 | None |
 | **Radiation tech** (Grit) | Each second inside a radiation band | 0.2 | None |
 |  | Each 1% of your maximum hull the radiation takes | 1 |  |
 | **Thruster theory** (Heft) | Each second flown above 80% of your ship's speed, twice as much under an Afterburner | 0.1 | None |
@@ -175,7 +176,7 @@ The table lists what pays XP, stat by stat. The XP is for each unit of what is n
 | **Extraction** (Instinct) | Each resource unit your Skylab makes, paid when you collect | 0.1 | None |
 | **Logistics** (Heft) | Each resource unit you deposit into the Skylab bank | 0.05 | None |
 | **Fabrication** (Reflex) | Each second of craft time you complete, paid when you collect | 0.1 | None |
-| **Commerce** (Instinct) | Each trade in the Auction or the Shop, counted as the common logarithm of 1 plus its worth in credits (a Thulium is worth what the Auction values it at) | 2 | 600 XP an hour |
+| **Commerce** (Instinct) | Each 10,000 credits of the worth of a trade in the Auction or the Shop, counting at most 1,000,000 credits for one trade (a Thulium is worth what the Auction values it at) | 1 | 600 XP an hour |
 
 <!-- skills-xp:end -->
 
@@ -201,7 +202,7 @@ A level costs more XP than the one before it, by a fixed share, so the first lev
 
 ## The Pilot Skills page
 
-The **Pilot Skills** page is a page of the station, with a row of its own in the sidebar. It is one sheet of the whole tree: the attributes and the five groups of skills are **cards** laid side by side (three on a wide screen, fewer on a narrow one; when the sheet has room for four columns, Combat's six skills stand in two columns inside their card). A skill is a line with a glyph on a tile at the left, its name, and its level in a **ring** at the right edge that fills as the XP of the level does. The tile and the ring wear the colour of the attribute that governs the skill (Heft green, Grit blue, Reflex gold, Instinct violet), so the tree can be read off the colours. A skill that has earned no XP yet is grey, with a dash for its level in an empty ring (Laser tech and Rocket tech always show theirs). Rest the pointer on a line to see what the skill does, which attribute governs it or which skills it trains, its XP and what makes it grow; the attribute that governs it, or the skills it trains, light up while you do.
+The **Pilot Skills** page is a page of the station, the first tab of the **Pilot** row in the sidebar. It is one sheet of the whole tree: the attributes and the five groups of skills are **cards** laid side by side (three on a wide screen, fewer on a narrow one; when the sheet has room for four columns, Combat's six skills stand in two columns inside their card). A skill is a line with a glyph on a tile at the left, its name, and its level in a **ring** at the right edge that fills as the XP of the level does. The tile and the ring wear the colour of the attribute that governs the skill (Heft green, Grit blue, Reflex gold, Instinct violet), so the tree can be read off the colours. A skill that has earned no XP yet is grey, with a dash for its level in an empty ring (Laser tech and Rocket tech always show theirs). Rest the pointer on a line to see what the skill does, which attribute governs it or which skills it trains, its XP and what makes it grow; the attribute that governs it, or the skills it trains, light up while you do.
 
 The details of a skill are the same words, the XP bar, and a slider to preview any level from 1 to the last, with a small table of what the skill changes at level 1, at your level now, at the level you preview and at the last level. **On a page wide enough** (the two halves of the details then stand side by side) the details of the selected skill are always at the foot of the page: the first skill of the sheet until you click another, then the one you clicked. A click selects, there is no close button, and Esc does not close it. **On a narrower page, and in the flight window,** a click on a line opens the details as a strip under its row of cards instead, one skill at a time: click the line again, use the close button or press Esc to put it away. The row in the sidebar carries a badge when a skill has levelled since you last opened the page, and a card in the Boosters window sums up what your skills change.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ac91029328d1c571 -->
+<!-- wiki-i18n source: 741f6d447e64e731 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -190,7 +190,7 @@ A Múzeum az oldal ötödik nézete, a Kutatás mellett. Itt vannak a **részek*
 
 - **Egy kártya minden ilyen bejegyzéshez**, amelyet megnyitottál, amelyből kikutattál egy részt, vagy amelynek egy részét magadnál hordod, a kalauz sorrendjében, szakaszokban aszerint, hol élnek az idegenek (a cégek szektorai, a rajok, a Dormant Swamp, a klán-őrzők, a klán-kazamaták, a szóló kapuk, Davidski és a Deep Void). A kártya mutatja az idegen képét és nevét a szintjének betűjével (β Goombah; a korona főellenséget jelöl), egy címkét a jelenlegi bónuszoddal, öt nyílást, a „Kikutatott részek 2 / 5” feliratot, a jelenlegi bónuszt („+15 % sebzés e faj ellen”) és azt, amit a következő rész ad („Következő rész: +18,3 %”; „A készlet teljes.”, ha mind az öt megvan).
 - **Egy nyílást** a képe mutat, soha nem csak a színe: a kikutatott rész arany lap egy csonttal, a nálad lévő, még ki nem kutatott rész arany körvonal egy csonttal és a darabszámával (kutasd ki a Xenolabban), a még meg nem talált rész üres körvonal, az a rész pedig, amelyet a szkennered nem találhat meg, egy **II** jelű zár: Organic Scanner II kell hozzá. Az Organic Scanner I csak az 1. és 2. részt találja meg; a II mind az 5 részt, a 3-5. részt pedig egyedül ő.
-- **Fent** látod a megnyitott bejegyzéseket, a kikutatott részeket („Kikutatott részek: 4 / 20”), a rakteredben lévő részeket („A rakteredben: 2”), a teljes készleteidet és annak a hajónak az Organic Scannerét, amellyel repülsz (dokkolva azét, amellyel az aktív konfigurációd indulna; ha nincs beszerelve: nem esik rész). Alatta a névkereső, a csoport legördülő listája és a szűrők: **Mind**, **Van része** és **Hiányos**.
+- **Fent** látod a megnyitott bejegyzéseket, a kikutatott részeket („Kikutatott részek: 4 / 20”), a rakteredben lévő részeket („A rakteredben: 2”), a teljes készleteidet és annak a hajónak az Organic Scannerét, amellyel repülsz (dokkolva azét, amellyel az aktív konfigurációd repülne; ha nincs beszerelve: nem esik rész). Alatta a névkereső, a csoport legördülő listája és a szűrők: **Mind**, **Van része** és **Hiányos**.
 - **Egy Deep Void térképen** minden részhez Organic Scanner II kell, az első kettőhöz is, amelyeket a kártya a Scanner I számára nyitottnak mutat: a kártyák azt mondják meg, mit kérnek a többi térképek.
 
 ## A híd és a 2. Mag {#the-bridge-and-core-2}
@@ -344,7 +344,7 @@ A Trófeaterem megőrzi, amit a Skylabod lelövései hoznak, amíg át nem vesze
 
 - **Mit tart**: kreditet, Thuliumot, tapasztalatot, becsületet és a lelövések zsákmányát.
 - **A kapacitás** **zsákmánytételben** van számolva: csak a zsákmány foglal helyet. A kredit, a Thulium, a tapasztalat és a becsület egyet sem, bármennyit hoznak is a lelövések (a 0.4.27 óta; korábban egy lelövés fejpénze töltötte a termet). Az 1. szinten 1 300 tételt tart, a 20. szinten 91 000-et. Egy Seeker lelövésenként nagyjából egy tételt hoz, így a terem nagyjából tízszer lassabban telik meg, mint korábban.
-- **Tele**: a teli terem miatt a Skylab **abbahagyja a tüzelést**: semmit sem lő le, fizet vagy számol, és lőszert sem fogyaszt, amíg át nem veszed (a hajótest tovább regenerálódik). Egy üzenet, egy felugró értesítés, egy borostyánszínű **Terem tele** jelvény az állomás sávján, egy értesítés a Skylab oldalon és az oldalsáv Skylab-sorának tippje jelzi, abban a pillanatban, amikor megtelik, akkor is, amikor a Skylab úton van.
+- **Tele**: a teli terem miatt a Skylab **abbahagyja a tüzelést**: semmit sem lő le, fizet vagy számol, és lőszert sem fogyaszt, amíg át nem veszed (a hajótest tovább regenerálódik). Egy üzenet, egy felugró értesítés, egy borostyánszínű **Terem tele** jelvény az állomás sávján, egy értesítés a Skylab oldalon és az oldalsáv Műhely-sorának tippje jelzi, abban a pillanatban, amikor megtelik, akkor is, amikor a Skylab úton van.
 - **Begyűjtés** az Univerzum ablakban, leszállt hajóval: a kredit és a Thulium a számládra, a tapasztalat és a becsület a pilótádhoz, a zsákmány a készletedbe kerül. Két egyidejű begyűjtés egyszer fizet.
 - **A zsákmányt** minden lelövéshez az idegen ejtéseiből sorsolják, soha Dark Matter, Ancient Control Unit, N.I.K.E. vagy N.U.K.E. nem lehet benne. **Nem eladható**: nem adható el az [Aukción](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energia**: 20 az 1. szinten, szintenként 10%-kal növekedve. Kikapcsolható, de nem addig, amíg a Skylab úton van.
@@ -507,7 +507,7 @@ A Skylabnak van egy **hajótestje**, egy életpontkészlete, amely **óránként
 
 - **Megsemmisült**: amikor a hajótest elfogy, a Skylab ott semmisül meg, ahol állt, abban a pillanatban, és az út véget ér. Amit a Trófeaterem tartott, az benne marad. Az állomás minden termelője megáll attól a pillanattól: a farmok, a gyűjtők, a Nyomtató, a Gyár és az Ércrakodó semmit sem termel, a Kovácsműhely nem kezd új tételt, a Kutatóközpont pedig új kutatást (a már futó tétel vagy kutatás megy tovább), és a radar szkennelései állnak.
 - **Javítás**: nyomd meg a **Javítás** gombot az Univerzum ablakban. Ingyenes, és **60 másodpercig** tart; utána a hajótest egész, és a Skylab visszakerül abba a cellába, ahol az útja kezdődött. A termelés a javítás végétől indul újra. Semmi nem vész el, csak az idő.
-- **Üzenetek**: a Skylab oldala értesítést és egy jelvényt mutat az állomás sávján, amíg a Skylab megsemmisült vagy javítás alatt áll, és az oldalsáv Skylab-sorának tippje is jelzi.
+- **Üzenetek**: a Skylab oldala értesítést és egy jelvényt mutat az állomás sávján, amíg a Skylab megsemmisült vagy javítás alatt áll, és az oldalsáv Műhely-sorának kártyája is jelzi.
 
 ### Beszerelés és lőszer {#fits-and-ammunition}
 
@@ -695,7 +695,7 @@ Minden farmnak és gyűjtőnek van egy tárolója nagyjából 72 órányi termel
 - **Pilótaképességek**: a begyűjtés azt fizeti ki, amennyit az órák az éppen meglévő képességeiddel érnek. Az **Extraction** növeli azt, amit a farmok, a gyűjtők, a Lőszernyomtató és a Rakétagyár termel, az **Instinct** a két gyűjtő ércét még tovább növeli, a **Logistics** pedig megnöveli az Erőforrás-raktár bankjának befogadóképességét.
 - **Trófeaterem**: az Univerzum ablakban gyűjtöd be, leszállt hajóval: a kredit és a Thulium a számládra, a tapasztalat és a becsület a pilótádhoz, a zsákmány a készletedbe kerül. Megtartja, amit tart, amíg be nem gyűjtöd, de a teli terem miatt a Skylab abbahagyja a tüzelést (lásd: [Trófeaterem](#trophies-bay)).
 - **Mindent begyűjt** mindent egyszerre elvisz, a kikapcsolt és a fejlesztés alatt álló modulokat is, de a Trófeatermet nem, azt az Univerzum ablakban gyűjtöd be.
-- Egy **(!)** jelvény mutatja a kiüríthető, tele tárolót és a Kovácsműhelyben várakozó lemezeket a Skylab oldalon és az oldalsáv Skylab feliratú sorában.
+- Egy **(!)** jelvény mutatja a kiüríthető, tele tárolót és a Kovácsműhelyben várakozó lemezeket a Skylab oldalon és az oldalsáv Műhely feliratú sorában.
 
 ### A wipe {#the-wipe}
 

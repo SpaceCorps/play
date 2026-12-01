@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Pilotfärdigheter -->
 # Pilotfärdigheter {#pilot-skills}
 
@@ -124,7 +124,7 @@ Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer
 - **Raketer.** Raketteknik ändrar skadan i varje raket och chansen att en blir en blindgångare ([Raketteknik](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Att ta träffar.** Seghet tar en andel av varje träff du får, Undanmanöver ökar chansen att en direktträff inte gör något, och Sköldteknik ökar den andel av en träff som dina sköldar tar och får din sköld att laddas upp snabbare ([Strid](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Tyngd ökar ditt skrov.
 - **Läkning.** Läkning gör läkningen från din egen utrustning starkare: reparationen från din Repair Drone, en Emergency Repair samt den Heal Pod, Channel Heal och Channel Shield du använder ([Förmågor](/wiki/03-Mechanics/Abilities.md#pilot-skills)). På Miyuki väntar de tre förmågorna också kortare mellan två användningar. Den tränas av skrovet som dina läkningar återställer; att läka ett skepp i en säker zon räknas inte. Support Rocket läker alltid samma fasta mängd, på alla nivåer, och ger ändå XP för Läkning.
-- **Kamouflage.** Smygande förkortar väntan när ett kamouflage tar slut, både för en Cloaking CPU ([Extrautrustning](/wiki/06-Items/Extras.md#cloaking-cpu)) och för Chameleon ([Förmågor](/wiki/03-Mechanics/Abilities.md)). Den tränas av de sekunder du är kamouflerad; ingen räknas i en säker zon eller medan du inte ger några order och ditt skepp inte flyger till platsen du skickade det till (en flygning räknas i upp till 5 minuter efter din senaste order).
+- **Kamouflage.** Smygande förkortar väntan när ett kamouflage tar slut, både för en Cloaking CPU ([Extrautrustning](/wiki/06-Items/Extras.md#cloaking-cpu)) och för Chameleon ([Förmågor](/wiki/03-Mechanics/Abilities.md)). Den tränas av de sekunder du är kamouflerad; ingen räknas i en säker zon. All flygning räknas, utan att du behöver ge order, också medan något drar med ditt skepp; ett skepp som står kvar räknas bara medan du ger order.
 - **Förmågor.** Reflexer förkortar nedkylningen av dina förmågor och Taktik får dem att vara längre ([Förmågor](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotage förstärker gifterna.
 - **Mine.** Sabotage ökar skadan av en Mine, och Skytte kastar den snabbare och längre ([Extrautrustning](/wiki/06-Items/Extras.md#mine)).
 - **Hastighet.** Thrusterteori lägger till din hastighet, utöver motorerna och en Afterburner ([Hastighet](/wiki/03-Mechanics/Speed.md)). Den dämpar också en nedbromsning: en Freeze Rocket eller en Recons Slow tar mindre av din hastighet.
@@ -163,12 +163,13 @@ Tabellen listar vad som betalar XP, värde för värde. XP:n gäller för varje 
 | **Skytte** (Reflexer) | Varje träff av en salva avfyrad med annan ammunition än vanlig x1 (×1,5 under de första 10 min av varje ammunitionstyp i en klocktimme) | 0,1 | 3 000 träffar i timmen |
 |  | Varje träff av en Mine, och varje sekund en fiende tillbringar i din Energetic Wall | 0,1 |  |
 | **Sabotage** (Reflexer) | Varje träff av en Mine, och varje sekund en fiende tillbringar i din Energetic Wall | 0,5 | 1 200 XP i timmen |
-|  | Varje sekund ett gift från dig verkar på en fiende | 0,05 |  |
+|  | Varje sekund ett gift från dig verkar på en fiende | 0,3333 |  |
+|  | Varje Mine du kastar (betalas en gång, när kastet tas emot) | 5 |  |
 | **Undanmanöver** (Reflexer) | Varje fientlig attack mot dig som missar eller väjs för | 1 | 600 XP i timmen |
 | **Taktik** (Reflexer) | Varje förmåga du trycker på med en fiende inom laserräckvidd | 2 | 600 XP i timmen |
 | **Sköldteknik** (Seghet) | Varje 1 % av din maximala sköld som fiendens träffar tar | 0,2 | 300 XP i timmen |
 | **Läkning** (Tyngd) | Varje 1 % av ett skepps maximala skrov som en läkning av dig återställer | 0,2 | 300 XP i timmen |
-| **Smygande** (Reflexer) | Varje sekund du är kamouflerad med en order given de senaste 1 min eller medan ditt skepp flyger till platsen du skickade det till (upp till 5 min efter din senaste order), utanför säkra zoner | 0,1 | Ingen |
+| **Smygande** (Reflexer) | Varje sekund du är kamouflerad med en order given de senaste 1 min eller medan ditt skepp flyger, utanför säkra zoner | 0,1 | Ingen |
 | **Strålningsteknik** (Seghet) | Varje sekund inne i ett strålningsband | 0,2 | Ingen |
 |  | Varje 1 % av ditt maximala skrov som strålningen tar | 1 |  |
 | **Thrusterteori** (Tyngd) | Varje sekund flugen över 80 % av ditt skepps hastighet, dubbelt så mycket under en Afterburner | 0,1 | Ingen |
@@ -177,7 +178,7 @@ Tabellen listar vad som betalar XP, värde för värde. XP:n gäller för varje 
 | **Utvinning** (Instinkt) | Varje resursenhet din Skylab tillverkar, betald när du samlar in | 0,1 | Ingen |
 | **Logistik** (Tyngd) | Varje resursenhet du sätter in i Skylab-banken | 0,05 | Ingen |
 | **Tillverkning** (Reflexer) | Varje sekund tillverkningstid du slutför, betald när du samlar in | 0,1 | Ingen |
-| **Handel** (Instinkt) | Varje affär på Auktionen eller i butiken, räknad som tiologaritmen av 1 plus dess värde i krediter (ett Thulium är värt vad Auktionen värderar det till) | 2 | 600 XP i timmen |
+| **Handel** (Instinkt) | Varje 10 000 krediter av värdet på en affär på Auktionen eller i butiken, och högst 1 000 000 krediter räknas för en affär (ett Thulium är värt vad Auktionen värderar det till) | 1 | 600 XP i timmen |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ En nivå kostar mer XP än den förra, med en fast andel, så de första nivåer
 
 ## Sidan Pilotfärdigheter {#the-pilot-skills-page}
 
-Sidan **Pilotfärdigheter** är en sida i stationen, med en egen rad i sidofältet. Den är ett blad över hela trädet: attributen och de fem grupperna av färdigheter är **kort** som ligger bredvid varandra (tre på en bred skärm, färre på en smal; när bladet har plats för fyra kolumner står Strids sex färdigheter i två kolumner inne i sitt kort). En färdighet är en rad med en symbol på en bricka till vänster, dess namn och dess nivå i en **ring** vid högra kanten som fylls på i takt med att nivåns XP växer. Brickan och ringen har färgen hos det attribut som styr färdigheten (Tyngd grön, Seghet blå, Reflexer guld, Instinkt violett), så trädet går att läsa av på färgerna. En färdighet som ännu inte har tjänat någon XP är grå, med ett streck som nivå i en tom ring (Laserteknik och Raketteknik visar alltid sin nivå). Håll pekaren över en rad för att se vad färdigheten gör, vilket attribut som styr den eller vilka färdigheter den tränar, dess XP och vad som får den att växa; under tiden lyser det attribut som styr den, eller de färdigheter den tränar, upp.
+Sidan **Pilotfärdigheter** är en sida i stationen, den första fliken på raden **Pilot** i sidofältet. Den är ett blad över hela trädet: attributen och de fem grupperna av färdigheter är **kort** som ligger bredvid varandra (tre på en bred skärm, färre på en smal; när bladet har plats för fyra kolumner står Strids sex färdigheter i två kolumner inne i sitt kort). En färdighet är en rad med en symbol på en bricka till vänster, dess namn och dess nivå i en **ring** vid högra kanten som fylls på i takt med att nivåns XP växer. Brickan och ringen har färgen hos det attribut som styr färdigheten (Tyngd grön, Seghet blå, Reflexer guld, Instinkt violett), så trädet går att läsa av på färgerna. En färdighet som ännu inte har tjänat någon XP är grå, med ett streck som nivå i en tom ring (Laserteknik och Raketteknik visar alltid sin nivå). Håll pekaren över en rad för att se vad färdigheten gör, vilket attribut som styr den eller vilka färdigheter den tränar, dess XP och vad som får den att växa; under tiden lyser det attribut som styr den, eller de färdigheter den tränar, upp.
 
 Detaljerna för en färdighet är samma ord, XP-fältet och ett reglage för att förhandsvisa vilken nivå som helst från 1 till den sista, med en liten tabell över vad färdigheten ändrar på nivå 1, på din nivå nu, på nivån du förhandsvisar och på den sista nivån. **På en tillräckligt bred sida** (detaljernas två halvor står då sida vid sida) står detaljerna för den valda färdigheten alltid längst ner på sidan: bladets första färdighet tills du klickar på en annan, sedan den du klickade på. Ett klick väljer, det finns ingen stängknapp och Esc stänger dem inte. **På en smalare sida och i flygfönstret** öppnar ett klick på en rad i stället detaljerna som en remsa under dess rad av kort, för en färdighet i taget: klicka på raden igen, använd stängknappen eller tryck på Esc för att lägga undan den. Raden i sidofältet får ett märke när en färdighet har stigit i nivå sedan du senast öppnade sidan, och ett kort i Boosters-fönstret sammanfattar vad dina färdigheter ändrar.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7eff93dbf21a42a1 -->
+<!-- wiki-i18n source: 611f765de763d43a -->
 <!-- wiki-i18n title: Kara delik -->
 # Kara delik {#the-black-hole}
 
@@ -35,10 +35,10 @@ Kara delik sezon boyunca aynı boyutta değildir. [Evren sıfırlamasından](/wi
 
 Değişmeyen şey, içeri giden yolun aynı payındaki sertliktir: delik 1,8 katındayken merkezden 3.600 birim uzaktaki bir gemi, normal bir günde merkezden 2.000 birim uzaktaki bir geminin hissettiğini hisseder (saniyede 96 birim çekim ve saniyede gövdesinin %2’si). Büyümüş delik daha güçlü değil, daha geniştir; bir geminin onu geçmesi 1,8 kat uzun sürer. Her geminin dönüşü olmayan noktası 1,8 kat daha uzaktadır. Bu sayfadaki tüm mesafeler normal boyuta aittir: büyümüş deliği okumak için onları deliğin boyutuyla çarp.
 
-- **Nasıl görürsün.** Son 72 saat boyunca Dashboard’un en üstünde bir kart, uçuş görünümünde de kara deliğin üstünde bir etiket sıfırlamaya kadar geri sayar (“Evren sıfırlamasına 1g 05:12:33 kaldı”) ve deliğin şu anda boyutunun kaç katı olduğunu söyler; son beş dakikada sıfırlamanın kendi geri sayımı devralır. Mini haritanın ipucu, deliğin şu anki boyutundaki halkaları adlandırır.
+- **Nasıl görürsün.** Son 72 saat boyunca Ana sayfada bir kart, uçuş görünümünde de kara deliğin üstünde bir etiket sıfırlamaya kadar geri sayar (“Evren sıfırlamasına 1g 05:12:33 kaldı”) ve deliğin şu anda boyutunun kaç katı olduğunu söyler; son beş dakikada sıfırlamanın kendi geri sayımı devralır. Mini haritanın ipucu, deliğin şu anki boyutundaki halkaları adlandırır.
 - **Ne zaman.** Boyut yalnızca sezonun saatine bağlıdır, bu yüzden her dünyada aynıdır. Bir yönetici sezonu bir günde tuttuğu sürece hiçbir şey planlanmaz ve delik normal boyutunda kalır; sezon günü kaydırılırsa delik hemen onu izler; sonraki sezon normal bir delikle başlar.
 - **Portallar.** `DS-4`’ün köşelerindeki iki portal, merkezden 17.000 birim uzakta, ve üstteki portal, merkezden 8.000 birim uzakta, büyümüş radyasyonun (7.200) ve yönlendirme halkasının (7.560) bile dışında kalır. Üstteki portaldan bir köşe portalına giden rota merkeze 5.472 birime kadar yaklaşır ve sıfırlamadan yaklaşık 50 saat önceden itibaren radyasyonun içindedir; iki köşe portalı arasındaki rota (en yakın noktada 8.000 birim) boş kalır.
-- **Sektörün geri kalanı.** Uzaylılar yönlendirme halkasının içinde asla avlanmaz, dolaşmaz ya da belirmez; bu yüzden halkanın önünde sürülürler ve içine hiçbir şey bırakılmaz; 1,8 katında halka sektörün yaklaşık üçte birini kaplar. Oyundan büyümüş radyasyonun içinde, çekimin dışında çıkan bir pilot, haritanın halkanın dışındaki en yakın boş yerinde geri döner. Olay ufkunun ya da radyasyonun ulaştığı bir uzaylı, bir gemi gibi yok edilir. Halkayı kesecek bir hareket emri halkanın çevresinden dolaştırılır; halkanın içinde biten bir emir verildiği gibi uçulur.
+- **Sektörün geri kalanı.** Uzaylılar yönlendirme halkasının içinde asla avlanmaz, dolaşmaz ya da belirmez; bu yüzden halkanın önünde sürülürler ve içine hiçbir şey bırakılmaz; 1,8 katında halka sektörün yaklaşık üçte birini kaplar. Oyundan büyümüş radyasyonun içinde, çekimin dışında çıkan bir pilot, haritanın halkanın dışındaki en yakın boş yerinde geri döner. Olay ufkunun ya da radyasyonun ulaştığı bir uzaylı, bir gemi gibi yok edilir; yalnız gövdesi 1.000.000 puanı aşan bir uzaylı (bir boss, Delta Crystalys) hiç radyasyon almaz (çekim ve olay ufku onu yine de alır). Halkayı kesecek bir hareket emri halkanın çevresinden dolaştırılır; halkanın içinde biten bir emir verildiği gibi uçulur.
 
 ## Radyasyon {#radiation}
 

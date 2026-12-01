@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: İstatistikler -->
 # İstatistikler {#statistics}
 
-**İstatistikler** sayfası (**Topluluk › İstatistikler**) senin kaydındır. Şu anda içinde uçtuğun sıfırlamada neler yaptığını, tüm sıfırlamalarında birlikte neler yaptığını, biten her sıfırlamada neler yaptığını ve **Günlük** bölümünde pilotuna neler olduğunun bir güncesini gösterir. Bölümler üstteki bir çubukta durur: **Genel bakış**, **Günlük**, **Sıralama**, **Şeref Salonu** ve **Sektör istihbaratı**. Çubuğun sağ ucundaki düğme bölümü yeniden getirir.
+**İstatistikler** sayfası (**Pilot › İstatistikler**) senin kaydındır. Şu anda içinde uçtuğun sıfırlamada neler yaptığını, tüm sıfırlamalarında birlikte neler yaptığını, biten her sıfırlamada neler yaptığını ve **Günlük** bölümünde pilotuna neler olduğunun bir güncesini gösterir. Bölümler üstteki bir çubukta durur: **Genel bakış**, **Günlük**, **Sıralama**, **Şeref Salonu** ve **Sektör istihbaratı**. Çubuğun sağ ucundaki düğme bölümü yeniden getirir.
 
 ## Bu sıfırlama, Toplam ve Önceki sıfırlamalar {#this-wipe-total-and-past-wipes}
 

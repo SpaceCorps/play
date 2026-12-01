@@ -737,7 +737,7 @@ Bir partinin cevheri tüm parti için hesaplanır, yukarı yuvarlanır ve parti 
 
 **Nasıl elde edilir**
 
-- **Görevler**: Angler Tuzağı (günlük kontrat) 12; Işığı Koru (günlük kontrat) 8; Leviathan Avı (günlük kontrat) 12; Yolu Aydınlat (günlük kontrat) 8; Mite Temizliği (günlük kontrat) 8; Yuva Temizliği (günlük kontrat) 5; Revenant Avı (günlük kontrat) 8; Shade Avı (günlük kontrat) 12; Snuffer Temizliği (günlük kontrat) 5; Void Ayıklaması (günlük kontrat) 5.
+- **Görevler**: Angler Tuzağı (günlük kontrat) 18; Takımyıldız (günlük kontrat) 12; Sahte Işıklar (günlük kontrat) 18; Ağır Uykucular (günlük kontrat) 12; Işığı Koru (günlük kontrat) 12; Leviathan Avı (günlük kontrat) 18; Yolu Aydınlat (günlük kontrat) 12; Uzun Devriye (günlük kontrat) 8; Mite Temizliği (günlük kontrat) 12; Yuva Temizliği (günlük kontrat) 8; Revenant Avı (günlük kontrat) 12; Shade Avı (günlük kontrat) 18; Snuffer Temizliği (günlük kontrat) 8; Void Ayıklaması (günlük kontrat) 8.
 - **Kara delik**: Tehlike Sektörü 4’ün ortasındaki kara deliğin olay ufkunu geçen bir [N.I.K.E.](/wiki/06-Items/Rockets.md) roketi yutulur ve delik, bölgesinin kenarında, merkezinden 3.050 ile 3.950 birim uzaklıkta, her biri en fazla 1 içeren sandıklarda **1, 2 veya 3** Dark Matter geri verir (ortalama 2). Sandıklar 60 saniye boyunca senin ve klanınındır, 240 saniye kalır. Yolunda bir gemiye rastlayan N.I.K.E. onun yerine o gemiye çarpar ve harcanır. Bkz. [Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md) ve [Kara Delik](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - Dormant Swamp uzaylısı **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)**: sezonun 11. gününden itibaren kutularının {{guide:spoils.box.chance=Dark Matter@Inert Mass}} kadarında {{guide:spoils.box.amount=Dark Matter@Inert Mass}} bulunur. Bataklığın topları altında yaşar.
 - **Bunun dışında**: Mağaza’da satılmaz.
@@ -759,7 +759,7 @@ Bir partinin cevheri tüm parti için hesaplanır, yukarı yuvarlanır ve parti 
 
 **Nasıl elde edilir**
 
-- **Görevler**: Kara Kutular (5. seviye) 1; İlk Işık (5. seviye) 1; Duvarların İçinde (5. seviye) 1; Yanık Tut (5. seviye) 1; Fenerci (5. seviye) 1; Fener Günlüğü (5. seviye) 1; Boğulanlar (5. seviye) 1; Son Kayıt (5. seviye) 1; Uzun Yüzüş (5. seviye) 1; Boğaz (5. seviye) 1; Angler Tuzağı (günlük kontrat) 1; Leviathan Avı (günlük kontrat) 1; Shade Avı (günlük kontrat) 1.
+- **Görevler**: Kara Kutular (5. seviye) 1; İlk Işık (5. seviye) 1; Duvarların İçinde (5. seviye) 1; Yanık Tut (5. seviye) 1; Fenerci (5. seviye) 1; Fener Günlüğü (5. seviye) 1; Boğulanlar (5. seviye) 2; Son Kayıt (5. seviye) 2; Uzun Yüzüş (5. seviye) 2; Boğaz (5. seviye) 1; Angler Tuzağı (günlük kontrat) 1; Sahte Işıklar (günlük kontrat) 1; Leviathan Avı (günlük kontrat) 1; Shade Avı (günlük kontrat) 1.
 - **Montaj**: 5 Dark Matter, 1 Orvium Reinforced Plate ve 1 Velkonite Reinforced Plate ile preslenir; maliyet: 250 Thulium ve 120 saniye. Uzaylılar bunu düşürmez.
 - **Bunun dışında**: Mağaza’da satılmaz.
 
@@ -1074,7 +1074,7 @@ Deneyim ve onur para değil, puandır: bunlarla hiçbir şey satın alınmaz. De
 Bunlar yeterli güç alan bir istasyonun üretim hızlarıdır: güç açığı her çiftliği ve toplayıcıyı durdurur ve bir modül, Çekirdek seviyesinin üzerine yükseltilemez; Çekirdek 20. seviyede durur (bkz. [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **[Klan](/wiki/03-Mechanics/Clans.md) ödemeleri**: bir klanın liderleri klan bankasından üyelerine kredi ödeyebilir.
-- **Bonus kodları**: bir etkinlikte ya da Discord sunucumuzda dağıtılan bir kod kredi, ayrıca malzeme, ekipman, booster ya da gemi de verebilir. Kodu Thulium sayfasındaki Bonus kodu kartına gir; her kod pilot başına yalnızca bir kez çalışır.
+- **Bonus kodları**: bir etkinlikte ya da Discord sunucumuzda dağıtılan bir kod kredi, ayrıca malzeme, ekipman, booster ya da gemi de verebilir. Kodu Destek › Premium altındaki Bonus kodu kartına gir (Steam ve telefon sürümlerinde Destek › Bonus kodu); her kod pilot başına yalnızca bir kez çalışır.
 
 **Ne işe yarar**
 
@@ -1106,7 +1106,7 @@ Bunlar yeterli güç alan bir istasyonun üretim hızlarıdır: güç açığı 
 
 Bunlar yeterli güç alan bir istasyonun üretim hızlarıdır: güç açığı her çiftliği ve toplayıcıyı durdurur ve bir modül, Çekirdek seviyesinin üzerine yükseltilemez; Çekirdek 20. seviyede durur (bkz. [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Bonus kodları**: bir etkinlikte ya da Discord sunucumuzda dağıtılan bir kod Thulium, ayrıca malzeme, ekipman, booster ya da gemi de verebilir. Kodu Thulium sayfasındaki Bonus kodu kartına gir; her kod pilot başına yalnızca bir kez çalışır.
+- **Bonus kodları**: bir etkinlikte ya da Discord sunucumuzda dağıtılan bir kod Thulium, ayrıca malzeme, ekipman, booster ya da gemi de verebilir. Kodu Destek › Premium altındaki Bonus kodu kartına gir (Steam ve telefon sürümlerinde Destek › Bonus kodu); her kod pilot başına yalnızca bir kez çalışır.
 
 **Ne işe yarar**
 

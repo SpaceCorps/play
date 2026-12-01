@@ -120,7 +120,7 @@ Under 3 s avfyrar den 4 / 6 / 8 (β / γ / δ) [Rivet-raketer](/wiki/06-Items/R
 
 ### Slöja {#veil}
 
-Under 6 s / 8 s (γ / δ) kan ett skepp längre bort än 700 enheter från den inte låsa på den, och ett lås den hade går förlorat. Närmare än så syns den som vanligt. Den fortsätter slåss, och en explosion skadar den fortfarande.
+Under 6 s / 8 s (γ / δ) kan ett skepp längre bort än 700 enheter från den inte låsa på den. Närmare än så syns den som vanligt. Ett lås som skeppet redan hade består, och skeppets lasrar håller elden tills skeppet är närmare eller Slöjan är över, och skjuter sedan själva igen. Den fortsätter slåss, och en explosion skadar den fortfarande.
 
 - **Varning**: ingen, den börjar genast.
 - **Ordet ovanför skeppet**: DÖLJER SIG

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7eff93dbf21a42a1 -->
+<!-- wiki-i18n source: 611f765de763d43a -->
 <!-- wiki-i18n title: Svart hål -->
 # Det svarta hålet {#the-black-hole}
 
@@ -35,10 +35,10 @@ Det svarta hålet är inte lika stort hela säsongen. Under de sista **72 timmar
 
 Det som inte ändras är hur hårt det är på samma andel av vägen in: ett skepp 3 600 enheter från mitten, med hålet på 1,8 gånger, känner det som ett skepp 2 000 enheter ut känner en vanlig dag (en dragning på 96 enheter i sekunden och 2 % av sitt skrov i sekunden). Det växta hålet är inte starkare, det är bredare, och ett skepp behöver 1,8 gånger så lång tid för att ta sig igenom det. Varje skepps punkt utan återvändo ligger 1,8 gånger så långt ut. Alla avstånd på den här sidan gäller normal storlek: multiplicera dem med hålets storlek för att läsa det växta hålet.
 
-- **Så ser du det.** Under de sista 72 timmarna har Dashboard ett kort överst, och flygvyn en etikett över det svarta hålet, som räknar ner till återställningen (”Universumet återställs om 1d 05:12:33”) och säger hur många gånger sin storlek hålet har just nu; under de sista fem minuterna tar återställningens egen nedräkning över. Minikartans verktygstips nämner ringarna i den storlek hålet har nu.
+- **Så ser du det.** Under de sista 72 timmarna har Hem ett kort, och flygvyn en etikett över det svarta hålet, som räknar ner till återställningen (”Universumet återställs om 1d 05:12:33”) och säger hur många gånger sin storlek hålet har just nu; under de sista fem minuterna tar återställningens egen nedräkning över. Minikartans verktygstips nämner ringarna i den storlek hålet har nu.
 - **När.** Storleken beror bara på säsongens klocka, så den är densamma i alla världar. Så länge en admin håller säsongen på en dag är inget schemalagt och hålet förblir i normal storlek; flyttas säsongsdagen följer hålet med direkt; nästa säsong börjar med ett normalt hål.
 - **Portalerna.** De två portalerna i hörnen av `DS-4`, 17 000 enheter från mitten, och portalen överst, 8 000 enheter från mitten, ligger utanför även den växta strålningen (7 200) och styrringen (7 560). Leden från portalen överst till en hörnportal kommer inom 5 472 enheter från mitten och ligger i strålningen från ungefär 50 timmar före återställningen; den mellan de två hörnportalerna (8 000 enheter vid sin närmaste punkt) förblir fri.
-- **Resten av sektorn.** Aliens jagar, strövar och dyker aldrig upp innanför styrringen, så de drivs ut framför den, och ingenting läggs ner innanför den; vid 1,8 gånger täcker den ungefär en tredjedel av sektorn. En pilot som lämnar spelet i den växta strålningen, utanför dragningen, kommer tillbaka på kartans närmaste lediga plats, utanför ringen. En alien som horisonten eller strålningen når förstörs, som ett skepp. En flyttorder som skulle korsa ringen styrs runt den; en order som slutar inne i ringen flygs som den gavs.
+- **Resten av sektorn.** Aliens jagar, strövar och dyker aldrig upp innanför styrringen, så de drivs ut framför den, och ingenting läggs ner innanför den; vid 1,8 gånger täcker den ungefär en tredjedel av sektorn. En pilot som lämnar spelet i den växta strålningen, utanför dragningen, kommer tillbaka på kartans närmaste lediga plats, utanför ringen. En alien som horisonten eller strålningen når förstörs, som ett skepp, utom att en alien med mer än 1 000 000 skrovpoäng (en boss, Delta Crystalys) inte tar någon strålning alls (dragningen och horisonten tar den ändå). En flyttorder som skulle korsa ringen styrs runt den; en order som slutar inne i ringen flygs som den gavs.
 
 ## Strålning {#radiation}
 

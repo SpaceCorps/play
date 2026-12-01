@@ -2,7 +2,7 @@
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak -->
 
-Every season has a **Daily Rewards calendar**: one gift for each day of the season, always ammo or rockets. At the station, press **Collect** and the day's gift is yours. The more days you collect, the more you get: four **chests** arrive at 7, 14, 21 and 28 collected days, and in the last three days of the season you can take the **Season prize**. A day you miss costs you that day's gift and nothing else. You find the calendar on the **Dashboard** (the **Daily rewards** card) and under **Season & Profile › Calendar**.
+Every season has a **Daily Rewards calendar**: one gift for each day of the season, always ammo or rockets. At the station, press **Collect** and the day's gift is yours. The more days you collect, the more you get: four **chests** arrive at 7, 14, 21 and 28 collected days, and in the last three days of the season you can take the **Season prize**. A day you miss costs you that day's gift and nothing else. You find the calendar on **Home** (the **Daily rewards** plate) and under **Pilot › Season › Calendar**.
 
 ## In One Minute
 
@@ -35,7 +35,7 @@ The card and the tab both say when the next reward opens **in your own time zone
 
 ## The Tiles
 
-The Calendar tab shows a grid with one tile for each day: the day number, the gift and a state in words. Every gift of the season is visible from the first day, so you can see what is coming. It also counts your days (for example "11 of 29 days collected") and says when the next chest comes. The Dashboard card shows today's gift and one **Collect** button.
+The Calendar tab shows a grid with one tile for each day: the day number, the gift and a state in words. Every gift of the season is visible from the first day, so you can see what is coming. It also counts your days (for example "11 of 29 days collected") and says when the next chest comes. The Daily rewards plate on Home shows today's gift and one **Collect** button.
 
 | State | What it means |
 | :--- | :--- |
@@ -46,7 +46,7 @@ The Calendar tab shows a grid with one tile for each day: the day number, the gi
 | **Opens in …** | A day to come. You can see its gift but not collect it yet. |
 | **Before you joined** | A day before your first sign-in. It can't be collected. |
 
-While a reward waits, a small **(!)** shows on **Season & Profile** in the sidebar and on **Return to Base** in flight, and one message at sign-in tells you (once for each day on each computer).
+While a reward waits, a small **(!)** shows on **Pilot** in the sidebar and on **Return to Base** in flight, and one message at sign-in tells you (once for each day on each computer).
 
 ## Grace and Missed Days
 
@@ -102,7 +102,7 @@ A new season is a new calendar. At the [Wipe](/wiki/03-Mechanics/Wipe-Timeline.m
 
 **If you join in the middle of a season,** the tiles before your first sign-in show **Before you joined** and can't be collected. The chests and the Season prize ask the same number of days from everybody, so a pilot who joins late can reach fewer of them. A pilot who first signs in on day 16 has 14 tiles left, so 14 days is the most they can collect: both of the first two chests and step 1 of the Season prize are in reach, step 2 (20 days) is not.
 
-**A calendar can start late too.** Usually it opens with the season. It can open later, for example when the game gains Daily Rewards in the middle of a season. Such a calendar has only the days that are left, and everything scales with it: one that opens on day 14 has 16 tiles ("of 16"), chests at 4, 8, 12 and 15 days collected, and Season prize steps at 6 and 11. The Dashboard card says on which day it opened. If fewer than 10 days are left, the running season gets no calendar at all (**No calendar this season**) and the next one starts with the wipe.
+**A calendar can start late too.** Usually it opens with the season. It can open later, for example when the game gains Daily Rewards in the middle of a season. Such a calendar has only the days that are left, and everything scales with it: one that opens on day 14 has 16 tiles ("of 16"), chests at 4, 8, 12 and 15 days collected, and Season prize steps at 6 and 11. The Daily rewards plate on Home says on which day it opened. If fewer than 10 days are left, the running season gets no calendar at all (**No calendar this season**) and the next one starts with the wipe.
 
 ## Questions
 

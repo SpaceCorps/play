@@ -13,7 +13,7 @@ A group is up to **10 pilots** who fly together, of any companies: friends who f
 - **Do Not Disturb** turns invitations off: the bell in the Group window's title bar, or Settings › General › Groups. Nobody can invite you while it is on, and you are not asked.
 - Whoever's invitation is accepted first becomes the **leader**. The leader invites, removes members and makes another member the leader. Anyone can leave. A group of one pilot ends by itself. When the leader leaves, the member who has been in the group the longest leads.
 - You are in **one group at a time**. [Changing your company](/wiki/01-General/Getting-Started.md#changing-your-company) does not take you out of your group (you show under your new company); the season's wipe does.
-- If your connection drops, or you dock and launch again, your place is kept for **2 minutes**. A member away longer than that is removed. A server update ends every group: invite each other again.
+- If your connection drops, or you dock and start a flight again, your place is kept for **2 minutes**. A member away longer than that is removed. A server update ends every group: invite each other again.
 
 ## Seeing Your Group
 
@@ -81,7 +81,7 @@ The chat's rules are the same as for any line: 200 characters (the command and t
 
 At the station the chat is a **bar along the foot of every page**, so nothing said goes unseen while you check research or buy ammo. Folded, which is how it starts, it is one line high: the chat's name, the number of lines you have not read (all the tabs together) and the newest line. **Click** it to open the chat. Opened, it has the tabs, the history and the input of the chat window, with the same character counter, pause and refusals under the input, and its top edge can be dragged to make it taller or shorter. Click its title bar or press **Escape** to fold it again. **Enter** puts the keyboard in the input while the bar is open and no other text field has it. A tab you look at counts as read.
 
-It is the same chat as the window's. What is said while you are docked is in the window after you launch, and what was said in flight is in the bar when you dock; **Hide Global chat**, ignored pilots and reports work the same way (right-click a name). At the station you can write in **Global** and **Group**, and send private messages. **Local** is the channel of a map: its tab shows what was said in flight, and a line typed with `/l` is not sent. A game server from before 0.4.21 cannot take a line from the station: the bar then only shows the chat.
+It is the same chat as the window's. What is said while you are docked is in the window once you start a flight, and what was said in flight is in the bar when you dock; **Hide Global chat**, ignored pilots and reports work the same way (right-click a name). At the station you can write in **Global** and **Group**, and send private messages. **Local** is the channel of a map: its tab shows what was said in flight, and a line typed with `/l` is not sent. A game server from before 0.4.21 cannot take a line from the station: the bar then only shows the chat.
 
 Whether the bar is open and how tall it is are kept for next time. Turn it off with **Chat dock on station pages** in **Settings › Interface › Chat**; the chat window in flight is not affected.
 

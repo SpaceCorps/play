@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys 무리 -->
 # Crystalys 무리 {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Crystalys 무리는 **Boss Crystalys**와 그 **Crystalys Guard**로 이루어�
 
 ## 보상과 전리품 {#rewards-and-drops}
 
-Boss Crystalys의 보상은 그 전투의 무게에 걸맞습니다. 1분 싸우면 가장 보상이 큰 외계인인 Crystalys와 1분 싸울 때보다 많이 받습니다. 보상은 싸운 파일럿들 사이에서 피해량에 따라 나뉩니다([보스 처치 보상](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). 상자에는 Cataclysite와 Quorvium, 이따금 Power Core, Ancient Control Unit 또는 Dark Matter, x3와 x4 탄약, 영웅 등급 로켓이 들어 있으며, 가장 많은 피해를 입힌 파일럿에게 돌아갑니다. Guard의 보상은 소액이고 아무것도 떨어뜨리지 않습니다. 보스와 함께 돌아오기 때문에 잡아도 파밍이 되지 않습니다.
+Boss Crystalys의 보상은 그 전투의 무게에 걸맞습니다. 1분 싸우면 가장 보상이 큰 외계인인 Crystalys와 1분 싸울 때보다 많이 받습니다. 보상은 싸운 파일럿들 사이에서 피해량에 따라 나뉩니다([보스 처치 보상](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). 상자에는 Cataclysite와 Quorvium, 매번 Ancient Control Unit 1개, 이따금 Power Core 또는 Dark Matter, x3와 x4 탄약, 영웅 등급 로켓이 들어 있으며, 가장 많은 피해를 입힌 파일럿에게 돌아갑니다. Guard의 보상은 소액이고 아무것도 떨어뜨리지 않습니다. 보스와 함께 돌아오기 때문에 잡아도 파밍이 되지 않습니다.
 
 ## 수치 {#the-numbers}
 

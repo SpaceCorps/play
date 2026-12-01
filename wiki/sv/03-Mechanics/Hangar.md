@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2798052e95f7b704 -->
+<!-- wiki-i18n source: 81b7e6b939647ea1 -->
 <!-- wiki-i18n title: Hangar -->
 # Hangaren under flygning {#the-hangar-in-flight}
 
@@ -19,7 +19,7 @@ Pågående reparationer hindrar dig inte. Överallt annars öppnas Hangarfönstr
 ## Vad du kan ändra {#what-you-can-change}
 
 - **Utrusta och ta av vad som helst**, i alla slags platser: lasrar, generatorer (sköldar, motorer, adaptiva kärnor), extrautrustning, förmågeplatser, drönarplatser och pansarplatser, samt förstärkarna, cellerna och styrraketerna som sitter i dem. Dra föremål till platserna, eller klicka på dem, precis som på stationen. Ditt skepp följer med direkt: värden, lasrar, förmågor och snabbfältet.
-- **Ta av allt.** Knappen **Ta av allt** längst ner i Hangarens vänstra kolumn (på stationen sitter den med flit långt från **Flyg ut**, så att ett klick på Flyg ut aldrig tömmer ditt skepp) tömmer i ett svep konfigurationen som visas i vyn **Rymdskepp**: lasrar, sköldar, motorer, adaptiva kärnor, extrautrustning och förmågeplatser **och lasrarna och sköldarna i dina drönares platser**, med förstärkarna, cellerna och styrraketerna som sitter i dem. Allt går tillbaka till ditt förråd, allt eller inget. Dina **drönare förblir dina** (en drönare monteras aldrig på ett skepp, så det finns inget att ta av den) och den **drönarformation** du bär sitter kvar. Den andra konfigurationen rörs inte. I flygning gäller reglerna för alla ändringar: från en säker zon, utanför strid. Vyn **Drönare** har en egen knapp som bara tömmer drönarnas platser.
+- **Ta av allt.** Knappen **Ta av allt** längst ner i Hangarens vänstra kolumn (på stationen sitter den med flit långt från **Spela**, så att ett klick på Spela aldrig tömmer ditt skepp) tömmer i ett svep konfigurationen som visas i vyn **Rymdskepp**: lasrar, sköldar, motorer, adaptiva kärnor, extrautrustning och förmågeplatser **och lasrarna och sköldarna i dina drönares platser**, med förstärkarna, cellerna och styrraketerna som sitter i dem. Allt går tillbaka till ditt förråd, allt eller inget. Dina **drönare förblir dina** (en drönare monteras aldrig på ett skepp, så det finns inget att ta av den) och den **drönarformation** du bär sitter kvar. Den andra konfigurationen rörs inte. I flygning gäller reglerna för alla ändringar: från en säker zon, utanför strid. Vyn **Drönare** har en egen knapp som bara tömmer drönarnas platser.
 - **Båda konfigurationerna.** Du kan förbereda Konfig 2 medan du flyger med Konfig 1 och sedan byta med tangenten Byt konfig. En knapp **Flyg konfig** i hangaren gör samma byte.
 - **Vilket skepp som helst.** Gör ett annat skepp aktivt så flyger du det därifrån du är. Ditt skepps modell byts inför ögonen på alla i närheten.
 - **En ny sköld, motor eller adaptiv kärna börjar tom**, som på stationen: konfigurationens sköldladdning är tom tills den har laddats upp.
@@ -35,7 +35,7 @@ Sidan **Builds** i Biblioteket kan importera det som är monterat på ett av din
 
 ## Byta skepp {#changing-ship}
 
-Skeppet du byter till har **det skrov och de sköldar det hade** när du senast flög det, precis som om du hade flugit ut med det. Ringen reparerar inte, så att byta skepp läker dig aldrig: skeppet du lämnar behåller sin skada och kommer tillbaka med den. Ett vrakat skepp går inte att flyga förrän du har reparerat det, vilket är gratis och ger det högst 10 000 skrov och ingen sköld, som en återkomst.
+Skeppet du byter till har **det skrov och de sköldar det hade** när du senast flög det, precis som om du hade börjat en flygning med det. Ringen reparerar inte, så att byta skepp läker dig aldrig: skeppet du lämnar behåller sin skada och kommer tillbaka med den. Ett vrakat skepp går inte att flyga förrän du har reparerat det, vilket är gratis och ger det högst 10 000 skrov och ingen sköld, som en återkomst.
 
 Det som är ditt förblir ditt: din ammunition, dina raketer och deras omladdning, dina förmågors återhämtning, dina boosters, din XP och dina Slave Drones. Det som hörde till skeppet upphör: en pågående Shield Surge eller Afterburner, reparationer, din målfixering, ditt anfall och kursen du flög. Utrustning sitter kvar på det skepp den är monterad på.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9de320d04707c575 -->
+<!-- wiki-i18n source: 569e90eed92f04e6 -->
 <!-- wiki-i18n title: Sezonlar ve ödüller -->
 # Sezonlar ve ödüller {#seasons-and-rewards}
 
@@ -9,7 +9,7 @@ Her sıfırlama sezonunu kapatır. Sunucu ulaştığın rütbeyi, şirketinin li
 Sıfırlama anında taşıdığın rütbe sana şunları öder:
 
 * **Sıfırlama puanı**: rütbeye göre 5 ile 400 arası; sıfırlama puanı kaynaklarının ödediklerine ek olarak (sıfırlama başına en fazla 1.105 sıfırlama puanı: [Sıfırlama puanı kazanmak](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)).
-* **Premium günleri**: Genç Yüzbaşı’dan itibaren 1 ile 7 arası. Zaten sahip olduğun bir Premium’a eklenir.
+* **Premium günleri**: Genç Yüzbaşı’dan itibaren 1 ile 7 arası. Zaten sahip olduğun bir Premium’a eklenir. Premium kuponları, 1, 7 veya 30 günlük Premium değerinde ayrı eşyalardır: günleri Premium’una eklemek için Hangar’daki envanterinden birini kullanırsın. Ödül olarak verilirler, sıfırlamadan sonra da sende kalırlar ve takas edilemezler.
 * **Kredi ve Thulium**: rütbeyle büyüyen bir yeniden başlama fonu; bir Pilot için 105.000 kredi ve 225 Thulium’dan bir Kıdemli Amiral için 6.300.000 kredi ve 13.500 Thulium’a kadar. [Üst sınırların](#the-caps-and-your-rewards) yanında küçüktür: yeni sezona iyi başlamanın bir yolu, bir avantaj değil.
 
 En yüksek rütbeler ayrıca bir **görünüm** alır ([Sezon görünümleri](#season-looks)).

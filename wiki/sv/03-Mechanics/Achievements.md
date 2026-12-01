@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Prestationer -->
 # Prestationer {#achievements}
 
@@ -6,7 +6,7 @@ Prestationer är målen för en pilots hela karriär: förstör din första utom
 
 **På en minut**
 
-- Öppna **Gemenskap › Prestationer** i stationen för att se varje mål, hur långt du kommit och vad det betalar.
+- Öppna **Pilot › Prestationer** i stationen för att se varje mål, hur långt du kommit och vad det betalar.
 - Klassen (Vanlig, Ovanlig, Sällsynt, Episk eller Legendarisk) avgör krediterna: ju svårare målet är, desto högre klass.
 - Du får betalt i samma stund som du når ett mål, under flygning eller i stationen. Ett kort visar prestationen och belöningen, och Spelloggen sparar en rad.
 - **5** av de 65 är dolda: sidan visar dem som stängda kort tills du låser upp dem. De räknas bland de 65 och nämns inte här.
@@ -132,7 +132,7 @@ De 60 prestationer som inte är dolda, per grupp. Där ett mål räknar något r
 
 ## Dina framsteg {#your-progress}
 
-**Gemenskap › Prestationer** listar varje prestation i spelet med en bricka i färgen för dess klass. Ett kort visar namnet, målet, en stapel för hur långt du kommit (för ett mål som räknar, till exempel 4 212 av 10 000), belöningen och, när den är din, dagen du låste upp den och hur stor andel av piloterna som har den. Filtren högst upp visar alla, de upplåsta, de du påbörjat eller de som fortfarande är låsta.
+**Pilot › Prestationer** listar varje prestation i spelet med en bricka i färgen för dess klass. Ett kort visar namnet, målet, en stapel för hur långt du kommit (för ett mål som räknar, till exempel 4 212 av 10 000), belöningen och, när den är din, dagen du låste upp den och hur stor andel av piloterna som har den. Filtren högst upp visar alla, de upplåsta, de du påbörjat eller de som fortfarande är låsta.
 
 En dold prestation som fortfarande är låst är ett stängt kort utan mål och utan stapel. När du låser upp den visas den som vilken annan som helst.
 

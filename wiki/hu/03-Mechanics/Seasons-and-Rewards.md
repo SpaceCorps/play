@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9de320d04707c575 -->
+<!-- wiki-i18n source: 569e90eed92f04e6 -->
 <!-- wiki-i18n title: Szezonok és jutalmak -->
 # Szezonok és jutalmak {#seasons-and-rewards}
 
@@ -9,7 +9,7 @@ Minden wipe lezárja a szezonodat. A szerver feljegyzi az elért rangodat, a vá
 A rang, amelyet a wipe pillanatában viselsz, ezt fizeti:
 
 * **Wipe-pont**: rangtól függően 5-től 400-ig, a wipe-pontok forrásai által fizetetteken felül (wipe-onként legfeljebb 1 105 wipe-pont: [Wipe-pontok szerzése](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)).
-* **Prémium napok**: 1-től 7-ig, a Junior százados rangtól felfelé. Ráadódnak a már meglévő prémiumodra.
+* **Prémium napok**: 1-től 7-ig, a Junior százados rangtól felfelé. Ráadódnak a már meglévő prémiumodra. A Prémium utalványok külön tárgyak, amelyek 1, 7 vagy 30 napnyi Prémiumot érnek: a Hangár leltárában beváltasz egyet, hogy a napok hozzáadódjanak a Prémiumodhoz. Díjként kapható, wipe után is nálad marad, és nem cserélhető.
 * **Kredit és Thulium**: a ranggal növekvő indulótőke, a Pilóta 105 000 kreditjétől és 225 Thuliumától a Senior admirális 6 300 000 kreditjéig és 13 500 Thuliumáig. Kicsi a [felső határok](#the-caps-and-your-rewards) mellett: az új szezon jó kezdéséhez való, nem előny.
 
 A legmagasabb rangok egy **kinézetet** is kapnak ([Szezonális kinézetek](#season-looks)).

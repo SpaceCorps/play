@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Başarımlar -->
 # Başarımlar {#achievements}
 
@@ -6,7 +6,7 @@ Başarımlar, bir pilotun tüm kariyerinin hedefleridir: ilk uzaylını yok et, 
 
 **Bir dakikada**
 
-- İstasyonda **Topluluk › Başarımlar** sayfasını aç: her hedefi, ne kadar ilerlediğini ve ne ödediğini görürsün.
+- İstasyonda **Pilot › Başarımlar** sayfasını aç: her hedefi, ne kadar ilerlediğini ve ne ödediğini görürsün.
 - Kademe (Sıradan, Seyrek, Nadir, Destansı ya da Efsanevi) kredi miktarını belirler: hedef ne kadar zorsa kademe o kadar yüksektir.
 - Bir hedefe ulaştığın anda, uçuşta da istasyonda da ödeme yapılır. Bir kart başarımı ve ödülünü gösterir, Oyun Günlüğü de bir satır tutar.
 - 65 başarımdan **5** tanesi gizlidir: sayfa onları, sen açana kadar kapalı kartlar olarak gösterir. Bu 65 başarımın içinde sayılırlar ve burada adlarıyla anılmazlar.
@@ -132,7 +132,7 @@ Gizli olmayan 60 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm 
 
 ## İlerlemen {#your-progress}
 
-**Topluluk › Başarımlar**, oyunun tüm başarımlarını kademesinin renginde bir rozetle listeler. Bir kart adı, hedefi, ne kadar ilerlediğini gösteren bir çubuğu (sayan bir hedefte örneğin 10.000 içinde 4.212), ödülü ve başarım artık senindeyse onu açtığın günü ve pilotların ne kadarında olduğunu gösterir. Üstteki filtreler hepsini, açılanları, başladıklarını ya da hâlâ kilitli olanları gösterir.
+**Pilot › Başarımlar**, oyunun tüm başarımlarını kademesinin renginde bir rozetle listeler. Bir kart adı, hedefi, ne kadar ilerlediğini gösteren bir çubuğu (sayan bir hedefte örneğin 10.000 içinde 4.212), ödülü ve başarım artık senindeyse onu açtığın günü ve pilotların ne kadarında olduğunu gösterir. Üstteki filtreler hepsini, açılanları, başladıklarını ya da hâlâ kilitli olanları gösterir.
 
 Hâlâ kilitli gizli bir başarım, hedefi ve çubuğu olmayan kapalı bir karttır. Onu açtığında diğerleri gibi görünür.
 

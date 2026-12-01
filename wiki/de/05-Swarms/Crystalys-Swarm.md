@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys-Schwarm -->
 # Crystalys-Schwarm {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Sein Kampf hat drei Schritte ([so funktionieren sie](/wiki/03-Mechanics/Special-
 
 ## Belohnungen und Beute {#rewards-and-drops}
 
-Der Boss Crystalys zahlt für den Kampf, der er ist: Eine Minute Kampf gegen ihn zahlt mehr als eine Minute Kampf gegen einen Crystalys, das bestbezahlte Alien. Die Bezahlung wird nach Schaden unter den Piloten aufgeteilt, die ihn bekämpft haben ([so zahlt ein Boss-Abschuss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Seine Kiste gehört dem Piloten mit dem meisten Schaden und enthält Cataclysite und Quorvium, hin und wieder einen Power Core, eine Ancient Control Unit oder Dark Matter, x3- und x4-Munition und epische Raketen. Die Guards zahlen wenig und lassen nichts fallen; sie zu töten ist kein Farmen, denn sie kommen mit dem Boss zurück.
+Der Boss Crystalys zahlt für den Kampf, der er ist: Eine Minute Kampf gegen ihn zahlt mehr als eine Minute Kampf gegen einen Crystalys, das bestbezahlte Alien. Die Bezahlung wird nach Schaden unter den Piloten aufgeteilt, die ihn bekämpft haben ([so zahlt ein Boss-Abschuss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Seine Kiste gehört dem Piloten mit dem meisten Schaden und enthält Cataclysite und Quorvium, jedes Mal eine Ancient Control Unit, hin und wieder einen Power Core oder Dark Matter, x3- und x4-Munition und epische Raketen. Die Guards zahlen wenig und lassen nichts fallen; sie zu töten ist kein Farmen, denn sie kommen mit dem Boss zurück.
 
 ## Die Werte {#the-numbers}
 

@@ -737,7 +737,7 @@ O minério de um lote é calculado para o lote inteiro, arredondado para cima, e
 
 **Como obter**
 
-- **Missões**: A armadilha do Angler (contrato diário) 12; Guarde a luz (contrato diário) 8; Caça ao Leviathan (contrato diário) 12; Ilumine o caminho (contrato diário) 8; Varredura de Mites (contrato diário) 8; Limpeza de ninhos (contrato diário) 5; Caça aos Revenants (contrato diário) 8; Caça aos Shades (contrato diário) 12; Varredura de Snuffers (contrato diário) 5; Abate de Voids (contrato diário) 5.
+- **Missões**: A armadilha do Angler (contrato diário) 18; Constelação (contrato diário) 12; Luzes falsas (contrato diário) 18; Dorminhocos pesados (contrato diário) 12; Guarde a luz (contrato diário) 12; Caça ao Leviathan (contrato diário) 18; Ilumine o caminho (contrato diário) 12; Patrulha longa (contrato diário) 8; Varredura de Mites (contrato diário) 12; Limpeza de ninhos (contrato diário) 8; Caça aos Revenants (contrato diário) 12; Caça aos Shades (contrato diário) 18; Varredura de Snuffers (contrato diário) 8; Abate de Voids (contrato diário) 8.
 - **O buraco negro**: um foguete [N.I.K.E.](/wiki/06-Items/Rockets.md) que cruza o horizonte de eventos do buraco negro no meio do Setor de perigo 4 é engolido, e o buraco devolve **1, 2 ou 3** de Dark Matter (2 em média) em caixas de no máximo 1 na borda da sua zona, de 3.050 a 3.950 unidades do centro dele. As caixas são suas e do seu clã por 60 segundos e duram 240 segundos. Um N.I.K.E. que encontra uma nave no caminho a atinge em vez disso e é consumido. Veja [Dark Matter e Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) e [O buraco negro](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)** do Dormant Swamp: a partir do dia 11 da temporada, {{guide:spoils.box.chance=Dark Matter@Inert Mass}} das suas caixas contêm {{guide:spoils.box.amount=Dark Matter@Inert Mass}}. Ela vive sob os canhões do pântano.
 - **Fora isso**: não é vendido na Loja.
@@ -759,7 +759,7 @@ O minério de um lote é calculado para o lote inteiro, arredondado para cima, e
 
 **Como obter**
 
-- **Missões**: Caixas-pretas (nível 5) 1; Primeira luz (nível 5) 1; Nas paredes (nível 5) 1; Mantenha-as acesas (nível 5) 1; Acendedor de lampiões (nível 5) 1; Registro das Lanternas (nível 5) 1; Os afogados (nível 5) 1; O último registro (nível 5) 1; O longo nado (nível 5) 1; A garganta (nível 5) 1; A armadilha do Angler (contrato diário) 1; Caça ao Leviathan (contrato diário) 1; Caça aos Shades (contrato diário) 1.
+- **Missões**: Caixas-pretas (nível 5) 1; Primeira luz (nível 5) 1; Nas paredes (nível 5) 1; Mantenha-as acesas (nível 5) 1; Acendedor de lampiões (nível 5) 1; Registro das Lanternas (nível 5) 1; Os afogados (nível 5) 2; O último registro (nível 5) 2; O longo nado (nível 5) 2; A garganta (nível 5) 1; A armadilha do Angler (contrato diário) 1; Luzes falsas (contrato diário) 1; Caça ao Leviathan (contrato diário) 1; Caça aos Shades (contrato diário) 1.
 - **Montagem**: prensada a partir de 5 Dark Matter, 1 Orvium Reinforced Plate e 1 Velkonite Reinforced Plate, por 250 de Thulium e 120 segundos. Os alienígenas não a soltam.
 - **Fora isso**: não é vendido na Loja.
 
@@ -1074,7 +1074,7 @@ Experiência e honra são pontuações, não dinheiro: nada é comprado com elas
 Estas são as taxas de uma estação com energia: um déficit de energia para todas as minas e coletores, e um módulo não pode ser melhorado acima do Núcleo, que para no nível 20 (veja [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **Pagamentos do [clã](/wiki/03-Mechanics/Clans.md)**: os líderes de um clã podem pagar créditos do banco do clã aos membros.
-- **Códigos bônus**: um código distribuído em um evento ou no nosso Discord pode dar créditos, e também materiais, equipamentos, boosters ou uma nave. Digite-o no cartão Código bônus da página Thulium; cada código funciona uma vez por piloto.
+- **Códigos bônus**: um código distribuído em um evento ou no nosso Discord pode dar créditos, e também materiais, equipamentos, boosters ou uma nave. Digite-o no cartão Código bônus de Apoio › Premium (Apoio › Código bônus nas versões Steam e para celular); cada código funciona uma vez por piloto.
 
 **Para que serve**
 
@@ -1106,7 +1106,7 @@ Estas são as taxas de uma estação com energia: um déficit de energia para to
 
 Estas são as taxas de uma estação com energia: um déficit de energia para todas as minas e coletores, e um módulo não pode ser melhorado acima do Núcleo, que para no nível 20 (veja [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Códigos bônus**: um código distribuído em um evento ou no nosso Discord pode dar Thulium, e também materiais, equipamentos, boosters ou uma nave. Digite-o no cartão Código bônus da página Thulium; cada código funciona uma vez por piloto.
+- **Códigos bônus**: um código distribuído em um evento ou no nosso Discord pode dar Thulium, e também materiais, equipamentos, boosters ou uma nave. Digite-o no cartão Código bônus de Apoio › Premium (Apoio › Código bônus nas versões Steam e para celular); cada código funciona uma vez por piloto.
 
 **Para que serve**
 

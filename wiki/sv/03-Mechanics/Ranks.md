@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Grader -->
 # Grader {#ranks}
 
@@ -93,7 +93,7 @@ En pilot står på sin koncerns lista när **alla tre** stämmer:
 En pilot som inte finns på listan är **Junior pilot** överallt där en grad visas, har ingen plats och finns inte i koncernens lista. Regeln finns så att en pilot som provade spelet en gång och gick inte sitter längst ner för alltid, och så att en pilot som är borta inte kan behålla en av de få bästa platserna, eller kronan, i månader.
 
 > [!TIP]
-> Inget går förlorat medan du är borta. Dina poäng finns kvar, och när du startar igen, eller bara öppnar Koncernsidan, placeras du på nytt med de poäng du gick med, i den grad de poängen och din koncerns platser då ger dig.
+> Inget går förlorat medan du är borta. Dina poäng finns kvar, och när du flyger igen, eller bara öppnar Koncernsidan, placeras du på nytt med de poäng du gick med, i den grad de poängen och din koncerns platser då ger dig.
 
 Om du byter koncern följer dina poäng med och du hamnar på den nya koncernens lista, med den grad dess platser ger dig där.
 
@@ -149,7 +149,7 @@ De fem första raderna är de vanliga utomjordingarna, de tolv nästa de sex sv�
 
 Till exempel har en pilot på nivå 4 med 12 500 erfarenhet och 900 heder som har förstört 300 Seeker, 80 Phantasm och 10 Bulwark 400 + 12 + 9 + 300 + 160 + 40 = **921** poäng. Det gör honom eller henne till Sergeant: minimum är 800, och nästa grad, Senior sergeant, kräver 1 000. Upp till Senior överste räknas bara poängen.
 
-Sidan **Ranking** (Gemenskap › Ranking) visar hur dina egna poäng är sammansatta, och **Hedersgalleriet** där listar de bästa piloterna. **(i)** vid PvE-poängen där nämner de fem utomjordingarna, vad en nedskjutning i var och en av [svärmarna](/wiki/05-Swarms/Swarms.md) är värd, från det minsta skeppet till bossen, detsamma för utomjordingarna i [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), och [klanväktarna](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) finns i ingen ranking: en nedskjutning av honom ger inga poäng, han har ingen rad i Hedersgalleriet och han tillhör ingen koncern och finns därför på ingen av stegarna.
+Sidan **Ranking** (Pilot › Ranking) visar hur dina egna poäng är sammansatta, och **Hedersgalleriet** där listar de bästa piloterna. **(i)** vid PvE-poängen där nämner de fem utomjordingarna, vad en nedskjutning i var och en av [svärmarna](/wiki/05-Swarms/Swarms.md) är värd, från det minsta skeppet till bossen, detsamma för utomjordingarna i [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), och [klanväktarna](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) finns i ingen ranking: en nedskjutning av honom ger inga poäng, han har ingen rad i Hedersgalleriet och han tillhör ingen koncern och finns därför på ingen av stegarna.
 
 ## Symbolerna {#the-symbols}
 
@@ -187,7 +187,7 @@ Under flygning ser du **bara symbolen**, aldrig orden. Den står framför pilote
 
 ## Koncernens ranking {#the-company-ranking}
 
-Öppna **Ekonomi › Koncern**. Avsnittet **Koncernens rankning** visar uppifrån och ner:
+Öppna **Pilot › Koncern**. Avsnittet **Koncernens rankning** visar uppifrån och ner:
 
 - **Din grad**: dess symbol (med kronan, om den är din) och namn, din plats (”Plats 16 av 31”) och en liten etikett med din percentil (”Topp 52 %”).
 - **En stapel och en rad under den** som säger vad nästa grad kräver. En rad som ”2 500 PvE-poäng till Junior general” säger hur många PvE-poäng till nästa grads minimum kräver. När nästa grad inte har någon ledig plats nämner raden piloten som har den sista: ”3 100 PvE-poäng för att gå förbi Sable och nå Junior general”. Det räcker att nå hans eller hennes poäng, eftersom lika poäng har samma grad. För graden Senior amiral står det ”Den högsta graden.”
@@ -195,12 +195,12 @@ Under flygning ser du **bara symbolen**, aldrig orden. Den står framför pilote
 - **Alla grader**, hopfälld tills du öppnar den: de 24 graderna, den bästa först, med **Platser** per koncern (ett streck: ingen gräns), de **Piloter** som har den just nu, med en stapel lika bred som graden med flest av dem, och **Min. poäng**. Din egen grad är markerad, och ett verktygstips på en rad säger: ”Senior amiral: 1 plats per koncern, från 50 000 PvE-poäng.” En rad under tabellen säger vem som finns på listan.
 - **Listan**: de bästa **50 piloterna i din koncern i alla tre världarna**, med plats, symbol, namn och PvE-poäng. Din egen rad är markerad.
 
-- En pilot utan PvE-poäng står varken på listan eller i rankningen: förgör en utomjording för att komma med. En pilot som har varit borta i 30 dagar står inte där heller, tills piloten flyger ut eller öppnar sidan igen.
+- En pilot utan PvE-poäng står varken på listan eller i rankningen: förgör en utomjording för att komma med. En pilot som har varit borta i 30 dagar står inte där heller, tills piloten flyger igen eller öppnar sidan igen.
 - Bara namn och offentliga siffror visas.
 
 ## Befordringar {#promotions}
 
-- När du når en ny bästa grad får du ett meddelande (»Befordran: Senior sergeant«) och ett kort, stilla ljud. »Bästa« betyder den bästa grad du har fått veta om sedan du senast flög ut: tappar du ett steg och vinner tillbaka det kommer inget andra meddelande. En grad du fick medan du var borta berättas en gång, vid din nästa inloggning. Ett fall berättas aldrig.
+- När du når en ny bästa grad får du ett meddelande (»Befordran: Senior sergeant«) och ett kort, stilla ljud. »Bästa« betyder den bästa grad du har fått veta om sedan du senast började flyga: tappar du ett steg och vinner tillbaka det kommer inget andra meddelande. En grad du fick medan du var borta berättas en gång, vid din nästa inloggning. Ett fall berättas aldrig.
 - Från **Junior major** och uppåt visas en befordran också i chattens **System**-flik för piloterna i din koncern som flyger i din värld: »Nova har befordrats till Junior major.« Koncernen får bara veta det när dina egna PvE-poäng lyfte dig; steg du för att andra piloter lämnade listan får du ditt meddelande och ingen annan får veta något.
 
 ## Grader och wipe {#ranks-and-the-wipe}

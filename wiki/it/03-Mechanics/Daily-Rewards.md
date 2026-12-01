@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Ricompense giornaliere -->
 # Ricompense giornaliere {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; ricompensa giornaliera; ricompense giornaliere; accesso giornaliero; calendario; forziere; premio stagionale; ricordo; progetto; serie -->
 
-Ogni stagione ha un **calendario delle ricompense giornaliere**: un regalo per ogni giorno della stagione, sempre di munizioni o razzi. Alla stazione, premi **Riscuoti** e il regalo del giorno è tuo. Più giorni riscuoti, più ricevi: quattro **forzieri** arrivano a 7, 14, 21 e 28 giorni riscossi e, negli ultimi tre giorni della stagione, puoi prendere il **premio stagionale**. Un giorno perso ti costa il regalo di quel giorno e nient’altro. Trovi il calendario nella **Dashboard** (la scheda **Ricompense giornaliere**) e sotto **Stagione e profilo › Calendario**.
+Ogni stagione ha un **calendario delle ricompense giornaliere**: un regalo per ogni giorno della stagione, sempre di munizioni o razzi. Alla stazione, premi **Riscuoti** e il regalo del giorno è tuo. Più giorni riscuoti, più ricevi: quattro **forzieri** arrivano a 7, 14, 21 e 28 giorni riscossi e, negli ultimi tre giorni della stagione, puoi prendere il **premio stagionale**. Un giorno perso ti costa il regalo di quel giorno e nient’altro. Trovi il calendario nella **Home** (la scheda **Ricompense giornaliere**) e sotto **Pilota › Stagione › Calendario**.
 
 ## In un minuto {#in-one-minute}
 
@@ -37,7 +37,7 @@ La scheda e la linguetta dicono entrambe quando si apre la prossima ricompensa *
 
 ## I riquadri {#the-tiles}
 
-La linguetta Calendario mostra una griglia con un riquadro per ogni giorno: il numero del giorno, il regalo e uno stato scritto a parole. Ogni regalo della stagione è visibile dal primo giorno, così vedi cosa ti aspetta. Conta anche i tuoi giorni (per esempio «11 giorni riscossi su 29») e dice quando arriva il prossimo forziere. La scheda della Dashboard mostra il regalo di oggi e un solo pulsante **Riscuoti**.
+La linguetta Calendario mostra una griglia con un riquadro per ogni giorno: il numero del giorno, il regalo e uno stato scritto a parole. Ogni regalo della stagione è visibile dal primo giorno, così vedi cosa ti aspetta. Conta anche i tuoi giorni (per esempio «11 giorni riscossi su 29») e dice quando arriva il prossimo forziere. La scheda della Home mostra il regalo di oggi e un solo pulsante **Riscuoti**.
 
 | Stato | Cosa significa |
 | :--- | :--- |
@@ -48,7 +48,7 @@ La linguetta Calendario mostra una griglia con un riquadro per ogni giorno: il n
 | **Si apre tra …** | Un giorno a venire. Puoi vederne il regalo ma non riscuoterlo ancora. |
 | **Prima di entrare** | Un giorno precedente al tuo primo accesso. Non si può riscuotere. |
 
-Finché una ricompensa aspetta, un piccolo **(!)** compare su **Stagione e profilo** nella barra laterale e su **Torna alla base** in volo, e un messaggio all’accesso te lo dice (una volta per giorno e per computer).
+Finché una ricompensa aspetta, un piccolo **(!)** compare su **Pilota** nella barra laterale e su **Torna alla base** in volo, e un messaggio all’accesso te lo dice (una volta per giorno e per computer).
 
 ## Tolleranza e giorni persi {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Una stagione nuova è un calendario nuovo. Al [reset](/wiki/03-Mechanics/Wipe-Ti
 
 **Se entri a metà stagione,** i riquadri precedenti al tuo primo accesso mostrano **Prima di entrare** e non si possono riscuotere. I forzieri e il premio stagionale chiedono a tutti lo stesso numero di giorni, quindi un pilota che arriva tardi ne può raggiungere meno. Un pilota che accede per la prima volta il giorno 16 ha ancora 14 riquadri, quindi 14 giorni sono il massimo che può riscuotere: i primi due forzieri e il passo 1 del premio stagionale sono alla sua portata, il passo 2 (20 giorni) no.
 
-**Anche un calendario può partire tardi.** Di solito si apre con la stagione. Può aprirsi più tardi, per esempio quando il gioco riceve le Ricompense giornaliere a stagione in corso. Un calendario così ha solo i giorni che restano, e tutto si adegua: uno che si apre il giorno 14 ha 16 riquadri («su 16»), forzieri a 4, 8, 12 e 15 giorni riscossi e passi del premio stagionale a 6 e 11. La scheda della Dashboard dice in quale giorno si è aperto. Se restano meno di 10 giorni, la stagione in corso non ha alcun calendario (**Questa stagione non ha un calendario**) e il prossimo inizia con il reset.
+**Anche un calendario può partire tardi.** Di solito si apre con la stagione. Può aprirsi più tardi, per esempio quando il gioco riceve le Ricompense giornaliere a stagione in corso. Un calendario così ha solo i giorni che restano, e tutto si adegua: uno che si apre il giorno 14 ha 16 riquadri («su 16»), forzieri a 4, 8, 12 e 15 giorni riscossi e passi del premio stagionale a 6 e 11. La scheda della Home dice in quale giorno si è aperto. Se restano meno di 10 giorni, la stagione in corso non ha alcun calendario (**Questa stagione non ha un calendario**) e il prossimo inizia con il reset.
 
 ## Domande {#questions}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d44bc5d8d42f6189 -->
+<!-- wiki-i18n source: bab75bbd4c6e7139 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter 与 Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -45,7 +45,7 @@
 - **货箱在 60 秒内归你**，也归你的战队。之后地图上的任何人都可以拾取，240 秒后它们会消失。一张地图最多容纳 52 个 Dark Matter 货箱，新的会把其中最旧的挤掉。
 - **边缘位于辐射之中。** 那里每秒会消耗你舰船船体的 0.3% 到 0.8%，越靠近黑洞越多。满状态的舰船大约能撑 2 到 5 分钟；在这条带中间待一分钟会耗掉三分之一。引力在 3,000 单位处结束，所以没有什么会把你或货箱带走。
 - **危险星区 4 是 PvP。** 对手可能在你的射线上守着：N.I.K.E. 会击中它碰到的第一艘舰船（67,500 到 75,000 伤害），黑洞什么也得不到。对手也可能在你的 60 秒结束后来等货箱。从边缘开火，按射击顺序拾取货箱，并结伴而行。
-- **其他来源。** [Dormant 虫群](/wiki/05-Swarms/Dormant-Swarm.md)的 Dormant Pulse 有五分之一的几率为对它造成最多伤害的飞行员掉落 1 到 5 个 Dark Matter。这个虫群需要一个大队伍。[Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) 的 Inert Mass 偶尔也会掉落一些，但它生活在沼泽炮台之下。大的来源是危险星区 4 的 [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md)：击杀所支付的每名飞行员都会得到一个私有货箱，击杀的 10 到 20 个 Dark Matter 按伤害分给他们，每名飞行员最多 5 个，所以四人或更多的队伍每次击杀大约带回 15 个。它需要在 PvP 星区里有一个非常大的队伍，被摧毁 30 分钟后回来。
+- **其他来源。** [Dormant 虫群](/wiki/05-Swarms/Dormant-Swarm.md)的 Dormant Pulse 有五分之一的几率为对它造成最多伤害的飞行员掉落 1 到 5 个 Dark Matter。这个虫群需要一个大队伍。[Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) 的 Inert Mass 偶尔也会掉落一些，但它生活在沼泽炮台之下。大的来源是危险星区 4 的 [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md)：击杀所支付的每名飞行员都会得到一个私有货箱，击杀的 10 到 20 个 Dark Matter 按伤害分给他们，每名飞行员最多 5 个，所以四人或更多的队伍每次击杀大约带回 15 个。它需要在 PvP 星区里有一个非常大的队伍，被摧毁约 30 分钟后回来。
 
 ## 研究中心里的 Dark Matter {#in-the-research-centre}
 

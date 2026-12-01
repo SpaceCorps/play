@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Pilot Becerileri -->
 # Pilot Becerileri {#pilot-skills}
 
@@ -124,7 +124,7 @@ Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir ç
 - **Roketler.** Roket teknolojisi her roketin hasarını ve bir roketin ateşlenmeme şansını değiştirir ([Roket teknolojisi](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Darbe almak.** Dayanıklılık aldığın her darbeden bir pay çıkarır, Kaçınma doğrudan bir darbenin hiçbir şey yapmama şansını artırır, Kalkan teknolojisi de bir vuruşun kalkanlarının aldığı payı artırır ve kalkanının daha hızlı dolmasını sağlar ([Savaş](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). Kütle gövdeni artırır.
 - **İyileştirme.** İyileştirme, kendi ekipmanının iyileştirmelerini güçlendirir: Repair Drone’unun onarımı, bir Emergency Repair ile kullandığın Heal Pod, Channel Heal ve Channel Shield ([Yetenekler](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Miyuki’de bu üç yetenek ayrıca bir sonraki kullanıma kadar daha az bekler. İyileştirmelerinin geri getirdiği gövdeyle gelişir; güvenli bölgedeki bir gemiyi iyileştirmek sayılmaz. Support Rocket her seviyede hep aynı sabit miktarı iyileştirir ve yine de İyileştirme XP’si verir.
-- **Gizlenme.** Gizlilik, bir gizlenme bittikten sonraki bekleme süresini hem Cloaking CPU için ([Ekstralar](/wiki/06-Items/Extras.md#cloaking-cpu)) hem de Chameleon için ([Yetenekler](/wiki/03-Mechanics/Abilities.md)) kısaltır. Gizlenmiş geçirdiğin saniyelerle gelişir; güvenli bölgede ya da hiç komut vermediğin ve geminin gönderdiğin yere uçmadığı sürece hiçbiri sayılmaz. Bir uçuş, son komutundan sonra en çok 5 dakika sayılır.
+- **Gizlenme.** Gizlilik, bir gizlenme bittikten sonraki bekleme süresini hem Cloaking CPU için ([Ekstralar](/wiki/06-Items/Extras.md#cloaking-cpu)) hem de Chameleon için ([Yetenekler](/wiki/03-Mechanics/Abilities.md)) kısaltır. Gizlenmiş geçirdiğin saniyelerle gelişir; güvenli bölgede hiçbiri sayılmaz. Her uçuş sayılır, komut gerekmez, bir şey gemini sürüklerken de; olduğu yerde duran gemi yalnızca sen komut verirken sayılır.
 - **Yetenekler.** Refleks yeteneklerinin bekleme süresini kısaltır, Taktik de onları daha uzun sürdürür ([Yetenekler](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sabotaj zehirleri güçlendirir.
 - **Mine.** Sabotaj bir Mine’ın hasarını artırır, Nişancılık da onu daha hızlı ve daha uzağa fırlatır ([Ekstralar](/wiki/06-Items/Extras.md#mine)).
 - **Hız.** İtici teorisi hızına, motorların ve bir Afterburner’ın üstüne ekler ([Hız](/wiki/03-Mechanics/Speed.md)). Ayrıca yavaşlatmayı da hafifletir: bir Freeze Rocket ya da bir Recon’un Slow yeteneği hızından daha az alır.
@@ -163,12 +163,13 @@ Tablo, XP’yi neyin ödediğini değer değer sıralar. XP, ikinci sütunda ad�
 | **Nişancılık** (Refleks) | Düz x1 dışındaki cephaneyle ateşlenen bir salvonun her isabeti için (bir saat içinde her cephane türünün ilk 10 dk süresinde ×1,5) | 0,1 | saatte 3.000 isabet |
 |  | Bir Mine’ın her isabeti ve bir düşmanın Energetic Wall’unda geçirdiği her saniye için | 0,1 |  |
 | **Sabotaj** (Refleks) | Bir Mine’ın her isabeti ve bir düşmanın Energetic Wall’unda geçirdiği her saniye için | 0,5 | saatte 1.200 XP |
-|  | Senin bir zehrinin bir düşman üzerinde işlediği her saniye için | 0,05 |  |
+|  | Senin bir zehrinin bir düşman üzerinde işlediği her saniye için | 0,3333 |  |
+|  | Fırlattığın her Mine için (atış kabul edildiğinde bir kez ödenir) | 5 |  |
 | **Kaçınma** (Refleks) | Sana yönelik, ıskalayan ya da kaçınılan her düşman saldırısı için | 1 | saatte 600 XP |
 | **Taktik** (Refleks) | Lazer menzilinde bir düşman varken bastığın her yetenek için | 2 | saatte 600 XP |
 | **Kalkan teknolojisi** (Dayanıklılık) | Düşman vuruşlarının aldığı azami kalkanın her %1’i için | 0,2 | saatte 300 XP |
 | **İyileştirme** (Kütle) | Senin bir iyileştirmenin geri getirdiği geminin azami gövdesinin her %1’i için | 0,2 | saatte 300 XP |
-| **Gizlilik** (Refleks) | Son 1 dk içinde emir verilmişken ya da geminin gönderdiğin yere uçtuğu sürece (son emirden sonra en çok 5 dk) gizlenmiş geçirilen her saniye için, güvenli bölgeler dışında | 0,1 | Yok |
+| **Gizlilik** (Refleks) | Son 1 dk içinde emir verilmişken ya da geminin uçtuğu sürece gizlenmiş geçirilen her saniye için, güvenli bölgeler dışında | 0,1 | Yok |
 | **Radyasyon teknolojisi** (Dayanıklılık) | Bir radyasyon bandının içindeki her saniye için | 0,2 | Yok |
 |  | Radyasyonun aldığı azami gövdenin her %1’i için | 1 |  |
 | **İtici teorisi** (Kütle) | Geminin hızının %80 kadarını aşarak uçulan her saniye için, Afterburner altında iki katı | 0,1 | Yok |
@@ -177,7 +178,7 @@ Tablo, XP’yi neyin ödediğini değer değer sıralar. XP, ikinci sütunda ad�
 | **Çıkarma** (İçgüdü) | Skylab’ının ürettiği her kaynak birimi için, topladığında ödenir | 0,1 | Yok |
 | **Lojistik** (Kütle) | Skylab bankasına yatırdığın her kaynak birimi için | 0,05 | Yok |
 | **İmalat** (Refleks) | Tamamladığın her saniyelik üretim süresi için, topladığında ödenir | 0,1 | Yok |
-| **Ticaret** (İçgüdü) | Açık Artırma ya da Mağaza’daki her ticaret için; kredi cinsinden değerinin 1 fazlasının onluk logaritması olarak sayılır (bir Thulium, Açık Artırma’nın değerlendirdiği kadar eder) | 2 | saatte 600 XP |
+| **Ticaret** (İçgüdü) | Açık Artırma ya da Mağaza’daki bir ticaretin değerinin her 10.000 kredisi için; tek bir ticaret için en çok 1.000.000 kredi sayılır (bir Thulium, Açık Artırma’nın değerlendirdiği kadar eder) | 1 | saatte 600 XP |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Bir seviye, öncekinden sabit bir oranda daha fazla XP’ye mal olur; böylece i
 
 ## Pilot Becerileri sayfası {#the-pilot-skills-page}
 
-**Pilot Becerileri** sayfası istasyonun bir sayfasıdır ve kenar çubuğunda kendi satırı vardır. Bütün ağacı tek bir sayfada gösterir: nitelikler ve beceriler beş grup halinde yan yana duran **kartlardır** (geniş ekranda üç, dar ekranda daha az; sayfada dört sütuna yer olduğunda Savaş’ın altı becerisi kartının içinde iki sütunda durur). Bir beceri, solda bir kutucuğun içinde bir simge, adı ve sağ kenarda seviyesi olan bir satırdır; seviye, o seviyenin XP’si büyüdükçe dolan bir **halkanın** içindedir. Kutucuk ve halka, becerinin bağlı olduğu niteliğin rengini taşır (Kütle yeşil, Dayanıklılık mavi, Refleks altın, İçgüdü mor); böylece ağaç renklerinden okunur. Henüz XP kazanmamış bir beceri gridir, boş bir halkanın içinde seviyesi yerinde bir çizgi görünür (Lazer teknolojisi ve Roket teknolojisi seviyelerini her zaman gösterir). Becerinin ne yaptığını, hangi niteliğin yönettiğini ya da hangi becerileri eğittiğini, XP’sini ve neyle büyüdüğünü görmek için işaretçiyi bir satırın üzerinde beklet; bu sırada onu yöneten nitelik ya da eğittiği beceriler aydınlanır.
+**Pilot Becerileri** sayfası istasyonun bir sayfasıdır; kenar çubuğundaki **Pilot** satırının ilk sekmesidir. Bütün ağacı tek bir sayfada gösterir: nitelikler ve beceriler beş grup halinde yan yana duran **kartlardır** (geniş ekranda üç, dar ekranda daha az; sayfada dört sütuna yer olduğunda Savaş’ın altı becerisi kartının içinde iki sütunda durur). Bir beceri, solda bir kutucuğun içinde bir simge, adı ve sağ kenarda seviyesi olan bir satırdır; seviye, o seviyenin XP’si büyüdükçe dolan bir **halkanın** içindedir. Kutucuk ve halka, becerinin bağlı olduğu niteliğin rengini taşır (Kütle yeşil, Dayanıklılık mavi, Refleks altın, İçgüdü mor); böylece ağaç renklerinden okunur. Henüz XP kazanmamış bir beceri gridir, boş bir halkanın içinde seviyesi yerinde bir çizgi görünür (Lazer teknolojisi ve Roket teknolojisi seviyelerini her zaman gösterir). Becerinin ne yaptığını, hangi niteliğin yönettiğini ya da hangi becerileri eğittiğini, XP’sini ve neyle büyüdüğünü görmek için işaretçiyi bir satırın üzerinde beklet; bu sırada onu yöneten nitelik ya da eğittiği beceriler aydınlanır.
 
 Bir becerinin ayrıntıları aynı sözcükler, XP çubuğu ve 1’den sonuncuya kadar herhangi bir seviyeyi önizlemek için bir kaydırıcıdır; yanında becerinin 1. seviyede, şimdiki seviyende, önizlediğin seviyede ve son seviyede neyi değiştirdiğini gösteren küçük bir tablo vardır. **Yeterince geniş bir sayfada** (ayrıntıların iki yarısı o zaman yan yana durur) seçili becerinin ayrıntıları her zaman sayfanın altında durur: sayfanın ilk becerisi, sen başka birine tıklayana kadar, sonra tıkladığın. Bir tık seçer, kapatma düğmesi yoktur ve Esc onları kapatmaz. **Daha dar bir sayfada ve uçuş penceresinde** bir satıra tıklamak ayrıntıları bunun yerine kart sırasının altında bir şerit olarak açar, aynı anda tek bir beceri için: kapatmak için satıra yeniden tıkla, kapatma düğmesini kullan ya da Esc’ye bas. Sayfayı en son açtığından beri bir beceri seviye atladıysa kenar çubuğundaki satır bir rozet alır, Boosterlar penceresindeki bir kart da becerilerinin neyi değiştirdiğini özetler.
 

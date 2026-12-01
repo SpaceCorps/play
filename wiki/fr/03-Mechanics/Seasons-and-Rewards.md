@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9de320d04707c575 -->
+<!-- wiki-i18n source: 569e90eed92f04e6 -->
 <!-- wiki-i18n title: Saisons et récompenses -->
 # Saisons et récompenses {#seasons-and-rewards}
 
@@ -9,7 +9,7 @@ Chaque réinitialisation clôt votre saison. Le serveur consigne le grade que vo
 Le grade que vous détenez à l’instant de la réinitialisation vous rapporte :
 
 * **Des points de réinitialisation** : de 5 à 400, selon le grade, en plus de ce que paient les sources de points de réinitialisation (jusqu’à 1 105 points de réinitialisation par réinitialisation : [Gagner des points de réinitialisation](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)).
-* **Des jours de Premium** : de 1 à 7, à partir de Capitaine junior. Ils s’ajoutent à un Premium que vous avez déjà.
+* **Des jours de Premium** : de 1 à 7, à partir de Capitaine junior. Ils s’ajoutent à un Premium que vous avez déjà. Les bons Premium sont des objets à part, qui valent 1, 7 ou 30 jours de Premium : vous en utilisez un depuis l’inventaire du Hangar pour ajouter les jours à votre Premium. Ils sont donnés comme prix, vous restent après une réinitialisation et ne peuvent pas être échangés.
 * **Des crédits et du Thulium** : un fonds de départ qui grandit avec le grade, de 105 000 crédits et 225 Thulium pour un Pilote à 6 300 000 crédits et 13 500 Thulium pour un Amiral sénior. Il est petit à côté des [plafonds](#the-caps-and-your-rewards) : une façon de bien commencer la nouvelle saison, pas un avantage.
 
 Les grades les plus hauts reçoivent aussi un **look** ([Looks de saison](#season-looks)).

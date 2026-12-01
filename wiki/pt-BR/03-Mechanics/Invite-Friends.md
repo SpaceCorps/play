@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Convidar amigos -->
 # Convidar amigos {#invite-friends}
 
-Todo piloto tem um **código de convite** pessoal. Um amigo que é novo no jogo o usa uma vez e recebe um pacote inicial; quando esse amigo chega ao nível 5, você coleta uma recompensa em Thulium, e mais conforme mais amigos seus chegam lá. Tudo fica em uma só página: **Comunidade › Convidar amigos**.
+Todo piloto tem um **código de convite** pessoal. Um amigo que é novo no jogo o usa uma vez e recebe um pacote inicial; quando esse amigo chega ao nível 5, você coleta uma recompensa em Thulium, e mais conforme mais amigos seus chegam lá. Tudo fica em uma só página: **Apoio › Convidar amigos**.
 
 ## Seu código {#your-code}
 
-- Abra **Comunidade › Convidar amigos** para ver o seu código, escrito como `BCDF-GHJK`. Ele é criado na primeira vez que você olha e é seu para sempre: nunca muda, e ninguém mais o vê.
+- Abra **Apoio › Convidar amigos** para ver o seu código, escrito como `BCDF-GHJK`. Ele é criado na primeira vez que você olha e é seu para sempre: nunca muda, e ninguém mais o vê.
 - **Copiar código** coloca o código na sua área de transferência; **Copiar mensagem** coloca nela um texto curto, pronto para colar em uma conversa com um amigo: o nome do jogo, o seu código e onde digitá-lo (e, fora da Steam e do iOS, onde baixar o jogo). Na versão da Steam e no app do iOS, a mensagem omite o endereço de download.
 - Você pode digitar um código em maiúsculas ou minúsculas, com ou sem o hífen.
 
 ## O que um amigo recebe {#what-a-friend-gets}
 
-Um amigo digita o seu código em **Comunidade › Convidar amigos** (a página mostra um cartão **Tem um código de um amigo?** para qualquer piloto que ainda possa usar um) e recebe, na hora e de uma só vez:
+Um amigo digita o seu código em **Apoio › Convidar amigos** (a página mostra um cartão **Tem um código de um amigo?** para qualquer piloto que ainda possa usar um) e recebe, na hora e de uma só vez:
 
 | Pacote inicial | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Um amigo mostra um de três estados, em palavras e também em cor:
 - **Nível 5 alcançado**: a recompensa espera por você.
 - **Coletado**: você já a coletou.
 
-O item **Convidar amigos** do grupo Comunidade na barra lateral mostra um pequeno **(!)** enquanto há algo à espera de coleta, e o mesmo vale para o botão **Voltar à base** em voo.
+A linha **Apoio** da barra lateral (e sua aba **Convidar amigos**) mostra um pequeno **(!)** enquanto há algo à espera de coleta, e o mesmo vale para o botão **Voltar à base** em voo.
 
 ## Marcos {#milestones}
 

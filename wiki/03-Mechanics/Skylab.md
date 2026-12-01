@@ -188,7 +188,7 @@ The Museum is the page's fifth view, next to Research. It is where the **parts**
 
 - **A card for each of these entries** you have opened, have researched a part of or carry a part of, in the guide's order, in a section for each place the aliens live (the company sectors, the swarms, the Dormant Swamp, the clan Wardens, the clan dungeons, the solo gates, Davidski and the Deep Void). A card shows the alien's picture and name with the letter of its tier (β Goombah; a crown marks a boss), a pill with the bonus you have now, five slots, "Parts researched 2 / 5", the bonus now ("+15 % damage to this kind") and what the next part gives ("Next part: +18.3 %"; "Set complete." with all five).
 - **A slot** is told by its picture, never by colour alone: a part you have researched is a gold tile with a bone, a part you carry but have not researched yet a gold outline with a bone and its count (research it at the Xenolab), a part you have not found yet an empty outline, and a part your scanner cannot find a lock marked **II**: it needs an Organic Scanner II. The Organic Scanner I finds only parts 1 and 2; the II finds all 5, and it alone finds parts 3 to 5.
-- **At the top** are the entries you have opened, the parts you have researched ("Parts researched: 4 of 20"), the parts you carry ("In your cargo: 2"), your complete sets, and the Organic Scanner of the ship you fly (docked, the one your active configuration would launch with; none fitted: no part drops). Under them are a search by name, a drop-down for the group and the filters **All**, **With parts** and **Incomplete**.
+- **At the top** are the entries you have opened, the parts you have researched ("Parts researched: 4 of 20"), the parts you carry ("In your cargo: 2"), your complete sets, and the Organic Scanner of the ship you fly (docked, the one your active configuration would fly with; none fitted: no part drops). Under them are a search by name, a drop-down for the group and the filters **All**, **With parts** and **Incomplete**.
 - **On a Deep Void map** every part needs the Organic Scanner II, the first two too, which a card shows as open to the Scanner I: the cards tell what the other maps ask.
 
 ## The bridge and Core 2
@@ -342,7 +342,7 @@ The Trophies Bay keeps what your Skylab's kills bring until you collect it. It h
 
 - **What it holds**: Credits, Thulium, experience, honor and the loot of the kills.
 - **Capacity** is counted in **loot items**: only the loot takes room. Credits, Thulium, experience and honor take none, however much of them the kills bring (since 0.4.27; before, a kill's bounty filled the Bay). It holds 1,300 items at level 1 and 91,000 at level 20. A Seeker brings about one item a kill, so a Bay fills about ten times more slowly than it did.
-- **Full**: a full Bay makes the Skylab **hold fire**: nothing is killed, paid or counted and no ammunition is spent until you collect (the hull still mends). A message, a toast, an amber **Bay full** pill on the station's bar, a notice on the Skylab page and the tip of the sidebar's Skylab row say so, at the moment it fills, also while the Skylab is under way.
+- **Full**: a full Bay makes the Skylab **hold fire**: nothing is killed, paid or counted and no ammunition is spent until you collect (the hull still mends). A message, a toast, an amber **Bay full** pill on the station's bar, a notice on the Skylab page and the tip of the sidebar's Workshop row say so, at the moment it fills, also while the Skylab is under way.
 - **Collect** in the Universe window, with your ship landed: Credits and Thulium go to your account, experience and honor to your pilot and the loot to your inventory. Two collects at once pay once.
 - **Loot** is rolled for each kill from the alien's drops, never Dark Matter, Ancient Control Units, N.I.K.E.s or N.U.K.E.s. It is **not Marketable**: it can't be sold on the [Auction](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Power**: 20 at level 1, growing by 10% a level. It can be switched off, but not while the Skylab is under way.
@@ -505,7 +505,7 @@ The Skylab has a **hull**, a pool of hit points, which **mends 5% of itself an h
 
 - **Destroyed**: when the hull runs out, the Skylab is destroyed where it stood, at that moment, and the trip is over. What the Trophies Bay held stays in it. Every producer of the station stops from that moment: the farms, the collectors, the Printer, the Factory and the Ore Bay make nothing, the Forgery starts no new batch and the Research Centre starts no new research (a batch or a research that is already running goes on), and the Radar's scans stand still.
 - **Repair**: press **Repair** in the Universe window. It is free and takes **60 seconds**; then the hull is whole and the Skylab is back in the cell its trip began in. Production starts again from the end of the repair. Nothing is lost but the time.
-- **Told**: the Skylab page shows a notice, and a pill on the station's bar, while the Skylab is destroyed or being repaired, and the tip of the sidebar's Skylab row says so too.
+- **Told**: the Skylab page shows a notice, and a pill on the station's bar, while the Skylab is destroyed or being repaired, and the card of the sidebar's Workshop row says so too.
 
 ### Fits and ammunition
 
@@ -693,7 +693,7 @@ Every farm and collector has a hopper for about 72 hours of what it makes. You c
 - **Pilot skills**: a collection pays what the hours are worth with the skills you have when you collect. **Extraction** raises what the farms, the collectors, the Ammo Printer and the Rocket Factory make, **Instinct** raises the ore of the two collectors further, and **Logistics** enlarges what the Resource Storage's bank holds.
 - **Trophies Bay**: collected in the Universe window, with your ship landed: Credits and Thulium go to your account, experience and honor to your pilot and the loot to your inventory. It keeps what it holds until you collect it, but a full Bay makes the Skylab hold fire (see [Trophies Bay](#trophies-bay)).
 - **Collect All** takes everything at once, switched-off and upgrading modules included, but not the Trophies Bay, which you collect in the Universe window.
-- A **(!)** badge points out a full hopper you can empty, and plates waiting in the Forgery, on the Skylab page and on the sidebar's Skylab row.
+- A **(!)** badge points out a full hopper you can empty, and plates waiting in the Forgery, on the Skylab page and on the sidebar's Workshop row.
 
 ### The wipe
 

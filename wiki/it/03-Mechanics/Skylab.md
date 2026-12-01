@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ac91029328d1c571 -->
+<!-- wiki-i18n source: 741f6d447e64e731 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -190,7 +190,7 @@ Il Museo è la quinta vista della pagina, accanto a Ricerca. È il posto dove so
 
 - **Una scheda per ognuna di queste voci** che hai aperto, di cui hai ricercato una parte o di cui porti con te una parte, nell’ordine della guida, in una sezione per ogni luogo in cui vivono gli alieni (i settori delle compagnie, gli sciami, il Dormant Swamp, i Guardiani di clan, i dungeon di clan, i portali in solitaria, Davidski e il Deep Void). Una scheda mostra l’immagine e il nome dell’alieno con la lettera del suo livello (β Goombah; una corona indica un boss), una pillola con il bonus che hai ora, cinque slot, “Parti ricercate 2 / 5”, il bonus attuale (“+15 % di danno a questo tipo”) e quello che dà la parte successiva (“Prossima parte: +18,3 %”; “Serie completa.” con tutte e cinque).
 - **Uno slot** si riconosce dalla sua immagine, mai dal solo colore: una parte ricercata è una tessera dorata con un osso, una parte che porti con te e non hai ancora ricercato un contorno dorato con un osso e il suo numero (ricercala allo Xenolab), una parte non ancora trovata un contorno vuoto, e una parte che il tuo scanner non può trovare un lucchetto contrassegnato **II**: serve un Organic Scanner II. L’Organic Scanner I trova solo le parti 1 e 2; il II le trova tutte e 5, e le parti da 3 a 5 le trova solo lui.
-- **In alto** ci sono le voci che hai aperto, le parti ricercate (“Parti ricercate: 4 su 20”), le parti nella tua stiva (“Nella tua stiva: 2”), le tue serie complete e l’Organic Scanner della nave che pilotti (in hangar, quello con cui partirebbe la tua configurazione attiva; nessuno montato: non cade nessuna parte). Sotto trovi una ricerca per nome, un menu a tendina per il gruppo e i filtri **Tutte**, **Con parti** e **Incomplete**.
+- **In alto** ci sono le voci che hai aperto, le parti ricercate (“Parti ricercate: 4 su 20”), le parti nella tua stiva (“Nella tua stiva: 2”), le tue serie complete e l’Organic Scanner della nave che pilotti (in hangar, quello con cui andrebbe in volo la tua configurazione attiva; nessuno montato: non cade nessuna parte). Sotto trovi una ricerca per nome, un menu a tendina per il gruppo e i filtri **Tutte**, **Con parti** e **Incomplete**.
 - **Su una mappa del Deep Void** ogni parte richiede l’Organic Scanner II, anche le prime due, che una scheda mostra aperte allo Scanner I: le schede dicono ciò che chiedono le altre mappe.
 
 ## Il ponte e il Nucleo 2 {#the-bridge-and-core-2}
@@ -344,7 +344,7 @@ La Baia dei trofei conserva ciò che portano le uccisioni del tuo Skylab finché
 
 - **Cosa contiene**: crediti, Thulium, esperienza, onore e il bottino delle uccisioni.
 - **La capacità** si conta in **oggetti di bottino**: solo il bottino occupa spazio. Crediti, Thulium, esperienza e onore non ne occupano, per quanto ne portino le uccisioni (dalla 0.4.27; prima, a riempire la baia era la taglia di un abbattimento). Contiene 1.300 oggetti al livello 1 e 91.000 al livello 20. Un Seeker porta circa un oggetto per abbattimento, quindi una baia si riempie circa dieci volte più lentamente di prima.
-- **Piena**: una baia piena fa **smettere di sparare** allo Skylab: nulla viene abbattuto, pagato o contato e non si consumano munizioni finché non ritiri (lo scafo continua a rigenerarsi). Un messaggio, una notifica, una etichetta ambra **Baia piena** nella barra della stazione, un avviso nella pagina dello Skylab e il suggerimento della riga Skylab nella barra laterale lo dicono, nel momento in cui si riempie, anche mentre lo Skylab è in viaggio.
+- **Piena**: una baia piena fa **smettere di sparare** allo Skylab: nulla viene abbattuto, pagato o contato e non si consumano munizioni finché non ritiri (lo scafo continua a rigenerarsi). Un messaggio, una notifica, una etichetta ambra **Baia piena** nella barra della stazione, un avviso nella pagina dello Skylab e il suggerimento della riga Officina nella barra laterale lo dicono, nel momento in cui si riempie, anche mentre lo Skylab è in viaggio.
 - **Ritira** nella finestra Universo, con la nave atterrata: crediti e Thulium vanno sul tuo conto, esperienza e onore al tuo pilota e il bottino nel tuo inventario. Due ritiri contemporanei pagano una volta sola.
 - **Il bottino** è tirato per ogni abbattimento da ciò che lascia l’alieno, mai Dark Matter, Ancient Control Unit, N.I.K.E. o N.U.K.E. **Non è vendibile**: non si può vendere all’[Asta](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energia**: 20 al livello 1, con un aumento del 10% per livello. Si può spegnere, ma non mentre lo Skylab è in viaggio.
@@ -507,7 +507,7 @@ Lo Skylab ha uno **scafo**, una riserva di punti ferita, che **rigenera il 5% di
 
 - **Distrutto**: quando lo scafo si esaurisce, lo Skylab è distrutto dove si trovava, in quel momento, e il viaggio è finito. Ciò che la Baia dei trofei conteneva vi resta. Ogni produttore della stazione si ferma da quel momento: le fattorie, i collettori, la Stampante, la Fabbrica e la Baia del minerale non producono nulla, la Fucina non avvia nuovi lotti e il Centro ricerche nessuna nuova ricerca (un lotto o una ricerca già in corso prosegue), e le scansioni del radar restano ferme.
 - **Riparazione**: premi **Ripara** nella finestra Universo. È gratuita e dura **60 secondi**; poi lo scafo è integro e lo Skylab è di nuovo nella cella in cui era iniziato il suo viaggio. La produzione riparte dalla fine della riparazione. Non si perde nulla se non il tempo.
-- **Messaggi**: la pagina dello Skylab mostra un avviso e una pillola sulla barra della stazione finché lo Skylab è distrutto o in riparazione, e lo dice anche il suggerimento della riga Skylab nella barra laterale.
+- **Messaggi**: la pagina dello Skylab mostra un avviso e una pillola sulla barra della stazione finché lo Skylab è distrutto o in riparazione, e lo dice anche la scheda della riga Officina nella barra laterale.
 
 ### Montaggio e munizioni {#fits-and-ammunition}
 
@@ -695,7 +695,7 @@ Ogni fattoria e collettore ha una tramoggia per circa 72 ore della sua produzion
 - **Abilità del pilota**: una raccolta paga quanto valgono le ore con le abilità che hai nel momento in cui raccogli. **Extraction** aumenta ciò che producono le fattorie, i collettori, la Stampante di munizioni e la Fabbrica di razzi, **Instinct** aumenta ancora il minerale dei due collettori, e **Logistics** amplia ciò che contiene la banca del Magazzino risorse.
 - **Baia dei trofei**: si ritira nella finestra Universo, con la nave atterrata: crediti e Thulium vanno sul tuo conto, esperienza e onore al tuo pilota e il bottino nel tuo inventario. Conserva ciò che contiene finché non la ritiri, ma una baia piena fa smettere di sparare allo Skylab (vedi [Baia dei trofei](#trophies-bay)).
 - **Raccogli tutto** prende tutto in una volta, anche dai moduli spenti e in potenziamento, ma non la Baia dei trofei, che ritiri nella finestra Universo.
-- Un badge **(!)** segnala una tramoggia piena che puoi svuotare e le piastre in attesa nella Fucina, nella pagina Skylab e sulla riga Skylab della barra laterale.
+- Un badge **(!)** segnala una tramoggia piena che puoi svuotare e le piastre in attesa nella Fucina, nella pagina Skylab e sulla riga Officina della barra laterale.
 
 ### Il reset {#the-wipe}
 

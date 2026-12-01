@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Invita amici -->
 # Invita amici {#invite-friends}
 
-Ogni pilota ha un **codice invito** personale. Un amico nuovo nel gioco lo usa una volta e riceve un pacchetto iniziale; quando quell’amico raggiunge il livello 5 riscuoti una ricompensa in Thulium, e altre man mano che più amici ci arrivano. Tutto è su un’unica pagina: **Comunità › Invita amici**.
+Ogni pilota ha un **codice invito** personale. Un amico nuovo nel gioco lo usa una volta e riceve un pacchetto iniziale; quando quell’amico raggiunge il livello 5 riscuoti una ricompensa in Thulium, e altre man mano che più amici ci arrivano. Tutto è su un’unica pagina: **Supporto › Invita amici**.
 
 ## Il tuo codice {#your-code}
 
-- Apri **Comunità › Invita amici** per vedere il tuo codice, scritto come `BCDF-GHJK`. Viene creato la prima volta che guardi ed è tuo per sempre: non cambia mai e nessun altro lo vede.
+- Apri **Supporto › Invita amici** per vedere il tuo codice, scritto come `BCDF-GHJK`. Viene creato la prima volta che guardi ed è tuo per sempre: non cambia mai e nessun altro lo vede.
 - **Copia codice** mette il codice negli appunti; **Copia messaggio** ci mette un breve testo, pronto da incollare per un amico: il nome del gioco, il tuo codice e dove inserirlo (e, fuori da Steam e iOS, dove scaricare il gioco). Nella versione Steam e nell’app iOS il messaggio omette l’indirizzo di download.
 - Puoi digitare un codice in maiuscolo o in minuscolo, con o senza il trattino.
 
 ## Cosa riceve un amico {#what-a-friend-gets}
 
-Un amico inserisce il tuo codice in **Comunità › Invita amici** (la pagina mostra una scheda **Hai un codice da un amico?** a ogni pilota che può ancora usarne uno) e riceve, subito e in un’unica soluzione:
+Un amico inserisce il tuo codice in **Supporto › Invita amici** (la pagina mostra una scheda **Hai un codice da un amico?** a ogni pilota che può ancora usarne uno) e riceve, subito e in un’unica soluzione:
 
 | Pacchetto iniziale | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Un amico mostra uno di tre stati, a parole oltre che a colori:
 - **Livello 5 raggiunto**: la ricompensa ti aspetta.
 - **Riscossa**: l’hai riscossa.
 
-La voce **Invita amici** nel gruppo Comunità della barra laterale mostra un piccolo **(!)** finché c’è qualcosa da riscuotere, e lo stesso fa **Torna alla base** in volo.
+La riga **Supporto** della barra laterale (e la sua scheda **Invita amici**) mostra un piccolo **(!)** finché c’è qualcosa da riscuotere, e lo stesso fa **Torna alla base** in volo.
 
 ## Traguardi {#milestones}
 

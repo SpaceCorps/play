@@ -735,7 +735,7 @@ The ore of a batch is worked out for the whole batch, rounded up, and taken from
 
 **How to get it**
 
-- **Missions**: Angler Trap (daily contract) 12; Hold the Light (daily contract) 8; Leviathan Hunt (daily contract) 12; Light the Way (daily contract) 8; Mite Sweep (daily contract) 8; Nest Clearing (daily contract) 5; Revenant Hunt (daily contract) 8; Shade Hunt (daily contract) 12; Snuffer Sweep (daily contract) 5; Void Cull (daily contract) 5.
+- **Missions**: Angler Trap (daily contract) 18; Constellation (daily contract) 12; False Lights (daily contract) 18; Heavy Sleepers (daily contract) 12; Hold the Light (daily contract) 12; Leviathan Hunt (daily contract) 18; Light the Way (daily contract) 12; Long Patrol (daily contract) 8; Mite Sweep (daily contract) 12; Nest Clearing (daily contract) 8; Revenant Hunt (daily contract) 12; Shade Hunt (daily contract) 18; Snuffer Sweep (daily contract) 8; Void Cull (daily contract) 8.
 - **The black hole**: a [N.I.K.E.](/wiki/06-Items/Rockets.md) rocket that crosses the event horizon of the black hole in the middle of Danger Sector 4 is swallowed, and the hole gives back **1, 2 or 3** Dark Matter (2 on average) in crates of at most 1 on the rim of its zone, 3,050 to 3,950 units from its centre. The crates are yours and your clan's for 60 seconds and last 240 seconds. A N.I.K.E. that meets a ship on its way hits it instead and is used up. See [Dark Matter and Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) and [The Black Hole](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)** of the Dormant Swamp: from season day 11, {{guide:spoils.box.chance=Dark Matter@Inert Mass}} of its boxes hold {{guide:spoils.box.amount=Dark Matter@Inert Mass}}. It lives under the swamp's guns.
 - **Otherwise**: not sold in the Shop.
@@ -757,7 +757,7 @@ The ore of a batch is worked out for the whole batch, rounded up, and taken from
 
 **How to get it**
 
-- **Missions**: Black Boxes (level 5) 1; First Light (level 5) 1; In the Walls (level 5) 1; Keep Them Lit (level 5) 1; Lamplighter (level 5) 1; Lantern Log (level 5) 1; The Drowned (level 5) 1; The Last Log (level 5) 1; The Long Swim (level 5) 1; The Throat (level 5) 1; Angler Trap (daily contract) 1; Leviathan Hunt (daily contract) 1; Shade Hunt (daily contract) 1.
+- **Missions**: Black Boxes (level 5) 1; First Light (level 5) 1; In the Walls (level 5) 1; Keep Them Lit (level 5) 1; Lamplighter (level 5) 1; Lantern Log (level 5) 1; The Drowned (level 5) 2; The Last Log (level 5) 2; The Long Swim (level 5) 2; The Throat (level 5) 1; Angler Trap (daily contract) 1; False Lights (daily contract) 1; Leviathan Hunt (daily contract) 1; Shade Hunt (daily contract) 1.
 - **Assembly**: pressed from 5 Dark Matter, 1 Orvium Reinforced Plate and 1 Velkonite Reinforced Plate, for 250 Thulium and 120 seconds. Aliens do not drop it.
 - **Otherwise**: not sold in the Shop.
 
@@ -1072,7 +1072,7 @@ Experience and Honor are scores, not money: nothing is bought with them. Experie
 These are the rates of a powered station: a power deficit stops every farm and collector, and a module cannot be upgraded above the Core, which stops at level 20 (see [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **[Clan](/wiki/03-Mechanics/Clans.md) payouts**: a clan's leaders can pay Credits out of the clan bank to its members.
-- **Bonus codes**: a code handed out at an event or on our Discord can give Credits, and materials, gear, boosters or a ship as well. Type it into the Bonus code card on the Thulium page; each code works once per pilot.
+- **Bonus codes**: a code handed out at an event or on our Discord can give Credits, and materials, gear, boosters or a ship as well. Type it into the Bonus code card under Support › Premium (Support › Bonus code in the Steam and phone versions); each code works once per pilot.
 
 **What it is for**
 
@@ -1104,7 +1104,7 @@ These are the rates of a powered station: a power deficit stops every farm and c
 
 These are the rates of a powered station: a power deficit stops every farm and collector, and a module cannot be upgraded above the Core, which stops at level 20 (see [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Bonus codes**: a code handed out at an event or on our Discord can give Thulium, and materials, gear, boosters or a ship as well. Type it into the Bonus code card on the Thulium page; each code works once per pilot.
+- **Bonus codes**: a code handed out at an event or on our Discord can give Thulium, and materials, gear, boosters or a ship as well. Type it into the Bonus code card under Support › Premium (Support › Bonus code in the Steam and phone versions); each code works once per pilot.
 
 **What it is for**
 

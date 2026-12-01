@@ -64,7 +64,7 @@ Tesseract 的奖励与这场战斗的分量相称：相当于许多 Crystalys �
 
 ### Tesseract
 
-基于 Crystalys，拥有其 625% 的船体；没有武器，护盾和速度为自己的数值。
+基于 Crystalys，拥有其 1,250% 的船体；没有武器，护盾和速度为自己的数值。
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Tesseract 的奖励与这场战斗的分量相称：相当于许多 Crystalys �
 
 ### Facet
 
-基于 Seeker，拥有其 2,500% 的船体和 463% 的激光伤害；护盾、速度和射程为自己的数值。
+基于 Seeker，拥有其 2,500% 的船体和 556% 的激光伤害；护盾、速度和射程为自己的数值。
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Tesseract 的奖励与这场战斗的分量相称：相当于许多 Crystalys �
 | 护盾 | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | 速度 | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| 激光射程 | 600 | 600 | 600 |
+| 激光射程 | 900 | 900 | 900 |
 | 仇恨范围 | 被攻击时 | 被攻击时 | 被攻击时 |
 | 信用点 | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

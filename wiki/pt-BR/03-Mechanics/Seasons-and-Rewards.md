@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9de320d04707c575 -->
+<!-- wiki-i18n source: 569e90eed92f04e6 -->
 <!-- wiki-i18n title: Temporadas e recompensas -->
 # Temporadas e recompensas {#seasons-and-rewards}
 
@@ -9,7 +9,7 @@ Cada reset encerra a sua temporada. O servidor registra a patente que você alca
 A patente que você tem no instante do reset paga:
 
 * **Pontos de reset**: de 5 a 400, conforme a patente, além do que as fontes de pontos de reset pagam (até 1.105 pontos de reset por reset: [Como ganhar pontos de reset](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)).
-* **Dias de Premium**: de 1 a 7, de Capitão júnior para cima. Eles se somam a um Premium que você já tenha.
+* **Dias de Premium**: de 1 a 7, de Capitão júnior para cima. Eles se somam a um Premium que você já tenha. Os vouchers Premium são itens à parte que valem 1, 7 ou 30 dias de Premium: você usa um no inventário do Hangar para acrescentar os dias ao seu Premium. Eles são dados como prêmios, continuam com você depois de um reset e não podem ser negociados.
 * **Créditos e Thulium**: uma verba para recomeçar que cresce com a patente, de 105.000 créditos e 225 Thulium para um Piloto a 6.300.000 créditos e 13.500 Thulium para um Almirante sênior. É pequena perto dos [tetos](#the-caps-and-your-rewards): uma forma de começar bem a nova temporada, não uma vantagem.
 
 As patentes mais altas também recebem um **visual** ([Visuais da temporada](#season-looks)).

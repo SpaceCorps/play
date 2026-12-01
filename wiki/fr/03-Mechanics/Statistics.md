@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: Statistiques -->
 # Statistiques {#statistics}
 
-La page **Statistiques** (**Communauté › Statistiques**) est votre dossier. Elle montre ce que vous avez fait dans la réinitialisation où vous volez maintenant, ce que vous avez fait dans toutes vos réinitialisations ensemble, ce que vous avez fait dans chaque réinitialisation terminée et, dans son **Journal de bord**, un journal de ce qui est arrivé à votre pilote. Les sections sont dans une barre en haut : **Vue d’ensemble**, **Journal de bord**, **Classement**, **Panthéon** et **Infos secteurs**. Le bouton à l’extrémité droite de la barre recharge la section.
+La page **Statistiques** (**Pilote › Statistiques**) est votre dossier. Elle montre ce que vous avez fait dans la réinitialisation où vous volez maintenant, ce que vous avez fait dans toutes vos réinitialisations ensemble, ce que vous avez fait dans chaque réinitialisation terminée et, dans son **Journal de bord**, un journal de ce qui est arrivé à votre pilote. Les sections sont dans une barre en haut : **Vue d’ensemble**, **Journal de bord**, **Classement**, **Panthéon** et **Infos secteurs**. Le bouton à l’extrémité droite de la barre recharge la section.
 
 ## Cette réinitialisation, Total et Réinitialisations passées {#this-wipe-total-and-past-wipes}
 

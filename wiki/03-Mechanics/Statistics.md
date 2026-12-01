@@ -1,6 +1,6 @@
 # Statistics
 
-The **Stats** page (**Community › Stats**) is your record. It shows what you did in the wipe you are flying now, what you did in all your wipes together, what you did in each wipe that has ended, and, in its **Logbook**, a diary of what happened to your pilot. The sections sit in a bar along the top: **Overview**, **Logbook**, **Ranking**, **Hall of Fame** and **Sector Intel**. The button at the right end of the bar fetches the section again.
+The **Stats** page (**Pilot › Stats**) is your record. It shows what you did in the wipe you are flying now, what you did in all your wipes together, what you did in each wipe that has ended, and, in its **Logbook**, a diary of what happened to your pilot. The sections sit in a bar along the top: **Overview**, **Logbook**, **Ranking**, **Hall of Fame** and **Sector Intel**. The button at the right end of the bar fetches the section again.
 
 ## This wipe, Total and Past wipes
 

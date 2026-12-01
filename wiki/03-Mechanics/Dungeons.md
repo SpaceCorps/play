@@ -16,7 +16,7 @@ A dungeon is not a [solo gate](/wiki/03-Mechanics/Solo-Gates.md). A solo gate is
 - **Opens**: From season day 1
 - **Who opens a dungeon**: A co-leader or the leader, who pays the price from the clan bank
 - **Party**: 3 to 10 members of the clan, in one group
-- **Dungeons a day**: 3 for each clan in a UTC day, one open at a time
+- **Dungeons a day**: 6 for each clan in a UTC day, one open at a time
 - **Dungeons at once**: 6 in a world
 - **Maps**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Mazes**: 8; one is picked when a dungeon is opened
@@ -42,7 +42,7 @@ A dungeon is not a [solo gate](/wiki/03-Mechanics/Solo-Gates.md). A solo gate is
 
 ## Entering
 
-To enter a dungeon you need a **ship in flight**, so launch first and then open the Clan window, and a [group](/wiki/03-Mechanics/Groups.md) with enough members of the clan in it. You also need the **level** that the stage asks for, and you cannot be inside another dungeon. The dungeon's party has a size limit: once it is full nobody else can enter.
+To enter a dungeon you need a **ship in flight**, so press **Play** first and then open the Clan window, and a [group](/wiki/03-Mechanics/Groups.md) with enough members of the clan in it. You also need the **level** that the stage asks for, and you cannot be inside another dungeon. The dungeon's party has a size limit: once it is full nobody else can enter.
 
 A co-leader or the leader opens a dungeon, one at a time for the clan, and only up to the number of dungeons a day. The clan bank has to hold the price. A clan can open a stage only after it has cleared the stage before it.
 

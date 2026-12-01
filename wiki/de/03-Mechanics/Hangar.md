@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2798052e95f7b704 -->
+<!-- wiki-i18n source: 81b7e6b939647ea1 -->
 <!-- wiki-i18n title: Hangar im Flug -->
 # Der Hangar im Flug {#the-hangar-in-flight}
 
@@ -19,7 +19,7 @@ Laufende Reparaturen halten dich nicht auf. Überall sonst öffnet sich das Hang
 ## Was du ändern kannst {#what-you-can-change}
 
 - **Alles ausrüsten und ablegen**, in jeder Art von Slot: Laser, Generatoren (Schilde, Triebwerke, adaptive Kerne), Extras, Fähigkeits-Slots, Drohnen-Slots und Panzerungs-Slots sowie die Verstärker, Zellen und Schubdüsen darin. Ziehe Gegenstände auf Slots oder klicke sie an, genau wie in der Station. Dein Schiff folgt sofort: Werte, Laser, Fähigkeiten und die Aktionsleiste.
-- **Alles ablegen.** Die Schaltfläche **Alles ablegen** ganz unten in der linken Spalte des Hangars (in der Station steht sie mit Absicht weit weg von **Starten**, damit ein Klick auf Starten nie dein Schiff leert) leert in einem Zug die Konfiguration, die in der Ansicht **Raumschiff** gezeigt wird: die Laser, Schilde, Triebwerke, adaptiven Kerne, Extras und Fähigkeits-Slots **und die Laser und Schilde in den Slots deiner Drohnen**, samt den Verstärkern, Zellen und Schubdüsen darin. Alles wandert zurück in dein Inventar, ganz oder gar nicht. Deine **Drohnen bleiben dir** (eine Drohne wird nie an ein Schiff angelegt, an ihr gibt es also nichts abzulegen), und die **Drohnenformation**, die du trägst, bleibt an. Die andere Konfiguration wird nicht angerührt. Im Flug gelten die Regeln jeder Änderung: aus einer Schutzzone, außerhalb eines Kampfes. Die Ansicht **Drohnen** hat eine eigene Schaltfläche, die nur die Slots der Drohnen leert.
+- **Alles ablegen.** Die Schaltfläche **Alles ablegen** ganz unten in der linken Spalte des Hangars (in der Station steht sie mit Absicht weit weg von **Spielen**, damit ein Klick auf Spielen nie dein Schiff leert) leert in einem Zug die Konfiguration, die in der Ansicht **Raumschiff** gezeigt wird: die Laser, Schilde, Triebwerke, adaptiven Kerne, Extras und Fähigkeits-Slots **und die Laser und Schilde in den Slots deiner Drohnen**, samt den Verstärkern, Zellen und Schubdüsen darin. Alles wandert zurück in dein Inventar, ganz oder gar nicht. Deine **Drohnen bleiben dir** (eine Drohne wird nie an ein Schiff angelegt, an ihr gibt es also nichts abzulegen), und die **Drohnenformation**, die du trägst, bleibt an. Die andere Konfiguration wird nicht angerührt. Im Flug gelten die Regeln jeder Änderung: aus einer Schutzzone, außerhalb eines Kampfes. Die Ansicht **Drohnen** hat eine eigene Schaltfläche, die nur die Slots der Drohnen leert.
 - **Beide Konfigurationen.** Du kannst Konfig 2 vorbereiten, während du Konfig 1 fliegst, und dann mit der Taste Konfig wechseln tauschen. Eine Schaltfläche **Konfig 1 fliegen** bzw. **Konfig 2 fliegen** im Hangar macht denselben Wechsel.
 - **Jedes Schiff.** Aktiviere ein anderes Schiff, und du fliegst es von dort aus, wo du bist. Das Modell deines Schiffs wechselt vor den Augen aller in der Nähe.
 - **Ein neuer Schild, ein neues Triebwerk oder ein neuer adaptiver Kern startet leer**, wie in der Station: Die Schildladung seiner Konfiguration ist leer, bis sie sich auflädt.
@@ -35,7 +35,7 @@ Die Seite **Builds** der Bibliothek kann importieren, was auf einem deiner Schif
 
 ## Das Schiff wechseln {#changing-ship}
 
-Das Schiff, zu dem du wechselst, hat **die Hülle und die Schilde, die es hatte**, als du es zuletzt geflogen bist, genau so, als hättest du es gestartet. Der Ring repariert nicht, also heilt ein Schiffswechsel dich nie: Das Schiff, das du verlässt, behält seinen Schaden und kommt damit zurück. Ein zerstörtes Schiff lässt sich erst fliegen, wenn du es wiederherstellst; das ist kostenlos und bringt es wie ein Respawn mit höchstens 10.000 Hülle und ohne Schild zurück.
+Das Schiff, zu dem du wechselst, hat **die Hülle und die Schilde, die es hatte**, als du es zuletzt geflogen bist, genau so, als hättest du mit ihm einen Flug begonnen. Der Ring repariert nicht, also heilt ein Schiffswechsel dich nie: Das Schiff, das du verlässt, behält seinen Schaden und kommt damit zurück. Ein zerstörtes Schiff lässt sich erst fliegen, wenn du es wiederherstellst; das ist kostenlos und bringt es wie ein Respawn mit höchstens 10.000 Hülle und ohne Schild zurück.
 
 Was dir gehört, bleibt dir: deine Munition, deine Raketen und ihr Timer, die Abklingzeiten deiner Fähigkeiten, deine Booster, deine EP und deine Slave Drones. Was zum Schiff gehörte, endet: ein laufender Shield Surge oder Afterburner, Reparaturen, deine Zielerfassung, dein Angriff und der Kurs, den du geflogen bist. Ausrüstung bleibt auf dem Schiff, auf dem sie ausgerüstet ist.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d44bc5d8d42f6189 -->
+<!-- wiki-i18n source: bab75bbd4c6e7139 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter e Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -45,7 +45,7 @@ Circa **5 razzi fanno 10 Dark Matter**. Il Resource Magnet Booster non aggiunge 
 - **Le casse sono tue per 60 secondi**, e del tuo clan. Dopo, chiunque sulla mappa può prenderle, e spariscono dopo 240 secondi. Una mappa contiene al massimo 52 casse di Dark Matter, e una nuova prende il posto della più vecchia tra queste.
 - **Il bordo è dentro le radiazioni.** Lì costano dallo 0,3 allo 0,8% dello scafo della tua nave ogni secondo, di più quanto più sei vicino al buco. Una nave piena resiste circa da 2 a 5 minuti; un minuto a metà della fascia ne costa un terzo. L’attrazione finisce a 3.000 unità, quindi nulla trascina né te né le casse.
 - **Il Settore pericoloso 4 è PvP.** Un rivale può aspettare sulla tua linea: un N.I.K.E. colpisce la prima nave che tocca (da 67.500 a 75.000 di danno) e il buco non riceve nulla. Un rivale può anche aspettare le casse quando i tuoi 60 secondi sono finiti. Spara dal bordo, raccogli le casse nell’ordine dei tuoi colpi e porta compagnia.
-- **Altre fonti.** Una Dormant Pulse dello [Sciame Dormant](/wiki/05-Swarms/Dormant-Swarm.md) lascia da 1 a 5 Dark Matter una volta su cinque, per il pilota che le ha inflitto più danni. Lo sciame richiede un gruppo numeroso. Anche un’Inert Mass del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) ne lascia ogni tanto, ma vive sotto i cannoni della palude. Quella grande è il [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) del settore pericoloso 4: ogni pilota pagato dal suo abbattimento riceve una cassa privata, e il montepremi dell’abbattimento, da 10 a 20 Dark Matter, si divide tra loro in base al danno, al massimo 5 per pilota, così un gruppo di quattro o più porta a casa circa 15 per abbattimento. Richiede un gruppo molto numeroso in un settore PvP e torna 30 minuti dopo essere stato distrutto.
+- **Altre fonti.** Una Dormant Pulse dello [Sciame Dormant](/wiki/05-Swarms/Dormant-Swarm.md) lascia da 1 a 5 Dark Matter una volta su cinque, per il pilota che le ha inflitto più danni. Lo sciame richiede un gruppo numeroso. Anche un’Inert Mass del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) ne lascia ogni tanto, ma vive sotto i cannoni della palude. Quella grande è il [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) del settore pericoloso 4: ogni pilota pagato dal suo abbattimento riceve una cassa privata, e il montepremi dell’abbattimento, da 10 a 20 Dark Matter, si divide tra loro in base al danno, al massimo 5 per pilota, così un gruppo di quattro o più porta a casa circa 15 per abbattimento. Richiede un gruppo molto numeroso in un settore PvP e torna circa 30 minuti dopo essere stato distrutto.
 
 ## La Dark Matter nel Centro ricerche {#in-the-research-centre}
 

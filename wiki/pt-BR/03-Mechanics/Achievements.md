@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Conquistas -->
 # Conquistas {#achievements}
 
@@ -6,7 +6,7 @@ As conquistas são as metas de toda a carreira de um piloto: destruir seu primei
 
 **Em um minuto**
 
-- Abra **Comunidade › Conquistas** na estação para ver cada meta, até onde você chegou e quanto ela paga.
+- Abra **Piloto › Conquistas** na estação para ver cada meta, até onde você chegou e quanto ela paga.
 - A categoria (Comum, Incomum, Raro, Épico ou Lendário) define os créditos: quanto mais difícil a meta, mais alta a categoria.
 - O pagamento vem no instante em que você alcança uma meta, em voo ou na estação. Um cartão mostra a conquista e a recompensa, e o Registro do jogo guarda uma linha.
 - **5** das 65 são ocultas: a página as mostra como cartões fechados até você desbloqueá-las. Elas contam entre as 65 e não são nomeadas aqui.
@@ -132,7 +132,7 @@ As 60 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, e
 
 ## Seu progresso {#your-progress}
 
-**Comunidade › Conquistas** lista todas as conquistas do jogo, cada uma com um emblema na cor da sua categoria. Um cartão mostra o nome, o objetivo, uma barra com o seu avanço (em uma meta que conta, por exemplo 4.212 de 10.000), a recompensa e, quando ela já é sua, o dia em que você a desbloqueou e que parcela dos pilotos a tem. Os filtros no alto mostram todas, as desbloqueadas, as que você começou ou as que ainda estão bloqueadas.
+**Piloto › Conquistas** lista todas as conquistas do jogo, cada uma com um emblema na cor da sua categoria. Um cartão mostra o nome, o objetivo, uma barra com o seu avanço (em uma meta que conta, por exemplo 4.212 de 10.000), a recompensa e, quando ela já é sua, o dia em que você a desbloqueou e que parcela dos pilotos a tem. Os filtros no alto mostram todas, as desbloqueadas, as que você começou ou as que ainda estão bloqueadas.
 
 Uma conquista oculta ainda bloqueada é um cartão fechado, sem objetivo e sem barra. Quando você a desbloqueia, ela aparece como qualquer outra.
 

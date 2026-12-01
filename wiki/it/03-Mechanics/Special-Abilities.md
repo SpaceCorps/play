@@ -120,7 +120,7 @@ Per 3 s spara 4 / 6 / 8 (β / γ / δ) [razzi Rivet](/wiki/06-Items/Rockets.md#
 
 ### Velo {#veil}
 
-Per 6 s / 8 s (γ / δ) una nave a più di 700 unità da lui non può agganciarlo, e un aggancio che aveva si perde. Più vicino, si vede come sempre. Continua a combattere, e un’esplosione lo ferisce comunque.
+Per 6 s / 8 s (γ / δ) una nave a più di 700 unità da lui non può agganciarlo. Più vicino, si vede come sempre. Un aggancio che la nave aveva già resta, e i suoi laser trattengono il fuoco finché la nave non è più vicina o il Velo non finisce, poi riprendono a sparare da soli. Continua a combattere, e un’esplosione lo ferisce comunque.
 
 - **Avviso**: nessuno, parte subito.
 - **La parola sopra la nave**: SI VELA

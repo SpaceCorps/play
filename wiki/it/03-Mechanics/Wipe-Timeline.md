@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Cronologia del reset -->
 # Cronologia del reset e stagioni {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ Il calendario delle [Ricompense giornaliere](/wiki/03-Mechanics/Daily-Rewards.md
 | **Balzo tecnologico** | Giorni 11–18 | Evento 2 | I [settori pericolosi](/wiki/01-General/Danger-Sectors.md) cambiano: un [escavatore gigante](/wiki/03-Mechanics/Giant-Excavator.md) accanto a ogni pulsar su `DS-1`–`DS-3`, il [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) su `DS-4`, Slumbering Void, e uno Sciame Dormant che ritorna prima e paga il doppio. Tutto resta fino al reset. La fase non dà ricompense proprie. In Beta e Gamma gli escavatori giganti sorgono dal primo giorno della stagione. |
 | **Giochi di guerra** | Giorni 19–25 | Evento 3 | Ancora nessun effetto speciale: il PvP funziona come in ogni fase dopo il Protocollo di pace. |
 | **Conto finale** | Giorni 26–30 | Evento 4 | La fase del conto finale. Tutti i piloti corrono a completare il carico che portano con sé prima dell’eruzione. |
-| **Il reset** | Giorno 30 | Eruzione del buco nero | L’universo viene distrutto e rinasce, ogni [clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) viene sciolto e la tua stagione si chiude: il tuo grado viene registrato e paga le sue ricompense ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md)). I piloti passano al mondo che hanno scelto come destinazione per la stagione successiva. Nelle ultime 72 ore prima di esso il [buco nero](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) cresce fino a 1,8 volte la sua dimensione e la Dashboard conta alla rovescia fino al reset. |
+| **Il reset** | Giorno 30 | Eruzione del buco nero | L’universo viene distrutto e rinasce, ogni [clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) viene sciolto e la tua stagione si chiude: il tuo grado viene registrato e paga le sue ricompense ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md)). I piloti passano al mondo che hanno scelto come destinazione per la stagione successiva. Nelle ultime 72 ore prima di esso il [buco nero](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) cresce fino a 1,8 volte la sua dimensione e la Home conta alla rovescia fino al reset. |
 
-A parte il reset in sé, solo cinque cose seguono il calendario: il Protocollo di pace (giorni 1–3) cambia una regola, dal giorno 4 gli [sciami](/wiki/05-Swarms/Swarms.md) compaiono e restano fino al reset, dal giorno 11 i [settori pericolosi](/wiki/01-General/Danger-Sectors.md) ricevono i loro escavatori giganti (accanto ai pulsar, che brillano dal giorno 1) e il Dormant Swamp, che restano fino al reset, e l’[Asta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) non applica commissioni dal giorno 28 ed è chiusa dal giorno 30. E nelle ultime 72 ore prima del reset il [buco nero](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) cresce fino a 1,8 volte la sua dimensione. I quattro eventi sono fasi della stagione con un nome: compaiono nella pagina Stagione e profilo e nella Dashboard del gioco. L’evento 2 cambia i settori pericolosi come sopra; nessuno degli altri dà ancora ricompense, spawn o bonus speciali propri. Questi sono i giorni di Alpha: Beta e Gamma non hanno il Protocollo di pace, e i loro sciami, gli asteroidi dei settori pericolosi e gli escavatori giganti ci sono dal giorno 1.
+A parte il reset in sé, solo cinque cose seguono il calendario: il Protocollo di pace (giorni 1–3) cambia una regola, dal giorno 4 gli [sciami](/wiki/05-Swarms/Swarms.md) compaiono e restano fino al reset, dal giorno 11 i [settori pericolosi](/wiki/01-General/Danger-Sectors.md) ricevono i loro escavatori giganti (accanto ai pulsar, che brillano dal giorno 1) e il Dormant Swamp, che restano fino al reset, e l’[Asta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) non applica commissioni dal giorno 28 ed è chiusa dal giorno 30. E nelle ultime 72 ore prima del reset il [buco nero](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) cresce fino a 1,8 volte la sua dimensione. I quattro eventi sono fasi della stagione con un nome: compaiono nella pagina Stagione e nella Home del gioco. L’evento 2 cambia i settori pericolosi come sopra; nessuno degli altri dà ancora ricompense, spawn o bonus speciali propri. Questi sono i giorni di Alpha: Beta e Gamma non hanno il Protocollo di pace, e i loro sciami, gli asteroidi dei settori pericolosi e gli escavatori giganti ci sono dal giorno 1.
 
 ---
 
@@ -31,7 +31,7 @@ A parte il reset in sé, solo cinque cose seguono il calendario: il Protocollo d
 
 Il reset comincia quando comincia il giorno 30 della stagione. Prima parte un **conto alla rovescia di 5 minuti**: un banner rosso mostra il tempo che resta, la chat lo annuncia, un segnale d’allarme suona a 5:00, a 1:00 e negli ultimi dieci secondi, e il buco nero di `DS-4` brucia più forte. A zero tutti vengono tolti dalle mappe e il server azzera l’intero universo in un colpo solo. Atterri nel settore base della tua corporazione, nel mondo che hai scelto, e alla base si apre un **Rapporto di stagione**: il tuo grado e la tua posizione, i tuoi numeri del reset, cosa è stato conservato, cosa è andato perso e cosa hai ricevuto. Se eri offline, ti aspetta al prossimo accesso.
 
-L’**anteprima del reset** ti mostra in anticipo cosa il reset farà a *te*: le navi e l’equipaggiamento che conserva, gli oggetti che cancella e quanti dei tuoi crediti e del tuo Thulium i tetti toglierebbero. È il piano che esegue il server stesso, quindi ciò che mostra è ciò che succede. Aprila dal banner durante il conto alla rovescia, oppure dal Dashboard e dalla pagina Stagione dal giorno 24 della stagione o appena i tetti sono annunciati.
+L’**anteprima del reset** ti mostra in anticipo cosa il reset farà a *te*: le navi e l’equipaggiamento che conserva, gli oggetti che cancella e quanti dei tuoi crediti e del tuo Thulium i tetti toglierebbero. È il piano che esegue il server stesso, quindi ciò che mostra è ciò che succede. Aprila dal banner durante il conto alla rovescia, oppure dalla Home e dalla pagina Stagione dal giorno 24 della stagione o appena i tetti sono annunciati.
 
 Prima che il conto alla rovescia finisca:
 
@@ -63,6 +63,8 @@ Tutto ciò che segue resta tuo dopo il reset.
 
 Anche munizioni e razzi da combattimento si conservano, senza usare capacità del Deposito: fino a **1.000** di ogni razzo da combattimento e fino a **1.000.000** di ogni tipo di munizioni laser ([dettagli](#ammo-and-rockets)).
 
+Si conservano anche i tuoi **3 migliori Rocket Launcher** e le tue **3 migliori Extra CPU per tipo**, senza usare capacità del Deposito ([dettagli](#launchers-and-cpus)).
+
 I tuoi contenitori non aperti, i tuoi [oggetti speciali](/wiki/06-Items/Special-Items.md) e i tuoi titoli non vengono mai toccati dal reset: stanno in tabelle a parte.
 
 ---
@@ -93,8 +95,8 @@ Una volta raccolti tutti i pezzi e stabilizzato completamente il Chrono-Gate, il
 
 Puoi bloccare **una nave** nel Deposito. Una nave bloccata **conserva tutto ciò che vi è montato**, in entrambe le configurazioni, con gli amplificatori, le celle e i propulsori montati nei pezzi: mettici il tuo equipaggiamento migliore. Dopo il reset è la tua nave attiva.
 
-* **Il blocco è definitivo.** Una nave bloccata non si può lanciare, equipaggiare, svuotare, convertire né corazzare fino al reset, e non puoi sbloccarla da solo; solo un amministratore può togliere un blocco.
-* **Ti serve un’altra nave per volare.** La nave deve essere attraccata, non distrutta e senza conversioni in coda, e devi possedere un’altra nave che puoi lanciare. Se blocchi la tua nave attiva, la migliore delle altre tue navi diventa quella attiva e il gioco ti dice quale.
+* **Il blocco è definitivo.** Una nave bloccata non si può pilotare, equipaggiare, svuotare, convertire né corazzare fino al reset, e non puoi sbloccarla da solo; solo un amministratore può togliere un blocco.
+* **Ti serve un’altra nave per volare.** La nave deve essere attraccata, non distrutta e senza conversioni in coda, e devi possedere un’altra nave che puoi pilotare. Se blocchi la tua nave attiva, la migliore delle altre tue navi diventa quella attiva e il gioco ti dice quale.
 * **Skin, droni e P.E.T. non sono bloccati.** Un look si può cambiare anche su una nave bloccata.
 * L’Hangar segna la nave bloccata con un lucchetto e, dal giorno 26 della stagione, ogni scheda nave dice se la nave conserva l’equipaggiamento al reset o ne viene spogliata.
 
@@ -113,6 +115,14 @@ Non sei obbligato a bloccare una nave. Se non ne hai bloccata nessuna, la tua **
 Le munizioni e i razzi da combattimento che non sono nel Deposito passano da soli fino a un limite: fino a **1.000** di ogni razzo da combattimento (ogni Lancet, Rivet, Ember e Scatter) e fino a **1.000.000** di ogni tipo di munizioni laser. Non usano capacità del Deposito.
 
 Nient’altro del genere passa da solo: i N.I.K.E., i N.U.K.E., l’EMP Charge e tutto ciò che supera questi limiti si perdono, a meno che tu non li metta nel Deposito di trasporto, dove contano a peso. Ciò che è nel deposito si conserva intero e non conta nel limite: con 3.000 di un razzo e 1.500 di essi nel deposito conservi quei 1.500 e 1.000 degli altri 1.500, e ne perdi 500. La scheda del Deposito di trasporto e l’anteprima del reset elencano, per ogni tipo che hai, cosa si conserva, cosa è nel deposito e cosa andrebbe perso.
+
+### Rocket Launcher e CPU {#launchers-and-cpus}
+
+Il reset non si prende mai i tuoi migliori Rocket Launcher ed Extra CPU. Tra quelli che le regole qui sopra non conservano già, si conservano i **3 migliori Rocket Launcher** che possiedi, di qualsiasi livello (un Rocket Launcher V viene prima di un IV, e così via), e le **3 migliori Extra CPU per tipo**. Un tipo è una famiglia di CPU: le Cloaking CPU S, M e L sono un tipo (la L è la migliore), le Base CPU I e II un altro, e la Jump CPU, l’Auto-Repair CPU e l’Auto-Rocket CPU sono un tipo ciascuna. Tra due pezzi uguali viene prima quello con più usi rimasti.
+
+Ciò che è già conservato non conta: un Rocket Launcher o una CPU montati sulla nave che mantiene il suo equipaggiamento (la nave del Deposito, o la nave attiva se nessuna è bloccata) restano montati, e in più si conservano i tuoi 3 migliori liberi. Lo stesso vale per ciò che è nel Deposito. Un pezzo montato su una nave che non mantiene il suo equipaggiamento concorre come uno libero, e quelli conservati scendono da quella nave. I Rocket Launcher e le CPU che hai messo all’[Asta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) tornano da te prima del reset e contano come pezzi liberi. Non usano capacità del Deposito.
+
+I Laser Optics, gli Organic Scanner e i Repair Drone non sono CPU e si perdono come prima se non sono nel Deposito; le Extra Slots CPU sono installate, non trasportate, e restano comunque. L’anteprima del reset elenca, per ogni tipo che hai, quanti si conservano e quanti andrebbero persi.
 
 ### Peso degli oggetti {#item-weight}
 
@@ -173,7 +183,7 @@ Al reset, i **crediti oltre 5.000.000.000 (5 miliardi)** e il **Thulium oltre 10
 * **Solo il tuo portafoglio al reset viene tagliato.** Durante una stagione non viene tolto nulla: giocando puoi guadagnare oltre i tetti.
 * **Conta tutto ciò che rientra.** Il denaro restituito al reset ([sopra](#what-resets)) viene aggiunto prima dei tetti, quindi controlla le tue offerte e i tuoi ordini di acquisto nell’Asta quando sei vicino a un tetto.
 * **Le ricompense vengono pagate dopo i tetti**, quindi una ricompensa non viene mai tagliata.
-* **Lo vedi arrivare.** Dal giorno in cui l’annuncio è pubblico, il Dashboard, la pagina Stagione e la pagina Porte galattiche mostrano una riga sui tetti. Diventa rossa se sei sopra un tetto e i tetti valgono per il prossimo reset, e l’[anteprima del reset](#the-wipe-at-a-glance) dà i numeri esatti.
+* **Lo vedi arrivare.** Dal giorno in cui l’annuncio è pubblico, la Home, la pagina Stagione e la pagina Porte galattiche mostrano una riga sui tetti. Diventa rossa se sei sopra un tetto e i tetti valgono per il prossimo reset, e l’[anteprima del reset](#the-wipe-at-a-glance) dà i numeri esatti.
 
 ---
 
@@ -243,7 +253,7 @@ I punti reset vengono dai traguardi che riscuoti tu stesso, nel gioco in **Stagi
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 PR, a 2.500 abbattimenti |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 PR, a 2.500 abbattimenti |
 
-Contano solo gli abbattimenti per cui vieni pagato (vedi [Combattimento](/wiki/03-Mechanics/Combat.md)). Un traguardo paga quando è intero: 99 Seeker non pagano nulla, il 100º paga 1 PR, e gli abbattimenti successivi contano per il 200º. I cinque alieni insieme pagano 750 punti reset per reset.
+Contano solo gli abbattimenti per cui vieni pagato (vedi [Combattimento](/wiki/03-Mechanics/Combat.md)), e anche i cinque alieni che abbatti in una [porta solo](/wiki/03-Mechanics/Solo-Gates.md#the-aliens), un’ondata una volta per partita. Un traguardo paga quando è intero: 99 Seeker non pagano nulla, il 100º paga 1 PR, e gli abbattimenti successivi contano per il 200º. I cinque alieni insieme pagano 750 punti reset per reset.
 
 **Missioni.** La prima missione che completi paga 5 PR, poi ogni 5ª (la 5ª, la 10ª, la 15ª e così via, fino alla 100ª) paga altri 5 PR, 105 PR in tutto. Contano solo le missioni di livello (88 in tutto, non le missioni della stazione né la linea delle Sfide, vedi [Missioni](/wiki/03-Mechanics/Quests.md)), e una missione di livello rielaborata che rifai non viene contata una seconda volta. Le 88, fatte una volta, pagano 90 PR. Le tue missioni restano completate dopo il reset, quindi subito dopo **i 90 PR si possono riscuotere di nuovo**. La [Ripetizione](/wiki/03-Mechanics/Quests.md#repeating-missions) di una missione di livello conta come un primo completamento, una volta per missione e per stagione, fino alla 100ª missione: chi le ha tutte e 88 conta 12 Ripetizioni e guadagna 15 PR.
 

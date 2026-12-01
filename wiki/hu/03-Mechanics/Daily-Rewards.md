@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Napi jutalmak -->
 # Napi jutalmak {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; napi jutalom; napi jutalmak; napi belépés; naptár; adventi naptár; láda; szezonjutalom; szezonemlék; tervrajz; sorozat -->
 
-Minden szezonnak van egy **napi jutalmak naptára**: egy ajándék a szezon minden napjára, mindig lőszer vagy rakéta. Az állomáson nyomd meg az **Átvétel** gombot, és a nap ajándéka a tiéd. Minél több napot veszel át, annál többet kapsz: négy **láda** érkezik 7, 14, 21 és 28 átvett napnál, a szezon utolsó három napján pedig elvihetsz egy **szezonjutalmat**. Egy kihagyott nap csak az aznapi ajándékba kerül, másba nem. A naptárat az **Irányítópulton** találod (a **Napi jutalmak** kártya), illetve a **Szezon és profil › Naptár** alatt.
+Minden szezonnak van egy **napi jutalmak naptára**: egy ajándék a szezon minden napjára, mindig lőszer vagy rakéta. Az állomáson nyomd meg az **Átvétel** gombot, és a nap ajándéka a tiéd. Minél több napot veszel át, annál többet kapsz: négy **láda** érkezik 7, 14, 21 és 28 átvett napnál, a szezon utolsó három napján pedig elvihetsz egy **szezonjutalmat**. Egy kihagyott nap csak az aznapi ajándékba kerül, másba nem. A naptárat a **Kezdőlapon** találod (a **Napi jutalmak** kártya), illetve a **Pilóta › Szezon › Naptár** alatt.
 
 ## Egy percben {#in-one-minute}
 
@@ -37,7 +37,7 @@ A kártya és a fül is megmondja, mikor nyílik a következő jutalom **a sajá
 
 ## A mezők {#the-tiles}
 
-A Naptár fül egy rácsot mutat, minden naphoz egy mezővel: a nap száma, az ajándék és egy szavakkal kiírt állapot. A szezon minden ajándéka az első naptól látszik, így látod, mi következik. Azt is számolja, hány napot vettél át (például „11 / 29 nap átvéve”), és megmondja, mikor jön a következő láda. Az Irányítópult kártyája a mai ajándékot és egyetlen **Átvétel** gombot mutat.
+A Naptár fül egy rácsot mutat, minden naphoz egy mezővel: a nap száma, az ajándék és egy szavakkal kiírt állapot. A szezon minden ajándéka az első naptól látszik, így látod, mi következik. Azt is számolja, hány napot vettél át (például „11 / 29 nap átvéve”), és megmondja, mikor jön a következő láda. A Kezdőlap kártyája a mai ajándékot és egyetlen **Átvétel** gombot mutat.
 
 | Állapot | Mit jelent |
 | :--- | :--- |
@@ -48,7 +48,7 @@ A Naptár fül egy rácsot mutat, minden naphoz egy mezővel: a nap száma, az a
 | **Nyílik … múlva** | Egy eljövendő nap. Látod az ajándékát, de még nem veheted át. |
 | **Csatlakozás előtt** | Az első bejelentkezésed előtti nap. Nem vehető át. |
 
-Amíg egy jutalom vár, egy kis **(!)** jelenik meg az oldalsávban a **Szezon és profil** mellett, repülés közben pedig a **Vissza a bázisra** mellett, és bejelentkezéskor egy üzenet is szól róla (naponta és gépenként egyszer).
+Amíg egy jutalom vár, egy kis **(!)** jelenik meg az oldalsávban a **Pilóta** mellett, repülés közben pedig a **Vissza a bázisra** mellett, és bejelentkezéskor egy üzenet is szól róla (naponta és gépenként egyszer).
 
 ## Türelmi idő és kihagyott napok {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Egy új szezon új naptár. A [wipe](/wiki/03-Mechanics/Wipe-Timeline.md)-nál a
 
 **Ha egy szezon közepén csatlakozol,** az első bejelentkezésed előtti mezők **Csatlakozás előtt** feliratot mutatnak, és nem vehetők át. A ládák és a szezonjutalom mindenkitől ugyanannyi napot kérnek, így a későn érkező pilóta kevesebbet érhet el belőlük. Aki először a 16. napon jelentkezik be, annak 14 mezője marad, tehát legfeljebb 14 napot vehet át: az első két láda és a szezonjutalom 1. lépcsője elérhető, a 2. lépcső (20 nap) nem.
 
-**Egy naptár is indulhat későn.** Általában a szezonnal együtt nyílik. Nyílhat később is, például ha a játék egy szezon közepén kapja meg a Napi jutalmakat. Egy ilyen naptárnak csak a hátralévő napjai vannak, és minden ehhez igazodik: amelyik a 14. napon nyílik, annak 16 mezője van („16-ból”), ládái 4, 8, 12 és 15 átvett napnál jönnek, a szezonjutalom lépcsői pedig 6-nál és 11-nél. Az Irányítópult kártyája megmondja, melyik napon nyílt meg. Ha 10 napnál kevesebb van hátra, a folyó szezon egyáltalán nem kap naptárat (**Ebben a szezonban nincs naptár**), és a következő a wipe-pal indul.
+**Egy naptár is indulhat későn.** Általában a szezonnal együtt nyílik. Nyílhat később is, például ha a játék egy szezon közepén kapja meg a Napi jutalmakat. Egy ilyen naptárnak csak a hátralévő napjai vannak, és minden ehhez igazodik: amelyik a 14. napon nyílik, annak 16 mezője van („16-ból”), ládái 4, 8, 12 és 15 átvett napnál jönnek, a szezonjutalom lépcsői pedig 6-nál és 11-nél. A Kezdőlap kártyája megmondja, melyik napon nyílt meg. Ha 10 napnál kevesebb van hátra, a folyó szezon egyáltalán nem kap naptárat (**Ebben a szezonban nincs naptár**), és a következő a wipe-pal indul.
 
 ## Kérdések {#questions}
 

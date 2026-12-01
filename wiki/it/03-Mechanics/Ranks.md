@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Gradi -->
 # Gradi {#ranks}
 
@@ -93,7 +93,7 @@ Un pilota è nella classifica della sua corporazione quando **tutte e tre** le c
 Un pilota che non è nella classifica è un **Pilota junior** ovunque compaia un grado, non ha un posto e non è nella lista della corporazione. La regola esiste perché un pilota che ha provato il gioco una volta ed è andato via non resti in fondo per sempre, e perché un pilota assente non possa tenere per mesi uno dei pochi posti migliori, né la corona.
 
 > [!TIP]
-> Non si perde nulla mentre sei via. I tuoi punti restano, e quando riparti, o apri soltanto la pagina Corporazione, vieni ricollocato con i punti con cui te ne sei andato, nel grado che quei punti e i posti della tua corporazione ti danno allora.
+> Non si perde nulla mentre sei via. I tuoi punti restano, e quando voli di nuovo, o apri soltanto la pagina Corporazione, vieni ricollocato con i punti con cui te ne sei andato, nel grado che quei punti e i posti della tua corporazione ti danno allora.
 
 Se cambi corporazione, i tuoi punti vengono con te e ti trovi nella classifica della nuova corporazione, con il grado che i suoi posti ti danno lì.
 
@@ -149,7 +149,7 @@ Le prime cinque righe sono gli alieni normali, le dodici successive le navi dei 
 
 Per esempio, un pilota di livello 4 con 12.500 di esperienza e 900 di onore che ha distrutto 300 Seeker, 80 Phantasm e 10 Bulwark ha 400 + 12 + 9 + 300 + 160 + 40 = **921** punti. Questo lo rende Sergente: il minimo è 800, e il grado successivo, Sergente senior, ne chiede 1.000. Fino a Colonnello senior contano solo i punti.
 
-La pagina **Classifiche** (Comunità › Classifiche) mostra come si compongono i tuoi punti, e l’**Albo d’oro** al suo interno elenca i migliori piloti. La **(i)** accanto ai punti PvE lì elenca i cinque alieni, quanto vale un abbattimento in ciascuno degli [sciami](/wiki/05-Swarms/Swarms.md), dalla nave più piccola al boss, lo stesso per gli alieni del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), e i [Custodi del clan](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) non compare in nessuna classifica: un suo abbattimento non vale nessun punto, non ha una riga nell’Albo d’oro e non appartiene a nessuna corporazione, quindi non è su nessuna delle scale.
+La pagina **Classifiche** (Pilota › Classifiche) mostra come si compongono i tuoi punti, e l’**Albo d’oro** al suo interno elenca i migliori piloti. La **(i)** accanto ai punti PvE lì elenca i cinque alieni, quanto vale un abbattimento in ciascuno degli [sciami](/wiki/05-Swarms/Swarms.md), dalla nave più piccola al boss, lo stesso per gli alieni del [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), e i [Custodi del clan](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) non compare in nessuna classifica: un suo abbattimento non vale nessun punto, non ha una riga nell’Albo d’oro e non appartiene a nessuna corporazione, quindi non è su nessuna delle scale.
 
 ## I simboli {#the-symbols}
 
@@ -187,7 +187,7 @@ Le **parole** (Sergente junior, Capitano …) si trovano nella pagina Corporazio
 
 ## La classifica della corporazione {#the-company-ranking}
 
-Apri **Economia › Corporazione**. La sua sezione **Classifica della corporazione** mostra, dall’alto:
+Apri **Pilota › Corporazione**. La sua sezione **Classifica della corporazione** mostra, dall’alto:
 
 - **Il tuo grado**: il suo simbolo (con la corona, se è tua) e il nome, la tua posizione (“Posizione 16 di 31”) e una piccola etichetta con il tuo percentile (“Top 52%”).
 - **Una barra e una riga sotto di essa** che dicono cosa richiede il grado successivo. Una riga come “Mancano 2.500 punti PvE per Generale junior” dice quanti punti PvE in più chiede il minimo del grado successivo. Quando il grado successivo non ha un posto libero, la riga nomina il pilota che tiene l’ultimo: “Mancano 3.100 punti PvE per superare Sable e raggiungere Generale junior”. Basta pareggiare i suoi punti, perché punti uguali hanno lo stesso grado. Per il grado Ammiraglio senior la riga dice “Il grado più alto.”
@@ -195,12 +195,12 @@ Apri **Economia › Corporazione**. La sua sezione **Classifica della corporazio
 - **Tutti i gradi**, chiuso finché non lo apri: i 24 gradi, il migliore per primo, con i **Posti** per corporazione (un trattino: nessun limite), i **Piloti** che lo hanno in questo momento, con una barra larga quanto il grado che ne ha di più, e i **Punti min.**. Il tuo grado è evidenziato, e il suggerimento di una riga dice: “Ammiraglio senior: 1 posto per corporazione, da 50.000 punti PvE.” Una riga sotto la tabella dice chi è nella classifica.
 - **La lista**: i **50 migliori piloti della tua corporazione nei tre mondi**, con posizione, simbolo, nome e punti PvE. La tua riga è evidenziata.
 
-- Un pilota senza punti PvE non è in classifica né nella lista: distruggi un alieno per entrarci. Nemmeno un pilota assente da 30 giorni c’è, finché non decolla o non riapre la pagina.
+- Un pilota senza punti PvE non è in classifica né nella lista: distruggi un alieno per entrarci. Nemmeno un pilota assente da 30 giorni c’è, finché non vola di nuovo o non riapre la pagina.
 - Vengono mostrati solo nomi e numeri pubblici.
 
 ## Promozioni {#promotions}
 
-- Quando raggiungi un nuovo grado migliore ricevi una notifica («Promozione: Sergente senior») e un suono breve e discreto. «Migliore» significa il miglior grado che ti è stato comunicato dall’ultima volta che sei decollato: se scendi di una gradazione e la riconquisti, non c’è un secondo messaggio. Un grado che hai ottenuto mentre eri via ti viene comunicato una volta, al tuo prossimo accesso. Una discesa non viene mai comunicata.
+- Quando raggiungi un nuovo grado migliore ricevi una notifica («Promozione: Sergente senior») e un suono breve e discreto. «Migliore» significa il miglior grado che ti è stato comunicato dall’ultima volta che hai iniziato un volo: se scendi di una gradazione e la riconquisti, non c’è un secondo messaggio. Un grado che hai ottenuto mentre eri via ti viene comunicato una volta, al tuo prossimo accesso. Una discesa non viene mai comunicata.
 - Da **Maggiore junior** in su, una promozione compare anche nella scheda **Sistema** della chat per i piloti della tua corporazione che volano nel tuo mondo: «Nova ha ottenuto la promozione a Maggiore junior.» La corporazione lo sente solo quando ti hanno fatto salire i tuoi punti PvE; se il tuo grado è salito perché altri piloti hanno lasciato la classifica, ricevi la tua notifica e nessun altro viene avvisato.
 
 ## Gradi e reset {#ranks-and-the-wipe}

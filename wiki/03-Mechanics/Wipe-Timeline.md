@@ -19,9 +19,9 @@ The [Daily Rewards](/wiki/03-Mechanics/Daily-Rewards.md) calendar has 29 tiles, 
 | **Tech Surge** | Days 11–18 | Event 2 | The [Danger Sectors](/wiki/01-General/Danger-Sectors.md) change: a [giant excavator](/wiki/03-Mechanics/Giant-Excavator.md) beside each pulsar on `DS-1` to `DS-3`, the [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) on `DS-4`, Slumbering Voids, and a Dormant Swarm that comes back sooner and pays twice. All of it stays until the wipe. The phase gives no rewards of its own. In Beta and Gamma the giant excavators stand from the first day of the season. |
 | **War Games** | Days 19–25 | Event 3 | No special effects yet: PvP works as in every phase after the Peace Protocol. |
 | **Final Countdown** | Days 26–30 | Event 4 | The final countdown phase. All pilots race to complete their carrying cargo before the eruption. |
-| **The Reset** | Day 30 | Blackhole Eruption | The universe is destroyed and reborn, every [clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) is disbanded and your season is closed: your rank is written down and pays its rewards ([Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Pilots move to the world they chose as their destination for the next season. In the last 72 hours before it the [black hole](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grows to 1.8 times its size, and the Dashboard counts down to the wipe. |
+| **The Reset** | Day 30 | Blackhole Eruption | The universe is destroyed and reborn, every [clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) is disbanded and your season is closed: your rank is written down and pays its rewards ([Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Pilots move to the world they chose as their destination for the next season. In the last 72 hours before it the [black hole](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grows to 1.8 times its size, and Home counts down to the wipe. |
 
-Apart from the wipe itself, only five things follow the calendar: the Peace Protocol (days 1–3) changes a rule, from day 4 the [swarms](/wiki/05-Swarms/Swarms.md) appear and stay until the wipe, from day 11 the [Danger Sectors](/wiki/01-General/Danger-Sectors.md) get their giant excavators (beside the pulsars, which shine from day 1) and the Dormant Swamp, which stay until the wipe, and the [Auction](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) charges no fees from day 28 and is closed from day 30, and in the last 72 hours before the wipe the [black hole](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grows to 1.8 times its size. The four events are named phases of the season: they show on the game's Season page and Dashboard. Event 2 changes the Danger Sectors as above; none of the others gives special rewards, spawns or bonuses of its own yet. These are Alpha's days: Beta and Gamma have no Peace Protocol, and their swarms, Danger Sector asteroids and giant excavators are there from day 1.
+Apart from the wipe itself, only five things follow the calendar: the Peace Protocol (days 1–3) changes a rule, from day 4 the [swarms](/wiki/05-Swarms/Swarms.md) appear and stay until the wipe, from day 11 the [Danger Sectors](/wiki/01-General/Danger-Sectors.md) get their giant excavators (beside the pulsars, which shine from day 1) and the Dormant Swamp, which stay until the wipe, and the [Auction](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) charges no fees from day 28 and is closed from day 30, and in the last 72 hours before the wipe the [black hole](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) grows to 1.8 times its size. The four events are named phases of the season: they show on the game's Season page and on Home. Event 2 changes the Danger Sectors as above; none of the others gives special rewards, spawns or bonuses of its own yet. These are Alpha's days: Beta and Gamma have no Peace Protocol, and their swarms, Danger Sector asteroids and giant excavators are there from day 1.
 
 ---
 
@@ -29,7 +29,7 @@ Apart from the wipe itself, only five things follow the calendar: the Peace Prot
 
 The wipe begins when season day 30 does. First comes a **5-minute countdown**: a red banner shows the time left, the chat says so, a warning sound plays at 5:00, at 1:00 and in the last ten seconds, and the black hole in `DS-4` burns brighter. At zero everybody is taken off the maps and the server wipes the whole universe in one go. You land at your company's home sector of the world you chose, and a **Season Report** opens at the station: your rank and place, your numbers of the wipe, what was kept, what was lost and what you were paid. If you were offline, it waits for your next sign-in.
 
-The **Wipe preview** shows you, before it happens, what the wipe will do to *you*: the ships and gear it keeps, the items it deletes and how much of your credits and Thulium the caps would take. It is the plan the server itself runs, so what it shows is what happens. Open it from the banner during the countdown, or from the Dashboard and the Season page from season day 24, or as soon as the caps are announced.
+The **Wipe preview** shows you, before it happens, what the wipe will do to *you*: the ships and gear it keeps, the items it deletes and how much of your credits and Thulium the caps would take. It is the plan the server itself runs, so what it shows is what happens. Open it from the banner during the countdown, or from Home and the Season page from season day 24, or as soon as the caps are announced.
 
 Before the countdown ends:
 
@@ -61,6 +61,8 @@ Everything below is yours after the wipe.
 
 Ammo and combat rockets are kept too, without using any Cache capacity: up to **1,000** of each combat rocket and up to **1,000,000** of each type of laser ammo ([details](#ammo-and-rockets)).
 
+Your best **3 Rocket Launchers** and your best **3 Extra CPUs of each type** are kept too, also without using any Cache capacity ([details](#launchers-and-cpus)).
+
 Your unopened containers, your [special items](/wiki/06-Items/Special-Items.md) and your titles are never touched by the wipe: they live in tables of their own.
 
 ---
@@ -91,8 +93,8 @@ Once all the parts are collected and the Chrono-Gate is fully stabilized, the po
 
 You can lock **one ship** in the Cache. A locked ship **keeps everything fitted to it**, in both configurations, with the amps, cells and thrusters fitted into the pieces: put your best gear on it. After the wipe it is your active ship.
 
-* **The lock is final.** A locked ship can't be launched, fitted, unfitted, converted or plated until the wipe, and you can't unlock it yourself; only an administrator can clear a lock.
-* **You need another ship to fly.** The ship must be docked, not wrecked and with no conversion queued, and you must own another ship you can launch. If you lock your active ship, the best of your other ships becomes the active one and the game tells you which.
+* **The lock is final.** A locked ship can't be flown, fitted, unfitted, converted or plated until the wipe, and you can't unlock it yourself; only an administrator can clear a lock.
+* **You need another ship to fly.** The ship must be docked, not wrecked and with no conversion queued, and you must own another ship you can fly. If you lock your active ship, the best of your other ships becomes the active one and the game tells you which.
 * **Skins, drones and P.E.T.s are not locked.** A look can still be changed on a locked ship.
 * The Hangar marks the locked ship with a lock, and from season day 26 every ship card says whether the ship keeps its gear at the wipe or is stripped.
 
@@ -111,6 +113,14 @@ You don't have to lock a ship. With none locked, your **active ship keeps what i
 Ammo and combat rockets that are not in the Cache carry over by themselves, up to a limit: up to **1,000** of each combat rocket (every Lancet, Rivet, Ember and Scatter) and up to **1,000,000** of each type of laser ammo. They use no Cache capacity.
 
 Nothing else of the kind is carried over by itself: the N.I.K.E., the N.U.K.E., the EMP Charge and everything above those limits are lost unless you put them in the Cache, where they count by weight. What is in the Cache is kept whole and does not count against the limit: with 3,000 of a rocket and 1,500 of them in the Cache you keep those 1,500 and 1,000 of the other 1,500, and lose 500. The Transport Cache tab and the Wipe preview list, for each type you have, what is kept, what is in the Cache and what would be lost.
+
+### Launchers and CPUs
+
+The wipe never takes your best Rocket Launchers and Extra CPUs. Of the ones that the rules above do not already keep, it keeps the **3 best Rocket Launchers** you own, of any level (a Rocket Launcher V comes before a IV, and so on), and the **3 best Extra CPUs of each type**. A type is a family of CPUs: the Cloaking CPUs S, M and L are one type (the L is the best), the Base CPUs I and II are another, and the Jump CPU, the Auto-Repair CPU and the Auto-Rocket CPU are one type each. Of two equal pieces the one with more uses left comes first.
+
+What is already kept is not counted: a Rocket Launcher or a CPU fitted to the ship that keeps its equipment (your cache ship, or your active ship when none is locked) stays fitted, and your 3 best loose ones are kept as well. The same goes for what is in the Cache. A piece fitted to a ship that does not keep its equipment competes like a loose one, and the ones that are kept come off that ship. Rocket Launchers and CPUs you listed on the [Auction](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) come home before the wipe and count as loose pieces. They use no Cache capacity.
+
+The Laser Optics, the Organic Scanners and the Repair Drones are not CPUs and are lost as before unless they are in the Cache; the Extra Slots CPUs are installed, not carried, and stay anyway. The Wipe preview lists, for each type you have, how many are kept and how many would be lost.
 
 ### Item weight
 
@@ -171,7 +181,7 @@ At the wipe, **credits above 5,000,000,000 (5 billion)** and **Thulium above 10,
 * **Only your wallet at the wipe is cut.** Nothing is taken during a season: you can earn past the caps while you play.
 * **Everything that comes home counts.** The money returned at the wipe ([above](#what-resets)) is added before the caps, so check your Auction bids and orders when you are near a cap.
 * **Rewards are paid after the caps**, so a reward is never cut.
-* **You see it coming.** From the day the notice is public, the Dashboard, the Season page and the Gates page show a line about the caps. It turns red when you are over a cap and the caps are in force for the next wipe, and the [Wipe preview](#the-wipe-at-a-glance) gives the exact numbers.
+* **You see it coming.** From the day the notice is public, Home, the Season page and the Gates page show a line about the caps. It turns red when you are over a cap and the caps are in force for the next wipe, and the [Wipe preview](#the-wipe-at-a-glance) gives the exact numbers.
 
 ---
 
@@ -241,7 +251,7 @@ Wipe Points come from milestones that you claim yourself, in the game under **Se
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 WP, at 2,500 kills |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 WP, at 2,500 kills |
 
-Only kills you are paid for count (see [Combat](/wiki/03-Mechanics/Combat.md)). A milestone pays when it is whole: 99 Seekers pay nothing, the 100th pays 1 WP, and the kills after it count towards the 200th. The five aliens together pay 750 Wipe Points a wipe.
+Only kills you are paid for count (see [Combat](/wiki/03-Mechanics/Combat.md)), and so do the five aliens you kill in a [solo gate](/wiki/03-Mechanics/Solo-Gates.md#the-aliens), a wave once for a run. A milestone pays when it is whole: 99 Seekers pay nothing, the 100th pays 1 WP, and the kills after it count towards the 200th. The five aliens together pay 750 Wipe Points a wipe.
 
 **Missions.** The first mission you complete pays 5 WP, then every 5th (the 5th, 10th, 15th and so on, up to the 100th) pays 5 WP more, 105 WP in all. Only the level missions count (88 in all: not the Station missions or the Challenge line, see [Quests](/wiki/03-Mechanics/Quests.md)), and a reworked level mission that you do again is not counted a second time. The 88 done once pay 90 WP. Your missions stay done through the wipe, so right after it **the 90 WP can be claimed again**. A [Repeat](/wiki/03-Mechanics/Quests.md#repeating-missions) of a level mission counts like a first completion, once per mission and season, up to the 100th mission: a pilot who has all 88 counts 12 Repeats and gains 15 WP.
 

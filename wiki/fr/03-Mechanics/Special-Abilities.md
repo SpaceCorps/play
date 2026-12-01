@@ -120,7 +120,7 @@ Pendant 3 s il tire 4 / 6 / 8 (β / γ / δ) [roquettes Rivet](/wiki/06-Items/R
 
 ### Voile {#veil}
 
-Pendant 6 s / 8 s (γ / δ), un vaisseau à plus de 700 unités de lui ne peut pas le verrouiller, et un verrouillage tenu est perdu. Plus près, on le voit comme d’habitude. Il continue de se battre, et une explosion le blesse quand même.
+Pendant 6 s / 8 s (γ / δ), un vaisseau à plus de 700 unités de lui ne peut pas le verrouiller. Plus près, on le voit comme d’habitude. Un verrouillage déjà tenu reste en place, et les lasers du vaisseau retiennent leur tir jusqu’à ce que le vaisseau soit plus près ou que le Voile prenne fin, puis tirent de nouveau tout seuls. Il continue de se battre, et une explosion le blesse quand même.
 
 - **Avertissement** : aucun, elle commence aussitôt.
 - **Le mot au-dessus du vaisseau** : SE VOILE

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Wipe-idővonal -->
 # Wipe-idővonal és szezonok {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ A [Napi jutalmak](/wiki/03-Mechanics/Daily-Rewards.md) naptárának 29 mezője v
 | **Techroham** | 11–18. nap | 2. esemény | A [veszélyes szektorok](/wiki/01-General/Danger-Sectors.md) megváltoznak: egy [óriás kotrógép](/wiki/03-Mechanics/Giant-Excavator.md) minden pulzár mellett a `DS-1`-től a `DS-3`-ig, a [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) a `DS-4`-en, Slumbering Voidok, és egy Dormant-raj, amely hamarabb tér vissza, és kétszer annyit fizet. Mindez a wipe-ig marad. A szakasz nem ad saját jutalmat. A Betában és a Gammában az óriás kotrógépek a szezon első napjától állnak. |
 | **Hadijátékok** | 19–25. nap | 3. esemény | Különleges hatások egyelőre nincsenek: a PvP úgy működik, mint a Békeprotokoll utáni minden szakaszban. |
 | **Visszaszámlálás** | 26–30. nap | 4. esemény | A záró visszaszámlálás szakasza. Minden pilóta versenyt fut az idővel, hogy a kitörés előtt összeállítsa a magával vitt rakományát. |
-| **A reset** | 30. nap | Feketelyuk-kitörés | Az univerzum elpusztul, és újjászületik, minden [klán](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) feloszlik, és a szezonod lezárul: a rangodat feljegyzik, és kifizeti a jutalmait ([Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md)). A pilóták átköltöznek abba a világba, amelyet a következő szezon úti céljául választottak. Az előtte lévő utolsó 72 órában a [feketelyuk](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) az 1,8-szeresére nő, és a Dashboard visszaszámol a wipe-ig. |
+| **A reset** | 30. nap | Feketelyuk-kitörés | Az univerzum elpusztul, és újjászületik, minden [klán](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) feloszlik, és a szezonod lezárul: a rangodat feljegyzik, és kifizeti a jutalmait ([Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md)). A pilóták átköltöznek abba a világba, amelyet a következő szezon úti céljául választottak. Az előtte lévő utolsó 72 órában a [feketelyuk](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) az 1,8-szeresére nő, és a Kezdőlap visszaszámol a wipe-ig. |
 
-A wipe-on kívül csak öt dolog követi a naptárat: a Békeprotokoll (1–3. nap) egy szabályt változtat, a 4. naptól megjelennek a [rajok](/wiki/05-Swarms/Swarms.md), és a wipe-ig maradnak, a 11. naptól a [veszélyes szektorok](/wiki/01-General/Danger-Sectors.md) megkapják az óriás kotrógépeiket (a pulzárok mellé, amelyek az 1. naptól ragyognak) és a Dormant Swamp-ot, amelyek a wipe-ig maradnak, az [Aukció](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) pedig a 28. naptól nem szed díjat, a 30. naptól pedig zárva van. És a wipe előtti utolsó 72 órában a [feketelyuk](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) az 1,8-szeresére nő. A négy esemény a szezon elnevezett szakasza: megjelennek a játék Szezon és profil oldalán és az Irányítópulton. A 2. esemény a fent leírt módon megváltoztatja a veszélyes szektorokat; a többi egyike sem ad egyelőre saját különleges jutalmat, megjelenő idegeneket vagy bónuszt. Ezek az Alpha napjai: a Betában és a Gammában nincs Békeprotokoll, a rajok, a veszélyes szektorok aszteroidái és az óriás kotrógépek pedig az 1. naptól ott vannak.
+A wipe-on kívül csak öt dolog követi a naptárat: a Békeprotokoll (1–3. nap) egy szabályt változtat, a 4. naptól megjelennek a [rajok](/wiki/05-Swarms/Swarms.md), és a wipe-ig maradnak, a 11. naptól a [veszélyes szektorok](/wiki/01-General/Danger-Sectors.md) megkapják az óriás kotrógépeiket (a pulzárok mellé, amelyek az 1. naptól ragyognak) és a Dormant Swamp-ot, amelyek a wipe-ig maradnak, az [Aukció](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) pedig a 28. naptól nem szed díjat, a 30. naptól pedig zárva van. És a wipe előtti utolsó 72 órában a [feketelyuk](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) az 1,8-szeresére nő. A négy esemény a szezon elnevezett szakasza: megjelennek a játék Szezon oldalán és a Kezdőlapon. A 2. esemény a fent leírt módon megváltoztatja a veszélyes szektorokat; a többi egyike sem ad egyelőre saját különleges jutalmat, megjelenő idegeneket vagy bónuszt. Ezek az Alpha napjai: a Betában és a Gammában nincs Békeprotokoll, a rajok, a veszélyes szektorok aszteroidái és az óriás kotrógépek pedig az 1. naptól ott vannak.
 
 ---
 
@@ -31,7 +31,7 @@ A wipe-on kívül csak öt dolog követi a naptárat: a Békeprotokoll (1–3. n
 
 A wipe a szezon 30. napjával kezdődik. Előbb **5 perces visszaszámlálás** jön: egy piros szalag mutatja a hátralévő időt, a chat is jelzi, 5:00-nál, 1:00-nál és az utolsó tíz másodpercben figyelmeztető hang szól, a `DS-4` fekete lyuka pedig élénkebben izzik. Nullánál mindenkit leszednek a térképekről, a szerver pedig egy lendülettel kitörli az egész univerzumot. A választott világ vállalatod otthoni szektorában érsz földet, és a bázison megnyílik a **Szezonjelentés**: a rangod és a helyezésed, a wipe számaid, mi maradt meg, mi veszett el és mit fizettek ki neked. Ha offline voltál, a következő bejelentkezésedig vár rád.
 
-A **wipe-előnézet** előre megmutatja, mit tesz veled a wipe: milyen hajókat és felszerelést tart meg, mely tárgyakat törli, és a felső határok mennyit vinnének el a krediteidből és a Thuliumodból. Ugyanaz a terv, amelyet maga a szerver hajt végre, ezért amit mutat, az történik. A visszaszámlálás alatt a szalagról nyithatod meg, a szezon 24. napjától vagy a felső határok bejelentésétől pedig az Irányítópultról és a Szezon oldalról.
+A **wipe-előnézet** előre megmutatja, mit tesz veled a wipe: milyen hajókat és felszerelést tart meg, mely tárgyakat törli, és a felső határok mennyit vinnének el a krediteidből és a Thuliumodból. Ugyanaz a terv, amelyet maga a szerver hajt végre, ezért amit mutat, az történik. A visszaszámlálás alatt a szalagról nyithatod meg, a szezon 24. napjától vagy a felső határok bejelentésétől pedig a Kezdőlapról és a Szezon oldalról.
 
 A visszaszámlálás vége előtt:
 
@@ -63,6 +63,8 @@ Minden, ami alább áll, a wipe után is a tiéd.
 
 A lőszer és a harci rakéták is megmaradnak, anélkül hogy a tároló kapacitásából használnának: minden harci rakétából legfeljebb **1 000**, minden lézerlőszer-fajtából legfeljebb **1 000 000** ([részletek](#ammo-and-rockets)).
 
+A legjobb **3 Rocket Launcher** és típusonként a legjobb **3 Extra CPU** is megmarad, anélkül hogy a tároló kapacitásából használna ([részletek](#launchers-and-cpus)).
+
 A fel nem nyitott konténereidhez, a [különleges tárgyaidhoz](/wiki/06-Items/Special-Items.md) és a címeidhez a wipe soha nem nyúl: saját táblákban élnek.
 
 ---
@@ -93,8 +95,8 @@ Amint minden alkatrész megvan, és a Chrono-Gate teljesen stabilizálva van, a 
 
 A tárolóban **egy hajót** zárolhatsz. A zárolt hajó **megtart mindent, ami rá van szerelve**, mindkét konfigurációban, a darabokba szerelt erősítőkkel, cellákkal és fúvókákkal együtt: tedd rá a legjobb felszerelésed. A wipe után ez lesz az aktív hajód.
 
-* **A zárolás végleges.** A zárolt hajót a wipe-ig nem lehet elindítani, felszerelni, leszerelni, átalakítani vagy páncélozni, és te magad nem oldhatod fel; zárolást csak egy adminisztrátor törölhet.
-* **Kell egy másik hajó, amivel repülsz.** A hajónak dokkolva kell lennie, nem lehet megsemmisült, és nem állhat sorban rajta átalakítás, neked pedig kell még egy hajó, amelyet el tudsz indítani. Ha az aktív hajódat zárolod, a többi hajód közül a legjobb lesz az aktív, és a játék megmondja, melyik.
+* **A zárolás végleges.** A zárolt hajót a wipe-ig nem lehet vele repülni, felszerelni, leszerelni, átalakítani vagy páncélozni, és te magad nem oldhatod fel; zárolást csak egy adminisztrátor törölhet.
+* **Kell egy másik hajó, amivel repülsz.** A hajónak dokkolva kell lennie, nem lehet megsemmisült, és nem állhat sorban rajta átalakítás, neked pedig kell még egy hajó, amellyel tudsz repülni. Ha az aktív hajódat zárolod, a többi hajód közül a legjobb lesz az aktív, és a játék megmondja, melyik.
 * **A skinek, a drónok és a P.E.T.-ek nincsenek zárolva.** A kinézet zárolt hajón is megváltoztatható.
 * A Hangár egy lakattal jelöli a zárolt hajót, a szezon 26. napjától pedig minden hajókártya megmondja, hogy a hajó megtartja-e a felszerelését a wipe-nál, vagy lecsupaszítják.
 
@@ -113,6 +115,14 @@ Nem kell hajót zárolnod. Ha egy sincs zárolva, az **aktív hajód megtartja, 
 A lőszer és a harci rakéták, ha nincsenek a tárolóban, egy határig maguktól megmaradnak: minden harci rakétából legfeljebb **1 000** (minden Lancet, Rivet, Ember és Scatter) és minden lézerlőszer-fajtából legfeljebb **1 000 000**. Ezek nem használnak kapacitást a tárolóban.
 
 Más ilyen magától nem marad meg: a N.I.K.E., a N.U.K.E., az EMP Charge és minden, ami ezeken a határokon felül van, elvész, hacsak nem teszed a tranzittárolóba, ahol súly szerint számítanak. Ami a tárolóban van, az egészében megmarad, és nem számít bele a határba: ha egy rakétából 3 000 van, és 1 500 a tárolóban, akkor megtartod azt az 1 500-at és a másik 1 500-ból 1 000-et, 500-at pedig elveszítesz. A tranzittároló lapja és a wipe előnézete minden nálad lévő fajtánál felsorolja, mi marad meg, mi van a tárolóban és mi veszne el.
+
+### Rocket Launcher és CPU-k {#launchers-and-cpus}
+
+A wipe sosem viszi el a legjobb Rocket Launchereidet és Extra CPU-idat. Azok közül, amelyeket a fenti szabályok még nem őriznek meg, megmarad a **3 legjobb Rocket Launcher**, bármelyik szintű (a Rocket Launcher V megelőzi a IV-et, és így tovább), és típusonként a **3 legjobb Extra CPU**. A típus a CPU-k családja: a Cloaking CPU S, M és L egy típus (az L a legjobb), a Base CPU I és II egy másik, a Jump CPU, az Auto-Repair CPU és az Auto-Rocket CPU pedig egy-egy külön típus. Két egyforma darab közül az megy előre, amelyikből több használat maradt.
+
+Ami már megmarad, azt nem számoljuk: az a Rocket Launcher vagy CPU, amely azon a hajón van, amelyik megtartja a felszerelését (a tárolóhajód, vagy az aktív hajód, ha egyik sincs lezárva), felszerelve marad, és a 3 legjobb szabad darabod emellett szintén megmarad. Ugyanez igaz arra, ami a tárolóban van. Az a darab, amely olyan hajón van, amelyik nem tartja meg a felszerelését, úgy versenyez, mint egy szabad, és a megmaradók lekerülnek arról a hajóról. Az [Aukció](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) felületen kínált Rocket Launcherek és CPU-k a wipe előtt hazatérnek hozzád, és szabad darabként számítanak. Nem használnak a tároló kapacitásából.
+
+A Laser Optics, az Organic Scanner és a Repair Drone nem CPU, és a tárolón kívül a korábbiak szerint elvész; az Extra Slots CPU-k telepítve vannak, nem hordozva, és úgyis megmaradnak. A wipe-előnézet minden birtokolt típusnál kiírja, hány marad meg és hány veszne el.
 
 ### A tárgyak súlya {#item-weight}
 
@@ -173,7 +183,7 @@ A wipe-nál **az 5 000 000 000 (5 milliárd) feletti kredit** és **a 10 000
 * **Csak a tárcád a wipe-nál csonkul.** Szezon közben semmit sem vesznek el: játék közben a felső határok fölé is kereshetsz.
 * **Minden számít, ami hazatér.** A wipe-nál visszatérő pénz ([fent](#what-resets)) a felső határok előtt kerül hozzád, ezért nézd meg a licitjeidet és a vételi megbízásaidat a piactéren, ha egy felső határ közelében vagy.
 * **A jutalmakat a felső határok után fizetik ki**, ezért a jutalom sosem csonkul.
-* **Látod, ahogy jön.** Attól a naptól, hogy a bejelentés nyilvános, az Irányítópult, a Szezon oldal és a Galaxiskapuk oldal egy sort mutat a felső határokról. Pirosra vált, ha egy felső határ fölött vagy, és a felső határok a következő wipe-ra érvényesek, a [wipe-előnézet](#the-wipe-at-a-glance) pedig megadja a pontos számokat.
+* **Látod, ahogy jön.** Attól a naptól, hogy a bejelentés nyilvános, a Kezdőlap, a Szezon oldal és a Galaxiskapuk oldal egy sort mutat a felső határokról. Pirosra vált, ha egy felső határ fölött vagy, és a felső határok a következő wipe-ra érvényesek, a [wipe-előnézet](#the-wipe-at-a-glance) pedig megadja a pontos számokat.
 
 ---
 
@@ -243,7 +253,7 @@ A wipe-pontok mérföldkövekből jönnek, amelyeket magad veszel át, a játék
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 WP, 2 500 kilövésnél |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 WP, 2 500 kilövésnél |
 
-Csak azok a kilövések számítanak, amelyekért fizetést kapsz (lásd [Harc](/wiki/03-Mechanics/Combat.md)). Egy mérföldkő akkor fizet, ha teljes: 99 Seeker nem fizet semmit, a 100. 1 WP-t fizet, az utána jövő kilövések pedig a 200.-ba számítanak. Az öt idegen együtt wipe-onként 750 wipe-pontot fizet.
+Csak azok a kilövések számítanak, amelyekért fizetést kapsz (lásd [Harc](/wiki/03-Mechanics/Combat.md)), és az az öt idegen is, amelyet egy [szólókapuban](/wiki/03-Mechanics/Solo-Gates.md#the-aliens) lősz ki, egy hullám menetenként egyszer. Egy mérföldkő akkor fizet, ha teljes: 99 Seeker nem fizet semmit, a 100. 1 WP-t fizet, az utána jövő kilövések pedig a 200.-ba számítanak. Az öt idegen együtt wipe-onként 750 wipe-pontot fizet.
 
 **Küldetések.** Az első teljesített küldetés 5 WP-t fizet, utána minden 5. (az 5., 10., 15. és így tovább, a 100.-ig) további 5 WP-t, összesen 105 WP-t. Csak a szintküldetések számítanak (összesen 88, nem az állomásküldetések és nem a Kihívás-vonal, lásd [Küldetések](/wiki/03-Mechanics/Quests.md)), és az átdolgozott szintküldetés, amelyet újra megcsinálsz, nem számít kétszer. A 88, egyszer megcsinálva, 90 WP-t fizet. A küldetéseid a wipe után is teljesítve maradnak, ezért közvetlenül utána **a 90 WP újra átvehető**. Egy szintküldetés [Ismétlése](/wiki/03-Mechanics/Quests.md#repeating-missions) úgy számít, mint egy első teljesítés, küldetésenként és szezononként egyszer, a 100. küldetésig: aki mind a 88-at megcsinálta, annak 12 Ismétlése számít, és ezzel 15 WP-t nyer.
 

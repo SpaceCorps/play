@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Inviter des amis -->
 # Inviter des amis {#invite-friends}
 
-Chaque pilote a un **code d’invitation** personnel. Un ami qui découvre le jeu l’utilise une fois et reçoit un pack de départ ; quand cet ami atteint le niveau 5, vous récupérez une récompense en Thulium, et davantage à mesure que d’autres de vos amis y arrivent. Tout se trouve sur une seule page : **Communauté › Inviter des amis**.
+Chaque pilote a un **code d’invitation** personnel. Un ami qui découvre le jeu l’utilise une fois et reçoit un pack de départ ; quand cet ami atteint le niveau 5, vous récupérez une récompense en Thulium, et davantage à mesure que d’autres de vos amis y arrivent. Tout se trouve sur une seule page : **Soutien › Inviter des amis**.
 
 ## Votre code {#your-code}
 
-- Ouvrez **Communauté › Inviter des amis** pour voir votre code, écrit comme `BCDF-GHJK`. Il est créé la première fois que vous regardez et il est à vous pour toujours : il ne change jamais, et personne d’autre ne le voit.
+- Ouvrez **Soutien › Inviter des amis** pour voir votre code, écrit comme `BCDF-GHJK`. Il est créé la première fois que vous regardez et il est à vous pour toujours : il ne change jamais, et personne d’autre ne le voit.
 - **Copier le code** place le code dans votre presse-papiers ; **Copier le message** y place un court texte, prêt à coller pour un ami : le nom du jeu, votre code et l’endroit où le saisir (et, hors Steam et iOS, où se procurer le jeu). Dans la version Steam et dans l’app iOS, le message omet l’adresse de téléchargement.
 - Vous pouvez saisir un code en majuscules ou en minuscules, avec ou sans le trait d’union.
 
 ## Ce que reçoit un ami {#what-a-friend-gets}
 
-Un ami saisit votre code sous **Communauté › Inviter des amis** (la page affiche une carte **Un code d’un ami ?** à tout pilote qui peut encore en utiliser un) et reçoit, aussitôt et en une seule fois :
+Un ami saisit votre code sous **Soutien › Inviter des amis** (la page affiche une carte **Un code d’un ami ?** à tout pilote qui peut encore en utiliser un) et reçoit, aussitôt et en une seule fois :
 
 | Pack de départ | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Un ami affiche l’un de ces trois états, en toutes lettres comme en couleur :
 - **Niveau 5 atteint** : la récompense vous attend.
 - **Récupéré** : vous l’avez récupérée.
 
-L’entrée **Inviter des amis** du groupe Communauté de la barre latérale porte un petit **(!)** tant que quelque chose attend d’être récupéré, tout comme **Retour à la base** en vol.
+La ligne **Soutien** de la barre latérale (et son onglet **Inviter des amis**) porte un petit **(!)** tant que quelque chose attend d’être récupéré, tout comme **Retour à la base** en vol.
 
 ## Paliers {#milestones}
 

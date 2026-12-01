@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Freunde einladen -->
 # Freunde einladen {#invite-friends}
 
-Jeder Pilot hat einen persönlichen **Einladungscode**. Ein Freund, der neu im Spiel ist, verwendet ihn einmal und bekommt ein Startpaket; erreicht dieser Freund Level 5, holst du eine Thulium-Belohnung ab, und mehr, je mehr deiner Freunde es schaffen. Alles steht auf einer Seite: **Community › Freunde einladen**.
+Jeder Pilot hat einen persönlichen **Einladungscode**. Ein Freund, der neu im Spiel ist, verwendet ihn einmal und bekommt ein Startpaket; erreicht dieser Freund Level 5, holst du eine Thulium-Belohnung ab, und mehr, je mehr deiner Freunde es schaffen. Alles steht auf einer Seite: **Unterstützung › Freunde einladen**.
 
 ## Dein Code {#your-code}
 
-- Öffne **Community › Freunde einladen**, um deinen Code zu sehen, geschrieben wie `BCDF-GHJK`. Er wird beim ersten Hinsehen erzeugt und gehört dir für immer: Er ändert sich nie, und niemand sonst sieht ihn.
+- Öffne **Unterstützung › Freunde einladen**, um deinen Code zu sehen, geschrieben wie `BCDF-GHJK`. Er wird beim ersten Hinsehen erzeugt und gehört dir für immer: Er ändert sich nie, und niemand sonst sieht ihn.
 - **Code kopieren** legt den Code in deine Zwischenablage; **Einladungstext kopieren** legt einen kurzen Text hinein, bereit zum Einfügen für einen Freund: der Name des Spiels, dein Code und wo man ihn eingibt (und, außerhalb von Steam und iOS, wo man das Spiel bekommt). In der Steam-Version und in der iOS-App lässt die Nachricht die Download-Adresse weg.
 - Du kannst einen Code in Groß- oder Kleinbuchstaben eingeben, mit oder ohne Bindestrich.
 
 ## Was ein Freund bekommt {#what-a-friend-gets}
 
-Ein Freund gibt deinen Code unter **Community › Freunde einladen** ein (die Seite zeigt jedem Piloten, der noch einen verwenden kann, eine Karte **Einen Code von einem Freund?**) und bekommt sofort und auf einmal:
+Ein Freund gibt deinen Code unter **Unterstützung › Freunde einladen** ein (die Seite zeigt jedem Piloten, der noch einen verwenden kann, eine Karte **Einen Code von einem Freund?**) und bekommt sofort und auf einmal:
 
 | Startpaket | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Ein Freund zeigt einen von drei Zuständen, in Worten ebenso wie in Farbe:
 - **Level 5 erreicht**: Die Belohnung wartet auf dich.
 - **Abgeholt**: Du hast sie abgeholt.
 
-Der Eintrag **Freunde einladen** in der Gruppe Community der Seitenleiste trägt ein kleines **(!)**, solange etwas zum Abholen wartet, und **Zurück zur Basis** im Flug ebenso.
+Die Zeile **Unterstützung** der Seitenleiste (und ihr Reiter **Freunde einladen**) trägt ein kleines **(!)**, solange etwas zum Abholen wartet, und **Zurück zur Basis** im Flug ebenso.
 
 ## Meilensteine {#milestones}
 

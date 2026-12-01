@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: Statistiche -->
 # Statistiche {#statistics}
 
-La pagina **Statistiche** (**Comunità › Statistiche**) è il tuo registro personale. Mostra cosa hai fatto nel reset in cui voli ora, cosa hai fatto in tutti i tuoi reset insieme, cosa hai fatto in ogni reset concluso e, nel suo **Registro**, un diario di ciò che è successo al tuo pilota. Le sezioni stanno in una barra in alto: **Panoramica**, **Registro**, **Classifica**, **Albo d’oro** e **Info settori**. Il pulsante all’estremità destra della barra ricarica la sezione.
+La pagina **Statistiche** (**Pilota › Statistiche**) è il tuo registro personale. Mostra cosa hai fatto nel reset in cui voli ora, cosa hai fatto in tutti i tuoi reset insieme, cosa hai fatto in ogni reset concluso e, nel suo **Registro**, un diario di ciò che è successo al tuo pilota. Le sezioni stanno in una barra in alto: **Panoramica**, **Registro**, **Classifica**, **Albo d’oro** e **Info settori**. Il pulsante all’estremità destra della barra ricarica la sezione.
 
 ## Questo reset, Totale e Reset passati {#this-wipe-total-and-past-wipes}
 

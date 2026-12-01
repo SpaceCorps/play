@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 61fa5f21bae46a15 -->
+<!-- wiki-i18n source: 138f7ace55e8e976 -->
 <!-- wiki-i18n title: Groupes -->
 # Groupes {#groups}
 
@@ -15,7 +15,7 @@ Un groupe compte jusqu’à **10 pilotes** qui volent ensemble, de n’importe q
 - **Ne pas déranger** désactive les invitations : la cloche dans la barre de titre de la fenêtre Groupe, ou Paramètres › Général › Groupes. Personne ne peut vous inviter tant qu’il est activé, et on ne vous demande rien.
 - Celui dont l’invitation est acceptée en premier devient le **chef**. Le chef invite, exclut des membres et nomme un autre membre chef. N’importe qui peut partir. Un groupe d’un seul pilote prend fin de lui-même. Quand le chef part, le membre présent dans le groupe depuis le plus longtemps prend la tête.
 - Vous êtes dans **un seul groupe à la fois**. [Changer de corporation](/wiki/01-General/Getting-Started.md#changing-your-company) ne vous fait pas quitter votre groupe (vous apparaissez sous votre nouvelle corporation) ; la réinitialisation de la saison, si.
-- Si votre connexion tombe, ou si vous vous amarrez puis décollez de nouveau, votre place est conservée pendant **2 minutes**. Un membre absent plus longtemps est retiré. Une mise à jour du serveur met fin à tous les groupes : invitez-vous de nouveau.
+- Si votre connexion tombe, ou si vous vous amarrez puis commencez un nouveau vol, votre place est conservée pendant **2 minutes**. Un membre absent plus longtemps est retiré. Une mise à jour du serveur met fin à tous les groupes : invitez-vous de nouveau.
 
 ## Voir votre groupe {#seeing-your-group}
 
@@ -83,7 +83,7 @@ Les règles du chat sont les mêmes que pour toute ligne : 200 caractères (la 
 
 À la station, le chat est une **barre au bas de chaque page**, pour que rien de ce qui se dit ne vous échappe pendant que vous consultez la recherche ou achetez des munitions. Repliée, ce qui est son état de départ, elle fait une ligne de haut : le nom du chat, le nombre de lignes que vous n’avez pas lues (tous les onglets ensemble) et la ligne la plus récente. **Cliquez** dessus pour ouvrir le chat. Ouverte, elle a les onglets, l’historique et le champ de saisie de la fenêtre de chat, avec le même compteur de caractères, la même pause et les mêmes refus sous le champ ; vous pouvez faire glisser son bord supérieur pour la rendre plus haute ou plus basse. Cliquez sur sa barre de titre ou appuyez sur **Escape** pour la replier. **Enter** donne le clavier au champ tant que la barre est ouverte et qu’aucun autre champ de texte ne l’a. Un onglet que vous regardez compte comme lu.
 
-C’est le même chat que celui de la fenêtre. Ce qui se dit pendant que vous êtes arrimé se trouve dans la fenêtre après le lancement, et ce qui s’est dit en vol se trouve dans la barre quand vous vous arrimez ; **Masquer le chat Global**, les pilotes ignorés et les signalements fonctionnent de la même façon (clic droit sur un nom). À la station, vous pouvez écrire dans **Global** et dans **Groupe**, et envoyer des messages privés. **Local** est le canal d’une carte : son onglet montre ce qui s’est dit en vol, et une ligne saisie avec `/l` n’est pas envoyée. Un serveur de jeu antérieur à la 0.4.21 ne peut pas recevoir de ligne depuis la station : la barre ne fait alors qu’afficher le chat.
+C’est le même chat que celui de la fenêtre. Ce qui se dit pendant que vous êtes arrimé se trouve dans la fenêtre dès que vous commencez un vol, et ce qui s’est dit en vol se trouve dans la barre quand vous vous arrimez ; **Masquer le chat Global**, les pilotes ignorés et les signalements fonctionnent de la même façon (clic droit sur un nom). À la station, vous pouvez écrire dans **Global** et dans **Groupe**, et envoyer des messages privés. **Local** est le canal d’une carte : son onglet montre ce qui s’est dit en vol, et une ligne saisie avec `/l` n’est pas envoyée. Un serveur de jeu antérieur à la 0.4.21 ne peut pas recevoir de ligne depuis la station : la barre ne fait alors qu’afficher le chat.
 
 L’état de la barre (ouverte ou non) et sa hauteur sont conservés pour la prochaine fois. Désactivez-la avec **Barre de chat dans les pages de la station** dans **Paramètres › Interface › Chat** ; la fenêtre de chat en vol n’est pas touchée.
 

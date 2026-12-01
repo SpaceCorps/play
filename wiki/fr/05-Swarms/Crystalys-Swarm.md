@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Essaim Crystalys -->
 # Essaim Crystalys {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Son combat a trois étapes ([comment elles marchent](/wiki/03-Mechanics/Special-
 
 ## Récompenses et butin {#rewards-and-drops}
 
-Le Boss Crystalys paie pour le combat qu’il est : une minute à le combattre paie plus qu’une minute à combattre un Crystalys, l’alien le mieux payé. Le paiement est réparti selon les dégâts entre les pilotes qui l’ont combattu ([comment paie l’élimination d’un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Sa caisse revient au pilote qui a infligé le plus de dégâts et contient de la Cataclysite et du Quorvium, de temps en temps un Power Core, une Ancient Control Unit ou de la Dark Matter, des munitions x3 et x4 et des roquettes Épiques. Les Guards paient peu et ne laissent rien ; les tuer n’est pas une façon de farmer, car ils reviennent avec le boss.
+Le Boss Crystalys paie pour le combat qu’il est : une minute à le combattre paie plus qu’une minute à combattre un Crystalys, l’alien le mieux payé. Le paiement est réparti selon les dégâts entre les pilotes qui l’ont combattu ([comment paie l’élimination d’un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Sa caisse revient au pilote qui a infligé le plus de dégâts et contient de la Cataclysite et du Quorvium, toujours une Ancient Control Unit, de temps en temps un Power Core ou de la Dark Matter, des munitions x3 et x4 et des roquettes Épiques. Les Guards paient peu et ne laissent rien ; les tuer n’est pas une façon de farmer, car ils reviennent avec le boss.
 
 ## Les valeurs {#the-numbers}
 

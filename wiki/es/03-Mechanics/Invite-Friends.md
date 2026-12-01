@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Invitar amigos -->
 # Invitar amigos {#invite-friends}
 
-Cada piloto tiene un **código de invitación** personal. Un amigo que es nuevo en el juego lo usa una vez y recibe un paquete inicial; cuando ese amigo llega al nivel 5, recoges una recompensa de Thulium, y más a medida que más amigos tuyos llegan. Todo está en una sola página: **Comunidad › Invitar amigos**.
+Cada piloto tiene un **código de invitación** personal. Un amigo que es nuevo en el juego lo usa una vez y recibe un paquete inicial; cuando ese amigo llega al nivel 5, recoges una recompensa de Thulium, y más a medida que más amigos tuyos llegan. Todo está en una sola página: **Apoyo › Invitar amigos**.
 
 ## Tu código {#your-code}
 
-- Abre **Comunidad › Invitar amigos** para ver tu código, escrito como `BCDF-GHJK`. Se crea la primera vez que lo miras y es tuyo para siempre: nunca cambia y nadie más lo ve.
+- Abre **Apoyo › Invitar amigos** para ver tu código, escrito como `BCDF-GHJK`. Se crea la primera vez que lo miras y es tuyo para siempre: nunca cambia y nadie más lo ve.
 - **Copiar código** pone el código en tu portapapeles; **Copiar mensaje** pone en él un texto corto, listo para pegárselo a un amigo: el nombre del juego, tu código y dónde introducirlo (y, fuera de Steam y de iOS, dónde conseguir el juego). En la versión de Steam y en la app de iOS, el mensaje omite la dirección de descarga.
 - Puedes escribir un código en mayúsculas o en minúsculas, con o sin guion.
 
 ## Qué recibe un amigo {#what-a-friend-gets}
 
-Un amigo introduce tu código en **Comunidad › Invitar amigos** (la página muestra una tarjeta **¿Tienes un código de un amigo?** a cualquier piloto que aún pueda usar uno) y recibe, al instante y de una sola vez:
+Un amigo introduce tu código en **Apoyo › Invitar amigos** (la página muestra una tarjeta **¿Tienes un código de un amigo?** a cualquier piloto que aún pueda usar uno) y recibe, al instante y de una sola vez:
 
 | Paquete inicial | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Un amigo muestra uno de tres estados, con palabras además de con un color:
 - **Nivel 5 alcanzado**: la recompensa te espera.
 - **Recogido**: ya la has recogido.
 
-La entrada **Invitar amigos** del grupo Comunidad de la barra lateral lleva un pequeño **(!)** mientras haya algo esperando a que lo recojas, y lo mismo ocurre con **Volver a la base** en vuelo.
+La fila **Apoyo** de la barra lateral (y su pestaña **Invitar amigos**) lleva un pequeño **(!)** mientras haya algo esperando a que lo recojas, y lo mismo ocurre con **Volver a la base** en vuelo.
 
 ## Hitos {#milestones}
 

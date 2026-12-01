@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: Statistik -->
 # Statistik {#statistics}
 
-Die Seite **Statistik** (**Community › Statistik**) ist dein Datenblatt. Sie zeigt, was du in dem Wipe getan hast, in dem du gerade fliegst, was du in all deinen Wipes zusammen getan hast, was du in jedem beendeten Wipe getan hast und, im **Logbuch**, ein Tagebuch dessen, was deinem Piloten widerfahren ist. Die Bereiche stehen als Leiste oben: **Übersicht**, **Logbuch**, **Rangliste**, **Ruhmeshalle** und **Sektordaten**. Die Schaltfläche am rechten Ende der Leiste lädt den Bereich neu.
+Die Seite **Statistik** (**Pilot › Statistik**) ist dein Datenblatt. Sie zeigt, was du in dem Wipe getan hast, in dem du gerade fliegst, was du in all deinen Wipes zusammen getan hast, was du in jedem beendeten Wipe getan hast und, im **Logbuch**, ein Tagebuch dessen, was deinem Piloten widerfahren ist. Die Bereiche stehen als Leiste oben: **Übersicht**, **Logbuch**, **Rangliste**, **Ruhmeshalle** und **Sektordaten**. Die Schaltfläche am rechten Ende der Leiste lädt den Bereich neu.
 
 ## Dieser Wipe, Gesamt und Frühere Wipes {#this-wipe-total-and-past-wipes}
 

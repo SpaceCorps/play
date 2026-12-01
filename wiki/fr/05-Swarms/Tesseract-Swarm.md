@@ -64,7 +64,7 @@ Les valeurs des vaisseaux de l’essaim dans les trois mondes ([Mondes](/wiki/05
 
 ### Tesseract
 
-Base : Crystalys, avec 625 % de sa coque ; sans arme, avec un bouclier et une vitesse qui lui sont propres.
+Base : Crystalys, avec 1 250 % de sa coque ; sans arme, avec un bouclier et une vitesse qui lui sont propres.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Base : Crystalys, avec 625 % de sa coque ; sans arme, avec un bouclier et une
 
 ### Facet
 
-Base : Seeker, avec 2 500 % de sa coque et 463 % de ses dégâts laser ; le bouclier, la vitesse et la portée lui sont propres.
+Base : Seeker, avec 2 500 % de sa coque et 556 % de ses dégâts laser ; le bouclier, la vitesse et la portée lui sont propres.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Base : Seeker, avec 2 500 % de sa coque et 463 % de ses dégâts laser ; le
 | Bouclier | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Vitesse | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Portée des lasers | 600 | 600 | 600 |
+| Portée des lasers | 900 | 900 | 900 |
 | Rayon d’aggro | seulement si attaqué | seulement si attaqué | seulement si attaqué |
 | Crédits | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

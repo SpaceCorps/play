@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Dagliga belöningar -->
 # Dagliga belöningar {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; daglig belöning; dagliga belöningar; daglig inloggning; kalender; adventskalender; kista; säsongsbelöning; säsongsminne; ritning; svit -->
 
-Varje säsong har en **kalender med dagliga belöningar**: en present för varje dag i säsongen, alltid ammunition eller raketer. Tryck på **Hämta** vid stationen, så är dagens present din. Ju fler dagar du hämtar, desto mer får du: fyra **kistor** kommer vid 7, 14, 21 och 28 hämtade dagar, och under säsongens sista tre dagar kan du ta **säsongsbelöningen**. En missad dag kostar dig den dagens present och inget mer. Du hittar kalendern på **Översikt** (kortet **Dagliga belöningar**) och under **Säsong och profil › Kalender**.
+Varje säsong har en **kalender med dagliga belöningar**: en present för varje dag i säsongen, alltid ammunition eller raketer. Tryck på **Hämta** vid stationen, så är dagens present din. Ju fler dagar du hämtar, desto mer får du: fyra **kistor** kommer vid 7, 14, 21 och 28 hämtade dagar, och under säsongens sista tre dagar kan du ta **säsongsbelöningen**. En missad dag kostar dig den dagens present och inget mer. Du hittar kalendern på **Hem** (kortet **Dagliga belöningar**) och under **Pilot › Säsong › Kalender**.
 
 ## På en minut {#in-one-minute}
 
@@ -37,7 +37,7 @@ Kortet och fliken säger båda när nästa belöning öppnas **i din egen tidszo
 
 ## Rutorna {#the-tiles}
 
-Fliken Kalender visar ett rutnät med en ruta för varje dag: dagens nummer, presenten och ett tillstånd i ord. Varje present i säsongen syns från första dagen, så du ser vad som väntar. Den räknar också dina dagar (till exempel »11 av 29 dagar hämtade«) och säger när nästa kista kommer. Kortet på Översikt visar dagens present och en enda knapp **Hämta**.
+Fliken Kalender visar ett rutnät med en ruta för varje dag: dagens nummer, presenten och ett tillstånd i ord. Varje present i säsongen syns från första dagen, så du ser vad som väntar. Den räknar också dina dagar (till exempel »11 av 29 dagar hämtade«) och säger när nästa kista kommer. Kortet på Hem visar dagens present och en enda knapp **Hämta**.
 
 | Tillstånd | Vad det betyder |
 | :--- | :--- |
@@ -48,7 +48,7 @@ Fliken Kalender visar ett rutnät med en ruta för varje dag: dagens nummer, pre
 | **Öppnas om …** | En kommande dag. Du ser presenten men kan inte hämta den än. |
 | **Innan du började** | En dag före din första inloggning. Den går inte att hämta. |
 
-Medan en belöning väntar visas en liten **(!)** vid **Säsong och profil** i sidofältet och vid **Tillbaka till basen** under flygning, och ett meddelande vid inloggningen talar om det (en gång per dag och dator).
+Medan en belöning väntar visas en liten **(!)** vid **Pilot** i sidofältet och vid **Tillbaka till basen** under flygning, och ett meddelande vid inloggningen talar om det (en gång per dag och dator).
 
 ## Respit och missade dagar {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ En ny säsong är en ny kalender. Vid [wipen](/wiki/03-Mechanics/Wipe-Timeline.m
 
 **Om du kommer in mitt i en säsong** visar rutorna före din första inloggning **Innan du började** och går inte att hämta. Kistorna och säsongsbelöningen kräver lika många dagar av alla, så en pilot som kommer sent når färre av dem. En pilot som loggar in första gången dag 16 har 14 rutor kvar, så 14 dagar är det mesta som går att hämta: de första två kistorna och steg 1 av säsongsbelöningen är inom räckhåll, steg 2 (20 dagar) är det inte.
 
-**En kalender kan också starta sent.** Vanligtvis öppnas den med säsongen. Den kan öppnas senare, till exempel när spelet får Dagliga belöningar mitt i en säsong. En sådan kalender har bara de dagar som är kvar, och allt skalas med: en som öppnas dag 14 har 16 rutor (»av 16«), kistor vid 4, 8, 12 och 15 hämtade dagar och steg i säsongsbelöningen vid 6 och 11. Kortet på Översikt säger vilken dag den öppnades. Är färre än 10 dagar kvar får den pågående säsongen ingen kalender alls (**Det finns ingen kalender den här säsongen**), och nästa börjar med wipen.
+**En kalender kan också starta sent.** Vanligtvis öppnas den med säsongen. Den kan öppnas senare, till exempel när spelet får Dagliga belöningar mitt i en säsong. En sådan kalender har bara de dagar som är kvar, och allt skalas med: en som öppnas dag 14 har 16 rutor (»av 16«), kistor vid 4, 8, 12 och 15 hämtade dagar och steg i säsongsbelöningen vid 6 och 11. Kortet på Hem säger vilken dag den öppnades. Är färre än 10 dagar kvar får den pågående säsongen ingen kalender alls (**Det finns ingen kalender den här säsongen**), och nästa börjar med wipen.
 
 ## Frågor {#questions}
 

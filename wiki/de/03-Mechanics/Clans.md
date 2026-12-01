@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -48,7 +48,7 @@ Beim [Wipe](/wiki/03-Mechanics/Wipe-Timeline.md) wird jeder Clan aufgelöst, in 
 
 ## Die Clan-Seite {#the-clan-page}
 
-Jeder Clan hat eine Seite, die **jeder Pilot seiner Welt öffnen kann**, ob er in einem Clan ist oder nicht. Klicke den Namen des Clans im **Flottenregister** (Community › Clan, solange du in keinem Clan bist), in einer der beiden **Ranglisten** oder im **Profil eines Piloten**; die Schaltfläche **Vorschau der Clan-Seite** im Management zeigt deinen eigenen Clan so, wie ihn ein Pilot außerhalb sieht. Die Seite zeigt:
+Jeder Clan hat eine Seite, die **jeder Pilot seiner Welt öffnen kann**, ob er in einem Clan ist oder nicht. Klicke den Namen des Clans im **Flottenregister** (Clan, solange du in keinem Clan bist), in einer der beiden **Ranglisten** oder im **Profil eines Piloten**; die Schaltfläche **Vorschau der Clan-Seite** im Management zeigt deinen eigenen Clan so, wie ihn ein Pilot außerhalb sieht. Die Seite zeigt:
 
 - **Den Clan**: Name und Tag, Level, die Piloten jetzt und wie viele sein Level fasst („Level 2 · 14/25 Piloten“), den Anführer (Klick auf den Namen öffnet sein Profil), seine Welt, wie Piloten beitreten (Offen, Bewerbungen oder Nur auf Einladung), die **Beschreibung** (bis zu 200 Zeichen, vom Anführer oder einem Stellvertreter geschrieben) und den **Discord-Link** mit einer Schaltfläche **Discord öffnen**. Nur Links mit `discord.gg` und `discord.com/invite` werden angenommen, und das Spiel öffnet nichts anderes.
 - **Gemeinsame Punkte**: die Erfahrungs-, Ehren-, PvE- und PvP-Rangpunkte aller Piloten, die gerade im Clan sind, zusammengezählt.
@@ -208,7 +208,7 @@ Der **Clan**-Tab des Chats ([Chatkanäle](/wiki/03-Mechanics/Groups.md#chat-chan
 
 ## Tageslinie {#daily-line}
 
-Jeder Clan bekommt täglich eine **Tageslinie**: fünf Schritte, die der ganze Clan gemeinsam **der Reihe nach** erledigt. Die ersten vier sind Missionen: So viele Aliens abschießen, so weit fliegen oder an manchen Tagen Schwarm-Bosse erledigen. Der fünfte ist ein **Clan-Wächter**, ein Boss, den du rufst und zerstörst. Öffne **Community › Clan** und dort den Reiter **Einsätze**, um die heutige Linie, den offenen Schritt mit seinem Balken, deinen eigenen Anteil und die verbleibende Zeit zu sehen.
+Jeder Clan bekommt täglich eine **Tageslinie**: fünf Schritte, die der ganze Clan gemeinsam **der Reihe nach** erledigt. Die ersten vier sind Missionen: So viele Aliens abschießen, so weit fliegen oder an manchen Tagen Schwarm-Bosse erledigen. Der fünfte ist ein **Clan-Wächter**, ein Boss, den du rufst und zerstörst. Öffne **Clan** und dort den Reiter **Einsätze**, um die heutige Linie, den offenen Schritt mit seinem Balken, deinen eigenen Anteil und die verbleibende Zeit zu sehen.
 
 ### Die fünf Schritte {#the-five-steps}
 
@@ -470,7 +470,7 @@ Clanpunkte gehören dem Clan. Jeder Schritt, den der Clan abschließt, erhöht s
 | **Flotten-Thulium** | 10 | +1 % | +10 % | Thulium aus Abschüssen und Missionsbelohnungen |
 | **Flotten-Credits** | 10 | +1 % | +10 % | Credits aus Abschüssen und Missionsbelohnungen |
 
-**Wo du sie siehst.** Im Flug zählt das **Booster-Fenster** die Boni, die dein Schiff hat, mit den Boostern zusammen: **Flotten-Schaden** ist eine Zeile der Kategorie **Schaden**, **Flotten-Thulium** eine von **Thulium**, **Flotten-Credits** eine von **Credits**, und jede steht in der Summe der Kategorie, die Summe ist also das, was dein Schiff bekommt. Öffne eine Kategorie, um die Zeile zu sehen: ihren Wert und ihre Stufe (Stufe 3/10), dort, wo ein Booster seinen Timer zeigt, denn ein Clanbonus hat keinen Timer und gilt, solange du im Clan bist. Fahr mit der Maus über die Zeile, um zu sehen, worauf sie wirkt. Ein Clan, der noch nichts gekauft hat, zeigt eine Karte **Flottenboni** mit „Deine Flotte hat noch keine Boni“, und ein Pilot ohne Clan sieht keine Karte. Die Booster-Karte des **Dashboards** zeigt unter den laufenden Boostern dieselben Summen, und das Profil eines Piloten listet sie ebenfalls. Die Zahlen zeigen, was dein Schiff anwendet, so wie der Server es dem Spiel mitteilt; eine Stufe, die die Offiziere gerade gekauft haben, erscheint also sofort. Ein Spiel vor 0.4.12 wendet die Boni an und zeigt nichts davon; vor 0.4.27 standen die Boni auf einer eigenen Karte und wurden nicht in die Summen gerechnet.
+**Wo du sie siehst.** Im Flug zählt das **Booster-Fenster** die Boni, die dein Schiff hat, mit den Boostern zusammen: **Flotten-Schaden** ist eine Zeile der Kategorie **Schaden**, **Flotten-Thulium** eine von **Thulium**, **Flotten-Credits** eine von **Credits**, und jede steht in der Summe der Kategorie, die Summe ist also das, was dein Schiff bekommt. Öffne eine Kategorie, um die Zeile zu sehen: ihren Wert und ihre Stufe (Stufe 3/10), dort, wo ein Booster seinen Timer zeigt, denn ein Clanbonus hat keinen Timer und gilt, solange du im Clan bist. Fahr mit der Maus über die Zeile, um zu sehen, worauf sie wirkt. Ein Clan, der noch nichts gekauft hat, zeigt eine Karte **Flottenboni** mit „Deine Flotte hat noch keine Boni“, und ein Pilot ohne Clan sieht keine Karte. Das Profil eines Piloten listet sie ebenfalls. Die Zahlen zeigen, was dein Schiff anwendet, so wie der Server es dem Spiel mitteilt; eine Stufe, die die Offiziere gerade gekauft haben, erscheint also sofort. Ein Spiel vor 0.4.12 wendet die Boni an und zeigt nichts davon; vor 0.4.27 standen die Boni auf einer eigenen Karte und wurden nicht in die Summen gerechnet.
 
 ### Preise {#boost-prices}
 

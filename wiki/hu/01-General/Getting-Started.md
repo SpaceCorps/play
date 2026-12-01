@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Első lépések -->
 # Első lépések a SpaceCorpsban {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ A túléléshez és a boldoguláshoz két fizetőeszközt kell kezelned, és sze
 - **Thulium**: A ritka radioaktív érc és nagy értékű fizetőeszköz: minden legyőzött idegen és minden teljesített küldetés fizeti, a Skylabod Thuliumfarmja pedig termeli. Elit fegyverzet, hajtóművek, hibridpajzsok és erős boostercsomagok vásárlására, a modulok fejlesztésére a Gyártásban, a vállalatváltásra (5 000), a Kutatóközpont felgyorsítására (5 000) és a Jump CPU minden ugrására (500) használod.
 - **Becsület**: Pontszám, nem pénz: a hűséged és a megbecsültséged mércéje. Minden 100 becsület egy PvE-pontot ér a [rangodhoz](/wiki/03-Mechanics/Ranks.md), amely a szezon PvE-pontjaidból, a hat legjobb rangnál pedig a vállalatod helyeiből adódik. A saját frakciód baráti pilótáinak megtámadása súlyosan rontja a becsületedet: a saját vállalatod egy pilótájának – egy játékos hajójának vagy a vállalat egyik [vállalati pilótájának](/wiki/03-Mechanics/Company-Pilots.md) – megsemmisítése 100 becsületbe kerül. Ugyanennyibe kerül az is, ha eltalálsz egyet abban a 15 másodpercben, mielőtt valami más megsemmisíti: ha egy vállalattársat megviselsz, hogy egy idegen fejezze be, az ugyanannyiba kerül, mint a kilövés. Egy vállalattárs kilövése nem PvP-kilövés, és nem ad PvP-pontokat. A vállalatváltás elveszi a becsületed felét, lefelé kerekítve; a 0 vagy annál kisebb becsület változatlan marad ([Vállalatváltás](#changing-your-company)).
 
-Az állomáson a Krediteid, a Thuliumod és a Becsületed minden oldal jobb felső sarkában látható, a szektorod és az **Indulás** gomb mellett. Ha az ablak túl keskeny egy hosszú összeghez, az rövidítve jelenik meg (987,7M); mutass rá, hogy elolvashasd a teljes számot.
+Az állomáson a Krediteid, a Thuliumod és a Becsületed minden oldal jobb felső sarkában látható, a szektorod és a **Játék** gomb mellett. Ha az ablak túl keskeny egy hosszú összeghez, az rövidítve jelenik meg (987,7M); mutass rá, hogy elolvashasd a teljes számot.
 
 ## Pilótaprofilok {#pilot-profiles}
 
-Kattints egy pilóta nevére a Dicsőségcsarnokban (**Közösség › Rangsor**), a **Statisztika** oldalon vagy egy klán tagjainak listájában, és megnyílik a pilóta **profilja**: vállalat, világ és klán, szint, tapasztalat, becsület és rangpontok, a kilőtt idegenek és pilóták, valamint a hajó, amellyel repül, a felszerelésével és az értékeivel (hacsak a pilóta nem tartja őket privátban). Két csempe mutatja, mióta játszik a pilóta:
+Kattints egy pilóta nevére a Dicsőségcsarnokban (**Pilóta › Rangsor**), a **Statisztika** oldalon vagy egy klán tagjainak listájában, és megnyílik a pilóta **profilja**: vállalat, világ és klán, szint, tapasztalat, becsület és rangpontok, a kilőtt idegenek és pilóták, valamint a hajó, amellyel repül, a felszerelésével és az értékeivel (hacsak a pilóta nem tartja őket privátban). Két csempe mutatja, mióta játszik a pilóta:
 
 - **Első belépés.** Az a nap, amikor a pilóta először belépett, dátumként a saját időzónádban. Aki a 0.4.12 előtt is játszott, annál az a nap látszik, amikor a frissítés óta először belépett; a kötőjel olyan pilótát jelöl, aki azóta nem lépett be.
 - **Játékidő.** Mennyi ideig volt a pilóta játéka a szerverhez kapcsolódva, órában és percben („128 ó 15 p”, „45 p”), repülés közben vagy az állomáson. A tétlenül töltött idő is számít. A számlálás a 0.4.12-vel kezdődött, így a korábban játszó pilótánál a frissítés óta eltelt idő látszik.
@@ -33,15 +33,15 @@ Mindkettő nyilvános, mint a szint és a rang: bármelyik bejelentkezett pilót
 
 A pilóta privátban tarthatja a felszerelését. A **Beállítások › Fiók › Adatvédelem** alatt van egy kapcsoló, a **Felszerelésem elrejtése**. Amíg be van kapcsolva, a többi pilóta továbbra is látja a pilóta forgó hajóját és a profil többi részét, de a hajóra és a drónjaira szerelt tárgyakat és az ezek adta harci értékeket nem, és a profil jelzi, hogy a pilóta privátban tartja a felszerelését. Az adminisztrátorok mindig látják, a saját profilod pedig mindig megmutatja a tiédet (egy megjegyzéssel, amíg a kapcsoló be van kapcsolva).
 
-A profilodon túl a **Közösség › Eredmények** őrzi a pályafutásod céljait, jutalmaikkal és címeikkel együtt: lásd az [Eredmények](/wiki/03-Mechanics/Achievements.md) oldalt.
+A profilodon túl a **Pilóta › Eredmények** őrzi a pályafutásod céljait, jutalmaikkal és címeikkel együtt: lásd az [Eredmények](/wiki/03-Mechanics/Achievements.md) oldalt.
 
 ## Vállalatváltás {#changing-your-company}
 
-A vállalatodat az első játékkor választod, és ez ingyenes. Később az állomáson válthatsz: a **Gazdaság › Vállalat** a másik két vállalatot mutatja, mindegyiknél egy **Vállalatváltás** gombbal. A váltás **5 000 Thuliumba** kerül, és elveszi a becsületed felét (lefelé kerekítve; a 0 vagy annál kisebb becsület változatlan marad). A hajód teljesen megjavul, és az új vállalatod bázisszektorába kerülsz (`M-1`, `T-1` vagy `G-1`). A klánod, a csoportod, a hajóid, a tárgyaid és a Skylabod úgy maradnak, ahogy vannak, a küldetéseid pedig folytatódnak: a tisztjeik mostantól az új vállalatodéi, a `rival x-4` feladat pedig a másik két vállalat határszektorait jelenti (lásd [Küldetések](/wiki/03-Mechanics/Quests.md#where-it-counts)). A PvE-pontjaid veled mennek, levonva minden 100 feladott becsület után egyet, és a [rangod](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) újra kiszámítódik az új vállalatod pilótái között, az ottani helyekkel. Amíg a hajód repülésben van, nem válthatsz vállalatot: előbb dokkolj.
+A vállalatodat az első játékkor választod, és ez ingyenes. Később az állomáson válthatsz: a **Pilóta › Vállalat** a másik két vállalatot mutatja, mindegyiknél egy **Vállalatváltás** gombbal. A váltás **5 000 Thuliumba** kerül, és elveszi a becsületed felét (lefelé kerekítve; a 0 vagy annál kisebb becsület változatlan marad). A hajód teljesen megjavul, és az új vállalatod bázisszektorába kerülsz (`M-1`, `T-1` vagy `G-1`). A klánod, a csoportod, a hajóid, a tárgyaid és a Skylabod úgy maradnak, ahogy vannak, a küldetéseid pedig folytatódnak: a tisztjeik mostantól az új vállalatodéi, a `rival x-4` feladat pedig a másik két vállalat határszektorait jelenti (lásd [Küldetések](/wiki/03-Mechanics/Quests.md#where-it-counts)). A PvE-pontjaid veled mennek, levonva minden 100 feladott becsület után egyet, és a [rangod](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) újra kiszámítódik az új vállalatod pilótái között, az ottani helyekkel. Amíg a hajód repülésben van, nem válthatsz vállalatot: előbb dokkolj.
 
 ## Játék barátokkal {#playing-with-friends}
 
-Csatlakozz egy [klánhoz](/wiki/03-Mechanics/Clans.md), vagy repülj egy legfeljebb tíz pilótából álló [csoportban](/wiki/03-Mechanics/Groups.md), és hozz új barátokat a személyes kódoddal: a **Közösség › Barátok meghívása** kezdőcsomagot ad nekik, neked pedig Thuliumjutalmat, amikor elérik az 5. szintet. Lásd: [Barátok meghívása](/wiki/03-Mechanics/Invite-Friends.md).
+Csatlakozz egy [klánhoz](/wiki/03-Mechanics/Clans.md), vagy repülj egy legfeljebb tíz pilótából álló [csoportban](/wiki/03-Mechanics/Groups.md), és hozz új barátokat a személyes kódoddal: a **Támogatás › Barátok meghívása** kezdőcsomagot ad nekik, neked pedig Thuliumjutalmat, amikor elérik az 5. szintet. Lásd: [Barátok meghívása](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Küldetések {#missions}
 
@@ -93,6 +93,8 @@ A SpaceCorps testreszabható billentyűkiosztást támogat (a játékon belüli 
 | **Újraéledési hely választása** | `Keys 1 - 3` | A halálképernyőn: `1` a bázison, `2` a legközelebbi portálnál, `3` helyben (veszélyes szektorban nem). Lásd fent: *Megsemmisülés és újraéledés*. |
 | **Célpontablak** | `Key V` | Megjeleníti vagy elrejti a Célpontablakot. Az eszköztár bal felső sarkában lévő első gomb ugyanezt teszi. |
 | **Csoportablak** | `Key B` | Megjeleníti vagy elrejti a Csoportablakot: a csoportod hajóit, hajótestét és pajzsát. Amíg egy csoportmeghívás vár, az `Y` elfogadja, az `Escape` elutasítja. Lásd: [Csoportok](/wiki/03-Mechanics/Groups.md). |
+
+**Egérgombok billentyűként.** Egy kiosztás lehet egérgomb is: a görgő megnyomása (**Egér 3**), az oldalsó gombok (**Egér 4**, a Vissza gomb, és **Egér 5**, az Előre gomb) és egy gamer egér további gombjai (**Egér 6** és följebb). A **Beállítások › Irányítás** alatt kattints egy művelet billentyűjére, és nyomd meg a gombot; ha Shiftet, Ctrl-t vagy Altot is szeretnél a kiosztásba, azt előtte tartsd lenyomva. A művelet ezután úgy működik, mint billentyűvel. A bal és a jobb egérgomb továbbra is a játék mutatója, nem lehet őket kiosztani, a görgő forgatása pedig továbbra is a nagyítás. A webes változatban a böngésző az oldalsó gombokat a saját Vissza és Előre funkciójára is használhatja.
 
 ## A Célpontablak {#the-target-window}
 

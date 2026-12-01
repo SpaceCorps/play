@@ -737,7 +737,7 @@ El mineral de un lote se calcula para el lote entero, redondeado hacia arriba, y
 
 **Cómo conseguirlo**
 
-- **Misiones**: La trampa del Angler (contrato diario) 12; Guarda la luz (contrato diario) 8; Caza del Leviathan (contrato diario) 12; Alumbra el camino (contrato diario) 8; Barrido de Mites (contrato diario) 8; Limpieza de nidos (contrato diario) 5; Caza de Revenants (contrato diario) 8; Caza de Shades (contrato diario) 12; Barrido de Snuffers (contrato diario) 5; Purga de Voids (contrato diario) 5.
+- **Misiones**: La trampa del Angler (contrato diario) 18; Constelación (contrato diario) 12; Luces falsas (contrato diario) 18; Durmientes pesados (contrato diario) 12; Guarda la luz (contrato diario) 12; Caza del Leviathan (contrato diario) 18; Alumbra el camino (contrato diario) 12; Patrulla larga (contrato diario) 8; Barrido de Mites (contrato diario) 12; Limpieza de nidos (contrato diario) 8; Caza de Revenants (contrato diario) 12; Caza de Shades (contrato diario) 18; Barrido de Snuffers (contrato diario) 8; Purga de Voids (contrato diario) 8.
 - **El agujero negro**: un cohete [N.I.K.E.](/wiki/06-Items/Rockets.md) que cruza el horizonte de sucesos del agujero negro del centro del sector de peligro 4 es tragado, y el agujero devuelve **1, 2 o 3** de Dark Matter (2 de media) en cajas de 1 como máximo en el borde de su zona, de 3.050 a 3.950 unidades de su centro. Las cajas son tuyas y de tu clan durante 60 segundos y duran 240 segundos. Un N.I.K.E. que se encuentra con una nave en su camino la golpea en su lugar y se consume. Consulta [Dark Matter y Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) y [El agujero negro](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)** del Dormant Swamp: desde el día 11 de la temporada, {{guide:spoils.box.chance=Dark Matter@Inert Mass}} de sus cajas contienen {{guide:spoils.box.amount=Dark Matter@Inert Mass}}. Vive bajo los cañones del pantano.
 - **Por lo demás**: no se vende en la tienda.
@@ -759,7 +759,7 @@ El mineral de un lote se calcula para el lote entero, redondeado hacia arriba, y
 
 **Cómo conseguirlo**
 
-- **Misiones**: Cajas negras (nivel 5) 1; Primera luz (nivel 5) 1; En los muros (nivel 5) 1; Mantenlas encendidas (nivel 5) 1; Farolero (nivel 5) 1; Registro de Linternas (nivel 5) 1; Los ahogados (nivel 5) 1; El último registro (nivel 5) 1; El largo nado (nivel 5) 1; La garganta (nivel 5) 1; La trampa del Angler (contrato diario) 1; Caza del Leviathan (contrato diario) 1; Caza de Shades (contrato diario) 1.
+- **Misiones**: Cajas negras (nivel 5) 1; Primera luz (nivel 5) 1; En los muros (nivel 5) 1; Mantenlas encendidas (nivel 5) 1; Farolero (nivel 5) 1; Registro de Linternas (nivel 5) 1; Los ahogados (nivel 5) 2; El último registro (nivel 5) 2; El largo nado (nivel 5) 2; La garganta (nivel 5) 1; La trampa del Angler (contrato diario) 1; Luces falsas (contrato diario) 1; Caza del Leviathan (contrato diario) 1; Caza de Shades (contrato diario) 1.
 - **Ensamblaje**: se prensa a partir de 5 Dark Matter, 1 Orvium Reinforced Plate y 1 Velkonite Reinforced Plate, por 250 de Thulium y 120 segundos. Los alienígenas no la sueltan.
 - **Por lo demás**: no se vende en la tienda.
 
@@ -1074,7 +1074,7 @@ La experiencia y el honor son puntuaciones, no dinero: no se compra nada con ell
 Estas son las tasas de una estación con energía: un déficit de energía detiene todas las granjas y colectores, y un módulo no puede mejorarse por encima del Núcleo, que se detiene en el nivel 20 (consulta [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **Pagos del [clan](/wiki/03-Mechanics/Clans.md)**: los líderes de un clan pueden pagar créditos del banco del clan a sus miembros.
-- **Códigos de bonificación**: un código repartido en un evento o en nuestro Discord puede dar créditos, y también materiales, equipo, potenciadores o una nave. Escríbelo en la tarjeta Código de bonificación de la página Thulium; cada código funciona una vez por piloto.
+- **Códigos de bonificación**: un código repartido en un evento o en nuestro Discord puede dar créditos, y también materiales, equipo, potenciadores o una nave. Escríbelo en la tarjeta Código de bonificación de Apoyo › Premium (Apoyo › Código de bonificación en las versiones de Steam y para móviles); cada código funciona una vez por piloto.
 
 **Para qué sirve**
 
@@ -1106,7 +1106,7 @@ Estas son las tasas de una estación con energía: un déficit de energía detie
 
 Estas son las tasas de una estación con energía: un déficit de energía detiene todas las granjas y colectores, y un módulo no puede mejorarse por encima del Núcleo, que se detiene en el nivel 20 (consulta [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Códigos de bonificación**: un código repartido en un evento o en nuestro Discord puede dar Thulium, y también materiales, equipo, potenciadores o una nave. Escríbelo en la tarjeta Código de bonificación de la página Thulium; cada código funciona una vez por piloto.
+- **Códigos de bonificación**: un código repartido en un evento o en nuestro Discord puede dar Thulium, y también materiales, equipo, potenciadores o una nave. Escríbelo en la tarjeta Código de bonificación de Apoyo › Premium (Apoyo › Código de bonificación en las versiones de Steam y para móviles); cada código funciona una vez por piloto.
 
 **Para qué sirve**
 

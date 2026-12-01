@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2798052e95f7b704 -->
+<!-- wiki-i18n source: 81b7e6b939647ea1 -->
 <!-- wiki-i18n title: Hangar -->
 # El hangar en vuelo {#the-hangar-in-flight}
 
@@ -19,7 +19,7 @@ Las reparaciones en curso no te lo impiden. En cualquier otro lugar la ventana H
 ## Qué puedes cambiar {#what-you-can-change}
 
 - **Equipar y desequipar cualquier cosa**, en todos los tipos de ranura: láseres, generadores (escudos, motores, núcleos adaptativos), extras, ranuras de habilidad, ranuras de dron y ranuras de blindaje, y los amplificadores, células y propulsores instalados en ellos. Arrastra los objetos a las ranuras o haz clic en ellos, igual que en la estación. Tu nave se actualiza al instante: estadísticas, láseres, habilidades y barra rápida.
-- **Desequipar todo.** El botón **Desequipar todo**, al final de la columna izquierda del Hangar (en la estación está lejos de **Despegar** a propósito, para que un clic dirigido a Despegar nunca vacíe tu nave), vacía de una vez la configuración que muestra la vista **Nave**: los láseres, escudos, motores, núcleos adaptativos, extras y ranuras de habilidad **y los láseres y escudos en las ranuras de tus drones**, con los amplificadores, células y propulsores instalados en ellos. Todo vuelve a tu inventario, entero o nada. Tus **drones siguen siendo tuyos** (un dron nunca se instala en una nave, así que no hay nada que quitarle) y la **formación de drones** que llevas sigue puesta. La otra configuración no se toca. En vuelo rigen las reglas de cualquier cambio: desde una zona segura, fuera de combate. La vista **Drones** tiene un botón propio que vacía solo las ranuras de los drones.
+- **Desequipar todo.** El botón **Desequipar todo**, al final de la columna izquierda del Hangar (en la estación está lejos de **Jugar** a propósito, para que un clic dirigido a Jugar nunca vacíe tu nave), vacía de una vez la configuración que muestra la vista **Nave**: los láseres, escudos, motores, núcleos adaptativos, extras y ranuras de habilidad **y los láseres y escudos en las ranuras de tus drones**, con los amplificadores, células y propulsores instalados en ellos. Todo vuelve a tu inventario, entero o nada. Tus **drones siguen siendo tuyos** (un dron nunca se instala en una nave, así que no hay nada que quitarle) y la **formación de drones** que llevas sigue puesta. La otra configuración no se toca. En vuelo rigen las reglas de cualquier cambio: desde una zona segura, fuera de combate. La vista **Drones** tiene un botón propio que vacía solo las ranuras de los drones.
 - **Cualquiera de las dos configuraciones.** Puedes preparar la Config. 2 mientras vuelas con la Config. 1 y después cambiar con la tecla Cambiar config. Un botón **Volar con config.** del hangar hace el mismo cambio.
 - **Cualquier nave.** Activa otra nave y la pilotas desde donde estás. El modelo de tu nave cambia delante de todos los que están cerca.
 - **Un escudo, un motor o un núcleo adaptativo nuevo empieza vacío**, como en la estación: la carga de escudo de su configuración está vacía hasta que se recarga.
@@ -35,7 +35,7 @@ La página **Builds** de la Biblioteca puede importar lo que está equipado en u
 
 ## Cambiar de nave {#changing-ship}
 
-La nave a la que cambias tiene **el casco y los escudos que tenía** la última vez que la pilotaste, exactamente como si la hubieras lanzado. El anillo no repara, así que cambiar de nave nunca te cura: la nave que dejas conserva el daño que tiene y vuelve con él. Una nave destruida no se puede pilotar hasta que la repares, lo cual es gratis y la devuelve con un máximo de 10.000 de casco y sin escudo, como una reaparición.
+La nave a la que cambias tiene **el casco y los escudos que tenía** la última vez que la pilotaste, exactamente como si hubieras iniciado un vuelo con ella. El anillo no repara, así que cambiar de nave nunca te cura: la nave que dejas conserva el daño que tiene y vuelve con él. Una nave destruida no se puede pilotar hasta que la repares, lo cual es gratis y la devuelve con un máximo de 10.000 de casco y sin escudo, como una reaparición.
 
 Lo que es tuyo sigue siendo tuyo: tu munición, tus cohetes y su temporizador, las recargas de tus habilidades, tus potenciadores, tu XP y tus Slave Drones. Lo que pertenecía a la nave termina: un Shield Surge o un Afterburner en marcha, las reparaciones, tu fijación de objetivo, tu ataque y el rumbo que seguías. Lo instalado se queda en la nave en la que está instalado.
 

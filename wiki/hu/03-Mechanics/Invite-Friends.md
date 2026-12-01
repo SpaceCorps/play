@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Barátok meghívása -->
 # Barátok meghívása {#invite-friends}
 
-Minden pilótának egyetlen személyes **meghívókódja** van. Az a barát, aki új a játékban, egyszer használhatja, és kezdőcsomagot kap; amikor ez a barát eléri az 5. szintet, te egy Thulium-jutalmat veszel át, és minél több barátod ér el idáig, annál többet. Mindez egyetlen oldalon van: **Közösség › Barátok meghívása**.
+Minden pilótának egyetlen személyes **meghívókódja** van. Az a barát, aki új a játékban, egyszer használhatja, és kezdőcsomagot kap; amikor ez a barát eléri az 5. szintet, te egy Thulium-jutalmat veszel át, és minél több barátod ér el idáig, annál többet. Mindez egyetlen oldalon van: **Támogatás › Barátok meghívása**.
 
 ## A kódod {#your-code}
 
-- Nyisd meg a **Közösség › Barátok meghívása** oldalt, hogy lásd a kódodat, amely így néz ki: `BCDF-GHJK`. Az első megnézéskor jön létre, és örökre a tiéd: soha nem változik, és senki más nem látja.
+- Nyisd meg a **Támogatás › Barátok meghívása** oldalt, hogy lásd a kódodat, amely így néz ki: `BCDF-GHJK`. Az első megnézéskor jön létre, és örökre a tiéd: soha nem változik, és senki más nem látja.
 - A **Kód másolása** a vágólapra teszi a kódot; a **Meghívó másolása** egy rövid szöveget tesz oda, amelyet egyből beilleszthetsz egy barátodnak: a játék neve, a kódod és az, hogy hol kell megadni (a Steamen és az iOS-en kívül az is, honnan szerezhető be a játék). A Steam-verzióban és az iOS-alkalmazásban az üzenet kihagyja a letöltési címet.
 - A kódot nagy- vagy kisbetűvel is beírhatod, kötőjellel vagy anélkül.
 
 ## Mit kap egy barát {#what-a-friend-gets}
 
-Egy barát a **Közösség › Barátok meghívása** alatt adja meg a kódodat (az oldal minden olyan pilótának megmutatja a **Van kódod egy barátodtól?** kártyát, aki még használhat kódot), és azonnal, egyben megkapja ezt:
+Egy barát a **Támogatás › Barátok meghívása** alatt adja meg a kódodat (az oldal minden olyan pilótának megmutatja a **Van kódod egy barátodtól?** kártyát, aki még használhat kódot), és azonnal, egyben megkapja ezt:
 
 | Kezdőcsomag | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Egy barát három állapot egyikében látszik, szavakkal és színnel is:
 - **Elérte az 5. szintet**: a jutalom rád vár.
 - **Átvéve**: átvetted a jutalmat.
 
-Az oldalsáv Közösség csoportjában a **Barátok meghívása** menüpont egy kis **(!)** jelet kap, amíg valami átvételre vár, és ugyanígy a **Vissza a bázisra** gomb repülés közben.
+Az oldalsáv **Támogatás** sora (és annak **Barátok meghívása** füle) egy kis **(!)** jelet kap, amíg valami átvételre vár, és ugyanígy a **Vissza a bázisra** gomb repülés közben.
 
 ## Mérföldkövek {#milestones}
 

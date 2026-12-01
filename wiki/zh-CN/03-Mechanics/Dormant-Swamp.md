@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: acba9fe9702bfe69 -->
+<!-- wiki-i18n source: bc2ee37a4b3a8b2f -->
 <!-- wiki-i18n title: Dormant Swamp -->
 # Dormant Swamp
 
@@ -61,7 +61,7 @@
 
 - **Slumbering Void。** 修长的猎手，游戏中最快的外星人（比装了 Afterburner III 的 Storm 更快）。一些总在沼泽周围巡逻，另一些成波来到挖掘机。它具有攻击性，追猎它能看到的最近的飞行员，并且永远看不到隐形的飞船。
 - **Inert Mass。** 带紫色裂纹的死寂巨体，有一座小空间站那么大。它们待在距沼泽中心固定的距离内，目前不会离开。它发射 **Dormant Lance**：射程极远的制导火箭，会一直追着飞船，直到它隐形、打开 EMP 窗口、进入安全环、跳跃或死亡。它比任何飞船都快，所以只有这些中断才管用。 挡在 Dormant Lance 路径上的小行星会拦下它，而 Lance 会用自身的伤害损伤该小行星（没有人为此获得报酬），因此岩石只能让你在几次命中之内免受 Inert Mass 的伤害。
-- **Unwakened。** 沉睡在沼泽中央的巨碑，是任何地图上最大的东西，慢到永远追不上飞船。它光环内的每艘飞船都会被烧伤，**无论是否隐形**，而且它会**还击**：向它或它的炮台开过火的飞行员，只要在 {{guide:vitals.aggro@The Unwakened}} 单位以内，直到最后一次开火后 10 秒，每秒都会挨一次激光齐射（每次在其齐射的 80 % 到 100 % 之间随机：Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}）。它不会向其他任何人开火，也绝不会向隐形的飞船开火。自 [Deep Void](/wiki/03-Mechanics/Deep-Void.md) 开启以来，它可以被摧毁了：按造成的伤害支付报酬，死亡一天后复活，每个世界本赛季的第一次击杀会打开该世界的 Threshold。飞行员的**辐射技术**会降低它的灼烧，100 级时降到 0.40 倍。
+- **Unwakened。** 沉睡在沼泽中央的巨碑，是任何地图上最大的东西，慢到永远追不上飞船。它光环内的每艘飞船都会被烧伤，**无论是否隐形**，而且它会**还击**：向它或它的炮台开过火的飞行员，只要在 {{guide:vitals.aggro@The Unwakened}} 单位以内，直到最后一次开火后 10 秒，每秒都会挨一次激光齐射（每次在其齐射的 80 % 到 100 % 之间随机：Alpha {{guide:vitals.dps@The Unwakened}}, Beta {{guide:vitals.dps*1.5@The Unwakened}}, Gamma {{guide:vitals.dps*2@The Unwakened}}）。它不会向其他任何人开火，也绝不会向隐形的飞船开火。自 [Deep Void](/wiki/03-Mechanics/Deep-Void.md) 开启以来，它可以被摧毁了：按造成的伤害支付报酬，死亡约一天后复活，每个世界本赛季的第一次击杀会打开该世界的 Threshold。飞行员的**辐射技术**会降低它的灼烧，100 级时降到 0.40 倍。
 
 <!-- swamp-members:begin -->
 <!-- Generated from server/Resources/Excavator.json and DormantSwamp.json (and Rockets.json, Values/ranking-config.json) by scripts/dormant-wiki.sh: don't edit by hand. -->
@@ -147,7 +147,7 @@
 
 Deep Void 在这里带来的变化，简要如下：
 
-- **Unwakened 可以被摧毁了。** 它不再无敌：和这里的其他外星人一样按造成的伤害支付报酬，并在死亡一天后复活。它会向对它或它的炮台开火的飞行员还击。
+- **Unwakened 可以被摧毁了。** 它不再无敌：和这里的其他外星人一样按造成的伤害支付报酬，并在死亡约一天后复活。它会向对它或它的炮台开火的飞行员还击。
 - **炮台可以被摧毁了。** 三座炮台（同时发射 N.I.K.E. 和 N.U.K.E. 的火箭炮塔，以及两座激光炮塔）现在都有耐久，激光和火箭都能伤害它们。炮台的生命值条只在你把它锁定为目标期间显示；被摧毁的炮台会爆炸，并在 Unwakened 复活前一直失效。
 - **第一次击杀会打开 Threshold。** 每个世界本赛季第一次击杀 Unwakened 时，会在 `DS-4` 的另一角打开该世界的 Threshold，[Deep Void](/wiki/03-Mechanics/Deep-Void.md) 就从那里开始。
 

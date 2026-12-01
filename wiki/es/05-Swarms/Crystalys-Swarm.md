@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Enjambre Crystalys -->
 # Enjambre Crystalys {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Su combate tiene tres pasos ([cómo funcionan](/wiki/03-Mechanics/Special-Abilit
 
 ## Recompensas y botín {#rewards-and-drops}
 
-El Boss Crystalys paga por el combate que es: un minuto de combate contra él paga más que un minuto contra un Crystalys, el alienígena mejor pagado. La paga se reparte según el daño entre los pilotos que lo combatieron ([cómo paga el derribo de un jefe](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Su caja es para el piloto que más daño causó y contiene Cataclysite y Quorvium, de vez en cuando un Power Core, una Ancient Control Unit o Dark Matter, munición x3 y x4 y cohetes Épicos. Los Guards pagan poco y no sueltan nada; matarlos no es una forma de farmear, porque vuelven con el jefe.
+El Boss Crystalys paga por el combate que es: un minuto de combate contra él paga más que un minuto contra un Crystalys, el alienígena mejor pagado. La paga se reparte según el daño entre los pilotos que lo combatieron ([cómo paga el derribo de un jefe](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Su caja es para el piloto que más daño causó y contiene Cataclysite y Quorvium, siempre una Ancient Control Unit, de vez en cuando un Power Core o Dark Matter, munición x3 y x4 y cohetes Épicos. Los Guards pagan poco y no sueltan nada; matarlos no es una forma de farmear, porque vuelven con el jefe.
 
 ## Las cifras {#the-numbers}
 

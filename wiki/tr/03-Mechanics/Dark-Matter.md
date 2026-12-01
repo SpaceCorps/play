@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d44bc5d8d42f6189 -->
+<!-- wiki-i18n source: bab75bbd4c6e7139 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter ve Dark Matter plakaları {#dark-matter-and-dark-matter-plates}
 
@@ -45,7 +45,7 @@ Yaklaşık **5 roket 10 Dark Matter eder**. Resource Magnet Booster ona hiçbir 
 - **Kutular 60 saniye boyunca senindir**, klanınındır da. Sonra haritadaki herkes onları alabilir ve 240 saniye sonra kaybolurlar. Bir harita en fazla 52 Dark Matter kutusu tutar ve yenisi en eskisini dışarı iter.
 - **Kenar radyasyonun içindedir.** Orada her saniye geminin gövdesinin %0,3 ile %0,8’ine mal olur, deliğe yaklaştıkça daha fazla. Dolu bir gemi yaklaşık 2 ile 5 dakika dayanır; bandın ortasında bir dakika üçte birine mal olur. Çekim 3.000 birimde biter, bu yüzden hiçbir şey seni ya da kutuları sürükleyip götürmez.
 - **Tehlike Sektörü 4 PvP’dir.** Bir rakip hattında bekleyebilir: bir N.I.K.E. dokunduğu ilk gemiye çarpar (67.500 ile 75.000 hasar) ve delikten hiçbir şey çıkmaz. Bir rakip, 60 saniyen dolunca kutuları da bekleyebilir. Kenardan ateş et, kutuları atışlarının sırasıyla topla ve yanına arkadaş getir.
-- **Diğer kaynaklar.** [Dormant sürüsünün](/wiki/05-Swarms/Dormant-Swarm.md) bir Dormant Pulse gemisi, ona en çok hasar veren pilot için beşte bir olasılıkla 1 ile 5 Dark Matter bırakır. Sürü büyük bir grup ister. [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) bölgesindeki bir Inert Mass da ara sıra biraz bırakır, ama o bataklığın silahlarının altında yaşar. Büyük olan, Tehlike Sektörü 4’teki [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) uzaylısıdır: öldürülmesinin ödediği her pilot kendine özel bir kutu alır; öldürmenin 10 ile 20 Dark Matter’lik havuzu hasara göre aralarında bölüşülür, pilot başına en çok 5, böylece dört ya da daha fazla kişilik bir grup öldürme başına yaklaşık 15 eve götürür. PvP sektöründe çok büyük bir grup ister ve yok edildikten 30 dakika sonra geri döner.
+- **Diğer kaynaklar.** [Dormant sürüsünün](/wiki/05-Swarms/Dormant-Swarm.md) bir Dormant Pulse gemisi, ona en çok hasar veren pilot için beşte bir olasılıkla 1 ile 5 Dark Matter bırakır. Sürü büyük bir grup ister. [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) bölgesindeki bir Inert Mass da ara sıra biraz bırakır, ama o bataklığın silahlarının altında yaşar. Büyük olan, Tehlike Sektörü 4’teki [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) uzaylısıdır: öldürülmesinin ödediği her pilot kendine özel bir kutu alır; öldürmenin 10 ile 20 Dark Matter’lik havuzu hasara göre aralarında bölüşülür, pilot başına en çok 5, böylece dört ya da daha fazla kişilik bir grup öldürme başına yaklaşık 15 eve götürür. PvP sektöründe çok büyük bir grup ister ve yok edildikten yaklaşık 30 dakika sonra geri döner.
 
 ## Araştırma Merkezi’nde Dark Matter {#in-the-research-centre}
 

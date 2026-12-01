@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Arkadaşları Davet Et -->
 # Arkadaşları Davet Et {#invite-friends}
 
-Her pilotun kişisel bir **davet kodu** vardır. Oyuna yeni başlayan bir arkadaş kodu bir kez kullanır ve bir başlangıç paketi alır; o arkadaş 5. seviyeye ulaştığında sen bir Thulium ödülü alırsın; daha çok arkadaşın oraya ulaştıkça daha fazlasını. Hepsi tek sayfada: **Topluluk › Arkadaşları Davet Et**.
+Her pilotun kişisel bir **davet kodu** vardır. Oyuna yeni başlayan bir arkadaş kodu bir kez kullanır ve bir başlangıç paketi alır; o arkadaş 5. seviyeye ulaştığında sen bir Thulium ödülü alırsın; daha çok arkadaşın oraya ulaştıkça daha fazlasını. Hepsi tek sayfada: **Destek › Arkadaşları Davet Et**.
 
 ## Kodun {#your-code}
 
-- Kodunu görmek için **Topluluk › Arkadaşları Davet Et** sayfasını aç; `BCDF-GHJK` gibi yazılır. İlk baktığında oluşturulur ve sonsuza dek senindir: asla değişmez ve başka kimse onu görmez.
+- Kodunu görmek için **Destek › Arkadaşları Davet Et** sayfasını aç; `BCDF-GHJK` gibi yazılır. İlk baktığında oluşturulur ve sonsuza dek senindir: asla değişmez ve başka kimse onu görmez.
 - **Kodu kopyala** kodu panona koyar; **Davet mesajını kopyala** ise bir arkadaşına yapıştırmaya hazır kısa bir metin koyar: oyunun adı, kodun ve onu nereye gireceği (ve Steam ile iOS dışında oyunu nereden alacağı). Steam sürümünde ve iOS uygulamasında mesaj indirme adresini içermez.
 - Bir kodu büyük ya da küçük harfle, tireyle ya da tiresiz yazabilirsin.
 
 ## Bir arkadaşın aldıkları {#what-a-friend-gets}
 
-Bir arkadaş senin kodunu **Topluluk › Arkadaşları Davet Et** altına girer (sayfa, hâlâ kod kullanabilecek her pilota bir **Arkadaşından bir kodun var mı?** kartı gösterir) ve hemen, tek seferde şunları alır:
+Bir arkadaş senin kodunu **Destek › Arkadaşları Davet Et** altına girer (sayfa, hâlâ kod kullanabilecek her pilota bir **Arkadaşından bir kodun var mı?** kartı gösterir) ve hemen, tek seferde şunları alır:
 
 | Başlangıç paketi | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ Bir arkadaş üç durumdan birinde görünür; renkle birlikte sözcüklerle de:
 - **5. seviyeye ulaştı**: ödül seni bekliyor.
 - **Alındı**: ödülü aldın.
 
-Kenar çubuğunun Topluluk grubundaki **Arkadaşları Davet Et** girdisi, alınmayı bekleyen bir şey olduğu sürece küçük bir **(!)** taşır; uçuştaki **Üsse dön** de öyle.
+Kenar çubuğunun **Destek** satırı (ve onun **Arkadaşları Davet Et** sekmesi), alınmayı bekleyen bir şey olduğu sürece küçük bir **(!)** taşır; uçuştaki **Üsse dön** de öyle.
 
 ## Kilometre taşları {#milestones}
 

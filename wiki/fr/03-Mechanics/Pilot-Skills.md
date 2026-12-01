@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: da273a9fc95ad09d -->
+<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
 <!-- wiki-i18n title: Aptitudes de pilote -->
 # Aptitudes de pilote {#pilot-skills}
 
@@ -124,7 +124,7 @@ Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les 
 - **Roquettes.** La Technique des roquettes change les dégâts de chaque roquette et la chance qu’une soit un raté ([Technique des roquettes](/wiki/06-Items/Rockets.md#rocket-tech)).
 - **Encaisser les coups.** La Ténacité retire une part de chaque coup que vous encaissez, l’Esquive augmente la chance qu’un coup direct ne fasse rien, et la Technologie des boucliers augmente la part d’un coup que prennent vos boucliers et fait se recharger votre bouclier plus vite ([Combat](/wiki/03-Mechanics/Combat.md#grit-and-evasion)). La Masse augmente votre coque.
 - **Soins.** Les Soins renforcent les soins de votre propre équipement : la réparation de votre Repair Drone, une Emergency Repair, ainsi que le Heal Pod, le Channel Heal et le Channel Shield que vous utilisez ([Compétences](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Sur le Miyuki, ces trois compétences attendent aussi moins entre deux utilisations. Ils s’entraînent avec la coque que vos soins restaurent ; soigner un vaisseau dans une zone sûre ne compte pas. Le Support Rocket soigne toujours la même quantité fixe, quel que soit le niveau, et paie quand même de l’XP de Soins.
-- **Occultation.** Furtivité raccourcit l’attente quand une occultation prend fin, pour un Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) comme pour le Chameleon ([Compétences](/wiki/03-Mechanics/Abilities.md)). Elle s’entraîne avec les secondes passées occulté ; aucune ne compte dans une zone sûre ni quand vous ne donnez aucun ordre et que votre vaisseau ne vole pas vers l’endroit où vous l’avez envoyé (un vol compte jusqu’à 5 minutes après votre dernier ordre).
+- **Occultation.** Furtivité raccourcit l’attente quand une occultation prend fin, pour un Cloaking CPU ([Extras](/wiki/06-Items/Extras.md#cloaking-cpu)) comme pour le Chameleon ([Compétences](/wiki/03-Mechanics/Abilities.md)). Elle s’entraîne avec les secondes passées occulté ; aucune ne compte dans une zone sûre. Tout vol compte, sans qu’il faille donner d’ordre, même quand quelque chose entraîne votre vaisseau ; un vaisseau qui reste en place ne compte que tant que vous donnez des ordres.
 - **Compétences.** Les Réflexes raccourcissent le temps de recharge de vos compétences et la Tactique les fait durer plus longtemps ([Compétences](/wiki/03-Mechanics/Abilities.md#pilot-skills)). Le Sabotage renforce les poisons.
 - **Mines.** Le Sabotage augmente les dégâts d’une Mine, et la Précision de tir la lance plus vite et plus loin ([Extras](/wiki/06-Items/Extras.md#mine)).
 - **Vitesse.** La Théorie des propulseurs s’ajoute à votre vitesse, en plus des moteurs et d’un Afterburner ([Vitesse](/wiki/03-Mechanics/Speed.md)). Elle adoucit aussi un ralentissement : une Freeze Rocket ou le Slow d’un Recon vous retire moins de vitesse.
@@ -163,12 +163,13 @@ Le tableau liste ce qui paie de l’XP, statistique par statistique. L’XP vaut
 | **Précision de tir** (Réflexes) | Chaque coup d’une salve tirée avec une autre munition que le x1 simple (×1,5 pendant les 10 min premières de chaque sorte de munition dans une heure d’horloge) | 0,1 | 3 000 coups par heure |
 |  | Chaque coup d’une Mine, et chaque seconde qu’un ennemi passe dans votre Energetic Wall | 0,1 |  |
 | **Sabotage** (Réflexes) | Chaque coup d’une Mine, et chaque seconde qu’un ennemi passe dans votre Energetic Wall | 0,5 | 1 200 XP par heure |
-|  | Chaque seconde qu’un poison à vous agit sur un ennemi | 0,05 |  |
+|  | Chaque seconde qu’un poison à vous agit sur un ennemi | 0,3333 |  |
+|  | Chaque Mine que vous lancez (payée une fois, quand le lancer est pris en compte) | 5 |  |
 | **Esquive** (Réflexes) | Chaque attaque hostile contre vous qui rate ou est esquivée | 1 | 600 XP par heure |
 | **Tactique** (Réflexes) | Chaque compétence que vous activez avec un hostile à portée du laser | 2 | 600 XP par heure |
 | **Technologie des boucliers** (Ténacité) | Chaque 1 % de votre bouclier maximal pris par les tirs ennemis | 0,2 | 300 XP par heure |
 | **Soins** (Masse) | Chaque 1 % de la coque maximale d’un vaisseau que restaure un soin de votre part | 0,2 | 300 XP par heure |
-| **Furtivité** (Réflexes) | Chaque seconde passée occulté avec un ordre donné dans les 1 min précédentes ou pendant que votre vaisseau vole vers l’endroit où vous l’avez envoyé (jusqu’à 5 min après votre dernier ordre), hors des zones sûres | 0,1 | Aucun |
+| **Furtivité** (Réflexes) | Chaque seconde passée occulté avec un ordre donné dans les 1 min précédentes ou pendant que votre vaisseau vole, hors des zones sûres | 0,1 | Aucun |
 | **Technique anti-radiations** (Ténacité) | Chaque seconde dans une bande de radiation | 0,2 | Aucun |
 |  | Chaque 1 % de votre coque maximale que prend la radiation | 1 |  |
 | **Théorie des propulseurs** (Masse) | Chaque seconde de vol au-dessus de 80 % de la vitesse de votre vaisseau, le double sous un Afterburner | 0,1 | Aucun |
@@ -177,7 +178,7 @@ Le tableau liste ce qui paie de l’XP, statistique par statistique. L’XP vaut
 | **Extraction** (Instinct) | Chaque unité de ressource que produit votre Skylab, payée à la collecte | 0,1 | Aucun |
 | **Logistique** (Masse) | Chaque unité de ressource que vous déposez dans la banque du Skylab | 0,05 | Aucun |
 | **Fabrication** (Réflexes) | Chaque seconde de temps de fabrication que vous terminez, payée à la collecte | 0,1 | Aucun |
-| **Commerce** (Instinct) | Chaque échange aux Enchères ou à la boutique, compté comme le logarithme décimal de 1 plus sa valeur en Credits (un Thulium vaut ce que lui donnent les Enchères) | 2 | 600 XP par heure |
+| **Commerce** (Instinct) | Chaque tranche de 10 000 Credits de valeur d’un échange aux Enchères ou à la boutique, en comptant au plus 1 000 000 Credits par échange (un Thulium vaut ce que lui donnent les Enchères) | 1 | 600 XP par heure |
 
 <!-- skills-xp:end -->
 
@@ -203,7 +204,7 @@ Un niveau coûte plus d’XP que le précédent, d’une part fixe, si bien que 
 
 ## La page Aptitudes de pilote {#the-pilot-skills-page}
 
-La page **Aptitudes de pilote** est une page de la station, avec sa propre ligne dans la barre latérale. C’est une feuille de tout l’arbre : les attributs et les cinq groupes d’aptitudes sont des **cartes** posées côte à côte (trois sur un écran large, moins sur un écran étroit ; quand la feuille a la place pour quatre colonnes, les six aptitudes de Combat se rangent sur deux colonnes dans leur carte). Une aptitude est une ligne avec un pictogramme sur une pastille à gauche, son nom, et son niveau dans un **anneau** au bord droit qui se remplit à mesure que l’XP du niveau monte. La pastille et l’anneau portent la couleur de l’attribut qui régit l’aptitude (Masse vert, Ténacité bleu, Réflexes or, Instinct violet), de sorte que l’arbre se lit à ses couleurs. Une aptitude qui n’a pas encore gagné d’XP est grise, avec un tiret pour niveau dans un anneau vide (Technique laser et Technique des roquettes montrent toujours le leur). Posez le pointeur sur une ligne pour voir ce que fait l’aptitude, quel attribut la régit ou quelles aptitudes il entraîne, son XP et ce qui la fait croître ; l’attribut qui la régit, ou les aptitudes qu’il entraîne, s’éclairent pendant ce temps.
+La page **Aptitudes de pilote** est une page de la station, le premier onglet de la ligne **Pilote** dans la barre latérale. C’est une feuille de tout l’arbre : les attributs et les cinq groupes d’aptitudes sont des **cartes** posées côte à côte (trois sur un écran large, moins sur un écran étroit ; quand la feuille a la place pour quatre colonnes, les six aptitudes de Combat se rangent sur deux colonnes dans leur carte). Une aptitude est une ligne avec un pictogramme sur une pastille à gauche, son nom, et son niveau dans un **anneau** au bord droit qui se remplit à mesure que l’XP du niveau monte. La pastille et l’anneau portent la couleur de l’attribut qui régit l’aptitude (Masse vert, Ténacité bleu, Réflexes or, Instinct violet), de sorte que l’arbre se lit à ses couleurs. Une aptitude qui n’a pas encore gagné d’XP est grise, avec un tiret pour niveau dans un anneau vide (Technique laser et Technique des roquettes montrent toujours le leur). Posez le pointeur sur une ligne pour voir ce que fait l’aptitude, quel attribut la régit ou quelles aptitudes il entraîne, son XP et ce qui la fait croître ; l’attribut qui la régit, ou les aptitudes qu’il entraîne, s’éclairent pendant ce temps.
 
 Les détails d’une aptitude sont les mêmes mots, la barre d’XP et un curseur pour prévisualiser n’importe quel niveau, du 1 au dernier, avec un petit tableau de ce que l’aptitude change au niveau 1, à votre niveau actuel, au niveau prévisualisé et au dernier niveau. **Sur une page assez large** (les deux moitiés des détails se placent alors côte à côte), les détails de l’aptitude sélectionnée sont toujours au pied de la page : la première aptitude de la feuille jusqu’à ce que vous en cliquiez une autre, puis celle que vous avez cliquée. Un clic sélectionne, il n’y a pas de bouton de fermeture, et Échap ne les ferme pas. **Sur une page plus étroite et dans la fenêtre de vol**, un clic sur une ligne ouvre les détails sous la forme d’une bande sous sa rangée de cartes, pour une seule aptitude à la fois : cliquez de nouveau sur la ligne, utilisez le bouton de fermeture ou appuyez sur Échap pour la ranger. La ligne de la barre latérale porte un badge quand une aptitude est montée de niveau depuis votre dernière ouverture de la page, et une carte de la fenêtre des Boosters résume ce que vos aptitudes changent.
 

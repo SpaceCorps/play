@@ -64,7 +64,7 @@ Las cifras de las naves del enjambre en los tres mundos ([Mundos](/wiki/05-Swarm
 
 ### Tesseract
 
-Base: Crystalys, con 625 % del casco; no tiene arma, y su escudo y su velocidad son propios.
+Base: Crystalys, con 1.250 % del casco; no tiene arma, y su escudo y su velocidad son propios.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Base: Crystalys, con 625 % del casco; no tiene arma, y su escudo y su velocidad
 
 ### Facet
 
-Base: Seeker, con 2.500 % del casco y 463 % del daño de los láseres; el escudo, la velocidad y el alcance son propios.
+Base: Seeker, con 2.500 % del casco y 556 % del daño de los láseres; el escudo, la velocidad y el alcance son propios.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Base: Seeker, con 2.500 % del casco y 463 % del daño de los láseres; el escu
 | Escudo | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Velocidad | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Alcance de los láseres | 600 | 600 | 600 |
+| Alcance de los láseres | 900 | 900 | 900 |
 | Radio de agresión | solo si lo atacan | solo si lo atacan | solo si lo atacan |
 | Créditos | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

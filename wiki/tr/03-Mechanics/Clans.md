@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Klanlar -->
 # Klanlar {#clans}
 
@@ -48,7 +48,7 @@ Bir klan tek bir **dünyaya** aittir: Alpha, Beta veya Gamma ([Dünyalar](/wiki/
 
 ## Klan sayfası {#the-clan-page}
 
-Her klanın, bir klanda olsa da olmasa da **dünyasındaki her pilotun açabildiği** bir sayfası vardır. Klanın adına **Filo bul listesinde** (Topluluk › Klan, hiçbir klanda değilken), iki **sıralamadan** birinde ya da bir **pilotun profilinde** tıkla; Yönetim sekmesindeki **Klan sayfasını önizle** düğmesi kendi klanına, klan dışındaki bir pilotun gördüğü gibi gösterir. Sayfada şunlar görünür:
+Her klanın, bir klanda olsa da olmasa da **dünyasındaki her pilotun açabildiği** bir sayfası vardır. Klanın adına **Filo bul listesinde** (Klan, hiçbir klanda değilken), iki **sıralamadan** birinde ya da bir **pilotun profilinde** tıkla; Yönetim sekmesindeki **Klan sayfasını önizle** düğmesi kendi klanına, klan dışındaki bir pilotun gördüğü gibi gösterir. Sayfada şunlar görünür:
 
 - **Klan**: adı ve etiketi, seviyesi, şu anki pilot sayısı ve seviyesinin alabileceği en çok pilot (“2. seviye · 14/25 pilot”), Lider (profili için adına tıkla), dünyası, pilotların nasıl katıldığı (Açık, Başvuru veya Yalnızca davetle), **açıklama** (en fazla 200 karakter, Lider veya bir Yardımcı lider yazar) ve **Discord bağlantısı**, yanında bir **Discord bağlantısını aç** düğmesiyle. Yalnızca `discord.gg` ve `discord.com/invite` bağlantıları kabul edilir ve oyun başka hiçbir şeyi açmaz.
 - **Toplam puanlar**: klandaki tüm pilotların şu anki Deneyim, Onur, PvE ve PvP sıralama puanları, toplanmış olarak.
@@ -208,7 +208,7 @@ Sohbetin **Klan** sekmesi ([Sohbet kanalları](/wiki/03-Mechanics/Groups.md#chat
 
 ## Günlük hat {#daily-line}
 
-Her klan günde bir **günlük hat** alır: tüm klanın birlikte, **sırayla** yaptığı beş adım. İlk dördü görevdir: şu kadar uzaylı öldür, şu kadar uç ya da bazı günler sürü patronlarını indir. Beşincisi bir **Clan Warden**: çağırıp yok ettiğin bir patron. Bugünün hattını, açık adımı çubuğuyla, kendi payını ve kalan süreyi görmek için **Topluluk › Klan** ve **Operasyonlar** sekmesini aç.
+Her klan günde bir **günlük hat** alır: tüm klanın birlikte, **sırayla** yaptığı beş adım. İlk dördü görevdir: şu kadar uzaylı öldür, şu kadar uç ya da bazı günler sürü patronlarını indir. Beşincisi bir **Clan Warden**: çağırıp yok ettiğin bir patron. Bugünün hattını, açık adımı çubuğuyla, kendi payını ve kalan süreyi görmek için **Klan** ve **Operasyonlar** sekmesini aç.
 
 ### Beş adım {#the-five-steps}
 
@@ -470,7 +470,7 @@ Klan puanları klana aittir. Klanın bitirdiği her adım bakiyesine eklenir. **
 | **Klan Thulium** | 10 | +%1 | +%10 | Öldürmelerden ve görev ödüllerinden gelen Thulium |
 | **Klan kredisi** | 10 | +%1 | +%10 | Öldürmelerden ve görev ödüllerinden gelen kredi |
 
-**Nerede görürsün.** Uçuşta **Boosterlar penceresi**, geminin sahip olduğu güçlendirmeleri boosterlarla birlikte sayar: **Klan hasarı** **Hasar** kategorisinin bir satırıdır, **Klan Thulium** **Thulium** kategorisinin, **Klan kredisi** **Kredi** kategorisinin; her biri kategorinin toplamına girer, yani toplam geminin aldığı değerdir. Satırı görmek için bir kategoriyi aç: bonusu ve, bir boosterın sayacını gösterdiği yerde, seviyesi (Sev. 3/10) görünür; çünkü bir klan güçlendirmesinin sayacı yoktur ve sen klandayken sürer. Neye etki ettiğini görmek için satırın üzerine gel. Henüz hiçbir şey satın almamış bir klan, “Klanında henüz güçlendirme yok” yazan bir **Klan güçlendirmeleri** kartı gösterir ve klansız bir pilot kart görmez. **Gösterge Paneli**’ndeki Boosterlar kartı, çalışan boosterların altında aynı toplamları gösterir ve bir pilotun profili de bunları listeler. Sayılar, sunucunun oyuna bildirdiği gibi geminin uyguladıklarıdır; yetkililerin az önce aldığı bir seviye hemen görünür. 0.4.12’den eski bir oyun güçlendirmeleri uygular ama bunların hiçbirini göstermez; 0.4.27’den önce güçlendirmeler kendi kartındaydı ve toplamlara katılmıyordu.
+**Nerede görürsün.** Uçuşta **Boosterlar penceresi**, geminin sahip olduğu güçlendirmeleri boosterlarla birlikte sayar: **Klan hasarı** **Hasar** kategorisinin bir satırıdır, **Klan Thulium** **Thulium** kategorisinin, **Klan kredisi** **Kredi** kategorisinin; her biri kategorinin toplamına girer, yani toplam geminin aldığı değerdir. Satırı görmek için bir kategoriyi aç: bonusu ve, bir boosterın sayacını gösterdiği yerde, seviyesi (Sev. 3/10) görünür; çünkü bir klan güçlendirmesinin sayacı yoktur ve sen klandayken sürer. Neye etki ettiğini görmek için satırın üzerine gel. Henüz hiçbir şey satın almamış bir klan, “Klanında henüz güçlendirme yok” yazan bir **Klan güçlendirmeleri** kartı gösterir ve klansız bir pilot kart görmez. Bir pilotun profili de bunları listeler. Sayılar, sunucunun oyuna bildirdiği gibi geminin uyguladıklarıdır; yetkililerin az önce aldığı bir seviye hemen görünür. 0.4.12’den eski bir oyun güçlendirmeleri uygular ama bunların hiçbirini göstermez; 0.4.27’den önce güçlendirmeler kendi kartındaydı ve toplamlara katılmıyordu.
 
 ### Fiyatlar {#boost-prices}
 

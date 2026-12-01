@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Donjons -->
 # Donjons {#dungeons}
 
@@ -18,7 +18,7 @@ Un donjon n’est pas une [porte solo](/wiki/03-Mechanics/Solo-Gates.md). Une po
 - **Ouverture** : À partir du jour 1 de la saison
 - **Qui ouvre un donjon** : Un chef adjoint ou le chef, qui paie le prix avec la banque du clan
 - **Groupe** : De 3 à 10 membres du clan, dans un même groupe
-- **Donjons par jour** : 3 par clan et par jour UTC, une seule ouverte à la fois
+- **Donjons par jour** : 6 par clan et par jour UTC, une seule ouverte à la fois
 - **Donjons en même temps** : 6 dans un monde
 - **Cartes** : Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labyrinthes** : 8 ; l’un est tiré à l’ouverture d’un donjon
@@ -44,7 +44,7 @@ Un donjon n’est pas une [porte solo](/wiki/03-Mechanics/Solo-Gates.md). Une po
 
 ## Entrer {#entering}
 
-Pour entrer dans un donjon, il vous faut un **vaisseau en vol**, donc décollez d’abord puis ouvrez la fenêtre du Clan, et un [groupe](/wiki/03-Mechanics/Groups.md) comptant assez de membres du clan. Il vous faut aussi le **niveau** que demande l’étape, et vous ne pouvez pas être déjà dans un autre donjon. Le groupe d’un donjon a une taille limite : une fois plein, personne d’autre ne peut entrer.
+Pour entrer dans un donjon, il vous faut un **vaisseau en vol**, donc appuyez d’abord sur **Jouer**, puis ouvrez la fenêtre du Clan, et un [groupe](/wiki/03-Mechanics/Groups.md) comptant assez de membres du clan. Il vous faut aussi le **niveau** que demande l’étape, et vous ne pouvez pas être déjà dans un autre donjon. Le groupe d’un donjon a une taille limite : une fois plein, personne d’autre ne peut entrer.
 
 Un chef adjoint ou le chef ouvre un donjon, un seul à la fois pour le clan, et seulement jusqu’au nombre de donjons par jour. La banque du clan doit avoir le prix. Un clan ne peut ouvrir une étape qu’après avoir terminé la précédente.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Succès -->
 # Succès {#achievements}
 
@@ -6,7 +6,7 @@ Les succès sont les objectifs de toute la carrière d’un pilote : détruire 
 
 **En une minute**
 
-- Ouvrez **Communauté › Succès** à la station pour voir chaque objectif, votre avancement et ce qu’il rapporte.
+- Ouvrez **Pilote › Succès** à la station pour voir chaque objectif, votre avancement et ce qu’il rapporte.
 - Le palier (Commun, Peu commun, Rare, Épique ou Légendaire) fixe les crédits : plus l’objectif est difficile, plus le palier est haut.
 - Vous êtes payé dès que vous atteignez un objectif, en vol ou à la station. Une carte montre le succès et sa récompense, et le Journal de jeu en garde une ligne.
 - **5** des 65 sont cachés : la page les montre comme des cartes fermées jusqu’à ce que vous les débloquiez. Ils comptent dans les 65 et ne sont pas nommés ici.
@@ -132,7 +132,7 @@ Les 60 succès qui ne sont pas cachés, par groupe. Quand un objectif compte que
 
 ## Votre progression {#your-progress}
 
-**Communauté › Succès** liste tous les succès du jeu, chacun avec un badge de la couleur de son palier. Une carte montre le nom, l’objectif, une barre de votre avancement (pour un objectif qui compte, par exemple 4 212 sur 10 000), la récompense et, une fois qu’il est à vous, le jour où vous l’avez débloqué et la part des pilotes qui l’ont. Les filtres en haut affichent tous les succès, les débloqués, ceux que vous avez commencés ou ceux encore verrouillés.
+**Pilote › Succès** liste tous les succès du jeu, chacun avec un badge de la couleur de son palier. Une carte montre le nom, l’objectif, une barre de votre avancement (pour un objectif qui compte, par exemple 4 212 sur 10 000), la récompense et, une fois qu’il est à vous, le jour où vous l’avez débloqué et la part des pilotes qui l’ont. Les filtres en haut affichent tous les succès, les débloqués, ceux que vous avez commencés ou ceux encore verrouillés.
 
 Un succès caché encore verrouillé est une carte fermée, sans objectif et sans barre. Une fois débloqué, il s’affiche comme les autres.
 

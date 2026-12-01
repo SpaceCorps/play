@@ -1,18 +1,18 @@
-<!-- wiki-i18n source: 8e41ef1c4ec70160 -->
+<!-- wiki-i18n source: 172d6ae909d8436f -->
 <!-- wiki-i18n title: Bjud in vänner -->
 # Bjud in vänner {#invite-friends}
 
-Varje pilot har en personlig **inbjudningskod**. En vän som är ny i spelet använder den en enda gång och får ett startpaket; när vännen når nivå 5 hämtar du en belöning i Thulium, och mer ju fler av dina vänner som kommer dit. Allt finns på en sida: **Gemenskap › Bjud in vänner**.
+Varje pilot har en personlig **inbjudningskod**. En vän som är ny i spelet använder den en enda gång och får ett startpaket; när vännen når nivå 5 hämtar du en belöning i Thulium, och mer ju fler av dina vänner som kommer dit. Allt finns på en sida: **Stöd › Bjud in vänner**.
 
 ## Din kod {#your-code}
 
-- Öppna **Gemenskap › Bjud in vänner** för att se din kod, skriven som `BCDF-GHJK`. Den skapas första gången du tittar och är din för alltid: den ändras aldrig, och ingen annan ser den.
+- Öppna **Stöd › Bjud in vänner** för att se din kod, skriven som `BCDF-GHJK`. Den skapas första gången du tittar och är din för alltid: den ändras aldrig, och ingen annan ser den.
 - **Kopiera kod** lägger koden i urklipp; **Kopiera inbjudan** lägger en kort text där, redo att klistras in till en vän: spelets namn, din kod och var den ska skrivas in (och, utanför Steam och iOS, var man hämtar spelet). I Steam-versionen och i iOS-appen utelämnar meddelandet nedladdningsadressen.
 - Du kan skriva in en kod med stora eller små bokstäver, med eller utan bindestreck.
 
 ## Vad en vän får {#what-a-friend-gets}
 
-En vän skriver in din kod under **Gemenskap › Bjud in vänner** (sidan visar ett kort med texten **Har du en kod från en vän?** för varje pilot som fortfarande kan använda en) och får, direkt och på en gång:
+En vän skriver in din kod under **Stöd › Bjud in vänner** (sidan visar ett kort med texten **Har du en kod från en vän?** för varje pilot som fortfarande kan använda en) och får, direkt och på en gång:
 
 | Startpaket | |
 | :--- | :--- |
@@ -47,7 +47,7 @@ En vän visar ett av tre lägen, med både ord och färg:
 - **Nått nivå 5**: belöningen väntar på dig.
 - **Hämtat**: du har hämtat den.
 
-Posten **Bjud in vänner** i sidomenyns grupp Gemenskap har ett litet **(!)** så länge något väntar på att hämtas, och det har även **Tillbaka till basen** under flygning.
+Raden **Stöd** i sidofältet (och dess flik **Bjud in vänner**) har ett litet **(!)** så länge något väntar på att hämtas, och det har även **Tillbaka till basen** under flygning.
 
 ## Milstolpar {#milestones}
 

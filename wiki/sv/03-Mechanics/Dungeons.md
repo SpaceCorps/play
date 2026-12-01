@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Dungeons -->
 # Dungeons
 
@@ -18,7 +18,7 @@ En dungeon är inte en [soloport](/wiki/03-Mechanics/Solo-Gates.md). En soloport
 - **Öppnar**: Från säsongsdag 1
 - **Vem som öppnar en dungeon**: En vice ledare eller ledaren, som betalar priset ur klanbanken
 - **Grupp**: 3 till 10 medlemmar av klanen, i en grupp
-- **Dungeons per dag**: 3 per klan och UTC-dag, en öppen åt gången
+- **Dungeons per dag**: 6 per klan och UTC-dag, en öppen åt gången
 - **Dungeons samtidigt**: 6 i en värld
 - **Kartor**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labyrinter**: 8; en väljs när en dungeon öppnas
@@ -44,7 +44,7 @@ En dungeon är inte en [soloport](/wiki/03-Mechanics/Solo-Gates.md). En soloport
 
 ## Gå in {#entering}
 
-För att gå in i en dungeon behöver du ett **skepp i flykt**, så starta först och öppna sedan klanfönstret, och en [grupp](/wiki/03-Mechanics/Groups.md) med tillräckligt många klanmedlemmar. Du behöver också den **nivå** som steget kräver, och du får inte redan vara inne i en annan dungeon. Dungeonens grupp har en storleksgräns: när den är full kan ingen annan gå in.
+För att gå in i en dungeon behöver du ett **skepp i flykt**, så tryck först på **Spela** och öppna sedan klanfönstret, och en [grupp](/wiki/03-Mechanics/Groups.md) med tillräckligt många klanmedlemmar. Du behöver också den **nivå** som steget kräver, och du får inte redan vara inne i en annan dungeon. Dungeonens grupp har en storleksgräns: när den är full kan ingen annan gå in.
 
 En vice ledare eller ledaren öppnar en dungeon, en i taget för klanen, och bara upp till antalet dungeons per dag. Klanbanken måste ha priset. En klan kan öppna ett steg först när den har klarat steget före.
 

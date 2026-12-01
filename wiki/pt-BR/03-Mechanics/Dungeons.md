@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Masmorras -->
 # Masmorras {#dungeons}
 
@@ -18,7 +18,7 @@ Uma masmorra não é um [portão solo](/wiki/03-Mechanics/Solo-Gates.md). Um por
 - **Abre**: A partir do dia 1 da temporada
 - **Quem abre uma masmorra**: Um vice-líder ou o líder, que paga o preço com o banco do clã
 - **Grupo**: De 3 a 10 membros do clã, em um só grupo
-- **Masmorras por dia**: 3 por clã em um dia UTC, um aberto por vez
+- **Masmorras por dia**: 6 por clã em um dia UTC, um aberto por vez
 - **Masmorras ao mesmo tempo**: 6 em um mundo
 - **Mapas**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labirintos**: 8; uma é sorteada quando uma masmorra é aberta
@@ -44,7 +44,7 @@ Uma masmorra não é um [portão solo](/wiki/03-Mechanics/Solo-Gates.md). Um por
 
 ## Entrar {#entering}
 
-Para entrar em uma masmorra você precisa de uma **nave em voo**, então decole primeiro e depois abra a janela do Clã, e de um [grupo](/wiki/03-Mechanics/Groups.md) com membros suficientes do clã. Você também precisa do **nível** que a fase pede, e não pode já estar dentro de outra masmorra. O grupo de uma masmorra tem um limite de tamanho: quando está cheio, ninguém mais entra.
+Para entrar em uma masmorra você precisa de uma **nave em voo**, então pressione **Jogar** primeiro e depois abra a janela do Clã, e de um [grupo](/wiki/03-Mechanics/Groups.md) com membros suficientes do clã. Você também precisa do **nível** que a fase pede, e não pode já estar dentro de outra masmorra. O grupo de uma masmorra tem um limite de tamanho: quando está cheio, ninguém mais entra.
 
 Um vice-líder ou o líder abre uma masmorra, uma de cada vez para o clã, e só até o número de masmorras por dia. O banco do clã precisa ter o preço. Um clã só pode abrir uma fase depois de concluir a anterior.
 

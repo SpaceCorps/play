@@ -46,7 +46,7 @@ At the [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) every clan is disbanded, in a
 
 ## The Clan Page
 
-Every clan has a page that **any pilot of its world can open**, in a clan or not. Click the clan's name in the **Find list** (Community › Clan, while you are in no clan), in either **leaderboard**, or on a **pilot's profile**; Management's **Preview the Clan Page** button shows your own clan the way a pilot outside it sees it. The page shows:
+Every clan has a page that **any pilot of its world can open**, in a clan or not. Click the clan's name in the **Find list** (Clan, while you are in no clan), in either **leaderboard**, or on a **pilot's profile**; Management's **Preview the Clan Page** button shows your own clan the way a pilot outside it sees it. The page shows:
 
 - **The clan**: its name and tag, level, pilots now and the most its level holds ("Level 2 · 14/25 pilots"), the Leader (click the name for his profile), its world, how pilots join (Open, Applications or Invite only), the **description** (up to 200 characters, written by the Leader or a Co-Leader) and the **Discord link** with an **Open Discord** button. Only `discord.gg` and `discord.com/invite` links are accepted, and the game opens nothing else.
 - **Combined points**: the Experience, Honor, PvE and PvP ranking points of all the pilots in the clan right now, added up.
@@ -206,7 +206,7 @@ The **Clan** tab of the chat ([Chat Channels](/wiki/03-Mechanics/Groups.md#chat-
 
 ## Daily Line
 
-Every clan gets one **daily line** a day: five steps, done **in order**, by the whole clan together. The first four are missions: kill so many aliens, fly so far, or on some days bring down swarm bosses. The fifth is a **Clan Warden**, a boss you call and destroy. Open **Community › Clan** and its **Operations** tab to see today's line, the open step with its bar, your own share and the time left.
+Every clan gets one **daily line** a day: five steps, done **in order**, by the whole clan together. The first four are missions: kill so many aliens, fly so far, or on some days bring down swarm bosses. The fifth is a **Clan Warden**, a boss you call and destroy. Open **Clan** and its **Operations** tab to see today's line, the open step with its bar, your own share and the time left.
 
 ### The five steps
 
@@ -468,7 +468,7 @@ Clan points belong to the clan. Every step the clan finishes adds to its balance
 | **Clan Thulium** | 10 | +1% | +10% | Thulium from kills and mission rewards |
 | **Clan Credit** | 10 | +1% | +10% | Credits from kills and mission rewards |
 
-**Where you see them.** In flight, the **Boosters window** counts the boosts your ship has with the boosters: **Clan Damage** is a line of the **Damage** category, **Clan Thulium** one of **Thulium**, **Clan Credits** one of **Credits**, and each is in the category's total, so the total is what your ship gets. Open a category to see the line: its bonus, and its level (Lv 3/10) where a booster shows its timer, because a clan boost has no timer and lasts as long as you are in the clan. Hover the line to see what it works on. A clan that has bought nothing yet shows a **Clan boosts** card saying "Your clan has no boosts yet", and a pilot without a clan sees no card. The **Dashboard**'s Boosters card shows the same totals under the running boosters, and a pilot's profile lists them too. The numbers are what your ship applies, as the server tells the game, so a level the officers have just bought shows at once. A game older than 0.4.12 applies the boosts and shows none of this; before 0.4.27 the boosts sat on a card of their own and were left out of the totals.
+**Where you see them.** In flight, the **Boosters window** counts the boosts your ship has with the boosters: **Clan Damage** is a line of the **Damage** category, **Clan Thulium** one of **Thulium**, **Clan Credits** one of **Credits**, and each is in the category's total, so the total is what your ship gets. Open a category to see the line: its bonus, and its level (Lv 3/10) where a booster shows its timer, because a clan boost has no timer and lasts as long as you are in the clan. Hover the line to see what it works on. A clan that has bought nothing yet shows a **Clan boosts** card saying "Your clan has no boosts yet", and a pilot without a clan sees no card. A pilot's profile lists them too. The numbers are what your ship applies, as the server tells the game, so a level the officers have just bought shows at once. A game older than 0.4.12 applies the boosts and shows none of this; before 0.4.27 the boosts sat on a card of their own and were left out of the totals.
 
 ### Prices {#boost-prices}
 

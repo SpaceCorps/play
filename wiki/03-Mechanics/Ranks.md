@@ -91,7 +91,7 @@ A pilot is on the ladder of his company when **all three** are true:
 A pilot who is not on the ladder is a **Junior Pilot** wherever a rank shows, has no place and is not in the company's list. The rule is there so that a pilot who tried the game once and left does not sit at the bottom for ever, and so that a pilot who is away cannot keep one of the few best places, or the crown, for months.
 
 > [!TIP]
-> Nothing is lost while you are away. Your points are kept, and when you launch again, or just open the Company page, you are placed again with the points you left with, in the rank those points and the places of your company give you then.
+> Nothing is lost while you are away. Your points are kept, and when you fly again, or just open the Company page, you are placed again with the points you left with, in the rank those points and the places of your company give you then.
 
 If you change company, your points go with you and you stand on the ladder of the new company, with the rank its places give you there.
 
@@ -147,7 +147,7 @@ The first five rows are the regular aliens, the next twelve the ships of the six
 
 For example, a pilot at level 4 with 12,500 experience and 900 Honor who has destroyed 300 Seekers, 80 Phantasms and 10 Bulwarks has 400 + 12 + 9 + 300 + 160 + 40 = **921** points. That makes him a Sergeant: the minimum is 800, and the next rank, Senior Sergeant, asks 1,000. Up to Senior Colonel nothing but the points count.
 
-The **Rankings** page (Community › Rankings) shows how your own points are made up, and the **Hall of Fame** on it lists the best pilots. The **(i)** next to the PvE points there lists the five aliens, what a kill in each of the swarms ([Swarms](/wiki/05-Swarms/Swarms.md)) is worth, from its smallest ship to its boss, the same for the aliens of the [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), and the [Clan Wardens](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) is in none of the rankings: a kill of his is worth no points, he has no row in the Hall of Fame, and he is in no company, so he is on none of the ladders.
+The **Rankings** page (Pilot › Rankings) shows how your own points are made up, and the **Hall of Fame** on it lists the best pilots. The **(i)** next to the PvE points there lists the five aliens, what a kill in each of the swarms ([Swarms](/wiki/05-Swarms/Swarms.md)) is worth, from its smallest ship to its boss, the same for the aliens of the [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), and the [Clan Wardens](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) is in none of the rankings: a kill of his is worth no points, he has no row in the Hall of Fame, and he is in no company, so he is on none of the ladders.
 
 ## The symbols
 
@@ -185,7 +185,7 @@ The **words** (Junior Sergeant, Captain …) are on the Company page and in a ho
 
 ## The company ranking
 
-Open **Economy › Company**. Its **Company ranking** section shows, from the top:
+Open **Pilot › Company**. Its **Company ranking** section shows, from the top:
 
 - **Your rank**: its symbol (with the crown, if it is yours) and name, your place ("Place 16 of 31") and a small tag with your percentile ("Top 52%").
 - **A bar and a line under it** that say what the next rank takes. A line like "2,500 PvE points to Junior General" says how many more PvE points the minimum of the next rank asks. When the next rank has no place free, the line names the pilot who holds the last one: "3,100 PvE points to pass Sable and reach Junior General". Matching his points is enough, because equal points hold the same rank. The Senior Admiral reads "The highest rank."
@@ -193,12 +193,12 @@ Open **Economy › Company**. Its **Company ranking** section shows, from the to
 - **All ranks**, shut until you open it: the 24 ranks, the best first, with their **Places** per company (a dash: no limit), the **Pilots** who hold each right now, with a bar as wide as the rank with the most of them, and the **Min. points**. Your own rank is marked, and a tip on a row says "Senior Admiral: 1 place per company, from 50,000 PvE points." A line under the table says who is on the ladder.
 - **The list**: the best **50 pilots of your company across all three worlds**, with place, symbol, name and PvE points. Your own row is marked.
 
-- A pilot with no PvE points yet is not on the ladder and not in the list: destroy an alien to get on it. A pilot who has been away for 30 days is not on it either, until he launches or opens the page again.
+- A pilot with no PvE points yet is not on the ladder and not in the list: destroy an alien to get on it. A pilot who has been away for 30 days is not on it either, until he flies or opens the page again.
 - Only names and public numbers are shown.
 
 ## Promotions
 
-- When you reach a new best rank you get a toast ("Promoted: Senior Sergeant") and a short, quiet sound. "Best" means the best rank you have been told since you last launched: if you fall a grade and win it back, there is no second message. A rank you rose to while you were away is told once, at your next login. A fall is never told.
+- When you reach a new best rank you get a toast ("Promoted: Senior Sergeant") and a short, quiet sound. "Best" means the best rank you have been told since you last started a flight: if you fall a grade and win it back, there is no second message. A rank you rose to while you were away is told once, at your next login. A fall is never told.
 - From **Junior Major** up, a promotion also shows in the chat's **System** tab for the pilots of your company who are flying in your world: "Nova was promoted to Junior Major." The company hears it only when your own PvE points lifted you; if you rose because other pilots left the ladder, you get your toast and nobody else is told.
 
 ## Ranks and the wipe

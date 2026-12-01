@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -48,7 +48,7 @@ Un clan appartient à un **monde**, Alpha, Beta ou Gamma ([Mondes](/wiki/03-Mech
 
 ## La page du clan {#the-clan-page}
 
-Chaque clan a une page que **tout pilote de son monde peut ouvrir**, qu’il soit dans un clan ou non. Cliquez sur le nom du clan dans le **registre des flottes** (Communauté › Clan, tant que vous n’êtes dans aucun clan), dans l’un des deux **classements** ou sur le **profil d’un pilote** ; le bouton **Aperçu de la page du clan** de Gestion montre votre propre clan tel que le voit un pilote extérieur. La page montre :
+Chaque clan a une page que **tout pilote de son monde peut ouvrir**, qu’il soit dans un clan ou non. Cliquez sur le nom du clan dans le **registre des flottes** (Clan, tant que vous n’êtes dans aucun clan), dans l’un des deux **classements** ou sur le **profil d’un pilote** ; le bouton **Aperçu de la page du clan** de Gestion montre votre propre clan tel que le voit un pilote extérieur. La page montre :
 
 - **Le clan** : son nom et son tag, son niveau, ses pilotes actuels et le nombre que son niveau permet (« Niveau 2 · 14/25 pilotes »), le chef (cliquez sur son nom pour ouvrir son profil), son monde, la façon dont les pilotes le rejoignent (Ouvert, Candidatures ou Sur invitation), la **description** (200 caractères au plus, écrite par le chef ou un chef adjoint) et le **lien Discord** avec un bouton **Ouvrir Discord**. Seuls les liens `discord.gg` et `discord.com/invite` sont acceptés, et le jeu n’en ouvre aucun autre.
 - **Points cumulés** : les points d’expérience, d’honneur, de classement PvE et de classement PvP de tous les pilotes qui sont dans le clan en ce moment, additionnés.
@@ -208,7 +208,7 @@ L’onglet **Clan** du chat ([Canaux de chat](/wiki/03-Mechanics/Groups.md#chat-
 
 ## Ligne du jour {#daily-line}
 
-Chaque clan reçoit une **ligne du jour** par jour : cinq étapes, à faire **dans l’ordre**, par tout le clan ensemble. Les quatre premières sont des missions : détruire tant d’aliens, parcourir tant de distance ou, certains jours, abattre des boss d’essaim. La cinquième est un **Gardien de clan**, un boss que vous invoquez et détruisez. Ouvrez **Communauté › Clan** et son onglet **Opérations** pour voir la ligne du jour, l’étape ouverte avec sa barre, votre propre part et le temps restant.
+Chaque clan reçoit une **ligne du jour** par jour : cinq étapes, à faire **dans l’ordre**, par tout le clan ensemble. Les quatre premières sont des missions : détruire tant d’aliens, parcourir tant de distance ou, certains jours, abattre des boss d’essaim. La cinquième est un **Gardien de clan**, un boss que vous invoquez et détruisez. Ouvrez **Clan** et son onglet **Opérations** pour voir la ligne du jour, l’étape ouverte avec sa barre, votre propre part et le temps restant.
 
 ### Les cinq étapes {#the-five-steps}
 
@@ -470,7 +470,7 @@ Les points de clan appartiennent au clan. Chaque étape que le clan termine ajou
 | **Thulium de flotte** | 10 | +1 % | +10 % | Thulium des destructions et des récompenses de mission |
 | **Crédits de flotte** | 10 | +1 % | +10 % | Crédits des destructions et des récompenses de mission |
 
-**Où les voir.** En vol, la fenêtre **Boosters** compte les bonus que votre vaisseau a avec les boosters : les **Dégâts de flotte** sont une ligne de la catégorie **Dégâts**, le **Thulium de flotte** une de **Thulium**, les **Crédits de flotte** une de **Crédits**, et chacune entre dans le total de la catégorie, si bien que le total est ce que reçoit votre vaisseau. Ouvrez une catégorie pour voir la ligne : son bonus et, là où un booster montre son minuteur, son niveau (Niv. 3/10), car un bonus de clan n’a pas de minuteur et dure tant que vous êtes dans le clan. Survolez la ligne pour voir sur quoi il agit. Un clan qui n’a encore rien acheté affiche une carte **Bonus de flotte** qui dit « Votre flotte n’a pas encore de bonus », et un pilote sans clan ne voit pas de carte. La carte Boosters du **tableau de bord** montre les mêmes totaux sous les boosters en cours, et le profil d’un pilote les liste aussi. Les nombres sont ce que votre vaisseau applique, tel que le serveur le dit au jeu, si bien qu’un niveau que les officiers viennent d’acheter apparaît tout de suite. Un jeu antérieur à la 0.4.12 applique les bonus et n’affiche rien de tout cela ; avant la 0.4.27, les bonus étaient sur une carte à part et n’entraient pas dans les totaux.
+**Où les voir.** En vol, la fenêtre **Boosters** compte les bonus que votre vaisseau a avec les boosters : les **Dégâts de flotte** sont une ligne de la catégorie **Dégâts**, le **Thulium de flotte** une de **Thulium**, les **Crédits de flotte** une de **Crédits**, et chacune entre dans le total de la catégorie, si bien que le total est ce que reçoit votre vaisseau. Ouvrez une catégorie pour voir la ligne : son bonus et, là où un booster montre son minuteur, son niveau (Niv. 3/10), car un bonus de clan n’a pas de minuteur et dure tant que vous êtes dans le clan. Survolez la ligne pour voir sur quoi il agit. Un clan qui n’a encore rien acheté affiche une carte **Bonus de flotte** qui dit « Votre flotte n’a pas encore de bonus », et un pilote sans clan ne voit pas de carte. Le profil d’un pilote les liste aussi. Les nombres sont ce que votre vaisseau applique, tel que le serveur le dit au jeu, si bien qu’un niveau que les officiers viennent d’acheter apparaît tout de suite. Un jeu antérieur à la 0.4.12 applique les bonus et n’affiche rien de tout cela ; avant la 0.4.27, les bonus étaient sur une carte à part et n’entraient pas dans les totaux.
 
 ### Prix {#boost-prices}
 

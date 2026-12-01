@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2dc6584f5284ebcf -->
+<!-- wiki-i18n source: 200251cef0dfb42c -->
 <!-- wiki-i18n title: Başlarken -->
 # SpaceCorps’a başlarken {#getting-started-in-spacecorps}
 
@@ -8,7 +8,7 @@ En üst düzey uzay savaşı deneyimine hoş geldin. SpaceCorps’ta bir pilot o
 ![The hotbar: ammo, rockets and extras](../../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../../img/wiki-img/shots/rankings.jpg)
@@ -20,11 +20,11 @@ Hayatta kalmak ve gelişmek için iki para birimini yönetmeli ve onuruna göz k
 - **Thulium**: Nadir, radyoaktif cevher ve yüksek değerli para birimi; yendiğin her uzaylı ve tamamlanan görevler öder, Skylab’ının Thulium Çiftliği üretir. Elit silahlar, motorlar, hibrit kalkanlar ve güçlü booster paketleri satın almak, Montaj’da modülleri yükseltmek, şirket değiştirmek (5.000), Araştırma Merkezi’ni hızlandırmak (5.000) ve bir Jump CPU ile yapılan her sıçrama için (500) kullanılır.
 - **Onur**: Para değil, bir puan: sadakatinin ve itibarının ölçüsü. Her 100 onur, [rütben](/wiki/03-Mechanics/Ranks.md) için bir PvE puanı sayılır; rütben sezonluk PvE puanından ve en iyi altı rütbe için şirketinin kontenjanlarından gelir. Kendi şirketinden dost pilotlara saldırmak onur puanını ağır biçimde düşürür: kendi şirketinden bir pilotu (bir oyuncunun gemisini ya da [Şirket pilotlarından](/wiki/03-Mechanics/Company-Pilots.md) birini) yok etmek 100 onura mal olur. Başka bir şey onu yok etmeden önceki 15 saniyede ona vurmak da aynı bedeli taşır: bir şirket arkadaşını bir uzaylı bitirsin diye yıpratmak, öldürmenin kendisi kadar pahalıya mal olur. Bir şirket arkadaşını öldürmek PvP öldürmesi sayılmaz ve PvP puanı kazandırmaz. Şirket değiştirmek onurunun yarısını alır, aşağı yuvarlanır; 0 ya da daha düşük bir onur olduğu gibi kalır ([Şirket değiştirme](#changing-your-company)).
 
-İstasyonda kredin, Thulium’un ve onurun her sayfanın sağ üst köşesinde, sektörünün ve **Uçuşa çık** düğmesinin yanında durur. Pencere uzun bir miktar için fazla dar olduğunda miktar kısaltılır (987,7Mn); tamamını okumak için üzerine gel.
+İstasyonda kredin, Thulium’un ve onurun her sayfanın sağ üst köşesinde, sektörünün ve **Oyna** düğmesinin yanında durur. Pencere uzun bir miktar için fazla dar olduğunda miktar kısaltılır (987,7Mn); tamamını okumak için üzerine gel.
 
 ## Pilot profilleri {#pilot-profiles}
 
-Şeref Salonu’nda (**Topluluk › Sıralamalar**), **İstatistikler** sayfasında ya da bir klanın üye listesinde bir pilotun adına tıkla, pilotun **profili** açılır: şirket, dünya ve klan, seviye, deneyim, onur ve sıralama puanı, pilotun yok ettiği uzaylılar ve pilotlar ve uçtuğu gemi ile donanımı ve değerleri (pilot gizli tutmuyorsa). İki karo pilotun ne zamandır ortalarda olduğunu söyler:
+Şeref Salonu’nda (**Pilot › Sıralamalar**), **İstatistikler** sayfasında ya da bir klanın üye listesinde bir pilotun adına tıkla, pilotun **profili** açılır: şirket, dünya ve klan, seviye, deneyim, onur ve sıralama puanı, pilotun yok ettiği uzaylılar ve pilotlar ve uçtuğu gemi ile donanımı ve değerleri (pilot gizli tutmuyorsa). İki karo pilotun ne zamandır ortalarda olduğunu söyler:
 
 - **İlk giriş.** Pilotun ilk giriş yaptığı gün, senin saat diliminde bir tarih olarak. 0.4.12’den önce oynamış bir pilot, o güncellemeden sonra ilk giriş yaptığı günü gösterir; o güncellemeden beri giriş yapmamış bir pilot için bir tire görünür.
 - **Oynama süresi.** Pilotun oyununun sunucuya ne kadar süredir bağlı olduğu, saat ve dakika olarak (“128 sa 15 dk”, “45 dk”), uçuşta ya da istasyonda. Hareketsiz geçirilen süre de sayılır. Sayım 0.4.12 ile başladı; bu yüzden ondan önce oynamış bir pilot için süre, o güncellemeden bu yana geçen süredir.
@@ -33,15 +33,15 @@ Hayatta kalmak ve gelişmek için iki para birimini yönetmeli ve onuruna göz k
 
 Bir pilot donanımını gizli tutabilir. **Ayarlar › Hesap › Gizlilik** altında **Donanımımı gizle** adlı bir anahtar vardır. Açık olduğu sürece diğer pilotlar pilotun dönen gemisini ve profilin geri kalanını görmeye devam eder, ancak gemiye ve dronlarına takılı öğeleri ve bunların verdiği savaş değerlerini göremez; profil, pilotun donanımını gizli tuttuğunu belirtir. Yöneticiler donanımı her zaman görür, kendi profilin de her zaman seninkini gösterir (anahtar açıkken bir notla).
 
-Profilinin ötesinde, **Topluluk › Başarımlar** kariyer hedeflerini ödülleri ve unvanlarıyla birlikte tutar: bkz. [Başarımlar](/wiki/03-Mechanics/Achievements.md).
+Profilinin ötesinde, **Pilot › Başarımlar** kariyer hedeflerini ödülleri ve unvanlarıyla birlikte tutar: bkz. [Başarımlar](/wiki/03-Mechanics/Achievements.md).
 
 ## Şirket değiştirme {#changing-your-company}
 
-Şirketini ilk oynadığında seçersin ve bu ücretsizdir. Daha sonra istasyonda değiştirebilirsin: **Ekonomi › Şirket**, diğer iki şirketi, her birinde bir **Şirket değiştir** düğmesiyle gösterir. Bir değişiklik **5.000 Thulium** ve onurunun yarısına mal olur (aşağı yuvarlanır; 0 ya da daha düşük bir onur olduğu gibi kalır). Geminin tamamı onarılır ve yeni şirketinin ana sektörüne (`M-1`, `T-1` ya da `G-1`) taşınırsın. Klanın, grubun, gemilerin, eşyaların ve Skylab’ın olduğu gibi kalır ve görevlerin devam eder: onların subayları artık yeni şirketinin subaylarıdır ve bir `rival x-4` görevi diğer iki şirketin sınır sektörleri anlamına gelir (bkz. [Görevler](/wiki/03-Mechanics/Quests.md#where-it-counts)). PvE puanların, vazgeçtiğin her 100 onur için bir eksiğiyle seninle gelir ve [rütben](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder), yeni şirketinin pilotları arasında, şirketin kontenjanlarıyla birlikte yeniden hesaplanır. Gemin uçuştayken şirket değiştiremezsin: önce kenetlen.
+Şirketini ilk oynadığında seçersin ve bu ücretsizdir. Daha sonra istasyonda değiştirebilirsin: **Pilot › Şirket**, diğer iki şirketi, her birinde bir **Şirket değiştir** düğmesiyle gösterir. Bir değişiklik **5.000 Thulium** ve onurunun yarısına mal olur (aşağı yuvarlanır; 0 ya da daha düşük bir onur olduğu gibi kalır). Geminin tamamı onarılır ve yeni şirketinin ana sektörüne (`M-1`, `T-1` ya da `G-1`) taşınırsın. Klanın, grubun, gemilerin, eşyaların ve Skylab’ın olduğu gibi kalır ve görevlerin devam eder: onların subayları artık yeni şirketinin subaylarıdır ve bir `rival x-4` görevi diğer iki şirketin sınır sektörleri anlamına gelir (bkz. [Görevler](/wiki/03-Mechanics/Quests.md#where-it-counts)). PvE puanların, vazgeçtiğin her 100 onur için bir eksiğiyle seninle gelir ve [rütben](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder), yeni şirketinin pilotları arasında, şirketin kontenjanlarıyla birlikte yeniden hesaplanır. Gemin uçuştayken şirket değiştiremezsin: önce kenetlen.
 
 ## Arkadaşlarla oynamak {#playing-with-friends}
 
-Bir [klana](/wiki/03-Mechanics/Clans.md) katıl ya da en fazla on pilotluk bir [grupla](/wiki/03-Mechanics/Groups.md) uç ve kişisel kodunla yeni arkadaşlarını da getir: **Topluluk › Arkadaşları Davet Et**, onlara bir başlangıç paketi, sana ise 5. seviyeye ulaştıklarında bir Thulium ödülü verir. Bkz. [Arkadaşları Davet Et](/wiki/03-Mechanics/Invite-Friends.md).
+Bir [klana](/wiki/03-Mechanics/Clans.md) katıl ya da en fazla on pilotluk bir [grupla](/wiki/03-Mechanics/Groups.md) uç ve kişisel kodunla yeni arkadaşlarını da getir: **Destek › Arkadaşları Davet Et**, onlara bir başlangıç paketi, sana ise 5. seviyeye ulaştıklarında bir Thulium ödülü verir. Bkz. [Arkadaşları Davet Et](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Görevler {#missions}
 
@@ -93,6 +93,8 @@ SpaceCorps, özelleştirilebilir klavye düzeni kontrollerini destekler (oyun i�
 | **Nerede yeniden doğacağını seç** | `Keys 1 - 3` | Ölüm ekranında: `1` üste, `2` en yakın portala, `3` öldüğün yere (Tehlike Sektörü’nde değil). Yukarıdaki *Ölmek ve geri dönmek* bölümüne bak. |
 | **Hedef penceresi** | `Key V` | Hedef penceresini gösterir veya gizler. Sol üstteki araç çubuğunun ilk düğmesi aynısını yapar. |
 | **Grup penceresi** | `Key B` | Grup penceresini gösterir veya gizler: grubunun gemileri, gövdesi ve kalkanı. Bir grup daveti beklerken `Y` kabul eder, `Escape` reddeder. Bkz. [Gruplar](/wiki/03-Mechanics/Groups.md). |
+
+**Fare düğmeleri tuş olarak.** Bir atama fare düğmesi de olabilir: tekerleğe tıklama (**Fare 3**), yan düğmeler (**Fare 4**, Geri düğmesi ve **Fare 5**, İleri düğmesi) ve oyuncu faresinin diğer düğmeleri (**Fare 6** ve sonrası). **Ayarlar › Kontroller** bölümünde bir eylemin tuşuna tıkla ve düğmeye bas; atamada Shift, Ctrl veya Alt olsun istiyorsan önce onu basılı tut. Eylem bundan sonra tuştaki gibi çalışır. Sol ve sağ düğme oyunun imleci olarak kalır ve atanamaz, tekerleğin dönmesi de yakınlaştırma olarak kalır. Web sürümünde tarayıcı yan düğmeleri kendi Geri ve İleri işlevi için de kullanabilir.
 
 ## Hedef penceresi {#the-target-window}
 

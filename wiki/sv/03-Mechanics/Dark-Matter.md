@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d44bc5d8d42f6189 -->
+<!-- wiki-i18n source: bab75bbd4c6e7139 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter och Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -45,7 +45,7 @@ Ungefär **5 raketer ger 10 Dark Matter**. Resource Magnet Booster lägger inte 
 - **Lådorna är dina i 60 sekunder**, och din klans. Därefter får vem som helst på kartan ta dem, och efter 240 sekunder försvinner de. En karta rymmer högst 52 lådor med Dark Matter, och en ny knuffar ut den äldsta av dem.
 - **Kanten ligger inne i strålningen.** Där kostar den 0,3 till 0,8 % av ditt skepps skrov varje sekund, mer ju närmare hålet du är. Ett helt skepp klarar ungefär 2 till 5 minuter; en minut mitt i bandet kostar en tredjedel. Dragningen slutar vid 3 000 enheter, så ingenting drar bort varken dig eller lådorna.
 - **Farosektor 4 är PvP.** En rival kan vänta på din linje: en N.I.K.E. träffar det första skeppet den rör vid (67 500 till 75 000 skada) och hålet får ingenting. En rival kan också vänta på lådorna när dina 60 sekunder är slut. Skjut från kanten, plocka upp lådorna i den ordning du sköt och ta med sällskap.
-- **Andra källor.** En Dormant Pulse i [Dormant-svärmen](/wiki/05-Swarms/Dormant-Swarm.md) tappar 1 till 5 Dark Matter en gång av fem, åt piloten som gjorde mest skada på den. Svärmen kräver en stor grupp. En Inert Mass i [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) tappar också lite då och då, men den lever under träskets kanoner. Den stora är [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) i farosektor 4: varje pilot som dess nedskjutning betalar får en privat låda, och nedskjutningens pott på 10 till 20 Dark Matter delas mellan dem efter skada, högst 5 per pilot, så en grupp på fyra eller fler tar hem ungefär 15 per nedskjutning. Den kräver en mycket stor grupp i en PvP-sektor och kommer tillbaka 30 minuter efter att den förstörts.
+- **Andra källor.** En Dormant Pulse i [Dormant-svärmen](/wiki/05-Swarms/Dormant-Swarm.md) tappar 1 till 5 Dark Matter en gång av fem, åt piloten som gjorde mest skada på den. Svärmen kräver en stor grupp. En Inert Mass i [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) tappar också lite då och då, men den lever under träskets kanoner. Den stora är [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) i farosektor 4: varje pilot som dess nedskjutning betalar får en privat låda, och nedskjutningens pott på 10 till 20 Dark Matter delas mellan dem efter skada, högst 5 per pilot, så en grupp på fyra eller fler tar hem ungefär 15 per nedskjutning. Den kräver en mycket stor grupp i en PvP-sektor och kommer tillbaka cirka 30 minuter efter att den förstörts.
 
 ## Dark Matter i forskningscentrumet {#in-the-research-centre}
 

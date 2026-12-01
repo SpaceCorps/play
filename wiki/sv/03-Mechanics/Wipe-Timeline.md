@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0ac7234aa147795 -->
+<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
 <!-- wiki-i18n title: Wipe-tidslinje -->
 # Wipe-tidslinje och säsonger {#wipe-timeline-seasons}
 
@@ -21,9 +21,9 @@ Kalendern för [Dagliga belöningar](/wiki/03-Mechanics/Daily-Rewards.md) har 29
 | **Teknikboom** | Dag 11–18 | Event 2 | [Farosektorerna](/wiki/01-General/Danger-Sectors.md) förändras: en [jättegrävmaskin](/wiki/03-Mechanics/Giant-Excavator.md) bredvid varje pulsar på `DS-1` till `DS-3`, [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) på `DS-4`, Slumbering Voids, och en Dormant-svärm som kommer tillbaka tidigare och betalar dubbelt. Allt finns kvar till wipen. Fasen ger inga egna belöningar. I Beta och Gamma står jättegrävmaskinerna från säsongens första dag. |
 | **Krigsspel** | Dag 19–25 | Event 3 | Inga särskilda effekter än: PvP fungerar som i varje fas efter Fredsprotokollet. |
 | **Slutnedräkning** | Dag 26–30 | Event 4 | Slutnedräkningsfasen. Alla piloter tävlar om att göra klart den last de tar med sig före utbrottet. |
-| **Återställningen** | Dag 30 | Det svarta hålets utbrott | Universum förstörs och föds på nytt, varje [klan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) upplöses och din säsong avslutas: din grad skrivs ner och ger sina belöningar ([Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Piloter flyttas till den värld de valde som destination för nästa säsong. Under de sista 72 timmarna före den växer det [svarta hålet](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) till 1,8 gånger sin storlek, och Dashboard räknar ner till wipen. |
+| **Återställningen** | Dag 30 | Det svarta hålets utbrott | Universum förstörs och föds på nytt, varje [klan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan) upplöses och din säsong avslutas: din grad skrivs ner och ger sina belöningar ([Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Piloter flyttas till den värld de valde som destination för nästa säsong. Under de sista 72 timmarna före den växer det [svarta hålet](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) till 1,8 gånger sin storlek, och Hem räknar ner till wipen. |
 
-Bortsett från själva wipen är det bara fem saker som följer kalendern: Fredsprotokollet (dag 1–3) ändrar en regel, från dag 4 dyker [svärmarna](/wiki/05-Swarms/Swarms.md) upp och finns kvar till wipen, från dag 11 får [farosektorerna](/wiki/01-General/Danger-Sectors.md) sina jättegrävmaskiner (bredvid pulsarerna, som lyser från dag 1) och Dormant Swamp, som finns kvar till wipen, och [Auktionen](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) tar inga avgifter från dag 28 och är stängd från dag 30. Och under de sista 72 timmarna före wipen växer det [svarta hålet](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) till 1,8 gånger sin storlek. De fyra eventen är namngivna faser av säsongen: de visas på spelets sida Säsong och profil och i Översikten. Event 2 förändrar farosektorerna som ovan; inget av de andra ger särskilda belöningar, nya fiender eller bonusar av eget än. Det här är Alphas dagar: Beta och Gamma har inget fredsprotokoll, och deras svärmar, farosektorernas asteroider och jättegrävmaskiner finns där från dag 1.
+Bortsett från själva wipen är det bara fem saker som följer kalendern: Fredsprotokollet (dag 1–3) ändrar en regel, från dag 4 dyker [svärmarna](/wiki/05-Swarms/Swarms.md) upp och finns kvar till wipen, från dag 11 får [farosektorerna](/wiki/01-General/Danger-Sectors.md) sina jättegrävmaskiner (bredvid pulsarerna, som lyser från dag 1) och Dormant Swamp, som finns kvar till wipen, och [Auktionen](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) tar inga avgifter från dag 28 och är stängd från dag 30. Och under de sista 72 timmarna före wipen växer det [svarta hålet](/wiki/03-Mechanics/Black-Hole.md#growing-before-the-wipe) till 1,8 gånger sin storlek. De fyra eventen är namngivna faser av säsongen: de visas på spelets sida Säsong och på Hem. Event 2 förändrar farosektorerna som ovan; inget av de andra ger särskilda belöningar, nya fiender eller bonusar av eget än. Det här är Alphas dagar: Beta och Gamma har inget fredsprotokoll, och deras svärmar, farosektorernas asteroider och jättegrävmaskiner finns där från dag 1.
 
 ---
 
@@ -31,7 +31,7 @@ Bortsett från själva wipen är det bara fem saker som följer kalendern: Freds
 
 Wipen börjar när säsongens dag 30 börjar. Först kommer en **nedräkning på 5 minuter**: en röd banderoll visar tiden som återstår, chatten säger det, en varningssignal ljuder vid 5:00, vid 1:00 och under de sista tio sekunderna, och det svarta hålet i `DS-4` glöder starkare. Vid noll tas alla bort från kartorna och servern wipar hela universum i ett svep. Du landar i din koncerns hemsektor i den värld du valde, och vid basen öppnas en **Säsongsrapport**: din grad och plats, dina siffror för wipen, vad som behölls, vad som gick förlorat och vad du fick betalt. Om du var offline väntar den till nästa gång du loggar in.
 
-**Wipe-förhandsvisningen** visar dig i förväg vad wipen gör med *dig*: vilka skepp och vilken utrustning den behåller, vilka föremål den raderar och hur mycket av dina krediter och ditt Thulium taken skulle ta. Det är samma plan som servern själv kör, så det den visar är det som händer. Öppna den från banderollen under nedräkningen, eller från Översikten och Säsongssidan från säsongens dag 24 eller så fort taken är tillkännagivna.
+**Wipe-förhandsvisningen** visar dig i förväg vad wipen gör med *dig*: vilka skepp och vilken utrustning den behåller, vilka föremål den raderar och hur mycket av dina krediter och ditt Thulium taken skulle ta. Det är samma plan som servern själv kör, så det den visar är det som händer. Öppna den från banderollen under nedräkningen, eller från Hem och Säsongssidan från säsongens dag 24 eller så fort taken är tillkännagivna.
 
 Innan nedräkningen tar slut:
 
@@ -63,6 +63,8 @@ Allt nedan är ditt efter wipen.
 
 Ammunition och stridsraketer behålls också utan att ta någon kapacitet i förrådet: upp till **1 000** av varje stridsraket och upp till **1 000 000** av varje typ av laserammunition ([mer](#ammo-and-rockets)).
 
+Dina bästa **3 Rocket Launcher** och dina bästa **3 Extra CPU av varje typ** behålls också, utan att ta någon kapacitet i förrådet ([mer](#launchers-and-cpus)).
+
 Dina oöppnade containrar, dina [specialföremål](/wiki/06-Items/Special-Items.md) och dina titlar rör wipen aldrig: de ligger i tabeller för sig.
 
 ---
@@ -93,8 +95,8 @@ När alla delar är samlade och Chrono-Gate är helt stabiliserad öppnar portal
 
 Du kan låsa **ett skepp** i förrådet. Ett låst skepp **behåller allt som sitter på det**, i båda konfigurationerna, med förstärkarna, cellerna och styrraketerna som sitter i delarna: sätt din bästa utrustning på det. Efter wipen är det ditt aktiva skepp.
 
-* **Låset är slutgiltigt.** Ett låst skepp kan inte startas, utrustas, utrustas av, byggas om eller pansras före wipen, och du kan inte låsa upp det själv; bara en administratör kan häva ett lås.
-* **Du behöver ett annat skepp att flyga.** Skeppet måste vara dockat, inte förstört och utan ombyggnad i kön, och du måste äga ett annat skepp som du kan starta. Om du låser ditt aktiva skepp blir det bästa av dina andra skepp det aktiva, och spelet talar om vilket.
+* **Låset är slutgiltigt.** Ett låst skepp kan inte flygas, utrustas, utrustas av, byggas om eller pansras före wipen, och du kan inte låsa upp det själv; bara en administratör kan häva ett lås.
+* **Du behöver ett annat skepp att flyga.** Skeppet måste vara dockat, inte förstört och utan ombyggnad i kön, och du måste äga ett annat skepp som du kan flyga. Om du låser ditt aktiva skepp blir det bästa av dina andra skepp det aktiva, och spelet talar om vilket.
 * **Skinn, drönare och P.E.T.s är inte låsta.** Ett utseende kan fortfarande ändras på ett låst skepp.
 * Hangaren märker det låsta skeppet med ett lås, och från säsongens dag 26 säger varje skeppskort om skeppet behåller sin utrustning vid wipen eller töms.
 
@@ -113,6 +115,14 @@ Du behöver inte låsa något skepp. Om inget är låst **behåller ditt aktiva 
 Ammunition och stridsraketer som inte ligger i förrådet följer med av sig självt upp till en gräns: upp till **1 000** av varje stridsraket (varje Lancet, Rivet, Ember och Scatter) och upp till **1 000 000** av varje typ av laserammunition. De tar ingen kapacitet i förrådet.
 
 Inget annat av det slaget följer med av sig självt: N.I.K.E., N.U.K.E., EMP Charge och allt över gränserna går förlorat om du inte lägger det i transportförrådet, där det räknas efter vikt. Det som ligger i förrådet behålls helt och räknas inte mot gränsen: med 3 000 av en raket och 1 500 av dem i förrådet behåller du de 1 500 och 1 000 av de andra 1 500, och förlorar 500. Fliken Transportförråd och förhandsvisningen av wipen listar för varje typ du har vad som behålls, vad som ligger i förrådet och vad som skulle förloras.
+
+### Rocket Launcher och CPU {#launchers-and-cpus}
+
+Wipen tar aldrig dina bästa Rocket Launcher och Extra CPU. Av dem som reglerna ovan inte redan behåller behålls de **3 bästa Rocket Launcher** du äger, oavsett nivå (en Rocket Launcher V kommer före en IV, och så vidare), och de **3 bästa Extra CPU av varje typ**. En typ är en familj av CPU: Cloaking CPU S, M och L är en typ (L är bäst), Base CPU I och II en annan, och Jump CPU, Auto-Repair CPU och Auto-Rocket CPU är en typ var. Av två lika delar kommer den med flest användningar kvar först.
+
+Det som redan behålls räknas inte: en Rocket Launcher eller CPU som sitter på det skepp som behåller sin utrustning (ditt förrådsskepp, eller ditt aktiva skepp när inget är låst) sitter kvar, och dina 3 bästa lösa behålls dessutom. Detsamma gäller det som ligger i förrådet. En del som sitter på ett skepp som inte behåller sin utrustning tävlar som en lös, och de som behålls kommer av det skeppet. Rocket Launcher och CPU som du lagt ut på [Auktionen](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) kommer hem till dig före wipen och räknas som lösa delar. De tar ingen kapacitet i förrådet.
+
+Laser Optics, Organic Scanner och Repair Drone är inga CPU och går förlorade som förut om de inte ligger i förrådet; Extra Slots CPU installeras, de bärs inte, och finns kvar i alla fall. Wipe-förhandsgranskningen listar för varje typ du har hur många som behålls och hur många som skulle gå förlorade.
 
 ### Föremålens vikt {#item-weight}
 
@@ -173,7 +183,7 @@ Vid wipen **går krediter över 5 000 000 000 (5 miljarder)** och **Thulium �
 * **Bara din plånbok vid wipen kapas.** Under en säsong tas inget: du kan tjäna över taken medan du spelar.
 * **Allt som kommer hem räknas.** Pengarna som lämnas tillbaka vid wipen ([ovan](#what-resets)) läggs till före taken, så kontrollera dina bud och köpordrar i Auktionen när du ligger nära ett tak.
 * **Belöningar betalas ut efter taken**, så en belöning kapas aldrig.
-* **Du ser det komma.** Från den dag beskedet är offentligt visar Översikten, Säsongssidan och sidan Galaxportar en rad om taken. Den blir röd om du ligger över ett tak och taken gäller vid nästa wipe, och [wipe-förhandsvisningen](#the-wipe-at-a-glance) ger de exakta siffrorna.
+* **Du ser det komma.** Från den dag beskedet är offentligt visar Hem, Säsongssidan och sidan Galaxportar en rad om taken. Den blir röd om du ligger över ett tak och taken gäller vid nästa wipe, och [wipe-förhandsvisningen](#the-wipe-at-a-glance) ger de exakta siffrorna.
 
 ---
 
@@ -243,7 +253,7 @@ Wipepoäng kommer från milstolpar som du själv hämtar ut, i spelet under **S�
 | [Goombah](/wiki/04-Aliens/Goombah.md) | 50 | 4 | 200 WP, vid 2 500 nedskjutningar |
 | [Crystalys](/wiki/04-Aliens/Crystalys.md) | 50 | 5 | 250 WP, vid 2 500 nedskjutningar |
 
-Bara nedskjutningar du får betalt för räknas (se [Strid](/wiki/03-Mechanics/Combat.md)). En milstolpe betalar när den är hel: 99 Seeker betalar ingenting, den 100:e betalar 1 WP, och nedskjutningarna efter räknas mot den 200:e. De fem utomjordingarna tillsammans betalar 750 wipepoäng per wipe.
+Bara nedskjutningar du får betalt för räknas (se [Strid](/wiki/03-Mechanics/Combat.md)), och de fem utomjordingar du skjuter ned i en [soloport](/wiki/03-Mechanics/Solo-Gates.md#the-aliens), en våg en gång per omgång. En milstolpe betalar när den är hel: 99 Seeker betalar ingenting, den 100:e betalar 1 WP, och nedskjutningarna efter räknas mot den 200:e. De fem utomjordingarna tillsammans betalar 750 wipepoäng per wipe.
 
 **Uppdrag.** Det första uppdraget du slutför ger 5 WP, därefter ger vart 5:e (det 5:e, 10:e, 15:e och så vidare, upp till det 100:e) 5 WP till, 105 WP sammanlagt. Bara nivåuppdragen räknas (88 sammanlagt, inte Station-uppdragen eller Utmaningslinjen, se [Uppdrag](/wiki/03-Mechanics/Quests.md)), och ett omgjort nivåuppdrag som du gör om räknas inte en andra gång. De 88, gjorda en gång, ger 90 WP. Dina uppdrag förblir slutförda genom wipen, så direkt efter den **kan de 90 WP hämtas ut igen**. En [Upprepning](/wiki/03-Mechanics/Quests.md#repeating-missions) av ett nivåuppdrag räknas som en första avklaring, en gång per uppdrag och säsong, upp till det 100:e uppdraget: den som har alla 88 får 12 Upprepningar räknade och vinner 15 WP på dem.
 

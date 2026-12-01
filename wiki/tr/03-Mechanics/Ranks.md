@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Rütbeler -->
 # Rütbeler {#ranks}
 
@@ -93,7 +93,7 @@ Bir pilot, şu **üç koşulun hepsi** doğruysa şirketinin listesindedir:
 Listede olmayan bir pilot, rütbenin gösterildiği her yerde **Genç Pilot** sayılır, kontenjanı yoktur ve şirketin listesinde yer almaz. Bu kural, oyunu bir kez deneyip bırakan pilotun listenin dibinde sonsuza dek kalmaması ve uzakta olan bir pilotun en iyi birkaç kontenjandan birini ya da tacı aylarca elinde tutamaması için vardır.
 
 > [!TIP]
-> Uzakta olduğun sürece hiçbir şey kaybolmaz. Puanların korunur; yeniden uçuşa çıktığında ya da yalnızca Şirket sayfasını açtığında, ayrılırkenki puanlarınla yeniden yerleştirilirsin: o puanların ve şirketinin kontenjanlarının sana o anda verdiği rütbeye.
+> Uzakta olduğun sürece hiçbir şey kaybolmaz. Puanların korunur; yeniden uçtuğunda ya da yalnızca Şirket sayfasını açtığında, ayrılırkenki puanlarınla yeniden yerleştirilirsin: o puanların ve şirketinin kontenjanlarının sana o anda verdiği rütbeye.
 
 Şirket değiştirirsen puanların seninle gelir ve yeni şirketin listesine girersin; kontenjanlarının sana orada verdiği rütbeyi alırsın.
 
@@ -149,7 +149,7 @@ Daha dayanıklı bir uzaylı daha değerlidir: bir öldürme, uzaylıyı yok etm
 
 Örneğin 4. seviyede, 12.500 deneyimi ve 900 onuru olan ve 300 Seeker, 80 Phantasm ile 10 Bulwark yok etmiş bir pilotun toplam puanı 400 + 12 + 9 + 300 + 160 + 40 = **921** olur. Bu onu Çavuş yapar: en düşük puan 800 puandır; bir sonraki rütbe olan Kıdemli Çavuş ise 1.000 puan ister. Kıdemli Albay rütbesine kadar yalnızca puan sayılır.
 
-**Sıralamalar** sayfası (Topluluk › Sıralamalar) puanının nasıl oluştuğunu gösterir; içindeki **Şeref Salonu** en iyi pilotları listeler. Oradaki PvE puanının yanındaki **(i)** beş uzaylıyı, sürülerin ([Sürüler](/wiki/05-Swarms/Swarms.md)) her birinde bir öldürmenin en küçük gemiden patronuna kadar kaç puan ettiğini, [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) uzaylıları için aynısını ve [Clan Warden](/wiki/03-Mechanics/Clans.md#clan-wardens) için de aynısını listeler. [Davidski](/wiki/03-Mechanics/Davidski.md#rankings), hiçbir sıralamada yer almaz: onu öldürmek puan etmez, Şeref Salonu’nda satırı yoktur ve hiçbir şirkette olmadığı için listelerin hiçbirinde yoktur.
+**Sıralamalar** sayfası (Pilot › Sıralamalar) puanının nasıl oluştuğunu gösterir; içindeki **Şeref Salonu** en iyi pilotları listeler. Oradaki PvE puanının yanındaki **(i)** beş uzaylıyı, sürülerin ([Sürüler](/wiki/05-Swarms/Swarms.md)) her birinde bir öldürmenin en küçük gemiden patronuna kadar kaç puan ettiğini, [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) uzaylıları için aynısını ve [Clan Warden](/wiki/03-Mechanics/Clans.md#clan-wardens) için de aynısını listeler. [Davidski](/wiki/03-Mechanics/Davidski.md#rankings), hiçbir sıralamada yer almaz: onu öldürmek puan etmez, Şeref Salonu’nda satırı yoktur ve hiçbir şirkette olmadığı için listelerin hiçbirinde yoktur.
 
 ## Simgeler {#the-symbols}
 
@@ -187,7 +187,7 @@ Uçuşta **yalnızca simgeyi** görürsün, sözcükleri asla. Simge pilotun ad�
 
 ## Şirket sıralaması {#the-company-ranking}
 
-**Ekonomi › Şirket** sayfasını aç. **Şirket sıralaması** bölümü yukarıdan aşağıya şunları gösterir:
+**Pilot › Şirket** sayfasını aç. **Şirket sıralaması** bölümü yukarıdan aşağıya şunları gösterir:
 
 - **Rütben**: simgesi (taç senindeyse tacıyla birlikte) ve adı, yerin (“31 pilot arasında 16. sıra”) ve yüzdelik dilimini gösteren küçük bir etiket (“İlk %52”).
 - **Bir çubuk ve altında bir satır**: sonraki rütbenin ne istediğini söyler. “Genç General rütbesine 2.500 PvE puanı kaldı” gibi bir satır, sonraki rütbenin en düşük puanına kaç PvE puanı kaldığını söyler. Sonraki rütbede boş kontenjan yoksa satır, son kontenjanı tutan pilotun adını verir: “Sable adlı pilotu geçip Genç General rütbesine ulaşmak için 3.100 PvE puanı daha gerek”. Onun puanına eşitlenmek yeter, çünkü eşit puan aynı rütbeyi taşır. Kıdemli Amiral rütbesindeyken satır “En yüksek rütbe.” der.
@@ -195,12 +195,12 @@ Uçuşta **yalnızca simgeyi** görürsün, sözcükleri asla. Simge pilotun ad�
 - **Tüm rütbeler**, sen açana kadar kapalıdır: 24 rütbe, en iyisi başta; şirket başına **Kontenjan** (tire: sınır yok), her rütbeyi şu anda taşıyan **Pilotlar** (en çok pilotu olan rütbe kadar geniş bir çubukla) ve **En az puan**. Kendi rütben işaretlidir ve bir satırın ipucu “Kıdemli Amiral: şirket başına 1 kontenjan, 50.000 PvE puanından itibaren.” der. Tablonun altındaki bir satır listede kimlerin olduğunu söyler.
 - **Liste**: şirketinin **üç dünyadaki en iyi 50 pilotu**; sıra, simge, ad ve PvE puanıyla. Kendi satırın işaretlidir.
 
-- Henüz PvE puanı olmayan bir pilot listede yoktur ve en iyi pilotlar listesinde de görünmez: bu listeye girmek için bir uzaylı yok et. 30 gündür uzakta olan bir pilot da, yeniden uçuşa çıkana ya da sayfayı açana kadar listede değildir.
+- Henüz PvE puanı olmayan bir pilot listede yoktur ve en iyi pilotlar listesinde de görünmez: bu listeye girmek için bir uzaylı yok et. 30 gündür uzakta olan bir pilot da, yeniden uçana ya da sayfayı açana kadar listede değildir.
 - Yalnızca adlar ve herkese açık sayılar gösterilir.
 
 ## Terfiler {#promotions}
 
-- Yeni bir en iyi rütbeye ulaştığında bir bildirim (“Terfi ettin: Kıdemli Çavuş”) ve kısa, hafif bir ses alırsın. “En iyi”, son uçuşa çıktığından beri sana bildirilen en iyi rütbe demektir: bir derece düşüp geri kazanırsan ikinci bir mesaj gelmez. Uzaktayken yükseldiğin bir rütbe, bir sonraki girişinde bir kez bildirilir. Düşüş asla bildirilmez.
+- Yeni bir en iyi rütbeye ulaştığında bir bildirim (“Terfi ettin: Kıdemli Çavuş”) ve kısa, hafif bir ses alırsın. “En iyi”, son uçuşa başladığından beri sana bildirilen en iyi rütbe demektir: bir derece düşüp geri kazanırsan ikinci bir mesaj gelmez. Uzaktayken yükseldiğin bir rütbe, bir sonraki girişinde bir kez bildirilir. Düşüş asla bildirilmez.
 - **Genç Binbaşı** rütbesinden itibaren terfi, şirketinin senin dünyanda uçan pilotları için sohbetin **Sistem** sekmesinde de görünür: “Nova adlı pilot Genç Binbaşı rütbesine terfi etti.” Şirket bunu yalnızca seni kendi PvE puanın yükselttiyse duyar; başka pilotlar listeden ayrıldığı için yükseldiysen kendi bildirimini alırsın, başka kimseye bildirilmez.
 
 ## Rütbeler ve sıfırlama {#ranks-and-the-wipe}

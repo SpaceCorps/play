@@ -17,7 +17,7 @@ The Dormant Swarm is a **Dormant Force** with its **Dormant Pulses**: a group of
 - **Leader destroyed**: The followers leave 30 s after the leader is destroyed, attacking or not
 - **Travels**: Stays 8 to 15 min on a map, then flies to the gate of another Danger Sector. It never takes the gates out of the Danger Sectors and never enters the black hole's ring
 - **Comes back**: {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} after the whole swarm is destroyed, in a random Danger Sector
-- **From season day 11**: It appears at the [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) on `DS-4` instead of a random Danger Sector, comes back 30 min after the whole swarm is destroyed, and every ship pays ×2 (Credits, Thulium, XP and Honor; the drop stays the same)
+- **From season day 11**: It appears at the [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) on `DS-4` instead of a random Danger Sector, comes back about 30 min after the whole swarm is destroyed, and every ship pays ×2 (Credits, Thulium, XP and Honor; the drop stays the same)
 - **Announced**: The pilots of the whole world are told when the swarm appears and when it is destroyed. These are System lines: they show in the chat's **System** tab, with an unread count, and not in **Global** or **Local**. A marker shows it on the maps of the Danger Sectors and on the galaxy map. The kill feed names the pilot credited with the kill.
 
 <!-- dormant-glance:end -->

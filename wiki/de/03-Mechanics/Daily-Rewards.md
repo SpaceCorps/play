@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Tägliche Belohnungen -->
 # Tägliche Belohnungen {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; tägliche belohnung; täglicher login; login-bonus; kalender; adventskalender; truhe; saisonprämie; bauplan; serie -->
 
-Jede Saison hat einen **Kalender der täglichen Belohnungen**: ein Geschenk für jeden Tag der Saison, immer Munition oder Raketen. Drück an der Station auf **Abholen**, und das Geschenk des Tages gehört dir. Je mehr Tage du abholst, desto mehr bekommst du: Vier **Truhen** kommen bei 7, 14, 21 und 28 abgeholten Tagen, und in den letzten drei Tagen der Saison kannst du die **Saisonprämie** nehmen. Ein verpasster Tag kostet dich das Geschenk dieses Tages und sonst nichts. Du findest den Kalender im **Dashboard** (die Karte **Tägliche Belohnungen**) und unter **Saison & Profil › Kalender**.
+Jede Saison hat einen **Kalender der täglichen Belohnungen**: ein Geschenk für jeden Tag der Saison, immer Munition oder Raketen. Drück an der Station auf **Abholen**, und das Geschenk des Tages gehört dir. Je mehr Tage du abholst, desto mehr bekommst du: Vier **Truhen** kommen bei 7, 14, 21 und 28 abgeholten Tagen, und in den letzten drei Tagen der Saison kannst du die **Saisonprämie** nehmen. Ein verpasster Tag kostet dich das Geschenk dieses Tages und sonst nichts. Du findest den Kalender auf der **Startseite** (die Karte **Tägliche Belohnungen**) und unter **Pilot › Saison › Kalender**.
 
 ## In einer Minute {#in-one-minute}
 
@@ -37,7 +37,7 @@ Die Karte und der Reiter nennen beide, wann die nächste Belohnung **in deiner e
 
 ## Die Kacheln {#the-tiles}
 
-Der Reiter Kalender zeigt ein Raster mit einer Kachel für jeden Tag: die Tagesnummer, das Geschenk und einen Zustand in Worten. Jedes Geschenk der Saison ist ab dem ersten Tag sichtbar, du siehst also, was kommt. Er zählt auch deine Tage (zum Beispiel „11 von 29 Tagen abgeholt“) und sagt, wann die nächste Truhe kommt. Die Karte im Dashboard zeigt das Geschenk von heute und einen einzigen Knopf **Abholen**.
+Der Reiter Kalender zeigt ein Raster mit einer Kachel für jeden Tag: die Tagesnummer, das Geschenk und einen Zustand in Worten. Jedes Geschenk der Saison ist ab dem ersten Tag sichtbar, du siehst also, was kommt. Er zählt auch deine Tage (zum Beispiel „11 von 29 Tagen abgeholt“) und sagt, wann die nächste Truhe kommt. Die Karte auf der Startseite zeigt das Geschenk von heute und einen einzigen Knopf **Abholen**.
 
 | Zustand | Was es bedeutet |
 | :--- | :--- |
@@ -48,7 +48,7 @@ Der Reiter Kalender zeigt ein Raster mit einer Kachel für jeden Tag: die Tagesn
 | **Öffnet in …** | Ein kommender Tag. Du siehst sein Geschenk, kannst es aber noch nicht abholen. |
 | **Vor Beitritt** | Ein Tag vor deiner ersten Anmeldung. Er lässt sich nicht abholen. |
 
-Solange eine Belohnung wartet, erscheint ein kleines **(!)** bei **Saison & Profil** in der Seitenleiste und bei **Zurück zur Basis** im Flug, und eine Meldung bei der Anmeldung sagt es dir (einmal pro Tag und Computer).
+Solange eine Belohnung wartet, erscheint ein kleines **(!)** bei **Pilot** in der Seitenleiste und bei **Zurück zur Basis** im Flug, und eine Meldung bei der Anmeldung sagt es dir (einmal pro Tag und Computer).
 
 ## Gnadenfrist und verpasste Tage {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Eine neue Saison ist ein neuer Kalender. Beim [Wipe](/wiki/03-Mechanics/Wipe-Tim
 
 **Steigst du mitten in einer Saison ein,** zeigen die Kacheln vor deiner ersten Anmeldung **Vor Beitritt** und lassen sich nicht abholen. Die Truhen und die Saisonprämie verlangen von allen gleich viele Tage, ein später Pilot erreicht also weniger davon. Ein Pilot, der sich zum ersten Mal an Tag 16 anmeldet, hat noch 14 Kacheln, also sind 14 Tage das Meiste, was er abholen kann: Die ersten beiden Truhen und Stufe 1 der Saisonprämie sind erreichbar, Stufe 2 (20 Tage) nicht.
 
-**Auch ein Kalender kann spät starten.** Normalerweise öffnet er mit der Saison. Er kann später öffnen, zum Beispiel wenn das Spiel mitten in einer Saison die Täglichen Belohnungen bekommt. Ein solcher Kalender hat nur die Tage, die noch übrig sind, und alles skaliert mit: Einer, der an Tag 14 öffnet, hat 16 Kacheln („von 16“), Truhen bei 4, 8, 12 und 15 abgeholten Tagen und Stufen der Saisonprämie bei 6 und 11. Die Karte im Dashboard sagt, an welchem Tag er geöffnet hat. Sind weniger als 10 Tage übrig, bekommt die laufende Saison gar keinen Kalender (**In dieser Saison gibt es keinen Kalender**), und der nächste beginnt mit dem Wipe.
+**Auch ein Kalender kann spät starten.** Normalerweise öffnet er mit der Saison. Er kann später öffnen, zum Beispiel wenn das Spiel mitten in einer Saison die Täglichen Belohnungen bekommt. Ein solcher Kalender hat nur die Tage, die noch übrig sind, und alles skaliert mit: Einer, der an Tag 14 öffnet, hat 16 Kacheln („von 16“), Truhen bei 4, 8, 12 und 15 abgeholten Tagen und Stufen der Saisonprämie bei 6 und 11. Die Karte auf der Startseite sagt, an welchem Tag er geöffnet hat. Sind weniger als 10 Tage übrig, bekommt die laufende Saison gar keinen Kalender (**In dieser Saison gibt es keinen Kalender**), und der nächste beginnt mit dem Wipe.
 
 ## Fragen {#questions}
 

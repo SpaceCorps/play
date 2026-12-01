@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 0353c98632a87f2e -->
+<!-- wiki-i18n source: 64d206bdff271707 -->
 <!-- wiki-i18n title: Récompenses quotidiennes -->
 # Récompenses quotidiennes {#daily-rewards}
 
 <!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; récompense quotidienne; connexion quotidienne; calendrier; coffre; récompense de saison; plan; série -->
 
-Chaque saison a un **calendrier de récompenses quotidiennes** : un cadeau pour chaque jour de la saison, toujours des munitions ou des roquettes. À la station, appuyez sur **Récupérer** et le cadeau du jour est à vous. Plus vous récupérez de jours, plus vous recevez : quatre **coffres** arrivent à 7, 14, 21 et 28 jours récupérés, et pendant les trois derniers jours de la saison vous pouvez prendre la **récompense de saison**. Un jour manqué vous coûte le cadeau de ce jour et rien d’autre. Le calendrier se trouve dans le **Tableau de bord** (la carte **Récompenses quotidiennes**) et sous **Saison et profil › Calendrier**.
+Chaque saison a un **calendrier de récompenses quotidiennes** : un cadeau pour chaque jour de la saison, toujours des munitions ou des roquettes. À la station, appuyez sur **Récupérer** et le cadeau du jour est à vous. Plus vous récupérez de jours, plus vous recevez : quatre **coffres** arrivent à 7, 14, 21 et 28 jours récupérés, et pendant les trois derniers jours de la saison vous pouvez prendre la **récompense de saison**. Un jour manqué vous coûte le cadeau de ce jour et rien d’autre. Le calendrier se trouve sur l’**Accueil** (la carte **Récompenses quotidiennes**) et sous **Pilote › Saison › Calendrier**.
 
 ## En une minute {#in-one-minute}
 
@@ -37,7 +37,7 @@ La carte et l’onglet indiquent tous deux quand s’ouvre la prochaine récompe
 
 ## Les cases {#the-tiles}
 
-L’onglet Calendrier montre une grille avec une case pour chaque jour : le numéro du jour, le cadeau et un état en toutes lettres. Chaque cadeau de la saison est visible dès le premier jour, vous voyez donc ce qui vient. Il compte aussi vos jours (par exemple « 11 jours récupérés sur 29 ») et indique quand arrive le prochain coffre. La carte du Tableau de bord montre le cadeau d’aujourd’hui et un seul bouton **Récupérer**.
+L’onglet Calendrier montre une grille avec une case pour chaque jour : le numéro du jour, le cadeau et un état en toutes lettres. Chaque cadeau de la saison est visible dès le premier jour, vous voyez donc ce qui vient. Il compte aussi vos jours (par exemple « 11 jours récupérés sur 29 ») et indique quand arrive le prochain coffre. La carte de l’Accueil montre le cadeau d’aujourd’hui et un seul bouton **Récupérer**.
 
 | État | Ce que cela signifie |
 | :--- | :--- |
@@ -48,7 +48,7 @@ L’onglet Calendrier montre une grille avec une case pour chaque jour : le num
 | **S’ouvre dans …** | Un jour à venir. Vous voyez son cadeau mais ne pouvez pas encore le récupérer. |
 | **Avant votre arrivée** | Un jour antérieur à votre première connexion. Il ne peut pas être récupéré. |
 
-Tant qu’une récompense attend, un petit **(!)** s’affiche sur **Saison et profil** dans la barre latérale et sur **Retour à la base** en vol, et un message à la connexion vous le dit (une fois par jour et par ordinateur).
+Tant qu’une récompense attend, un petit **(!)** s’affiche sur **Pilote** dans la barre latérale et sur **Retour à la base** en vol, et un message à la connexion vous le dit (une fois par jour et par ordinateur).
 
 ## Délai de grâce et jours manqués {#grace-and-missed-days}
 
@@ -104,7 +104,7 @@ Une nouvelle saison, c’est un nouveau calendrier. À la [réinitialisation](/w
 
 **Si vous rejoignez la partie au milieu d’une saison,** les cases antérieures à votre première connexion affichent **Avant votre arrivée** et ne peuvent pas être récupérées. Les coffres et la récompense de saison demandent le même nombre de jours à tout le monde, un pilote arrivé tard peut donc en atteindre moins. Un pilote qui se connecte pour la première fois le jour 16 a encore 14 cases, donc 14 jours est le maximum qu’il peut récupérer : les deux premiers coffres et le palier 1 de la récompense de saison sont à portée, le palier 2 (20 jours) non.
 
-**Un calendrier peut aussi démarrer tard.** D’ordinaire, il s’ouvre avec la saison. Il peut s’ouvrir plus tard, par exemple quand le jeu reçoit les Récompenses quotidiennes en pleine saison. Un tel calendrier n’a que les jours qui restent, et tout s’adapte : celui qui s’ouvre le jour 14 a 16 cases (« sur 16 »), des coffres à 4, 8, 12 et 15 jours récupérés et des paliers de la récompense de saison à 6 et 11. La carte du Tableau de bord indique quel jour il s’est ouvert. S’il reste moins de 10 jours, la saison en cours n’a pas de calendrier du tout (**Pas de calendrier cette saison**) et le suivant commence avec la réinitialisation.
+**Un calendrier peut aussi démarrer tard.** D’ordinaire, il s’ouvre avec la saison. Il peut s’ouvrir plus tard, par exemple quand le jeu reçoit les Récompenses quotidiennes en pleine saison. Un tel calendrier n’a que les jours qui restent, et tout s’adapte : celui qui s’ouvre le jour 14 a 16 cases (« sur 16 »), des coffres à 4, 8, 12 et 15 jours récupérés et des paliers de la récompense de saison à 6 et 11. La carte de l’Accueil indique quel jour il s’est ouvert. S’il reste moins de 10 jours, la saison en cours n’a pas de calendrier du tout (**Pas de calendrier cette saison**) et le suivant commence avec la réinitialisation.
 
 ## Questions
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2b3edf7bcb1d9673 -->
+<!-- wiki-i18n source: 419c33a0ef2bef45 -->
 <!-- wiki-i18n title: Crystalys の群れ -->
 # Crystalys の群れ {#crystalys-swarm}
 
@@ -50,7 +50,7 @@ Crystalys の群れは、**Boss Crystalys** とその **Crystalys Guard** から
 
 ## 報酬とドロップ {#rewards-and-drops}
 
-Boss Crystalys の報酬は、その戦いの重さに見合っています。1分戦うと、最も報酬の高いエイリアンである Crystalys と1分戦うより多く支払われます。報酬は、戦ったパイロットの間でダメージに応じて分けられます（[ボス撃破の報酬](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。コンテナには Cataclysite と Quorvium、ときどき Power Core、Ancient Control Unit、Dark Matter、x3 と x4 の弾薬、エピックのロケットが入っていて、最もダメージを与えたパイロットのものになります。Guard の報酬は少額でドロップもありません。ボスとともに戻ってくるので、倒しても稼ぎにはなりません。
+Boss Crystalys の報酬は、その戦いの重さに見合っています。1分戦うと、最も報酬の高いエイリアンである Crystalys と1分戦うより多く支払われます。報酬は、戦ったパイロットの間でダメージに応じて分けられます（[ボス撃破の報酬](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。コンテナには Cataclysite と Quorvium、毎回1個の Ancient Control Unit、ときどき Power Core や Dark Matter、x3 と x4 の弾薬、エピックのロケットが入っていて、最もダメージを与えたパイロットのものになります。Guard の報酬は少額でドロップもありません。ボスとともに戻ってくるので、倒しても稼ぎにはなりません。
 
 ## 数値 {#the-numbers}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c2cf17d129c9b87a -->
+<!-- wiki-i18n source: cbab2205322320c9 -->
 <!-- wiki-i18n title: Zindanlar -->
 # Zindanlar {#dungeons}
 
@@ -18,7 +18,7 @@ Zindan, bir [solo geçit](/wiki/03-Mechanics/Solo-Gates.md) değildir. Solo geç
 - **Açılış**: Sezonun 1. gününden itibaren
 - **Zindanı kim açar**: Bedeli klan bankasından ödeyen bir yardımcı lider ya da lider
 - **Grup**: Klanın 3 ila 10 üyesi, tek bir grupta
-- **Günlük zindan sayısı**: Klan başına UTC gününde 3, aynı anda yalnızca biri açık
+- **Günlük zindan sayısı**: Klan başına UTC gününde 6, aynı anda yalnızca biri açık
 - **Aynı anda zindan**: Bir dünyada 6
 - **Haritalar**: Gate Delta, Gate Epsilon, Gate Zeta, Gate Eta, Gate Theta, Gate Iota
 - **Labirentler**: 8; zindan açılırken biri seçilir
@@ -44,7 +44,7 @@ Zindan, bir [solo geçit](/wiki/03-Mechanics/Solo-Gates.md) değildir. Solo geç
 
 ## Girmek {#entering}
 
-Bir zindana girmek için **uçuştaki bir gemiye** ihtiyacın var; önce kalk, sonra Klan penceresini aç; ayrıca içinde yeterince klan üyesi olan bir [grup](/wiki/03-Mechanics/Groups.md) gerekir. Aşamanın istediği **seviyeye** de sahip olmalısın ve başka bir zindanın içinde olmamalısın. Zindanın grubunun bir boyut sınırı vardır: dolduğunda kimse giremez.
+Bir zindana girmek için **uçuştaki bir gemiye** ihtiyacın var; önce **Oyna** düğmesine bas, sonra Klan penceresini aç; ayrıca içinde yeterince klan üyesi olan bir [grup](/wiki/03-Mechanics/Groups.md) gerekir. Aşamanın istediği **seviyeye** de sahip olmalısın ve başka bir zindanın içinde olmamalısın. Zindanın grubunun bir boyut sınırı vardır: dolduğunda kimse giremez.
 
 Zindanı bir yardımcı lider ya da lider açar; klan için aynı anda yalnızca bir tane, günlük zindan sayısına kadar. Klan bankasında bedelin bulunması gerekir. Bir klan, bir aşamayı ancak ondan önceki aşamayı tamamladıktan sonra açabilir.
 

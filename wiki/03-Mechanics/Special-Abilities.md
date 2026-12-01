@@ -118,7 +118,7 @@ Over 3 s it fires 4 / 6 / 8 (β / γ / δ) [Rivet rockets](/wiki/06-Items/Rocket
 
 ### Veil
 
-For 6 s / 8 s (γ / δ) a ship farther than 700 units from it cannot lock on it, and a lock it held is lost. Closer than that it is seen as usual. It keeps fighting, and a blast still hurts it.
+For 6 s / 8 s (γ / δ) a ship farther than 700 units from it cannot lock on it. Closer than that it is seen as usual. A lock a ship already held stays, and its lasers hold their fire until the ship is closer or the Veil is over, then fire again by themselves. It keeps fighting, and a blast still hurts it.
 
 - **Warning**: none, it starts at once.
 - **The word over the ship**: VEILING

@@ -75,7 +75,7 @@ Un **Mole** agganciato (un tipo di [P.E.T.](/wiki/03-Mechanics/Pets.md#the-mole)
 - Un’esplosione ad area fa 1,6 volte tanto a un asteroide fragile rispetto a qualsiasi altro.
 - Un asteroide non sta mai a meno di 1.550 unità dal bordo di un anello sicuro, a meno di 5.000 unità dal centro del buco nero né a meno di 600 unità dal bordo della mappa, e non compare mai a meno di 1.200 unità da un pilota.
 - Dopo una rottura, un asteroide dello stesso tipo ricresce altrove sulla mappa dopo il tempo indicato nella riga del settore, con uno scarto di 25%.
-- Motherlode ritorna dopo 1 h, in qualsiasi settore.
+- Motherlode ritorna dopo circa 1 h, in qualsiasi settore.
 
 <!-- asteroids-rules:end -->
 

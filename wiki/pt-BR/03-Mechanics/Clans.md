@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 871bca2da0d6e0d7 -->
+<!-- wiki-i18n source: 8243be21feee54c7 -->
 <!-- wiki-i18n title: Clãs -->
 # Clãs {#clans}
 
@@ -48,7 +48,7 @@ No [reset](/wiki/03-Mechanics/Wipe-Timeline.md), todos os clãs são dissolvidos
 
 ## A página do clã {#the-clan-page}
 
-Todo clã tem uma página que **qualquer piloto do mundo dele pode abrir**, esteja ele em um clã ou não. Clique no nome do clã no **registro de frotas** (Comunidade › Clã, enquanto você não está em nenhum clã), em qualquer uma das duas **classificações** ou no **perfil de um piloto**; o botão **Prévia da página do clã** em Gestão mostra o seu próprio clã como um piloto de fora o vê. A página mostra:
+Todo clã tem uma página que **qualquer piloto do mundo dele pode abrir**, esteja ele em um clã ou não. Clique no nome do clã no **registro de frotas** (Clã, enquanto você não está em nenhum clã), em qualquer uma das duas **classificações** ou no **perfil de um piloto**; o botão **Prévia da página do clã** em Gestão mostra o seu próprio clã como um piloto de fora o vê. A página mostra:
 
 - **O clã**: nome e tag, nível, os pilotos de agora e quantos o nível dele comporta («Nível 2 · 14/25 pilotos»), o Líder (clique no nome para abrir o perfil dele), o mundo, como os pilotos entram (Aberto, Por candidatura ou Só convite), a **descrição** (até 200 caracteres, escrita pelo Líder ou por um Vice-líder) e o **link do Discord** com um botão **Abrir o Discord**. Só links `discord.gg` e `discord.com/invite` são aceitos, e o jogo não abre nenhum outro.
 - **Pontos somados**: os pontos de experiência, honra, classificação PvE e classificação PvP de todos os pilotos que estão no clã agora, somados.
@@ -208,7 +208,7 @@ A aba **Clã** do chat ([Canais de chat](/wiki/03-Mechanics/Groups.md#chat-chann
 
 ## Linha diária {#daily-line}
 
-Todo clã recebe uma **linha diária** por dia: cinco etapas, feitas **em ordem**, pelo clã inteiro junto. As quatro primeiras são missões: abater tantos alienígenas, voar tanta distância ou, em alguns dias, derrubar chefes de enxame. A quinta é um **Guardião do clã**, um chefe que você invoca e destrói. Abra **Comunidade › Clã** e a aba **Operações** para ver a linha de hoje, a etapa aberta com a sua barra, a sua parte e o tempo que falta.
+Todo clã recebe uma **linha diária** por dia: cinco etapas, feitas **em ordem**, pelo clã inteiro junto. As quatro primeiras são missões: abater tantos alienígenas, voar tanta distância ou, em alguns dias, derrubar chefes de enxame. A quinta é um **Guardião do clã**, um chefe que você invoca e destrói. Abra **Clã** e a aba **Operações** para ver a linha de hoje, a etapa aberta com a sua barra, a sua parte e o tempo que falta.
 
 ### As cinco etapas {#the-five-steps}
 
@@ -470,7 +470,7 @@ Os pontos do clã pertencem ao clã. Cada etapa que o clã conclui soma ao seu s
 | **Thulium da frota** | 10 | +1% | +10% | Thulium de abates e recompensas de missões |
 | **Créditos da frota** | 10 | +1% | +10% | Créditos de abates e recompensas de missões |
 
-**Onde vê-los.** Em voo, a janela **Boosters** conta os bônus que a sua nave tem junto com os boosters: **Dano da frota** é uma linha da categoria **Dano**, **Thulium da frota** uma de **Thulium**, **Créditos da frota** uma de **Créditos**, e cada uma entra no total da categoria, então o total é o que a sua nave recebe. Abra uma categoria para ver a linha: o seu bônus e, onde um booster mostra o seu cronômetro, o seu nível (Nív. 3/10), porque um bônus do clã não tem cronômetro e dura enquanto você estiver no clã. Passe o mouse sobre a linha para ver em que ele age. Um clã que ainda não comprou nada mostra um cartão **Bônus da frota** com «Sua frota ainda não tem bônus», e um piloto sem clã não vê o cartão. O cartão Boosters do **Painel** mostra os mesmos totais sob os boosters em andamento, e o perfil de um piloto também os lista. Os números são o que a sua nave aplica, como o servidor informa ao jogo, então um nível que os oficiais acabaram de comprar aparece na hora. Um jogo anterior à 0.4.12 aplica os bônus e não mostra nada disso; antes da 0.4.27 os bônus ficavam em um cartão próprio e não entravam nos totais.
+**Onde vê-los.** Em voo, a janela **Boosters** conta os bônus que a sua nave tem junto com os boosters: **Dano da frota** é uma linha da categoria **Dano**, **Thulium da frota** uma de **Thulium**, **Créditos da frota** uma de **Créditos**, e cada uma entra no total da categoria, então o total é o que a sua nave recebe. Abra uma categoria para ver a linha: o seu bônus e, onde um booster mostra o seu cronômetro, o seu nível (Nív. 3/10), porque um bônus do clã não tem cronômetro e dura enquanto você estiver no clã. Passe o mouse sobre a linha para ver em que ele age. Um clã que ainda não comprou nada mostra um cartão **Bônus da frota** com «Sua frota ainda não tem bônus», e um piloto sem clã não vê o cartão. O perfil de um piloto também os lista. Os números são o que a sua nave aplica, como o servidor informa ao jogo, então um nível que os oficiais acabaram de comprar aparece na hora. Um jogo anterior à 0.4.12 aplica os bônus e não mostra nada disso; antes da 0.4.27 os bônus ficavam em um cartão próprio e não entravam nos totais.
 
 ### Preços {#boost-prices}
 

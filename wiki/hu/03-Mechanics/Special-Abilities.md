@@ -120,7 +120,7 @@ A figyelmeztetés alatt egy gyűrű nő a földön körülötte. Ha a gyűrű me
 
 ### Fátyol {#veil}
 
-6 mp / 8 mp (γ / δ) ideig egy hajó, amely 700 egységnél messzebb van tőle, nem tud rá célt zárolni, és a már meglévő zárolás elvész. Közelebb a szokásos módon látszik. Tovább harcol, és egy robbanás még sebzi.
+6 mp / 8 mp (γ / δ) ideig egy hajó, amely 700 egységnél messzebb van tőle, nem tud rá célt zárolni. Közelebb a szokásos módon látszik. A hajó már meglévő zárolása megmarad, a lézerei pedig visszatartják a tüzet, amíg a hajó közelebb nem ér vagy a Fátyol véget nem ér, aztán maguktól újra tüzelnek. Tovább harcol, és egy robbanás még sebzi.
 
 - **Figyelmeztetés**: nincs, azonnal elindul.
 - **A szó a hajó fölött**: REJTŐZIK

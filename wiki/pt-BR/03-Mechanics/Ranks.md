@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Patentes -->
 # Patentes {#ranks}
 
@@ -93,7 +93,7 @@ Um piloto está no ranking da sua corporação quando **as três** condições s
 Um piloto que não está no ranking é **Piloto júnior** onde quer que apareça uma patente, não tem vaga e não está na lista da corporação. A regra existe para que um piloto que experimentou o jogo uma vez e foi embora não fique no fundo para sempre, e para que um piloto ausente não possa manter por meses uma das poucas melhores vagas, nem a coroa.
 
 > [!TIP]
-> Nada se perde enquanto você está fora. Os seus pontos são mantidos, e quando você decola de novo, ou só abre a página Corporação, você é colocado outra vez com os pontos com que saiu, na patente que esses pontos e as vagas da sua corporação dão então.
+> Nada se perde enquanto você está fora. Os seus pontos são mantidos, e quando você voa de novo, ou só abre a página Corporação, você é colocado outra vez com os pontos com que saiu, na patente que esses pontos e as vagas da sua corporação dão então.
 
 Se você trocar de corporação, os seus pontos vão com você e você entra no ranking da nova corporação, com a patente que as vagas dela lhe dão lá.
 
@@ -149,7 +149,7 @@ As cinco primeiras linhas são os alienígenas comuns, as doze seguintes as nave
 
 Por exemplo, um piloto de nível 4 com 12.500 de experiência e 900 de honra que destruiu 300 Seekers, 80 Phantasm e 10 Bulwarks tem 400 + 12 + 9 + 300 + 160 + 40 = **921** pontos. Isso o torna Sargento: o mínimo é 800, e a patente seguinte, Sargento sênior, pede 1.000. Até Coronel sênior, só os pontos contam.
 
-A página **Rankings** (Comunidade › Rankings) mostra como os seus pontos são compostos, e o **Hall da Fama** dela lista os melhores pilotos. O **(i)** ao lado dos pontos PvE ali cita os cinco alienígenas, quanto vale um abate em cada um dos [enxames](/wiki/05-Swarms/Swarms.md), da menor nave ao chefe, o mesmo para os alienígenas do [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), e os [Guardiões do clã](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) não está em nenhum ranking: uma destruição dele não vale ponto algum, ele não tem linha no Hall da Fama e não pertence a nenhuma corporação, então não está em nenhuma das escadas.
+A página **Rankings** (Piloto › Rankings) mostra como os seus pontos são compostos, e o **Hall da Fama** dela lista os melhores pilotos. O **(i)** ao lado dos pontos PvE ali cita os cinco alienígenas, quanto vale um abate em cada um dos [enxames](/wiki/05-Swarms/Swarms.md), da menor nave ao chefe, o mesmo para os alienígenas do [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), e os [Guardiões do clã](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) não está em nenhum ranking: uma destruição dele não vale ponto algum, ele não tem linha no Hall da Fama e não pertence a nenhuma corporação, então não está em nenhuma das escadas.
 
 ## Os símbolos {#the-symbols}
 
@@ -187,7 +187,7 @@ As **palavras** (Sargento júnior, Capitão …) estão na página Corporação 
 
 ## O ranking da corporação {#the-company-ranking}
 
-Abra **Economia › Corporação**. A seção **Ranking da corporação** mostra, de cima para baixo:
+Abra **Piloto › Corporação**. A seção **Ranking da corporação** mostra, de cima para baixo:
 
 - **A sua patente**: o símbolo (com a coroa, se for sua) e o nome, a sua posição (“Posição 16 de 31”) e uma pequena etiqueta com o seu percentil (“Top 52%”).
 - **Uma barra e uma linha embaixo** que dizem o que a próxima patente pede. Uma linha como “2.500 pontos PvE para General júnior” diz quantos pontos PvE a mais o mínimo da próxima patente pede. Quando a próxima patente não tem vaga livre, a linha nomeia o piloto que tem a última: “3.100 pontos PvE para ultrapassar Sable e chegar a General júnior”. Igualar os pontos dele basta, porque pontos iguais têm a mesma patente. Para Almirante sênior, a linha diz “A patente mais alta.”
@@ -195,12 +195,12 @@ Abra **Economia › Corporação**. A seção **Ranking da corporação** mostra
 - **Todas as patentes**, fechado até você abrir: as 24 patentes, a melhor primeiro, com as **Vagas** por corporação (um traço: sem limite), os **Pilotos** que a têm agora, com uma barra tão larga quanto a patente que tem mais deles, e os **Mín. pontos**. A sua própria patente é marcada, e uma dica em uma linha diz: “Almirante sênior: 1 vaga por corporação, a partir de 50.000 pontos PvE.” Uma linha sob a tabela diz quem está no ranking.
 - **A lista**: os **50 melhores pilotos da sua corporação nos três mundos**, com posição, símbolo, nome e pontos PvE. A sua própria linha é marcada.
 
-- Um piloto sem pontos PvE ainda não está no ranking nem na lista: destrua um alienígena para entrar. Um piloto ausente há 30 dias também não está, até decolar de novo ou abrir a página.
+- Um piloto sem pontos PvE ainda não está no ranking nem na lista: destrua um alienígena para entrar. Um piloto ausente há 30 dias também não está, até voar de novo ou abrir a página.
 - Só nomes e números públicos são mostrados.
 
 ## Promoções {#promotions}
 
-- Quando você chega a uma nova melhor patente, recebe um aviso («Promoção: Sargento sênior») e um som curto e discreto. «Melhor» quer dizer a melhor patente de que você foi avisado desde a última vez que decolou: se você perde um grau e o recupera, não há segunda mensagem. Uma patente que você ganhou enquanto estava fora é avisada uma vez, no seu próximo login. Uma queda nunca é avisada.
+- Quando você chega a uma nova melhor patente, recebe um aviso («Promoção: Sargento sênior») e um som curto e discreto. «Melhor» quer dizer a melhor patente de que você foi avisado desde a última vez que iniciou um voo: se você perde um grau e o recupera, não há segunda mensagem. Uma patente que você ganhou enquanto estava fora é avisada uma vez, no seu próximo login. Uma queda nunca é avisada.
 - A partir de **Major júnior**, uma promoção também aparece na aba **Sistema** do chat para os pilotos da sua corporação que voam no seu mundo: «Nova foi promovido a Major júnior.» A corporação só fica sabendo quando os seus próprios pontos PvE levaram você para cima; se você subiu porque outros pilotos saíram do ranking, você recebe o seu aviso e mais ninguém é avisado.
 
 ## Patentes e o reset {#ranks-and-the-wipe}

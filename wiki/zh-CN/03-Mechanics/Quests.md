@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 69cc003279a6c021 -->
+<!-- wiki-i18n source: d822e4ee45d8e2b8 -->
 <!-- wiki-i18n title: 任务 -->
 # 任务 {#quests}
 
@@ -124,7 +124,7 @@
 
 - **它们从赛季第 4 天起开放**，也就是虫群出现的那一天（[30 天赛季日程](/wiki/03-Mechanics/Wipe-Timeline.md#30-day-season-schedule)）。在那之前，Mission Control 会拒绝：“此任务在赛季第 4 天开放。”在 Beta 和 Gamma，虫群在第一天出现，这些任务也随之开放；本页表格中的天数是 Alpha 的天数。
 - 虫群飞船按**它们自己的名字**计数：Boss Seeker 或 Seeker Slave 不算 Seeker，Pirate Scout 也不算 Phantasm。
-- 该步骤不指定星区，因为虫群四处游荡：[Seeker 虫群](/wiki/05-Swarms/Seeker-Swarm.md)在 `x-1` 和 `x-2`，[Pirate 虫群](/wiki/05-Swarms/Pirate-Swarm.md)在 `x-2` 和 `x-3`，[Dormant 虫群](/wiki/05-Swarms/Dormant-Swarm.md)在危险星区。Boss Seeker 或 Pirate Boss 在被击毁 2 分钟后回来。从赛季第 11 天起，Dormant 虫群从 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) 开始。
+- 该步骤不指定星区，因为虫群四处游荡：[Seeker 虫群](/wiki/05-Swarms/Seeker-Swarm.md)在 `x-1` 和 `x-2`，[Pirate 虫群](/wiki/05-Swarms/Pirate-Swarm.md)在 `x-2` 和 `x-3`，[Dormant 虫群](/wiki/05-Swarms/Dormant-Swarm.md)在危险星区。Boss Seeker 或 Pirate Boss 在被击毁约 2 分钟后回来。从赛季第 11 天起，Dormant 虫群从 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) 开始。
 - Dormant 任务是为一个小队准备的：每个世界有一支 Dormant 虫群，需要一群强力飞船才能击败它（[战斗过程](/wiki/05-Swarms/Dormant-Swarm.md#how-the-fight-goes)）。下一阶不需要等 **Dormant 黎明** 或 **Dormant 黄昏**（[挑战任务线](#challenge-line)）。
 - Boss Seeker 的攻击比新手飞行员的飞船能承受的更狠：开始之前，请先读一读[战斗是怎么进行的](/wiki/05-Swarms/Seeker-Swarm.md#how-the-fight-goes)。
 
@@ -165,7 +165,7 @@
 
 ## 空间站任务 {#station-missions}
 
-- 十个与你的 [Skylab](/wiki/03-Mechanics/Skylab.md) 有关的任务，位于任务页面顶部的**空间站**区域。第一个任务**点亮空间站**从 1 级起开放，并会告诉你 Skylab 在哪里：菜单 › 经济 › Skylab。空间站菜单里的 Skylab 一行会不断闪动，直到你接取了这个任务或建造了太阳能。
+- 十个与你的 [Skylab](/wiki/03-Mechanics/Skylab.md) 有关的任务，位于任务页面顶部的**空间站**区域。第一个任务**点亮空间站**从 1 级起开放，并会告诉你 Skylab 在哪里：菜单 › 工坊 › Skylab。空间站菜单里的工坊一行会不断闪动，直到你接取了这个任务或建造了太阳能。
 - 它们的接取、追踪、放弃和领取方式与其他任务一样，但不计入那 5 个名额：除了你的其他 5 个任务，你还可以**同时进行 3 个空间站任务**。空间站任务可能要等上几个小时的升级计时，却从不会拖住战斗任务。
 - 当你有一个可以靠飞行推进的任务时，接取空间站任务不会改变你正在追踪的任务：进行中的任务窗口仍然显示你的战斗任务，而这个空间站任务则是它标题栏中的一个圆点（悬停可查看进度，点击可切换显示）。
 - 每个空间站任务都有自己的**飞行员等级**要求，并且要在它所承接的那些空间站任务之后才开放（须先领取它们）：锁定的卡片会写明具体是哪些。前三个在 1 级开放。最后一个 **Core Ten** 要把核心升到 10 级，这一级会开启 Skylab 的[研究中心](/wiki/03-Mechanics/Research.md)。
@@ -257,7 +257,7 @@ Mission Control 的**星门任务线**标签页会列出八个关于[单人星�
 - 你在与外星人交战时，由你的[企业飞行员](/wiki/03-Mechanics/Company-Pilots.md)补刀击杀的外星人，算作你的击杀，对你的任务也同样如此。
 - 你[小队](/wiki/03-Mechanics/Groups.md)成员的击杀，在你与他在同一张地图上、且最近 15 秒内对任何目标用激光或火箭开过火时，也会计入你的等级任务。对于挑战任务线和信号，队友还必须在击杀地点 8,000 单位以内。
 - **Skylab 的远征对部分步骤计数。** 你的 [Skylab](/wiki/03-Mechanics/Skylab.md#expedition-kills) 在远征中打出的击杀，只会推进**没有指明星区**的击杀步骤，每天最多 **250 次**（UTC），而且只计该步骤所指明的外星人的击杀。单元格不是星区，所以指明了星区的步骤（`x-1` 到 `x-4`、`DS-x` 或 `rival x-4`）从不计入它们，即使在同样难度的单元格里也一样。实际上，这指的是挑战任务线中外星人栖息在单元格里的大型猎杀（Seeker 瘟疫、Phantasm 浪潮、Bulwark 之墙，以及其余针对 Seeker、Phantasm、Bulwark、Goombah、Crystalys 或 Dormant Force 的猎杀），1 到 8 级的任务一个也不算。有时间限制或船体限制的任务也不计入。它们不会带来重置点数、战队战线或排名积分。
-- **单人星门对部分步骤计数。** 你在[单人星门](/wiki/03-Mechanics/Solo-Gates.md#the-aliens)中击杀的外星人，只会推进**没有指明星区**的击杀步骤，而且只计该步骤所指明的外星人的击杀。星门的竞技场不是星区，所以指明了星区的步骤（`x-1` 到 `x-4`、`DS-x` 或 `rival x-4`）从不计入它们，尽管星门的外星人就是那些星区里的外星人。实际上，这指的是针对 Seeker、Phantasm、Bulwark、Goombah 或 Crystalys 的挑战任务线大型猎杀（Seeker 瘟疫、Phantasm 浪潮、Bulwark 之墙等），1 到 8 级的任务一个也不算。它们在你击杀的当下计入，有时间限制或船体限制的任务也和其他地方一样计入它们，但**一波每局只计一次**：在一波中途离开、回来后再次击杀同样的外星人，不会计两次。唯一的例外是你在星门内时服务器重启：当时进行中的那一波会重新开始，并再次计入。首领召唤的援军不计入任何东西，星门的首领则按它所仿的外星人计入。它们不会带来重置点数、战队战线、击杀统计或排名积分。
+- **单人星门对部分步骤计数。** 你在[单人星门](/wiki/03-Mechanics/Solo-Gates.md#the-aliens)中击杀的外星人，只会推进**没有指明星区**的击杀步骤，而且只计该步骤所指明的外星人的击杀。星门的竞技场不是星区，所以指明了星区的步骤（`x-1` 到 `x-4`、`DS-x` 或 `rival x-4`）从不计入它们，尽管星门的外星人就是那些星区里的外星人。实际上，这指的是针对 Seeker、Phantasm、Bulwark、Goombah 或 Crystalys 的挑战任务线大型猎杀（Seeker 瘟疫、Phantasm 浪潮、Bulwark 之墙等），1 到 8 级的任务一个也不算。它们在你击杀的当下计入，有时间限制或船体限制的任务也和其他地方一样计入它们，但**一波每局只计一次**：在一波中途离开、回来后再次击杀同样的外星人，不会计两次。唯一的例外是你在星门内时服务器重启：当时进行中的那一波会重新开始，并再次计入。首领召唤的援军不计入任何东西，星门的首领则按它所仿的外星人计入。它们不会带来战队战线、击杀统计或排名积分，但这五种外星人会像在地图上一样计入[重置点数里程碑](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)。
 - **Dungeon Goombah 也是 Goombah，Dungeon Crystalys 也是 Crystalys。** 你在[战队地下城](/wiki/03-Mechanics/Dungeons.md#dungeon-goombah)中击毁的 Dungeon Goombah，会像单人星门里的 Goombah 一样，推进**没有指明星区**的 Goombah 击杀步骤；Dungeon Crystalys 及其 Twin 也以同样的方式推进 Crystalys 击杀步骤。指明了星区的步骤从不计入它们。击毁的计数方式与在[小队](/wiki/03-Mechanics/Groups.md)中的任何击毁相同：计入对该外星人造成至少 5% 伤害的飞行员或小队，以及该小队中距残骸 8,000 单位以内、且最近 15 秒内用激光或火箭开过火的成员。战争领主召唤的 Goombah 虽然不支付报酬，但计数方式相同；Dungeon Pirate 不算作游戏中的任何外星人。要求 **Dungeon Goombah** 的步骤（“第一座地下城”的第一步）则相反：只计入地下城自身的 Goombah，星区或单人星门里的 Goombah 从不计入。当天阶段已不再向其发放报酬的飞行员（阶段今天已经向其发放过报酬，或其本周的有报酬通关次数已用完：见上文“完成地下城阶段”）仍会把这些击毁计入除[信号](/wiki/03-Mechanics/Signals.md)以外的所有任务；信号的地下城步骤只对该阶段仍发放报酬的飞行员计数。
 
 ## 时间限制 {#time-limits}
@@ -664,7 +664,7 @@ Mission Control 的**星门任务线**标签页会列出八个关于[单人星�
 
 ### 失落的远征队 {#lost-expedition-table}
 
-Deep Void 中的 12 个步骤，共计 3,885,000 经验值；一次一个，每个在飞行员一生中只有一次。前两个由 Davidski 在 Breach 给出；其余由 Last Light 的 Void Control 给出。Davidski 的步骤之后，每个步骤都支付一块 Dark Matter Plate。
+Deep Void 中的 12 个步骤，共计 3,885,000 经验值；一次一个，每个在飞行员一生中只有一次。前两个由 Davidski 在 Breach 给出；其余由 Last Light 的 Void Control 给出。Davidski 的步骤之后，每个步骤都支付一块 Dark Matter Plate，以击杀 Boss 结束的三个步骤支付两块。
 
 | 步骤 | 任务 | 任务目标 | 经验值 | 信用点 | Thulium | 荣誉 | 物品 |
 | :--- | :--- | :--- | --: | --: | --: | --: | :--- |
@@ -672,13 +672,13 @@ Deep Void 中的 12 个步骤，共计 3,885,000 经验值；一次一个，每�
 | D2 | 点亮一盏 | 点亮一盏熄灭的提灯 | 92,500 | 397,500 | 2,975 | 1,110 | – |
 | 1 | 第一道光 | 抵达 Last Light | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
 | 2 | 提灯日志 | 探索 DV-1 的 10 % | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 3 | 点灯人 | 点亮 5 盏不同的提灯 → 在点亮的提灯光中停留 30 分钟 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 3 | 点灯人 | 点亮 5 盏不同的提灯; DV-1：摧毁 12 架 Snuffer | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
 | 4 | 墙中之物 | 在 Hollows 摧毁 20 架 Lurker → DV-1：摧毁 3 架 Angler | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 5 | 漫长的游弋 | DV-1：摧毁 1 架 The Leviathan | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 5 | 漫长的游弋 | DV-1：摧毁 1 架 The Leviathan | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×2 |
 | 6 | 黑匣子 | 把 Flight Recorder 送到 Mission Control（DV-1 的 Revenant / Shade 可能掉落：每次击毁 15%，第 10 次击毁必定掉落） ×3 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
 | 7 | 让它们亮着 | DV-1：摧毁 10 架 Revenant | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 8 | 溺亡者 | DV-1：摧毁 1 架 The Drowned Flagship | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 8 | 溺亡者 | DV-1：摧毁 1 架 The Drowned Flagship | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×2 |
 | 9 | 咽喉 | 探索 DV-1 的 50 % → 抵达 Throat 的门：水晶会为你打开 | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
-| 10 | 最后的日志 | DV-1：摧毁 1 架 The Listener | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×1 |
+| 10 | 最后的日志 | DV-1：摧毁 1 架 The Listener | 370,000 | 1,590,000 | 11,900 | 4,440 | Dark Matter Plate ×2 |
 
 <!-- quests:end -->

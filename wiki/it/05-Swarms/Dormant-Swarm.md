@@ -19,7 +19,7 @@ Lo sciame Dormant è una **Dormant Force** con le sue **Dormant Pulse**: un grup
 - **Capo distrutto**: I seguaci se ne vanno 30 s dopo la distruzione del capo, anche se stanno attaccando
 - **Spostamenti**: Resta da 8 a 15 min su una mappa, poi vola alla porta di un altro settore pericoloso. Non prende mai le porte che escono dai settori pericolosi e non entra mai nell’anello del buco nero
 - **Ritorna**: {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} dopo la distruzione dell’intero sciame, in un settore pericoloso casuale
-- **Dal giorno 11 della stagione**: Compare nel [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) di `DS-4` invece che in un settore pericoloso casuale, ritorna dopo 30 min dalla distruzione dell’intero sciame, e ogni nave paga ×2 (crediti, Thulium, XP e onore; il bottino resta lo stesso)
+- **Dal giorno 11 della stagione**: Compare nel [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) di `DS-4` invece che in un settore pericoloso casuale, ritorna dopo circa 30 min dalla distruzione dell’intero sciame, e ogni nave paga ×2 (crediti, Thulium, XP e onore; il bottino resta lo stesso)
 - **Avvisi**: I piloti di tutto il mondo vengono avvisati quando lo sciame compare e quando viene distrutto. Sono righe di Sistema: compaiono nella scheda **Sistema** della chat, con un conteggio delle righe non lette, e non in **Globale** né in **Locale**. Un segnalino lo mostra sulle mappe dei settori pericolosi e sulla mappa galattica. Il kill feed nomina il pilota a cui viene accreditato l’abbattimento.
 
 <!-- dormant-glance:end -->

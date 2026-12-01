@@ -737,7 +737,7 @@ Malmen till en sats beräknas för hela satsen, avrundad uppåt, och tas från R
 
 **Så får du det**
 
-- **Uppdrag**: Angler-fällan (dagligt kontrakt) 12; Vakta ljuset (dagligt kontrakt) 8; Leviathan-jakt (dagligt kontrakt) 12; Lys upp vägen (dagligt kontrakt) 8; Mite-röjning (dagligt kontrakt) 8; Rensa bona (dagligt kontrakt) 5; Revenant-jakt (dagligt kontrakt) 8; Shade-jakt (dagligt kontrakt) 12; Snuffer-röjning (dagligt kontrakt) 5; Void-utrensning (dagligt kontrakt) 5.
+- **Uppdrag**: Angler-fällan (dagligt kontrakt) 18; Konstellation (dagligt kontrakt) 12; Falska ljus (dagligt kontrakt) 18; Tunga sovare (dagligt kontrakt) 12; Vakta ljuset (dagligt kontrakt) 12; Leviathan-jakt (dagligt kontrakt) 18; Lys upp vägen (dagligt kontrakt) 12; Lång patrull (dagligt kontrakt) 8; Mite-röjning (dagligt kontrakt) 12; Rensa bona (dagligt kontrakt) 8; Revenant-jakt (dagligt kontrakt) 12; Shade-jakt (dagligt kontrakt) 18; Snuffer-röjning (dagligt kontrakt) 8; Void-utrensning (dagligt kontrakt) 8.
 - **Det svarta hålet**: en [N.I.K.E.](/wiki/06-Items/Rockets.md)-raket som korsar händelsehorisonten i det svarta hålet mitt i Farosektor 4 sväljs, och hålet ger tillbaka **1, 2 eller 3** Dark Matter (2 i genomsnitt) i lådor på högst 1 vid randen av dess zon, 3 050 till 3 950 enheter från dess mitt. Lådorna är dina, och din klans, i 60 sekunder och finns kvar i 240 sekunder. En N.I.K.E. som möter ett skepp på vägen träffar det i stället och är förbrukad. Se [Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) och [Det svarta hålet](/wiki/03-Mechanics/Black-Hole.md#dark-matter).
 - **[Inert Mass](/wiki/03-Mechanics/Dormant-Swamp.md#inert-mass)** i Dormant Swamp: från säsongsdag 11 innehåller {{guide:spoils.box.chance=Dark Matter@Inert Mass}} av dess lådor {{guide:spoils.box.amount=Dark Matter@Inert Mass}}. Den lever under träskets kanoner.
 - **I övrigt**: säljs inte i butiken.
@@ -759,7 +759,7 @@ Malmen till en sats beräknas för hela satsen, avrundad uppåt, och tas från R
 
 **Så får du det**
 
-- **Uppdrag**: Svarta lådor (nivå 5) 1; Första ljuset (nivå 5) 1; I väggarna (nivå 5) 1; Håll dem tända (nivå 5) 1; Lykttändaren (nivå 5) 1; Lyktloggen (nivå 5) 1; De drunknade (nivå 5) 1; Den sista loggen (nivå 5) 1; Den långa simturen (nivå 5) 1; Strupen (nivå 5) 1; Angler-fällan (dagligt kontrakt) 1; Leviathan-jakt (dagligt kontrakt) 1; Shade-jakt (dagligt kontrakt) 1.
+- **Uppdrag**: Svarta lådor (nivå 5) 1; Första ljuset (nivå 5) 1; I väggarna (nivå 5) 1; Håll dem tända (nivå 5) 1; Lykttändaren (nivå 5) 1; Lyktloggen (nivå 5) 1; De drunknade (nivå 5) 2; Den sista loggen (nivå 5) 2; Den långa simturen (nivå 5) 2; Strupen (nivå 5) 1; Angler-fällan (dagligt kontrakt) 1; Falska ljus (dagligt kontrakt) 1; Leviathan-jakt (dagligt kontrakt) 1; Shade-jakt (dagligt kontrakt) 1.
 - **Monteringen**: pressas av 5 Dark Matter, 1 Orvium Reinforced Plate och 1 Velkonite Reinforced Plate, för 250 Thulium och 120 sekunder. Utomjordingar släpper den inte.
 - **I övrigt**: säljs inte i butiken.
 
@@ -1074,7 +1074,7 @@ Erfarenhet och heder är poäng, inte pengar: inget köps med dem. Erfarenhet h�
 Det här är takterna för en station med energi: ett energiunderskott stoppar varje farm och samlare, och en modul kan inte uppgraderas över Kärnan, som stannar på nivå 20 (se [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
 - **[Klanens](/wiki/03-Mechanics/Clans.md) utbetalningar**: en klans ledare kan betala ut krediter från klanbanken till dess medlemmar.
-- **Bonuskoder**: en kod som delas ut vid ett event eller på vår Discord kan ge krediter, och dessutom material, utrustning, boosters eller ett skepp. Skriv in den i kortet Bonuskod på sidan Thulium; varje kod fungerar en gång per pilot.
+- **Bonuskoder**: en kod som delas ut vid ett event eller på vår Discord kan ge krediter, och dessutom material, utrustning, boosters eller ett skepp. Skriv in den i kortet Bonuskod under Stöd › Premium (Stöd › Bonuskod i Steam- och mobilversionerna); varje kod fungerar en gång per pilot.
 
 **Vad det används till**
 
@@ -1106,7 +1106,7 @@ Det här är takterna för en station med energi: ett energiunderskott stoppar v
 
 Det här är takterna för en station med energi: ett energiunderskott stoppar varje farm och samlare, och en modul kan inte uppgraderas över Kärnan, som stannar på nivå 20 (se [Skylab](/wiki/03-Mechanics/Skylab.md)).
 
-- **Bonuskoder**: en kod som delas ut vid ett event eller på vår Discord kan ge Thulium, och dessutom material, utrustning, boosters eller ett skepp. Skriv in den i kortet Bonuskod på sidan Thulium; varje kod fungerar en gång per pilot.
+- **Bonuskoder**: en kod som delas ut vid ett event eller på vår Discord kan ge Thulium, och dessutom material, utrustning, boosters eller ett skepp. Skriv in den i kortet Bonuskod under Stöd › Premium (Stöd › Bonuskod i Steam- och mobilversionerna); varje kod fungerar en gång per pilot.
 
 **Vad det används till**
 

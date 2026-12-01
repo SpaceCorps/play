@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Erfolge -->
 # Erfolge {#achievements}
 
@@ -6,7 +6,7 @@ Erfolge sind die Ziele einer ganzen Pilotenlaufbahn: Zerstöre deinen ersten Ali
 
 **In einer Minute**
 
-- Öffne in der Station **Community › Erfolge**: Dort siehst du jedes Ziel, wie weit du bist und was es einbringt.
+- Öffne in der Station **Pilot › Erfolge**: Dort siehst du jedes Ziel, wie weit du bist und was es einbringt.
 - Die Stufe (Gewöhnlich, Ungewöhnlich, Selten, Episch oder Legendär) bestimmt die Credits: Je schwerer das Ziel, desto höher die Stufe.
 - Du wirst bezahlt, sobald du ein Ziel erreichst, im Flug oder in der Station. Eine Karte zeigt den Erfolg und seine Belohnung, und das Spielprotokoll hält eine Zeile fest.
 - **5** der 65 sind versteckt: Die Seite zeigt sie als geschlossene Karten, bis du sie freischaltest. Sie zählen zu den 65 und werden hier nicht genannt.
@@ -132,7 +132,7 @@ Die 60 Erfolge, die nicht versteckt sind, nach Gruppen. Wo ein Ziel etwas zählt
 
 ## Dein Fortschritt {#your-progress}
 
-**Community › Erfolge** listet jeden Erfolg des Spiels mit einem Abzeichen in der Farbe seiner Stufe. Eine Karte zeigt den Namen, das Ziel, einen Balken für deinen Stand (bei einem zählenden Ziel zum Beispiel 4.212 von 10.000), die Belohnung und, sobald er dir gehört, den Tag der Freischaltung und welcher Anteil der Piloten ihn hat. Die Filter oben zeigen alle, die freigeschalteten, die begonnenen oder die noch gesperrten.
+**Pilot › Erfolge** listet jeden Erfolg des Spiels mit einem Abzeichen in der Farbe seiner Stufe. Eine Karte zeigt den Namen, das Ziel, einen Balken für deinen Stand (bei einem zählenden Ziel zum Beispiel 4.212 von 10.000), die Belohnung und, sobald er dir gehört, den Tag der Freischaltung und welcher Anteil der Piloten ihn hat. Die Filter oben zeigen alle, die freigeschalteten, die begonnenen oder die noch gesperrten.
 
 Ein versteckter Erfolg, der noch gesperrt ist, ist eine geschlossene Karte ohne Ziel und ohne Balken. Sobald du ihn freischaltest, sieht er aus wie jeder andere.
 

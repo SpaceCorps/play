@@ -6,7 +6,7 @@ Welcome to the ultimate space warfare experience. As a pilot in SpaceCorps, you 
 ![The hotbar: ammo, rockets and extras](../img/wiki-img/shots/hud-hotbar.jpg)
 ![The Game Log and the minimap](../img/wiki-img/shots/hud-minimap.jpg)
 ![The ship and pilot windows: hull, shield, experience, honor, credits and Thulium](../img/wiki-img/shots/hud-ship.jpg)
-![The Dashboard: your ship, your season and the flight controls](../img/wiki-img/shots/page-dashboard.jpg)
+![Home: your Skylab, your pilot and your season](../img/wiki-img/shots/page-dashboard.jpg)
 ![A pilot's profile: level, experience, honor and ranking points, the kills, the day of the first login and the time played](../img/wiki-img/shots/pilot-sheet.jpg)
 ![The Ranking window: your points and how they are calculated](../img/wiki-img/shots/ranking-window.jpg)
 ![Rankings: the Hall of Fame](../img/wiki-img/shots/rankings.jpg)
@@ -18,11 +18,11 @@ To survive and thrive, you must manage two currencies and keep an eye on your Ho
 - **Thulium**: The rare radioactive ore and high-value currency, paid by every alien you defeat and by finished missions, and made by the Thulium Farm of your Skylab. Used to purchase elite weaponry, engines, hybrid shields, and powerful booster packs, to upgrade modules in the Assembly, to change company (5,000), to boost the Research Centre (5,000) and for every jump of a Jump CPU (500).
 - **Honor**: A score, not money: a measure of your loyalty and standing. Every 100 Honor count as one PvE point towards your [rank](/wiki/03-Mechanics/Ranks.md), which comes from your PvE points of the season and, for the six best ranks, from the places your company has, and attacking friendly pilots from your own faction will heavily penalize your Honor rating: destroying a pilot of your own company, a player's ship or one of its [Company Pilots](/wiki/03-Mechanics/Company-Pilots.md), costs 100 Honor. So does hitting one in the 15 seconds before something else destroys it: softening up a company mate for an alien to finish costs as much as the kill. Killing a company mate is no PvP kill and earns no PvP points. Changing company takes half of your Honor, rounded down; an Honor of 0 or less stays as it is ([Changing Your Company](#changing-your-company)).
 
-In the station your Credits, Thulium and Honor sit in the top right corner of every page, beside your sector and the **Launch** button. When the window is too narrow for a long amount it is shortened (987.7M); point at it to read the whole number.
+In the station your Credits, Thulium and Honor sit in the top right corner of every page, beside your sector and the **Play** button. When the window is too narrow for a long amount it is shortened (987.7M); point at it to read the whole number.
 
 ## Pilot Profiles
 
-Click a pilot's name in the Hall of Fame (**Community › Rankings**), on the **Stats** page or in a clan's list of members and the pilot's **profile** opens: company, world and clan, level, experience, honor and ranking points, the aliens and pilots the pilot has destroyed, and the ship they fly, with its equipment and numbers (unless the pilot keeps them private). Two tiles say how long the pilot has been around:
+Click a pilot's name in the Hall of Fame (**Pilot › Rankings**), on the **Stats** page or in a clan's list of members and the pilot's **profile** opens: company, world and clan, level, experience, honor and ranking points, the aliens and pilots the pilot has destroyed, and the ship they fly, with its equipment and numbers (unless the pilot keeps them private). Two tiles say how long the pilot has been around:
 
 - **First login.** The day the pilot first signed in, as a date in your own time zone. A pilot who played before 0.4.12 shows the day they first signed in since that update, and a dash stands for a pilot who has not signed in since.
 - **Time played.** How long the pilot's game has been connected to the server, in hours and minutes ("128 h 15 min", "45 min"), in flight or at the station. Time spent standing still counts too. Counting began with 0.4.12, so for a pilot who played before it, it is the time since that update.
@@ -31,15 +31,15 @@ Both are public, like level and rank: any signed-in pilot can read them on a pro
 
 A pilot can keep their equipment private. **Settings › Account › Privacy** has a switch, **Hide my equipment**. While it is on, other pilots still see the pilot's ship turning and the rest of the profile, but not the items fitted to the ship and its drones, nor the combat numbers they give, and the profile says that the pilot keeps their equipment private. Administrators always see it, and your own profile always shows yours (with a note while the switch is on).
 
-Beyond your profile, **Community › Achievements** keeps your career goals, with their rewards and titles: see [Achievements](/wiki/03-Mechanics/Achievements.md).
+Beyond your profile, **Pilot › Achievements** keeps your career goals, with their rewards and titles: see [Achievements](/wiki/03-Mechanics/Achievements.md).
 
 ## Changing Your Company
 
-You choose your company the first time you play, and that is free. Later you can change it in the station: **Economy › Company** shows the other two companies, each with a **Change company** button. A change costs **5,000 Thulium** and half of your Honor (rounded down; an Honor of 0 or less stays as it is). Your ship is repaired in full and you move to the home sector of your new company (`M-1`, `T-1` or `G-1`). Your clan, your group, your ships, your items and your Skylab stay as they are, and your missions go on: their officers are now your new company's, and a `rival x-4` task means the other two companies' border sectors (see [Quests](/wiki/03-Mechanics/Quests.md#where-it-counts)). Your PvE points go with you, less one for every 100 Honor you give up, and your [rank](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) is worked out again among the pilots of your new company, with the places it has. You cannot change company while your ship is in flight: dock first.
+You choose your company the first time you play, and that is free. Later you can change it in the station: **Pilot › Company** shows the other two companies, each with a **Change company** button. A change costs **5,000 Thulium** and half of your Honor (rounded down; an Honor of 0 or less stays as it is). Your ship is repaired in full and you move to the home sector of your new company (`M-1`, `T-1` or `G-1`). Your clan, your group, your ships, your items and your Skylab stay as they are, and your missions go on: their officers are now your new company's, and a `rival x-4` task means the other two companies' border sectors (see [Quests](/wiki/03-Mechanics/Quests.md#where-it-counts)). Your PvE points go with you, less one for every 100 Honor you give up, and your [rank](/wiki/03-Mechanics/Ranks.md#who-is-on-the-ladder) is worked out again among the pilots of your new company, with the places it has. You cannot change company while your ship is in flight: dock first.
 
 ## Playing With Friends
 
-Join a [Clan](/wiki/03-Mechanics/Clans.md) or fly in a [Group](/wiki/03-Mechanics/Groups.md) of up to ten pilots, and bring new friends along with your personal code: **Community › Invite Friends** gives them a starter pack and you a Thulium reward when they reach level 5. See [Invite Friends](/wiki/03-Mechanics/Invite-Friends.md).
+Join a [Clan](/wiki/03-Mechanics/Clans.md) or fly in a [Group](/wiki/03-Mechanics/Groups.md) of up to ten pilots, and bring new friends along with your personal code: **Support › Invite Friends** gives them a starter pack and you a Thulium reward when they reach level 5. See [Invite Friends](/wiki/03-Mechanics/Invite-Friends.md).
 
 ## Missions
 
@@ -91,6 +91,8 @@ SpaceCorps supports customizable keyboard layout controls (accessible via the in
 | **Choose where to respawn** | `Keys 1 - 3` | On the death screen: `1` at base, `2` at the nearest portal, `3` on the spot (not in a Danger Sector). See *Dying and Coming Back* above. |
 | **Target Window** | `Key V` | Shows or hides the Target window. The first button of the toolbar at the top left does the same. |
 | **Group Window** | `Key B` | Shows or hides the Group window: your group's ships, hull and shield. While a group invitation waits, `Y` accepts and `Escape` denies it. See [Groups](/wiki/03-Mechanics/Groups.md). |
+
+**Mouse buttons as keys.** A binding can also be a mouse button: the wheel's click (**Mouse 3**), the side buttons (**Mouse 4**, the Back button, and **Mouse 5**, the Forward button) and the further buttons of a gaming mouse (**Mouse 6** and up). In **Settings › Controls** click an action's key and press the button, holding Shift, Ctrl or Alt first if you want it in the binding; the action then works as it does on a key. The left and right buttons stay the game's pointer and cannot be bound, and the wheel's turn stays the zoom. On the web version the browser may also use the side buttons for its own Back and Forward.
 
 ## The Target Window
 

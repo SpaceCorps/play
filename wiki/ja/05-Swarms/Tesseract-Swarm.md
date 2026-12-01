@@ -64,7 +64,7 @@ Tesseract の報酬は、その戦いの重さに見合っています。多数�
 
 ### Tesseract
 
-土台は Crystalys で、船体はその625%です。武器はなく、シールドと速度は独自の値です。
+土台は Crystalys で、船体はその1,250%です。武器はなく、シールドと速度は独自の値です。
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Tesseract の報酬は、その戦いの重さに見合っています。多数�
 
 ### Facet
 
-土台は Seeker で、船体はその2,500%、レーザーのダメージはその463%です。シールドと速度と射程は独自の値です。
+土台は Seeker で、船体はその2,500%、レーザーのダメージはその556%です。シールドと速度と射程は独自の値です。
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Tesseract の報酬は、その戦いの重さに見合っています。多数�
 | シールド | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | 速度 | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| レーザーの射程 | 600 | 600 | 600 |
+| レーザーの射程 | 900 | 900 | 900 |
 | 索敵範囲 | 攻撃時のみ | 攻撃時のみ | 攻撃時のみ |
 | クレジット | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

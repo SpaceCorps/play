@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 42f4ebd91604ed8d -->
+<!-- wiki-i18n source: 40288a298b15eb11 -->
 <!-- wiki-i18n title: Estadísticas -->
 # Estadísticas {#statistics}
 
-La página **Estadísticas** (**Comunidad › Estadísticas**) es tu registro. Muestra lo que hiciste en el reinicio en el que vuelas ahora, lo que hiciste en todos tus reinicios juntos, lo que hiciste en cada reinicio que ya terminó y, en su **Bitácora**, un diario de lo que le pasó a tu piloto. Las secciones están en una barra en la parte superior: **Resumen**, **Bitácora**, **Clasificación**, **Salón de la Fama** y **Datos de sector**. El botón del extremo derecho de la barra vuelve a cargar la sección.
+La página **Estadísticas** (**Piloto › Estadísticas**) es tu registro. Muestra lo que hiciste en el reinicio en el que vuelas ahora, lo que hiciste en todos tus reinicios juntos, lo que hiciste en cada reinicio que ya terminó y, en su **Bitácora**, un diario de lo que le pasó a tu piloto. Las secciones están en una barra en la parte superior: **Resumen**, **Bitácora**, **Clasificación**, **Salón de la Fama** y **Datos de sector**. El botón del extremo derecho de la barra vuelve a cargar la sección.
 
 ## Este reinicio, Total y Reinicios anteriores {#this-wipe-total-and-past-wipes}
 

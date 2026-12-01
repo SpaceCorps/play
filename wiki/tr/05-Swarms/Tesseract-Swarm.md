@@ -64,7 +64,7 @@ Sürünün gemilerinin üç dünyadaki değerleri ([Dünyalar](/wiki/05-Swarms/S
 
 ### Tesseract
 
-Crystalys temel alınarak, gövdesinin %625 kadarıyla yapılmıştır; silahı yoktur, kalkanı ve hızı kendine özgüdür.
+Crystalys temel alınarak, gövdesinin %1.250 kadarıyla yapılmıştır; silahı yoktur, kalkanı ve hızı kendine özgüdür.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Crystalys temel alınarak, gövdesinin %625 kadarıyla yapılmıştır; silahı 
 
 ### Facet
 
-Seeker temel alınarak, gövdesinin %2.500 kadarıyla ve lazer hasarının %463 kadarıyla yapılmıştır; kalkanı, hızı ve menzili kendine özgüdür.
+Seeker temel alınarak, gövdesinin %2.500 kadarıyla ve lazer hasarının %556 kadarıyla yapılmıştır; kalkanı, hızı ve menzili kendine özgüdür.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Seeker temel alınarak, gövdesinin %2.500 kadarıyla ve lazer hasarının %463 
 | Kalkan | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Hız | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Lazer menzili | 600 | 600 | 600 |
+| Lazer menzili | 900 | 900 | 900 |
 | Aggro yarıçapı | yalnızca saldırıya uğrayınca | yalnızca saldırıya uğrayınca | yalnızca saldırıya uğrayınca |
 | Kredi | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

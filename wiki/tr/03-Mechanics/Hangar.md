@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2798052e95f7b704 -->
+<!-- wiki-i18n source: 81b7e6b939647ea1 -->
 <!-- wiki-i18n title: Hangar -->
 # Uçuşta Hangar {#the-hangar-in-flight}
 
@@ -19,7 +19,7 @@ Süren onarımlar seni durdurmaz. Başka her yerde Hangar penceresi yine açıl�
 ## Neleri değiştirebilirsin {#what-you-can-change}
 
 - **Her şeyi takıp çıkarabilirsin**, her tür yuvada: lazerler, jeneratörler (kalkanlar, motorlar, Uyarlanabilir Çekirdekler), ekstralar, yetenek yuvaları, dron yuvaları ve gövde plakası yuvaları ile bunlara takılı amfiler, hücreler ve iticiler. Eşyaları yuvalara sürükle ya da üzerlerine tıkla, tıpkı istasyondaki gibi. Gemin değişikliği anında yansıtır: özellikler, lazerler, yetenekler ve kısayol çubuğu.
-- **Hepsini çıkar.** Hangarın sol sütununun en altındaki **Hepsini çıkar** düğmesi (istasyonda bilerek **Uçuşa çık** düğmesinden uzaktadır; böylece Uçuşa çık’a yönelik bir tıklama gemini asla boşaltmaz), **Uzay gemisi** görünümünde gösterilen konfigürasyonu tek seferde boşaltır: lazerleri, kalkanları, motorları, Uyarlanabilir Çekirdekleri, ekstraları ve yetenek yuvalarını, **ayrıca dronlarının yuvalarındaki lazerleri ve kalkanları**, bunlara takılı amfiler, hücreler ve iticilerle birlikte. Hepsi envanterine döner: ya hepsi ya hiçbiri. **Dronların sende kalır** (bir dron hiçbir zaman gemiye takılmaz, yani üzerinden çıkarılacak bir şey yoktur) ve **aktif dron formasyonun** olduğu gibi kalır. Diğer konfigürasyona dokunulmaz. Uçuşta her değişiklikte olduğu gibi kurallar geçerlidir: güvenli bölgeden, çatışma dışında. **Dronlar** görünümünün yalnızca dron yuvalarını boşaltan kendi düğmesi vardır.
+- **Hepsini çıkar.** Hangarın sol sütununun en altındaki **Hepsini çıkar** düğmesi (istasyonda bilerek **Oyna** düğmesinden uzaktadır; böylece Oyna’ya yönelik bir tıklama gemini asla boşaltmaz), **Uzay gemisi** görünümünde gösterilen konfigürasyonu tek seferde boşaltır: lazerleri, kalkanları, motorları, Uyarlanabilir Çekirdekleri, ekstraları ve yetenek yuvalarını, **ayrıca dronlarının yuvalarındaki lazerleri ve kalkanları**, bunlara takılı amfiler, hücreler ve iticilerle birlikte. Hepsi envanterine döner: ya hepsi ya hiçbiri. **Dronların sende kalır** (bir dron hiçbir zaman gemiye takılmaz, yani üzerinden çıkarılacak bir şey yoktur) ve **aktif dron formasyonun** olduğu gibi kalır. Diğer konfigürasyona dokunulmaz. Uçuşta her değişiklikte olduğu gibi kurallar geçerlidir: güvenli bölgeden, çatışma dışında. **Dronlar** görünümünün yalnızca dron yuvalarını boşaltan kendi düğmesi vardır.
 - **İki konfigürasyon da.** Konfig. 1 ile uçarken Konfig. 2’yi hazırlayabilir, sonra “Konfig. değiştir” tuşuyla geçebilirsin. Hangardaki **Konfig. 2 ile uç** gibi bir düğme de aynı geçişi yapar.
 - **Herhangi bir gemi.** Başka bir gemiyi aktif yaparsan bulunduğun yerden onunla uçarsın. Geminin modeli, yakındaki herkesin gözü önünde değişir.
 - **Yeni bir kalkan, motor veya Uyarlanabilir Çekirdek boş başlar**, istasyondaki gibi: konfigürasyonunun kalkanı yeniden dolana kadar boştur.
@@ -35,7 +35,7 @@ Kütüphane’nin **Build’ler** sayfası, gemilerinden birinde takılı olanla
 
 ## Gemi değiştirme {#changing-ship}
 
-Geçtiğin gemi, onunla en son uçtuğunda sahip olduğu **gövde ve kalkanla** gelir; tıpkı onunla yeni uçuşa çıkmışsın gibi. Halka onarım yapmaz, bu yüzden gemi değiştirmek seni asla iyileştirmez: bıraktığın gemi aldığı hasarı korur ve geri döndüğünde hasarıyla gelir. Yok edilmiş bir gemiyle, canlandırana kadar uçulamaz; canlandırma ücretsizdir ve gemiyi en fazla 10.000 gövde ve kalkansız olarak, yeniden doğmada olduğu gibi geri getirir.
+Geçtiğin gemi, onunla en son uçtuğunda sahip olduğu **gövde ve kalkanla** gelir; tıpkı onunla yeni bir uçuşa başlamışsın gibi. Halka onarım yapmaz, bu yüzden gemi değiştirmek seni asla iyileştirmez: bıraktığın gemi aldığı hasarı korur ve geri döndüğünde hasarıyla gelir. Yok edilmiş bir gemiyle, canlandırana kadar uçulamaz; canlandırma ücretsizdir ve gemiyi en fazla 10.000 gövde ve kalkansız olarak, yeniden doğmada olduğu gibi geri getirir.
 
 Senin olan senin kalır: cephanen, roketlerin ve zamanlayıcıları, yeteneklerinin bekleme süreleri, boosterların, deneyim puanın ve Slave Drone eşyaların. Gemiye ait olanlar sona erer: çalışan bir Shield Surge ya da Afterburner, onarımlar, hedefe kilitlenmen, saldırın ve izlediğin rota. Takılı eşyalar, takıldıkları gemide kalır.
 

@@ -19,7 +19,7 @@ Dormant sürüsü, bir **Dormant Force** ve onun **Dormant Pulse** gemileridir: 
 - **Lider yok edilince**: Takipçiler, saldırıyor olsalar bile, lider yok edildikten 30 sn sonra ayrılır
 - **Seyahat**: Bir haritada 8–15 dk kalır, sonra başka bir Tehlike Sektörü geçidine uçar. Tehlike Sektörleri dışındaki geçitleri asla kullanmaz ve kara deliğin halkasına asla girmez
 - **Geri gelir**: Tüm sürü yok edildikten {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} sonra, rastgele bir Tehlike Sektörü’nde
-- **Sezonun 11. gününden itibaren**: Rastgele bir Tehlike Sektörü yerine [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) bölgesinde (`DS-4`) belirir, tüm sürü yok edildikten 30 dk sonra geri gelir ve her gemi ×2 öder (kredi, Thulium, XP ve onur; ganimet aynı kalır)
+- **Sezonun 11. gününden itibaren**: Rastgele bir Tehlike Sektörü yerine [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) bölgesinde (`DS-4`) belirir, tüm sürü yok edildikten yaklaşık 30 dk sonra geri gelir ve her gemi ×2 öder (kredi, Thulium, XP ve onur; ganimet aynı kalır)
 - **Duyuru**: Tüm dünyadaki pilotlara sürünün ne zaman belirdiği ve ne zaman yok edildiği bildirilir. Bunlar Sistem satırlarıdır: sohbetin **Sistem** sekmesinde, okunmamış sayısıyla birlikte görünür; **Genel** ya da **Yerel** sekmesinde görünmez. Tehlike Sektörü haritalarında ve galaksi haritasında bir işaretle gösterilir. Öldürme akışı, öldürmeyi alan pilotu adıyla gösterir.
 
 <!-- dormant-glance:end -->

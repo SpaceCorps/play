@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d45e1534593782f8 -->
+<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
 <!-- wiki-i18n title: Grades -->
 # Grades {#ranks}
 
@@ -93,7 +93,7 @@ Un pilote figure dans le classement de sa corporation quand **les trois** condit
 Un pilote qui n’est pas dans le classement est **Pilote junior** partout où un grade s’affiche, n’a pas de place et ne figure pas dans la liste de la corporation. La règle existe pour qu’un pilote qui a essayé le jeu une fois puis est parti ne reste pas au bas de l’échelle pour toujours, et pour qu’un pilote absent ne puisse pas garder pendant des mois l’une des rares meilleures places, ni la couronne.
 
 > [!TIP]
-> Rien n’est perdu pendant votre absence. Vos points sont conservés, et quand vous repartez, ou que vous ouvrez simplement la page Corporation, vous êtes replacé avec les points que vous aviez en partant, dans le grade que ces points et les places de votre corporation vous donnent alors.
+> Rien n’est perdu pendant votre absence. Vos points sont conservés, et quand vous volez de nouveau, ou que vous ouvrez simplement la page Corporation, vous êtes replacé avec les points que vous aviez en partant, dans le grade que ces points et les places de votre corporation vous donnent alors.
 
 Si vous changez de corporation, vos points vous suivent et vous entrez dans le classement de la nouvelle corporation, avec le grade que ses places vous y donnent.
 
@@ -149,7 +149,7 @@ Les cinq premières lignes sont les aliens ordinaires, les douze suivantes les v
 
 Par exemple, un pilote de niveau 4 avec 12 500 d’expérience et 900 d’honneur qui a détruit 300 Seekers, 80 Phantasm et 10 Bulwarks a 400 + 12 + 9 + 300 + 160 + 40 = **921** points. Cela fait de lui un Sergent : le minimum est 800, et le grade suivant, Sergent sénior, en demande 1 000. Jusqu’à Colonel sénior, seuls les points comptent.
 
-La page **Classements** (Communauté › Classements) montre comment vos points se composent, et le **Panthéon** de cette page liste les meilleurs pilotes. Le **(i)** à côté des points PvE y nomme les cinq aliens, ce que vaut une destruction dans chacun des [essaims](/wiki/05-Swarms/Swarms.md), de son plus petit vaisseau à son chef, la même chose pour les aliens du [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), et les [Gardiens de clan](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) ne figure dans aucun classement : une destruction de lui ne vaut aucun point, il n’a pas de ligne au Panthéon et il n’appartient à aucune corporation, il n’est donc sur aucune des échelles.
+La page **Classements** (Pilote › Classements) montre comment vos points se composent, et le **Panthéon** de cette page liste les meilleurs pilotes. Le **(i)** à côté des points PvE y nomme les cinq aliens, ce que vaut une destruction dans chacun des [essaims](/wiki/05-Swarms/Swarms.md), de son plus petit vaisseau à son chef, la même chose pour les aliens du [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md), et les [Gardiens de clan](/wiki/03-Mechanics/Clans.md#clan-wardens). [Davidski](/wiki/03-Mechanics/Davidski.md#rankings) ne figure dans aucun classement : une destruction de lui ne vaut aucun point, il n’a pas de ligne au Panthéon et il n’appartient à aucune corporation, il n’est donc sur aucune des échelles.
 
 ## Les symboles {#the-symbols}
 
@@ -187,7 +187,7 @@ Les **mots** (Sergent junior, Capitaine …) se trouvent sur la page Corporation
 
 ## Le classement de la corporation {#the-company-ranking}
 
-Ouvrez **Économie › Corporation**. Sa section **Classement de la corporation** affiche, de haut en bas :
+Ouvrez **Pilote › Corporation**. Sa section **Classement de la corporation** affiche, de haut en bas :
 
 - **Votre grade** : son symbole (avec la couronne, si elle est à vous) et son nom, votre place (« Place 16 sur 31 ») et une petite étiquette avec votre percentile (« Top 52 % »).
 - **Une barre et une ligne en dessous** qui disent ce que demande le grade suivant. Une ligne comme « 2 500 points PvE jusqu’à Général junior » dit combien de points PvE de plus demande le minimum du grade suivant. Quand le grade suivant n’a plus de place libre, la ligne nomme le pilote qui tient la dernière : « 3 100 points PvE pour dépasser Sable et atteindre Général junior ». Égaler ses points suffit, car des points égaux donnent le même grade. Pour Amiral sénior, la ligne dit « Le grade le plus élevé. »
@@ -195,12 +195,12 @@ Ouvrez **Économie › Corporation**. Sa section **Classement de la corporation*
 - **Tous les grades**, replié jusqu’à ce que vous l’ouvriez : les 24 grades, le meilleur en premier, avec leurs **Places** par corporation (un tiret : pas de limite), les **Pilotes** qui le détiennent en ce moment, avec une barre aussi large que le grade qui en compte le plus, et les **Points min.**. Votre propre grade est marqué, et une info-bulle sur une ligne dit : « Amiral sénior : 1 place par corporation, à partir de 50 000 points PvE. » Une ligne sous le tableau dit qui est dans le classement.
 - **La liste** : les **50 meilleurs pilotes de votre corporation sur les trois mondes**, avec place, symbole, nom et points PvE. Votre propre ligne est marquée.
 
-- Un pilote sans points PvE n’est ni dans le classement ni dans la liste : détruisez un alien pour y entrer. Un pilote absent depuis 30 jours n’y est pas non plus, jusqu’à ce qu’il décolle ou ouvre de nouveau la page.
+- Un pilote sans points PvE n’est ni dans le classement ni dans la liste : détruisez un alien pour y entrer. Un pilote absent depuis 30 jours n’y est pas non plus, jusqu’à ce qu’il vole de nouveau ou ouvre de nouveau la page.
 - Seuls les noms et les chiffres publics sont affichés.
 
 ## Promotions
 
-- Quand vous atteignez un nouveau meilleur grade, vous recevez une notification (« Promotion : Sergent sénior ») et un son bref et discret. « Meilleur » veut dire le meilleur grade qui vous a été annoncé depuis votre dernier décollage : si vous perdez un degré et le regagnez, il n’y a pas de second message. Un grade gagné pendant votre absence vous est annoncé une fois, à votre prochaine connexion. Une baisse n’est jamais annoncée.
+- Quand vous atteignez un nouveau meilleur grade, vous recevez une notification (« Promotion : Sergent sénior ») et un son bref et discret. « Meilleur » veut dire le meilleur grade qui vous a été annoncé depuis le début de votre dernier vol : si vous perdez un degré et le regagnez, il n’y a pas de second message. Un grade gagné pendant votre absence vous est annoncé une fois, à votre prochaine connexion. Une baisse n’est jamais annoncée.
 - À partir de **Commandant junior**, une promotion s’affiche aussi dans l’onglet **Système** du chat pour les pilotes de votre corporation qui volent dans votre monde : « Nova a été promu au grade de Commandant junior. » La corporation ne l’apprend que si vos propres points PvE vous ont fait monter ; si vous êtes monté parce que d’autres pilotes ont quitté le classement, vous recevez votre notification et personne d’autre n’est prévenu.
 
 ## Grades et réinitialisation {#ranks-and-the-wipe}

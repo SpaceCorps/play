@@ -64,7 +64,7 @@ Värdena för svärmens skepp i de tre världarna ([Världar](/wiki/05-Swarms/Sw
 
 ### Tesseract
 
-Bygger på Crystalys med 625 % av skrovet; inget vapen, och sköld och hastighet är egna.
+Bygger på Crystalys med 1 250 % av skrovet; inget vapen, och sköld och hastighet är egna.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -89,7 +89,7 @@ Bygger på Crystalys med 625 % av skrovet; inget vapen, och sköld och hastighe
 
 ### Facet
 
-Bygger på Seeker med 2 500 % av skrovet och 463 % av laserskadan; sköld, hastighet och räckvidd är egna.
+Bygger på Seeker med 2 500 % av skrovet och 556 % av laserskadan; sköld, hastighet och räckvidd är egna.
 
 | | Alpha | Beta | Gamma |
 | :--- | ---: | ---: | ---: |
@@ -97,7 +97,7 @@ Bygger på Seeker med 2 500 % av skrovet och 463 % av laserskadan; sköld, ha
 | Sköld | {{guide:vitals.shield@Facet#1}} | {{guide:vitals.shield@Facet#2}} | {{guide:vitals.shield@Facet#3}} |
 | Laserskada (en salva per sekund) | {{guide:vitals.dps@Facet#1}} | {{guide:vitals.dps@Facet#2}} | {{guide:vitals.dps@Facet#3}} |
 | Hastighet | {{guide:vitals.speed@Facet#1}} | {{guide:vitals.speed@Facet#2}} | {{guide:vitals.speed@Facet#3}} |
-| Laserräckvidd | 600 | 600 | 600 |
+| Laserräckvidd | 900 | 900 | 900 |
 | Aggroradie | bara när den attackeras | bara när den attackeras | bara när den attackeras |
 | Krediter | {{guide:spoils.pay.credits@Facet#1}} | {{guide:spoils.pay.credits@Facet#2}} | {{guide:spoils.pay.credits@Facet#3}} |
 | Thulium | {{guide:spoils.pay.thulium@Facet#1}} | {{guide:spoils.pay.thulium@Facet#2}} | {{guide:spoils.pay.thulium@Facet#3}} |

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aebf7c489ef3ed62 -->
+<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
 <!-- wiki-i18n title: Obiettivi -->
 # Obiettivi {#achievements}
 
@@ -6,7 +6,7 @@ Gli obiettivi sono le mete di un’intera carriera da pilota: distruggere il tuo
 
 **In un minuto**
 
-- Apri **Comunità › Obiettivi** nella stazione per vedere ogni meta, a che punto sei e quanto paga.
+- Apri **Pilota › Obiettivi** nella stazione per vedere ogni meta, a che punto sei e quanto paga.
 - La fascia (Comune, Non comune, Raro, Epico o Leggendario) stabilisce i crediti: più la meta è difficile, più la fascia è alta.
 - Il pagamento arriva nel momento in cui raggiungi una meta, in volo o nella stazione. Una scheda mostra l’obiettivo e la sua ricompensa, e il Registro di gioco ne conserva una riga.
 - **5** dei 65 sono nascosti: la pagina li mostra come schede chiuse finché non li sblocchi. Contano tra i 65 e qui non sono nominati.
@@ -132,7 +132,7 @@ I 60 obiettivi che non sono nascosti, per gruppo. Dove una meta conta qualcosa, 
 
 ## I tuoi progressi {#your-progress}
 
-**Comunità › Obiettivi** elenca ogni obiettivo del gioco con un distintivo del colore della sua fascia. Una scheda mostra il nome, la meta, una barra con il tuo avanzamento (per una meta che conta, per esempio 4.212 su 10.000), la ricompensa e, quando è tuo, il giorno in cui l’hai sbloccato e quale quota di piloti lo possiede. I filtri in alto mostrano tutti, gli sbloccati, quelli che hai iniziato o quelli ancora bloccati.
+**Pilota › Obiettivi** elenca ogni obiettivo del gioco con un distintivo del colore della sua fascia. Una scheda mostra il nome, la meta, una barra con il tuo avanzamento (per una meta che conta, per esempio 4.212 su 10.000), la ricompensa e, quando è tuo, il giorno in cui l’hai sbloccato e quale quota di piloti lo possiede. I filtri in alto mostrano tutti, gli sbloccati, quelli che hai iniziato o quelli ancora bloccati.
 
 Un obiettivo nascosto ancora bloccato è una scheda chiusa, senza meta e senza barra. Quando lo sblocchi, appare come tutti gli altri.
 
