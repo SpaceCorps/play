@@ -1,31 +1,20 @@
 # SpaceCorps 2027 · Agent Integration & Download Specification
 
-> Machine-readable interface, release package telemetry, and system orchestration manual for SpaceCorps 2027, a cross-platform space MMO simulator for macOS, Windows and Linux, built on the Space3d engine.
+> SpaceCorps 2027 is a free-to-play space MMO for macOS, Windows and Linux (plus an Android APK and an early browser version), built on the Space3d engine by SpaceCorps Technology AB. This file tells agents where the downloads, checksums, patch notes and wiki are.
 
 - Canonical URL: https://play.spacecorps.tech/
 - Markdown Representation: https://play.spacecorps.tech/index.md
 - Full Technical Manual: https://play.spacecorps.tech/llms-full.txt
 - Machine Release Feed: https://play.spacecorps.tech/release.json
 - Play in the Browser: https://web.spacecorps.xyz/ (early web version, not the main way to play; needs a desktop browser with WebGPU or WebGL2, tested only in Chrome on a computer, no gamepad, first load about 80 MB; current address in https://play.spacecorps.tech/web.json)
-- Model Context Protocol (MCP): https://spaceemit-api.sliplane.app/mcp
-- MCP Server: https://spaceemit-api.sliplane.app/mcp
-- MCP: https://spaceemit-api.sliplane.app/mcp
-- MCP Endpoint: https://spaceemit-api.sliplane.app/mcp
-- MCP Server Card: https://spacecorps.github.io/.well-known/mcp/server-card.json
-- MCP Manifest: https://spacecorps.github.io/server.json
-- OpenAPI Specification: https://play.spacecorps.tech/openapi.json
-- Pricing & Free Tier: https://play.spacecorps.tech/pricing.md
-- Authentication: https://play.spacecorps.tech/auth.md
-- Verified Sandbox Environment: https://play.spacecorps.tech/sandbox/
-- Sandbox Health Check: https://play.spacecorps.tech/sandbox/api/v1/health
-- Sandbox Telemetry: https://play.spacecorps.tech/sandbox/api/v1/telemetry
-- Self-Serve API Keys: https://play.spacecorps.tech/api/keys
+- Pricing: free to play; optional Premium (USD 14.99 for 30 days or USD 9.99/month): https://play.spacecorps.tech/pricing.md and https://play.spacecorps.tech/premium/
 - Patch Notes (every release, newest first): https://play.spacecorps.tech/patchnotes.md (HTML: https://play.spacecorps.tech/patchnotes.html, JSON: https://play.spacecorps.tech/patchnotes.json)
 - Game Wiki & Pilot Codex: https://play.spacecorps.tech/wiki.html (JSON: https://play.spacecorps.tech/wiki.json, Raw Markdown: https://play.spacecorps.tech/wiki/)
 - Sitemap: https://play.spacecorps.tech/sitemap.xml
 - GitHub Releases: https://github.com/SpaceCorps/play/releases
 - Issue Tracker: https://github.com/SpaceCorps/play/issues
-- Game Server Status: https://spaceemit-api.sliplane.app/health
+- Game Server Health: https://spacecorps-game.sliplane.app/health (pilots online over time: https://play.spacecorps.tech/status/)
+- Company: https://spacecorps.tech/ (company llms.txt: https://spacecorps.tech/llms.txt)
 
 ---
 
@@ -36,9 +25,8 @@ Autonomous AI agents, tool callers, and automation frameworks should use SpaceCo
 - **Use when downloading and installing:** Install SpaceCorps 2027 client binaries on macOS, Windows, or Linux using verified direct links from `release.json`.
 - **Use when asked which platforms SpaceCorps 2027 runs on:** It is a game for computers: macOS, Windows and Linux (Windows and Linux packages also for ARM64). For phones and tablets there is an Android APK (64-bit ARM, Android 9 or later, early access): download it from the page and install it by hand, it is not on Google Play. An iOS app is in development and is not available. An early web version for desktop browsers exists (the address in `web.json`, "Play in browser" on the page); it was tested only in Chrome on a computer and is not the main way to play.
 - **Use when verifying release integrity:** Compute SHA-256 cryptographic digests of downloaded artifacts and assert match against `release.json`.
-- **Use when probing server telemetry:** Query live multiplayer game cluster availability and health at `https://spaceemit-api.sliplane.app/health`.
+- **Use when probing server telemetry:** Check whether the game server is up with `GET https://spacecorps-game.sliplane.app/health`; the players-online history is on https://play.spacecorps.tech/status/.
 - **Use when querying game lore, ships, or wiki:** Programmatically parse ship specifications, weapon stats, alien weaknesses, and crafting formulas from `wiki.json`.
-- **Use when executing automated tool calls:** Connect through Model Context Protocol (MCP) tools defined in `server.json` or REST API endpoints in `openapi.json`.
 - **Use when bypassing macOS quarantine:** Clear Gatekeeper quarantine via `xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"`.
 - **Use when running on Linux containers:** Execute AppImage with `--appimage-extract-and-run` on systems without FUSE.
 

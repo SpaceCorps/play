@@ -2,7 +2,7 @@
   "specVersion": "1.0",
   "entries": [
     {
-      "identifier": "urn:air:spacecorps.github.io:play:game-release-catalog",
+      "identifier": "urn:air:play.spacecorps.tech:game-release-catalog",
       "displayName": "SpaceCorps 2027 Release Catalog",
       "type": "application/json",
       "url": "https://play.spacecorps.tech/release.json",
@@ -21,7 +21,7 @@
       "trustManifest": {
         "identity": {
           "type": "domain",
-          "domain": "spacecorps.github.io"
+          "domain": "play.spacecorps.tech"
         },
         "attestations": [
           {
@@ -32,35 +32,7 @@
       }
     },
     {
-      "identifier": "urn:air:spacecorps.github.io:play:server-telemetry",
-      "displayName": "SpaceCorps 2027 Game Server Telemetry",
-      "type": "application/json",
-      "url": "https://spaceemit-api.sliplane.app/health",
-      "capabilities": [
-        "ServerHealthProbe",
-        "MultiplayerStatus"
-      ],
-      "description": "Live health and status endpoint for SpaceCorps 2027 dedicated game server clusters.",
-      "representativeQueries": [
-        "is SpaceCorps 2027 server online",
-        "check SpaceCorps multiplayer server health",
-        "SpaceCorps game server ping"
-      ],
-      "trustManifest": {
-        "identity": {
-          "type": "domain",
-          "domain": "spacecorps.github.io"
-        },
-        "attestations": [
-          {
-            "type": "repository",
-            "url": "https://github.com/spacecorps/play"
-          }
-        ]
-      }
-    },
-    {
-      "identifier": "urn:air:spacecorps.github.io:play:agent-manual",
+      "identifier": "urn:air:play.spacecorps.tech:agent-manual",
       "displayName": "SpaceCorps 2027 Agent Operating Manual",
       "type": "text/markdown",
       "url": "https://play.spacecorps.tech/llms.txt",
@@ -78,7 +50,7 @@
       "trustManifest": {
         "identity": {
           "type": "domain",
-          "domain": "spacecorps.github.io"
+          "domain": "play.spacecorps.tech"
         },
         "attestations": [
           {
@@ -89,33 +61,16 @@
       }
     },
     {
-      "identifier": "urn:air:spacecorps.github.io:systems-hub",
-      "displayName": "SpaceCorps Systems, Simulation & Agent Hub",
-      "type": "text/markdown",
-      "url": "https://spacecorps.github.io/llms.txt",
-      "capabilities": [
-        "SystemCatalog",
-        "RustToolOrchestration",
-        "ScientificSimulation"
-      ],
-      "description": "Comprehensive agentic index of 29 native Rust CLIs, Space3d Engine, Space3d-Molecular simulation physics, and mobile AI inference libraries.",
+      "identifier": "urn:air:play.spacecorps.tech:skill:spacecorps-2027",
+      "displayName": "SpaceCorps 2027 agent skill",
+      "type": "application/agent-skills+md",
+      "url": "https://play.spacecorps.tech/.well-known/agent-skills/spacecorps-2027/SKILL.md",
+      "description": "How to download, verify and install SpaceCorps 2027, check the game server, and read the game wiki.",
       "representativeQueries": [
-        "list SpaceCorps native Rust CLIs",
-        "Space3d atomistic molecular dynamics spacemd",
-        "SpaceCorps Cargo sparse registry setup"
-      ],
-      "trustManifest": {
-        "identity": {
-          "type": "domain",
-          "domain": "spacecorps.github.io"
-        },
-        "attestations": [
-          {
-            "type": "repository",
-            "url": "https://github.com/spacecorps/spacecorps.github.io"
-          }
-        ]
-      }
+        "download SpaceCorps 2027 for Linux",
+        "verify the SpaceCorps 2027 download checksum",
+        "is the SpaceCorps 2027 server up"
+      ]
     }
   ]
 }

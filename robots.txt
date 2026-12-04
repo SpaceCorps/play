@@ -35,5 +35,3 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://play.spacecorps.tech/sitemap.xml
-Sitemap: https://spacecorps.github.io/sitemap.xml
-schemamap: https://spacecorps.github.io/sitemap.xml

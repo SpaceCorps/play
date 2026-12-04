@@ -17,16 +17,6 @@
 <link rel="sitemap" type="application/xml" href="https://play.spacecorps.tech/sitemap.xml">
 <link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/index.md">
 <link rel="help" href="https://play.spacecorps.tech/llms.txt">
-<link rel="api-keys" href="https://play.spacecorps.tech/api/keys/">
-<link rel="sandbox" href="https://play.spacecorps.tech/sandbox/">
-<meta name="free-tier" content="true">
-<meta name="self-serve-keys" content="https://play.spacecorps.tech/api/keys/">
-<meta name="sandbox-environment" content="https://play.spacecorps.tech/sandbox/">
-<link rel="mcp" href="https://spaceemit-api.sliplane.app/mcp">
-<link rel="mcp-server" href="https://spaceemit-api.sliplane.app/mcp">
-<link rel="mcp-server-card" href="https://spacecorps.github.io/.well-known/mcp/server-card.json">
-<meta name="mcp-server" content="https://spaceemit-api.sliplane.app/mcp">
-<meta name="mcp" content="https://spaceemit-api.sliplane.app/mcp">
 <link rel="alternate" hreflang="x-default" href="https://play.spacecorps.tech/">
 <link rel="alternate" hreflang="en" href="https://play.spacecorps.tech/?lang=en">
 <link rel="alternate" hreflang="de" href="https://play.spacecorps.tech/?lang=de">
@@ -69,18 +59,11 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@SpaceCorps">
-<meta name="twitter:creator" content="@SpaceCorps">
 <meta name="twitter:title" content="SpaceCorps 2027 · Download">
 <meta name="twitter:description" content="A space MMO for macOS, Windows and Linux. Fly for a corporation, hunt aliens with your clan and climb the season ranking.">
 <meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg">
 <link rel="preload" as="image" href="img/hero-ship-1190.webp" imagesrcset="img/hero-ship-640.webp 640w, img/hero-ship-1190.webp 1190w" imagesizes="(max-width: 760px) 100vw, 62vw">
 <link rel="stylesheet" href="style.css">
-<link rel="mcp" href="https://spacecorps.github.io/server.json">
-<link rel="mcp-server" href="https://spacecorps.github.io/server.json">
-<link rel="mcp-card" href="https://spacecorps.github.io/.well-known/mcp/server-card.json">
-<link rel="plugin" href="https://spacecorps.github.io/.well-known/ai-plugin.json">
-<link rel="ai-plugin" href="https://spacecorps.github.io/.well-known/ai-plugin.json">
 <script>
 (function() {
   if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
@@ -109,21 +92,18 @@
       "name": "SpaceCorps 2027",
       "description": "Download SpaceCorps 2027, a space MMO for macOS, Windows and Linux.",
       "publisher": {
-        "@id": "https://spacecorps.github.io/#organization"
+        "@id": "https://spacecorps.tech/#org"
       },
       "inLanguage": ["en", "de", "es", "fr", "pt-BR", "sv", "ru", "ja", "ko", "zh-CN"]
     },
     {
       "@type": "Organization",
-      "@id": "https://spacecorps.github.io/#organization",
+      "@id": "https://spacecorps.tech/#org",
       "name": "SpaceCorps",
-      "url": "https://spacecorps.github.io/",
+      "url": "https://spacecorps.tech/",
       "logo": "https://play.spacecorps.tech/img/icon-128.png",
       "sameAs": [
         "https://github.com/SpaceCorps",
-        "https://www.wikidata.org/wiki/Q115865239",
-        "https://www.linkedin.com/company/spacecorps-systems",
-        "https://x.com/SpaceCorpsHQ",
         "https://discord.gg/VjW67tkrTb"
       ]
     },
@@ -165,7 +145,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "SpaceCorps",
-          "item": "https://spacecorps.github.io/"
+          "item": "https://spacecorps.tech/"
         },
         {
           "@type": "ListItem",
@@ -215,10 +195,10 @@
       "datePublished": "2026-09-26",
       "dateModified": "2026-12-01",
       "publisher": {
-        "@id": "https://spacecorps.github.io/#organization"
+        "@id": "https://spacecorps.tech/#org"
       },
       "author": {
-        "@id": "https://spacecorps.github.io/#organization"
+        "@id": "https://spacecorps.tech/#org"
       },
       "downloadUrl": [
         "https://play.spacecorps.tech/#download",
@@ -289,7 +269,7 @@
       "name": "SpaceCorps 2027 MMO Multiplayer Game Service",
       "serviceType": "Online Game Service",
       "provider": {
-        "@id": "https://spacecorps.github.io/#organization"
+        "@id": "https://spacecorps.tech/#org"
       },
       "description": "Cross-platform real-time multiplayer space game with a dedicated game server cluster and client downloads for macOS, Windows and Linux.",
       "offers": {
@@ -362,12 +342,9 @@ if (typeof document !== 'undefined') {
     <h2 style="font-size: 1.25rem; color: #7ee787; margin-top: 0;">Machine Interfaces &amp; Specifications</h2>
     <ul style="padding-left: 1.5rem; margin-bottom: 0;">
       <li><strong>LLM Agent Guide:</strong> <a href="llms.txt" style="color: #58a6ff;">llms.txt</a> | <a href="llms-full.txt" style="color: #58a6ff;">llms-full.txt</a></li>
-      <li><strong>Model Context Protocol (MCP):</strong> <a href="server.json" style="color: #58a6ff;">server.json</a> | <a href=".well-known/mcp/server-card.json" style="color: #58a6ff;">server-card.json</a></li>
-      <li><strong>OpenAPI 3.1 REST Spec:</strong> <a href="openapi.json" style="color: #58a6ff;">openapi.json</a> | <a href="openapi.yaml" style="color: #58a6ff;">openapi.yaml</a></li>
       <li><strong>Release Catalog &amp; SHA-256:</strong> <a href="release.json" style="color: #58a6ff;">release.json</a></li>
       <li><strong>Game Codex &amp; Wiki:</strong> <a href="wiki.json" style="color: #58a6ff;">wiki.json</a></li>
-      <li><strong>Authentication Protocol:</strong> <a href="auth.md" style="color: #58a6ff;">auth.md</a></li>
-      <li><strong>Pricing &amp; Free Tier:</strong> <a href="pricing.md" style="color: #58a6ff;">pricing.md</a></li>
+      <li><strong>Pricing (free to play, optional Premium):</strong> <a href="pricing.md" style="color: #58a6ff;">pricing.md</a></li>
     </ul>
   </div>
 </div>
@@ -766,9 +743,6 @@ if (typeof document !== 'undefined') {
       <a href="wiki.html" data-i18n="nav.wiki">Wiki</a>
       <a href="patchnotes.html" data-i18n="nav.patchnotes">Patch notes</a>
       <a href="status/" data-i18n="nav.status">Server status</a>
-      <a href="sandbox/">Sandbox</a>
-      <a href="api/keys">API Keys</a>
-      <a href="developers.md">Developers</a>
       <a href="privacy/">Privacy</a>
       <a href="terms/">Terms of Use</a>
       <a href="premium/" data-i18n="nav.support">Support project</a>
@@ -776,7 +750,7 @@ if (typeof document !== 'undefined') {
       <a href="https://github.com/SpaceCorps/play/issues" data-i18n="footer.issues">Report a problem</a>
       <a href="llms.txt">llms.txt</a>
       <a href="index.md">index.md</a>
-      <a href="https://spacecorps.github.io/">SpaceCorps Hub</a>
+      <a href="https://spacecorps.tech/">SpaceCorps</a>
     </nav>
     <p class="footer-note" data-i18n="footer.note">Built on the Space3d engine. No cookies, no trackers: this page only remembers your language on your device and asks the game server whether it is up.</p>
   </div>

@@ -1,23 +1,22 @@
-# SpaceCorps Pricing, Free Tier & Agent Onboarding
+# SpaceCorps 2027 pricing
 
-All SpaceCorps command-line tools, client downloads, simulation APIs, agent skill manifests, and developer portals are **100% free and open source**.
+SpaceCorps 2027 is **free to play** on macOS, Windows, Linux, Android and in the browser. Nothing in the game requires a payment.
 
-## Open Source Commitment
+## Premium (optional)
 
-- **License:** Permissive [MIT License](https://opensource.org/licenses/MIT).
-- **Cost:** $0.00 / Free forever.
-- **Redistribution:** You are free to bundle, distribute, modify, and incorporate SpaceCorps tools into personal, enterprise, and commercial agent pipelines without royalty.
-- **Source Repositories:** Available on GitHub under the [SpaceCorps Organization](https://github.com/SpaceCorps).
+| Option | Price |
+| --- | --- |
+| 30 days of Premium, one-time | USD 14.99 |
+| Premium subscription | USD 9.99 per month, cancel any time |
 
-## Agent Onboarding, Free Tier & Sandbox Environment
+- Bought on https://play.spacecorps.tech/premium/ after signing in with your game account. Stripe is the seller of record; prices include VAT and other taxes where they apply.
+- Premium days are also awarded for free at the end of each season (wipe) you play, depending on how far you got.
+- Terms of sale: https://play.spacecorps.tech/premium/terms/
 
-- **Free Tier Available:** 100% free tier for developers, automated CI runners, and AI agents at [https://play.spacecorps.tech/pricing.md](https://play.spacecorps.tech/pricing.md). No paid subscriptions, no paywalls, and no credit card required.
-- **Self-Serve API Keys & Credentials:** Instant self-serve key generation available at [https://play.spacecorps.tech/api/keys](https://play.spacecorps.tech/api/keys) and [https://spacecorps.github.io/api/keys](https://spacecorps.github.io/api/keys). Automated agents can immediately use public sandbox key `sc_sandbox_live_automated_agent_key_2027`. No manual registration, signup forms, or "contact sales" gates.
-- **Sandbox & Live Test Environment:** Verified live sandbox environment is live at [https://play.spacecorps.tech/sandbox/](https://play.spacecorps.tech/sandbox/) (and [https://spacecorps.github.io/sandbox/](https://spacecorps.github.io/sandbox/)) with live health probe at [https://play.spacecorps.tech/sandbox/api/v1/health](https://play.spacecorps.tech/sandbox/api/v1/health) and telemetry at [https://play.spacecorps.tech/sandbox/api/v1/telemetry](https://play.spacecorps.tech/sandbox/api/v1/telemetry). Run local mock and sandbox instances with zero external dependencies:
-  - Spaceemit simulation sandbox: `http://localhost:8741`
-  - Offline game simulation & test client runs: `./SpaceCorps2027 --offline`
-  - Headless CI pipelines: supported across all 29 tools via `--json`.
+The Premium page is the authority if this file and the page ever differ.
 
-## Upstream Platform Services
+## Everything else
 
-While SpaceCorps binaries and agent interfaces are completely free, any third-party infrastructure or SaaS services they interface with (such as Sliplane compute, Cloudflare plans, Spaceship domain purchases, Apify scraping compute units, or Exa API queries) are billed directly by their respective providers.
+The game client downloads, patch notes, wiki and release feed (https://play.spacecorps.tech/release.json) are free and need no account or API key. There is no public game API, MCP server or sandbox.
+
+Other SpaceCorps products (the Space3d engine, obop, the Rust CLIs, the spaceemit API): https://spacecorps.tech/pricing.md
