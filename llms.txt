@@ -8,7 +8,7 @@
 - [Machine Release Feed](https://play.spacecorps.tech/release.json)
 - [Play in the Browser](https://web.spacecorps.xyz/) (early web version, not the main way to play; needs a desktop browser with WebGPU or WebGL2, tested only in Chrome on a computer, no gamepad, first load about 80 MB; current address in https://play.spacecorps.tech/web.json)
 - [Pricing](https://play.spacecorps.tech/pricing.md): free to play; optional Premium (USD 14.99 for 30 days or USD 9.99/month), page: https://play.spacecorps.tech/premium/
-- [Patch Notes (every release, newest first)](https://play.spacecorps.tech/patchnotes.md) (HTML: https://play.spacecorps.tech/patchnotes.html, JSON: https://play.spacecorps.tech/patchnotes.json)
+- [Patch Notes (every release, newest first)](https://play.spacecorps.tech/patchnotes.md) (HTML: https://play.spacecorps.tech/patchnotes.html, JSON: https://play.spacecorps.tech/patchnotes.json), RSS: https://play.spacecorps.tech/patchnotes/feed.xml
 - [Game Wiki & Pilot Codex](https://play.spacecorps.tech/wiki.html) (JSON: https://play.spacecorps.tech/wiki.json, Raw Markdown: https://play.spacecorps.tech/wiki/)
 - [Sitemap](https://play.spacecorps.tech/sitemap.xml)
 - [GitHub Releases](https://github.com/SpaceCorps/play/releases)

@@ -12,6 +12,9 @@ Markdown twin (`Accept: text/markdown`, `?mode=agent`, `page.html.md`), a Markdo
 headers. `.github/workflows/site-image.yml` builds the image and checks those answers. The game itself is developed in a private repository; releases are built and
 published from there with `scripts/release-local.sh` and `scripts/publish-release.sh`, which
 also update `release.json` (version, sizes and SHA-256 of every package) that the page reads.
+After a release adds a `patchnotes-vX.Y.Z.html` page and its entry in `patchnotes.json`, run
+`python3 scripts/build-patchnotes-seo.py`: it lists every patch-notes page in `sitemap.xml` (between the
+`patchnotes:begin` and `patchnotes:end` markers) and rewrites the RSS feed `patchnotes/feed.xml`.
 
 | file | |
 |---|---|
