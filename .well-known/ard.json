@@ -17,19 +17,7 @@
         "verify SpaceCorps 2027 release sha256 checksum",
         "SpaceCorps 2027 Linux AppImage download",
         "latest SpaceCorps 2027 Windows release"
-      ],
-      "trustManifest": {
-        "identity": {
-          "type": "domain",
-          "domain": "play.spacecorps.tech"
-        },
-        "attestations": [
-          {
-            "type": "repository",
-            "url": "https://github.com/spacecorps/play"
-          }
-        ]
-      }
+      ]
     },
     {
       "identifier": "urn:air:play.spacecorps.tech:agent-manual",
@@ -46,19 +34,7 @@
         "how to install SpaceCorps 2027 on Linux without fuse",
         "remove macos quarantine for SpaceCorps 2027",
         "SpaceCorps 2027 system requirements"
-      ],
-      "trustManifest": {
-        "identity": {
-          "type": "domain",
-          "domain": "play.spacecorps.tech"
-        },
-        "attestations": [
-          {
-            "type": "repository",
-            "url": "https://github.com/spacecorps/play"
-          }
-        ]
-      }
+      ]
     },
     {
       "identifier": "urn:air:play.spacecorps.tech:skill:spacecorps-2027",
