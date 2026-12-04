@@ -111,4 +111,8 @@
   <url>
     <loc>https://play.spacecorps.tech/terms/</loc>
   </url>
+<!-- daily:begin -->
+  <url><loc>https://play.spacecorps.tech/daily/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://play.spacecorps.tech/daily/2026-12-04-black-hole/</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
+<!-- daily:end -->
 </urlset>
