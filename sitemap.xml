@@ -115,4 +115,59 @@
   <url><loc>https://play.spacecorps.tech/daily/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://play.spacecorps.tech/daily/2026-12-04-black-hole/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/daily/2026-12-04-black-hole.webp</image:loc><image:caption>The ray-traced black hole in SpaceCorps 2027: a black shadow with a thin white photon ring inside a bent orange accretion disk, with a grey planet and tumbling asteroids pulled around it</image:caption></image:image></url>
 <!-- daily:end -->
+<!-- patchnotes:begin -->
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.14.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.13.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.12.html</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.11.html</loc><lastmod>2026-11-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.10.html</loc><lastmod>2026-11-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.9.html</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.8.html</loc><lastmod>2026-11-17</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.7.html</loc><lastmod>2026-11-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.6.html</loc><lastmod>2026-11-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.5.html</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.4.html</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.3.html</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.2.html</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.1.html</loc><lastmod>2026-11-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.5.0.html</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.27.html</loc><lastmod>2026-10-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.26.html</loc><lastmod>2026-10-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.25.html</loc><lastmod>2026-10-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.24.html</loc><lastmod>2026-10-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.23.html</loc><lastmod>2026-10-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.22.html</loc><lastmod>2026-10-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.21.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.20.html</loc><lastmod>2026-10-10</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.19.html</loc><lastmod>2026-10-10</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.18.html</loc><lastmod>2026-10-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.17.html</loc><lastmod>2026-10-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.16.html</loc><lastmod>2026-10-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.15.html</loc><lastmod>2026-10-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.14.html</loc><lastmod>2026-10-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.13.html</loc><lastmod>2026-10-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.12.html</loc><lastmod>2026-10-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.11.html</loc><lastmod>2026-10-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.10.html</loc><lastmod>2026-10-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.9.html</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.8.html</loc><lastmod>2026-10-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.7.html</loc><lastmod>2026-10-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.6.html</loc><lastmod>2026-10-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.5.html</loc><lastmod>2026-10-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.4.html</loc><lastmod>2026-09-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.3.html</loc><lastmod>2026-09-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.2.html</loc><lastmod>2026-09-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.1.html</loc><lastmod>2026-09-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.4.0.html</loc><lastmod>2026-09-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.3.4.html</loc><lastmod>2026-09-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.3.3.html</loc><lastmod>2026-09-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.3.2.html</loc><lastmod>2026-09-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.3.1.html</loc><lastmod>2026-09-27</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.3.0.html</loc><lastmod>2026-09-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.2.3.html</loc><lastmod>2026-09-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.2.2.html</loc><lastmod>2026-09-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.2.1.html</loc><lastmod>2026-09-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.2.0.html</loc><lastmod>2026-09-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://play.spacecorps.tech/patchnotes-v0.1.0.html</loc><lastmod>2026-09-25</lastmod><priority>0.6</priority></url>
+<!-- patchnotes:end -->
 </urlset>
