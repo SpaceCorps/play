@@ -5,8 +5,11 @@ The download page of **SpaceCorps 2027**, a space MMO for macOS, Windows and Lin
 
 Get the game from the page, or straight from the [latest release](https://github.com/SpaceCorps/play/releases/latest).
 
-This repository holds only the static site (GitHub Pages, `main` branch, no build step) and the
-release packages. The game itself is developed in a private repository; releases are built and
+This repository holds only the static site (`main` branch, no build step) and the
+release packages. The site is served by Caddy in a Docker image on Sliplane (`Dockerfile`,
+`deploy/Caddyfile`), which adds what GitHub Pages cannot: Markdown for agents at every page with a
+Markdown twin (`Accept: text/markdown`, `?mode=agent`, `page.html.md`), a Markdown 404 and `Link`
+headers. `.github/workflows/site-image.yml` builds the image and checks those answers. The game itself is developed in a private repository; releases are built and
 published from there with `scripts/release-local.sh` and `scripts/publish-release.sh`, which
 also update `release.json` (version, sizes and SHA-256 of every package) that the page reads.
 
