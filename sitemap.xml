@@ -113,6 +113,6 @@
   </url>
 <!-- daily:begin -->
   <url><loc>https://play.spacecorps.tech/daily/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://play.spacecorps.tech/daily/2026-12-04-black-hole/</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://play.spacecorps.tech/daily/2026-12-04-black-hole/</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/daily/2026-12-04-black-hole.webp</image:loc><image:caption>The ray-traced black hole in SpaceCorps 2027: a black shadow with a thin white photon ring inside a bent orange accretion disk, with a grey planet and tumbling asteroids pulled around it</image:caption></image:image></url>
 <!-- daily:end -->
 </urlset>

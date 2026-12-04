@@ -108,5 +108,5 @@ adb install SpaceCorps2027-android-aarch64.apk
 - **Privacy Standard:** No ads, no third-party analytics and no tracking cookies. The game server keeps simple usage counts; see the Privacy Policy.
 
 <!-- daily:begin -->
-Daily screenshots (real in-game frames, one a day): https://play.spacecorps.tech/daily/index.md
+Daily screenshots and the story behind each feature (one real in-game frame a day): https://play.spacecorps.tech/daily/index.md
 <!-- daily:end -->
