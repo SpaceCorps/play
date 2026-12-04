@@ -1,0 +1,40 @@
+name: Site image
+
+# The image Sliplane runs for play.spacecorps.tech (Dockerfile, deploy/Caddyfile): build it and check the answers
+# the site needs (pages, Markdown for agents, a real 404 in two forms, discovery headers).
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t spacecorps-play .
+      - name: Smoke test
+        run: |
+          docker run -d --name site -p 8080:80 spacecorps-play
+          B=http://127.0.0.1:8080
+          for i in $(seq 1 20); do curl -fsS $B/healthz && break || sleep 1; done
+          curl -fsS $B/ | grep -q "SpaceCorps 2027"
+          curl -fsS -D - -o /dev/null $B/ | grep -qi '^link: .*rel="sitemap"'
+          curl -fsS -D - -o /dev/null -H 'Accept: text/markdown' $B/ | grep -qi '^content-type: text/markdown'
+          curl -fsS -D - -o /dev/null -H 'Accept: text/html' $B/ | grep -qi '^content-type: text/html'
+          curl -fsS "$B/?mode=agent" | grep -q '^title:'
+          curl -fsS -H 'Accept: text/markdown' $B/patchnotes.html | grep -q '^title:'
+          curl -fsS -H 'Accept: text/markdown' $B/about/ | grep -q '^# About'
+          curl -fsS $B/patchnotes.html.md | grep -q '^title:'
+          curl -fsS -D - -o /dev/null -A 'Claude-User/1.0' -H 'Accept: */*' $B/contact/ | grep -qi '^content-type: text/markdown'
+          test "$(curl -s -o /dev/null -w '%{http_code} %{content_type}' $B/nope)" = "404 text/html; charset=utf-8"
+          test "$(curl -s -o /dev/null -w '%{http_code} %{content_type}' -H 'Accept: text/markdown' $B/nope)" = "404 text/markdown; charset=utf-8"
+          test "$(curl -s -o /dev/null -w '%{http_code}' $B/scripts/build-wiki.py)" = "404"
+          curl -fsS -D - -o /dev/null $B/.well-known/ard.json | grep -qi '^content-type: application/json'
+          for p in /release.json /llms.txt /sitemap.xml /robots.txt /privacy/ /terms/ /status/ /premium/ /wiki.html /patchnotes-v0.5.14.html; do
+            test "$(curl -s -o /dev/null -w '%{http_code}' $B$p)" = "200" || { echo "FAIL $p"; exit 1; }
+          done
+          docker rm -f site

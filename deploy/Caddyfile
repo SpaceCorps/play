@@ -1,0 +1,124 @@
+# play.spacecorps.tech: the static files of this repository, served by Caddy on Sliplane (TLS ends at Sliplane).
+# Replaces GitHub Pages so the site can send headers: Markdown for agents, a Markdown 404, Link headers and
+# content types for /.well-known. The handle blocks are mutually exclusive and checked in order.
+{
+	auto_https off
+	admin off
+}
+
+(static_headers) {
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options SAMEORIGIN
+		Link "</sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </release.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/ard.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/agent-skills/index.json>; rel=\"describedby\"; type=\"application/json\""
+		+Vary Accept
+	}
+}
+
+(markdown_response) {
+	root * /srv
+	encode zstd gzip
+	import static_headers
+	header +Vary User-Agent
+	header Content-Type "text/markdown; charset=utf-8"
+	file_server
+}
+
+:80 {
+	handle /healthz {
+		respond "ok" 200
+	}
+
+	@www host www.play.spacecorps.tech
+	handle @www {
+		redir https://play.spacecorps.tech{uri} permanent
+	}
+
+	# Markdown for agents. The twin of a page: / -> /index.md, /about/ -> /about/index.md,
+	# /patchnotes.html -> /patchnotes.md, /patchnotes-v0.5.14.html -> /patchnotes/v0.5.14.md. It is served
+	#  - to a request with Accept: text/markdown (Vary: Accept), or to an AI agent that fetches for a person
+	#    (Claude-User, ChatGPT-User, Perplexity-User and others) and does not ask for HTML;
+	#  - for ?mode=agent;
+	#  - at the page's address plus .md (/patchnotes.html.md).
+	# A page without a twin (the wiki, the release pages) stays HTML.
+	@release_md {
+		path_regexp release ^/patchnotes-(v[0-9.]+)\.html$
+		header Accept *text/markdown*
+	}
+	handle @release_md {
+		rewrite * /patchnotes/{re.release.1}.md
+		import markdown_response
+	}
+	@wants_md {
+		not path /.well-known/*
+		file {
+			root /srv
+			try_files {http.request.uri.path.dir}{http.request.uri.path.file.base}.md {path}index.md
+		}
+		expression `header({'Accept': '*text/markdown*'}) || query({'mode': 'agent'}) || (header_regexp('User-Agent', '(?i)(Claude-User|ChatGPT-User|Perplexity-User|MistralAI-User|DuckAssistBot)') && !header({'Accept': '*text/html*'}))`
+	}
+	handle @wants_md {
+		rewrite * {file_match.relative}
+		import markdown_response
+	}
+	@html_md path_regexp html_md ^(.+)\.html\.md$
+	handle @html_md {
+		rewrite * {re.html_md.1}.md
+		import markdown_response
+	}
+
+	handle /.well-known/* {
+		root * /srv
+		import static_headers
+		header Access-Control-Allow-Origin *
+		@json path *.json
+		header @json Content-Type "application/json; charset=utf-8"
+		@md path *.md
+		header @md Content-Type "text/markdown; charset=utf-8"
+		file_server
+	}
+
+	handle {
+		root * /srv
+		encode zstd gzip
+		import static_headers
+		header +Vary User-Agent
+
+		@text path *.txt
+		header @text Content-Type "text/plain; charset=utf-8"
+		@md path *.md
+		header @md Content-Type "text/markdown; charset=utf-8"
+		@json path /release.json /web.json /patchnotes.json /wiki.json
+		header @json Access-Control-Allow-Origin *
+
+		@img path /img/* /brand/*
+		header @img Cache-Control "public, max-age=604800"
+		@pages path *.html */
+		header @pages Cache-Control "public, max-age=300, must-revalidate"
+
+		# Repository files that are not part of the site.
+		@private path /scripts/* /deploy/* /Dockerfile /README.md /CNAME /.git/* /.github/*
+		respond @private 404
+
+		file_server
+	}
+
+	# Not found: the HTML page, or its Markdown version for an agent that asked for Markdown. The status stays 404.
+	handle_errors {
+		@md_404 header Accept *text/markdown*
+		handle @md_404 {
+			rewrite * /404.md
+			root * /srv
+			header Content-Type "text/markdown; charset=utf-8"
+			header Vary Accept
+			file_server
+		}
+		handle {
+			rewrite * /404.html
+			root * /srv
+			header Vary Accept
+			file_server
+		}
+	}
+}
