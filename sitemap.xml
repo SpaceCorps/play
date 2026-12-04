@@ -103,6 +103,12 @@
     <loc>https://play.spacecorps.tech/privacy/</loc>
   </url>
   <url>
+    <loc>https://play.spacecorps.tech/about/</loc>
+  </url>
+  <url>
+    <loc>https://play.spacecorps.tech/contact/</loc>
+  </url>
+  <url>
     <loc>https://play.spacecorps.tech/terms/</loc>
   </url>
 </urlset>

@@ -1,9 +1,0 @@
-{
-  "resource": "https://play.spacecorps.tech/",
-  "resource_name": "SpaceCorps 2027 Play",
-  "resource_logo_uri": "https://play.spacecorps.tech/favicon.svg",
-  "authorization_servers": ["https://spacecorps.github.io/"],
-  "scopes_supported": ["read", "write"],
-  "bearer_methods_supported": ["header"],
-  "resource_documentation": "https://spacecorps.github.io/auth.md"
-}

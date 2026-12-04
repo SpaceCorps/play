@@ -9,7 +9,7 @@
 - Patch Notes: https://play.spacecorps.tech/patchnotes.md (JSON: https://play.spacecorps.tech/patchnotes.json)
 - Pilot Codex & Game Wiki: https://play.spacecorps.tech/wiki.html (JSON: https://play.spacecorps.tech/wiki.json, Raw Markdown: https://play.spacecorps.tech/wiki/)
 - Sitemap: https://play.spacecorps.tech/sitemap.xml
-- Organization Apex: https://spacecorps.github.io/
+- Company: https://spacecorps.tech/
 
 ---
 

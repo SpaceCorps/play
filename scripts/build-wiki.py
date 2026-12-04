@@ -1207,8 +1207,6 @@ PAGE = r"""<!doctype html>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@SpaceCorps">
-<meta name="twitter:creator" content="@SpaceCorps">
 <meta name="twitter:title" content="SpaceCorps 2027 · Game Wiki &amp; Pilot Codex">
 <meta name="twitter:description" content="The game's own wiki: ship specifications, mechanics, aliens, weapons and the Skylab, rebuilt at every release.">
 <meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg">
@@ -1674,7 +1672,7 @@ PAGE = r"""<!doctype html>
           "@type": "ListItem",
           "position": 1,
           "name": "SpaceCorps",
-          "item": "https://spacecorps.github.io/"
+          "item": "https://spacecorps.tech/"
         },
         {
           "@type": "ListItem",
@@ -1704,12 +1702,12 @@ PAGE = r"""<!doctype html>
       "author": {
         "@type": "Organization",
         "name": "SpaceCorps",
-        "url": "https://spacecorps.github.io/"
+        "url": "https://spacecorps.tech/"
       },
       "publisher": {
         "@type": "Organization",
         "name": "SpaceCorps",
-        "url": "https://spacecorps.github.io/",
+        "url": "https://spacecorps.tech/",
         "logo": "https://play.spacecorps.tech/img/icon-128.png"
       }
     }
@@ -1848,7 +1846,7 @@ if (typeof document !== 'undefined') {
       <a href="https://github.com/SpaceCorps/play">GitHub</a>
       <a href="wiki.json">wiki.json</a>
       <a href="llms.txt">llms.txt</a>
-      <a href="https://spacecorps.github.io/">SpaceCorps Hub</a>
+      <a href="https://spacecorps.tech/">SpaceCorps Hub</a>
     </nav>
     <p class="footer-note" data-i18n="footer.note">Built on the Space3d engine. No cookies, no trackers. Articles programmatically synced from base game assets/wiki.</p>
   </div>
