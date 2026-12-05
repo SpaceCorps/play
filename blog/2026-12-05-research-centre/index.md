@@ -79,6 +79,8 @@ The idea of science as slow, patient work has a real counterpart in space agenci
 
 ## Watch it
 
+[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+
 For the game itself in motion, see the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html) and its [short video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22. It shows the game in flight, not the Research view.
 
 ## Questions pilots ask

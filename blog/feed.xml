@@ -27,6 +27,7 @@
 <p>Speed in SpaceCorps decides what you can leave behind. A Seeker flies at 120, so a Storm with a base speed of 350 can break off a fight with it at will, and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Speed.md">Speed wiki article</a> explains the formula that adds engines, thrusters and bonuses on top of the base.</p>
 <p>Real spacecraft face the opposite problem. The <a href="https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation">Tsiolkovsky rocket equation</a> says that the more speed change a ship wants, the more of its mass must be fuel, and the budget for such changes is called <a href="https://en.wikipedia.org/wiki/Delta-v">delta-v</a>. In the game, the Storm gets its speed from its drive instead, and it pays in hull.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>Footage of the real game is in the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a>, with a <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video of the game in flight</a>. It was captured in version 0.4.22, so it is not the Storm of today.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="is-the-storm-worth-it-if-it-loses-one-on-one-to-a-wraith">Is the Storm worth it if it loses one on one to a Wraith?</h3>
@@ -64,6 +65,7 @@
 <h2 id="how-does-the-skylab-help-my-ships">How does the Skylab help my ships?</h2>
 <p>Almost everything that makes your ships better passes through it. The <a href="https://play.spacecorps.tech/blog/2026-12-05-ironclad/">Ironclad</a> and the <a href="https://play.spacecorps.tech/blog/2026-12-05-storm/">Storm</a> need research in the Centre; their hull plate slots are researched there too; and the Extra Slots CPUs are made from research. Ten Station missions in Mission Control walk you through the first steps (see <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Quests.md">Quests</a>).</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For the game in motion, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a> and its <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video</a>. It was captured in version 0.4.22, so the station there is the earlier one and the video is of the game in flight rather than the Skylab.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="does-the-skylab-work-when-i-am-offline">Does the Skylab work when I am offline?</h3>
@@ -101,6 +103,7 @@
 <p>&quot;Return to Base&quot; on the death screen brings you back at base, as always, with the same hull. If the game closes before you choose, you revive the ship for free in the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Hangar.md">Hangar</a>: you are at your base, with the same hull and no shield. A destroyed ship leaves no wreck and no cargo box, since <a href="https://play.spacecorps.tech/patchnotes-v0.4.2.html">version 0.4.2</a>.</p>
 <p>Death in a game is a design choice, and games differ in what it costs: some remove the character for good, a mode called <a href="https://en.wikipedia.org/wiki/Permadeath">permadeath</a>, while most let you <a href="https://en.wikipedia.org/wiki/Spawning_(video_games">respawn</a>). SpaceCorps takes the second road and gives you the choice of where. Standing at a place others know you will respawn invites <a href="https://en.wikipedia.org/wiki/Spawn_camping">spawn camping</a>, which is why the protection and the locks exist.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For the game in motion, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a> and its <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video</a>, captured in version 0.4.22. It shows flight, not the death screen.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="do-i-lose-items-when-my-ship-is-destroyed">Do I lose items when my ship is destroyed?</h3>
@@ -143,6 +146,7 @@
 <p>No. The wipe keeps your technologies, the science in the tank, the Dark Matter plugged in, a research under way and the boost. When research first came into the game, every pilot also received the technology of each item they already held. An item that reaches you later as a gift or reward does not unlock its technology, with a few exceptions that the wiki lists.</p>
 <p>The idea of science as slow, patient work has a real counterpart in space agencies. NASA lists the many experiments run on the <a href="https://www.nasa.gov/international-space-station/">International Space Station</a>, and the Wikipedia article on <a href="https://en.wikipedia.org/wiki/Research_and_development">research and development</a> describes the same idea of turning resources into new technology.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For the game itself in motion, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a> and its <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video</a>, captured in version 0.4.22. It shows the game in flight, not the Research view.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="do-i-need-to-stay-logged-in-for-research-to-finish">Do I need to stay logged in for research to finish?</h3>
@@ -178,6 +182,7 @@
 <h2 id="how-do-the-n-u-k-e-and-the-n-i-k-e-differ">How do the N.U.K.E. and the N.I.K.E. differ?</h2>
 <p>They are the two craft-only rockets, and they roll between 90 and 100 percent of their top number. The N.I.K.E. is a single-target rocket with 67,500 to 75,000 damage and 35 percent shield penetration, and it hits the first ship it touches. The N.U.K.E. trades that precision for a blast. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md">Dark Matter wiki article</a> shows why the N.I.K.E. matters to the economy.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>The launch post of the game, <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 is out</a>, carries a <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video of the game</a> captured in version 0.4.22. It shows the game in flight, not a N.U.K.E. blast, which is easiest to see yourself.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="can-a-n-u-k-e-one-shot-another-pilot">Can a N.U.K.E. one-shot another pilot?</h3>
@@ -216,6 +221,7 @@
 <h2 id="extra-slots-and-the-skylab">Extra slots and the Skylab</h2>
 <p>The Ironclad has 3 extra slots of its own. The Extra Slots CPUs you install in your Skylab add 3, 5 and 7 on top, so an Ironclad can have 6, 8 and 10 extra slots in all. You research and make them like any other item: see the <a href="https://play.spacecorps.tech/wiki/06-Items/Extras.md">Extras wiki article</a>, and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Skylab.md">Skylab wiki article</a> for the station that hosts the Research Centre.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For footage of the real game, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a>, which carries a <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video of the game</a>. It was captured in version 0.4.22 and shows the game in flight, not the Ironclad specifically.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="is-the-ironclad-too-slow-to-be-useful">Is the Ironclad too slow to be useful?</h3>
@@ -256,6 +262,7 @@
 <h2 id="why-play-in-a-group-at-all">Why play in a group at all?</h2>
 <p>Because some fights are not for one ship. A Boss Seeker and its slaves heal faster than a single new pilot hits, according to the <a href="https://play.spacecorps.tech/wiki/05-Swarms/Seeker-Swarm.md">Seeker Swarm wiki article</a>; two pilots take it down in about a minute. A group also gives you a quiet way to learn what is going on in a sector: a mate&#x27;s target and bars are always in view. The <a href="https://play.spacecorps.tech/blog/2026-12-05-ironclad/">Ironclad</a> is the classic ship to put in front of a group, and the Danger Sector at the centre of the map, with the <a href="https://play.spacecorps.tech/blog/2026-12-04-black-hole/">black hole</a>, is where groups matter most. The general idea has a name in games, the <a href="https://en.wikipedia.org/wiki/Party_(video_games">party</a>), and SpaceCorps is one of the many <a href="https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game">MMORPGs</a> built around it.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For the game in motion, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a> and its <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video</a>, captured in version 0.4.22. It shows the game in flight, not the Group window.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="how-many-pilots-fit-in-a-group">How many pilots fit in a group?</h3>
@@ -295,6 +302,7 @@
 <p>Because it shows where you can be hit. In Alpha, pilots may fight only in x-4 and the Danger Sectors, in Beta everywhere except x-1, and in Gamma everywhere. The map colours the sectors by your world&#x27;s rule, so a glance tells you what you are about to enter. In a group you stay safe from your mates whatever company they fly for: see the <a href="https://play.spacecorps.tech/blog/2026-12-05-groups/">Groups article</a>. The ship you take matters too: the slow, heavy <a href="https://play.spacecorps.tech/blog/2026-12-05-ironclad/">Ironclad</a> and the fast <a href="https://play.spacecorps.tech/blog/2026-12-05-storm/">Storm</a> are made for very different trips.</p>
 <p>Real navigators use <a href="https://en.wikipedia.org/wiki/Star_chart">star charts</a> for the same reason: a map is a decision aid. The jump gates are fiction; the idea of a <a href="https://en.wikipedia.org/wiki/Wormhole">wormhole</a> as a shortcut between two places is a theoretical one from physics.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For the game in motion, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a> and its <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video</a>, captured in version 0.4.22. It shows flight in the sectors rather than the map window.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="which-key-opens-the-galaxy-map">Which key opens the galaxy map?</h3>
@@ -335,6 +343,7 @@
 <h2 id="what-did-the-forge-replace">What did the Forge replace?</h2>
 <p>The old Fusion Chamber, which needed five identical items and left the result to a 25 percent roll. <a href="https://play.spacecorps.tech/patchnotes-v0.4.3.html">Version 0.4.3</a> swapped it for the Forge: gear made before keeps the buffs it has, and a tier-up can fail. The idea of making metal stronger by working it is old: see Wikipedia on the <a href="https://en.wikipedia.org/wiki/Forge">forge</a> and the <a href="https://en.wikipedia.org/wiki/Blacksmith">blacksmith</a> who uses it.</p>
 <h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <p>For the game itself in motion, see the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 launch post</a> and its <a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">short video</a>, captured in version 0.4.22. It shows flight, not the Forge page.</p>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="can-a-tier-up-destroy-my-item">Can a tier-up destroy my item?</h3>
@@ -377,6 +386,9 @@
 <p>Dark Matter is what the late game asks for. It presses into Dark Matter Plates, it raises items through the <a href="https://play.spacecorps.tech/wiki/06-Items/Forge.md">Forge</a>, and it unlocks the top of the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Research.md">Research Centre</a>&#x27;s technology tree. The rockets that feed the hole are covered in the <a href="https://play.spacecorps.tech/wiki/06-Items/Rockets.md">Rockets wiki article</a>. The whole path is in the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md">Dark Matter wiki article</a>.</p>
 <h2 id="it-grows-before-the-wipe">It grows before the wipe</h2>
 <p>The black hole is not the same size all season. In the last 72 hours before each season&#x27;s Universe Wipe it starts to grow, and from 24 hours before the wipe it is 1.8 times its size: the event horizon, the pull and the radiation all reach 1.8 times as far. It is not stronger, it is wider, and a ship needs 1.8 times as long to cross it. A countdown card on the Dashboard tells you when the wipe comes.</p>
+<h2 id="watch-it">Watch it</h2>
+<p>For the game in motion, here is the SpaceCorps 2027 gameplay video. It shows general play, not this feature alone; the <a href="https://spacecorps.tech/blog/spacecorps-2027.html">launch post</a> tells the story behind it.</p>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
 <h2 id="questions-pilots-ask">Questions pilots ask</h2>
 <h3 id="can-i-survive-going-into-the-black-hole">Can I survive going into the black hole?</h3>
 <p>No. Reaching the event horizon destroys any ship at once. Before that, you can survive the radiation for a while and still escape if you stay outside your point of no return, which is why speed and Afterburner matter.</p>

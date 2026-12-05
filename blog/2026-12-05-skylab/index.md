@@ -65,6 +65,8 @@ Almost everything that makes your ships better passes through it. The [Ironclad]
 
 ## Watch it
 
+[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+
 For the game in motion, see the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html) and its [short video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4). It was captured in version 0.4.22, so the station there is the earlier one and the video is of the game in flight rather than the Skylab.
 
 ## Questions pilots ask

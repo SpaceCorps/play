@@ -80,6 +80,12 @@ Dark Matter is what the late game asks for. It presses into Dark Matter Plates, 
 
 The black hole is not the same size all season. In the last 72 hours before each season's Universe Wipe it starts to grow, and from 24 hours before the wipe it is 1.8 times its size: the event horizon, the pull and the radiation all reach 1.8 times as far. It is not stronger, it is wider, and a ship needs 1.8 times as long to cross it. A countdown card on the Dashboard tells you when the wipe comes.
 
+## Watch it
+
+For the game in motion, here is the SpaceCorps 2027 gameplay video. It shows general play, not this feature alone; the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html) tells the story behind it.
+
+[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+
 ## Questions pilots ask
 
 ### Can I survive going into the black hole?
