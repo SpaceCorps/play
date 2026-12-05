@@ -100,6 +100,7 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [The Storm: Fastest Ship in SpaceCorps, 15 Lasers](https://play.spacecorps.tech/blog/2026-12-05-storm/)
 - [The Ironclad: SpaceCorps' 500,000 HP Tank Ship](https://play.spacecorps.tech/blog/2026-12-05-ironclad/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

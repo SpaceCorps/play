@@ -63,7 +63,7 @@ A design is the Ironclad with a few numbers changed on purpose. You research one
 | Ironclad DUMA | +20% base hull, -20 base speed, -3 laser slots, +10% shield absorption, Focus Fire | 600,000 | 80 | 5 |
 | Ironclad TITANIC | +2 laser slots, +1 core slot, +20% shields, +20% model size, Blink | 500,000 | 100 | 10 |
 
-DUMA goes all the way to a wall: the most hull of any design in the game's table and the slowest speed, with five lasers and the Focus Fire ability. TITANIC goes the other way and turns the Ironclad into a ship that shoots: ten lasers, a bigger shield and a Blink ability, with the same hull. The v0.4.16 notes give the price of the conversion as 5,000 Thulium for DUMA and 19,000 Thulium for TITANIC. All designs are listed on the [Ship Designs wiki page](https://play.spacecorps.tech/wiki/03-Mechanics/Ship-Designs.md), with the [Abilities wiki page](https://play.spacecorps.tech/wiki/03-Mechanics/Abilities.md) for what Blink and Focus Fire do.
+DUMA goes all the way to a wall: the most hull of any design in the game's table and the slowest speed, with five lasers and the Focus Fire ability. TITANIC goes the other way and turns the Ironclad into a ship that shoots: ten lasers, a bigger shield and a Blink ability, with the same hull. The conversion itself costs 100,000 Thulium for either design, plus materials: for DUMA 9 Dark Matter Plates, 50 Ship Fragments, 100 Reinforced Hull Plates, 15 Power Cores and 5 Ancient Control Units, and for TITANIC the same except 24 Dark Matter Plates. All designs are listed on the [Ship Designs wiki page](https://play.spacecorps.tech/wiki/03-Mechanics/Ship-Designs.md), with the [Abilities wiki page](https://play.spacecorps.tech/wiki/03-Mechanics/Abilities.md) for what Blink and Focus Fire do.
 
 ![The Ironclad of SpaceCorps 2027 seen from the side in the Hangar: a long grey and white hull with a rear engine, a cockpit canopy and a gun, above the combat stats](https://play.spacecorps.tech/img/blog/ironclad-3.webp)
 
@@ -95,6 +95,7 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [The Storm: Fastest Ship in SpaceCorps, 15 Lasers](https://play.spacecorps.tech/blog/2026-12-05-storm/)
 - [The SpaceCorps Black Hole: A Ray-Traced Gravity Well](https://play.spacecorps.tech/blog/2026-12-04-black-hole/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
