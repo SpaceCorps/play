@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Savaş -->
 # Savaş mekaniği {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Her salvonun kritik vuruş olma şansı vardır.
 
 Son olarak, nihai hasar çıktısını elde etmek için genel çarpanlar (aktif boosterlar, örneğin Laser Damage Booster etkisi olan +%10, ya da x2, x3, x4 gibi lazer cephanesi çarpanları) uygulanır:
 - Formül: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- Kuşanılmış bir [dron formasyonu](/wiki/03-Mechanics/Formations.md) nihai hasarı bir kez daha çarpabilir: örneğin Auger +%21 lazer hasarı, Gyre −%11 ve uzaylılara karşı Culler +%12 (ayrı bir çarpandır, booster yüzdesinin parçası değildir).
+- Kuşanılmış bir [dron formasyonu](/wiki/03-Mechanics/Formations.md) nihai hasarı bir kez daha çarpabilir: örneğin Auger +%21 lazer hasarı, Gyre −%11 ve uzaylılara karşı Culler +%16 (ayrı bir çarpandır, booster yüzdesinin parçası değildir).
 - Bir pilotun [Lazer teknolojisi](#laser-tech) salvoyu bir kez daha çarpar: temel hasarı ve onunla birlikte kritik vuruşun sabit hasarını.
 - **Siphon Battery** cephanesinin çarpanı x1, ama hedefi farklı: hasarı yalnızca hedefin kalkanından düşer (soğurma ne olursa olsun asla gövdeden değil) ve senin kendi kalkanına, en fazla maksimumuna kadar geçer. Bkz. [Lazerler ve cephane](/wiki/06-Items/Lasers.md).
 - **Dark Matter Ammo** (0.5.0) salvonun kendisini değiştirir: Dark Matter Ammo I çarpanını (x1,5 ile x5) her salvoda yeniden belirler, Dark Matter Ammo II ise yalnızca 1,5 saniyede bir x6 ile vurur ve hedefinin kalkanının aldığı hasarın dörtte birini sana verir. **Antimatter Battery** cephanesi hedefin soğurmasının %20’sini deler. Bkz. [Antimatter ve Dark Matter cephanesi](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ Gelen hasar, kalkanlar ile gövde puanları arasında geminin **ortalama soğurm
 - **Kalkan delme** doğrudan roketlerden (%10 ile %35) ve x3 ile x4 lazer cephanesinden (%5 ve %10) gelir; uzaylılarda yoktur. Soğurması %100’ü aşan bir gemi (diyelim %112), farka (orada %12) kadar delmeye karşı bir vuruşun tamamını tutar. Atıcının lazerlerine takılı Penetration Amp eşyaları (yuva başına +%7 ile +%25) ve bir dron formasyonu buna eklenir ve toplamı hiçbir şey sınırlamaz.
 - Payı için fazla düşük kalan bir kalkan farkı gövde puanına aktarır; kalkanlar tamamen bittiyse kalan tüm hasar (**%100**) gövde puanına vurur.
 - Uzaylıların soğurma özelliği yoktur: kalkanları her vuruşun %80 kadarını alır (vuruşun delmesi düşülür), gövdeleri geri kalanını. Deep Void’in yaratıkları istisnadır: kalkanları %90 alır.
-- **Dron formasyonları.** Rampart soğurmanı %17 artırır (Shrike %10 azaltır), Asterism, sana gelen her doğrudan vuruşun %7 şansla hiç hasar vermemesini sağlar (süzülen bir “Iska” görünür) ve isabet eden vuruşlar her zamanki gibi kalkan ile gövde arasında bölüşülür. Gemini (+15 puan) kendi cephanene ve doğrudan roketlerine kalkan delme ekler, Stiletto (+35 puan roket delmesi) yalnızca doğrudan roketlere ekler, sınır yoktur ([Dron formasyonları](/wiki/03-Mechanics/Formations.md)). Bir lazer için amfileri de sayılır.
+- **Dron formasyonları.** Rampart soğurmanı %17 artırır (Shrike %10 azaltır), Asterism, sana gelen her doğrudan vuruşun %7 şansla hiç hasar vermemesini sağlar (süzülen bir “Iska” görünür) ve isabet eden vuruşlar her zamanki gibi kalkan ile gövde arasında bölüşülür. Gemini (+12 puan) kendi cephanene ve doğrudan roketlerine kalkan delme ekler, Stiletto (+25 puan roket delmesi) yalnızca doğrudan roketlere ekler, sınır yoktur ([Dron formasyonları](/wiki/03-Mechanics/Formations.md)). Bir lazer için amfileri de sayılır.
 
 ### 2. Güvenli bölge bağışıklığı {#2-safe-zone-immunity}
 

@@ -1,15 +1,15 @@
-<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
+<!-- wiki-i18n source: e83679b33cf09591 -->
 <!-- wiki-i18n title: Logros -->
 # Logros {#achievements}
 
-Los logros son las metas de toda la carrera de un piloto: destruir a tu primer alienígena, alcanzar el nivel 21, tener mil millones de créditos, sobrevivir a un reinicio. El juego los cuenta por ti. Hay **65**, repartidos en **8** grupos y **5** categorías. Cada uno paga **una vez por cuenta, para siempre**: créditos por todos y, por la mayoría, un **título** que llevar junto a tu nombre. Un reinicio nunca te quita un logro, su recompensa ni su título.
+Los logros son las metas de toda la carrera de un piloto: destruir a tu primer alienígena, alcanzar el nivel 21, tener mil millones de créditos, sobrevivir a un reinicio. El juego los cuenta por ti. Hay **68**, repartidos en **8** grupos y **5** categorías. Cada uno paga **una vez por cuenta, para siempre**: créditos por todos y, por la mayoría, un **título** que llevar junto a tu nombre. Un reinicio nunca te quita un logro, su recompensa ni su título.
 
 **En un minuto**
 
 - Abre **Piloto › Logros** en la estación para ver cada meta, cuánto llevas y qué paga.
 - La categoría (Común, Poco común, Raro, Épico o Legendario) fija los créditos: cuanto más difícil es la meta, más alta es la categoría.
 - Cobras en el momento en que alcanzas una meta, en vuelo o en la estación. Una tarjeta muestra el logro y su recompensa, y el Registro de juego guarda una línea.
-- **5** de los 65 están ocultos: la página los muestra como tarjetas cerradas hasta que los desbloqueas. Cuentan entre los 65 y aquí no se nombran.
+- **5** de los 68 están ocultos: la página los muestra como tarjetas cerradas hasta que los desbloqueas. Cuentan entre los 68 y aquí no se nombran.
 - En la versión de Steam tus logros también aparecen en tu perfil de Steam, una vez que hayas vinculado tu cuenta (mira más abajo).
 
 ## Categorías y recompensas {#tiers-and-rewards}
@@ -18,17 +18,17 @@ Las cinco categorías pagan lo mismo por cada logro que contienen, una sola vez.
 
 | Categoría | Logros | Créditos por logro |
 | :--- | ---: | ---: |
-| Común | 11 | 50.000 |
-| Poco común | 13 | 150.000 |
-| Raro | 20 | 500.000 |
+| Común | 12 | 50.000 |
+| Poco común | 14 | 150.000 |
+| Raro | 21 | 500.000 |
 | Épico | 12 | 2.000.000 |
 | Legendario | 9 | 5.000.000 |
 
-Los 65 juntos pagan **81.500.000** créditos, una vez en la vida de un piloto.
+Los 68 juntos pagan **82.200.000** créditos, una vez en la vida de un piloto.
 
 ## Los logros {#the-achievements}
 
-Los 60 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo cuenta a lo largo de toda tu carrera.
+Los 63 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo cuenta a lo largo de toda tu carrera.
 
 ### Combate {#group-combat}
 
@@ -48,6 +48,9 @@ Los 60 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo c
 | Guardián de las puertas | Completa las cinco puertas en solitario: Alpha, Beta, Gamma, Delta y Omega. | Legendario |
 | Intocable | Completa una puerta en solitario sin perder una vida. | Raro |
 | Contra el reloj | Completa una puerta en solitario en su tiempo más corto o menos: 10, 15, 25, 35 o 50 minutos, de Alpha a Omega. | Raro |
+| Paquete sorpresa | Destruye a un alienígena que lleva una habilidad especial. | Común |
+| Rompecorazones | Interrumpe la Regeneración de un alienígena con una ráfaga de daño. | Poco común |
+| Sorpresa Delta | Destruye a un alienígena δ que lleva una habilidad especial. | Raro |
 
 ### Piloto {#group-pilot}
 
@@ -138,7 +141,7 @@ Un logro oculto que sigue bloqueado es una tarjeta cerrada, sin meta y sin barra
 
 ## Títulos {#titles}
 
-Un **título** es una línea corta de texto junto al nombre de un piloto. 32 de los 65 logros dan uno, tuyo para siempre cuando desbloqueas el logro. Los títulos también llegan al final de una temporada (tu rango, el mejor piloto de cada corporación y el piloto con más puntos PvE) y del equipo del juego, como el título **Pioneer** para todas las cuentas que existían el día del lanzamiento del juego en Steam.
+Un **título** es una línea corta de texto junto al nombre de un piloto. 32 de los 68 logros dan uno, tuyo para siempre cuando desbloqueas el logro. Los títulos también llegan al final de una temporada (tu rango, el mejor piloto de cada corporación y el piloto con más puntos PvE) y del equipo del juego, como el título **Pioneer** para todas las cuentas que existían el día del lanzamiento del juego en Steam.
 
 - Tienes muchos títulos y **llevas uno** a la vez. Lo eliges en tu **perfil de piloto** y puedes quitártelo de nuevo.
 - Tu título aparece en tu **perfil**, en las **Clasificaciones**, en la ventana de **Grupo** y cuando pasas el cursor por tu nombre en el **chat**. Desde la 0.4.27 también aparece en el mapa: una línea pequeña y tenue, del color de la rareza del título, **sobre el nombre de la nave de cada piloto**, la tuya incluida. Un título largo se corta con puntos suspensivos. En una multitud (más de ocho pilotos en la pantalla) solo tus amigos, tu objetivo y la nave que has seleccionado conservan el suyo, para que la pantalla siga siendo legible. No aparece en la ventana Objetivo ni en el minimapa.

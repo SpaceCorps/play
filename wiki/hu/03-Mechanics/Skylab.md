@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 741f6d447e64e731 -->
+<!-- wiki-i18n source: 045f260618aa6d41 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -344,7 +344,7 @@ A Trófeaterem megőrzi, amit a Skylabod lelövései hoznak, amíg át nem vesze
 
 - **Mit tart**: kreditet, Thuliumot, tapasztalatot, becsületet és a lelövések zsákmányát.
 - **A kapacitás** **zsákmánytételben** van számolva: csak a zsákmány foglal helyet. A kredit, a Thulium, a tapasztalat és a becsület egyet sem, bármennyit hoznak is a lelövések (a 0.4.27 óta; korábban egy lelövés fejpénze töltötte a termet). Az 1. szinten 1 300 tételt tart, a 20. szinten 91 000-et. Egy Seeker lelövésenként nagyjából egy tételt hoz, így a terem nagyjából tízszer lassabban telik meg, mint korábban.
-- **Tele**: a teli terem miatt a Skylab **abbahagyja a tüzelést**: semmit sem lő le, fizet vagy számol, és lőszert sem fogyaszt, amíg át nem veszed (a hajótest tovább regenerálódik). Egy üzenet, egy felugró értesítés, egy borostyánszínű **Terem tele** jelvény az állomás sávján, egy értesítés a Skylab oldalon és az oldalsáv Műhely-sorának tippje jelzi, abban a pillanatban, amikor megtelik, akkor is, amikor a Skylab úton van.
+- **Tele**: a teli terem miatt a Skylab **abbahagyja a tüzelést**: semmit sem lő le, fizet vagy számol, és lőszert sem fogyaszt, amíg át nem veszed (a hajótest tovább regenerálódik). Egy üzenet, egy felugró értesítés, egy borostyánszínű **Terem tele** jelvény az állomás sávján, egy értesítés a Skylab oldalon és az oldalsáv Skylab-sorának tippje jelzi, abban a pillanatban, amikor megtelik, akkor is, amikor a Skylab úton van.
 - **Begyűjtés** az Univerzum ablakban, leszállt hajóval: a kredit és a Thulium a számládra, a tapasztalat és a becsület a pilótádhoz, a zsákmány a készletedbe kerül. Két egyidejű begyűjtés egyszer fizet.
 - **A zsákmányt** minden lelövéshez az idegen ejtéseiből sorsolják, soha Dark Matter, Ancient Control Unit, N.I.K.E. vagy N.U.K.E. nem lehet benne. **Nem eladható**: nem adható el az [Aukción](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energia**: 20 az 1. szinten, szintenként 10%-kal növekedve. Kikapcsolható, de nem addig, amíg a Skylab úton van.
@@ -471,6 +471,8 @@ Mit mond az előnézet, a sorai sorrendjében (minden szám a szerveré, arra a 
 | **Lőszer** | mennyi ideig tart ki a tár, vagy hogy elég az egész tartózkodásra |
 | **Trófeaterem** | mennyi idő múlva telik meg, vagy hogy ezzel az ütemmel nem telik meg |
 
+**A cella kéri** értéke Betában és Gammában sokkal nagyobb, mint Alphában: az ottani idegenek 1,5-szer, illetve 2-szer olyan erősek, és a Skylabodnak okozott káruk ennek a négyzetével nő. A neki ellenálló hajótest a Mag modulod és a Védelmi modulod szintjével nő, így bármelyik magasabb szintje csökkenti ezt az értéket.
+
 A sorok fölött egy **figyelmeztetés** jelzi, ha az út semmit sem hozna: nincs mivel harcolni a cellában, nincs beszerelt lézer, a tár üres, és semmi sem tölti, nincs Trófeaterem, vagy a Védelmi modul sötét.
 
 ### Mit fizet egy út {#what-a-trip-pays}
@@ -507,7 +509,7 @@ A Skylabnak van egy **hajótestje**, egy életpontkészlete, amely **óránként
 
 - **Megsemmisült**: amikor a hajótest elfogy, a Skylab ott semmisül meg, ahol állt, abban a pillanatban, és az út véget ér. Amit a Trófeaterem tartott, az benne marad. Az állomás minden termelője megáll attól a pillanattól: a farmok, a gyűjtők, a Nyomtató, a Gyár és az Ércrakodó semmit sem termel, a Kovácsműhely nem kezd új tételt, a Kutatóközpont pedig új kutatást (a már futó tétel vagy kutatás megy tovább), és a radar szkennelései állnak.
 - **Javítás**: nyomd meg a **Javítás** gombot az Univerzum ablakban. Ingyenes, és **60 másodpercig** tart; utána a hajótest egész, és a Skylab visszakerül abba a cellába, ahol az útja kezdődött. A termelés a javítás végétől indul újra. Semmi nem vész el, csak az idő.
-- **Üzenetek**: a Skylab oldala értesítést és egy jelvényt mutat az állomás sávján, amíg a Skylab megsemmisült vagy javítás alatt áll, és az oldalsáv Műhely-sorának kártyája is jelzi.
+- **Üzenetek**: a Skylab oldala értesítést és egy jelvényt mutat az állomás sávján, amíg a Skylab megsemmisült vagy javítás alatt áll, és az oldalsáv Skylab-sorának kártyája is jelzi.
 
 ### Beszerelés és lőszer {#fits-and-ammunition}
 
@@ -695,7 +697,7 @@ Minden farmnak és gyűjtőnek van egy tárolója nagyjából 72 órányi termel
 - **Pilótaképességek**: a begyűjtés azt fizeti ki, amennyit az órák az éppen meglévő képességeiddel érnek. Az **Extraction** növeli azt, amit a farmok, a gyűjtők, a Lőszernyomtató és a Rakétagyár termel, az **Instinct** a két gyűjtő ércét még tovább növeli, a **Logistics** pedig megnöveli az Erőforrás-raktár bankjának befogadóképességét.
 - **Trófeaterem**: az Univerzum ablakban gyűjtöd be, leszállt hajóval: a kredit és a Thulium a számládra, a tapasztalat és a becsület a pilótádhoz, a zsákmány a készletedbe kerül. Megtartja, amit tart, amíg be nem gyűjtöd, de a teli terem miatt a Skylab abbahagyja a tüzelést (lásd: [Trófeaterem](#trophies-bay)).
 - **Mindent begyűjt** mindent egyszerre elvisz, a kikapcsolt és a fejlesztés alatt álló modulokat is, de a Trófeatermet nem, azt az Univerzum ablakban gyűjtöd be.
-- Egy **(!)** jelvény mutatja a kiüríthető, tele tárolót és a Kovácsműhelyben várakozó lemezeket a Skylab oldalon és az oldalsáv Műhely feliratú sorában.
+- Egy **(!)** jelvény mutatja a kiüríthető, tele tárolót és a Kovácsműhelyben várakozó lemezeket a Skylab oldalon és az oldalsáv Skylab feliratú sorában.
 
 ### A wipe {#the-wipe}
 

@@ -101,7 +101,7 @@ La hoja también te ofrece elegir tu próximo mundo cuando no lo has hecho.
 
 ## Tu historial de temporadas {#season-history}
 
-**Temporada y perfil › Progreso** guarda una fila por cada reinicio que has volado, la más reciente primero: el número y las fechas de la temporada, tu rango y tu puesto (12 / 88), tus puntos PvE y, en una ventana ancha, tus puntos PvP, niveles subidos y derribos. Un clic en una fila abre su detalle con los créditos y el Thulium que conservaste y perdiste, tus recompensas y tus cifras, y **Abrir informe** vuelve a traer el Informe de temporada de esa temporada. Los reinicios anteriores a esta página aparecen como una línea cada uno, bajo «Reinicios anteriores».
+**Temporada › Progreso** guarda una fila por cada reinicio que has volado, la más reciente primero: el número y las fechas de la temporada, tu rango y tu puesto (12 / 88), tus puntos PvE y, en una ventana ancha, tus puntos PvP, niveles subidos y derribos. Un clic en una fila abre su detalle con los créditos y el Thulium que conservaste y perdiste, tus recompensas y tus cifras, y **Abrir informe** vuelve a traer el Informe de temporada de esa temporada. Los reinicios anteriores a esta página aparecen como una línea cada uno, bajo «Reinicios anteriores».
 
 ## Los topes {#the-caps-and-your-rewards}
 

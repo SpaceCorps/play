@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Solo-Tore -->
 # Solo-Tore {#solo-gates}
 
@@ -134,7 +134,7 @@ Manche Wellen bringen einen **Schwarm**: einen Boss-NPC des Spiels (Boss Seeker,
 
 ### Die Bosse {#the-bosses}
 
-Ein Boss ist das Schiff eines Aliens, vergrößert, mit einer eigenen Hülle, einem eigenen Schild und einer eigenen Salve, die keine Einstellung des Tors oder der Welt ändert. Eine Phase beginnt, wenn die Hülle des Bosses auf die Zahl in der Tabelle fällt: Sein Schild kann neu gesetzt werden, seine Salve oder sein gesamter Schaden ändern sich, und er kann eine Bewegung beginnen. Jede Bewegung wird angekündigt: Ein Kreis, ein Ring oder eine Markierung auf deinem Schiff zeigt einen Moment vor dem Einschlag, wohin es geht. Die Aliens, die ein Boss ruft, zahlen nichts und lassen nichts fallen.
+Ein Boss ist das Schiff eines Aliens, vergrößert, mit einer eigenen Hülle, einem eigenen Schild und einer eigenen Salve, die keine Einstellung des Tors oder der Welt ändert. Eine Phase beginnt, wenn die Hülle des Bosses auf die Zahl in der Tabelle fällt: Sein Schild kann neu gesetzt werden, seine Salve oder sein gesamter Schaden ändern sich, und er kann eine Bewegung beginnen. Jede Bewegung wird angekündigt: Ein Kreis, ein Ring oder eine Markierung auf deinem Schiff zeigt einen Moment vor dem Einschlag, wohin es geht. Die Aliens, die ein Boss ruft, zahlen nichts und lassen nichts fallen. Eine Bewegung, die schon begonnen hat, wenn der Boss die Phase wechselt, wird nicht abgebrochen: Sie schlägt so ein, wie sie angekündigt wurde. Ein Kreis, ein Ring oder ein Meteor trifft dich auch unter einer Tarnung und im Fenster deines EMP, und eine Tarnung endet mit dem Treffer; nur der Schutz eines Respawns verschont dich.
 
 **Evil Davidski**, der Boss von Davidski's Nightmare, fliegt Davidskis eigenen Ironclad in einem dunkleren Gold. Er feuert Dormant Lance ab, Lenkraketen, die dir über eine weite Strecke folgen, und kämpft mit Meteoren, einem Ring und Evil-Schiffen, die er ruft. Bei einem Drittel der Hülle wird er zum **WÜTENDEN DAVIDSKI**: Seine Melodie spielt, er schlägt härter zu, und um ihn erscheint ein **goldenes Schiff von jedem Schiff des Spiels**. Solange eines der goldenen Schiffe lebt, kann ihm gar nichts schaden: Deine Laser und Raketen können sich nicht auf ihn aufschalten, und nichts, was du tust, berührt seine Hülle oder seinen Schild; du kämpfst dich also zuerst durch sie hindurch. Wenn das letzte fällt, ist der Schutz für immer weg. Zu Beginn jeder Welle verhöhnt er dich aus einem eigenen Fenster. Ihn zu töten zählt als Abschuss von Davidski für die Missionen, die einen verlangen, in einem Tor wie in den Gefahrensektoren. Ein Spiel, das nicht auf dem neuesten Stand ist, zeigt das Tor nicht.
 

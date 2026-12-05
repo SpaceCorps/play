@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: 附加装置 -->
 # 附加装置 {#extras}
 
@@ -19,6 +19,8 @@ Cloaking CPU 只在商店出售。它们无法融合，也没有任何渠道会�
 新飞行员的**新手套装**已经在 Protos 的两个附加槽位里装好了两件附加装置：一个 **Base CPU I**（可用 10 次，传送到你所属企业的基地）和一个 **Repair Drone I**。Repair Drone I 的 **REP** 按钮已经在你的快捷栏上，位于 2 号槽位（按键 `2`），紧挨着 1 号槽位的弹药；Base CPU I 则需要你自己从快捷栏的“附加装置”选择器把它拖到一个槽位上。只有新飞行员才会拿到这套装备：在 0.4.10 之前开始游戏的飞行员没有它，在 0.4.27 之前注册的飞行员则保留他们现有的快捷栏。
 
 另有八种 CPU 不出售：在 Skylab 的研究中心研究完成后，装配站就能制造它们（见[研究](/wiki/03-Mechanics/Research.md)）。它们是 Extra Slots CPU I、II、III，Jump CPU，Base CPU I、II、Auto-Repair CPU，以及 Auto-Rocket CPU；各自的作用见[最后一节](#research-cpus)。和 Cloaking CPU 一样，Jump CPU 和 Base CPU 也是留给平静时刻用的：在你开火或被击中后的 10 秒内，这三者都无法启动。两种传送 CPU，也就是 Jump CPU 和 Base CPU，在你携带任务物品时同样无法使用（“携带任务物品时无法使用传送 CPU。”）：见[任务物品](/wiki/03-Mechanics/Quests.md#quest-items)。
+
+**也来自容器。** Auto-Rocket CPU、Laser Optics I 和 II 以及 Rocket Launcher II 也可能极少从[铸造坩埚](/wiki/06-Items/Containers.md#foundry-crucible)中掉落；其他等级只能在装配站制造。
 
 每个附加装置在快捷栏的槽位上都有一个简短标签：Repair Drone 是 **REP**，Cloaking CPU 是 **CLK**，Organic Scanner 是 **SCN**，Auto-Repair CPU、Auto-Rocket CPU、Base CPU 和 Jump CPU 依次是 **ARP**、**ARL**、**BSE** 和 **JMP**。消耗品有各自的标签：**EMP**，以及 Energetic Wall 的 **WAL**。Extra Slots CPU 没有槽位：它们安装在你的 Skylab 里。三个 **P.E.T. Station** 物品和其他附加装置一样，标签是 **PET**：装备一个，它的槽位就会把 Station 在**开启**和**关闭**之间切换（两次按下之间相隔一秒），并显示当前是哪一个。开启时，已对接的 [P.E.T.](/wiki/03-Mechanics/Pets.md) 计入，关闭时不计入。**Auto-Rocket CPU** 的切换方式相同：开启或关闭。把鼠标指向槽位，可以看到现在按下它会发生什么，或者为什么按了也没用。**Organic Scanner**（[旅行者指南](/wiki/03-Mechanics/Travelers-Guide.md#scanning)）一开始不在任何槽位上：从“附加装置”选择器把它拖到某个槽位上，按那个槽位的按键就能使用它（它没有自己专属的按键）。
 

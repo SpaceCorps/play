@@ -39,11 +39,11 @@ Konteynerler sana şu yollarla ulaşır:
 
 | Konteyner | İçindekiler | Uygun olan | Sıfırlamada kapanır | Garanti | En nadir ödül |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Numune Kasası (Specimen Vault)** | Her şeyden biraz: kredi, Thulium, mühimmat, roketler, ekipman, plakalar, Dark Matter, boosterlar ve renkler | Her pilot | Sezonun 30. gününden itibaren | 10 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 60.000 Thulium; 12.000.000 kredi: her biri %0,100 |
-| **Döküm Potası (Foundry Crucible)** | Mühimmat, roketler, lazerler, yükselticiler, kalkan hücreleri, iticiler ve ekipman; ayrıca 5 gemi | 5. seviye ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | gemi: Wraith: %0,020 |
-| **Kroma Arşivi (Chroma Archive)** | Yalnızca görünümler: skinler, renkler, egzoz efektleri ve auralar | Her pilot | Açık kalır | 12 açılış içinde Destansı sınıfında veya daha iyi bir ödül | Crystal Ice; Comet; Halo: her biri %0,667 |
+| **Numune Kasası (Specimen Vault)** | Her şeyden biraz: kredi, Thulium, mühimmat, roketler, ekipman, plakalar, Dark Matter, boosterlar ve renkler | Her pilot | Sezonun 30. gününden itibaren | 10 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 30 Day Premium Voucher: %0,020 |
+| **Döküm Potası (Foundry Crucible)** | Mühimmat, roketler, lazerler, yükselticiler, kalkan hücreleri, iticiler ve ekipman; ayrıca 5 gemi | 5. seviye ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | gemi: Wraith; Rocket Launcher II: her biri %0,020 |
+| **Kroma Arşivi (Chroma Archive)** | Yalnızca görünümler: skinler, renkler, egzoz efektleri ve auralar | Her pilot | Açık kalır | 12 açılış içinde Destansı sınıfında veya daha iyi bir ödül | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: her biri %0,286 |
 | **Keşif Silindiri (Survey Canister)** | Skylab cevheri, plakalar, Dark Matter, Cluster Chunks ve Thulium | Skylab çekirdeği 10 ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 32 × Dark Matter Plate; 50.000 Thulium: her biri %0,150 |
-| **Reaktif Rafı (Reagent Rack)** | Booster etkileri, EMP Charges, Energetic Walls ve mühimmat | 4. seviye ve üstü | Sezonun 30. gününden itibaren | 10 açılış içinde Nadir sınıfında veya daha iyi bir ödül | **Tam spektrum**; Cloaking CPU L: her biri %0,100 |
+| **Reaktif Rafı (Reagent Rack)** | Booster etkileri, EMP Charges, Energetic Walls ve mühimmat | 4. seviye ve üstü | Sezonun 30. gününden itibaren | 10 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 30 Day Premium Voucher: %0,020 |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 
 | Sınıf | Şans | İçindeki ödüller |
 | :--- | ---: | ---: |
-| Sıradan | %38,000 | 9 |
-| Seyrek | %38,000 | 8 |
+| Sıradan | %38,000 | 10 |
+| Seyrek | %38,000 | 10 |
 | Nadir | %17,000 | 8 |
-| Destansı | %5,500 | 5 |
-| Mitik | %1,300 | 4 |
-| Efsanevi | %0,200 | 2 |
+| Destansı | %5,500 | 7 |
+| Mitik | %1,300 | 5 |
+| Efsanevi | %0,200 | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 
 | Sınıf | Ödül | Şans |
 | :--- | :--- | ---: |
-| Sıradan | 50.000 kredi | %5,000 |
-| Sıradan | 250 Thulium | %4,000 |
-| Sıradan | 10.000 × Standard Battery | %4,000 |
-| Sıradan | 500 × Advanced Plasma | %4,000 |
-| Sıradan | 250 × Ultra Core | %3,000 |
-| Sıradan | **Roket rafı I**: 4 taneden biri, 100 adet, eşit şans: Ember I, Lancet I, Rivet I, Scatter I | %6,000 |
-| Sıradan | **Demirci tozu**: 1.500 × Daraxium + 1.500 × Nyxite | %3,000 |
-| Sıradan | 4.000 × Ship Fragment | %3,000 |
-| Sıradan | 1 sa Experience Booster | %6,000 |
-| Seyrek | 150.000 kredi | %6,000 |
-| Seyrek | 750 Thulium | %6,000 |
-| Seyrek | 750 × Ultra Core | %4,500 |
-| Seyrek | 340 × Experimental Fusion Core | %4,000 |
-| Seyrek | **Roket rafı II**: 4 taneden biri, 190 adet, eşit şans: Ember II, Lancet II, Rivet II, Scatter II | %6,000 |
-| Seyrek | 10 × Velkonite Reinforced Plate | %4,000 |
-| Seyrek | 1 sa Laser Damage Booster I | %4,000 |
-| Seyrek | **Renk örneği**: 11 taneden biri, eşit şans: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | %3,500 |
+| Sıradan | 50.000 kredi | %4,868 |
+| Sıradan | 250 Thulium | %3,895 |
+| Sıradan | 10.000 × Standard Battery | %3,895 |
+| Sıradan | 500 × Advanced Plasma | %3,895 |
+| Sıradan | 250 × Ultra Core | %2,921 |
+| Sıradan | **Roket rafı I**: 4 taneden biri, 100 adet, eşit şans: Ember I, Lancet I, Rivet I, Scatter I | %5,842 |
+| Sıradan | **Demirci tozu**: 1.500 × Daraxium + 1.500 × Nyxite | %2,921 |
+| Sıradan | 4.000 × Ship Fragment | %2,921 |
+| Sıradan | 1 sa Experience Booster | %5,842 |
+| Sıradan | 10 × Echo Shard | %1,000 |
+| Seyrek | 150.000 kredi | %5,763 |
+| Seyrek | 750 Thulium | %5,763 |
+| Seyrek | 750 × Ultra Core | %4,323 |
+| Seyrek | 340 × Experimental Fusion Core | %3,842 |
+| Seyrek | **Roket rafı II**: 4 taneden biri, 190 adet, eşit şans: Ember II, Lancet II, Rivet II, Scatter II | %5,763 |
+| Seyrek | 10 × Velkonite Reinforced Plate | %3,842 |
+| Seyrek | 1 sa Laser Damage Booster I | %3,842 |
+| Seyrek | **Renk örneği**: 11 taneden biri, eşit şans: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | %3,362 |
+| Seyrek | 25 × Echo Shard | %1,000 |
+| Seyrek | 20 × Lattice Shard | %0,500 |
 | Nadir | 400.000 kredi | %2,500 |
 | Nadir | 2.000 Thulium | %2,500 |
 | Nadir | 10 × Dark Matter | %1,500 |
@@ -116,17 +119,21 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 | Nadir | 9 × Orvium Reinforced Plate | %1,500 |
 | Nadir | 4 sa Laser Damage Booster I | %1,500 |
 | Nadir | **II. kademe bir parça**: 4 taneden biri, eşit şans: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | %4,000 |
-| Destansı | 1.200.000 kredi | %1,200 |
-| Destansı | 6.000 Thulium | %1,200 |
-| Destansı | 30 × Dark Matter | %0,900 |
-| Destansı | 26 × Orvium Reinforced Plate | %0,900 |
-| Destansı | **III. kademe bir parça**: 5 taneden biri, eşit şans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | %1,300 |
-| Mitik | 18.000 Thulium | %0,400 |
-| Mitik | 12 × Dark Matter Plate | %0,300 |
-| Mitik | Helios Beam | %0,300 |
-| Mitik | **IV. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | %0,300 |
-| Efsanevi | 60.000 Thulium | %0,100 |
-| Efsanevi | 12.000.000 kredi | %0,100 |
+| Destansı | 1.200.000 kredi | %1,123 |
+| Destansı | 6.000 Thulium | %1,124 |
+| Destansı | 30 × Dark Matter | %0,843 |
+| Destansı | 26 × Orvium Reinforced Plate | %0,843 |
+| Destansı | **III. kademe bir parça**: 5 taneden biri, eşit şans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | %1,217 |
+| Destansı | Heartshard | %0,100 |
+| Destansı | 1 Day Premium Voucher | %0,250 |
+| Mitik | 18.000 Thulium | %0,382 |
+| Mitik | 12 × Dark Matter Plate | %0,286 |
+| Mitik | Helios Beam | %0,286 |
+| Mitik | **IV. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | %0,286 |
+| Mitik | 7 Day Premium Voucher | %0,060 |
+| Efsanevi | 60.000 Thulium | %0,090 |
+| Efsanevi | 12.000.000 kredi | %0,090 |
+| Efsanevi | 30 Day Premium Voucher | %0,020 |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 | Sıradan | %45,000 | 6 |
 | Seyrek | %30,000 | 7 |
 | Nadir | %16,000 | 6 |
-| Destansı | %6,500 | 6 |
-| Mitik | %2,200 | 5 |
-| Efsanevi | %0,300 | 2 |
+| Destansı | %6,500 | 7 |
+| Mitik | %2,200 | 7 |
+| Efsanevi | %0,300 | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 | Nadir | **II. kademe bir parça**: 4 taneden biri, eşit şans: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | %4,500 |
 | Nadir | **III. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp III, Crit Amp III, Penetration Amp III | %3,500 |
 | Nadir | gemi: Paragon | %0,100 |
-| Destansı | **III. kademe bir hücre veya itici**: 4 taneden biri, eşit şans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | %3,000 |
-| Destansı | Starfire-III | %1,200 |
-| Destansı | Heavy Shield Core | %1,200 |
-| Destansı | Cloaking CPU M | %1,000 |
+| Destansı | **III. kademe bir hücre veya itici**: 4 taneden biri, eşit şans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | %2,813 |
+| Destansı | Starfire-III | %1,125 |
+| Destansı | Heavy Shield Core | %1,125 |
+| Destansı | Cloaking CPU M | %0,937 |
 | Destansı | gemi: Storm | %0,050 |
 | Destansı | gemi: Ironclad | %0,050 |
-| Mitik | Helios Beam | %0,600 |
-| Mitik | **IV. kademe bir hücre veya itici**: 4 taneden biri, eşit şans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | %0,700 |
-| Mitik | **IV. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | %0,480 |
-| Mitik | Cloaking CPU L | %0,400 |
+| Destansı | Laser Optics I | %0,400 |
+| Mitik | Helios Beam | %0,517 |
+| Mitik | **IV. kademe bir hücre veya itici**: 4 taneden biri, eşit şans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | %0,604 |
+| Mitik | **IV. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | %0,414 |
+| Mitik | Cloaking CPU L | %0,345 |
 | Mitik | gemi: Wraith | %0,020 |
-| Efsanevi | **Helios cephaneliği**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | %0,150 |
-| Efsanevi | 50.000 Thulium | %0,150 |
+| Mitik | Laser Optics II | %0,150 |
+| Mitik | Auto-Rocket CPU | %0,150 |
+| Efsanevi | **Helios cephaneliği**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | %0,140 |
+| Efsanevi | 50.000 Thulium | %0,140 |
+| Efsanevi | Rocket Launcher II | %0,020 |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@ Kroma Arşivi önce sınıfı, sonra o sınıftan sende henüz olmayan bir gör�
 | Seyrek | %50,000 | 14 |
 | Nadir | %30,000 | 8 |
 | Destansı | %12,000 | 12 |
-| Mitik | %2,000 | 3 |
+| Mitik | %2,000 | 7 |
 | Efsanevi | %0,000 | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@ Kroma Arşivi önce sınıfı, sonra o sınıftan sende henüz olmayan bir gör�
 | Destansı | Gradient (egzoz efekti) | %1,000 |
 | Destansı | Sparkle (aura) | %1,000 |
 | Destansı | Wreath (aura) | %1,000 |
-| Mitik | Crystal Ice (renk) | %0,667 |
-| Mitik | Comet (egzoz efekti) | %0,667 |
-| Mitik | Halo (aura) | %0,667 |
+| Mitik | Crystal Ice (renk) | %0,286 |
+| Mitik | Comet (egzoz efekti) | %0,286 |
+| Mitik | Halo (aura) | %0,286 |
+| Mitik | Event Horizon (aura) | %0,286 |
+| Mitik | Accretion (aura) | %0,286 |
+| Mitik | Gravity Well (aura) | %0,286 |
+| Mitik | Singularity (aura) | %0,286 |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@ Kroma Arşivi önce sınıfı, sonra o sınıftan sende henüz olmayan bir gör�
 
 | Sınıf | Şans | İçindeki ödüller |
 | :--- | ---: | ---: |
-| Sıradan | %45,000 | 5 |
-| Seyrek | %33,000 | 8 |
-| Nadir | %15,000 | 8 |
-| Destansı | %5,500 | 6 |
-| Mitik | %1,300 | 2 |
-| Efsanevi | %0,200 | 2 |
+| Sıradan | %45,000 | 6 |
+| Seyrek | %33,000 | 10 |
+| Nadir | %15,000 | 10 |
+| Destansı | %5,500 | 8 |
+| Mitik | %1,300 | 4 |
+| Efsanevi | %0,200 | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@ Kroma Arşivi önce sınıfı, sonra o sınıftan sende henüz olmayan bir gör�
 
 | Sınıf | Ödül | Şans |
 | :--- | :--- | ---: |
-| Sıradan | 1 sa Experience Booster | %11,000 |
-| Sıradan | 1 sa Honor Booster | %11,000 |
-| Sıradan | 1 sa Shield Regen Booster | %9,000 |
-| Sıradan | Energetic Wall I | %8,000 |
-| Sıradan | 500 × Advanced Plasma | %6,000 |
-| Seyrek | 1 sa Laser Damage Booster I | %5,000 |
-| Seyrek | 1 sa Shield Wall Booster I | %5,000 |
-| Seyrek | 1 sa Hull Plating Booster I | %5,000 |
-| Seyrek | 1 sa Resource Magnet Booster | %3,500 |
-| Seyrek | 2 sa Experience Booster | %4,500 |
-| Seyrek | 2 sa Honor Booster | %3,500 |
-| Seyrek | EMP Charge | %3,500 |
-| Seyrek | 3 × Energetic Wall I | %3,000 |
-| Nadir | 2 sa Laser Damage Booster I | %2,500 |
-| Nadir | 2 sa Shield Wall Booster I | %2,000 |
-| Nadir | 2 sa Hull Plating Booster I | %2,000 |
-| Nadir | 4 sa Experience Booster | %2,000 |
-| Nadir | 4 sa Honor Booster | %2,000 |
-| Nadir | 2 sa Loot Luck Booster | %1,500 |
-| Nadir | 3 × EMP Charge | %2,000 |
-| Nadir | 2 sa Resource Magnet Booster | %1,000 |
-| Destansı | 4 sa Laser Damage Booster I | %1,200 |
-| Destansı | 4 sa Shield Wall Booster I | %1,000 |
-| Destansı | 4 sa Hull Plating Booster I | %1,000 |
-| Destansı | 4 sa Resource Magnet Booster | %0,700 |
-| Destansı | 4 sa Loot Luck Booster | %0,900 |
-| Destansı | 8 × EMP Charge | %0,700 |
-| Mitik | **Savaş rafı**: 4 sa Laser Damage Booster I + 4 sa Shield Wall Booster I + 4 sa Hull Plating Booster I | %0,700 |
-| Mitik | **Âlim rafı**: 4 sa Experience Booster + 4 sa Honor Booster + 4 sa Resource Magnet Booster + 4 sa Loot Luck Booster | %0,600 |
-| Efsanevi | **Tam spektrum**: 4 sa Laser Damage Booster I + 4 sa Shield Wall Booster I + 4 sa Hull Plating Booster I + 4 sa Shield Regen Booster + 4 sa Experience Booster + 4 sa Honor Booster + 4 sa Resource Magnet Booster + 4 sa Loot Luck Booster | %0,100 |
-| Efsanevi | Cloaking CPU L | %0,100 |
+| Sıradan | 1 sa Experience Booster | %10,634 |
+| Sıradan | 1 sa Honor Booster | %10,633 |
+| Sıradan | 1 sa Shield Regen Booster | %8,700 |
+| Sıradan | Energetic Wall I | %7,733 |
+| Sıradan | 500 × Advanced Plasma | %5,800 |
+| Sıradan | 10 × Echo Shard | %1,500 |
+| Seyrek | 1 sa Laser Damage Booster I | %4,758 |
+| Seyrek | 1 sa Shield Wall Booster I | %4,758 |
+| Seyrek | 1 sa Hull Plating Booster I | %4,758 |
+| Seyrek | 1 sa Resource Magnet Booster | %3,330 |
+| Seyrek | 2 sa Experience Booster | %4,282 |
+| Seyrek | 2 sa Honor Booster | %3,330 |
+| Seyrek | EMP Charge | %3,330 |
+| Seyrek | 3 × Energetic Wall I | %2,854 |
+| Seyrek | 30 × Echo Shard | %1,000 |
+| Seyrek | 10 × Lattice Shard | %0,600 |
+| Nadir | 2 sa Laser Damage Booster I | %2,333 |
+| Nadir | 2 sa Shield Wall Booster I | %1,867 |
+| Nadir | 2 sa Hull Plating Booster I | %1,867 |
+| Nadir | 4 sa Experience Booster | %1,867 |
+| Nadir | 4 sa Honor Booster | %1,867 |
+| Nadir | 2 sa Loot Luck Booster | %1,400 |
+| Nadir | 3 × EMP Charge | %1,866 |
+| Nadir | 2 sa Resource Magnet Booster | %0,933 |
+| Nadir | 75 × Echo Shard | %0,600 |
+| Nadir | 30 × Lattice Shard | %0,400 |
+| Destansı | 4 sa Laser Damage Booster I | %1,102 |
+| Destansı | 4 sa Shield Wall Booster I | %0,918 |
+| Destansı | 4 sa Hull Plating Booster I | %0,918 |
+| Destansı | 4 sa Resource Magnet Booster | %0,643 |
+| Destansı | 4 sa Loot Luck Booster | %0,826 |
+| Destansı | 8 × EMP Charge | %0,643 |
+| Destansı | Heartshard | %0,200 |
+| Destansı | 1 Day Premium Voucher | %0,250 |
+| Mitik | **Savaş rafı**: 4 sa Laser Damage Booster I + 4 sa Shield Wall Booster I + 4 sa Hull Plating Booster I | %0,641 |
+| Mitik | **Âlim rafı**: 4 sa Experience Booster + 4 sa Honor Booster + 4 sa Resource Magnet Booster + 4 sa Loot Luck Booster | %0,549 |
+| Mitik | 3 × Heartshard | %0,050 |
+| Mitik | 7 Day Premium Voucher | %0,060 |
+| Efsanevi | **Tam spektrum**: 4 sa Laser Damage Booster I + 4 sa Shield Wall Booster I + 4 sa Hull Plating Booster I + 4 sa Shield Regen Booster + 4 sa Experience Booster + 4 sa Honor Booster + 4 sa Resource Magnet Booster + 4 sa Loot Luck Booster | %0,090 |
+| Efsanevi | Cloaking CPU L | %0,090 |
+| Efsanevi | 30 Day Premium Voucher | %0,020 |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ Bu sayfadaki her şans, oyunun sunucusunun tablosudur. Bir şans veya miktar de�
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Tablonun sürümü**: 2
-- **Tablonun özeti (ilk 12 karakter)**: `9f345692845a`
+- **Tablonun sürümü**: 3
+- **Tablonun özeti (ilk 12 karakter)**: `021010fd5dfe`
 
 Ne değişti:
 
+- Sürüm 3: Yeni ödüller. Döküm Potası: Laser Optics I (400 pay), Laser Optics II (150), Auto-Rocket CPU (150) ve Rocket Launcher II (20). Numune Kasası ve Reaktif Rafı: Echo Shard, Lattice Shard ve Heartshard satırları ile 1 Day Premium Voucher, 7 Day Premium Voucher ve 30 Day Premium Voucher eşyaları (her birinde 250, 60 ve 20 pay). Kroma Arşivi: dört kara delik aurası mitik görünümlere katıldı. Paylar 100.000 üzerindendir. Bir sınıfın diğer satırları, yeni satırların aldığı payları oranlı olarak bıraktı; bu yüzden hiçbir sınıfın ve hiçbir geminin şansı değişmedi.
 - Sürüm 2: Keşif Silindiri: dört Sıradan yığın küçüldü. Reinforced Hull Plate 1.300 adetten 100 adede, Ship Fragment 9.000 adetten 1.000 adede, Power Core 450 adetten 20 adede, Regular Cluster Chunk 4 adetten 2 adede. Hiçbir ödülün ve hiçbir sınıfın şansı değişmedi.
 - Sürüm 1: Yayımlanan ilk tablo.
 

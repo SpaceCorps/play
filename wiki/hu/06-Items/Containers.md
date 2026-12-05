@@ -39,11 +39,11 @@ A konténerek így jutnak el hozzád:
 
 | Konténer | Mit tartalmaz | Ajánlott | Bezár a wipe-nál | Garancia | Legritkább jutalom |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Mintatrezor (Specimen Vault)** | Egy kicsit mindenből: kredit, Thulium, lőszer, rakéták, felszerelés, lemezek, Dark Matter, boosterek és színek | Bármely pilóta | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 10 nyitáson belül | 60 000 Thulium; 12 000 000 kredit: egyenként 0,100% |
-| **Öntödei tégely (Foundry Crucible)** | Lőszer, rakéták, lézerek, erősítők, pajzscellák, fúvókák és felszerelés, valamint 5 hajó | 5. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | hajó: Wraith: 0,020% |
-| **Króma-archívum (Chroma Archive)** | Csak kinézetek: skinek, színek, kipufogóeffektek és aurák | Bármely pilóta | Nyitva marad | Legalább Epikus fokozatú jutalom 12 nyitáson belül | Crystal Ice; Comet; Halo: egyenként 0,667% |
+| **Mintatrezor (Specimen Vault)** | Egy kicsit mindenből: kredit, Thulium, lőszer, rakéták, felszerelés, lemezek, Dark Matter, boosterek és színek | Bármely pilóta | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 10 nyitáson belül | 30 Day Premium Voucher: 0,020% |
+| **Öntödei tégely (Foundry Crucible)** | Lőszer, rakéták, lézerek, erősítők, pajzscellák, fúvókák és felszerelés, valamint 5 hajó | 5. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | hajó: Wraith; Rocket Launcher II: egyenként 0,020% |
+| **Króma-archívum (Chroma Archive)** | Csak kinézetek: skinek, színek, kipufogóeffektek és aurák | Bármely pilóta | Nyitva marad | Legalább Epikus fokozatú jutalom 12 nyitáson belül | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: egyenként 0,286% |
 | **Felmérő tartály (Survey Canister)** | Skylab-érc, lemezek, Dark Matter, Cluster Chunks és Thulium | Skylab-mag 10. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | 32 × Dark Matter Plate; 50 000 Thulium: egyenként 0,150% |
-| **Reagensállvány (Reagent Rack)** | Boosterek, EMP Charges, Energetic Walls és lőszer | 4. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 10 nyitáson belül | **Teljes spektrum**; Cloaking CPU L: egyenként 0,100% |
+| **Reagensállvány (Reagent Rack)** | Boosterek, EMP Charges, Energetic Walls és lőszer | 4. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 10 nyitáson belül | 30 Day Premium Voucher: 0,020% |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@ Minden konténernek megvan a saját esélye minden fokozatra, lent kifejtve. Az,
 
 | Fokozat | Esély | Benne lévő jutalmak |
 | :--- | ---: | ---: |
-| Gyakori | 38,000% | 9 |
-| Szokatlan | 38,000% | 8 |
+| Gyakori | 38,000% | 10 |
+| Szokatlan | 38,000% | 10 |
 | Ritka | 17,000% | 8 |
-| Epikus | 5,500% | 5 |
-| Mitikus | 1,300% | 4 |
-| Legendás | 0,200% | 2 |
+| Epikus | 5,500% | 7 |
+| Mitikus | 1,300% | 5 |
+| Legendás | 0,200% | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@ Minden konténernek megvan a saját esélye minden fokozatra, lent kifejtve. Az,
 
 | Fokozat | Jutalom | Esély |
 | :--- | :--- | ---: |
-| Gyakori | 50 000 kredit | 5,000% |
-| Gyakori | 250 Thulium | 4,000% |
-| Gyakori | 10 000 × Standard Battery | 4,000% |
-| Gyakori | 500 × Advanced Plasma | 4,000% |
-| Gyakori | 250 × Ultra Core | 3,000% |
-| Gyakori | **I. rakétacsomag**: 4 közül egy, 100 darab, azonos eséllyel: Ember I, Lancet I, Rivet I, Scatter I | 6,000% |
-| Gyakori | **Kovácsolópor**: 1 500 × Daraxium + 1 500 × Nyxite | 3,000% |
-| Gyakori | 4 000 × Ship Fragment | 3,000% |
-| Gyakori | 1 óra Experience Booster | 6,000% |
-| Szokatlan | 150 000 kredit | 6,000% |
-| Szokatlan | 750 Thulium | 6,000% |
-| Szokatlan | 750 × Ultra Core | 4,500% |
-| Szokatlan | 340 × Experimental Fusion Core | 4,000% |
-| Szokatlan | **II. rakétacsomag**: 4 közül egy, 190 darab, azonos eséllyel: Ember II, Lancet II, Rivet II, Scatter II | 6,000% |
-| Szokatlan | 10 × Velkonite Reinforced Plate | 4,000% |
-| Szokatlan | 1 óra Laser Damage Booster I | 4,000% |
-| Szokatlan | **Színminta**: 11 közül egy, azonos eséllyel: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,500% |
+| Gyakori | 50 000 kredit | 4,868% |
+| Gyakori | 250 Thulium | 3,895% |
+| Gyakori | 10 000 × Standard Battery | 3,895% |
+| Gyakori | 500 × Advanced Plasma | 3,895% |
+| Gyakori | 250 × Ultra Core | 2,921% |
+| Gyakori | **I. rakétacsomag**: 4 közül egy, 100 darab, azonos eséllyel: Ember I, Lancet I, Rivet I, Scatter I | 5,842% |
+| Gyakori | **Kovácsolópor**: 1 500 × Daraxium + 1 500 × Nyxite | 2,921% |
+| Gyakori | 4 000 × Ship Fragment | 2,921% |
+| Gyakori | 1 óra Experience Booster | 5,842% |
+| Gyakori | 10 × Echo Shard | 1,000% |
+| Szokatlan | 150 000 kredit | 5,763% |
+| Szokatlan | 750 Thulium | 5,763% |
+| Szokatlan | 750 × Ultra Core | 4,323% |
+| Szokatlan | 340 × Experimental Fusion Core | 3,842% |
+| Szokatlan | **II. rakétacsomag**: 4 közül egy, 190 darab, azonos eséllyel: Ember II, Lancet II, Rivet II, Scatter II | 5,763% |
+| Szokatlan | 10 × Velkonite Reinforced Plate | 3,842% |
+| Szokatlan | 1 óra Laser Damage Booster I | 3,842% |
+| Szokatlan | **Színminta**: 11 közül egy, azonos eséllyel: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,362% |
+| Szokatlan | 25 × Echo Shard | 1,000% |
+| Szokatlan | 20 × Lattice Shard | 0,500% |
 | Ritka | 400 000 kredit | 2,500% |
 | Ritka | 2 000 Thulium | 2,500% |
 | Ritka | 10 × Dark Matter | 1,500% |
@@ -116,17 +119,21 @@ Minden konténernek megvan a saját esélye minden fokozatra, lent kifejtve. Az,
 | Ritka | 9 × Orvium Reinforced Plate | 1,500% |
 | Ritka | 4 óra Laser Damage Booster I | 1,500% |
 | Ritka | **Egy II. szintű alkatrész**: 4 közül egy, azonos eséllyel: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,000% |
-| Epikus | 1 200 000 kredit | 1,200% |
-| Epikus | 6 000 Thulium | 1,200% |
-| Epikus | 30 × Dark Matter | 0,900% |
-| Epikus | 26 × Orvium Reinforced Plate | 0,900% |
-| Epikus | **Egy III. szintű alkatrész**: 5 közül egy, azonos eséllyel: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,300% |
-| Mitikus | 18 000 Thulium | 0,400% |
-| Mitikus | 12 × Dark Matter Plate | 0,300% |
-| Mitikus | Helios Beam | 0,300% |
-| Mitikus | **Egy IV. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,300% |
-| Legendás | 60 000 Thulium | 0,100% |
-| Legendás | 12 000 000 kredit | 0,100% |
+| Epikus | 1 200 000 kredit | 1,123% |
+| Epikus | 6 000 Thulium | 1,124% |
+| Epikus | 30 × Dark Matter | 0,843% |
+| Epikus | 26 × Orvium Reinforced Plate | 0,843% |
+| Epikus | **Egy III. szintű alkatrész**: 5 közül egy, azonos eséllyel: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,217% |
+| Epikus | Heartshard | 0,100% |
+| Epikus | 1 Day Premium Voucher | 0,250% |
+| Mitikus | 18 000 Thulium | 0,382% |
+| Mitikus | 12 × Dark Matter Plate | 0,286% |
+| Mitikus | Helios Beam | 0,286% |
+| Mitikus | **Egy IV. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,286% |
+| Mitikus | 7 Day Premium Voucher | 0,060% |
+| Legendás | 60 000 Thulium | 0,090% |
+| Legendás | 12 000 000 kredit | 0,090% |
+| Legendás | 30 Day Premium Voucher | 0,020% |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@ A **Színminta** egy olyan színt ad, amely még nincs meg neked. Ha a minta min
 | Gyakori | 45,000% | 6 |
 | Szokatlan | 30,000% | 7 |
 | Ritka | 16,000% | 6 |
-| Epikus | 6,500% | 6 |
-| Mitikus | 2,200% | 5 |
-| Legendás | 0,300% | 2 |
+| Epikus | 6,500% | 7 |
+| Mitikus | 2,200% | 7 |
+| Legendás | 0,300% | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@ A **Színminta** egy olyan színt ad, amely még nincs meg neked. Ha a minta min
 | Ritka | **Egy II. szintű alkatrész**: 4 közül egy, azonos eséllyel: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,500% |
 | Ritka | **Egy III. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp III, Crit Amp III, Penetration Amp III | 3,500% |
 | Ritka | hajó: Paragon | 0,100% |
-| Epikus | **Egy III. szintű cella vagy fúvóka**: 4 közül egy, azonos eséllyel: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3,000% |
-| Epikus | Starfire-III | 1,200% |
-| Epikus | Heavy Shield Core | 1,200% |
-| Epikus | Cloaking CPU M | 1,000% |
+| Epikus | **Egy III. szintű cella vagy fúvóka**: 4 közül egy, azonos eséllyel: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2,813% |
+| Epikus | Starfire-III | 1,125% |
+| Epikus | Heavy Shield Core | 1,125% |
+| Epikus | Cloaking CPU M | 0,937% |
 | Epikus | hajó: Storm | 0,050% |
 | Epikus | hajó: Ironclad | 0,050% |
-| Mitikus | Helios Beam | 0,600% |
-| Mitikus | **Egy IV. szintű cella vagy fúvóka**: 4 közül egy, azonos eséllyel: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,700% |
-| Mitikus | **Egy IV. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,480% |
-| Mitikus | Cloaking CPU L | 0,400% |
+| Epikus | Laser Optics I | 0,400% |
+| Mitikus | Helios Beam | 0,517% |
+| Mitikus | **Egy IV. szintű cella vagy fúvóka**: 4 közül egy, azonos eséllyel: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604% |
+| Mitikus | **Egy IV. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414% |
+| Mitikus | Cloaking CPU L | 0,345% |
 | Mitikus | hajó: Wraith | 0,020% |
-| Legendás | **Helios fegyvertár**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,150% |
-| Legendás | 50 000 Thulium | 0,150% |
+| Mitikus | Laser Optics II | 0,150% |
+| Mitikus | Auto-Rocket CPU | 0,150% |
+| Legendás | **Helios fegyvertár**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140% |
+| Legendás | 50 000 Thulium | 0,140% |
+| Legendás | Rocket Launcher II | 0,020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@ A Króma-archívum először a fokozatot húzza, majd az adott fokozat egy olyan
 | Szokatlan | 50,000% | 14 |
 | Ritka | 30,000% | 8 |
 | Epikus | 12,000% | 12 |
-| Mitikus | 2,000% | 3 |
+| Mitikus | 2,000% | 7 |
 | Legendás | 0,000% | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@ A Króma-archívum először a fokozatot húzza, majd az adott fokozat egy olyan
 | Epikus | Gradient (kipufogóeffekt) | 1,000% |
 | Epikus | Sparkle (aura) | 1,000% |
 | Epikus | Wreath (aura) | 1,000% |
-| Mitikus | Crystal Ice (szín) | 0,667% |
-| Mitikus | Comet (kipufogóeffekt) | 0,667% |
-| Mitikus | Halo (aura) | 0,667% |
+| Mitikus | Crystal Ice (szín) | 0,286% |
+| Mitikus | Comet (kipufogóeffekt) | 0,286% |
+| Mitikus | Halo (aura) | 0,286% |
+| Mitikus | Event Horizon (aura) | 0,286% |
+| Mitikus | Accretion (aura) | 0,286% |
+| Mitikus | Gravity Well (aura) | 0,286% |
+| Mitikus | Singularity (aura) | 0,286% |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@ A *(a Skylabba)* jelölésű érc a Skylab ércraktárába kerül, amennyit az E
 
 | Fokozat | Esély | Benne lévő jutalmak |
 | :--- | ---: | ---: |
-| Gyakori | 45,000% | 5 |
-| Szokatlan | 33,000% | 8 |
-| Ritka | 15,000% | 8 |
-| Epikus | 5,500% | 6 |
-| Mitikus | 1,300% | 2 |
-| Legendás | 0,200% | 2 |
+| Gyakori | 45,000% | 6 |
+| Szokatlan | 33,000% | 10 |
+| Ritka | 15,000% | 10 |
+| Epikus | 5,500% | 8 |
+| Mitikus | 1,300% | 4 |
+| Legendás | 0,200% | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@ A *(a Skylabba)* jelölésű érc a Skylab ércraktárába kerül, amennyit az E
 
 | Fokozat | Jutalom | Esély |
 | :--- | :--- | ---: |
-| Gyakori | 1 óra Experience Booster | 11,000% |
-| Gyakori | 1 óra Honor Booster | 11,000% |
-| Gyakori | 1 óra Shield Regen Booster | 9,000% |
-| Gyakori | Energetic Wall I | 8,000% |
-| Gyakori | 500 × Advanced Plasma | 6,000% |
-| Szokatlan | 1 óra Laser Damage Booster I | 5,000% |
-| Szokatlan | 1 óra Shield Wall Booster I | 5,000% |
-| Szokatlan | 1 óra Hull Plating Booster I | 5,000% |
-| Szokatlan | 1 óra Resource Magnet Booster | 3,500% |
-| Szokatlan | 2 óra Experience Booster | 4,500% |
-| Szokatlan | 2 óra Honor Booster | 3,500% |
-| Szokatlan | EMP Charge | 3,500% |
-| Szokatlan | 3 × Energetic Wall I | 3,000% |
-| Ritka | 2 óra Laser Damage Booster I | 2,500% |
-| Ritka | 2 óra Shield Wall Booster I | 2,000% |
-| Ritka | 2 óra Hull Plating Booster I | 2,000% |
-| Ritka | 4 óra Experience Booster | 2,000% |
-| Ritka | 4 óra Honor Booster | 2,000% |
-| Ritka | 2 óra Loot Luck Booster | 1,500% |
-| Ritka | 3 × EMP Charge | 2,000% |
-| Ritka | 2 óra Resource Magnet Booster | 1,000% |
-| Epikus | 4 óra Laser Damage Booster I | 1,200% |
-| Epikus | 4 óra Shield Wall Booster I | 1,000% |
-| Epikus | 4 óra Hull Plating Booster I | 1,000% |
-| Epikus | 4 óra Resource Magnet Booster | 0,700% |
-| Epikus | 4 óra Loot Luck Booster | 0,900% |
-| Epikus | 8 × EMP Charge | 0,700% |
-| Mitikus | **Harci állvány**: 4 óra Laser Damage Booster I + 4 óra Shield Wall Booster I + 4 óra Hull Plating Booster I | 0,700% |
-| Mitikus | **Tudós állványa**: 4 óra Experience Booster + 4 óra Honor Booster + 4 óra Resource Magnet Booster + 4 óra Loot Luck Booster | 0,600% |
-| Legendás | **Teljes spektrum**: 4 óra Laser Damage Booster I + 4 óra Shield Wall Booster I + 4 óra Hull Plating Booster I + 4 óra Shield Regen Booster + 4 óra Experience Booster + 4 óra Honor Booster + 4 óra Resource Magnet Booster + 4 óra Loot Luck Booster | 0,100% |
-| Legendás | Cloaking CPU L | 0,100% |
+| Gyakori | 1 óra Experience Booster | 10,634% |
+| Gyakori | 1 óra Honor Booster | 10,633% |
+| Gyakori | 1 óra Shield Regen Booster | 8,700% |
+| Gyakori | Energetic Wall I | 7,733% |
+| Gyakori | 500 × Advanced Plasma | 5,800% |
+| Gyakori | 10 × Echo Shard | 1,500% |
+| Szokatlan | 1 óra Laser Damage Booster I | 4,758% |
+| Szokatlan | 1 óra Shield Wall Booster I | 4,758% |
+| Szokatlan | 1 óra Hull Plating Booster I | 4,758% |
+| Szokatlan | 1 óra Resource Magnet Booster | 3,330% |
+| Szokatlan | 2 óra Experience Booster | 4,282% |
+| Szokatlan | 2 óra Honor Booster | 3,330% |
+| Szokatlan | EMP Charge | 3,330% |
+| Szokatlan | 3 × Energetic Wall I | 2,854% |
+| Szokatlan | 30 × Echo Shard | 1,000% |
+| Szokatlan | 10 × Lattice Shard | 0,600% |
+| Ritka | 2 óra Laser Damage Booster I | 2,333% |
+| Ritka | 2 óra Shield Wall Booster I | 1,867% |
+| Ritka | 2 óra Hull Plating Booster I | 1,867% |
+| Ritka | 4 óra Experience Booster | 1,867% |
+| Ritka | 4 óra Honor Booster | 1,867% |
+| Ritka | 2 óra Loot Luck Booster | 1,400% |
+| Ritka | 3 × EMP Charge | 1,866% |
+| Ritka | 2 óra Resource Magnet Booster | 0,933% |
+| Ritka | 75 × Echo Shard | 0,600% |
+| Ritka | 30 × Lattice Shard | 0,400% |
+| Epikus | 4 óra Laser Damage Booster I | 1,102% |
+| Epikus | 4 óra Shield Wall Booster I | 0,918% |
+| Epikus | 4 óra Hull Plating Booster I | 0,918% |
+| Epikus | 4 óra Resource Magnet Booster | 0,643% |
+| Epikus | 4 óra Loot Luck Booster | 0,826% |
+| Epikus | 8 × EMP Charge | 0,643% |
+| Epikus | Heartshard | 0,200% |
+| Epikus | 1 Day Premium Voucher | 0,250% |
+| Mitikus | **Harci állvány**: 4 óra Laser Damage Booster I + 4 óra Shield Wall Booster I + 4 óra Hull Plating Booster I | 0,641% |
+| Mitikus | **Tudós állványa**: 4 óra Experience Booster + 4 óra Honor Booster + 4 óra Resource Magnet Booster + 4 óra Loot Luck Booster | 0,549% |
+| Mitikus | 3 × Heartshard | 0,050% |
+| Mitikus | 7 Day Premium Voucher | 0,060% |
+| Legendás | **Teljes spektrum**: 4 óra Laser Damage Booster I + 4 óra Shield Wall Booster I + 4 óra Hull Plating Booster I + 4 óra Shield Regen Booster + 4 óra Experience Booster + 4 óra Honor Booster + 4 óra Resource Magnet Booster + 4 óra Loot Luck Booster | 0,090% |
+| Legendás | Cloaking CPU L | 0,090% |
+| Legendás | 30 Day Premium Voucher | 0,020% |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ Az oldalon minden esély a játék szerverének táblája. Ha egy esély vagy eg
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **A tábla verziója**: 2
-- **A tábla hashe (az első 12 karakter)**: `9f345692845a`
+- **A tábla verziója**: 3
+- **A tábla hashe (az első 12 karakter)**: `021010fd5dfe`
 
 Mi változott:
 
+- 3. verzió: Új nyeremények. Öntödei tégely: Laser Optics I (400 rész), Laser Optics II (150), Auto-Rocket CPU (150) és Rocket Launcher II (20). Mintatrezor és Reagensállvány: Echo Shard, Lattice Shard és Heartshard sorok, valamint az 1 Day Premium Voucher, 7 Day Premium Voucher és 30 Day Premium Voucher tárgyak (250, 60 és 20 rész mindegyikben). Króma-archívum: a négy fekete lyuk aura csatlakozik a mitikus külsőkhöz. A részek összesen 100 000 részből állnak. Egy fokozat többi sora arányosan lemondott az új sorok részeiről, így egyetlen fokozat és egyetlen hajó esélye sem változott.
 - 2. verzió: Felmérő tartály: a négy gyakori készlet kisebb lett. Reinforced Hull Plate 1 300 helyett 100, Ship Fragment 9 000 helyett 1 000, Power Core 450 helyett 20, Regular Cluster Chunk 4 helyett 2. Egyetlen jutalom és egyetlen fokozat esélye sem változott.
 - 1. verzió: Az első közzétett tábla.
 

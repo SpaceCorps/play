@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Cosmétiques -->
 # Cosmétiques {#cosmetics}
 
@@ -97,7 +97,7 @@ Les huit couleurs communes viennent avec l’emplacement : tous les pilotes les
 
 Une aura reste à l’intérieur de l’anneau qui marque un verrouillage et se dessine sous tout le reste autour d’un vaisseau. Son propre anneau de lumière est fin, a la couleur de l’aura et porte un arc brillant qui en fait le tour ; l’anneau de verrouillage est à l’extérieur et reste fixe. Une comète est une petite lumière avec une courte queue.
 
-**Event Horizon**, **Accretion**, **Singularity** et **Gravity Well** ne sont pas dans l’Archive chromatique : un admin les délivre.
+**Event Horizon**, **Accretion**, **Singularity** et **Gravity Well** se trouvent dans l’[Archive chromatique](/wiki/06-Items/Containers.md#chroma-archive), toutes les quatre parmi ses apparences mythiques (Singularity est une aura légendaire, mais l’Archive n’a pas de catégorie légendaire).
 
 ## La Garde-robe {#the-wardrobe}
 

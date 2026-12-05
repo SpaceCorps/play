@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 741f6d447e64e731 -->
+<!-- wiki-i18n source: 045f260618aa6d41 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -344,7 +344,7 @@ Die Trophäenhalle verwahrt, was die Abschüsse deines Skylab einbringen, bis du
 
 - **Was sie fasst**: Credits, Thulium, Erfahrung, Ehre und die Beute der Abschüsse.
 - **Die Kapazität** wird in **Beutegegenständen** gezählt: Nur die Beute braucht Platz. Credits, Thulium, Erfahrung und Ehre brauchen keinen, wie viel davon die Abschüsse auch bringen (seit 0.4.27; vorher füllte das Kopfgeld eines Abschusses die Halle). Sie fasst 1.300 Gegenstände auf Level 1 und 91.000 auf Level 20. Ein Seeker bringt etwa einen Gegenstand pro Abschuss, daher füllt sich eine Halle etwa zehnmal langsamer als vorher.
-- **Voll**: Eine volle Halle lässt das Skylab das **Feuer einstellen**: Nichts wird abgeschossen, bezahlt oder gezählt, und keine Munition wird verbraucht, bis du abholst (die Hülle regeneriert weiter). Eine Meldung, eine kurze Einblendung, eine bernsteinfarbene Markierung **Halle voll** in der Leiste der Station, ein Hinweis auf der Skylab-Seite und der Hinweis der Werkstatt-Zeile in der Seitenleiste sagen es, in dem Moment, in dem sie sich füllt, auch während das Skylab unterwegs ist.
+- **Voll**: Eine volle Halle lässt das Skylab das **Feuer einstellen**: Nichts wird abgeschossen, bezahlt oder gezählt, und keine Munition wird verbraucht, bis du abholst (die Hülle regeneriert weiter). Eine Meldung, eine kurze Einblendung, eine bernsteinfarbene Markierung **Halle voll** in der Leiste der Station, ein Hinweis auf der Skylab-Seite und der Hinweis der Skylab-Zeile in der Seitenleiste sagen es, in dem Moment, in dem sie sich füllt, auch während das Skylab unterwegs ist.
 - **Abholen** im Universum-Fenster, bei gelandetem Schiff: Credits und Thulium gehen auf dein Konto, Erfahrung und Ehre zu deinem Piloten und die Beute in dein Inventar. Zweimal gleichzeitig abgeholt wird einmal bezahlt.
 - **Beute** wird für jeden Abschuss aus den Drops des Aliens ausgewürfelt, nie Dark Matter, Ancient Control Units, N.I.K.E.s oder N.U.K.E.s. Sie ist **nicht handelbar**: Sie kann nicht in der [Auktion](/wiki/03-Mechanics/Auction.md#marketable-items) verkauft werden.
 - **Energie**: 20 auf Level 1, mit jedem Level 10 % mehr. Sie lässt sich ausschalten, aber nicht, solange das Skylab unterwegs ist.
@@ -471,6 +471,8 @@ Was die Vorschau sagt, in der Reihenfolge ihrer Zeilen (jede Zahl ist die des Se
 | **Munition** | wie lange das Magazin reicht oder dass es für den ganzen Aufenthalt genügt |
 | **Trophäenhalle** | nach wie langer Zeit sie voll ist oder dass sie sich bei dieser Rate nicht füllt |
 
+**Die Zelle verlangt** in Beta und Gamma viel mehr als in Alpha: Die Aliens dort sind 1,5- und 2-mal so stark, und der Schaden, den sie deinem Skylab zufügen, wächst mit dem Quadrat davon. Die Hülle, die dem standhält, wächst mit den Leveln deines Kernmoduls und deines Verteidigungsmoduls, ein höheres Level eines der beiden senkt also den Wert.
+
 Über den Zeilen sagt eine **Warnung**, wenn die Reise nichts einbrächte: nichts zu bekämpfen in der Zelle, keine Laser eingebaut, ein leeres Magazin, das nichts füllt, keine Trophäenhalle oder ein dunkles Verteidigungsmodul.
 
 ### Was eine Reise zahlt {#what-a-trip-pays}
@@ -507,7 +509,7 @@ Das Skylab hat eine **Hülle**, einen Vorrat an Trefferpunkten, der **5 % von s
 
 - **Zerstört**: Wenn die Hülle aufgebraucht ist, ist das Skylab dort zerstört, wo es stand, in diesem Moment, und die Reise ist vorbei. Was die Trophäenhalle hielt, bleibt in ihr. Jeder Produzent der Station steht ab diesem Moment still: Die Farmen, die Kollektoren, der Drucker, die Fabrik und die Erzbucht machen nichts, die Schmiede startet keine neue Charge und das Forschungszentrum keine neue Forschung (eine Charge oder Forschung, die schon läuft, geht weiter), und die Scans des Radars stehen still.
 - **Reparatur**: Drücke **Reparieren** im Universum-Fenster. Sie ist kostenlos und dauert **60 Sekunden**; danach ist die Hülle ganz, und das Skylab ist wieder in der Zelle, in der seine Reise begann. Die Produktion läuft ab dem Ende der Reparatur wieder an. Nichts geht verloren außer der Zeit.
-- **Gemeldet**: Die Skylab-Seite zeigt einen Hinweis und eine Markierung auf der Leiste der Station, solange das Skylab zerstört ist oder repariert wird, und auch die Karte der Werkstatt-Zeile in der Seitenleiste sagt es.
+- **Gemeldet**: Die Skylab-Seite zeigt einen Hinweis und eine Markierung auf der Leiste der Station, solange das Skylab zerstört ist oder repariert wird, und auch die Karte der Skylab-Zeile in der Seitenleiste sagt es.
 
 ### Einbau und Munition {#fits-and-ammunition}
 
@@ -695,7 +697,7 @@ Jede Farm und jeder Kollektor hat einen Speicher für etwa 72 Stunden der eigene
 - **Pilotfähigkeiten**: Beim Abholen wird ausgezahlt, was die gespeicherten Stunden mit den Fähigkeiten wert sind, die du in diesem Moment hast. **Extraction** erhöht die Ausbeute der Farmen, der Kollektoren, des Munitionsdruckers und der Raketenfabrik, **Instinct** legt auf das Erz der beiden Kollektoren noch etwas obendrauf, und **Logistics** vergrößert die Bank des Ressourcenlagers.
 - **Trophäenhalle**: im Universum-Fenster abgeholt, bei gelandetem Schiff: Credits und Thulium gehen auf dein Konto, Erfahrung und Ehre zu deinem Piloten und die Beute in dein Inventar. Sie behält, was sie hält, bis du abholst, aber eine volle Halle lässt das Skylab das Feuer einstellen (siehe [Trophäenhalle](#trophies-bay)).
 - **Alles abholen** nimmt alles auf einmal, auch von ausgeschalteten Modulen und von Modulen im Ausbau, aber nicht die Trophäenhalle, die du im Universum-Fenster abholst.
-- Ein **(!)**-Abzeichen weist auf einen vollen Speicher hin, den du leeren kannst, und auf Platten, die in der Schmiede warten, auf der Skylab-Seite und in der Werkstatt-Zeile der Seitenleiste.
+- Ein **(!)**-Abzeichen weist auf einen vollen Speicher hin, den du leeren kannst, und auf Platten, die in der Schmiede warten, auf der Skylab-Seite und in der Skylab-Zeile der Seitenleiste.
 
 ### Der Wipe {#the-wipe}
 

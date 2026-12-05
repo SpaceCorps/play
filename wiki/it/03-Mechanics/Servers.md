@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Server -->
 # Server {#servers}
 
@@ -13,13 +13,13 @@ SpaceCorps gira su tre server di gioco: **Helsinki** (Europa), **Singapore** (As
 | Il tuo account, la stazione, la nave, gli oggetti e le ricompense | qui | a Helsinki |
 | Volare, combattere, estrarre, fare bottino, missioni | sì | sì |
 | I piloti che incontri | quelli che volano da Helsinki | quelli che volano da quel server |
-| L’Hangar, Skylab, l’Assemblaggio, l’Asta, il negozio, la pagina del clan e le Porte galattiche | come al solito | sono della stazione: la finestra lo dice e offre **Torna alla base** |
+| L’Hangar, Skylab, l’Assemblaggio, l’Asta, il negozio, la pagina del clan e le Porte galattiche | come al solito | sono della stazione: la finestra lo dice e offre **Torna alla base** (da una zona sicura) |
 
 ## Come va un volo da un server regionale {#how-a-flight-goes}
 
 1. **Gioca.** Scegli il server nell’elenco ([sotto](#choosing-a-server)) e premi Gioca. Il server principale ti manda al server regionale, e la tua nave è lì com’è nella tua stazione in quel momento.
 2. **Vola.** Combatti, estrai e fai bottino come ovunque. Quello che guadagni resta per ora sul server regionale: crediti, Thulium, esperienza, onore, le tue statistiche e l’esperienza dei tuoi droni, animali e competenze del pilota. Circa ogni **30 secondi** viene mandato a casa, a Helsinki, così se qualcosa va storto si perde poco.
-3. **Attracca.** Quando attracchi (**Torna alla base**, o un attracco a una stazione), il volo finisce, il resto di quello che hai guadagnato viene mandato a casa e sei di nuovo nella tua stazione. I tuoi punti classifica, i gradi e le classifiche si calcolano a Helsinki, quindi si muovono quando attracchi, non durante il volo.
+3. **Attracca.** Quando attracchi (**Torna alla base**, che funziona da una zona sicura, o un attracco a una stazione), il volo finisce, il resto di quello che hai guadagnato viene mandato a casa e sei di nuovo nella tua stazione. I tuoi punti classifica, i gradi e le classifiche si calcolano a Helsinki, quindi si muovono quando attracchi, non durante il volo.
 
 Se il gioco si chiude o la connessione si perde, il server regionale ti aspetta per un po’, poi chiude lui il volo e lo manda a casa, come farebbe un attracco. Il server principale resta l’unico posto che sa che cosa possiedi: il server regionale riferisce quello che hai fatto, e nient’altro di tuo cambia lì.
 
@@ -38,7 +38,7 @@ Se il gioco si chiude o la connessione si perde, il server regionale ti aspetta 
 | [Obiettivi](/wiki/03-Mechanics/Achievements.md) | descritti lì |
 | [Dungeon di clan](/wiki/03-Mechanics/Dungeons.md) e i Warden | solo a Helsinki |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | compare, ma su un server regionale non paga nulla; le sue ricompense si pagano solo per un’uccisione sul server principale (EU), e un’uccisione su qualsiasi server vale per le missioni che lo nominano |
-| L’Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), l’Assemblaggio, l’Asta, il negozio, la ricerca, la pagina del clan e le Porte galattiche | alla stazione: in volo la finestra lo dice, e **Torna alla base** ti ci porta |
+| L’Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), l’Assemblaggio, l’Asta, il negozio, la ricerca, la pagina del clan e le Porte galattiche | alla stazione: in volo la finestra lo dice, e **Torna alla base** ti ci porta da una zona sicura |
 
 ## Scegliere un server {#choosing-a-server}
 

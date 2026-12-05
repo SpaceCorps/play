@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
@@ -19,6 +19,8 @@ Las Cloaking CPU se venden solo en la tienda. No se pueden fusionar y nada las r
 El **equipo inicial** de un piloto nuevo ya instala dos extras en las dos ranuras de extra de la Protos: una **Base CPU I** (10 usos, un teletransporte a la base de tu corporación) y un **Repair Drone I**. El botón **REP** del Repair Drone I ya está en tu barra rápida, en la ranura 2 (tecla `2`), junto a tu munición en la ranura 1; la Base CPU I la arrastras tú mismo desde el selector de Extras a una ranura. Solo los pilotos nuevos reciben el equipo: quien se alistó antes de la 0.4.10 no lo tiene, y quien se registró antes de la 0.4.27 conserva la barra rápida que tiene.
 
 Otras ocho CPU no se venden: Ensamblaje las fabrica cuando el Centro de investigación del Skylab las ha investigado (consulta [Investigación](/wiki/03-Mechanics/Research.md)). Son la Extra Slots CPU I, II y III, la Jump CPU, la Base CPU I y II, la Auto-Repair CPU y la Auto-Rocket CPU, y [la última sección](#research-cpus) cuenta qué hace cada una. Como la Cloaking CPU, la Jump CPU y las Base CPU son para un momento tranquilo: ninguna de las tres arranca dentro de los 10 segundos posteriores a un disparo tuyo o a un impacto que recibas. Las dos CPU de warp, la Jump CPU y las Base CPU, también se rechazan mientras llevas un objeto de misión («No puedes usar un CPU de warp mientras llevas un objeto de misión.»): consulta [Objetos de misión](/wiki/03-Mechanics/Quests.md#quest-items).
+
+**También de un contenedor.** La Auto-Rocket CPU, las Laser Optics I y II y el Rocket Launcher II también pueden caer, muy rara vez, del [Crisol de la fundición](/wiki/06-Items/Containers.md#foundry-crucible); los demás niveles solo se fabrican en Ensamblaje.
 
 Cada extra tiene una etiqueta corta en su ranura de la barra rápida: **REP** para un Repair Drone, **CLK** para una Cloaking CPU, **SCN** para el Organic Scanner y **ARP**, **ARL**, **BSE** y **JMP** para la Auto-Repair CPU, la Auto-Rocket CPU, la Base CPU y la Jump CPU. Los consumibles tienen las suyas: **EMP** y **WAL** (para una Energetic Wall). Los tres objetos **P.E.T. Station** son extras como los demás, con la etiqueta **PET**: equipa uno y su ranura pone la Station en **ON** u **OFF** (un segundo entre dos pulsaciones) y muestra cuál. En ON cuentan los [P.E.T.s](/wiki/03-Mechanics/Pets.md) acoplados; en OFF, no. La **Auto-Rocket CPU** se activa del mismo modo, en ON u OFF. Apunta a una ranura para leer qué hace ahora una pulsación, o por qué no puede. El **Organic Scanner** ([Guía del Viajero](/wiki/03-Mechanics/Travelers-Guide.md#scanning)) no está en ninguna ranura al principio: arrástralo desde el selector de Extras a una ranura, y la tecla de esa ranura lo activa (no tiene tecla propia).
 

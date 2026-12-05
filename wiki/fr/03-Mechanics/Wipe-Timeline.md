@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Chronologie des réinitialisations -->
 # Chronologie des réinitialisations et saisons {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ Les munitions et les roquettes de combat sont conservées aussi, sans utiliser d
 
 Vos **3 meilleurs Rocket Launcher** et vos **3 meilleurs Extra CPU de chaque type** sont conservés aussi, sans utiliser de capacité de la cache ([détails](#launchers-and-cpus)).
 
+Vos **bons Premium** (1, 7 et 30 jours, [Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md)) sont conservés aussi, où qu’ils soient, dans l’inventaire ou dans la cache. Un bon libre ne prend pas de place dans la cache.
+
 Vos conteneurs non ouverts, vos [objets spéciaux](/wiki/06-Items/Special-Items.md) et vos titres ne sont jamais touchés par la réinitialisation : ils vivent dans des tables à part.
 
 ---
@@ -95,7 +97,7 @@ Une fois toutes les pièces rassemblées et le Chrono-Gate entièrement stabilis
 
 Vous pouvez verrouiller **un vaisseau** dans la cache. Un vaisseau verrouillé **garde tout ce qui y est monté**, dans les deux configurations, avec les amplificateurs, cellules et propulseurs montés dans les pièces : équipez-le de votre meilleur matériel. Après la réinitialisation, c’est votre vaisseau actif.
 
-* **Le verrouillage est définitif.** Un vaisseau verrouillé ne peut pas être piloté, équipé, déséquipé, converti ni blindé jusqu’à la réinitialisation, et vous ne pouvez pas le déverrouiller vous-même ; seul un administrateur peut lever un verrouillage.
+* **Vous pouvez le déverrouiller.** Un vaisseau verrouillé ne peut pas être piloté, équipé, déséquipé, converti ni blindé tant qu’il est verrouillé. Appuyez sur **Déverrouiller** sur la carte du vaisseau de la cache (vous devez être arrimé) et il redevient un vaisseau ordinaire : son équipement reste monté dessus. Vous pouvez le verrouiller de nouveau, ou en verrouiller un autre, autant de fois que vous voulez avant la réinitialisation ; un vaisseau qui n’est pas verrouillé quand la réinitialisation arrive est dépouillé comme les autres, et c’est votre vaisseau actif qui garde son équipement.
 * **Il vous faut un autre vaisseau pour voler.** Le vaisseau doit être arrimé, non détruit et sans conversion en attente, et vous devez posséder un autre vaisseau que vous pouvez piloter. Si vous verrouillez votre vaisseau actif, le meilleur de vos autres vaisseaux devient le vaisseau actif et le jeu vous dit lequel.
 * **Les skins, les drones et les P.E.T.s ne sont pas verrouillés.** Un look peut encore être changé sur un vaisseau verrouillé.
 * Le Hangar marque le vaisseau verrouillé d’un cadenas et, à partir du jour 26 de la saison, chaque carte de vaisseau indique s’il garde son équipement à la réinitialisation ou s’il en est dépouillé.
@@ -142,7 +144,7 @@ Chaque objet a un poids fixe. Une pile pèse ce poids multiplié par sa quantit�
 
 ### Figer la cache {#confirm-lock}
 
-Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurité pour les baies et la soute : tant qu’elles sont figées, rien ne peut y être ajouté ni retiré jusqu’à ce que vous les débloquiez. Ce n’est pas une condition : ce qui se trouve dans la cache traverse la réinitialisation figé ou non. Cela n’a rien à voir avec le verrouillage du vaisseau de la cache, qui est définitif.
+Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurité pour les baies et la soute : tant qu’elles sont figées, rien ne peut y être ajouté ni retiré jusqu’à ce que vous les débloquiez. Ce n’est pas une condition : ce qui se trouve dans la cache traverse la réinitialisation figé ou non. Cela n’a rien à voir avec le verrouillage du vaisseau de la cache, que vous levez avec **Déverrouiller**.
 
 **AVERTISSEMENT** : tout objet qui n’est pas conservé selon les règles ci-dessus (monté sur le vaisseau qui garde son équipement, monté dans votre Skylab, dans la cache de transport, un drone, une formation de drones, une P.E.T. Station ou des munitions et roquettes de combat dans les limites) sera **définitivement détruit** lors de l’éruption du trou noir.
 
@@ -150,7 +152,7 @@ Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurit
 
 ## Ce qui est remis à zéro {#what-resets}
 
-* **Votre grade de la saison.** Il est inscrit dans l’historique de vos saisons (page Saison et profil › Progression) avec votre place dans le classement de votre corporation, et vos points de classement repartent de zéro ([points neufs](#fresh-points)).
+* **Votre grade de la saison.** Il est inscrit dans l’historique de vos saisons (page Saison › Progression) avec votre place dans le classement de votre corporation, et vos points de classement repartent de zéro ([points neufs](#fresh-points)).
 * **Les sources de points de réinitialisation** : les éliminations d’aliens et les réclamations de missions et de Dormant Knowledge, pour que vous puissiez les gagner à nouveau ([Gagner des points de réinitialisation](#earning-wipe-points)). Vos points de réinitialisation et vos bonus restent.
 * **Les éliminations d’aliens.** Elles comptent pour la réinitialisation dans laquelle vous êtes, et vos totaux restent.
 * **Tout objet qui n’est pas conservé** : ressources, boosters, équipement de rechange, plaques, Cluster Chunks et le reste. Un moteur ou un laser que vous avez retiré d’un module de votre Skylab est une pièce de rechange comme une autre ; ceux qui y sont encore montés sont conservés. Ce que la réinitialisation vous rend d’abord (voir plus bas) est un objet comme les autres.
@@ -241,7 +243,7 @@ Vous pouvez dépenser vos PR accumulés en bonus permanents qui se conservent d�
 
 ### Gagner des points de réinitialisation {#earning-wipe-points}
 
-Les points de réinitialisation proviennent de paliers que vous réclamez vous-même, dans le jeu sous **Saison et profil › Sources de PR**. Une réclamation prend tous les paliers que vous avez atteints et pas encore réclamés. **Les sources repartent à chaque réinitialisation** : chaque saison, vous pouvez les gagner une fois de plus ; les points de réinitialisation que vous avez et les bonus que vous avez achetés restent.
+Les points de réinitialisation proviennent de paliers que vous réclamez vous-même, dans le jeu sous **Saison › Sources de PR**. Une réclamation prend tous les paliers que vous avez atteints et pas encore réclamés. **Les sources repartent à chaque réinitialisation** : chaque saison, vous pouvez les gagner une fois de plus ; les points de réinitialisation que vous avez et les bonus que vous avez achetés restent.
 
 **Éliminations d’aliens.** Chacun des cinq aliens rapporte un nombre fixe de points de réinitialisation pour chaque bloc de ses éliminations, un palier, jusqu’à 50 paliers par alien et par réinitialisation. Les éliminations au-delà du 50e palier ne rapportent plus rien jusqu’à la réinitialisation, et le décompte repart de zéro ensuite :
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: 코스메틱 -->
 # 코스메틱 {#cosmetics}
 
@@ -97,7 +97,7 @@
 
 오라는 락온을 표시하는 고리 안쪽에 머물며, 함선 둘레의 다른 모든 것보다 아래에 그려집니다. 오라 자체의 빛의 고리는 가늘고 오라의 색을 띠며, 밝은 호 하나가 고리를 따라 돕니다. 락온 고리는 그 바깥에 있고 움직이지 않습니다. 혜성은 짧은 꼬리가 달린 작은 빛입니다.
 
-**Event Horizon**, **Accretion**, **Singularity**, **Gravity Well**은 크로마 기록보관소에 들어 있지 않으며, 관리자가 발급합니다.
+**Event Horizon**, **Accretion**, **Singularity**, **Gravity Well**은 [크로마 기록보관소](/wiki/06-Items/Containers.md#chroma-archive)에서 얻을 수 있으며, 네 개 모두 신화 외형입니다(Singularity는 전설 오라이지만 기록보관소에는 전설 등급이 없습니다).
 
 ## 옷장 {#the-wardrobe}
 

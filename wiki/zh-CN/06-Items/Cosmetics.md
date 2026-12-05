@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: 外观装饰 -->
 # 外观装饰 {#cosmetics}
 
@@ -97,7 +97,7 @@
 
 光环停留在标记锁定的圆环之内，并画在飞船周围其他一切东西的下面。光环自己的光圈很细，颜色与光环相同，上面有一段明亮的弧光绕着它移动；锁定圆环在它的外面，稳定不动。这里说的光点，是一个拖着短尾的小亮点。
 
-**Event Horizon**、**Accretion**、**Singularity** 和 **Gravity Well** 不在色彩档案库里：它们由管理员发放。
+**Event Horizon**、**Accretion**、**Singularity** 和 **Gravity Well** 可在[色彩档案库](/wiki/06-Items/Containers.md#chroma-archive)中找到，四个都是神话外观（Singularity 是传说光环，但档案库没有传说等级）。
 
 ## 衣橱 {#the-wardrobe}
 

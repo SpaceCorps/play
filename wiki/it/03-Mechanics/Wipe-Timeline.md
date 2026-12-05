@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Cronologia del reset -->
 # Cronologia del reset e stagioni {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ Anche munizioni e razzi da combattimento si conservano, senza usare capacità de
 
 Si conservano anche i tuoi **3 migliori Rocket Launcher** e le tue **3 migliori Extra CPU per tipo**, senza usare capacità del Deposito ([dettagli](#launchers-and-cpus)).
 
+Si conservano anche i tuoi **buoni Premium** (1, 7 e 30 giorni, [Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md)), ovunque siano, nell’inventario o nel Deposito. Uno libero non occupa spazio nel Deposito.
+
 I tuoi contenitori non aperti, i tuoi [oggetti speciali](/wiki/06-Items/Special-Items.md) e i tuoi titoli non vengono mai toccati dal reset: stanno in tabelle a parte.
 
 ---
@@ -95,7 +97,7 @@ Una volta raccolti tutti i pezzi e stabilizzato completamente il Chrono-Gate, il
 
 Puoi bloccare **una nave** nel Deposito. Una nave bloccata **conserva tutto ciò che vi è montato**, in entrambe le configurazioni, con gli amplificatori, le celle e i propulsori montati nei pezzi: mettici il tuo equipaggiamento migliore. Dopo il reset è la tua nave attiva.
 
-* **Il blocco è definitivo.** Una nave bloccata non si può pilotare, equipaggiare, svuotare, convertire né corazzare fino al reset, e non puoi sbloccarla da solo; solo un amministratore può togliere un blocco.
+* **Puoi sbloccarla di nuovo.** Finché è bloccata, una nave non si può pilotare, equipaggiare, svuotare, convertire né corazzare. Premi **Sblocca nave** sulla scheda della nave del deposito (devi essere attraccato) e torna una nave normale: il suo equipaggiamento resta montato. Puoi bloccarla di nuovo, o bloccare un’altra nave, quante volte vuoi prima del reset; una nave che non è bloccata quando arriva il reset viene spogliata come le altre, e conserva l’equipaggiamento la tua nave attiva.
 * **Ti serve un’altra nave per volare.** La nave deve essere attraccata, non distrutta e senza conversioni in coda, e devi possedere un’altra nave che puoi pilotare. Se blocchi la tua nave attiva, la migliore delle altre tue navi diventa quella attiva e il gioco ti dice quale.
 * **Skin, droni e P.E.T. non sono bloccati.** Un look si può cambiare anche su una nave bloccata.
 * L’Hangar segna la nave bloccata con un lucchetto e, dal giorno 26 della stagione, ogni scheda nave dice se la nave conserva l’equipaggiamento al reset o ne viene spogliata.
@@ -142,7 +144,7 @@ Ogni oggetto ha un peso fisso. Una pila pesa quel peso per la sua quantità, e u
 
 ### Congelare il deposito {#confirm-lock}
 
-Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicura per le baie e il carico: finché sono congelati non si può aggiungere né togliere nulla finché non li scongeli. Non è una condizione: ciò che sta nel Deposito attraversa il reset congelato o no. Non c’entra niente con il blocco della nave del deposito, che è definitivo.
+Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicura per le baie e il carico: finché sono congelati non si può aggiungere né togliere nulla finché non li scongeli. Non è una condizione: ciò che sta nel Deposito attraversa il reset congelato o no. Non c’entra niente con il blocco della nave del deposito, che si toglie con **Sblocca nave**.
 
 **AVVISO**: qualsiasi oggetto che non viene conservato dalle regole qui sopra (montato sulla nave che conserva l’equipaggiamento, montato nel tuo Skylab, nel Deposito di trasporto, un drone, una formazione di droni, una P.E.T. Station o munizioni e razzi da combattimento entro i limiti) verrà **distrutto definitivamente** durante l’Eruzione del buco nero.
 
@@ -150,7 +152,7 @@ Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicu
 
 ## Cosa si azzera {#what-resets}
 
-* **Il tuo grado della stagione.** Viene scritto nella cronologia delle tue stagioni (pagina Stagione e profilo › Progressione) insieme alla tua posizione nella classifica della tua corporazione, e i tuoi punti classifica ricominciano da zero ([punti freschi](#fresh-points)).
+* **Il tuo grado della stagione.** Viene scritto nella cronologia delle tue stagioni (pagina Stagione › Progressione) insieme alla tua posizione nella classifica della tua corporazione, e i tuoi punti classifica ricominciano da zero ([punti freschi](#fresh-points)).
 * **Le fonti dei punti reset**: gli abbattimenti di alieni e le riscossioni di missioni e Dormant Knowledge, così puoi guadagnarli di nuovo ([Guadagnare punti reset](#earning-wipe-points)). I tuoi punti reset e i tuoi potenziamenti restano.
 * **Gli abbattimenti di alieni.** Contano per il reset in cui ti trovi, e i tuoi totali restano.
 * **Ogni oggetto che non viene conservato**: risorse, booster, equipaggiamento di scorta, piastre, Cluster Chunk e il resto. Un motore o un laser che hai tolto da un modulo del tuo Skylab è un ricambio come un altro; quelli ancora montati restano. Ciò che il reset ti restituisce per primo (vedi sotto) è un oggetto come gli altri.
@@ -241,7 +243,7 @@ Puoi spendere i tuoi PR accumulati in potenziamenti permanenti che passano a tut
 
 ### Guadagnare punti reset {#earning-wipe-points}
 
-I punti reset vengono dai traguardi che riscuoti tu stesso, nel gioco in **Stagione e profilo › Fonti PR**. Una riscossione prende ogni traguardo che hai raggiunto e non hai ancora riscosso. **Le fonti ricominciano a ogni reset**, quindi ogni stagione puoi guadagnarle di nuovo; i punti reset che hai e i potenziamenti che hai comprato restano.
+I punti reset vengono dai traguardi che riscuoti tu stesso, nel gioco in **Stagione › Fonti PR**. Una riscossione prende ogni traguardo che hai raggiunto e non hai ancora riscosso. **Le fonti ricominciano a ogni reset**, quindi ogni stagione puoi guadagnarle di nuovo; i punti reset che hai e i potenziamenti che hai comprato restano.
 
 **Abbattimenti di alieni.** Ognuno dei cinque alieni paga un numero fisso di punti reset per ogni blocco dei suoi abbattimenti, un traguardo, fino a 50 traguardi per alieno e per reset. Gli abbattimenti oltre il 50º traguardo non pagano più nulla fino al reset, e dopo il conteggio ricomincia da zero:
 

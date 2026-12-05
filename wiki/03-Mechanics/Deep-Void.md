@@ -10,7 +10,7 @@ The **Deep Void** is the dark beyond the Dormant Swamp. Its first map, **`DV-1` 
 - The pilots of the world fill its **Void Gate** with **20 Dark Matter Plates** and **200,000 Thulium**; it then builds for **24 hours**, faster with **speed-up Thulium**.
 - A pilot with the **Dormant Keycard** (the last [Signal](/wiki/03-Mechanics/Signals.md)'s reward) opens the gate for **5,000 Thulium**: after **120 seconds** everyone inside its ring crosses to the **Breach**, together.
 - In `DV-1` you see a cone in front of your ship. **True light** (lit Lanterns, Last Light, the Breach) keeps the Void's aliens out and drains your Fear. A flare is not true light: it keeps nothing out, but your Fear stops growing in it and drains at half the speed.
-- Dying in the Deep Void sends you to your base. PvP is on everywhere outside the safe zones. **Return to Base** needs a safe zone on every other map (outside one, **Quit anyway** leaves the game after 10 seconds, and your ship stays on the map and can be destroyed until then), but on the Deep Void it works from anywhere: **Play** then puts your ship back at the spot you left.
+- Dying in the Deep Void sends you to your base. PvP is on everywhere outside the safe zones. **Return to Base** needs a safe zone on every other map (outside one, a countdown of 10 seconds starts at once: **Cancel** calls it off, **Quit anyway** takes you to the Hangar right away, and your ship stays on the map and can be destroyed until the countdown ends), but on the Deep Void it works from anywhere: **Play** then puts your ship back at the spot you left.
 
 ## The Threshold and the Void Gate
 
@@ -49,7 +49,7 @@ The open gate is a mechanism that takes everyone near it, not a portal each pilo
 
 - **Activate.** A pilot who carries the **Dormant Keycard**, within 800 units of the Seed, activates the gate and pays **5,000 Thulium**.
 - **The countdown: 120 seconds.** The server is told who opened it, and again 30 seconds before the end. A ring of **1,500 units** round the Seed marks the crossing area.
-- **The waves.** Four waves of **12, 15, 24 and 27** aliens (78 in all) come from the Threshold's edge at 0, 30, 60 and 90 seconds: Slumbering Voids and Lurkers first, Dormant Sentinels from the second wave and Inert Masses in the last. They hunt the pilots in and near the ring, the activator first. Rivals can come too: `DS-4` is PvP.
+- **The waves.** Four waves of **12, 15, 24 and 27** aliens (78 in all) come from the Threshold's edge at 0, 30, 60 and 90 seconds: Slumbering Voids and Lurkers first, Dormant Sentinels from the second wave and Inert Masses in the last. They hunt the pilots in and near the ring, the activator first. Rivals can come too: `DS-4` is PvP. They stay after the gate crosses: on `DS-4`, until they are killed. At most **312** of a crossing's aliens (four whole crossings) stand on a map; where a new wave would take it over, the oldest go back to the dark first.
 - **The crossing.** At 0, every living pilot inside the ring crosses to `DV-1` together and lands at the **Breach**. Passengers need no keycard and pay nothing; cloaked ships cross too. A pilot who carries a mission item cannot cross.
 - **Rest.** The gate rests **3 minutes** before it can be activated again.
 - **The way back is free.** The portals of Last Light and the Breach take you alone to your own world's Void Gate, as a normal portal jump; a Base CPU works in the Deep Void too.

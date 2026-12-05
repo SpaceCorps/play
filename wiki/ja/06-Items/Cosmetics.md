@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: コスメティック -->
 # コスメティック {#cosmetics}
 
@@ -97,7 +97,7 @@
 
 オーラはロックオンを示すリングの内側にとどまり、艦のまわりのほかのすべてより下に描かれます。オーラ自身の光の輪は細く、オーラの色をしていて、明るい弧がその上を巡ります。ロックオンのリングはその外側にあり、変化しません。彗星とは、短い尾を引く小さな光のことです。
 
-**Event Horizon**、**Accretion**、**Singularity**、**Gravity Well** はクロマ・アーカイブでは出ません。管理者が発行します。
+**Event Horizon**、**Accretion**、**Singularity**、**Gravity Well** は[クロマ・アーカイブ](/wiki/06-Items/Containers.md#chroma-archive)で手に入ります。4つともミシカルのルックです（Singularity はレジェンダリーのオーラですが、アーカイブにはレジェンダリー等級がありません）。
 
 ## ワードローブ {#the-wardrobe}
 

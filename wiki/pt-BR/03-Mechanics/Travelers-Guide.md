@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Guia do Viajante -->
 # Guia do Viajante {#travelers-guide}
 
@@ -9,7 +9,7 @@ O **Guia do Viajante** é um livro de todos os alienígenas do jogo, e ele come�
 ## Verbetes {#entries}
 
 - **Cada alienígena, cada nível um verbete próprio.** Um α Goombah e um β Goombah são dois verbetes, cada um com seus escaneamentos e sua pesquisa. O guia os agrupa por onde vivem: os setores das companhias, os enxames, o Dormant Swamp, os Guardiões e masmorras de clã, os portões solo, Davidski e o Deep Void.
-- **Três páginas.** **Sinais vitais**: casco, escudo, absorção, dano por segundo, velocidade, raio de agressão e quanto tempo leva para voltar. **Comportamento**: uma linha para cada habilidade e, para a maioria dos alienígenas, o que ele ignora (uma camuflagem) e onde vive. **Espólios**: o pagamento, a caixa e os drops especiais.
+- **Três páginas.** **Sinais vitais**: casco, escudo, absorção, dano por segundo, velocidade, raio de agressão e quanto tempo leva para voltar. **Comportamento**: uma linha para cada habilidade e, para a maioria dos alienígenas, o que ele ignora (uma camuflagem) e onde vive. Os alienígenas dos setores da companhia e os líderes de enxame que podem ter uma [habilidade especial](/wiki/03-Mechanics/Special-Abilities.md) têm mais uma linha, **Habilidades especiais**: quais habilidades esse tipo pode ter em seu nível e como responder a cada uma, mas nunca qual alienígena tem uma. **Espólios**: o pagamento, a caixa e os drops especiais.
 - **Linha por linha.** Cada linha é aprendida ou pesquisada separadamente. As páginas abrem em ordem: Comportamento depois das linhas de Sinais vitais que nem o escaneamento nem a caça ensinam (absorção, raio de agressão, retorno), Espólios depois de todas as de Comportamento. Dentro de uma página você escolhe a ordem. Quando todas as linhas de um verbete estão aprendidas ou pesquisadas, a janela do guia diz “Totalmente pesquisado.” As conquistas de Xenólogo contam esses verbetes.
 - **A caça.** Você não precisa pesquisar tudo. Destrua **10** alienígenas de um verbete (**3** se for um chefe) e você aprende toda a página de **Espólios** dele (pagamento, caixa e drops especiais) e as linhas de Sinais vitais que um combate mostra: **casco, escudo, dano por segundo e velocidade**. Não é preciso escanear nem usar uma Dark Matter Plate. Cada nível é um verbete próprio, e conta todo piloto que a destruição paga, inclusive um colega de grupo que a divida. **A absorção, o raio de agressão, o tempo de volta e toda a página de Comportamento são do Xenolab.** Uma linha aprendida não pode entrar na fila, e as páginas continuam abrindo em ordem para as linhas que restam. A janela do guia conta suas destruições (“Destruídos 7 / 10”), marca com uma mira cada linha aprendida e avisa quando uma destruição ensina algo a você.
 

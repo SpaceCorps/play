@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Portões solo -->
 # Portões solo {#solo-gates}
 
@@ -134,7 +134,7 @@ Algumas ondas trazem um **enxame**: um NPC chefe do jogo (um Boss Seeker, Boss P
 
 ### Os chefes {#the-bosses}
 
-Um chefe é a nave de um alienígena aumentada, com um casco, um escudo e uma rajada próprios, que nenhuma configuração do portão ou do mundo muda. Uma fase começa quando o casco do chefe cai até o número da tabela: o escudo dele pode ser reajustado, a rajada ou todo o dano dele muda, e ele pode iniciar um movimento. Todo movimento é anunciado: um círculo, um anel ou uma marca na sua nave mostra um instante antes de cair. Os alienígenas que um chefe chama não pagam nem soltam nada.
+Um chefe é a nave de um alienígena aumentada, com um casco, um escudo e uma rajada próprios, que nenhuma configuração do portão ou do mundo muda. Uma fase começa quando o casco do chefe cai até o número da tabela: o escudo dele pode ser reajustado, a rajada ou todo o dano dele muda, e ele pode iniciar um movimento. Todo movimento é anunciado: um círculo, um anel ou uma marca na sua nave mostra um instante antes de cair. Os alienígenas que um chefe chama não pagam nem soltam nada. Um movimento que já começou quando o chefe muda de fase não é cancelado: cai como foi anunciado. Um círculo, um anel ou um meteoro atinge você também sob camuflagem e na janela do seu EMP, e a camuflagem termina com o acerto; só a proteção de um reaparecimento poupa você.
 
 **Evil Davidski**, o chefe de Davidski's Nightmare, pilota o Ironclad do próprio Davidski em um dourado mais escuro. Ele dispara Dormant Lance, foguetes guiados que seguem você por uma longa distância, e luta com meteoros, um anel e naves Evil que ele chama. Com um terço do casco ele vira o **DAVIDSKI FURIOSO**: a música dele toca, ele bate mais forte e uma **nave dourada de cada nave do jogo** aparece ao redor dele. Enquanto qualquer uma das naves douradas estiver viva, ele não pode ser ferido de jeito nenhum: seus lasers e foguetes não conseguem travar nele e nada do que você faz toca o casco ou o escudo dele, então você abre caminho primeiro por elas. Quando a última cai, a proteção some para sempre. Ele zomba de você da própria janela no início de cada onda. Matá-lo conta como uma morte de Davidski para as missões que pedem uma, num portão como nos Setores de perigo. Um jogo que não está atualizado não mostra o portão.
 

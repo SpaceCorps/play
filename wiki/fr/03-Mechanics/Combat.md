@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Combat -->
 # Mécaniques de combat {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Chaque salve a une chance d’être un coup critique.
 
 Enfin, les multiplicateurs globaux (comme les boosters actifs, par exemple les +10 % d’un Laser Damage Booster, ou les multiplicateurs des munitions laser x2, x3, x4) sont appliqués pour obtenir les dégâts finaux :
 - Formule : `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- Une [formation de drones](/wiki/03-Mechanics/Formations.md) portée peut encore multiplier le résultat : par exemple Auger +21 % de dégâts laser, Gyre −11 % et, contre les aliens, Culler +12 % (un facteur à part, qui ne fait pas partie du pourcentage des boosters).
+- Une [formation de drones](/wiki/03-Mechanics/Formations.md) portée peut encore multiplier le résultat : par exemple Auger +21 % de dégâts laser, Gyre −11 % et, contre les aliens, Culler +16 % (un facteur à part, qui ne fait pas partie du pourcentage des boosters).
 - La [Technique laser](#laser-tech) d’un pilote multiplie encore la salve : les dégâts de base et, avec eux, les dégâts fixes d’un coup critique.
 - Les munitions **Siphon Battery** ont le multiplicateur x1 mais une autre cible : leurs dégâts sont pris sur le seul bouclier de la cible (jamais sur la coque, quelle que soit l’absorption) et vont dans votre propre bouclier, jusqu’à votre maximum. Voir [Lasers et munitions](/wiki/06-Items/Lasers.md).
 - Les **Dark Matter Ammo** (0.5.0) changent la salve elle-même : la Dark Matter Ammo I tire son multiplicateur (x1,5 à x5) à chaque salve, et la Dark Matter Ammo II frappe à x6 une seule fois toutes les 1,5 secondes et vous rend un quart des dégâts qu’a encaissés le bouclier de votre cible. L’**Antimatter Battery** perce 20 % de l’absorption de la cible. Voir [Munitions Antimatter et Dark Matter](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ Les dégâts reçus sont répartis entre boucliers et points de vie selon l’**
 - La **pénétration de bouclier** vient des roquettes directes (10 à 35 %) et des munitions laser x3 et x4 (5 % et 10 %) ; les aliens n’en ont pas. Un vaisseau au-delà de 100 % (disons 112 %) garde un tir entier sur ses boucliers face à une pénétration allant jusqu’à la différence (ici 12 %). Les Penetration Amps des lasers du tireur (+7 % à +25 % par emplacement) et une formation de drones s’y ajoutent, et rien ne plafonne le total.
 - Un bouclier trop faible pour sa part reporte la différence sur les PV ; si les boucliers sont entièrement vides, **100 %** des dégâts restants frappent les PV.
 - Les aliens n’ont pas de statistique d’absorption : leurs boucliers prennent 80 % de chaque tir (moins la pénétration du tir), leur coque le reste. Les créatures de la Deep Void font exception : leurs boucliers prennent 90 %.
-- **Formations de drones.** Rampart augmente votre absorption de 17 % (Shrike la réduit de 10 %), et Asterism donne à chaque coup direct reçu 7 % de chances de ne faire aucun dégât (un « Raté » flottant s’affiche), et les coups qui arrivent se partagent entre bouclier et coque comme d’habitude. Gemini (+15 points) ajoute de la pénétration à vos propres munitions et aux roquettes directes, et Stiletto (+35 points de pénétration de roquettes) aux roquettes directes seulement, sans plafond ([Formations de drones](/wiki/03-Mechanics/Formations.md)). Pour un laser, ses amplis comptent aussi.
+- **Formations de drones.** Rampart augmente votre absorption de 17 % (Shrike la réduit de 10 %), et Asterism donne à chaque coup direct reçu 7 % de chances de ne faire aucun dégât (un « Raté » flottant s’affiche), et les coups qui arrivent se partagent entre bouclier et coque comme d’habitude. Gemini (+12 points) ajoute de la pénétration à vos propres munitions et aux roquettes directes, et Stiletto (+25 points de pénétration de roquettes) aux roquettes directes seulement, sans plafond ([Formations de drones](/wiki/03-Mechanics/Formations.md)). Pour un laser, ses amplis comptent aussi.
 
 ### 2. Immunité en zone sûre {#2-safe-zone-immunity}
 

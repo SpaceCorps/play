@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: Extrák -->
 # Extrák {#extras}
 
@@ -19,6 +19,8 @@ A Cloaking CPU-kat csak a Boltban árulják. Nem vonhatók össze, és semmi sem
 Az új pilóták **kezdőcsomagja** már két extrát tesz a Protos két extrafoglalatába: egy **Base CPU I**-et (10 használat, teleport a vállalatod bázisára) és egy **Repair Drone I**-et. A Repair Drone I **REP** gombja már ott van a gyorssávodon, a 2. helyen (`2` billentyű), a lőszered mellett az 1. helyen; a Base CPU I-et te húzod az Extrák menüjéből egy helyre. A kezdőcsomagot csak az új pilóták kapják meg: aki a 0.4.10 előtt csatlakozott, annak nincs, és aki a 0.4.27 előtt regisztrált, annál marad a gyorssáv, ami neki van.
 
 Nyolc további CPU nem kapható: a Gyártás akkor készíti el őket, ha a Skylab Kutatóközpontja már kikutatta őket (lásd: [Kutatás](/wiki/03-Mechanics/Research.md)). Ezek az Extra Slots CPU I, II és III, a Jump CPU, a Base CPU I és II, az Auto-Repair CPU, valamint az Auto-Rocket CPU, és [az utolsó szakasz](#research-cpus) elmondja, mit tud mindegyik. A Cloaking CPU-hoz hasonlóan a Jump CPU és a Base CPU-k is a csendes pillanatokra valók: egyik sem indul el egy lövésed vagy egy kapott találat után 10 másodpercen belül. A két warp CPU, a Jump CPU és a Base CPU-k szintén meg vannak tagadva, amíg küldetéstárgyat viszel („Küldetéstárggyal a fedélzeten nem használhatsz warp CPU-t.”): lásd: [Küldetéstárgyak](/wiki/03-Mechanics/Quests.md#quest-items).
+
+**Konténerből is.** Az Auto-Rocket CPU, a Laser Optics I és II, valamint a Rocket Launcher II nagyon ritkán az [Öntödei tégely](/wiki/06-Items/Containers.md#foundry-crucible)ből is kieshet; a többi szint csak a Gyártásban készül.
 
 Minden extrának rövid címkéje van a gyorssáv-helyén: **REP** a Repair Drone-hoz, **CLK** a Cloaking CPU-hoz, **SCN** az Organic Scannerhez, **ARP**, **ARL**, **BSE** és **JMP** pedig az Auto-Repair, az Auto-Rocket, a Base és a Jump CPU-hoz. A fogyóeszközöknek megvan a sajátjuk: **EMP**, és **WAL** az Energetic Wallhoz. A három **P.E.T. Station** tárgy extra, mint a többi, **PET** címkével: szerelj fel egyet, és a foglalata BE vagy KI kapcsolja a Stationt (két lenyomás között egy másodperc), és mutatja, melyik állásban van. Amíg BE van kapcsolva, a dokkolt [P.E.T.-ek](/wiki/03-Mechanics/Pets.md) számítanak, amíg KI, nem. Az **Auto-Rocket CPU**-t ugyanígy kapcsolod BE vagy KI. Mutass egy helyre, hogy elolvasd, mit tesz most egy lenyomás, vagy miért nem tehet semmit. Az **Organic Scanner** ([Utazó kalauza](/wiki/03-Mechanics/Travelers-Guide.md#scanning)) eleinte egyetlen helyen sincs: húzd az Extrák menüjéből egy helyre, és annak a helynek a billentyűje működteti (neki nincs saját billentyűje).
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06936f8338a8306d -->
+<!-- wiki-i18n source: 7a877e75f94fac2e -->
 <!-- wiki-i18n title: 虫群 -->
 # 虫群 {#swarms}
 
@@ -64,7 +64,7 @@
 
 <!-- swarms-world:end -->
 
-虫群也和所有外星人一样有**阶位**，阶位对应的希腊字母显示在名字前：`-=γ-Boss Seeker=-` 是 Gamma 阶位的 Boss Seeker。虫群的头领在**出现时**按所在世界的表抽取阶位，虫群的阶位就是其所在世界的阶位：Alpha 中是 Alpha 虫群，Beta 中是 Beta 虫群，Gamma 中是 Gamma 虫群，也就是上表中的虫群，和以前一样。在更高的世界里，偶尔（大约二十分之一）会出现阶位更低的虫群：Beta 中的 Pirate 和 Seeker 虫群，以及 Gamma 中的 Pirate、Seeker、Phantasm、Goombah 和 Tesseract 虫群；Crystalys 虫群，以及 Beta 中的 Phantasm、Goombah 和 Tesseract 虫群，始终是其世界的阶位。虫群的阶位绝不会高于其所在世界，也没有虫群是 Delta；Delta 是强度为 Gamma 两倍的第四阶位，只有普通外星人才会抽到。与头领一同出现的舰船共用它的阶位，该星区的下一个头领会重新抽取。虫群的强度和奖励，就是上表中与其阶位同名的那一行：较弱的虫群与较低世界中的虫群一样坚固，击杀的奖励也与那里的击杀相同。速度、射程和掉落不随阶位改变。Dormant 虫群没有阶位，保持其世界的数值。
+虫群也和所有外星人一样有**阶位**，阶位对应的希腊字母显示在名字前：`-=γ-Boss Seeker=-` 是 Gamma 阶位的 Boss Seeker。虫群的头领在**出现时**按所在世界的表抽取阶位，大多数虫群的阶位就是其所在世界的阶位：Alpha 中是 Alpha 虫群，Beta 中是 Beta 虫群，Gamma 中是 Gamma 虫群，也就是上表中的虫群。在更高的世界里，偶尔（大约二十分之一）会出现阶位更低的虫群：Beta 中的 Pirate 和 Seeker 虫群，以及 Gamma 中的 Pirate、Seeker、Phantasm、Goombah 和 Tesseract 虫群；Crystalys 虫群，以及 Beta 中的 Phantasm、Goombah 和 Tesseract 虫群，绝不会低于其世界的阶位。在较低的世界里，虫群现在也可能是**更高**的阶位：在 Alpha 中大约十个虫群里有一个是 Beta 虫群、一百个里有一个是 Gamma 虫群，在 Beta 中大约二十个里有一个是 Gamma 虫群；Crystalys 虫群在 Alpha 和 Beta 中绝不会是 Gamma 虫群，Tesseract 虫群绝不会高于其世界的阶位。没有虫群是 Delta；Delta 是强度为 Gamma 两倍的第四阶位，只有普通外星人才会抽到。与头领一同出现的舰船共用它的阶位，该星区的下一个头领会重新抽取。虫群的强度和奖励，就是上表中与其阶位同名的那一行：较弱的虫群与较低世界中的虫群一样坚固，击杀的奖励也与那里的击杀相同。更强的虫群与较高世界中的虫群一样坚固：Beta 虫群的船体、护盾和伤害是 Alpha 虫群的 1.5 倍，Gamma 虫群是 2 倍，击杀的奖励是 2 倍和 3 倍，所以虫群在 Alpha 中的奖励现在波动更大。更强的虫群还需要更多飞行员，最多是表中虫群的两倍，而希腊字母会在第一枪之前告诉你它是哪一个。速度、射程和掉落不随阶位改变。Dormant 虫群没有阶位，保持其世界的数值。
 
 ## 飞行员会收到什么通知 {#what-the-pilots-are-told}
 

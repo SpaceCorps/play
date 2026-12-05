@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 741f6d447e64e731 -->
+<!-- wiki-i18n source: 045f260618aa6d41 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -344,7 +344,7 @@ La Baie des trophées garde ce que rapportent les éliminations de votre Skylab 
 
 - **Ce qu’elle contient** : crédits, Thulium, expérience, honneur et le butin des éliminations.
 - **La capacité** se compte en **objets de butin** : seul le butin prend de la place. Les crédits, le Thulium, l’expérience et l’honneur n’en prennent aucune, quelle que soit la quantité que rapportent les éliminations (depuis la 0.4.27 ; avant, la prime d’une élimination remplissait la baie). Elle contient 1 300 objets au niveau 1 et 91 000 au niveau 20. Un Seeker rapporte environ un objet par élimination : une baie se remplit donc environ dix fois plus lentement qu’avant.
-- **Pleine** : une baie pleine fait **cesser le feu** au Skylab : rien n’est éliminé, payé ni compté et aucune munition n’est dépensée jusqu’à ce que vous récupériez (la coque continue de se régénérer). Un message, une notification, une pastille ambre **Baie pleine** dans la barre de la station, un avis sur la page du Skylab et l’info-bulle de la ligne Atelier de la barre latérale l’indiquent, à l’instant où elle se remplit, aussi pendant que le Skylab est en route.
+- **Pleine** : une baie pleine fait **cesser le feu** au Skylab : rien n’est éliminé, payé ni compté et aucune munition n’est dépensée jusqu’à ce que vous récupériez (la coque continue de se régénérer). Un message, une notification, une pastille ambre **Baie pleine** dans la barre de la station, un avis sur la page du Skylab et l’info-bulle de la ligne Skylab de la barre latérale l’indiquent, à l’instant où elle se remplit, aussi pendant que le Skylab est en route.
 - **Récupérer** dans la fenêtre Univers, vaisseau amarré : les crédits et le Thulium vont sur votre compte, l’expérience et l’honneur à votre pilote et le butin dans votre inventaire. Deux récupérations simultanées ne paient qu’une fois.
 - **Le butin** est tiré pour chaque élimination d’après ce que laisse l’alien, jamais de Dark Matter, d’Ancient Control Units, de N.I.K.E. ni de N.U.K.E. Il est **non vendable** : il ne peut pas être vendu aux [Enchères](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Énergie** : 20 au niveau 1, soit 10 % de plus par niveau. Elle peut être éteinte, mais pas pendant que le Skylab est en route.
@@ -471,6 +471,8 @@ Ce que dit l’aperçu, dans l’ordre de ses lignes (chaque chiffre est celui d
 | **Munitions** | combien de temps durent les munitions du chargeur, ou qu’elles suffisent pour tout le séjour |
 | **Baie des trophées** | au bout de combien de temps elle est pleine, ou qu’elle ne se remplit pas à ce rythme |
 
+**La cellule exige** bien plus en Beta et en Gamma qu’en Alpha : les aliens y sont 1,5 et 2 fois plus forts, et les dégâts qu’ils font à votre Skylab croissent avec le carré de cette force. La coque qui leur résiste grandit avec les niveaux de votre Module Noyau et de votre Module Défense : un niveau plus élevé de l’un ou de l’autre fait donc baisser ce chiffre.
+
 Au-dessus des lignes, un **avertissement** signale quand le voyage ne rapporterait rien : rien à combattre dans la cellule, aucun laser monté, un chargeur vide que rien n’alimente, aucune Baie des trophées ou un Module Défense inactif.
 
 ### Ce que rapporte un voyage {#what-a-trip-pays}
@@ -507,7 +509,7 @@ Le Skylab a une **coque**, une réserve de points de vie, qui **se régénère d
 
 - **Détruit** : quand la coque est épuisée, le Skylab est détruit là où il se trouvait, à cet instant, et le voyage est terminé. Ce que contenait la Baie des trophées y reste. Tous les producteurs de la station s’arrêtent à partir de cet instant : les fermes, les collecteurs, l’Imprimante, l’Usine et la Baie à minerai ne produisent rien, la Fonderie ne lance aucun nouveau lot et le Centre de recherche aucune nouvelle recherche (un lot ou une recherche déjà en cours continue), et les scans du radar sont à l’arrêt.
 - **Réparation** : appuyez sur **Réparer** dans la fenêtre Univers. Elle est gratuite et dure **60 secondes** ; ensuite la coque est entière et le Skylab est de retour dans la cellule où son voyage a commencé. La production reprend à la fin de la réparation. Rien n’est perdu, sauf le temps.
-- **Messages** : la page du Skylab affiche un avis et une pastille sur la barre de la station tant que le Skylab est détruit ou en réparation, et la carte de la ligne Atelier de la barre latérale l’indique aussi.
+- **Messages** : la page du Skylab affiche un avis et une pastille sur la barre de la station tant que le Skylab est détruit ou en réparation, et la carte de la ligne Skylab de la barre latérale l’indique aussi.
 
 ### Montage et munitions {#fits-and-ammunition}
 
@@ -695,7 +697,7 @@ Chaque ferme et chaque collecteur a un réservoir pour environ 72 heures de sa p
 - **Compétences de pilote** : une collecte paie ce que valent les heures avec les compétences que vous avez à ce moment-là. **Extraction** augmente ce que produisent les fermes, les collecteurs, l’Imprimante à munitions et l’Usine à roquettes, **Instinct** augmente encore le minerai des deux collecteurs, et **Logistics** agrandit ce que peut contenir l’Entrepôt de ressources.
 - **Baie des trophées** : récupérée dans la fenêtre Univers, vaisseau amarré : les crédits et le Thulium vont sur votre compte, l’expérience et l’honneur à votre pilote et le butin dans votre inventaire. Elle garde ce qu’elle contient jusqu’à ce que vous la récupériez, mais une baie pleine fait cesser le feu au Skylab (voir [Baie des trophées](#trophies-bay)).
 - **Tout récupérer** prend tout d’un coup, y compris les modules éteints ou en amélioration, mais pas la Baie des trophées, que vous récupérez dans la fenêtre Univers.
-- Un badge **(!)** signale un réservoir plein que vous pouvez vider, et des plaques qui attendent dans la Fonderie, sur la page Skylab et sur la ligne Atelier de la barre latérale.
+- Un badge **(!)** signale un réservoir plein que vous pouvez vider, et des plaques qui attendent dans la Fonderie, sur la page Skylab et sur la ligne Skylab de la barre latérale.
 
 ### La réinitialisation {#the-wipe}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar -->
 # O hangar em voo {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ O que é seu continua sendo seu: a munição, os foguetes e a recarga deles, os 
 
 O reset mantém **todas as naves que você tem**, com o casco cheio e os escudos vazios. Qual nave mantém o que está montado nela quem decide é o [Cache de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
 
-A única nave que você trava no Cache mantém o equipamento e, depois do reset, vira a sua nave ativa; sem nenhuma travada, a sua nave ativa mantém o equipamento. Uma nave travada é marcada com um cadeado no Hangar e não pode ser equipada, desequipada, convertida nem voada até o reset. A partir do dia 26 da temporada, cada cartão de nave diz se a nave mantém o equipamento no reset ou fica sem ele.
+A única nave que você trava no Cache mantém o equipamento e, depois do reset, vira a sua nave ativa; sem nenhuma travada, a sua nave ativa mantém o equipamento. Uma nave travada é marcada com um cadeado no Hangar e não pode ser equipada, desequipada, convertida nem voada enquanto estiver travada; você pode destravá-la no Cache de Transporte antes do reset. A partir do dia 26 da temporada, cada cartão de nave diz se a nave mantém o equipamento no reset ou fica sem ele.
 
 ## Pedidos vindos de outras ferramentas {#requests-from-other-tools}
 

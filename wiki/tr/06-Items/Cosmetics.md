@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Kozmetikler -->
 # Kozmetikler {#cosmetics}
 
@@ -97,7 +97,7 @@ Sekiz Sıradan renk yuvayla birlikte gelir: her pilotta vardır. Ion Blue, motor
 
 Aura, kilitlenmeyi işaretleyen çemberin içinde kalır ve bir geminin çevresinde diğer her şeyin altına çizilir. Auranın kendi ışık halkası incedir, auranın rengini taşır ve üzerinde dolaşan parlak bir yayı vardır; kilitlenme çemberi onun dışında kalır ve sabittir. Kuyruklu yıldız, kısa kuyruklu küçük bir ışıktır.
 
-**Event Horizon**, **Accretion**, **Singularity** ve **Gravity Well** Kroma Arşivi’nde yoktur: bunları bir yönetici verir.
+**Event Horizon**, **Accretion**, **Singularity** ve **Gravity Well**, [Kroma Arşivi](/wiki/06-Items/Containers.md#chroma-archive)’nde bulunur; dördü de mitik görünümleri arasındadır (Singularity efsanevi bir aura, ama Arşivde efsanevi sınıf yoktur).
 
 ## Gardırop {#the-wardrobe}
 

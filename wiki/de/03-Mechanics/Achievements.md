@@ -1,15 +1,15 @@
-<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
+<!-- wiki-i18n source: e83679b33cf09591 -->
 <!-- wiki-i18n title: Erfolge -->
 # Erfolge {#achievements}
 
-Erfolge sind die Ziele einer ganzen Pilotenlaufbahn: Zerstöre deinen ersten Alien, erreiche Level 21, besitze eine Milliarde Credits, überlebe einen Wipe. Das Spiel zählt sie für dich mit. Es gibt **65** davon, in **8** Gruppen und **5** Stufen. Jeder zahlt **einmal pro Konto, für immer**: Credits für jeden, und für die meisten einen **Titel**, den du neben deinem Namen trägst. Ein Wipe nimmt dir weder einen Erfolg noch seine Belohnung oder seinen Titel weg.
+Erfolge sind die Ziele einer ganzen Pilotenlaufbahn: Zerstöre deinen ersten Alien, erreiche Level 21, besitze eine Milliarde Credits, überlebe einen Wipe. Das Spiel zählt sie für dich mit. Es gibt **68** davon, in **8** Gruppen und **5** Stufen. Jeder zahlt **einmal pro Konto, für immer**: Credits für jeden, und für die meisten einen **Titel**, den du neben deinem Namen trägst. Ein Wipe nimmt dir weder einen Erfolg noch seine Belohnung oder seinen Titel weg.
 
 **In einer Minute**
 
 - Öffne in der Station **Pilot › Erfolge**: Dort siehst du jedes Ziel, wie weit du bist und was es einbringt.
 - Die Stufe (Gewöhnlich, Ungewöhnlich, Selten, Episch oder Legendär) bestimmt die Credits: Je schwerer das Ziel, desto höher die Stufe.
 - Du wirst bezahlt, sobald du ein Ziel erreichst, im Flug oder in der Station. Eine Karte zeigt den Erfolg und seine Belohnung, und das Spielprotokoll hält eine Zeile fest.
-- **5** der 65 sind versteckt: Die Seite zeigt sie als geschlossene Karten, bis du sie freischaltest. Sie zählen zu den 65 und werden hier nicht genannt.
+- **5** der 68 sind versteckt: Die Seite zeigt sie als geschlossene Karten, bis du sie freischaltest. Sie zählen zu den 68 und werden hier nicht genannt.
 - Im Steam-Build erscheinen deine Erfolge auch in deinem Steam-Profil, sobald du dein Konto verknüpft hast (siehe unten).
 
 ## Stufen und Belohnungen {#tiers-and-rewards}
@@ -18,17 +18,17 @@ Die fünf Stufen zahlen für jeden Erfolg darin gleich viel, einmalig. Die Tabel
 
 | Stufe | Erfolge | Credits je Erfolg |
 | :--- | ---: | ---: |
-| Gewöhnlich | 11 | 50.000 |
-| Ungewöhnlich | 13 | 150.000 |
-| Selten | 20 | 500.000 |
+| Gewöhnlich | 12 | 50.000 |
+| Ungewöhnlich | 14 | 150.000 |
+| Selten | 21 | 500.000 |
 | Episch | 12 | 2.000.000 |
 | Legendär | 9 | 5.000.000 |
 
-Alle 65 zusammen zahlen **81.500.000** Credits, einmal im Pilotenleben.
+Alle 68 zusammen zahlen **82.200.000** Credits, einmal im Pilotenleben.
 
 ## Die Erfolge {#the-achievements}
 
-Die 60 Erfolge, die nicht versteckt sind, nach Gruppen. Wo ein Ziel etwas zählt, zählt es über deine gesamte Laufbahn.
+Die 63 Erfolge, die nicht versteckt sind, nach Gruppen. Wo ein Ziel etwas zählt, zählt es über deine gesamte Laufbahn.
 
 ### Kampf {#group-combat}
 
@@ -48,6 +48,9 @@ Die 60 Erfolge, die nicht versteckt sind, nach Gruppen. Wo ein Ziel etwas zählt
 | Torwächter | Schließe alle fünf Solo-Tore ab: Alpha, Beta, Gamma, Delta und Omega. | Legendär |
 | Unantastbar | Schließe ein Solo-Tor ab, ohne ein Leben zu verlieren. | Selten |
 | Gegen die Uhr | Schließe ein Solo-Tor in höchstens seiner kürzesten Zeit ab: 10, 15, 25, 35 oder 50 Minuten für Alpha bis Omega. | Selten |
+| Überraschungspaket | Zerstöre einen Alien, der eine besondere Fähigkeit trägt. | Gewöhnlich |
+| Herzensbrecher | Unterbrich die Regeneration eines Aliens mit einem Schadensstoß. | Ungewöhnlich |
+| Delta-Überraschung | Zerstöre einen δ-Alien, der eine besondere Fähigkeit trägt. | Selten |
 
 ### Pilot {#group-pilot}
 
@@ -138,7 +141,7 @@ Ein versteckter Erfolg, der noch gesperrt ist, ist eine geschlossene Karte ohne 
 
 ## Titel {#titles}
 
-Ein **Titel** ist eine kurze Textzeile neben dem Namen eines Piloten. 32 der 65 Erfolge geben einen, für immer deiner, sobald du den Erfolg freischaltest. Titel kommen auch vom Ende einer Saison (dein Rang, der beste Pilot jedes Konzerns und der Pilot mit den meisten PvE-Punkten) und vom Team des Spiels, etwa der Titel **Pioneer** für jedes Konto, das am Tag des Steam-Starts des Spiels existierte.
+Ein **Titel** ist eine kurze Textzeile neben dem Namen eines Piloten. 32 der 68 Erfolge geben einen, für immer deiner, sobald du den Erfolg freischaltest. Titel kommen auch vom Ende einer Saison (dein Rang, der beste Pilot jedes Konzerns und der Pilot mit den meisten PvE-Punkten) und vom Team des Spiels, etwa der Titel **Pioneer** für jedes Konto, das am Tag des Steam-Starts des Spiels existierte.
 
 - Du besitzt viele Titel und **trägst einen** auf einmal. Du wählst ihn in deinem **Pilotenprofil** und kannst ihn wieder ablegen.
 - Dein Titel erscheint in deinem **Profil**, in den **Ranglisten**, im **Gruppen**-Fenster und wenn du im **Chat** auf deinen Namen zeigst. Seit 0.4.27 erscheint er auch auf der Karte: als kleine, gedämpfte Zeile in der Seltenheitsfarbe des Titels **über dem Namen des Schiffs jedes Piloten**, auch über deinem. Ein langer Titel wird mit Auslassungspunkten abgeschnitten. In einer Menge (mehr als acht Piloten auf dem Bildschirm) behalten nur deine Freunde, dein Ziel und das Schiff, das du gewählt hast, ihren Titel, damit der Bildschirm lesbar bleibt. Im Zielfenster und auf der Minikarte erscheint er nicht.

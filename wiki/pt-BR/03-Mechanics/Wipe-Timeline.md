@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Linha do tempo do reset -->
 # Linha do tempo do reset e temporadas {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ A munição e os foguetes de combate também são mantidos, sem usar capacidade 
 
 Seus **3 melhores Rocket Launchers** e seus **3 melhores Extra CPUs de cada tipo** também são mantidos, sem usar capacidade do Cache ([detalhes](#launchers-and-cpus)).
 
+Seus **vouchers Premium** (1, 7 e 30 dias, [Temporadas e recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)) também são mantidos, onde quer que estejam, no inventário ou no Cache. Um solto não usa espaço no Cache.
+
 Os seus contêineres fechados, os seus [itens especiais](/wiki/06-Items/Special-Items.md) e os seus títulos nunca são tocados pelo reset: eles ficam em tabelas próprias.
 
 ---
@@ -95,7 +97,7 @@ Quando todas as peças são coletadas e o Chrono-Gate está totalmente estabiliz
 
 Você pode travar **uma nave** no Cache. Uma nave travada **mantém tudo o que está montado nela**, nas duas configurações, com os amplificadores, as células e os propulsores montados nas peças: ponha o seu melhor equipamento nela. Depois do reset, ela é a sua nave ativa.
 
-* **A trava é definitiva.** Uma nave travada não pode ser pilotada, equipada, desequipada, convertida nem blindada até o reset, e você não pode destravá-la; só um administrador pode retirar uma trava.
+* **Você pode destravá-la.** Uma nave travada não pode ser pilotada, equipada, desequipada, convertida nem blindada enquanto estiver travada. Clique em **Desbloquear nave** no cartão da nave do cache (você precisa estar atracado) e ela volta a ser uma nave comum: o equipamento continua montado nela. Você pode travá-la de novo, ou travar outra nave, quantas vezes quiser antes do reset; uma nave que não esteja travada quando o reset chegar fica sem equipamento como qualquer outra, e é a sua nave ativa que mantém o dela.
 * **Você precisa de outra nave para voar.** A nave deve estar acoplada, não destruída e sem conversão na fila, e você deve ter outra nave que possa pilotar. Se você travar a sua nave ativa, a melhor das suas outras naves passa a ser a ativa, e o jogo diz qual.
 * **Skins, drones e P.E.T.s não são travados.** Um visual ainda pode ser trocado numa nave travada.
 * O Hangar marca a nave travada com um cadeado e, a partir do dia 26 da temporada, cada cartão de nave diz se a nave mantém o equipamento no reset ou fica sem ele.
@@ -142,7 +144,7 @@ Cada item tem um peso fixo. Uma pilha pesa esse peso vezes a quantidade, e um it
 
 ### Congelar o cache {#confirm-lock}
 
-O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segurança para as baías e a carga: enquanto estão congeladas, nada pode ser adicionado nem retirado até você descongelá-las. Não é uma condição: o que está no Cache atravessa o reset congelado ou não. Não tem nada a ver com a trava da nave do cache, que é definitiva.
+O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segurança para as baías e a carga: enquanto estão congeladas, nada pode ser adicionado nem retirado até você descongelá-las. Não é uma condição: o que está no Cache atravessa o reset congelado ou não. Não tem nada a ver com a trava da nave do cache, que você tira com **Desbloquear nave**.
 
 **AVISO**: qualquer item que não seja mantido pelas regras acima (montado na nave que mantém o equipamento, montado no seu Skylab, no Cache de Transporte, um drone, uma formação de drones, uma P.E.T. Station ou munição e foguetes de combate dentro dos limites) será **destruído para sempre** durante a Erupção do Buraco Negro.
 
@@ -150,7 +152,7 @@ O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segur
 
 ## O que é zerado {#what-resets}
 
-* **A sua patente da temporada.** Ela é registrada no histórico das suas temporadas (página Temporada e perfil › Progresso) com a sua posição no ranking da sua corporação, e os seus pontos de ranking recomeçam do zero ([pontos novos](#fresh-points)).
+* **A sua patente da temporada.** Ela é registrada no histórico das suas temporadas (página Temporada › Progresso) com a sua posição no ranking da sua corporação, e os seus pontos de ranking recomeçam do zero ([pontos novos](#fresh-points)).
 * **As fontes de pontos de reset**: os abates de alienígenas e os resgates de missões e de Dormant Knowledge, para você poder ganhá-los de novo ([Como ganhar pontos de reset](#earning-wipe-points)). Os seus pontos de reset e os seus bônus ficam.
 * **Os abates de alienígenas.** Contam para o reset em que você está, e os seus números totais ficam.
 * **Todo item que não é mantido**: recursos, boosters, equipamento reserva, placas, Cluster Chunks e o resto. Um motor ou laser que você retirou de um módulo do seu Skylab é um reserva como qualquer outro; os que continuam montados são mantidos. O que o reset devolve primeiro (veja abaixo) é um item como qualquer outro.
@@ -241,7 +243,7 @@ Você pode gastar os seus PR acumulados em bônus permanentes que passam por tod
 
 ### Como ganhar pontos de reset {#earning-wipe-points}
 
-Os pontos de reset vêm de marcos que você mesmo resgata, no jogo em **Temporada e perfil › Fontes de PR**. Um resgate leva todos os marcos que você já alcançou e ainda não resgatou. **As fontes recomeçam a cada reset**, então a cada temporada você pode ganhá-las mais uma vez; os pontos de reset que você tem e os bônus que comprou ficam.
+Os pontos de reset vêm de marcos que você mesmo resgata, no jogo em **Temporada › Fontes de PR**. Um resgate leva todos os marcos que você já alcançou e ainda não resgatou. **As fontes recomeçam a cada reset**, então a cada temporada você pode ganhá-las mais uma vez; os pontos de reset que você tem e os bônus que comprou ficam.
 
 **Abates de alienígenas.** Cada um dos cinco alienígenas paga um número fixo de pontos de reset por cada bloco de abates dele, um marco, até 50 marcos por alienígena e por reset. Os abates além do 50º marco não pagam mais nada até o reset, e depois dele a contagem recomeça do zero:
 

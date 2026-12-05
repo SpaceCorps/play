@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 611f765de763d43a -->
+<!-- wiki-i18n source: 6d06400bae2999b8 -->
 <!-- wiki-i18n title: Svart hål -->
 # Det svarta hålet {#the-black-hole}
 
@@ -38,7 +38,7 @@ Det som inte ändras är hur hårt det är på samma andel av vägen in: ett ske
 - **Så ser du det.** Under de sista 72 timmarna har Hem ett kort, och flygvyn en etikett över det svarta hålet, som räknar ner till återställningen (”Universumet återställs om 1d 05:12:33”) och säger hur många gånger sin storlek hålet har just nu; under de sista fem minuterna tar återställningens egen nedräkning över. Minikartans verktygstips nämner ringarna i den storlek hålet har nu.
 - **När.** Storleken beror bara på säsongens klocka, så den är densamma i alla världar. Så länge en admin håller säsongen på en dag är inget schemalagt och hålet förblir i normal storlek; flyttas säsongsdagen följer hålet med direkt; nästa säsong börjar med ett normalt hål.
 - **Portalerna.** De två portalerna i hörnen av `DS-4`, 17 000 enheter från mitten, och portalen överst, 8 000 enheter från mitten, ligger utanför även den växta strålningen (7 200) och styrringen (7 560). Leden från portalen överst till en hörnportal kommer inom 5 472 enheter från mitten och ligger i strålningen från ungefär 50 timmar före återställningen; den mellan de två hörnportalerna (8 000 enheter vid sin närmaste punkt) förblir fri.
-- **Resten av sektorn.** Aliens jagar, strövar och dyker aldrig upp innanför styrringen, så de drivs ut framför den, och ingenting läggs ner innanför den; vid 1,8 gånger täcker den ungefär en tredjedel av sektorn. En pilot som lämnar spelet i den växta strålningen, utanför dragningen, kommer tillbaka på kartans närmaste lediga plats, utanför ringen. En alien som horisonten eller strålningen når förstörs, som ett skepp, utom att en alien med mer än 1 000 000 skrovpoäng (en boss, Delta Crystalys) inte tar någon strålning alls (dragningen och horisonten tar den ändå). En flyttorder som skulle korsa ringen styrs runt den; en order som slutar inne i ringen flygs som den gavs.
+- **Resten av sektorn.** Aliens jagar, strövar och dyker aldrig upp innanför styrringen, så de drivs ut framför den, och ingenting läggs ner innanför den; vid 1,8 gånger täcker den ungefär en tredjedel av sektorn. En pilot som lämnar spelet i den växta strålningen, utanför dragningen, kommer tillbaka på kartans närmaste lediga plats, utanför ringen. En alien som horisonten eller strålningen når förstörs, som ett skepp, utom att strålningens andel för en alien räknas av högst 1 000 000 av dess skrovpoäng, så en boss (Delta Crystalys, Tesseract) förlorar det ett skepp med 1 000 000 skrovpoäng skulle förlora, inte mer och aldrig noll (dragningen och horisonten tar den som de tar vilken alien som helst). En flyttorder som skulle korsa ringen styrs runt den; en order som slutar inne i ringen flygs som den gavs.
 
 ## Strålning {#radiation}
 

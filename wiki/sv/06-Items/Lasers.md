@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d63cabc4771409f4 -->
+<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
 <!-- wiki-i18n title: Lasrar -->
 # Lasrar och ammunition {#lasers-ammo}
 
@@ -192,43 +192,43 @@ Siphon Battery är ammunition för att stjäla sköldar i stället för att bryt
 
 ## Sköldgenomträngning för en laserträff {#shield-penetration-of-a-laser-hit}
 
-Varje laserträff drar poäng av målets absorption, från upp till tre källor som läggs ihop: din **ammunition** (Ultra Core 5 %, Experimental Fusion Core 10 %, Antimatter Battery 20 %), dina **Penetration Amps** och en **drönarformation** (Gemini +15 %; [Drönarformationer](/wiki/03-Mechanics/Formations.md)). **Inget sätter tak för summan** (en direktraket lägger på samma sätt till sin egen genomträngning och formationens: [Raketer](/wiki/06-Items/Rockets.md)). Sköldarna tar sedan målets absorption minus träffens genomträngning, och skrovet resten ([Sköldmekanik](/wiki/03-Mechanics/Shields.md#shield-penetration)).
+Varje laserträff drar poäng av målets absorption, från upp till tre källor som läggs ihop: din **ammunition** (Ultra Core 5 %, Experimental Fusion Core 10 %, Antimatter Battery 20 %), dina **Penetration Amps** och en **drönarformation** (Gemini +12 %; [Drönarformationer](/wiki/03-Mechanics/Formations.md)). **Inget sätter tak för summan** (en direktraket lägger på samma sätt till sin egen genomträngning och formationens: [Raketer](/wiki/06-Items/Rockets.md)). Sköldarna tar sedan målets absorption minus träffens genomträngning, och skrovet resten ([Sköldmekanik](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
 - **Dina förstärkare räknas som medelvärdet över dina lasrar.** En salva är en träff, så spelet lägger ihop genomträngningen hos varje lasers förstärkare (lasrarna i dina drönare räknas också) och tar medelvärdet över dina lasrar, var och en vägd efter sin skada, som för kritisk chans. Tre Penetration Amp IV i varje laser med tre platser ger 75 % (fyra i varje Helios Beam ger 100 %); en Penetration Amp IV i en av tretton lasrar ger ungefär 1,9 %. En Wraith har 13 laserplatser, alltså 39 förstärkarplatser med lasrar på tre och 52 med Helios Beam, och varenda en måste fyllas för att nå 75 % (100 % med Helios Beam).
 - **Hangaren visar det.** Hangarens stridsvärden har en ruta **Genomträngning** på varje skepp, med värdet från förstärkarna i den konfiguration som visas (0,0 % utan Penetration Amp); ammunition och formation ingår inte i den. Fönstret **Skepp** under flygning har en bricka **Genomträngning** i slutet av sin nedre rad (brickorna för konfiguration och fart visar bara en ikon och ett tal för att ge plats): den visar summan för en lasträff, dina förstärkare, formationen du bär och ammunitionen du skjuter med, hopräknade så fort du byter något, och dess verktygstips räknar upp de tre delarna.
-- **Den bästa lasern ger 100 % med x4 och 110 % med Antimatter, med tre förstärkare i varje laser.** En Experimental Fusion Core (10 %), en Gemini (15 %) och tre Penetration Amp IV i varje laser (75 %) ger 100 %; en Antimatter Battery (20 %) i dess ställe ger 110 %, vid x3 skada i stället för x4. En Helios Beam har en fjärde plats: fyra Penetration Amp IV i varje Helios Beam ger med Fusion Core och Gemini 125 %, mer än någon sköld har att ge.
-- **En smedjebonus på en Penetration Amp IV räknas.** En Penetration Amp kan smidas som de andra förstärkarna, och dess enda bonus multiplicerar genomträngningen: en Uppstigen bonus (+9 % till +15 %) gör en Penetration Amp IV till 27,3 till 28,8 punkter i stället för 25. I den bästa uppsättningen blir tre uppstigna 111 %, och varje punkt räknas.
+- **Den bästa lasern ger 97 % med x4 och 107 % med Antimatter, med tre förstärkare i varje laser.** En Experimental Fusion Core (10 %), en Gemini (12 %) och tre Penetration Amp IV i varje laser (75 %) ger 97 %; en Antimatter Battery (20 %) i dess ställe ger 107 %, vid x3 skada i stället för x4. En Helios Beam har en fjärde plats: fyra Penetration Amp IV i varje Helios Beam ger med Fusion Core och Gemini 122 %, mer än någon sköld har att ge.
+- **En smedjebonus på en Penetration Amp IV räknas.** En Penetration Amp kan smidas som de andra förstärkarna, och dess enda bonus multiplicerar genomträngningen: en Uppstigen bonus (+9 % till +15 %) gör en Penetration Amp IV till 27,3 till 28,8 punkter i stället för 25. I den bästa uppsättningen blir tre uppstigna 108 %, och varje punkt räknas.
 
 | Lasersalva | Ammunition | Förstärkare (3 platser) | Formation | Summa |
 |---|---|---|---|---|
 | Experimental Fusion Core ensam | 10 % | – | – | **10 %** |
-| Fusion Core + Gemini (det bästa före Penetration Amps) | 10 % | – | 15 % | **25 %** |
+| Fusion Core + Gemini (det bästa före Penetration Amps) | 10 % | – | 12 % | **22 %** |
 | Fusion Core + 3 Penetration Amp I | 10 % | 21 % | – | **31 %** |
 | Fusion Core + 3 Penetration Amp II | 10 % | 45 % | – | **55 %** |
 | Fusion Core + 3 Penetration Amp III | 10 % | 60 % | – | **70 %** |
 | Fusion Core + 3 Penetration Amp IV | 10 % | 75 % | – | **85 %** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (det bästa till vardags) | 5 % | 75 % | 15 % | **95 %** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (den bästa lasern) | 10 % | 75 % | 15 % | **100 %** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (det bästa till vardags) | 5 % | 75 % | 12 % | **92 %** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (den bästa lasern) | 10 % | 75 % | 12 % | **97 %** |
 
 Vad det gör med målets sköldar: varje ruta är den andel av en träff som **sköldarna tar / skrovet tar**.
 
-| Försvarare (absorption) | Utan förstärkare | Fusion Core ensam (10 %) | Fusion Core + Gemini (25 %) | Fusion Core + 3 Penetration Amp IV (85 %) | Den bästa lasern (100 %) |
+| Försvarare (absorption) | Utan förstärkare | Fusion Core ensam (10 %) | Fusion Core + Gemini (22 %) | Fusion Core + 3 Penetration Amp IV (85 %) | Den bästa lasern (97 %) |
 |---|---|---|---|---|---|
-| Light Shield Core, ingen cell (45 %) | 45 / 55 | 35 / 65 | 20 / 80 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core, ingen cell (55 %) | 55 / 45 | 45 / 55 | 30 / 70 | 0 / 100 | 0 / 100 |
-| Light Shield Core + Absorption Shield Cell IV (57 %) | 57 / 43 | 47 / 53 | 32 / 68 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73 %) | 73 / 27 | 63 / 37 | 48 / 52 | 0 / 100 | 0 / 100 |
-| Den bästa skölden rakt ur lådan (91 %) | 91 / 9 | 81 / 19 | 66 / 34 | 6 / 94 | 0 / 100 |
-| Den bästa skölden, Uppstigen smedja (bästa slumpen) och 44 nivåer i säsongsbutiken (109 %) | 100 / 0 | 99 / 1 | 84 / 16 | 24 / 76 | 9 / 91 |
-| Den bästa skölden, Uppstigen smedja (bästa slumpen) och säsongsbutiken på sin gräns (114,7 %) | 100 / 0 | 100 / 0 | 90 / 10 | 30 / 70 | 15 / 85 |
-| Vilken utomjording som helst (80 %) | 80 / 20 | 70 / 30 | 55 / 45 | 0 / 100 | 0 / 100 |
+| Light Shield Core, ingen cell (45 %) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core, ingen cell (55 %) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
+| Light Shield Core + Absorption Shield Cell IV (57 %) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73 %) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
+| Den bästa skölden rakt ur lådan (91 %) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
+| Den bästa skölden, Uppstigen smedja (bästa slumpen) och 44 nivåer i säsongsbutiken (109 %) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
+| Den bästa skölden, Uppstigen smedja (bästa slumpen) och säsongsbutiken på sin gräns (114,7 %) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
+| Vilken utomjording som helst (80 %) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
 
-Den bästa lasern tömmer varje sköldkärna, med sin bästa cell eller utan, och en Heavy Shield Core med tre Capacity-celler också (skrovet tar hela träffen); den bästa skölden behåller 0 % av varje träff (9 % med förstärkningarna). En raket ensam tömmer aldrig en sköld (högst 35 %), men en Lancet III eller en Rivet III med en Stiletto (70 %) gör det.
+Den bästa lasern tömmer varje sköldkärna, med sin bästa cell eller utan, och en Heavy Shield Core med tre Capacity-celler också (skrovet tar hela träffen); den bästa skölden behåller 0 % av varje träff (12 % med förstärkningarna). En raket ensam tömmer aldrig en sköld (högst 35 %), men en Lancet III eller en Rivet III med en Stiletto (60 %) gör det.
 
 ### När är en Penetration Amp värd en plats? {#when-is-a-penetration-amp-worth-a-slot}
 
-**En Penetration Amp motverkar absorption, och ju högre den är, desto mer: mot ett skepp med litet skrov vid ungefär 108 % (uppsättningar med säsongsbutik, smedja och Rampart) dödar en Penetration-uppsättning ungefär 12 gånger snabbare än den bästa vanliga, och mot den bästa skölden rakt ur lådan (91 %) tar en trio Penetration Amps ungefär 47 % kortare tid än en trio Crit Amps på samma nivå. Mot utomjordingar vinner den ungefär 18 % mot en Phantasm eller en Goombah med en Gemini och ingenting mot en Seeker, en Bulwark eller en Crystalys.**
+**En Penetration Amp motverkar absorption, och ju högre den är, desto mer: mot ett skepp med litet skrov vid ungefär 108 % (uppsättningar med säsongsbutik, smedja och Rampart) dödar en Penetration-uppsättning ungefär 12 gånger snabbare än den bästa vanliga, och mot den bästa skölden rakt ur lådan (91 %) tar en trio Penetration Amps ungefär 47 % kortare tid än en trio Crit Amps på samma nivå. Mot utomjordingar vinner den ungefär 21 % mot en Phantasm eller en Goombah med en Gemini och ingenting mot en Seeker, en Bulwark eller en Crystalys.**
 
 - **Den ger ingen skada.** På en Helios Beam ger tre Penetration Amp IV 158 skada per salva (ammunition x1, medelvärdet av slumpen och kritiska träffar), där tre Damage Amp IV ger 342 och tre Crit Amp IV 416: hälften av den förra och inte mycket mer än en tredjedel av den senare. Det den vinner tillbaka är sköldens andel, så den lönar sig mest där skrovet är litet jämfört med skölden och absorptionen hög; mot en Wraith eller en Ironclad på den bästa skölden rakt ur lådan, vars stora skrov håller längre, vinner den upp till 32 %, och en Ironclad vars sköldar är förstärkta över 100 % möter man fortfarande bäst med en enkel Crit-uppsättning.
-- **Utomjordingar.** Deras sköldar tar 80 % av en träff minus din genomträngning (90 % för varelserna i Deep Void), och den bästa lasern (100 %) tränger igenom dem helt, så den fungerar på dem också: en Penetration Amp ingår i den bästa uppsättningen mot en Phantasm eller en Goombah när du bär en Gemini (den vinner ungefär 18 %). Mot en Seeker, en Bulwark eller en Crystalys dödar en uppsättning Crit Amps på nivån lika snabbt eller snabbare.
+- **Utomjordingar.** Deras sköldar tar 80 % av en träff minus din genomträngning (90 % för varelserna i Deep Void), och den bästa lasern (97 %) tränger igenom dem helt, så den fungerar på dem också: en Penetration Amp ingår i den bästa uppsättningen mot en Phantasm eller en Goombah när du bär en Gemini (den vinner ungefär 21 %). Mot en Seeker, en Bulwark eller en Crystalys dödar en uppsättning Crit Amps på nivån lika snabbt eller snabbare.
 - **Vad den kostar.** Varje Penetration Amp IV kräver 4 Dark Matter Plates (20 Dark Matter), liksom varje förstärkare av nivå IV, så en Wraith som fyller sina 52 platser behöver 208 plattor, 1 040 Dark Matter.

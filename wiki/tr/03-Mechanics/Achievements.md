@@ -1,34 +1,34 @@
-<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
+<!-- wiki-i18n source: e83679b33cf09591 -->
 <!-- wiki-i18n title: Başarımlar -->
 # Başarımlar {#achievements}
 
-Başarımlar, bir pilotun tüm kariyerinin hedefleridir: ilk uzaylını yok et, 21. seviyeye ulaş, bir milyar krediye sahip ol, bir sıfırlamadan sağ çık. Oyun bunları senin için sayar. Bunlardan **65** tane var; **8** grupta ve **5** kademede. Her biri **hesap başına bir kez, ömür boyu** ödeme yapar: hepsi için kredi, çoğu için de adının yanında taşıyabileceğin bir **unvan**. Sıfırlama bir başarımı, ödülünü veya unvanını asla senden geri almaz.
+Başarımlar, bir pilotun tüm kariyerinin hedefleridir: ilk uzaylını yok et, 21. seviyeye ulaş, bir milyar krediye sahip ol, bir sıfırlamadan sağ çık. Oyun bunları senin için sayar. Bunlardan **68** tane var; **8** grupta ve **5** kademede. Her biri **hesap başına bir kez, ömür boyu** ödeme yapar: hepsi için kredi, çoğu için de adının yanında taşıyabileceğin bir **unvan**. Sıfırlama bir başarımı, ödülünü veya unvanını asla senden geri almaz.
 
 **Bir dakikada**
 
 - İstasyonda **Pilot › Başarımlar** sayfasını aç: her hedefi, ne kadar ilerlediğini ve ne ödediğini görürsün.
 - Kademe (Sıradan, Seyrek, Nadir, Destansı ya da Efsanevi) kredi miktarını belirler: hedef ne kadar zorsa kademe o kadar yüksektir.
 - Bir hedefe ulaştığın anda, uçuşta da istasyonda da ödeme yapılır. Bir kart başarımı ve ödülünü gösterir, Oyun Günlüğü de bir satır tutar.
-- 65 başarımdan **5** tanesi gizlidir: sayfa onları, sen açana kadar kapalı kartlar olarak gösterir. Bu 65 başarımın içinde sayılırlar ve burada adlarıyla anılmazlar.
+- 68 başarımdan **5** tanesi gizlidir: sayfa onları, sen açana kadar kapalı kartlar olarak gösterir. Bu 68 başarımın içinde sayılırlar ve burada adlarıyla anılmazlar.
 - Steam sürümünde, hesabını bağladıktan sonra başarımların Steam profilinde de görünür (aşağıya bak).
 
 ## Kademeler ve ödüller {#tiers-and-rewards}
 
-Beş kademe, içindeki her başarım için aynı ödemeyi yapar, bir kez. Tablo, gizli olanlar dahil 65 başarımın hepsini sayar.
+Beş kademe, içindeki her başarım için aynı ödemeyi yapar, bir kez. Tablo, gizli olanlar dahil 68 başarımın hepsini sayar.
 
 | Kademe | Başarımlar | Başarım başına kredi |
 | :--- | ---: | ---: |
-| Sıradan | 11 | 50.000 |
-| Seyrek | 13 | 150.000 |
-| Nadir | 20 | 500.000 |
+| Sıradan | 12 | 50.000 |
+| Seyrek | 14 | 150.000 |
+| Nadir | 21 | 500.000 |
 | Destansı | 12 | 2.000.000 |
 | Efsanevi | 9 | 5.000.000 |
 
-65 başarımın hepsi birlikte **81.500.000** kredi öder; bu, bir pilotun hayatında bir kez olur.
+68 başarımın hepsi birlikte **82.200.000** kredi öder; bu, bir pilotun hayatında bir kez olur.
 
 ## Başarım listesi {#the-achievements}
 
-Gizli olmayan 60 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm kariyerin boyunca sayar.
+Gizli olmayan 63 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm kariyerin boyunca sayar.
 
 ### Savaş {#group-combat}
 
@@ -48,6 +48,9 @@ Gizli olmayan 60 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm 
 | Geçit Bekçisi | Beş solo geçidin hepsini tamamla: Alpha, Beta, Gamma, Delta ve Omega. | Efsanevi |
 | Dokunulmaz | Bir solo geçidi can kaybetmeden tamamla. | Nadir |
 | Zamana karşı | Bir solo geçidi en kısa süresi içinde ya da daha hızlı tamamla: Alpha’dan Omega’ya 10, 15, 25, 35 veya 50 dakika. | Nadir |
+| Sürpriz Paket | Özel bir yetenek taşıyan bir uzaylıyı yok et. | Sıradan |
+| Kalp Kıran | Bir uzaylının Yenilenmesini ani bir hasar patlamasıyla kes. | Seyrek |
+| Delta Sürprizi | Özel bir yetenek taşıyan bir δ uzaylıyı yok et. | Nadir |
 
 ### Pilot {#group-pilot}
 
@@ -138,7 +141,7 @@ Hâlâ kilitli gizli bir başarım, hedefi ve çubuğu olmayan kapalı bir kartt
 
 ## Unvanlar {#titles}
 
-**Unvan**, bir pilotun adının yanındaki kısa bir yazı satırıdır. 65 başarımın 32 tanesi bir unvan verir; başarımı açtığın anda ömür boyu senindir. Unvanlar ayrıca bir sezonun sonundan (rütben, her şirketin en iyi pilotu ve en çok PvE puanı olan pilot) ve oyunun ekibinden gelir; örneğin oyunun Steam’de çıktığı gün var olan her hesaba verilen **Pioneer** unvanı.
+**Unvan**, bir pilotun adının yanındaki kısa bir yazı satırıdır. 68 başarımın 32 tanesi bir unvan verir; başarımı açtığın anda ömür boyu senindir. Unvanlar ayrıca bir sezonun sonundan (rütben, her şirketin en iyi pilotu ve en çok PvE puanı olan pilot) ve oyunun ekibinden gelir; örneğin oyunun Steam’de çıktığı gün var olan her hesaba verilen **Pioneer** unvanı.
 
 - Çok sayıda unvanın olabilir ama aynı anda **birini taşırsın**. Onu **pilot profilinde** seçersin ve yeniden çıkarabilirsin.
 - Unvanın **profilinde**, **Sıralamalar** sayfasında, **Grup** penceresinde ve **sohbette** adının üzerine geldiğinde görünür. 0.4.27’den beri haritada da görünür: unvanın nadirlik renginde küçük, soluk bir satır olarak **her pilotun gemisinin adının üstünde**, seninkinde de. Uzun bir unvan üç noktayla (…) kısaltılır. Kalabalıkta (ekranda sekizden fazla pilot varsa) ekran okunur kalsın diye yalnızca arkadaşlarının, hedefinin ve seçtiğin geminin unvanı kalır. Hedef penceresinde ve mini haritada görünmez.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Formaciones -->
 # Formaciones de drones {#drone-formations}
 
@@ -80,12 +80,12 @@ Las tablas indican lo que da cada una y lo que te cuesta, como la ficha del obje
 
 | Formación | Bonificaciones | Costes |
 | :--- | :--- | :--- |
-| **Testudo** | Puntos de escudo +14 % | Todo el daño −5 % |
+| **Testudo** | Puntos de escudo +20 % | Todo el daño −3 % |
 | **Sanctum** | Puntos de escudo +10 %, Puntos de casco +15 % | Daño láser −9 % |
 | **Rampart** | Absorción del escudo +17 % | Velocidad −17 % |
 | **Adamant** | Regeneración de escudo por segundo +1,2 % (hasta 5.750 puntos de escudo por segundo) | Puntos de casco −15 % |
 | **Redoubt** | Puntos de escudo +38 %, Regeneración de escudo por segundo +0,7 % (hasta 4.500 puntos de escudo por segundo), Recarga de cohetes −27 % | Velocidad −11 %, Daño láser −12 % |
-| **Cordon** | Puntos de escudo +95 % | Velocidad −3 %, Daño láser −11 %, Recarga de cohetes +11 % |
+| **Cordon** | Puntos de escudo +95 % | Velocidad −3 %, Daño láser −7 %, Recarga de cohetes +11 % |
 
 ### Ataque y movilidad {#strike-mobility}
 
@@ -94,11 +94,11 @@ Las tablas indican lo que da cada una y lo que te cuesta, como la ficha del obje
 | **Asterism** | Evasión +7 %, Daño de cohetes +24 % | Recarga de cohetes +35 % |
 | **Bodkin** | Daño de cohetes +29 % | Daño láser −6 % |
 | **Ballista** | Daño de cohetes +55 % | Puntos de casco −13 % |
-| **Gemini** | Penetración de escudo +15 % | Puntos de escudo −22 % |
-| **Stiletto** | Puntos de casco +13 %, Penetración de cohetes +35 % | Pérdida de escudo por segundo en combate −3,5 % |
+| **Gemini** | Penetración de escudo +12 % | Puntos de escudo −22 % |
+| **Stiletto** | Puntos de casco +13 %, Penetración de cohetes +25 % | Pérdida de escudo por segundo en combate −2,5 % |
 | **Centurion** | Honor +25 % | Puntos de escudo −7 %, Puntos de casco −5 %, Daño láser −5 % |
 | **Shrike** | Daño láser a alienígenas +10 %, XP por alienígenas destruidos +8 % | Absorción del escudo −10 % |
-| **Culler** | Daño a alienígenas +12 %, XP por alienígenas destruidos +12 % | Velocidad −10 % |
+| **Culler** | Daño a alienígenas +16 %, XP por alienígenas destruidos +12 % | Velocidad −10 % |
 | **Gyre** | Velocidad +10 % | Daño láser −11 %, Pérdida de escudo por segundo en combate −0,5 % |
 | **Auger** | Daño láser +21 % | Velocidad −9 % |
 
@@ -150,9 +150,9 @@ Además del Thulium, Ensamblaje toma estos materiales de tu inventario. Dependen
 
 ## Cuál y cuándo {#which-one-when}
 
-- **Cazar alienígenas:** Auger (+21 % de láser) para los duros, Culler (+12 % de daño a alienígenas y +12 % de XP) y Shrike (+10 % de daño láser a alienígenas, +8 % de XP) para el XP. Pon una formación de bonificación de destrucción *antes* de atacar: su bonificación solo cuenta tras 10 segundos.
-- **Duelos:** Gemini (+15 puntos de penetración) atraviesa un escudo, Rampart (+17 % de absorción) hace que el tuyo aguante, y Sanctum (+15 % de casco y +10 % de escudo) aguanta los golpes.
-- **Cohetes:** Ballista (+55 %) es el pegador pesado, Bodkin (+29 %) la suave con un coste menor, y Asterism (+24 %, con un 7 % de evasión) lo paga con una recarga más lenta. Stiletto (+35 puntos de penetración de cohetes y +13 % de casco) hace que un cohete directo atraviese un escudo, sobre todo un N.I.K.E., pero quema tu escudo (3,5 % por segundo) en combate.
+- **Cazar alienígenas:** Auger (+21 % de láser) para los duros, Culler (+16 % de daño a alienígenas y +12 % de XP) y Shrike (+10 % de daño láser a alienígenas, +8 % de XP) para el XP. Pon una formación de bonificación de destrucción *antes* de atacar: su bonificación solo cuenta tras 10 segundos.
+- **Duelos:** Gemini (+12 puntos de penetración) atraviesa un escudo, Rampart (+17 % de absorción) hace que el tuyo aguante, y Sanctum (+15 % de casco y +10 % de escudo) aguanta los golpes.
+- **Cohetes:** Ballista (+55 %) es el pegador pesado, Bodkin (+29 %) la suave con un coste menor, y Asterism (+24 %, con un 7 % de evasión) lo paga con una recarga más lenta. Stiletto (+25 puntos de penetración de cohetes y +13 % de casco) hace que un cohete directo atraviese un escudo, sobre todo un N.I.K.E., pero quema tu escudo (2,5 % por segundo) en combate.
 - **Honor:** Centurion (+25 % de honor en cada destrucción y en cada misión que reclamas en vuelo) lo paga con algo de láser, casco y escudo.
 - **Aguantar golpes de un jefe o de un enjambre:** Cordon (+95 % de escudo), Redoubt (+38 % de escudo que se repara) y Sanctum.
 - **Huir:** Gyre (+10 % de velocidad).

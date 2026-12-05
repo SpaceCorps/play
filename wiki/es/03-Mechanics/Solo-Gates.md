@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Puertas en solitario -->
 # Puertas en solitario {#solo-gates}
 
@@ -134,7 +134,7 @@ Algunas oleadas traen un **enjambre**: un NPC jefe del juego (un Boss Seeker, Bo
 
 ### Los jefes {#the-bosses}
 
-Un jefe es la nave de un alienígena agrandada, con un casco, un escudo y una ráfaga propios, que ningún ajuste de la puerta ni del mundo cambia. Una fase empieza cuando el casco del jefe baja hasta la cifra de la tabla: su escudo puede volver a ajustarse, su ráfaga o todo su daño cambian, y puede iniciar un movimiento. Cada movimiento se anuncia: un círculo, un anillo o una marca en tu nave lo muestra un instante antes de que caiga. Los alienígenas que llama un jefe no pagan ni sueltan nada.
+Un jefe es la nave de un alienígena agrandada, con un casco, un escudo y una ráfaga propios, que ningún ajuste de la puerta ni del mundo cambia. Una fase empieza cuando el casco del jefe baja hasta la cifra de la tabla: su escudo puede volver a ajustarse, su ráfaga o todo su daño cambian, y puede iniciar un movimiento. Cada movimiento se anuncia: un círculo, un anillo o una marca en tu nave lo muestra un instante antes de que caiga. Los alienígenas que llama un jefe no pagan ni sueltan nada. Un movimiento que ya ha empezado cuando el jefe cambia de fase no se cancela: cae tal como se anunció. Un círculo, un anillo o un meteoro te hace daño también bajo un camuflaje y en la ventana de tu EMP, y el camuflaje termina con el impacto; solo la protección de una reaparición te libra.
 
 **Evil Davidski**, el jefe de Davidski's Nightmare, pilota el Ironclad del propio Davidski en un dorado más oscuro. Dispara Dormant Lance, cohetes guiados que te siguen a lo largo de una gran distancia, y combate con meteoros, un anillo y naves Evil que llama. Con un tercio del casco se convierte en **DAVIDSKI FURIOSO**: suena su melodía, golpea más fuerte y aparece a su alrededor una **nave dorada de cada nave del juego**. Mientras viva cualquiera de las naves doradas no se le puede dañar en absoluto: tus láseres y cohetes no pueden fijarlo como blanco y nada de lo que hagas toca su casco ni su escudo, así que primero te abres paso entre ellas. Cuando cae la última, la protección desaparece para siempre. Se burla de ti desde su propia ventana al inicio de cada oleada. Matarlo cuenta como una muerte de Davidski para las misiones que piden una, en una puerta igual que en los Sectores de peligro. Un juego que no está actualizado no muestra la puerta.
 

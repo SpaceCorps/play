@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 741f6d447e64e731 -->
+<!-- wiki-i18n source: 045f260618aa6d41 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -344,7 +344,7 @@ La Baia dei trofei conserva ciò che portano le uccisioni del tuo Skylab finché
 
 - **Cosa contiene**: crediti, Thulium, esperienza, onore e il bottino delle uccisioni.
 - **La capacità** si conta in **oggetti di bottino**: solo il bottino occupa spazio. Crediti, Thulium, esperienza e onore non ne occupano, per quanto ne portino le uccisioni (dalla 0.4.27; prima, a riempire la baia era la taglia di un abbattimento). Contiene 1.300 oggetti al livello 1 e 91.000 al livello 20. Un Seeker porta circa un oggetto per abbattimento, quindi una baia si riempie circa dieci volte più lentamente di prima.
-- **Piena**: una baia piena fa **smettere di sparare** allo Skylab: nulla viene abbattuto, pagato o contato e non si consumano munizioni finché non ritiri (lo scafo continua a rigenerarsi). Un messaggio, una notifica, una etichetta ambra **Baia piena** nella barra della stazione, un avviso nella pagina dello Skylab e il suggerimento della riga Officina nella barra laterale lo dicono, nel momento in cui si riempie, anche mentre lo Skylab è in viaggio.
+- **Piena**: una baia piena fa **smettere di sparare** allo Skylab: nulla viene abbattuto, pagato o contato e non si consumano munizioni finché non ritiri (lo scafo continua a rigenerarsi). Un messaggio, una notifica, una etichetta ambra **Baia piena** nella barra della stazione, un avviso nella pagina dello Skylab e il suggerimento della riga Skylab nella barra laterale lo dicono, nel momento in cui si riempie, anche mentre lo Skylab è in viaggio.
 - **Ritira** nella finestra Universo, con la nave atterrata: crediti e Thulium vanno sul tuo conto, esperienza e onore al tuo pilota e il bottino nel tuo inventario. Due ritiri contemporanei pagano una volta sola.
 - **Il bottino** è tirato per ogni abbattimento da ciò che lascia l’alieno, mai Dark Matter, Ancient Control Unit, N.I.K.E. o N.U.K.E. **Non è vendibile**: non si può vendere all’[Asta](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energia**: 20 al livello 1, con un aumento del 10% per livello. Si può spegnere, ma non mentre lo Skylab è in viaggio.
@@ -471,6 +471,8 @@ Cosa dice l’anteprima, nell’ordine delle sue righe (ogni cifra è quella del
 | **Munizioni** | quanto durano le munizioni del caricatore, o che bastano per tutta la permanenza |
 | **Baia dei trofei** | dopo quanto tempo è piena, o che non si riempie a questo ritmo |
 
+**La cella richiede** molto di più in Beta e in Gamma che in Alpha: lì gli alieni sono 1,5 e 2 volte più forti, e il danno che fanno al tuo Skylab cresce con il quadrato di questa forza. Lo scafo che vi resiste cresce con i livelli del tuo Modulo Nucleo e del tuo Modulo Difesa, quindi un livello più alto dell’uno o dell’altro abbassa il valore.
+
 Sopra le righe un **avviso** dice quando il viaggio non renderebbe nulla: niente da combattere nella cella, nessun laser montato, un caricatore vuoto che nulla alimenta, nessuna Baia dei trofei o un Modulo Difesa buio.
 
 ### Cosa rende un viaggio {#what-a-trip-pays}
@@ -507,7 +509,7 @@ Lo Skylab ha uno **scafo**, una riserva di punti ferita, che **rigenera il 5% di
 
 - **Distrutto**: quando lo scafo si esaurisce, lo Skylab è distrutto dove si trovava, in quel momento, e il viaggio è finito. Ciò che la Baia dei trofei conteneva vi resta. Ogni produttore della stazione si ferma da quel momento: le fattorie, i collettori, la Stampante, la Fabbrica e la Baia del minerale non producono nulla, la Fucina non avvia nuovi lotti e il Centro ricerche nessuna nuova ricerca (un lotto o una ricerca già in corso prosegue), e le scansioni del radar restano ferme.
 - **Riparazione**: premi **Ripara** nella finestra Universo. È gratuita e dura **60 secondi**; poi lo scafo è integro e lo Skylab è di nuovo nella cella in cui era iniziato il suo viaggio. La produzione riparte dalla fine della riparazione. Non si perde nulla se non il tempo.
-- **Messaggi**: la pagina dello Skylab mostra un avviso e una pillola sulla barra della stazione finché lo Skylab è distrutto o in riparazione, e lo dice anche la scheda della riga Officina nella barra laterale.
+- **Messaggi**: la pagina dello Skylab mostra un avviso e una pillola sulla barra della stazione finché lo Skylab è distrutto o in riparazione, e lo dice anche la scheda della riga Skylab nella barra laterale.
 
 ### Montaggio e munizioni {#fits-and-ammunition}
 
@@ -695,7 +697,7 @@ Ogni fattoria e collettore ha una tramoggia per circa 72 ore della sua produzion
 - **Abilità del pilota**: una raccolta paga quanto valgono le ore con le abilità che hai nel momento in cui raccogli. **Extraction** aumenta ciò che producono le fattorie, i collettori, la Stampante di munizioni e la Fabbrica di razzi, **Instinct** aumenta ancora il minerale dei due collettori, e **Logistics** amplia ciò che contiene la banca del Magazzino risorse.
 - **Baia dei trofei**: si ritira nella finestra Universo, con la nave atterrata: crediti e Thulium vanno sul tuo conto, esperienza e onore al tuo pilota e il bottino nel tuo inventario. Conserva ciò che contiene finché non la ritiri, ma una baia piena fa smettere di sparare allo Skylab (vedi [Baia dei trofei](#trophies-bay)).
 - **Raccogli tutto** prende tutto in una volta, anche dai moduli spenti e in potenziamento, ma non la Baia dei trofei, che ritiri nella finestra Universo.
-- Un badge **(!)** segnala una tramoggia piena che puoi svuotare e le piastre in attesa nella Fucina, nella pagina Skylab e sulla riga Officina della barra laterale.
+- Un badge **(!)** segnala una tramoggia piena che puoi svuotare e le piastre in attesa nella Fucina, nella pagina Skylab e sulla riga Skylab della barra laterale.
 
 ### Il reset {#the-wipe}
 

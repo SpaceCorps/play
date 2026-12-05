@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d63cabc4771409f4 -->
+<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
 <!-- wiki-i18n title: Lazerler -->
 # Lazerler ve cephane {#lasers-ammo}
 
@@ -191,43 +191,43 @@ Siphon Battery, gövde kırmak yerine kalkan çalmak için bir cephanedir. **Hed
 
 ## Bir lazer vuruşunun kalkan delmesi {#shield-penetration-of-a-laser-hit}
 
-Her lazer vuruşu, hedefinin soğurmasından puan düşürür; toplanan en fazla üç kaynak vardır: **cephanen** (Ultra Core %5, Experimental Fusion Core %10, Antimatter Battery %20), **Penetration Amp** eşyaların ve bir **dron formasyonu** (Gemini +%15; [Dron formasyonları](/wiki/03-Mechanics/Formations.md)). **Toplamı hiçbir şey sınırlamaz** (doğrudan bir roket kendi delmesini ve formasyonunkini aynı şekilde ekler: [Roketler](/wiki/06-Items/Rockets.md)). Kalkanlar, hedefin soğurmasından vuruşun delmesi düşüldükten sonra kalanı alır, gerisini gövde alır ([Kalkan mekaniği](/wiki/03-Mechanics/Shields.md#shield-penetration)).
+Her lazer vuruşu, hedefinin soğurmasından puan düşürür; toplanan en fazla üç kaynak vardır: **cephanen** (Ultra Core %5, Experimental Fusion Core %10, Antimatter Battery %20), **Penetration Amp** eşyaların ve bir **dron formasyonu** (Gemini +%12; [Dron formasyonları](/wiki/03-Mechanics/Formations.md)). **Toplamı hiçbir şey sınırlamaz** (doğrudan bir roket kendi delmesini ve formasyonunkini aynı şekilde ekler: [Roketler](/wiki/06-Items/Rockets.md)). Kalkanlar, hedefin soğurmasından vuruşun delmesi düşüldükten sonra kalanı alır, gerisini gövde alır ([Kalkan mekaniği](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
 - **Amfilerin, lazerlerinin ortalaması olarak sayılır.** Bir salvo tek bir vuruştur; bu yüzden oyun her lazerin amfilerinin delmesini toplar (dronlarındaki lazerler de sayılır) ve lazerlerin üzerinden, her biri hasarıyla ağırlıklandırılarak ortalamasını alır, kritik şansta olduğu gibi. Üç yuvalı her lazerde üç Penetration Amp IV %75 eder (her Helios Beam’de dört tane %100 eder); on üç lazerden birindeki bir Penetration Amp IV yaklaşık %1,9 eder. Bir Wraith gemisinin 13 lazer yuvası vardır; yani üçlü lazerlerle 39, Helios Beam’lerle 52 amfi yuvası eder ve %75’ya (Helios Beam’lerle %100’e) ulaşmak için hepsinin dolu olması gerekir.
 - **Hangar bunu gösterir.** Hangardaki savaş özelliklerinde her gemide bir **Kalkan delme** kutucuğu vardır; kutucuk, açık olan konfigürasyonun lazer amfilerinin değerini taşır (Penetration Amp yoksa %0,0); cephane ve formasyon buna dahil değildir. Uçuştaki **Gemi penceresinde** alt satırın sonunda bir **Kalkan delme** göstergesi vardır (yer açmak için Konfig. ve Hız göstergeleri yalnızca bir simge ve bir sayı gösterir): bir lazer vuruşunun toplamını gösterir: amfilerin, kuşandığın formasyon ve ateşlediğin cephane, sen değiştirdikçe toplanır; ipucu üç parçayı listeler.
-- **En iyi lazer x4 ile %100, Antimatter ile %110 eder, her lazerde üç amfiyle.** Bir Experimental Fusion Core (%10), bir Gemini (%15) ve her lazerde üç Penetration Amp IV (%75) %100 eder; yerine bir Antimatter Battery (%20) koyarsan %110 eder, x4 yerine x3 hasarla. Bir Helios Beam’in dördüncü bir yuvası vardır: her Helios Beam’de dört Penetration Amp IV, Fusion Core ve Gemini ile birlikte %125 eder, hiçbir kalkanın verebileceğinden fazla.
-- **Bir Penetration Amp IV üzerindeki Demirhane bonusu sayılır.** Bir Penetration Amp, diğer amfiler gibi dövülebilir ve tek bonusu delmeyi çarpar: Yücelmiş bir bonus (+%9 ile +%15), bir Penetration Amp IV eşyasını yuva başına 25 yerine 27,3 ile 28,8 puan yapar. En iyi donanım düzeninde üç Yücelmiş bonus toplamda %111 eder ve her puanı sayılır.
+- **En iyi lazer x4 ile %97, Antimatter ile %107 eder, her lazerde üç amfiyle.** Bir Experimental Fusion Core (%10), bir Gemini (%12) ve her lazerde üç Penetration Amp IV (%75) %97 eder; yerine bir Antimatter Battery (%20) koyarsan %107 eder, x4 yerine x3 hasarla. Bir Helios Beam’in dördüncü bir yuvası vardır: her Helios Beam’de dört Penetration Amp IV, Fusion Core ve Gemini ile birlikte %122 eder, hiçbir kalkanın verebileceğinden fazla.
+- **Bir Penetration Amp IV üzerindeki Demirhane bonusu sayılır.** Bir Penetration Amp, diğer amfiler gibi dövülebilir ve tek bonusu delmeyi çarpar: Yücelmiş bir bonus (+%9 ile +%15), bir Penetration Amp IV eşyasını yuva başına 25 yerine 27,3 ile 28,8 puan yapar. En iyi donanım düzeninde üç Yücelmiş bonus toplamda %108 eder ve her puanı sayılır.
 
 | Lazer salvosu | Cephane | Amfiler (3 yuva) | Formasyon | Toplam |
 |---|---|---|---|---|
 | Yalnızca Experimental Fusion Core | %10 | – | – | **%10** |
-| Fusion Core + Gemini (Penetration Amp öncesinin en iyisi) | %10 | – | %15 | **%25** |
+| Fusion Core + Gemini (Penetration Amp öncesinin en iyisi) | %10 | – | %12 | **%22** |
 | Fusion Core + 3 Penetration Amp I | %10 | %21 | – | **%31** |
 | Fusion Core + 3 Penetration Amp II | %10 | %45 | – | **%55** |
 | Fusion Core + 3 Penetration Amp III | %10 | %60 | – | **%70** |
 | Fusion Core + 3 Penetration Amp IV | %10 | %75 | – | **%85** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (her gün için en iyisi) | %5 | %75 | %15 | **%95** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (en iyi lazer) | %10 | %75 | %15 | **%100** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (her gün için en iyisi) | %5 | %75 | %12 | **%92** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (en iyi lazer) | %10 | %75 | %12 | **%97** |
 
 Bunun hedefin kalkanlarına etkisi: her hücre, bir vuruşun **kalkanların aldığı / gövdenin aldığı** payıdır.
 
-| Savunan (soğurma) | Amfi yok | Yalnızca Fusion Core (%10) | Fusion Core + Gemini (%25) | Fusion Core + 3 Penetration Amp IV (%85) | En iyi lazer (%100) |
+| Savunan (soğurma) | Amfi yok | Yalnızca Fusion Core (%10) | Fusion Core + Gemini (%22) | Fusion Core + 3 Penetration Amp IV (%85) | En iyi lazer (%97) |
 |---|---|---|---|---|---|
-| Light Shield Core, hücresiz (%45) | 45 / 55 | 35 / 65 | 20 / 80 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core, hücresiz (%55) | 55 / 45 | 45 / 55 | 30 / 70 | 0 / 100 | 0 / 100 |
-| Light Shield Core + Absorption Shield Cell IV (%57) | 57 / 43 | 47 / 53 | 32 / 68 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (%73) | 73 / 27 | 63 / 37 | 48 / 52 | 0 / 100 | 0 / 100 |
-| Hiçbir bonus olmadan en iyi kalkan (%91) | 91 / 9 | 81 / 19 | 66 / 34 | 6 / 94 | 0 / 100 |
-| En iyi kalkan, Yücelmiş Demirhane bonusları (en yüksek değer) ve 44 Sezon Mağazası seviyesi (%109) | 100 / 0 | 99 / 1 | 84 / 16 | 24 / 76 | 9 / 91 |
-| En iyi kalkan, Yücelmiş Demirhane bonusları (en yüksek değer) ve sınırındaki Sezon Mağazası (%114,7) | 100 / 0 | 100 / 0 | 90 / 10 | 30 / 70 | 15 / 85 |
-| Herhangi bir uzaylı (%80) | 80 / 20 | 70 / 30 | 55 / 45 | 0 / 100 | 0 / 100 |
+| Light Shield Core, hücresiz (%45) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core, hücresiz (%55) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
+| Light Shield Core + Absorption Shield Cell IV (%57) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (%73) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
+| Hiçbir bonus olmadan en iyi kalkan (%91) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
+| En iyi kalkan, Yücelmiş Demirhane bonusları (en yüksek değer) ve 44 Sezon Mağazası seviyesi (%109) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
+| En iyi kalkan, Yücelmiş Demirhane bonusları (en yüksek değer) ve sınırındaki Sezon Mağazası (%114,7) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
+| Herhangi bir uzaylı (%80) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
 
-En iyi lazer her kalkan çekirdeğini, en iyi hücresiyle ya da hücresiz, boşaltır; üç Capacity hücreli bir Heavy Shield Core’u da (vuruşun tamamını gövde alır); en iyi kalkan her vuruşun %0’sını tutar (bonuslarla %9). Tek başına bir roket bir kalkanı asla boşaltmaz (en fazla %35), ama Stiletto ile (%70) bir Lancet III ya da Rivet III boşaltır.
+En iyi lazer her kalkan çekirdeğini, en iyi hücresiyle ya da hücresiz, boşaltır; üç Capacity hücreli bir Heavy Shield Core’u da (vuruşun tamamını gövde alır); en iyi kalkan her vuruşun %0’sını tutar (bonuslarla %12). Tek başına bir roket bir kalkanı asla boşaltmaz (en fazla %35), ama Stiletto ile (%60) bir Lancet III ya da Rivet III boşaltır.
 
 ### Bir Penetration Amp bir yuvaya değer mi? {#when-is-a-penetration-amp-worth-a-slot}
 
-**Penetration Amp soğurmaya karşı koyar ve soğurma ne kadar yüksekse o kadar işe yarar: yaklaşık %108 soğurmalı (Sezon Mağazası, Demirhane ve Rampart donanım düzenleri) küçük gövdeli bir gemiye karşı Penetration donanımı, en iyi sade donanımdan yaklaşık 12 kat hızlı öldürür; hiçbir bonus olmadan en iyi kalkana (%91) karşı ise üç Penetration Amp ile öldürme süresi, aynı kademeden üç Crit Amp ile olandan yaklaşık %47 kısadır. Uzaylılara karşı Gemini ile Phantasm ya da Goombah üzerinde yaklaşık %18 kazandırır, Seeker, Bulwark ya da Crystalys üzerinde hiçbir şey kazandırmaz.**
+**Penetration Amp soğurmaya karşı koyar ve soğurma ne kadar yüksekse o kadar işe yarar: yaklaşık %108 soğurmalı (Sezon Mağazası, Demirhane ve Rampart donanım düzenleri) küçük gövdeli bir gemiye karşı Penetration donanımı, en iyi sade donanımdan yaklaşık 12 kat hızlı öldürür; hiçbir bonus olmadan en iyi kalkana (%91) karşı ise üç Penetration Amp ile öldürme süresi, aynı kademeden üç Crit Amp ile olandan yaklaşık %47 kısadır. Uzaylılara karşı Gemini ile Phantasm ya da Goombah üzerinde yaklaşık %21 kazandırır, Seeker, Bulwark ya da Crystalys üzerinde hiçbir şey kazandırmaz.**
 
 - **Hasar eklemez.** Bir Helios Beam üzerinde üç Penetration Amp IV salvo başına 158 hasar eder (x1 cephane, hasar aralığının ve kritiklerin ortalaması), üç Damage Amp IV 342, üç Crit Amp IV 416 eder: birincinin yarısı, ikincinin üçte birinden pek fazla değil. Geri kazandırdığı şey kalkanın payıdır, bu yüzden en çok gövdenin kalkanına göre küçük ve soğurmanın yüksek olduğu yerde karşılığını verir; hiçbir bonus olmadan en iyi kalkana sahip, büyük gövdesi daha uzun dayanan bir Wraith ya da Ironclad gemisine karşı %32’ye kadar kazandırır, kalkanları bonuslarla %100’ü aşmış bir Ironclad ise yine en iyi sade bir Crit setiyle karşılanır.
-- **Uzaylılar.** Kalkanları bir vuruşun %80’ini alır (Deep Void yaratıklarında %90’ını), senin delmen düşülür; en iyi lazer (%100) onları bütünüyle deler, bu yüzden onlarda da işe yarar: Penetration Amp, Gemini taktığında Phantasm ya da Goombah karşısında en iyi donanımda yer alır (yaklaşık %18 kazandırır). Seeker, Bulwark ya da Crystalys karşısında aynı kademeden Crit Amp seti aynı hızda ya da daha hızlı öldürür.
+- **Uzaylılar.** Kalkanları bir vuruşun %80’ini alır (Deep Void yaratıklarında %90’ını), senin delmen düşülür; en iyi lazer (%97) onları bütünüyle deler, bu yüzden onlarda da işe yarar: Penetration Amp, Gemini taktığında Phantasm ya da Goombah karşısında en iyi donanımda yer alır (yaklaşık %21 kazandırır). Seeker, Bulwark ya da Crystalys karşısında aynı kademeden Crit Amp seti aynı hızda ya da daha hızlı öldürür.
 - **Maliyeti.** Her Penetration Amp IV, her IV. kademe amfi gibi, 4 Dark Matter Plate (20 Dark Matter) ister; bu yüzden 52 amfinin hepsini takan bir Wraith gemisi 208 plaka, 1.040 Dark Matter gerektirir.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1f16525228470a4a -->
+<!-- wiki-i18n source: 1a5c566d6f8e12db -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -12,7 +12,7 @@ Il **Deep Void** è il buio oltre il Dormant Swamp. La sua prima mappa, **`DV-1`
 - I piloti del mondo riempiono il suo **Void Gate** con **20 Dark Matter Plates** e **200.000 Thulium**; poi si costruisce per **24 ore**, più in fretta con il **Thulium di accelerazione**.
 - Un pilota con la **Dormant Keycard** (la ricompensa dell'ultimo [Segnale](/wiki/03-Mechanics/Signals.md)) apre il portale per **5.000 Thulium**: dopo **120 secondi** tutti quelli dentro il suo anello attraversano insieme fino al **Breach**.
 - In `DV-1` vedi un cono davanti alla tua nave. La **luce vera** (Lanterne accese, Last Light, il Breach) tiene lontani gli alieni del Void e fa calare la tua Paura. Un razzo illuminante non è luce vera: non tiene lontano nessuno, ma la tua Paura non cresce al suo interno e cala a metà velocità.
-- Morire nel Deep Void ti rimanda alla tua base. Il PvP è attivo ovunque fuori dalle zone sicure. **Torna alla base** richiede una zona sicura su ogni altra mappa (fuori da una, **Esci comunque** ti fa uscire dal gioco dopo 10 secondi, e la tua nave resta sulla mappa e può essere distrutta fino ad allora), ma nel Deep Void si può usare da qualsiasi punto: **Gioca** rimette poi la tua nave nel punto che hai lasciato.
+- Morire nel Deep Void ti rimanda alla tua base. Il PvP è attivo ovunque fuori dalle zone sicure. **Torna alla base** richiede una zona sicura su ogni altra mappa (fuori da una, parte subito un conto alla rovescia di 10 secondi: **Annulla** lo ferma, **Esci comunque** ti porta immediatamente nell'hangar, e la tua nave resta sulla mappa e può essere distrutta fino alla fine del conto alla rovescia), ma nel Deep Void si può usare da qualsiasi punto: **Gioca** rimette poi la tua nave nel punto che hai lasciato.
 
 ## Il Threshold e il Void Gate {#the-threshold-and-the-void-gate}
 
@@ -51,7 +51,7 @@ Il portale aperto è un meccanismo che porta con sé tutti quelli vicini, non un
 
 - **Attivare.** Un pilota che porta la **Dormant Keycard**, entro 800 unità dal Seed, attiva il portale e paga **5.000 Thulium**.
 - **Il conto alla rovescia: 120 secondi.** Il server viene a sapere chi l'ha aperto, e di nuovo 30 secondi prima della fine. Un anello di **1.500 unità** intorno al Seed segna l'area dell'attraversamento.
-- **Le ondate.** Quattro ondate di **12, 15, 24 e 27** alieni (78 in tutto) arrivano dal bordo del Threshold a 0, 30, 60 e 90 secondi: prima Slumbering Void e Lurker, dalla seconda ondata Dormant Sentinel e nell'ultima Inert Mass. Danno la caccia ai piloti dentro e vicino all'anello, per primo a chi l'ha attivato. Possono arrivare anche i rivali: `DS-4` è PvP.
+- **Le ondate.** Quattro ondate di **12, 15, 24 e 27** alieni (78 in tutto) arrivano dal bordo del Threshold a 0, 30, 60 e 90 secondi: prima Slumbering Void e Lurker, dalla seconda ondata Dormant Sentinel e nell'ultima Inert Mass. Danno la caccia ai piloti dentro e vicino all'anello, per primo a chi l'ha attivato. Possono arrivare anche i rivali: `DS-4` è PvP. Restano quando il portale attraversa: su `DS-4`, finché non vengono uccisi. Al massimo **312** alieni degli attraversamenti (quattro attraversamenti interi) stanno su una mappa; quando una nuova ondata la supererebbe, tornano per primi nel buio i più vecchi.
 - **L'attraversamento.** A 0, tutti i piloti vivi dentro l'anello attraversano insieme verso `DV-1` e arrivano al **Breach**. I passeggeri non hanno bisogno della tessera e non pagano nulla; anche le navi occultate attraversano. Un pilota che porta un oggetto di missione non può attraversare.
 - **Riposo.** Il portale riposa **3 minuti** prima di poter essere riattivato.
 - **Il ritorno è gratuito.** I portali di Last Light e del Breach ti riportano da solo al Void Gate del tuo mondo, come un normale salto di portale; anche una Base CPU funziona nel Deep Void.

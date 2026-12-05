@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Formazioni -->
 # Formazioni di droni {#drone-formations}
 
@@ -80,12 +80,12 @@ Le tabelle elencano che cosa dà ciascuna e che cosa ti costa, come la scheda de
 
 | Formazione | Bonus | Costi |
 | :--- | :--- | :--- |
-| **Testudo** | Punti scudo +14% | Tutti i danni −5% |
+| **Testudo** | Punti scudo +20% | Tutti i danni −3% |
 | **Sanctum** | Punti scudo +10%, Punti scafo +15% | Danno laser −9% |
 | **Rampart** | Assorbimento dello scudo +17% | Velocità −17% |
 | **Adamant** | Rigenerazione dello scudo al secondo +1,2% (fino a 5.750 punti scudo al secondo) | Punti scafo −15% |
 | **Redoubt** | Punti scudo +38%, Rigenerazione dello scudo al secondo +0,7% (fino a 4.500 punti scudo al secondo), Ricarica dei razzi −27% | Velocità −11%, Danno laser −12% |
-| **Cordon** | Punti scudo +95% | Velocità −3%, Danno laser −11%, Ricarica dei razzi +11% |
+| **Cordon** | Punti scudo +95% | Velocità −3%, Danno laser −7%, Ricarica dei razzi +11% |
 
 ### Attacco e mobilità {#strike-mobility}
 
@@ -94,11 +94,11 @@ Le tabelle elencano che cosa dà ciascuna e che cosa ti costa, come la scheda de
 | **Asterism** | Evasione +7%, Danno dei razzi +24% | Ricarica dei razzi +35% |
 | **Bodkin** | Danno dei razzi +29% | Danno laser −6% |
 | **Ballista** | Danno dei razzi +55% | Punti scafo −13% |
-| **Gemini** | Penetrazione scudo +15% | Punti scudo −22% |
-| **Stiletto** | Punti scafo +13%, Penetrazione dei razzi +35% | Perdita di scudo al secondo in combattimento −3,5% |
+| **Gemini** | Penetrazione scudo +12% | Punti scudo −22% |
+| **Stiletto** | Punti scafo +13%, Penetrazione dei razzi +25% | Perdita di scudo al secondo in combattimento −2,5% |
 | **Centurion** | Onore +25% | Punti scudo −7%, Punti scafo −5%, Danno laser −5% |
 | **Shrike** | Danno laser agli alieni +10%, XP dagli alieni distrutti +8% | Assorbimento dello scudo −10% |
-| **Culler** | Danno agli alieni +12%, XP dagli alieni distrutti +12% | Velocità −10% |
+| **Culler** | Danno agli alieni +16%, XP dagli alieni distrutti +12% | Velocità −10% |
 | **Gyre** | Velocità +10% | Danno laser −11%, Perdita di scudo al secondo in combattimento −0,5% |
 | **Auger** | Danno laser +21% | Velocità −9% |
 
@@ -150,9 +150,9 @@ Oltre al Thulium, l’Assemblaggio prende questi materiali dal tuo inventario. D
 
 ## Quale e quando {#which-one-when}
 
-- **Cacciare alieni:** Auger (+21% di laser) per quelli duri, Culler (+12% di danno agli alieni e +12% di XP) e Shrike (+10% di danno laser agli alieni, +8% di XP) per l’XP. Indossa una formazione con bonus di distruzione *prima* di attaccare: il suo bonus conta solo dopo 10 secondi.
-- **Duelli:** Gemini (+15 punti di penetrazione) taglia uno scudo, Rampart (+17% di assorbimento) fa reggere il tuo, e Sanctum (+15% di scafo e +10% di scudo) incassa i colpi.
-- **Razzi:** Ballista (+55%) è il peso massimo, Bodkin (+29%) la più mite con un costo minore, e Asterism (+24%, con il 7% di evasione) la paga con una ricarica più lenta. Stiletto (+35 punti di penetrazione dei razzi e +13% di scafo) fa passare un razzo diretto attraverso uno scudo, soprattutto una N.I.K.E., ma brucia il tuo scudo (3,5% al secondo) in combattimento.
+- **Cacciare alieni:** Auger (+21% di laser) per quelli duri, Culler (+16% di danno agli alieni e +12% di XP) e Shrike (+10% di danno laser agli alieni, +8% di XP) per l’XP. Indossa una formazione con bonus di distruzione *prima* di attaccare: il suo bonus conta solo dopo 10 secondi.
+- **Duelli:** Gemini (+12 punti di penetrazione) taglia uno scudo, Rampart (+17% di assorbimento) fa reggere il tuo, e Sanctum (+15% di scafo e +10% di scudo) incassa i colpi.
+- **Razzi:** Ballista (+55%) è il peso massimo, Bodkin (+29%) la più mite con un costo minore, e Asterism (+24%, con il 7% di evasione) la paga con una ricarica più lenta. Stiletto (+25 punti di penetrazione dei razzi e +13% di scafo) fa passare un razzo diretto attraverso uno scudo, soprattutto una N.I.K.E., ma brucia il tuo scudo (2,5% al secondo) in combattimento.
 - **Onore:** Centurion (+25% di onore a ogni distruzione e a ogni missione di cui riscuoti la ricompensa in volo) lo paga con un po’ di laser, di scafo e di scudo.
 - **Incassare i colpi di un boss o di uno sciame:** Cordon (+95% di scudo), Redoubt (+38% di scudo che si ripara) e Sanctum.
 - **Scappare:** Gyre (+10% di velocità).

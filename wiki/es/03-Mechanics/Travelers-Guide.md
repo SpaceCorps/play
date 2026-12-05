@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Guía del Viajero -->
 # Guía del Viajero {#travelers-guide}
 
@@ -9,7 +9,7 @@ La **Guía del Viajero** es un libro de todos los alienígenas del juego, y empi
 ## Entradas {#entries}
 
 - **Cada alienígena, cada nivel una entrada propia.** Un α Goombah y un β Goombah son dos entradas, cada una con sus escaneos y su investigación. La guía los agrupa según dónde viven: los sectores de las compañías, los enjambres, el Dormant Swamp, los Guardianes y mazmorras de clan, las puertas en solitario, Davidski y el Deep Void.
-- **Tres páginas.** **Constantes vitales**: casco, escudo, absorción, daño por segundo, velocidad, radio de agresión y cuánto tarda en volver. **Comportamiento**: una línea por cada habilidad y, en la mayoría de los alienígenas, lo que ignora (un camuflaje) y dónde vive. **Botín**: su pago, su caja y sus botines especiales.
+- **Tres páginas.** **Constantes vitales**: casco, escudo, absorción, daño por segundo, velocidad, radio de agresión y cuánto tarda en volver. **Comportamiento**: una línea por cada habilidad y, en la mayoría de los alienígenas, lo que ignora (un camuflaje) y dónde vive. Los alienígenas de los sectores de la compañía y los líderes de enjambre que pueden llevar una [habilidad especial](/wiki/03-Mechanics/Special-Abilities.md) tienen una línea más, **Habilidades especiales**: qué habilidades puede llevar ese tipo en su nivel y cómo responder a cada una, pero nunca qué alienígena lleva una. **Botín**: su pago, su caja y sus botines especiales.
 - **Línea a línea.** Cada línea se aprende o se investiga por separado. Las páginas se abren en orden: Comportamiento tras todas las líneas de Constantes vitales que ni el escaneo ni la caza enseñan (absorción, radio de agresión, tiempo de regreso), Botín tras todas las de Comportamiento. Dentro de una página eliges el orden. Cuando todas las líneas de una entrada están aprendidas o investigadas, la ventana de la guía dice «Totalmente investigado.» Los logros de Xenólogo cuentan esas entradas.
 - **Caza.** No hace falta investigarlo todo. Destruye **10** alienígenas de una entrada (**3** si es un jefe) y conocerás toda su página de **Botín** (pago, caja y botines especiales) y las líneas de Constantes vitales que muestra un combate: **casco, escudo, daño por segundo y velocidad**. No hace falta ningún escaneo ni ninguna Dark Matter Plate. Cada nivel es su propia entrada, y cuenta todo piloto al que paga la baja, también un compañero de grupo que comparta la baja. **La absorción, el radio de agresión, cuánto tarda en volver y toda la página de Comportamiento son del Xenolab.** Una línea que has aprendido no se puede poner en la cola, y las páginas siguen abriéndose en orden para las líneas que quedan. La ventana de la guía cuenta tus bajas («Destruidos 7 / 10»), marca con una mira cada línea aprendida y te avisa cuando una baja te enseña algo.
 

@@ -23,7 +23,7 @@ Un nouveau pilote n’est pas à pleine puissance. Au niveau 1, un laser et une 
 - **Votre roquette au niveau 1** : Elle fait 100 % de ses dégâts et est un raté 10 % du temps, soit 90 % des dégâts qu’indiquent les pages d’objets
 - **Esquive** : Le vaisseau de chaque pilote esquive 3 % des coups qui peuvent être esquivés, avant qu’aucune aptitude ou formation n’y ajoute
 - **Niveau de coque** : La rareté de votre vaisseau le fixe, comme le montre le tableau ci-dessous. La taille de votre soute et l’XP de la Masse le suivent
-- **Soute** : Elle compte les unités de ressources que vous ramassez après le lancement, jusqu’à la taille que lui donne son niveau de coque. Elle est pleine à partir de 90 % de cela, et une soute pleine fait payer la Masse ×1,5. Rien n’est jamais refusé
+- **Soute** : Elle compte les unités de ressources que vous ramassez pendant un vol, jusqu’à la taille que lui donne son niveau de coque. Elle est pleine à partir de 90 % de cela, et une soute pleine fait payer la Masse ×1,5. Rien n’est jamais refusé
 - **Plafond horaire souple** : La plupart des statistiques ne paient l’XP entière que jusqu’à un plafond par heure, compté dans l’unité propre de la statistique sur l’heure d’horloge UTC. Au-delà, un événement paie 25 % de son XP
 - **Entraînement** : L’XP d’une aptitude verse aussi 10 % d’elle-même à son attribut. Un attribut au niveau 100 entraîne ses aptitudes 25 % plus vite qu’au niveau 1
 - **Points de réinitialisation** : Une statistique rapporte des points de réinitialisation une seule fois, la première fois qu’elle atteint le niveau 10 / 25 / 50 / 75 / 100 : 2 / 5 / 10 / 20 / 40, soit 77 pour une statistique qui atteint le niveau 100. Réclamez-les sur la page Saison

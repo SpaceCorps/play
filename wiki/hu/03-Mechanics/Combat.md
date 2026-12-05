@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Harc -->
 # Harci mechanika {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Minden sortűz kritikus találat is lehet.
 
 Végül a globális szorzók (például az aktív boosterek, mint a Laser Damage Booster +10%-a, vagy a lézerlőszer szorzói, mint az x2, x3, x4) érvényesülnek, hogy kijöjjön a végső sebzés:
 - Képlet: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- A viselt [drónformáció](/wiki/03-Mechanics/Formations.md) még egyszer szorozhatja az eredményt: például az Auger +21% lézersebzéssel, a Gyre −11%-kal, idegenek ellen a Culler +12%-kal (külön tényező, nem része a booster-százaléknak).
+- A viselt [drónformáció](/wiki/03-Mechanics/Formations.md) még egyszer szorozhatja az eredményt: például az Auger +21% lézersebzéssel, a Gyre −11%-kal, idegenek ellen a Culler +16%-kal (külön tényező, nem része a booster-százaléknak).
 - A pilóta [Lézertechnikája](#laser-tech) még egyszer szorozza a sortüzet: az alapsebzést, és vele együtt a kritikus találat fix sebzését.
 - A **Siphon Battery** lőszer szorzója x1, de a célpontja más: a sebzése kizárólag a célpont pajzsából jön (sosem a hajótestből, bármekkora is az elnyelés), és a saját pajzsodba kerül, a maximumodig. Lásd: [Lézerek és lőszer](/wiki/06-Items/Lasers.md).
 - A **Dark Matter Ammo** (0.5.0) magát a sortüzet változtatja meg: a Dark Matter Ammo I minden sortűznél újra sorsolja a szorzóját (x1,5-től x5-ig), a Dark Matter Ammo II x6-tal csap le, de csak 1,5 másodpercenként egyszer, és visszaadja neked a célpont pajzsa által elszenvedett sebzés negyedét. Az **Antimatter Battery** lőszer a célpont elnyelésének 20%-át áthatolja. Lásd: [Antimatter és Dark Matter lőszer](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ A beérkező sebzés a pajzsok és az életerő között oszlik meg a hajód **�
 - A **pajzsáthatolás** az egycélpontos rakétákból (10–35%) és az x3 és x4 lézerlőszerből (5% és 10%) származik; az idegeneknek nincs. Egy 100% fölötti hajó (mondjuk 112%) a különbségig (itt 12%) terjedő áthatolás ellen is egész találatot tart. A lövő lézereinek Penetration Amp-jei (+7% és +25% között foglalatonként) és egy drónformáció hozzáadódnak, és semmi sem korlátozza az összeget.
 - Ha egy pajzs túl alacsony az arányához, a különbséget az életerőre engedi át; ha a pajzsok teljesen kiürültek, a maradék sebzés **100%-a** közvetlenül az életerőt éri.
 - Az idegeneknek nincs elnyelési értékük: a pajzsuk minden találat 80%-át fogja fel (levonva a találat áthatolását), a hajótestük a többit. A Deep Void lényei kivételek: a pajzsuk a találat 90%-át fogja fel.
-- **Drónformációk.** A Rampart 17%-kal növeli az elnyelésedet (a Shrike 10%-kal csökkenti), az Asterism pedig a rád érkező minden közvetlen találatot 7% eséllyel hatástalanná tesz (egy lebegő „Mellé” felirat jelenik meg), a célba érő találatokon pedig a pajzs és a hajótest a szokásos módon osztozik. A Gemini (+15 pont) átütést ad a saját lőszeredhez és a közvetlen rakétákhoz, a Stiletto (+35 pont rakétaátütés) csak a közvetlen rakétákhoz, felső határ nélkül ([Drónformációk](/wiki/03-Mechanics/Formations.md)). Lézer esetén az erősítői is beleszámítanak.
+- **Drónformációk.** A Rampart 17%-kal növeli az elnyelésedet (a Shrike 10%-kal csökkenti), az Asterism pedig a rád érkező minden közvetlen találatot 7% eséllyel hatástalanná tesz (egy lebegő „Mellé” felirat jelenik meg), a célba érő találatokon pedig a pajzs és a hajótest a szokásos módon osztozik. A Gemini (+12 pont) átütést ad a saját lőszeredhez és a közvetlen rakétákhoz, a Stiletto (+25 pont rakétaátütés) csak a közvetlen rakétákhoz, felső határ nélkül ([Drónformációk](/wiki/03-Mechanics/Formations.md)). Lézer esetén az erősítői is beleszámítanak.
 
 ### 2. Sebezhetetlenség a biztonságos zónában {#2-safe-zone-immunity}
 

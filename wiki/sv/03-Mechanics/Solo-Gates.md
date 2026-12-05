@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Soloportar -->
 # Soloportar {#solo-gates}
 
@@ -134,7 +134,7 @@ Vissa vågor för med sig en **svärm**: en boss-NPC från spelet (en Boss Seeke
 
 ### Bossarna {#the-bosses}
 
-En boss är en utomjordings skepp, förstorat, med ett eget skrov, en egen sköld och en egen salva, som ingen inställning av porten eller världen ändrar. En fas börjar när bossens skrov faller till talet i tabellen: dess sköld kan sättas om, dess salva eller all dess skada ändras, och den kan starta ett drag. Varje drag aviseras: en cirkel, en ring eller ett märke på ditt skepp visar det ett ögonblick innan det slår ned. Utomjordingarna en boss kallar på betalar och släpper ingenting.
+En boss är en utomjordings skepp, förstorat, med ett eget skrov, en egen sköld och en egen salva, som ingen inställning av porten eller världen ändrar. En fas börjar när bossens skrov faller till talet i tabellen: dess sköld kan sättas om, dess salva eller all dess skada ändras, och den kan starta ett drag. Varje drag aviseras: en cirkel, en ring eller ett märke på ditt skepp visar det ett ögonblick innan det slår ned. Utomjordingarna en boss kallar på betalar och släpper ingenting. Ett drag som redan har börjat när bossen byter fas avbryts inte: det slår ned som det aviserades. En cirkel, en ring eller en meteor träffar dig också under kamouflage och i fönstret för din EMP, och kamouflaget upphör vid träffen; bara skyddet efter en återkomst skonar dig.
 
 **Evil Davidski**, bossen i Davidski's Nightmare, flyger Davidskis egen Ironclad i mörkare guld. Han avfyrar Dormant Lance, styrda raketer som följer dig över ett långt avstånd, och slåss med meteorer, en ring och Evil-skepp som han kallar på. Vid en tredjedels skrovstyrka blir han **RASANDE DAVIDSKI**: hans melodi spelas, han slår hårdare och ett **gyllene skepp av varje skepp i spelet** dyker upp runt honom. Så länge något av de gyllene skeppen lever kan han inte skadas alls: dina lasrar och raketer kan inte låsa på honom och inget du gör rör hans skrov eller sköld, så du tar dig igenom dem först. När det sista faller är skyddet borta för gott. Han hånar dig från sitt eget fönster i början av varje våg. Att döda honom räknas som ett dödande av Davidski för de uppdrag som kräver ett, i en port som i Farosektorerna. Ett spel som inte är uppdaterat visar inte porten.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Kosmetik -->
 # Kosmetik {#cosmetics}
 
@@ -97,7 +97,7 @@ De åtta vanliga färgerna följer med platsen: varje pilot har dem. Ion Blue ä
 
 En aura stannar inom ringen som markerar en målfixering och ritas under allt annat runt ett skepp. Dess egen ljusring är tunn, har aurans färg och en ljus båge som vandrar runt den; målfixeringsringen ligger utanför den och är stilla. En komet är en liten ljuspunkt med en kort svans.
 
-**Event Horizon**, **Accretion**, **Singularity** och **Gravity Well** finns inte i Kromaarkivet: en admin delar ut dem.
+**Event Horizon**, **Accretion**, **Singularity** och **Gravity Well** finns i [Kromaarkivet](/wiki/06-Items/Containers.md#chroma-archive), alla fyra bland dess mytiska looks (Singularity är en legendarisk aura, men Arkivet har ingen legendarisk klass).
 
 ## Garderoben {#the-wardrobe}
 

@@ -342,7 +342,7 @@ The Trophies Bay keeps what your Skylab's kills bring until you collect it. It h
 
 - **What it holds**: Credits, Thulium, experience, honor and the loot of the kills.
 - **Capacity** is counted in **loot items**: only the loot takes room. Credits, Thulium, experience and honor take none, however much of them the kills bring (since 0.4.27; before, a kill's bounty filled the Bay). It holds 1,300 items at level 1 and 91,000 at level 20. A Seeker brings about one item a kill, so a Bay fills about ten times more slowly than it did.
-- **Full**: a full Bay makes the Skylab **hold fire**: nothing is killed, paid or counted and no ammunition is spent until you collect (the hull still mends). A message, a toast, an amber **Bay full** pill on the station's bar, a notice on the Skylab page and the tip of the sidebar's Workshop row say so, at the moment it fills, also while the Skylab is under way.
+- **Full**: a full Bay makes the Skylab **hold fire**: nothing is killed, paid or counted and no ammunition is spent until you collect (the hull still mends). A message, a toast, an amber **Bay full** pill on the station's bar, a notice on the Skylab page and the tip of the sidebar's Skylab row say so, at the moment it fills, also while the Skylab is under way.
 - **Collect** in the Universe window, with your ship landed: Credits and Thulium go to your account, experience and honor to your pilot and the loot to your inventory. Two collects at once pay once.
 - **Loot** is rolled for each kill from the alien's drops, never Dark Matter, Ancient Control Units, N.I.K.E.s or N.U.K.E.s. It is **not Marketable**: it can't be sold on the [Auction](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Power**: 20 at level 1, growing by 10% a level. It can be switched off, but not while the Skylab is under way.
@@ -469,6 +469,8 @@ What the preview says, in the order of its rows (every figure is the server's, f
 | **Ammunition** | how long the magazine lasts, or that it is enough for the whole stay |
 | **Trophies Bay** | after how long it is full, or that it does not fill at this rate |
 
+**The cell asks** much more in Beta and Gamma than in Alpha: the aliens there are 1.5 and 2 times as strong, and the harm they do your Skylab grows with the square of that. The hull that stands against it grows with your Core Module and Defense Module levels, so a higher level of either lowers the figure.
+
 Over the rows a **warning** says when the trip would earn nothing: nothing to fight in the cell, no lasers fitted, a magazine that is empty with nothing to feed it, no Trophies Bay, or a Defense Module that is dark.
 
 ### What a trip pays
@@ -505,7 +507,7 @@ The Skylab has a **hull**, a pool of hit points, which **mends 5% of itself an h
 
 - **Destroyed**: when the hull runs out, the Skylab is destroyed where it stood, at that moment, and the trip is over. What the Trophies Bay held stays in it. Every producer of the station stops from that moment: the farms, the collectors, the Printer, the Factory and the Ore Bay make nothing, the Forgery starts no new batch and the Research Centre starts no new research (a batch or a research that is already running goes on), and the Radar's scans stand still.
 - **Repair**: press **Repair** in the Universe window. It is free and takes **60 seconds**; then the hull is whole and the Skylab is back in the cell its trip began in. Production starts again from the end of the repair. Nothing is lost but the time.
-- **Told**: the Skylab page shows a notice, and a pill on the station's bar, while the Skylab is destroyed or being repaired, and the card of the sidebar's Workshop row says so too.
+- **Told**: the Skylab page shows a notice, and a pill on the station's bar, while the Skylab is destroyed or being repaired, and the card of the sidebar's Skylab row says so too.
 
 ### Fits and ammunition
 
@@ -693,7 +695,7 @@ Every farm and collector has a hopper for about 72 hours of what it makes. You c
 - **Pilot skills**: a collection pays what the hours are worth with the skills you have when you collect. **Extraction** raises what the farms, the collectors, the Ammo Printer and the Rocket Factory make, **Instinct** raises the ore of the two collectors further, and **Logistics** enlarges what the Resource Storage's bank holds.
 - **Trophies Bay**: collected in the Universe window, with your ship landed: Credits and Thulium go to your account, experience and honor to your pilot and the loot to your inventory. It keeps what it holds until you collect it, but a full Bay makes the Skylab hold fire (see [Trophies Bay](#trophies-bay)).
 - **Collect All** takes everything at once, switched-off and upgrading modules included, but not the Trophies Bay, which you collect in the Universe window.
-- A **(!)** badge points out a full hopper you can empty, and plates waiting in the Forgery, on the Skylab page and on the sidebar's Workshop row.
+- A **(!)** badge points out a full hopper you can empty, and plates waiting in the Forgery, on the Skylab page and on the sidebar's Skylab row.
 
 ### The wipe
 

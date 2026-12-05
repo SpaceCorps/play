@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Guide du voyageur -->
 # Guide du voyageur {#travelers-guide}
 
@@ -9,7 +9,7 @@ Le **Guide du voyageur** est un livre de tous les aliens du jeu, et il commence 
 ## Entrées {#entries}
 
 - **Chaque alien, chaque palier son entrée.** Un α Goombah et un β Goombah sont deux entrées, chacune avec ses scans et sa recherche. Le guide les classe selon l’endroit où ils vivent : les secteurs des compagnies, les essaims, le Dormant Swamp, les Gardiens et donjons de clan, les portails en solo, Davidski et le Deep Void.
-- **Trois pages.** **Constantes** : coque, bouclier, absorption, dégâts par seconde, vitesse, rayon d’agression et délai de retour. **Comportement** : une ligne par capacité et, pour la plupart des aliens, ce qu’il ignore (un camouflage) et où il vit. **Butin** : sa paie, sa caisse et ses butins spéciaux.
+- **Trois pages.** **Constantes** : coque, bouclier, absorption, dégâts par seconde, vitesse, rayon d’agression et délai de retour. **Comportement** : une ligne par capacité et, pour la plupart des aliens, ce qu’il ignore (un camouflage) et où il vit. Les aliens des secteurs de la compagnie et les chefs d’essaim qui peuvent porter une [capacité spéciale](/wiki/03-Mechanics/Special-Abilities.md) ont une ligne de plus, **Capacités spéciales** : quelles capacités ce type peut porter à son rang et comment répondre à chacune, jamais quel alien en porte une. **Butin** : sa paie, sa caisse et ses butins spéciaux.
 - **Ligne par ligne.** Chaque ligne s’apprend ou s’étudie à part. Les pages s’ouvrent dans l’ordre : Comportement après toutes les lignes des Constantes que ni le scan ni la chasse n’enseignent (absorption, rayon d’agression, retour), Butin après toutes celles du Comportement. Dans une page, vous choisissez l’ordre. Quand toutes les lignes d’une entrée sont apprises ou étudiées, la fenêtre du guide indique « Entièrement étudié. » Les succès Xénologue comptent ces entrées.
 - **La chasse.** Vous n’avez pas à tout étudier. Détruisez **10** aliens d’une entrée (**3** pour un boss) et vous apprenez toute sa page **Butin** (paie, caisse et butins spéciaux) et les lignes des Constantes qu’un combat montre : **coque, bouclier, dégâts par seconde et vitesse**. Il ne faut ni scan ni Dark Matter Plate. Chaque rang est une entrée à part, et chaque pilote que la destruction paie la compte, y compris un coéquipier de groupe qui la partage. **L’absorption, le rayon d’agression, le délai de retour et toute la page Comportement relèvent du Xenolab.** Une ligne apprise ne peut pas être mise dans la file, et les pages s’ouvrent toujours dans l’ordre pour les lignes restantes. La fenêtre du guide compte vos destructions (« Détruits 7 / 10 »), marque d’un réticule chaque ligne apprise et vous prévient quand une destruction vous apprend quelque chose.
 

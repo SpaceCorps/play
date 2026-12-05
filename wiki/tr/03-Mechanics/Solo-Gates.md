@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Solo Geçitler -->
 # Solo Geçitler {#solo-gates}
 
@@ -134,7 +134,7 @@ Bazı dalgalar bir **sürü** getirir: oyunun bir patron NPC'si (Boss Seeker, Bo
 
 ### Patronlar {#the-bosses}
 
-Bir patron, bir uzaylının büyütülmüş gemisidir; geçidin ya da dünyanın hiçbir ayarının değiştirmediği kendi gövdesi, kalkanı ve salvosu vardır. Patronun gövdesi tablodaki rakama düştüğünde bir faz başlar: kalkanı yeniden ayarlanabilir, salvosu ya da tüm hasarı değişir ve bir hamle başlatabilir. Her hamle duyurulur: bir daire, bir halka ya da geminin üstündeki bir işaret, düşmeden bir an önce gösterir. Bir patronun çağırdığı uzaylılar bir şey ödemez ve bir şey düşürmez.
+Bir patron, bir uzaylının büyütülmüş gemisidir; geçidin ya da dünyanın hiçbir ayarının değiştirmediği kendi gövdesi, kalkanı ve salvosu vardır. Patronun gövdesi tablodaki rakama düştüğünde bir faz başlar: kalkanı yeniden ayarlanabilir, salvosu ya da tüm hasarı değişir ve bir hamle başlatabilir. Her hamle duyurulur: bir daire, bir halka ya da geminin üstündeki bir işaret, düşmeden bir an önce gösterir. Bir patronun çağırdığı uzaylılar bir şey ödemez ve bir şey düşürmez. Patron faz değiştirirken zaten başlamış olan bir hamle iptal edilmez: duyurulduğu gibi düşer. Bir daire, bir halka ya da bir meteor seni gizlenme altındayken de, EMP etkisindeyken de vurur ve gizlenme vuruşla sona erer; seni yalnızca doğma koruması kurtarır.
 
 **Evil Davidski**, Davidski's Nightmare’in patronudur; Davidski’nin kendi Ironclad’ını daha koyu bir altın renkte uçurur. Uzun bir mesafe boyunca seni izleyen güdümlü roketler olan Dormant Lance atar ve meteorlar, bir halka ve çağırdığı Evil gemileriyle savaşır. Gövdesi üçte bire indiğinde **Öfkeli Davidski** olur: teması çalar, daha sert vurur ve çevresinde **oyundaki her geminin altın bir gemisi** belirir. Altın gemilerden biri bile hayattayken ona hiçbir şekilde zarar verilemez: lazerlerin ve roketlerin ona kilitlenemez ve yaptığın hiçbir şey gövdesine ya da kalkanına dokunmaz, bu yüzden önce onları aşarsın. Sonuncusu düştüğünde koruma kalıcı olarak kalkar. Her dalganın başında kendi penceresinden seninle alay eder. Onu öldürmek, bir Davidski öldürmesi isteyen görevler için, Tehlike Sektörleri’nde olduğu gibi bir geçitte de sayılır. Güncel olmayan bir oyun geçidi göstermez.
 

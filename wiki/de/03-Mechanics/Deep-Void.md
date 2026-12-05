@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1f16525228470a4a -->
+<!-- wiki-i18n source: 1a5c566d6f8e12db -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -12,7 +12,7 @@ Die **Deep Void** ist das Dunkel jenseits des Dormant Swamp. Ihre erste Karte, *
 - Die Piloten der Welt füllen ihr **Void Gate** mit **20 Dark Matter Plates** und **200.000 Thulium**; dann baut es **24 Stunden** lang, schneller mit **Beschleunigungs-Thulium**.
 - Ein Pilot mit der **Dormant Keycard** (die Belohnung des letzten [Signals](/wiki/03-Mechanics/Signals.md)) öffnet das Tor für **5.000 Thulium**: Nach **120 Sekunden** überqueren alle in seinem Ring gemeinsam zur **Breach**.
 - In `DV-1` siehst du einen Kegel vor deinem Schiff. **Echtes Licht** (brennende Laternen, Last Light, die Breach) hält die Aliens der Void fern und senkt deine Angst. Eine Leuchtfackel ist kein echtes Licht: Sie hält nichts fern, aber deine Angst wächst darin nicht mehr und sinkt nur halb so schnell.
-- Wer in der Deep Void stirbt, kehrt zu seiner Basis zurück. Außerhalb der sicheren Zonen gilt überall PvP. **Zurück zur Basis** braucht auf jeder anderen Karte eine sichere Zone (außerhalb einer solchen verlässt **Trotzdem verlassen** das Spiel nach 10 Sekunden, und dein Schiff bleibt bis dahin auf der Karte und kann zerstört werden), in der Deep Void geht es von überall: **Spielen** setzt dein Schiff danach wieder an die Stelle, die du verlassen hast.
+- Wer in der Deep Void stirbt, kehrt zu seiner Basis zurück. Außerhalb der sicheren Zonen gilt überall PvP. **Zurück zur Basis** braucht auf jeder anderen Karte eine sichere Zone (außerhalb einer solchen beginnt sofort ein Countdown von 10 Sekunden: **Abbrechen** beendet ihn, **Trotzdem verlassen** bringt dich gleich in den Hangar, und dein Schiff bleibt bis zum Ende des Countdowns auf der Karte und kann zerstört werden), in der Deep Void geht es von überall: **Spielen** setzt dein Schiff danach wieder an die Stelle, die du verlassen hast.
 
 ## Die Threshold und das Void Gate {#the-threshold-and-the-void-gate}
 
@@ -51,7 +51,7 @@ Das offene Tor ist ein Mechanismus, der alle in seiner Nähe mitnimmt, kein Port
 
 - **Aktivieren.** Ein Pilot, der die **Dormant Keycard** trägt und bis 800 Einheiten vom Seed entfernt ist, aktiviert das Tor und zahlt **5.000 Thulium**.
 - **Der Countdown: 120 Sekunden.** Der Server erfährt, wer es geöffnet hat, und noch einmal 30 Sekunden vor dem Ende. Ein Ring von **1.500 Einheiten** um den Seed markiert den Bereich der Überquerung.
-- **Die Wellen.** Vier Wellen aus **12, 15, 24 und 27** Aliens (78 insgesamt) kommen bei 0, 30, 60 und 90 Sekunden vom Rand der Threshold: zuerst Slumbering Voids und Lurker, ab der zweiten Welle Dormant Sentinels, in der letzten Inert Masses. Sie jagen die Piloten im Ring und in seiner Nähe, den Aktivierenden zuerst. Auch Rivalen können kommen: `DS-4` ist PvP.
+- **Die Wellen.** Vier Wellen aus **12, 15, 24 und 27** Aliens (78 insgesamt) kommen bei 0, 30, 60 und 90 Sekunden vom Rand der Threshold: zuerst Slumbering Voids und Lurker, ab der zweiten Welle Dormant Sentinels, in der letzten Inert Masses. Sie jagen die Piloten im Ring und in seiner Nähe, den Aktivierenden zuerst. Auch Rivalen können kommen: `DS-4` ist PvP. Sie bleiben, wenn das Tor überquert: auf `DS-4`, bis sie getötet werden. Höchstens **312** Aliens der Überquerungen (vier ganze Überquerungen) stehen auf einer Karte; wo eine neue Welle sie überschreiten würde, gehen zuerst die ältesten zurück ins Dunkel.
 - **Die Überquerung.** Bei 0 überqueren alle lebenden Piloten im Ring gemeinsam nach `DV-1` und landen an der **Breach**. Mitreisende brauchen keine Schlüsselkarte und zahlen nichts; getarnte Schiffe reisen mit. Ein Pilot mit einem Missionsgegenstand kann nicht überqueren.
 - **Ruhe.** Das Tor ruht **3 Minuten**, bevor es wieder aktiviert werden kann.
 - **Der Rückweg ist kostenlos.** Die Portale von Last Light und der Breach bringen dich allein zum Void Gate deiner eigenen Welt, wie ein normaler Portalsprung; auch eine Base CPU funktioniert in der Deep Void.

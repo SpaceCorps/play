@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Formációk -->
 # Drónformációk {#drone-formations}
 
@@ -80,12 +80,12 @@ A táblázatok megmutatják, mit ad az egyes formáció, és mibe kerül neked, 
 
 | Formáció | Bónuszok | Árak |
 | :--- | :--- | :--- |
-| **Testudo** | Pajzspontok +14% | Minden sebzés −5% |
+| **Testudo** | Pajzspontok +20% | Minden sebzés −3% |
 | **Sanctum** | Pajzspontok +10%, Hajótestpontok +15% | Lézersebzés −9% |
 | **Rampart** | Pajzs-elnyelés +17% | Sebesség −17% |
 | **Adamant** | Pajzsregeneráció másodpercenként +1,2% (legfeljebb 5 750 pajzspont másodpercenként) | Hajótestpontok −15% |
 | **Redoubt** | Pajzspontok +38%, Pajzsregeneráció másodpercenként +0,7% (legfeljebb 4 500 pajzspont másodpercenként), Rakéta-újratöltés −27% | Sebesség −11%, Lézersebzés −12% |
-| **Cordon** | Pajzspontok +95% | Sebesség −3%, Lézersebzés −11%, Rakéta-újratöltés +11% |
+| **Cordon** | Pajzspontok +95% | Sebesség −3%, Lézersebzés −7%, Rakéta-újratöltés +11% |
 
 ### Támadás és mozgékonyság {#strike-mobility}
 
@@ -94,11 +94,11 @@ A táblázatok megmutatják, mit ad az egyes formáció, és mibe kerül neked, 
 | **Asterism** | Kitérés +7%, Rakétasebzés +24% | Rakéta-újratöltés +35% |
 | **Bodkin** | Rakétasebzés +29% | Lézersebzés −6% |
 | **Ballista** | Rakétasebzés +55% | Hajótestpontok −13% |
-| **Gemini** | Pajzsáthatolás +15% | Pajzspontok −22% |
-| **Stiletto** | Hajótestpontok +13%, Rakéta-pajzsáthatolás +35% | Pajzsvesztés másodpercenként harcban −3,5% |
+| **Gemini** | Pajzsáthatolás +12% | Pajzspontok −22% |
+| **Stiletto** | Hajótestpontok +13%, Rakéta-pajzsáthatolás +25% | Pajzsvesztés másodpercenként harcban −2,5% |
 | **Centurion** | Becsület +25% | Pajzspontok −7%, Hajótestpontok −5%, Lézersebzés −5% |
 | **Shrike** | Lézersebzés idegenekre +10%, XP a megsemmisített idegenekért +8% | Pajzs-elnyelés −10% |
-| **Culler** | Sebzés idegenekre +12%, XP a megsemmisített idegenekért +12% | Sebesség −10% |
+| **Culler** | Sebzés idegenekre +16%, XP a megsemmisített idegenekért +12% | Sebesség −10% |
 | **Gyre** | Sebesség +10% | Lézersebzés −11%, Pajzsvesztés másodpercenként harcban −0,5% |
 | **Auger** | Lézersebzés +21% | Sebesség −9% |
 
@@ -150,9 +150,9 @@ A Thuliumon kívül a Gyártás ezeket veszi el a készletedből. A formáció k
 
 ## Melyik mikor {#which-one-when}
 
-- **Idegenekre vadászni:** az Auger (+21% lézer) a kemények ellen, a Culler (+12% sebzés idegenekre és +12% XP) és a Shrike (+10% lézersebzés idegenekre, +8% XP) az XP-ért. A megsemmisítési bónuszos formációt a támadás *előtt* vedd fel: a bónusza csak 10 másodperc után számít.
-- **Párbajok:** a Gemini (+15 pont átütés) átvág egy pajzson, a Rampart (+17% elnyelés) megtartja a tiédet, a Sanctum (+15% hajótest és +10% pajzs) pedig kiáll a találatokért.
-- **Rakéták:** a Ballista (+55%) a nehéz ütő, a Bodkin (+29%) a szelíd, kisebb árral, az Asterism (+24%, 7% kitéréssel) pedig lassabb újratöltéssel fizet érte. A Stiletto (+35 pont rakétaátütés és +13% hajótest) egy közvetlen rakétát átjuttat a pajzson, főleg egy N.I.K.E.-t, de harcban égeti a pajzsodat (másodpercenként 3,5%).
+- **Idegenekre vadászni:** az Auger (+21% lézer) a kemények ellen, a Culler (+16% sebzés idegenekre és +12% XP) és a Shrike (+10% lézersebzés idegenekre, +8% XP) az XP-ért. A megsemmisítési bónuszos formációt a támadás *előtt* vedd fel: a bónusza csak 10 másodperc után számít.
+- **Párbajok:** a Gemini (+12 pont átütés) átvág egy pajzson, a Rampart (+17% elnyelés) megtartja a tiédet, a Sanctum (+15% hajótest és +10% pajzs) pedig kiáll a találatokért.
+- **Rakéták:** a Ballista (+55%) a nehéz ütő, a Bodkin (+29%) a szelíd, kisebb árral, az Asterism (+24%, 7% kitéréssel) pedig lassabb újratöltéssel fizet érte. A Stiletto (+25 pont rakétaátütés és +13% hajótest) egy közvetlen rakétát átjuttat a pajzson, főleg egy N.I.K.E.-t, de harcban égeti a pajzsodat (másodpercenként 2,5%).
 - **Becsület:** a Centurion (+25% becsület minden megsemmisítésnél és minden küldetésnél, amelynek jutalmát repülés közben veszed át) egy kis lézerrel, hajótesttel és pajzzsal fizet érte.
 - **Találatok bevállalása egy bossztól vagy egy rajtól:** a Cordon (+95% pajzs), a Redoubt (+38% önjavító pajzs) és a Sanctum.
 - **Menekülés:** a Gyre (+10% sebesség).

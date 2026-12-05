@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Wipe-Zeitleiste -->
 # Wipe-Zeitleiste & Saisons {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ Munition und Kampfraketen bleiben ebenfalls erhalten, ohne Platz im Cache zu bel
 
 Deine besten **3 Rocket Launcher** und deine besten **3 Extra CPUs jedes Typs** bleiben ebenfalls erhalten, auch ohne Platz im Cache zu belegen ([Einzelheiten](#launchers-and-cpus)).
 
+Deine **Premium-Gutscheine** (1, 7 und 30 Tage, [Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md)) bleiben ebenfalls erhalten, wo immer sie liegen, im Inventar oder im Cache. Ein loser braucht keinen Platz im Cache.
+
 Deine ungeöffneten Container, deine [Spezialgegenstände](/wiki/06-Items/Special-Items.md) und deine Titel bleiben vom Wipe immer unberührt: Sie liegen in eigenen Tabellen.
 
 ---
@@ -95,7 +97,7 @@ Sobald alle Teile gesammelt sind und das Chrono-Gate vollständig stabilisiert i
 
 Du kannst im Cache **ein Schiff** sperren. Ein gesperrtes Schiff **behält alles, was daran ausgerüstet ist**, in beiden Konfigurationen, samt den Amps, Zellen und Schubdüsen in den Teilen: Rüste es mit deiner besten Ausrüstung. Nach dem Wipe ist es dein aktives Schiff.
 
-* **Die Sperre ist endgültig.** Ein gesperrtes Schiff lässt sich bis zum Wipe nicht fliegen, ausrüsten, entrüsten, umbauen oder panzern, und du kannst es nicht selbst entsperren; nur ein Administrator kann eine Sperre aufheben.
+* **Du kannst es wieder entsperren.** Ein gesperrtes Schiff lässt sich, solange es gesperrt ist, nicht fliegen, ausrüsten, entrüsten, umbauen oder panzern. Klicke auf der Karte des Cache-Schiffs auf **Schiff entsperren** (du musst angedockt sein), und es ist wieder ein gewöhnliches Schiff: Seine Ausrüstung bleibt darauf. Du kannst es vor dem Wipe so oft erneut sperren oder ein anderes Schiff sperren, wie du willst; ein Schiff, das beim Wipe nicht gesperrt ist, wird wie jedes andere abgerüstet, und stattdessen behält dein aktives Schiff seine Ausrüstung.
 * **Du brauchst ein anderes Schiff zum Fliegen.** Das Schiff muss angedockt, nicht zerstört und ohne wartenden Umbau sein, und du musst ein weiteres flugfähiges Schiff besitzen. Sperrst du dein aktives Schiff, wird das beste deiner anderen Schiffe das aktive, und das Spiel sagt dir, welches.
 * **Skins, Drohnen und P.E.T.s sind nicht gesperrt.** Ein Look lässt sich auch auf einem gesperrten Schiff noch ändern.
 * Der Hangar markiert das gesperrte Schiff mit einem Schloss, und ab Saisontag 26 sagt jede Schiffskarte, ob das Schiff beim Wipe seine Ausrüstung behält oder abgerüstet wird.
@@ -142,7 +144,7 @@ Jeder Gegenstand hat ein festes Gewicht. Ein Stapel wiegt dieses Gewicht mal sei
 
 ### Den Cache einfrieren {#confirm-lock}
 
-Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine Sicherung für die Fächer und die Fracht: Solange sie eingefroren sind, lässt sich nichts hinzufügen oder entnehmen, bis du sie wieder auftaust. Es ist keine Bedingung: Was im Cache liegt, geht eingefroren oder nicht durch den Wipe. Mit der Sperre des Cache-Schiffs, die endgültig ist, hat es nichts zu tun.
+Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine Sicherung für die Fächer und die Fracht: Solange sie eingefroren sind, lässt sich nichts hinzufügen oder entnehmen, bis du sie wieder auftaust. Es ist keine Bedingung: Was im Cache liegt, geht eingefroren oder nicht durch den Wipe. Mit der Sperre des Cache-Schiffs, die du mit **Schiff entsperren** aufhebst, hat es nichts zu tun.
 
 **WARNUNG**: Jeder Gegenstand, der nach den Regeln oben nicht erhalten bleibt (ausgerüstet auf dem Schiff, das seine Ausrüstung behält, eingebaut in deinem Skylab, im Transport-Cache, eine Drohne, eine Drohnenformation, eine P.E.T. Station oder Munition und Kampfraketen innerhalb der Grenzen), wird bei der Schwarzloch-Eruption **endgültig zerstört**.
 
@@ -150,7 +152,7 @@ Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine 
 
 ## Was zurückgesetzt wird {#what-resets}
 
-* **Dein Rang der Saison.** Er wird mit deinem Platz in der Rangliste deines Konzerns in deinen Saisonverlauf geschrieben (Seite Saison & Profil › Fortschritt), und deine Rangpunkte beginnen wieder bei null ([frische Punkte](#fresh-points)).
+* **Dein Rang der Saison.** Er wird mit deinem Platz in der Rangliste deines Konzerns in deinen Saisonverlauf geschrieben (Seite Saison › Fortschritt), und deine Rangpunkte beginnen wieder bei null ([frische Punkte](#fresh-points)).
 * **Die Quellen der Wipe-Punkte**: die Alien-Abschüsse und die Einlösungen von Missionen und Dormant Knowledge, damit du sie wieder verdienen kannst ([Wipe-Punkte verdienen](#earning-wipe-points)). Deine Wipe-Punkte und deine Buffs bleiben.
 * **Alien-Abschüsse.** Sie zählen für den Wipe, in dem du bist, und deine Gesamtzahlen bleiben.
 * **Jeder Gegenstand, der nicht erhalten bleibt**: Ressourcen, Booster, Ersatzausrüstung, Platten, Cluster Chunks und der Rest. Ein Triebwerk oder Laser, den du aus einem Modul deines Skylab herausgenommen hast, ist Ersatz wie jeder andere; die Teile, die noch eingebaut sind, bleiben erhalten. Was der Wipe dir zuerst zurückgibt (siehe unten), ist ein Gegenstand wie jeder andere.
@@ -241,7 +243,7 @@ Deine angesammelten WP kannst du für dauerhafte Buffs ausgeben, die für immer 
 
 ### Wipe-Punkte verdienen {#earning-wipe-points}
 
-Wipe-Punkte kommen aus Meilensteinen, die du selbst einlöst, im Spiel unter **Saison & Profil › WP-Quellen**. Ein Einlösen nimmt jeden Meilenstein mit, den du erreicht und noch nicht eingelöst hast. **Die Quellen beginnen bei jedem Wipe von vorn**, du kannst sie also in jeder Saison noch einmal verdienen; die Wipe-Punkte, die du hast, und die Buffs, die du gekauft hast, bleiben.
+Wipe-Punkte kommen aus Meilensteinen, die du selbst einlöst, im Spiel unter **Saison › WP-Quellen**. Ein Einlösen nimmt jeden Meilenstein mit, den du erreicht und noch nicht eingelöst hast. **Die Quellen beginnen bei jedem Wipe von vorn**, du kannst sie also in jeder Saison noch einmal verdienen; die Wipe-Punkte, die du hast, und die Buffs, die du gekauft hast, bleiben.
 
 **Alien-Abschüsse.** Jedes der fünf Aliens zahlt für jeden Block seiner Abschüsse, einen Meilenstein, eine feste Zahl Wipe-Punkte, bis zu 50 Meilensteine pro Alien und Wipe. Abschüsse jenseits des 50. Meilensteins zahlen bis zum Wipe nichts mehr, und danach beginnt die Zählung bei null:
 

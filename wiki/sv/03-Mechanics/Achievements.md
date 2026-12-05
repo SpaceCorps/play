@@ -1,15 +1,15 @@
-<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
+<!-- wiki-i18n source: e83679b33cf09591 -->
 <!-- wiki-i18n title: Prestationer -->
 # Prestationer {#achievements}
 
-Prestationer är målen för en pilots hela karriär: förstör din första utomjording, nå nivå 21, ha en miljard krediter, överlev en wipe. Spelet räknar dem åt dig. Det finns **65** av dem, i **8** grupper och **5** klasser. Varje prestation betalar **en gång per konto, för alltid**: krediter för varje och, för de flesta, en **titel** att bära vid sidan av ditt namn. En wipe tar aldrig ifrån dig en prestation, dess belöning eller dess titel.
+Prestationer är målen för en pilots hela karriär: förstör din första utomjording, nå nivå 21, ha en miljard krediter, överlev en wipe. Spelet räknar dem åt dig. Det finns **68** av dem, i **8** grupper och **5** klasser. Varje prestation betalar **en gång per konto, för alltid**: krediter för varje och, för de flesta, en **titel** att bära vid sidan av ditt namn. En wipe tar aldrig ifrån dig en prestation, dess belöning eller dess titel.
 
 **På en minut**
 
 - Öppna **Pilot › Prestationer** i stationen för att se varje mål, hur långt du kommit och vad det betalar.
 - Klassen (Vanlig, Ovanlig, Sällsynt, Episk eller Legendarisk) avgör krediterna: ju svårare målet är, desto högre klass.
 - Du får betalt i samma stund som du når ett mål, under flygning eller i stationen. Ett kort visar prestationen och belöningen, och Spelloggen sparar en rad.
-- **5** av de 65 är dolda: sidan visar dem som stängda kort tills du låser upp dem. De räknas bland de 65 och nämns inte här.
+- **5** av de 68 är dolda: sidan visar dem som stängda kort tills du låser upp dem. De räknas bland de 68 och nämns inte här.
 - I Steam-versionen visas dina prestationer också på din Steam-profil när du har länkat ditt konto (se nedan).
 
 ## Klasser och belöningar {#tiers-and-rewards}
@@ -18,17 +18,17 @@ De fem klasserna betalar lika mycket för varje prestation i dem, en gång. Tabe
 
 | Klass | Prestationer | Krediter per prestation |
 | :--- | ---: | ---: |
-| Vanlig | 11 | 50 000 |
-| Ovanlig | 13 | 150 000 |
-| Sällsynt | 20 | 500 000 |
+| Vanlig | 12 | 50 000 |
+| Ovanlig | 14 | 150 000 |
+| Sällsynt | 21 | 500 000 |
 | Episk | 12 | 2 000 000 |
 | Legendarisk | 9 | 5 000 000 |
 
-Alla 65 tillsammans betalar **81 500 000** krediter, en gång i en pilots liv.
+Alla 68 tillsammans betalar **82 200 000** krediter, en gång i en pilots liv.
 
 ## Prestationerna {#the-achievements}
 
-De 60 prestationer som inte är dolda, per grupp. Där ett mål räknar något räknar det över hela din karriär.
+De 63 prestationer som inte är dolda, per grupp. Där ett mål räknar något räknar det över hela din karriär.
 
 ### Strid {#group-combat}
 
@@ -48,6 +48,9 @@ De 60 prestationer som inte är dolda, per grupp. Där ett mål räknar något r
 | Portvakt | Klara alla fem soloportar: Alpha, Beta, Gamma, Delta och Omega. | Legendarisk |
 | Oberörbar | Klara en soloport utan att förlora ett liv. | Sällsynt |
 | Mot klockan | Klara en soloport på dess kortaste tid eller snabbare: 10, 15, 25, 35 eller 50 minuter, från Alpha till Omega. | Sällsynt |
+| Överraskningspaket | Förstör en utomjording som bär en särskild förmåga. | Vanlig |
+| Hjärtekrossare | Bryt en utomjordings Regenerering med en stöt av skada. | Ovanlig |
+| Deltaöverraskning | Förstör en δ-utomjording som bär en särskild förmåga. | Sällsynt |
 
 ### Pilot {#group-pilot}
 
@@ -138,7 +141,7 @@ En dold prestation som fortfarande är låst är ett stängt kort utan mål och 
 
 ## Titlar {#titles}
 
-En **titel** är en kort textrad bredvid en pilots namn. 32 av de 65 prestationerna ger en, din för alltid när du låser upp prestationen. Titlar kommer också från slutet av en säsong (din grad, den bästa piloten i varje koncern och piloten med flest PvE-poäng) och från spelets team, till exempel titeln **Pioneer** för varje konto som fanns den dag spelet lanserades på Steam.
+En **titel** är en kort textrad bredvid en pilots namn. 32 av de 68 prestationerna ger en, din för alltid när du låser upp prestationen. Titlar kommer också från slutet av en säsong (din grad, den bästa piloten i varje koncern och piloten med flest PvE-poäng) och från spelets team, till exempel titeln **Pioneer** för varje konto som fanns den dag spelet lanserades på Steam.
 
 - Du äger många titlar och **bär en** i taget. Du väljer den på din **pilotprofil** och kan ta av den igen.
 - Din titel visas på din **profil**, i **Ranking**, i **Grupp**-fönstret och när du pekar på ditt namn i **chatten**. Sedan 0.4.27 visas den också på kartan: en liten, dämpad rad i titelns sällsynthetsfärg **ovanför namnet på varje pilots skepp**, ditt eget inräknat. En lång titel kortas av med en ellips. I en folkmassa (fler än åtta piloter på skärmen) behåller bara dina vänner, ditt mål och det skepp du har valt sin titel, så att skärmen förblir läsbar. Den visas inte i målfönstret eller på minikartan.

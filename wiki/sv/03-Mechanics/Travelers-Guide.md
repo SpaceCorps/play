@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Resenärens guide -->
 # Resenärens guide {#travelers-guide}
 
@@ -9,7 +9,7 @@
 ## Poster {#entries}
 
 - **Varje utomjording, varje nivå en egen post.** En α Goombah och en β Goombah är två poster, var och en med sina egna skanningar och sin egen forskning. Guiden grupperar dem efter var de lever: företagens sektorer, svärmarna, Dormant Swamp, klanernas väktare och fängelsehålor, sologrindarna, Davidski och Deep Void.
-- **Tre sidor.** **Vitala värden**: skrov, sköld, absorption, skada per sekund, fart, aggroradie och hur länge det dröjer innan den kommer tillbaka. **Beteende**: en rad för varje förmåga och, för de flesta aliens, vad den ignorerar (en kamouflering) och var den lever. **Byte**: dess betalning, dess låda och dess särskilda byten.
+- **Tre sidor.** **Vitala värden**: skrov, sköld, absorption, skada per sekund, fart, aggroradie och hur länge det dröjer innan den kommer tillbaka. **Beteende**: en rad för varje förmåga och, för de flesta aliens, vad den ignorerar (en kamouflering) och var den lever. Aliens i företagets sektorer och svärmledarna som kan bära en [särskild förmåga](/wiki/03-Mechanics/Special-Abilities.md) har en rad till, **Särskilda förmågor**: vilka förmågor sorten kan bära på sin nivå och hur man svarar på var och en, men aldrig vilken alien som bär en. **Byte**: dess betalning, dess låda och dess särskilda byten.
 - **Rad för rad.** Varje rad lärs in eller forskas fram för sig. Sidorna öppnas i ordning: Beteende efter de rader i Vitala värden som varken skanningen eller jakten lär ut (absorption, aggroradie, återkomst), Byte efter alla rader i Beteende. Inom en sida väljer du ordningen. När varje rad i en post är inlärd eller utforskad visar guidens fönster ”Helt utforskad.” Xenolog-prestationerna räknar de posterna.
 - **Jakten.** Du behöver inte forska fram allt. Förstör **10** utomjordingar av en post (**3** för en boss) så lär du dig hela dess sida Byte (betalning, låda och särskilda byten) och de rader i Vitala värden som en strid visar: **skrov, sköld, skada per sekund och hastighet**. Varken skanning eller Dark Matter Plate behövs. Varje nivå är en egen post, och varje pilot som nedläggningen betalar räknar den, även en gruppkamrat som delar den. **Absorption, aggroradie, återkomsttid och hela sidan Beteende är Xenolabs.** En rad du har lärt dig kan inte läggas i kön, och sidorna öppnas fortfarande i ordning för de rader som är kvar. Guidens fönster räknar dina nedlagda (”Förstörda 7 / 10”), märker varje inlärd rad med ett hårkors och talar om när en nedläggning lär dig något.
 

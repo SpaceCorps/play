@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1f16525228470a4a -->
+<!-- wiki-i18n source: 1a5c566d6f8e12db -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -12,7 +12,7 @@
 - Dünyanın pilotları **Void Gate**'i **20 Dark Matter Plate** ve **200.000 Thulium** ile doldurur; ardından kapı **24 saat** boyunca inşa edilir, **hızlandırma Thulium**'u ile daha hızlı.
 - **Dormant Keycard**'ı olan bir pilot (son [Sinyal](/wiki/03-Mechanics/Signals.md)'in ödülü) kapıyı **5.000 Thulium** karşılığında açar: **120 saniye** sonra halkasının içindeki herkes birlikte **Breach**'e geçer.
 - `DV-1`'de geminin önünde bir koni görürsün. **Gerçek ışık** (yanan Fenerler, Last Light, Breach) Void'in uzaylılarını uzak tutar ve Korkunu azaltır. Bir işaret fişeği gerçek ışık değildir: kimseyi uzak tutmaz, ama Korkun içinde artmaz ve yarı hızla azalır.
-- Deep Void'de ölmek seni üssüne gönderir. Güvenli bölgelerin dışında her yerde PvP vardır. **Üsse dön**, diğer tüm haritalarda güvenli bölge ister (bunun dışında **Yine de çık** 10 saniye sonra oyundan çıkarır; gemin o zamana kadar haritada kalır ve yok edilebilir); ama Deep Void'de her yerden kullanılabilir: **Oyna** sonra geminizi ayrıldığınız noktaya geri koyar.
+- Deep Void'de ölmek seni üssüne gönderir. Güvenli bölgelerin dışında her yerde PvP vardır. **Üsse dön**, diğer tüm haritalarda güvenli bölge ister (bunun dışında hemen 10 saniyelik bir geri sayım başlar: **İptal** onu durdurur, **Yine de çık** seni doğrudan hangara götürür, gemin de geri sayım bitene kadar haritada kalır ve yok edilebilir); ama Deep Void'de her yerden kullanılabilir: **Oyna** sonra geminizi ayrıldığınız noktaya geri koyar.
 
 ## Threshold ve Void Gate {#the-threshold-and-the-void-gate}
 
@@ -51,7 +51,7 @@ Açık kapı, yakınındaki herkesi götüren bir mekanizmadır; her pilotun tek
 
 - **Etkinleştirme.** **Dormant Keycard** taşıyan ve Seed'e 800 birim mesafe içindeki bir pilot kapıyı etkinleştirir ve **5.000 Thulium** öder.
 - **Geri sayım: 120 saniye.** Sunucuya kapıyı kimin açtığı bildirilir, sondan 30 saniye önce bir kez daha. Seed'in çevresindeki **1.500 birimlik** bir halka geçiş alanını gösterir.
-- **Dalgalar.** **12, 15, 24 ve 27** uzaylıdan oluşan (toplam 78) dört dalga, 0, 30, 60 ve 90. saniyelerde Threshold'un kenarından gelir: önce Slumbering Void ve Lurker, ikinci dalgadan itibaren Dormant Sentinel, sonuncuda Inert Mass da. Halkanın içindeki ve yakınındaki pilotları avlarlar, önce etkinleştireni. Rakipler de gelebilir: `DS-4` PvP'dir.
+- **Dalgalar.** **12, 15, 24 ve 27** uzaylıdan oluşan (toplam 78) dört dalga, 0, 30, 60 ve 90. saniyelerde Threshold'un kenarından gelir: önce Slumbering Void ve Lurker, ikinci dalgadan itibaren Dormant Sentinel, sonuncuda Inert Mass da. Halkanın içindeki ve yakınındaki pilotları avlarlar, önce etkinleştireni. Rakipler de gelebilir: `DS-4` PvP'dir. Kapı geçtikten sonra da kalırlar: öldürülene kadar `DS-4`'te dururlar. Bir haritada en fazla **312** geçiş uzaylısı (dört tam geçiş) bulunur; yeni bir dalga bunu aşacaksa önce en eskiler karanlığa geri döner.
 - **Geçiş.** 0'da halkanın içindeki tüm canlı pilotlar birlikte `DV-1`'e geçer ve **Breach**'e iner. Yolcuların anahtar karta ihtiyacı yoktur ve hiçbir şey ödemezler; gizlenmiş gemiler de geçer. Görev eşyası taşıyan bir pilot geçemez.
 - **Dinlenme.** Kapı yeniden etkinleştirilmeden önce **3 dakika** dinlenir.
 - **Dönüş ücretsizdir.** Last Light'ın ve Breach'in portalları seni tek başına kendi dünyanın Void Gate'ine götürür, normal bir portal atlaması gibi; Base CPU da Deep Void'de çalışır.

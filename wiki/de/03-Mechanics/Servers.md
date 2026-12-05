@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Server -->
 # Server {#servers}
 
@@ -13,13 +13,13 @@ SpaceCorps läuft auf drei Spielservern: **Helsinki** (Europa), **Singapore** (A
 | Dein Konto, deine Station, dein Schiff, deine Items und deine Belohnungen | hier | in Helsinki |
 | Fliegen, Kämpfen, Abbauen, Looten, Missionen | ja | ja |
 | Die Piloten, denen du begegnest | die von Helsinki aus fliegen | die von diesem Server aus fliegen |
-| Hangar, Skylab, Montage, Auktion, Shop, Clan-Seite und Galaxietore | wie gewohnt | die der Station: das Fenster sagt es und bietet **Zurück zur Basis** an |
+| Hangar, Skylab, Montage, Auktion, Shop, Clan-Seite und Galaxietore | wie gewohnt | die der Station: das Fenster sagt es und bietet **Zurück zur Basis** an (aus einer sicheren Zone) |
 
 ## So läuft ein Flug von einem Regionalserver {#how-a-flight-goes}
 
 1. **Spielen.** Wähle den Server in der Liste ([unten](#choosing-a-server)) und drücke Spielen. Der Heimatserver schickt dich zum Regionalserver, und dein Schiff ist dort so, wie es in diesem Moment in deiner Station steht.
 2. **Fliegen.** Du kämpfst, baust ab und lootest wie überall. Was du verdienst, bleibt vorerst auf dem Regionalserver: Credits, Thulium, Erfahrung, Ehre, deine Statistiken und die Erfahrung deiner Drohnen, Haustiere und Pilotenfertigkeiten. Etwa alle **30 Sekunden** wird es nach Helsinki nach Hause geschickt, damit wenig verloren geht, falls etwas schiefläuft.
-3. **Andocken.** Wenn du andockst (**Zurück zur Basis** oder ein Andocken an einer Station), endet der Flug, der Rest deiner Einnahmen wird nach Hause geschickt, und du bist wieder in deiner Station. Deine Ranglistenpunkte, Ränge und Ranglisten werden in Helsinki berechnet, sie bewegen sich also beim Andocken, nicht während des Flugs.
+3. **Andocken.** Wenn du andockst (**Zurück zur Basis**, das aus einer sicheren Zone funktioniert, oder ein Andocken an einer Station), endet der Flug, der Rest deiner Einnahmen wird nach Hause geschickt, und du bist wieder in deiner Station. Deine Ranglistenpunkte, Ränge und Ranglisten werden in Helsinki berechnet, sie bewegen sich also beim Andocken, nicht während des Flugs.
 
 Wenn das Spiel sich schließt oder die Verbindung abbricht, wartet der Regionalserver eine kurze Weile auf dich, beendet den Flug dann selbst und schickt ihn nach Hause, wie ein Andocken es täte. Der Heimatserver bleibt der einzige Ort, der weiß, was dir gehört: Der Regionalserver meldet, was du getan hast, und sonst ändert sich dort nichts von dir.
 
@@ -38,7 +38,7 @@ Wenn das Spiel sich schließt oder die Verbindung abbricht, wartet der Regionals
 | [Erfolge](/wiki/03-Mechanics/Achievements.md) | dort beschrieben |
 | [Clan-Dungeons](/wiki/03-Mechanics/Dungeons.md) und die Wächter | nur in Helsinki |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | er erscheint, zahlt auf einem Regionalserver aber nichts; seine Belohnungen werden nur für einen Abschuss auf dem Heimatserver (EU) bezahlt, und ein Abschuss auf jedem Server zählt für die Missionen, die ihn nennen |
-| Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), Montage, Auktion, Shop, Forschung, die Clan-Seite und Galaxietore | in der Station: im Flug sagt das Fenster es, und **Zurück zur Basis** bringt dich dorthin |
+| Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), Montage, Auktion, Shop, Forschung, die Clan-Seite und Galaxietore | in der Station: im Flug sagt das Fenster es, und **Zurück zur Basis** bringt dich aus einer sicheren Zone dorthin |
 
 ## Einen Server wählen {#choosing-a-server}
 

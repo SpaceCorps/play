@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d63cabc4771409f4 -->
+<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
 <!-- wiki-i18n title: Lasers -->
 # Lasers et munitions {#lasers-ammo}
 
@@ -192,43 +192,43 @@ La **Dark Matter Ammo II** frappe à **x6**, mais seulement **une salve toutes l
 
 ## Pénétration de bouclier d’un tir laser {#shield-penetration-of-a-laser-hit}
 
-Chaque tir laser retranche des points à l’absorption de votre cible, de trois sources au plus qui s’additionnent : vos **munitions** (Ultra Core 5 %, Experimental Fusion Core 10 %, Antimatter Battery 20 %), vos **Penetration Amps** et une **formation de drones** (Gemini +15 % ; [Formations de drones](/wiki/03-Mechanics/Formations.md)). **Rien ne plafonne le total** (une roquette directe ajoute sa propre pénétration et celle de la formation de la même façon : [Roquettes](/wiki/06-Items/Rockets.md)). Les boucliers encaissent alors l’absorption de la cible moins la pénétration du tir, la coque le reste ([Mécaniques des boucliers](/wiki/03-Mechanics/Shields.md#shield-penetration)).
+Chaque tir laser retranche des points à l’absorption de votre cible, de trois sources au plus qui s’additionnent : vos **munitions** (Ultra Core 5 %, Experimental Fusion Core 10 %, Antimatter Battery 20 %), vos **Penetration Amps** et une **formation de drones** (Gemini +12 % ; [Formations de drones](/wiki/03-Mechanics/Formations.md)). **Rien ne plafonne le total** (une roquette directe ajoute sa propre pénétration et celle de la formation de la même façon : [Roquettes](/wiki/06-Items/Rockets.md)). Les boucliers encaissent alors l’absorption de la cible moins la pénétration du tir, la coque le reste ([Mécaniques des boucliers](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
 - **Vos amplis comptent comme la moyenne de vos lasers.** Une salve est un seul tir : le jeu additionne la pénétration des amplis de chaque laser (les lasers de vos drones comptent aussi) et prend la moyenne de vos lasers, chacun pesant selon ses dégâts, comme pour le taux critique. Trois Penetration Amp IV dans chaque laser à trois emplacements font 75 % (quatre dans chaque Helios Beam font 100 %) ; un Penetration Amp IV dans un laser sur treize fait environ 1,9 %. Un Wraith a 13 emplacements de laser, soit 39 emplacements d’ampli avec des lasers à trois et 52 avec des Helios Beams, et il faut tous les remplir pour atteindre 75 % (100 % avec des Helios Beams).
 - **Le Hangar l’affiche.** Les stats de combat du Hangar ont sur chaque vaisseau une tuile **Pénétration** avec le chiffre des amplis laser de la configuration affichée (0,0 % sans Penetration Amp) ; les munitions et la formation n’y figurent pas. La fenêtre **Vaisseau** en vol a une pastille **Pénétration** au bout de sa ligne du bas (les pastilles de configuration et de vitesse n’affichent qu’une icône et un chiffre pour lui faire de la place) : elle affiche le total d’un tir laser, vos amplis, la formation portée et les munitions tirées, additionnés dès que vous changez quelque chose, et son info-bulle liste les trois parts.
-- **Le meilleur laser fait 100 % avec du x4, 110 % avec de l’Antimatter, avec trois amplis dans chaque laser.** Un Experimental Fusion Core (10 %), un Gemini (15 %) et trois Penetration Amp IV dans chaque laser (75 %) font 100 % ; une Antimatter Battery (20 %) à sa place fait 110 %, à x3 de dégâts au lieu de x4. Un Helios Beam a un quatrième emplacement : quatre Penetration Amp IV dans chaque Helios Beam, avec le Fusion Core et le Gemini, font 125 %, plus que ce qu’un bouclier peut offrir.
-- **Un bonus de Forge sur un Penetration Amp IV compte.** Un Penetration Amp se forge comme les autres amplis, et son unique bonus multiplie la pénétration : un bonus Ascendant (+9 % à +15 %) fait d’un Penetration Amp IV 27,3 à 28,8 points au lieu de 25. Dans la meilleure configuration, trois amplis Ascendants font 111 %, et chaque point compte.
+- **Le meilleur laser fait 97 % avec du x4, 107 % avec de l’Antimatter, avec trois amplis dans chaque laser.** Un Experimental Fusion Core (10 %), un Gemini (12 %) et trois Penetration Amp IV dans chaque laser (75 %) font 97 % ; une Antimatter Battery (20 %) à sa place fait 107 %, à x3 de dégâts au lieu de x4. Un Helios Beam a un quatrième emplacement : quatre Penetration Amp IV dans chaque Helios Beam, avec le Fusion Core et le Gemini, font 122 %, plus que ce qu’un bouclier peut offrir.
+- **Un bonus de Forge sur un Penetration Amp IV compte.** Un Penetration Amp se forge comme les autres amplis, et son unique bonus multiplie la pénétration : un bonus Ascendant (+9 % à +15 %) fait d’un Penetration Amp IV 27,3 à 28,8 points au lieu de 25. Dans la meilleure configuration, trois amplis Ascendants font 108 %, et chaque point compte.
 
 | Salve laser | Munitions | Amplis (3 emplacements) | Formation | Total |
 |---|---|---|---|---|
 | Experimental Fusion Core seul | 10 % | – | – | **10 %** |
-| Fusion Core + Gemini (le meilleur avant les Penetration Amps) | 10 % | – | 15 % | **25 %** |
+| Fusion Core + Gemini (le meilleur avant les Penetration Amps) | 10 % | – | 12 % | **22 %** |
 | Fusion Core + 3 Penetration Amp I | 10 % | 21 % | – | **31 %** |
 | Fusion Core + 3 Penetration Amp II | 10 % | 45 % | – | **55 %** |
 | Fusion Core + 3 Penetration Amp III | 10 % | 60 % | – | **70 %** |
 | Fusion Core + 3 Penetration Amp IV | 10 % | 75 % | – | **85 %** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (le meilleur au quotidien) | 5 % | 75 % | 15 % | **95 %** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (le meilleur laser) | 10 % | 75 % | 15 % | **100 %** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (le meilleur au quotidien) | 5 % | 75 % | 12 % | **92 %** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (le meilleur laser) | 10 % | 75 % | 12 % | **97 %** |
 
 Ce que cela fait aux boucliers de la cible : chaque case est la part d’un tir que **les boucliers encaissent / la coque encaisse**.
 
-| Défenseur (absorption) | Sans amplis | Fusion Core seul (10 %) | Fusion Core + Gemini (25 %) | Fusion Core + 3 Penetration Amp IV (85 %) | Le meilleur laser (100 %) |
+| Défenseur (absorption) | Sans amplis | Fusion Core seul (10 %) | Fusion Core + Gemini (22 %) | Fusion Core + 3 Penetration Amp IV (85 %) | Le meilleur laser (97 %) |
 |---|---|---|---|---|---|
-| Light Shield Core, sans cellule (45 %) | 45 / 55 | 35 / 65 | 20 / 80 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core, sans cellule (55 %) | 55 / 45 | 45 / 55 | 30 / 70 | 0 / 100 | 0 / 100 |
-| Light Shield Core + Absorption Shield Cell IV (57 %) | 57 / 43 | 47 / 53 | 32 / 68 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73 %) | 73 / 27 | 63 / 37 | 48 / 52 | 0 / 100 | 0 / 100 |
-| Le meilleur bouclier de série (91 %) | 91 / 9 | 81 / 19 | 66 / 34 | 6 / 94 | 0 / 100 |
-| Le meilleur bouclier, Forge Ascendante (meilleur tirage) et 44 niveaux de la Boutique de saison (109 %) | 100 / 0 | 99 / 1 | 84 / 16 | 24 / 76 | 9 / 91 |
-| Le meilleur bouclier, Forge Ascendante (meilleur tirage) et la Boutique de saison à sa limite (114,7 %) | 100 / 0 | 100 / 0 | 90 / 10 | 30 / 70 | 15 / 85 |
-| N’importe quel alien (80 %) | 80 / 20 | 70 / 30 | 55 / 45 | 0 / 100 | 0 / 100 |
+| Light Shield Core, sans cellule (45 %) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core, sans cellule (55 %) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
+| Light Shield Core + Absorption Shield Cell IV (57 %) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73 %) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
+| Le meilleur bouclier de série (91 %) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
+| Le meilleur bouclier, Forge Ascendante (meilleur tirage) et 44 niveaux de la Boutique de saison (109 %) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
+| Le meilleur bouclier, Forge Ascendante (meilleur tirage) et la Boutique de saison à sa limite (114,7 %) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
+| N’importe quel alien (80 %) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
 
-Le meilleur laser vide tous les noyaux de bouclier, avec leur meilleure cellule ou sans, et un Heavy Shield Core avec trois cellules Capacity aussi (la coque encaisse tout le tir) ; le meilleur bouclier garde 0 % de chaque tir (9 % avec les bonus). Une roquette seule ne vide jamais un bouclier (35 % au plus), mais une Lancet III ou une Rivet III avec un Stiletto (70 %) y arrive.
+Le meilleur laser vide tous les noyaux de bouclier, avec leur meilleure cellule ou sans, et un Heavy Shield Core avec trois cellules Capacity aussi (la coque encaisse tout le tir) ; le meilleur bouclier garde 0 % de chaque tir (12 % avec les bonus). Une roquette seule ne vide jamais un bouclier (35 % au plus), mais une Lancet III ou une Rivet III avec un Stiletto (60 %) y arrive.
 
 ### Quand un Penetration Amp vaut-il un emplacement ? {#when-is-a-penetration-amp-worth-a-slot}
 
-**Un Penetration Amp contre l’absorption, et plus elle est haute, plus il compte : face à un vaisseau à petite coque vers 108 % (configurations Boutique de saison, Forge et Rampart), un jeu de Penetration tue environ 12 fois plus vite que le meilleur jeu simple, et face au meilleur bouclier de série (91 %), un trio de Penetration Amps met environ 47 % de temps en moins qu’un trio de Crit Amps du même palier. Face aux aliens, il gagne environ 18 % contre un Phantasm ou un Goombah avec un Gemini et rien contre un Seeker, un Bulwark ou un Crystalys.**
+**Un Penetration Amp contre l’absorption, et plus elle est haute, plus il compte : face à un vaisseau à petite coque vers 108 % (configurations Boutique de saison, Forge et Rampart), un jeu de Penetration tue environ 12 fois plus vite que le meilleur jeu simple, et face au meilleur bouclier de série (91 %), un trio de Penetration Amps met environ 47 % de temps en moins qu’un trio de Crit Amps du même palier. Face aux aliens, il gagne environ 21 % contre un Phantasm ou un Goombah avec un Gemini et rien contre un Seeker, un Bulwark ou un Crystalys.**
 
 - **Il ne donne aucun dégât.** Sur un Helios Beam, trois Penetration Amp IV font 158 dégâts par salve (munitions x1, la moyenne du tirage et des critiques), là où trois Damage Amp IV en font 342 et trois Crit Amp IV 416 : la moitié du premier et un peu plus d’un tiers du second. Ce qu’il rachète, c’est la part du bouclier ; il rapporte donc le plus là où la coque est petite à côté du bouclier et l’absorption élevée ; face à un Wraith ou un Ironclad sur le meilleur bouclier de série, dont la grande coque tient plus longtemps, il gagne jusqu’à 32 %, et un Ironclad dont les boucliers dépassent 100 % grâce aux bonus se combat toujours mieux avec un jeu simple de Crit.
-- **Aliens.** Leurs boucliers encaissent 80 % d’un tir moins votre pénétration (90 % pour les créatures de la Deep Void), et le meilleur laser (100 %) les traverse en entier, donc il agit aussi sur eux : un Penetration Amp fait partie du meilleur jeu contre un Phantasm ou un Goombah quand vous portez un Gemini (il gagne environ 18 %). Contre un Seeker, un Bulwark ou un Crystalys, un jeu de Crit Amps du palier tue aussi vite ou plus vite.
+- **Aliens.** Leurs boucliers encaissent 80 % d’un tir moins votre pénétration (90 % pour les créatures de la Deep Void), et le meilleur laser (97 %) les traverse en entier, donc il agit aussi sur eux : un Penetration Amp fait partie du meilleur jeu contre un Phantasm ou un Goombah quand vous portez un Gemini (il gagne environ 21 %). Contre un Seeker, un Bulwark ou un Crystalys, un jeu de Crit Amps du palier tue aussi vite ou plus vite.
 - **Ce qu’il coûte.** Chaque Penetration Amp IV prend 4 Dark Matter Plates (20 Dark Matter), comme tout ampli du palier IV ; un Wraith qui remplit ses 52 emplacements demande donc 208 plates, 1 040 Dark Matter.

@@ -39,11 +39,11 @@
 
 | Контейнер | Что внутри | Подходит | Закрывается при вайпе | Гарантия | Самая редкая награда |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Хранилище образцов (Specimen Vault)** | Понемногу всего: кредиты, Thulium, боеприпасы, ракеты, снаряжение, пластины, Dark Matter, бустеры и цвета | Любому пилоту | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 10 открытий | 60 000 Thulium; 12 000 000 кредитов: по 0,100% |
-| **Литейный тигель (Foundry Crucible)** | Боеприпасы, ракеты, лазеры, усилители, ячейки щита, ускорители и снаряжение, а также корабли (их 5) | Уровень 5 и выше | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 8 открытий | корабль: Wraith: 0,020% |
-| **Хроматический архив (Chroma Archive)** | Только внешние виды: скины, цвета, эффекты выхлопа и ауры | Любому пилоту | Остаётся открытым | Награда класса «Эпический» или выше в течение 12 открытий | Crystal Ice; Comet; Halo: по 0,667% |
+| **Хранилище образцов (Specimen Vault)** | Понемногу всего: кредиты, Thulium, боеприпасы, ракеты, снаряжение, пластины, Dark Matter, бустеры и цвета | Любому пилоту | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 10 открытий | 30 Day Premium Voucher: 0,020% |
+| **Литейный тигель (Foundry Crucible)** | Боеприпасы, ракеты, лазеры, усилители, ячейки щита, ускорители и снаряжение, а также корабли (их 5) | Уровень 5 и выше | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 8 открытий | корабль: Wraith; Rocket Launcher II: по 0,020% |
+| **Хроматический архив (Chroma Archive)** | Только внешние виды: скины, цвета, эффекты выхлопа и ауры | Любому пилоту | Остаётся открытым | Награда класса «Эпический» или выше в течение 12 открытий | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: по 0,286% |
 | **Разведочная капсула (Survey Canister)** | Руда Skylab, пластины, Dark Matter, Cluster Chunks и Thulium | Ядро Skylab 10 и выше | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 8 открытий | 32 × Dark Matter Plate; 50 000 Thulium: по 0,150% |
-| **Штатив с реагентами (Reagent Rack)** | Бустеры, EMP Charges, Energetic Walls и боеприпасы | Уровень 4 и выше | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 10 открытий | **Полный спектр**; Cloaking CPU L: по 0,100% |
+| **Штатив с реагентами (Reagent Rack)** | Бустеры, EMP Charges, Energetic Walls и боеприпасы | Уровень 4 и выше | С 30-го дня сезона | Награда класса «Редкий» или выше в течение 10 открытий | 30 Day Premium Voucher: 0,020% |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@
 
 | Класс | Шанс | Наград в нём |
 | :--- | ---: | ---: |
-| Обычный | 38,000% | 9 |
-| Необычный | 38,000% | 8 |
+| Обычный | 38,000% | 10 |
+| Необычный | 38,000% | 10 |
 | Редкий | 17,000% | 8 |
-| Эпический | 5,500% | 5 |
-| Мифический | 1,300% | 4 |
-| Легендарный | 0,200% | 2 |
+| Эпический | 5,500% | 7 |
+| Мифический | 1,300% | 5 |
+| Легендарный | 0,200% | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@
 
 | Класс | Награда | Шанс |
 | :--- | :--- | ---: |
-| Обычный | 50 000 кредитов | 5,000% |
-| Обычный | 250 Thulium | 4,000% |
-| Обычный | 10 000 × Standard Battery | 4,000% |
-| Обычный | 500 × Advanced Plasma | 4,000% |
-| Обычный | 250 × Ultra Core | 3,000% |
-| Обычный | **Набор ракет I**: 100 одного из 4, шансы равны: Ember I, Lancet I, Rivet I, Scatter I | 6,000% |
-| Обычный | **Кузнечная пыль**: 1 500 × Daraxium + 1 500 × Nyxite | 3,000% |
-| Обычный | 4 000 × Ship Fragment | 3,000% |
-| Обычный | 1 ч Experience Booster | 6,000% |
-| Необычный | 150 000 кредитов | 6,000% |
-| Необычный | 750 Thulium | 6,000% |
-| Необычный | 750 × Ultra Core | 4,500% |
-| Необычный | 340 × Experimental Fusion Core | 4,000% |
-| Необычный | **Набор ракет II**: 190 одного из 4, шансы равны: Ember II, Lancet II, Rivet II, Scatter II | 6,000% |
-| Необычный | 10 × Velkonite Reinforced Plate | 4,000% |
-| Необычный | 1 ч Laser Damage Booster I | 4,000% |
-| Необычный | **Образец цвета**: один из 11, шансы равны: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,500% |
+| Обычный | 50 000 кредитов | 4,868% |
+| Обычный | 250 Thulium | 3,895% |
+| Обычный | 10 000 × Standard Battery | 3,895% |
+| Обычный | 500 × Advanced Plasma | 3,895% |
+| Обычный | 250 × Ultra Core | 2,921% |
+| Обычный | **Набор ракет I**: 100 одного из 4, шансы равны: Ember I, Lancet I, Rivet I, Scatter I | 5,842% |
+| Обычный | **Кузнечная пыль**: 1 500 × Daraxium + 1 500 × Nyxite | 2,921% |
+| Обычный | 4 000 × Ship Fragment | 2,921% |
+| Обычный | 1 ч Experience Booster | 5,842% |
+| Обычный | 10 × Echo Shard | 1,000% |
+| Необычный | 150 000 кредитов | 5,763% |
+| Необычный | 750 Thulium | 5,763% |
+| Необычный | 750 × Ultra Core | 4,323% |
+| Необычный | 340 × Experimental Fusion Core | 3,842% |
+| Необычный | **Набор ракет II**: 190 одного из 4, шансы равны: Ember II, Lancet II, Rivet II, Scatter II | 5,763% |
+| Необычный | 10 × Velkonite Reinforced Plate | 3,842% |
+| Необычный | 1 ч Laser Damage Booster I | 3,842% |
+| Необычный | **Образец цвета**: один из 11, шансы равны: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,362% |
+| Необычный | 25 × Echo Shard | 1,000% |
+| Необычный | 20 × Lattice Shard | 0,500% |
 | Редкий | 400 000 кредитов | 2,500% |
 | Редкий | 2 000 Thulium | 2,500% |
 | Редкий | 10 × Dark Matter | 1,500% |
@@ -116,17 +119,21 @@
 | Редкий | 9 × Orvium Reinforced Plate | 1,500% |
 | Редкий | 4 ч Laser Damage Booster I | 1,500% |
 | Редкий | **Деталь уровня II**: один из 4, шансы равны: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,000% |
-| Эпический | 1 200 000 кредитов | 1,200% |
-| Эпический | 6 000 Thulium | 1,200% |
-| Эпический | 30 × Dark Matter | 0,900% |
-| Эпический | 26 × Orvium Reinforced Plate | 0,900% |
-| Эпический | **Деталь уровня III**: один из 5, шансы равны: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,300% |
-| Мифический | 18 000 Thulium | 0,400% |
-| Мифический | 12 × Dark Matter Plate | 0,300% |
-| Мифический | Helios Beam | 0,300% |
-| Мифический | **Усилитель уровня IV**: один из 3, шансы равны: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,300% |
-| Легендарный | 60 000 Thulium | 0,100% |
-| Легендарный | 12 000 000 кредитов | 0,100% |
+| Эпический | 1 200 000 кредитов | 1,123% |
+| Эпический | 6 000 Thulium | 1,124% |
+| Эпический | 30 × Dark Matter | 0,843% |
+| Эпический | 26 × Orvium Reinforced Plate | 0,843% |
+| Эпический | **Деталь уровня III**: один из 5, шансы равны: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,217% |
+| Эпический | Heartshard | 0,100% |
+| Эпический | 1 Day Premium Voucher | 0,250% |
+| Мифический | 18 000 Thulium | 0,382% |
+| Мифический | 12 × Dark Matter Plate | 0,286% |
+| Мифический | Helios Beam | 0,286% |
+| Мифический | **Усилитель уровня IV**: один из 3, шансы равны: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,286% |
+| Мифический | 7 Day Premium Voucher | 0,060% |
+| Легендарный | 60 000 Thulium | 0,090% |
+| Легендарный | 12 000 000 кредитов | 0,090% |
+| Легендарный | 30 Day Premium Voucher | 0,020% |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@
 | Обычный | 45,000% | 6 |
 | Необычный | 30,000% | 7 |
 | Редкий | 16,000% | 6 |
-| Эпический | 6,500% | 6 |
-| Мифический | 2,200% | 5 |
-| Легендарный | 0,300% | 2 |
+| Эпический | 6,500% | 7 |
+| Мифический | 2,200% | 7 |
+| Легендарный | 0,300% | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@
 | Редкий | **Деталь уровня II**: один из 4, шансы равны: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,500% |
 | Редкий | **Усилитель уровня III**: один из 3, шансы равны: Damage Amp III, Crit Amp III, Penetration Amp III | 3,500% |
 | Редкий | корабль: Paragon | 0,100% |
-| Эпический | **Ячейка или ускоритель уровня III**: один из 4, шансы равны: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3,000% |
-| Эпический | Starfire-III | 1,200% |
-| Эпический | Heavy Shield Core | 1,200% |
-| Эпический | Cloaking CPU M | 1,000% |
+| Эпический | **Ячейка или ускоритель уровня III**: один из 4, шансы равны: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2,813% |
+| Эпический | Starfire-III | 1,125% |
+| Эпический | Heavy Shield Core | 1,125% |
+| Эпический | Cloaking CPU M | 0,937% |
 | Эпический | корабль: Storm | 0,050% |
 | Эпический | корабль: Ironclad | 0,050% |
-| Мифический | Helios Beam | 0,600% |
-| Мифический | **Ячейка или ускоритель уровня IV**: один из 4, шансы равны: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,700% |
-| Мифический | **Усилитель уровня IV**: один из 3, шансы равны: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,480% |
-| Мифический | Cloaking CPU L | 0,400% |
+| Эпический | Laser Optics I | 0,400% |
+| Мифический | Helios Beam | 0,517% |
+| Мифический | **Ячейка или ускоритель уровня IV**: один из 4, шансы равны: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604% |
+| Мифический | **Усилитель уровня IV**: один из 3, шансы равны: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414% |
+| Мифический | Cloaking CPU L | 0,345% |
 | Мифический | корабль: Wraith | 0,020% |
-| Легендарный | **Арсенал Helios**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,150% |
-| Легендарный | 50 000 Thulium | 0,150% |
+| Мифический | Laser Optics II | 0,150% |
+| Мифический | Auto-Rocket CPU | 0,150% |
+| Легендарный | **Арсенал Helios**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140% |
+| Легендарный | 50 000 Thulium | 0,140% |
+| Легендарный | Rocket Launcher II | 0,020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@
 | Необычный | 50,000% | 14 |
 | Редкий | 30,000% | 8 |
 | Эпический | 12,000% | 12 |
-| Мифический | 2,000% | 3 |
+| Мифический | 2,000% | 7 |
 | Легендарный | 0,000% | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@
 | Эпический | Gradient (эффект выхлопа) | 1,000% |
 | Эпический | Sparkle (аура) | 1,000% |
 | Эпический | Wreath (аура) | 1,000% |
-| Мифический | Crystal Ice (цвет) | 0,667% |
-| Мифический | Comet (эффект выхлопа) | 0,667% |
-| Мифический | Halo (аура) | 0,667% |
+| Мифический | Crystal Ice (цвет) | 0,286% |
+| Мифический | Comet (эффект выхлопа) | 0,286% |
+| Мифический | Halo (аура) | 0,286% |
+| Мифический | Event Horizon (аура) | 0,286% |
+| Мифический | Accretion (аура) | 0,286% |
+| Мифический | Gravity Well (аура) | 0,286% |
+| Мифический | Singularity (аура) | 0,286% |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@
 
 | Класс | Шанс | Наград в нём |
 | :--- | ---: | ---: |
-| Обычный | 45,000% | 5 |
-| Необычный | 33,000% | 8 |
-| Редкий | 15,000% | 8 |
-| Эпический | 5,500% | 6 |
-| Мифический | 1,300% | 2 |
-| Легендарный | 0,200% | 2 |
+| Обычный | 45,000% | 6 |
+| Необычный | 33,000% | 10 |
+| Редкий | 15,000% | 10 |
+| Эпический | 5,500% | 8 |
+| Мифический | 1,300% | 4 |
+| Легендарный | 0,200% | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@
 
 | Класс | Награда | Шанс |
 | :--- | :--- | ---: |
-| Обычный | 1 ч Experience Booster | 11,000% |
-| Обычный | 1 ч Honor Booster | 11,000% |
-| Обычный | 1 ч Shield Regen Booster | 9,000% |
-| Обычный | Energetic Wall I | 8,000% |
-| Обычный | 500 × Advanced Plasma | 6,000% |
-| Необычный | 1 ч Laser Damage Booster I | 5,000% |
-| Необычный | 1 ч Shield Wall Booster I | 5,000% |
-| Необычный | 1 ч Hull Plating Booster I | 5,000% |
-| Необычный | 1 ч Resource Magnet Booster | 3,500% |
-| Необычный | 2 ч Experience Booster | 4,500% |
-| Необычный | 2 ч Honor Booster | 3,500% |
-| Необычный | EMP Charge | 3,500% |
-| Необычный | 3 × Energetic Wall I | 3,000% |
-| Редкий | 2 ч Laser Damage Booster I | 2,500% |
-| Редкий | 2 ч Shield Wall Booster I | 2,000% |
-| Редкий | 2 ч Hull Plating Booster I | 2,000% |
-| Редкий | 4 ч Experience Booster | 2,000% |
-| Редкий | 4 ч Honor Booster | 2,000% |
-| Редкий | 2 ч Loot Luck Booster | 1,500% |
-| Редкий | 3 × EMP Charge | 2,000% |
-| Редкий | 2 ч Resource Magnet Booster | 1,000% |
-| Эпический | 4 ч Laser Damage Booster I | 1,200% |
-| Эпический | 4 ч Shield Wall Booster I | 1,000% |
-| Эпический | 4 ч Hull Plating Booster I | 1,000% |
-| Эпический | 4 ч Resource Magnet Booster | 0,700% |
-| Эпический | 4 ч Loot Luck Booster | 0,900% |
-| Эпический | 8 × EMP Charge | 0,700% |
-| Мифический | **Боевой штатив**: 4 ч Laser Damage Booster I + 4 ч Shield Wall Booster I + 4 ч Hull Plating Booster I | 0,700% |
-| Мифический | **Штатив учёного**: 4 ч Experience Booster + 4 ч Honor Booster + 4 ч Resource Magnet Booster + 4 ч Loot Luck Booster | 0,600% |
-| Легендарный | **Полный спектр**: 4 ч Laser Damage Booster I + 4 ч Shield Wall Booster I + 4 ч Hull Plating Booster I + 4 ч Shield Regen Booster + 4 ч Experience Booster + 4 ч Honor Booster + 4 ч Resource Magnet Booster + 4 ч Loot Luck Booster | 0,100% |
-| Легендарный | Cloaking CPU L | 0,100% |
+| Обычный | 1 ч Experience Booster | 10,634% |
+| Обычный | 1 ч Honor Booster | 10,633% |
+| Обычный | 1 ч Shield Regen Booster | 8,700% |
+| Обычный | Energetic Wall I | 7,733% |
+| Обычный | 500 × Advanced Plasma | 5,800% |
+| Обычный | 10 × Echo Shard | 1,500% |
+| Необычный | 1 ч Laser Damage Booster I | 4,758% |
+| Необычный | 1 ч Shield Wall Booster I | 4,758% |
+| Необычный | 1 ч Hull Plating Booster I | 4,758% |
+| Необычный | 1 ч Resource Magnet Booster | 3,330% |
+| Необычный | 2 ч Experience Booster | 4,282% |
+| Необычный | 2 ч Honor Booster | 3,330% |
+| Необычный | EMP Charge | 3,330% |
+| Необычный | 3 × Energetic Wall I | 2,854% |
+| Необычный | 30 × Echo Shard | 1,000% |
+| Необычный | 10 × Lattice Shard | 0,600% |
+| Редкий | 2 ч Laser Damage Booster I | 2,333% |
+| Редкий | 2 ч Shield Wall Booster I | 1,867% |
+| Редкий | 2 ч Hull Plating Booster I | 1,867% |
+| Редкий | 4 ч Experience Booster | 1,867% |
+| Редкий | 4 ч Honor Booster | 1,867% |
+| Редкий | 2 ч Loot Luck Booster | 1,400% |
+| Редкий | 3 × EMP Charge | 1,866% |
+| Редкий | 2 ч Resource Magnet Booster | 0,933% |
+| Редкий | 75 × Echo Shard | 0,600% |
+| Редкий | 30 × Lattice Shard | 0,400% |
+| Эпический | 4 ч Laser Damage Booster I | 1,102% |
+| Эпический | 4 ч Shield Wall Booster I | 0,918% |
+| Эпический | 4 ч Hull Plating Booster I | 0,918% |
+| Эпический | 4 ч Resource Magnet Booster | 0,643% |
+| Эпический | 4 ч Loot Luck Booster | 0,826% |
+| Эпический | 8 × EMP Charge | 0,643% |
+| Эпический | Heartshard | 0,200% |
+| Эпический | 1 Day Premium Voucher | 0,250% |
+| Мифический | **Боевой штатив**: 4 ч Laser Damage Booster I + 4 ч Shield Wall Booster I + 4 ч Hull Plating Booster I | 0,641% |
+| Мифический | **Штатив учёного**: 4 ч Experience Booster + 4 ч Honor Booster + 4 ч Resource Magnet Booster + 4 ч Loot Luck Booster | 0,549% |
+| Мифический | 3 × Heartshard | 0,050% |
+| Мифический | 7 Day Premium Voucher | 0,060% |
+| Легендарный | **Полный спектр**: 4 ч Laser Damage Booster I + 4 ч Shield Wall Booster I + 4 ч Hull Plating Booster I + 4 ч Shield Regen Booster + 4 ч Experience Booster + 4 ч Honor Booster + 4 ч Resource Magnet Booster + 4 ч Loot Luck Booster | 0,090% |
+| Легендарный | Cloaking CPU L | 0,090% |
+| Легендарный | 30 Day Premium Voucher | 0,020% |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Версия таблицы**: 2
-- **Хеш таблицы (первые 12 символов)**: `9f345692845a`
+- **Версия таблицы**: 3
+- **Хеш таблицы (первые 12 символов)**: `021010fd5dfe`
 
 Что изменилось:
 
+- Версия 3: Новые призы. Литейный тигель: Laser Optics I (400 долей), Laser Optics II (150), Auto-Rocket CPU (150) и Rocket Launcher II (20). Хранилище образцов и Штатив с реагентами: строки с Echo Shard, Lattice Shard и Heartshard, а также предметы 1 Day Premium Voucher, 7 Day Premium Voucher и 30 Day Premium Voucher (250, 60 и 20 долей в каждом). Хроматический архив: четыре ауры чёрной дыры добавлены к мифическим внешним видам. Доли считаются из 100 000. Остальные строки класса уступили доли, занятые новыми строками, пропорционально, поэтому шанс ни одного класса и ни одного корабля не изменился.
 - Версия 2: Разведочная капсула: четыре обычные стопки стали меньше. Reinforced Hull Plate — с 1 300 до 100, Ship Fragment — с 9 000 до 1 000, Power Core — с 450 до 20, Regular Cluster Chunk — с 4 до 2. Шанс ни одной награды и ни одного класса не изменился.
 - Версия 1: Первая опубликованная таблица.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Utazó kalauza -->
 # Utazó kalauza {#travelers-guide}
 
@@ -9,7 +9,7 @@ Az **Utazó kalauza** a játék minden idegenjének könyve, és üresen indul: 
 ## Bejegyzések {#entries}
 
 - **Minden idegen, minden szint külön bejegyzés.** Egy α Goombah és egy β Goombah két bejegyzés, mindegyiknek saját szkennelései és kutatása van. A kalauz aszerint csoportosítja őket, hol élnek: a cégek szektorai, a rajok, a Dormant Swamp, a klán-őrzők és kazamaták, a szóló kapuk, Davidski és a Deep Void.
-- **Három oldal.** **Életjelek**: hajótest, pajzs, elnyelés, másodpercenkénti sebzés, sebesség, aggro sugár és az, mennyi idő múlva tér vissza. **Viselkedés**: minden képességhez egy sor, és a legtöbb idegennél az is, mit hagy figyelmen kívül (álcázást), és hol él. **Zsákmány**: a fizetsége, a ládája és a különleges zsákmányai.
+- **Három oldal.** **Életjelek**: hajótest, pajzs, elnyelés, másodpercenkénti sebzés, sebesség, aggro sugár és az, mennyi idő múlva tér vissza. **Viselkedés**: minden képességhez egy sor, és a legtöbb idegennél az is, mit hagy figyelmen kívül (álcázást), és hol él. A céges szektorok idegenjeinek és a rajvezéreknek, amelyek hordozhatnak [különleges képességet](/wiki/03-Mechanics/Special-Abilities.md), egy további sora van, **Különleges képességek**: mely képességeket hordozhatja az a fajta a szintjén, és hogyan lehet mindegyikre válaszolni, de azt soha, hogy melyik idegen hordoz egyet. **Zsákmány**: a fizetsége, a ládája és a különleges zsákmányai.
 - **Soronként.** Minden sort külön kell megtanulni vagy kikutatni. Az oldalak sorrendben nyílnak: a Viselkedés az Életjelek azon sorai után, amelyeket sem a szkennelés, sem a vadászat nem tanít (elnyelés, támadási sugár, visszatérés), a Zsákmány a Viselkedés összes sora után. Egy oldalon belül te választod a sorrendet. Ha egy bejegyzés minden sora meg van tanulva vagy ki van kutatva, a kalauz ablaka ezt írja: „Teljesen kutatva.” A Xenológus eredmények az ilyen bejegyzéseket számolják.
 - **Vadászat.** Nem kell mindent kikutatnod. Semmisíts meg **10** idegent egy bejegyzésből (**3**-at, ha főellenség), és megtanulod az egész **Zsákmány** oldalát (fizetség, láda és különleges zsákmány), valamint az Életjelek azon sorait, amelyeket egy harc megmutat: **hajótest, pajzs, sebzés másodpercenként és sebesség**. Ehhez nem kell szkennelés, sem Dark Matter Plate. Minden szint külön bejegyzés, és minden pilóta beleszámít, akit a kilövés fizet, a kilövést megosztó csoporttárs is. **Az elnyelés, az aggro sugár, a visszatérési idő és az egész Viselkedés oldal a Xenolabé.** Egy megtanult sort nem lehet sorba állítani, az oldalak pedig a hátralévő sorokra továbbra is sorrendben nyílnak. A kalauz ablaka számolja a kilövéseidet („Megsemmisítve 7 / 10”), célkeresztet tesz minden megtanult sor mellé, és szól, ha egy kilövés megtanít valamit.
 

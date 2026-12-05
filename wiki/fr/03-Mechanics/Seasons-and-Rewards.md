@@ -101,7 +101,7 @@ La fiche vous propose aussi de choisir votre prochain monde si vous ne l’avez 
 
 ## L’historique de vos saisons {#season-history}
 
-**Saison et profil › Progression** garde une ligne pour chaque réinitialisation que vous avez vécue, la plus récente en premier : le numéro et les dates de la saison, votre grade et votre place (12 / 88), vos points PvE et, dans une fenêtre large, vos points PvP, niveaux pris et éliminations. Un clic sur une ligne ouvre son détail avec les crédits et le Thulium que vous avez gardés et perdus, vos récompenses et vos chiffres, et **Ouvrir le rapport** ramène le Rapport de saison de cette saison. Les réinitialisations d’avant cette page apparaissent en une ligne chacune, sous « Réinitialisations précédentes ».
+**Saison › Progression** garde une ligne pour chaque réinitialisation que vous avez vécue, la plus récente en premier : le numéro et les dates de la saison, votre grade et votre place (12 / 88), vos points PvE et, dans une fenêtre large, vos points PvP, niveaux pris et éliminations. Un clic sur une ligne ouvre son détail avec les crédits et le Thulium que vous avez gardés et perdus, vos récompenses et vos chiffres, et **Ouvrir le rapport** ramène le Rapport de saison de cette saison. Les réinitialisations d’avant cette page apparaissent en une ligne chacune, sous « Réinitialisations précédentes ».
 
 ## Les plafonds {#the-caps-and-your-rewards}
 

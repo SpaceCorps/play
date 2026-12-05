@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Cronología del reinicio -->
 # Cronología del reinicio y temporadas {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ La munición y los cohetes de combate también se conservan, sin usar capacidad 
 
 Tus mejores **3 Rocket Launcher** y tus mejores **3 Extra CPU de cada tipo** también se conservan, sin usar capacidad del Alijo ([detalles](#launchers-and-cpus)).
 
+Tus **vales de Premium** (1, 7 y 30 días, [Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)) también se conservan, estén donde estén, en el inventario o en el Alijo. Uno suelto no ocupa sitio en el Alijo.
+
 Tus contenedores sin abrir, tus [objetos especiales](/wiki/06-Items/Special-Items.md) y tus títulos nunca los toca el reinicio: viven en tablas propias.
 
 ---
@@ -95,7 +97,7 @@ Una vez reunidas todas las piezas y estabilizado por completo el Chrono-Gate, el
 
 Puedes bloquear **una nave** en el Alijo. Una nave bloqueada **conserva todo lo que lleva montado**, en las dos configuraciones, con los amplificadores, las células y los propulsores montados en las piezas: ponle tu mejor equipo. Tras el reinicio es tu nave activa.
 
-* **El bloqueo es definitivo.** Una nave bloqueada no se puede pilotar, equipar, desequipar, convertir ni blindar hasta el reinicio, y tú no puedes desbloquearla; solo un administrador puede quitar un bloqueo.
+* **Puedes volver a desbloquearla.** Una nave bloqueada no se puede pilotar, equipar, desequipar, convertir ni blindar mientras esté bloqueada. Pulsa **Desbloquear nave** en la tarjeta de la nave del alijo (debes estar atracado) y vuelve a ser una nave normal: su equipo sigue montado. Puedes bloquearla de nuevo, o bloquear otra nave, tantas veces como quieras antes del reinicio; una nave que no esté bloqueada cuando llegue el reinicio se queda sin equipo como cualquier otra, y es tu nave activa la que conserva el suyo.
 * **Necesitas otra nave para volar.** La nave debe estar atracada, no destruida y sin ninguna conversión en cola, y debes tener otra nave que puedas pilotar. Si bloqueas tu nave activa, la mejor de tus otras naves pasa a ser la activa y el juego te dice cuál.
 * **Los skins, los drones y los P.E.T.s no se bloquean.** Un aspecto se puede cambiar incluso en una nave bloqueada.
 * El Hangar marca la nave bloqueada con un candado y, desde el día 26 de la temporada, cada tarjeta de nave dice si la nave conserva su equipo en el reinicio o se queda sin él.
@@ -142,7 +144,7 @@ Cada objeto tiene un peso fijo. Una pila pesa ese peso por su cantidad, y un obj
 
 ### Congelar el alijo {#confirm-lock}
 
-El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro para las bahías y la carga: mientras están congeladas no se puede añadir ni sacar nada hasta que las descongeles. No es una condición: lo que hay en el Alijo pasa por el reinicio congelado o no. No tiene nada que ver con el bloqueo de la nave del alijo, que es definitivo.
+El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro para las bahías y la carga: mientras están congeladas no se puede añadir ni sacar nada hasta que las descongeles. No es una condición: lo que hay en el Alijo pasa por el reinicio congelado o no. No tiene nada que ver con el bloqueo de la nave del alijo, que se quita con **Desbloquear nave**.
 
 **ADVERTENCIA**: cualquier objeto que no se conserve según las reglas anteriores (montado en la nave que conserva su equipo, montado en tu Skylab, en el Alijo de Transporte, un dron, una formación de drones, una P.E.T. Station o munición y cohetes de combate dentro de los límites) se **destruirá para siempre** durante la Erupción del agujero negro.
 
@@ -150,7 +152,7 @@ El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro
 
 ## Qué se restablece {#what-resets}
 
-* **Tu rango de la temporada.** Se anota en el historial de tus temporadas (página Temporada y perfil › Progreso) junto con tu puesto en la clasificación de tu corporación, y tus puntos de clasificación vuelven a empezar de cero ([puntos nuevos](#fresh-points)).
+* **Tu rango de la temporada.** Se anota en el historial de tus temporadas (página Temporada › Progreso) junto con tu puesto en la clasificación de tu corporación, y tus puntos de clasificación vuelven a empezar de cero ([puntos nuevos](#fresh-points)).
 * **Las fuentes de puntos de reinicio**: los derribos de alienígenas y las reclamaciones de misiones y de Dormant Knowledge, para que puedas ganarlos otra vez ([Cómo ganar puntos de reinicio](#earning-wipe-points)). Tus puntos de reinicio y tus mejoras se quedan.
 * **Los derribos de alienígenas.** Se cuentan para el reinicio en el que estás, y tus cifras totales se quedan.
 * **Todo objeto que no se conserva**: recursos, potenciadores, equipo de repuesto, placas, Cluster Chunks y el resto. Un motor o un láser que hayas sacado de un módulo de tu Skylab es un repuesto como cualquier otro; los que siguen montados se conservan. Lo que el reinicio te devuelve primero (véase más abajo) es un objeto como cualquier otro.
@@ -241,7 +243,7 @@ Puedes gastar los PR acumulados en mejoras permanentes que se conservan en todas
 
 ### Cómo ganar puntos de reinicio {#earning-wipe-points}
 
-Los puntos de reinicio vienen de hitos que reclamas tú mismo, en el juego en **Temporada y perfil › Fuentes de PR**. Una reclamación se lleva todos los hitos que has alcanzado y aún no has reclamado. **Las fuentes empiezan de nuevo en cada reinicio**, así que cada temporada puedes ganarlas otra vez; los puntos de reinicio que tienes y las mejoras que compraste se quedan.
+Los puntos de reinicio vienen de hitos que reclamas tú mismo, en el juego en **Temporada › Fuentes de PR**. Una reclamación se lleva todos los hitos que has alcanzado y aún no has reclamado. **Las fuentes empiezan de nuevo en cada reinicio**, así que cada temporada puedes ganarlas otra vez; los puntos de reinicio que tienes y las mejoras que compraste se quedan.
 
 **Derribos de alienígenas.** Cada uno de los cinco alienígenas paga un número fijo de puntos de reinicio por cada bloque de derribos suyos, un hito, hasta 50 hitos por alienígena y reinicio. Los derribos más allá del hito 50 no pagan nada más hasta el reinicio, y después la cuenta empieza de cero:
 

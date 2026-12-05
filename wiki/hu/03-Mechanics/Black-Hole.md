@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 611f765de763d43a -->
+<!-- wiki-i18n source: 6d06400bae2999b8 -->
 <!-- wiki-i18n title: Feketelyuk -->
 # A feketelyuk {#the-black-hole}
 
@@ -38,7 +38,7 @@ Ami nem változik, az az, hogy milyen kemény a hely a befelé vezető út ugyan
 - **Hogyan látod.** Az utolsó 72 órában a Kezdőlapon egy kártya, a repülési nézetben pedig egy felirat a feketelyuk fölött visszaszámol a wipe-ig („Univerzum-wipe 1n 05:12:33 múlva”), és megmondja, hányszorosa a lyuk a méretének; az utolsó öt percben a wipe saját visszaszámlálója veszi át. A kistérkép buboréka a lyuk mostani méretének gyűrűit nevezi meg.
 - **Mikor.** A méret csak a szezon órájától függ, ezért minden világban ugyanaz. Amíg egy admin egy napon tartja a szezont, semmi nincs ütemezve, és a lyuk a normál méretén marad; ha a szezon napját átállítják, a lyuk azonnal követi; a következő szezon normál lyukkal indul.
 - **A portálok.** A `DS-4` sarkaiban lévő két portál, a középponttól 17 000 egységre, és a felső portál, a középponttól 8 000 egységre, még a megnőtt sugárzáson (7 200) és terelőgyűrűn (7 560) is kívül marad. A felső portáltól egy sarokportálig vezető útvonal a középponthoz 5 472 egységre kerül, és a wipe előtt nagyjából 50 órától sugárzásban van; a két sarokportál közötti (legközelebbi pontján 8 000 egység) szabad marad.
-- **A szektor többi része.** Az idegenek soha nem vadásznak, kóborolnak vagy jelennek meg a terelőgyűrűn belül, ezért maguk előtt hajtja őket, és semmi sem kerül le benne; 1,8-szeres méretnél a szektor nagyjából egyharmadát fedi le. Aki a megnőtt sugárzásban, a vonzáson kívül lép ki a játékból, a térkép legközelebbi szabad helyén tér vissza, a gyűrűn kívül. Az idegen, akit az eseményhorizont vagy a sugárzás elér, megsemmisül, mint egy hajó, kivéve, hogy az 1 000 000-nél több hajótestpontú idegen (egy boss, a Delta Crystalys) egyáltalán nem kap sugárzást (a vonzás és az eseményhorizont azért elkapja). Az a mozgásparancs, amely átvágna a gyűrűn, megkerüli azt; a gyűrűn belül végződő parancsot a hajó úgy repüli, ahogy kiadták.
+- **A szektor többi része.** Az idegenek soha nem vadásznak, kóborolnak vagy jelennek meg a terelőgyűrűn belül, ezért maguk előtt hajtja őket, és semmi sem kerül le benne; 1,8-szeres méretnél a szektor nagyjából egyharmadát fedi le. Aki a megnőtt sugárzásban, a vonzáson kívül lép ki a játékból, a térkép legközelebbi szabad helyén tér vissza, a gyűrűn kívül. Az idegen, akit az eseményhorizont vagy a sugárzás elér, megsemmisül, mint egy hajó, kivéve, hogy az idegen sugárzásrészét legfeljebb 1 000 000 hajótestpontjából számolja, így egy boss (a Delta Crystalys, a Tesseract) annyit veszít, amennyit egy 1 000 000 hajótestpontú hajó veszítene, többet nem, és soha nem nullát (a vonzás és az eseményhorizont úgy kapja el, mint bármely idegent). Az a mozgásparancs, amely átvágna a gyűrűn, megkerüli azt; a gyűrűn belül végződő parancsot a hajó úgy repüli, ahogy kiadták.
 
 ## Sugárzás {#radiation}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Gezgin Rehberi -->
 # Gezgin Rehberi {#travelers-guide}
 
@@ -9,7 +9,7 @@
 ## Kayıtlar {#entries}
 
 - **Her uzaylı, her kademe ayrı bir kayıt.** Bir α Goombah ile bir β Goombah iki kayıttır, her birinin kendi taramaları ve kendi araştırması vardır. Rehber onları yaşadıkları yere göre gruplar: şirketlerin sektörleri, sürüler, Dormant Swamp, klan Muhafızları ve zindanları, solo kapılar, Davidski ve Deep Void.
-- **Üç sayfa.** **Yaşamsal değerler**: gövde, kalkan, emme, saniyedeki hasar, hız, saldırganlık yarıçapı ve geri gelmesinin ne kadar sürdüğü. **Davranış**: her yetenek için bir satır; uzaylıların çoğunda ayrıca neyi görmezden geldiği (bir gizlenme) ve nerede yaşadığı. **Ganimet**: ödemesi, kutusu ve özel düşürdükleri.
+- **Üç sayfa.** **Yaşamsal değerler**: gövde, kalkan, emme, saniyedeki hasar, hız, saldırganlık yarıçapı ve geri gelmesinin ne kadar sürdüğü. **Davranış**: her yetenek için bir satır; uzaylıların çoğunda ayrıca neyi görmezden geldiği (bir gizlenme) ve nerede yaşadığı. Şirket sektörlerindeki uzaylıların ve bir [özel yetenek](/wiki/03-Mechanics/Special-Abilities.md) taşıyabilen sürü liderlerinin bir satırı daha vardır, **Özel yetenekler**: o türün kendi kademesinde hangi yetenekleri taşıyabileceği ve her birine nasıl karşılık verileceği; hangi uzaylının taşıdığı asla yazmaz. **Ganimet**: ödemesi, kutusu ve özel düşürdükleri.
 - **Satır satır.** Her satır ayrı öğrenilir ya da araştırılır. Sayfalar sırayla açılır: Davranış, taramanın ve avın öğretmediği Yaşamsal değerler satırlarından (emilim, saldırı yarıçapı, geri dönüş) sonra; Ganimet, Davranış'ın her satırından sonra. Bir sayfanın içinde sırayı sen seçersin. Bir kaydın tüm satırları öğrenildiğinde ya da araştırıldığında rehber penceresi “Tamamen araştırıldı.” yazar. Ksenolog başarımları bu kayıtları sayar.
 - **Avlanma.** Her şeyi araştırman gerekmez. Bir kaydın **10** uzaylısını yok et (boss için **3**), tüm **Ganimet** sayfasını (ödeme, kutu ve özel düşürdükleri) ve bir savaşın gösterdiği Yaşamsal değerler satırlarını öğrenirsin: **gövde, kalkan, saniyedeki hasar ve hız**. Tarama da Dark Matter Plate de gerekmez. Her seviye ayrı bir kayıttır ve yok etmenin ödediği her pilot bunu sayar; yok etmeyi paylaşan bir grup arkadaşı da dâhil. **Emilim, saldırganlık yarıçapı, geri dönüş süresi ve Davranış sayfasının tamamı Xenolab'ındır.** Öğrendiğin bir satır sıraya konamaz ve sayfalar kalan satırlar için yine sırayla açılır. Rehber penceresi yok etmelerini sayar (“Yok edilen 7 / 10”), öğrendiğin her satırı bir nişangâhla işaretler ve bir yok etme sana bir şey öğrettiğinde haber verir.
 

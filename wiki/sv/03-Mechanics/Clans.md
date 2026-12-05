@@ -48,7 +48,7 @@ Vid [wipen](/wiki/03-Mechanics/Wipe-Timeline.md) upplöses varje klan, i alla tr
 
 ## Klansidan {#the-clan-page}
 
-Varje klan har en sida som **varje pilot i dess värld kan öppna**, vare sig piloten är med i en klan eller inte. Klicka på klanens namn i **flottregistret** (Community › Klan, så länge du inte är med i någon klan), i någon av de två **topplistorna** eller på en **pilots profil**; knappen **Förhandsgranska klansidan** under Hantering visar din egen klan så som en pilot utanför ser den. Sidan visar:
+Varje klan har en sida som **varje pilot i dess värld kan öppna**, vare sig piloten är med i en klan eller inte. Klicka på klanens namn i **flottregistret** (Klan, så länge du inte är med i någon klan), i någon av de två **topplistorna** eller på en **pilots profil**; knappen **Förhandsgranska klansidan** under Hantering visar din egen klan så som en pilot utanför ser den. Sidan visar:
 
 - **Klanen**: namn och tagg, nivå, piloterna just nu och hur många nivån rymmer (»Nivå 2 · 14/25 piloter«), ledaren (klicka på namnet för profilen), dess värld, hur piloter går med (Öppen, Ansökningar eller Bara inbjudna), **beskrivningen** (högst 200 tecken, skriven av ledaren eller en vice ledare) och **Discord-länken** med en knapp **Öppna Discord**. Bara länkar med `discord.gg` och `discord.com/invite` godtas, och spelet öppnar inget annat.
 - **Sammanlagda poäng**: erfarenhets-, heders-, PvE- och PvP-rankingpoängen för alla piloter som är med i klanen just nu, sammanräknade.

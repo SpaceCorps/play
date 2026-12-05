@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Szerverek -->
 # Szerverek {#servers}
 
@@ -13,13 +13,13 @@ A SpaceCorps három játékszerveren fut: **Helsinki** (Európa), **Singapore** 
 | A fiókod, az állomásod, a hajód, a tárgyaid és a jutalmaid | itt | Helsinkiben |
 | Repülés, harc, bányászat, zsákmányolás, küldetések | igen | igen |
 | A pilóták, akikkel találkozol | akik Helsinkiből repülnek | akik arról a szerverről repülnek |
-| A Hangár, a Skylab, a Gyártás, az Aukció, a bolt, a klánoldal és a Galaxiskapuk | a szokásos módon | az állomáséi: az ablak ezt mondja, és felkínálja a **Vissza a bázisra** gombot |
+| A Hangár, a Skylab, a Gyártás, az Aukció, a bolt, a klánoldal és a Galaxiskapuk | a szokásos módon | az állomáséi: az ablak ezt mondja, és felkínálja a **Vissza a bázisra** gombot (biztonságos zónából) |
 
 ## Hogyan zajlik a repülés regionális szerverről {#how-a-flight-goes}
 
 1. **Játék.** Válaszd ki a szervert a listában ([lent](#choosing-a-server)), és nyomd meg a Játék gombot. A fő szerver átküld a regionális szerverre, és a hajód ott úgy áll, ahogy abban a pillanatban az állomásodon áll.
 2. **Repülés.** Harcolsz, bányászol és zsákmányolsz, mint bárhol máshol. Amit megkeresel, az egyelőre a regionális szerveren marad: kreditek, Thulium, tapasztalat, becsület, a statisztikáid, valamint a drónjaid, kedvenceid és pilótakészségeid tapasztalata. Nagyjából **30 másodpercenként** hazamegy Helsinkibe, így kevés vész el, ha valami elromlik.
-3. **Dokkolás.** Amikor dokkolsz (**Vissza a bázisra**, vagy egy állomáson való dokkolás), a repülés véget ér, a megkeresett többi rész hazamegy, te pedig újra az állomásodon vagy. A rangsorpontjaid, a rangjaid és a ranglisták Helsinkiben számítódnak ki, ezért dokkoláskor mozdulnak, nem repülés közben.
+3. **Dokkolás.** Amikor dokkolsz (**Vissza a bázisra**, amely biztonságos zónából működik, vagy egy állomáson való dokkolás), a repülés véget ér, a megkeresett többi rész hazamegy, te pedig újra az állomásodon vagy. A rangsorpontjaid, a rangjaid és a ranglisták Helsinkiben számítódnak ki, ezért dokkoláskor mozdulnak, nem repülés közben.
 
 Ha a játék bezárul vagy megszakad a kapcsolat, a regionális szerver egy rövid ideig vár rád, aztán maga fejezi be a repülést, és hazaküldi, ahogy egy dokkolás tenné. A fő szerver marad az egyetlen hely, amely tudja, mid van: a regionális szerver jelenti, mit tettél, és más nem változik ott a tiédből.
 
@@ -38,7 +38,7 @@ Ha a játék bezárul vagy megszakad a kapcsolat, a regionális szerver egy röv
 | [Eredmények](/wiki/03-Mechanics/Achievements.md) | ott leírva |
 | [Klánkazamaták](/wiki/03-Mechanics/Dungeons.md) és az Őrök | csak Helsinkiben |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | megjelenik, de regionális szerveren nem fizet semmit; a jutalmait csak a fő szerveren (EU) fizeti ki a legyőzéséért, a legyőzése viszont bármelyik szerveren beleszámít azokba a küldetésekbe, amelyek megnevezik őt |
-| A Hangár, a [Skylab](/wiki/03-Mechanics/Skylab.md), a Gyártás, az Aukció, a bolt, a kutatás, a klánoldal és a Galaxiskapuk | az állomáson: repülés közben az ablak ezt mondja, a **Vissza a bázisra** pedig odavisz |
+| A Hangár, a [Skylab](/wiki/03-Mechanics/Skylab.md), a Gyártás, az Aukció, a bolt, a kutatás, a klánoldal és a Galaxiskapuk | az állomáson: repülés közben az ablak ezt mondja, a **Vissza a bázisra** pedig biztonságos zónából odavisz |
 
 ## Szerver választása {#choosing-a-server}
 

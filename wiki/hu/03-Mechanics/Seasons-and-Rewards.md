@@ -101,7 +101,7 @@ A lap felajánlja azt is, hogy kiválaszd a következő világodat, ha még nem 
 
 ## A szezonjaid előzményei {#season-history}
 
-A **Szezon és profil › Fejlődés** minden lerepült wipe-ról egy sort vezet, a legújabbal kezdve: a szezon számát és dátumait, a rangodat és a helyezésedet (12 / 88), a PvE-pontjaidat, széles ablakban pedig a PvP-pontjaidat, a nyert szinteket és a kilövéseket. Egy sorra kattintva megnyílik a részlete a megtartott és elvesztett kreditekkel és Thuliummal, a jutalmaiddal és a számaiddal, a **Jelentés megnyitása** pedig visszahozza annak a szezonnak a Szezonjelentését. Az ezen oldal előtti wipe-ok egy-egy sorként állnak a „Korábbi wipe-ok” alatt.
+A **Szezon › Fejlődés** minden lerepült wipe-ról egy sort vezet, a legújabbal kezdve: a szezon számát és dátumait, a rangodat és a helyezésedet (12 / 88), a PvE-pontjaidat, széles ablakban pedig a PvP-pontjaidat, a nyert szinteket és a kilövéseket. Egy sorra kattintva megnyílik a részlete a megtartott és elvesztett kreditekkel és Thuliummal, a jutalmaiddal és a számaiddal, a **Jelentés megnyitása** pedig visszahozza annak a szezonnak a Szezonjelentését. Az ezen oldal előtti wipe-ok egy-egy sorként állnak a „Korábbi wipe-ok” alatt.
 
 ## A felső határok {#the-caps-and-your-rewards}
 

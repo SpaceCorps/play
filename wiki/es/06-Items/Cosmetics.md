@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Cosméticos -->
 # Cosméticos {#cosmetics}
 
@@ -97,7 +97,7 @@ Los ocho colores comunes vienen con la ranura: todos los pilotos los tienen. Ion
 
 Un aura se queda dentro del anillo que marca una fijación y se dibuja debajo de todo lo demás alrededor de una nave. Su propio anillo de luz es fino, tiene el color del aura y un arco brillante que lo recorre; el anillo de fijación queda por fuera y no se mueve. Un cometa es una lucecita con una cola corta.
 
-**Event Horizon**, **Accretion**, **Singularity** y **Gravity Well** no están en el Archivo cromático: las concede un administrador.
+**Event Horizon**, **Accretion**, **Singularity** y **Gravity Well** se encuentran en el [Archivo cromático](/wiki/06-Items/Containers.md#chroma-archive), las cuatro entre sus aspectos míticos (Singularity es un aura legendaria, pero el Archivo no tiene categoría legendaria).
 
 ## El Guardarropa {#the-wardrobe}
 

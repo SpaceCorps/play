@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Formationen -->
 # Drohnenformationen {#drone-formations}
 
@@ -80,12 +80,12 @@ Die Tabellen zeigen, was jede gibt und was sie dich kostet, wie die Gegenstandsk
 
 | Formation | Boni | Preise |
 | :--- | :--- | :--- |
-| **Testudo** | Schildpunkte +14 % | Gesamtschaden −5 % |
+| **Testudo** | Schildpunkte +20 % | Gesamtschaden −3 % |
 | **Sanctum** | Schildpunkte +10 %, Hüllenpunkte +15 % | Laserschaden −9 % |
 | **Rampart** | Schildabsorption +17 % | Geschwindigkeit −17 % |
 | **Adamant** | Schildregeneration pro Sekunde +1,2 % (bis zu 5.750 Schildpunkte pro Sekunde) | Hüllenpunkte −15 % |
 | **Redoubt** | Schildpunkte +38 %, Schildregeneration pro Sekunde +0,7 % (bis zu 4.500 Schildpunkte pro Sekunde), Raketen-Nachladezeit −27 % | Geschwindigkeit −11 %, Laserschaden −12 % |
-| **Cordon** | Schildpunkte +95 % | Geschwindigkeit −3 %, Laserschaden −11 %, Raketen-Nachladezeit +11 % |
+| **Cordon** | Schildpunkte +95 % | Geschwindigkeit −3 %, Laserschaden −7 %, Raketen-Nachladezeit +11 % |
 
 ### Angriff & Mobilität {#strike-mobility}
 
@@ -94,11 +94,11 @@ Die Tabellen zeigen, was jede gibt und was sie dich kostet, wie die Gegenstandsk
 | **Asterism** | Ausweichen +7 %, Raketenschaden +24 % | Raketen-Nachladezeit +35 % |
 | **Bodkin** | Raketenschaden +29 % | Laserschaden −6 % |
 | **Ballista** | Raketenschaden +55 % | Hüllenpunkte −13 % |
-| **Gemini** | Schilddurchdringung +15 % | Schildpunkte −22 % |
-| **Stiletto** | Hüllenpunkte +13 %, Raketen-Schilddurchdringung +35 % | Schildverlust pro Sekunde im Kampf −3,5 % |
+| **Gemini** | Schilddurchdringung +12 % | Schildpunkte −22 % |
+| **Stiletto** | Hüllenpunkte +13 %, Raketen-Schilddurchdringung +25 % | Schildverlust pro Sekunde im Kampf −2,5 % |
 | **Centurion** | Ehre +25 % | Schildpunkte −7 %, Hüllenpunkte −5 %, Laserschaden −5 % |
 | **Shrike** | Laserschaden gegen Aliens +10 %, EP aus Alien-Abschüssen +8 % | Schildabsorption −10 % |
-| **Culler** | Schaden gegen Aliens +12 %, EP aus Alien-Abschüssen +12 % | Geschwindigkeit −10 % |
+| **Culler** | Schaden gegen Aliens +16 %, EP aus Alien-Abschüssen +12 % | Geschwindigkeit −10 % |
 | **Gyre** | Geschwindigkeit +10 % | Laserschaden −11 %, Schildverlust pro Sekunde im Kampf −0,5 % |
 | **Auger** | Laserschaden +21 % | Geschwindigkeit −9 % |
 
@@ -150,9 +150,9 @@ Neben dem Thulium nimmt die Montage dieses Material aus deinem Inventar. Es hän
 
 ## Welche wann {#which-one-when}
 
-- **Aliens jagen:** Auger (+21 % Laser) für die harten, Culler (+12 % Schaden gegen Aliens und +12 % EP) und Shrike (+10 % Laserschaden gegen Aliens, +8 % EP) für die EP. Lege eine Abschussbonus-Formation *vor* dem Angriff an: Ihr Bonus zählt erst nach 10 Sekunden.
-- **Duelle:** Gemini (+15 Punkte Durchdringung) schneidet durch einen Schild, Rampart (+17 % Absorption) lässt deinen halten, und Sanctum (+15 % Hülle und +10 % Schild) steckt die Treffer weg.
-- **Raketen:** Ballista (+55 %) ist der Schwerhitter, Bodkin (+29 %) die milde mit dem kleineren Preis, und Asterism (+24 %, mit 7 % Ausweichen) bezahlt dafür mit einer langsameren Nachladezeit. Stiletto (+35 Punkte Raketendurchdringung und +13 % Hülle) schickt eine direkte Rakete durch einen Schild, vor allem eine N.I.K.E., verbrennt im Kampf aber deinen Schild (3,5 % pro Sekunde).
+- **Aliens jagen:** Auger (+21 % Laser) für die harten, Culler (+16 % Schaden gegen Aliens und +12 % EP) und Shrike (+10 % Laserschaden gegen Aliens, +8 % EP) für die EP. Lege eine Abschussbonus-Formation *vor* dem Angriff an: Ihr Bonus zählt erst nach 10 Sekunden.
+- **Duelle:** Gemini (+12 Punkte Durchdringung) schneidet durch einen Schild, Rampart (+17 % Absorption) lässt deinen halten, und Sanctum (+15 % Hülle und +10 % Schild) steckt die Treffer weg.
+- **Raketen:** Ballista (+55 %) ist der Schwerhitter, Bodkin (+29 %) die milde mit dem kleineren Preis, und Asterism (+24 %, mit 7 % Ausweichen) bezahlt dafür mit einer langsameren Nachladezeit. Stiletto (+25 Punkte Raketendurchdringung und +13 % Hülle) schickt eine direkte Rakete durch einen Schild, vor allem eine N.I.K.E., verbrennt im Kampf aber deinen Schild (2,5 % pro Sekunde).
 - **Ehre:** Centurion (+25 % Ehre bei jedem Abschuss und jeder Mission, deren Belohnung du im Flug abholst) bezahlt dafür mit etwas Laser, Hülle und Schild.
 - **Treffer von einem Boss oder einem Schwarm einstecken:** Cordon (+95 % Schild), Redoubt (+38 % Schild, der sich selbst heilt) und Sanctum.
 - **Fliehen:** Gyre (+10 % Tempo).

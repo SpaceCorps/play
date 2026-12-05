@@ -1,15 +1,15 @@
-<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
+<!-- wiki-i18n source: e83679b33cf09591 -->
 <!-- wiki-i18n title: Conquistas -->
 # Conquistas {#achievements}
 
-As conquistas são as metas de toda a carreira de um piloto: destruir seu primeiro alienígena, alcançar o nível 21, ter um bilhão de créditos, sobreviver a um reset. O jogo conta tudo por você. Existem **65** delas, em **8** grupos e **5** categorias. Cada uma paga **uma vez por conta, para sempre**: créditos por todas e, na maioria, um **título** para usar ao lado do seu nome. Um reset nunca tira de você uma conquista, a recompensa dela ou o título dela.
+As conquistas são as metas de toda a carreira de um piloto: destruir seu primeiro alienígena, alcançar o nível 21, ter um bilhão de créditos, sobreviver a um reset. O jogo conta tudo por você. Existem **68** delas, em **8** grupos e **5** categorias. Cada uma paga **uma vez por conta, para sempre**: créditos por todas e, na maioria, um **título** para usar ao lado do seu nome. Um reset nunca tira de você uma conquista, a recompensa dela ou o título dela.
 
 **Em um minuto**
 
 - Abra **Piloto › Conquistas** na estação para ver cada meta, até onde você chegou e quanto ela paga.
 - A categoria (Comum, Incomum, Raro, Épico ou Lendário) define os créditos: quanto mais difícil a meta, mais alta a categoria.
 - O pagamento vem no instante em que você alcança uma meta, em voo ou na estação. Um cartão mostra a conquista e a recompensa, e o Registro do jogo guarda uma linha.
-- **5** das 65 são ocultas: a página as mostra como cartões fechados até você desbloqueá-las. Elas contam entre as 65 e não são nomeadas aqui.
+- **5** das 68 são ocultas: a página as mostra como cartões fechados até você desbloqueá-las. Elas contam entre as 68 e não são nomeadas aqui.
 - Na versão da Steam, suas conquistas também aparecem no seu perfil da Steam, depois que você vincular sua conta (veja abaixo).
 
 ## Categorias e recompensas {#tiers-and-rewards}
@@ -18,17 +18,17 @@ As cinco categorias pagam o mesmo por cada conquista que contêm, uma única vez
 
 | Categoria | Conquistas | Créditos por conquista |
 | :--- | ---: | ---: |
-| Comum | 11 | 50.000 |
-| Incomum | 13 | 150.000 |
-| Raro | 20 | 500.000 |
+| Comum | 12 | 50.000 |
+| Incomum | 14 | 150.000 |
+| Raro | 21 | 500.000 |
 | Épico | 12 | 2.000.000 |
 | Lendário | 9 | 5.000.000 |
 
-As 65 juntas pagam **81.500.000** créditos, uma vez na vida de um piloto.
+As 68 juntas pagam **82.200.000** créditos, uma vez na vida de um piloto.
 
 ## As conquistas {#the-achievements}
 
-As 60 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, ela conta ao longo de toda a sua carreira.
+As 63 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, ela conta ao longo de toda a sua carreira.
 
 ### Combate {#group-combat}
 
@@ -48,6 +48,9 @@ As 60 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, e
 | Guardião dos portões | Complete os cinco portões solo: Alpha, Beta, Gamma, Delta e Omega. | Lendário |
 | Intocável | Complete um portão solo sem perder uma vida. | Raro |
 | Contra o relógio | Complete um portão solo em seu menor tempo ou menos: 10, 15, 25, 35 ou 50 minutos, de Alpha a Omega. | Raro |
+| Pacote surpresa | Destrua um alienígena que tem uma habilidade especial. | Comum |
+| Quebra-corações | Interrompa a Regeneração de um alienígena com uma rajada de dano. | Incomum |
+| Surpresa Delta | Destrua um alienígena δ que tem uma habilidade especial. | Raro |
 
 ### Piloto {#group-pilot}
 
@@ -138,7 +141,7 @@ Uma conquista oculta ainda bloqueada é um cartão fechado, sem objetivo e sem b
 
 ## Títulos {#titles}
 
-Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 65 conquistas dão um, seu para sempre quando você desbloqueia a conquista. Títulos também vêm do fim de uma temporada (a sua patente, o melhor piloto de cada corporação e o piloto com mais pontos PvE) e da equipe do jogo, como o título **Pioneer** para toda conta que existia no dia em que o jogo foi lançado na Steam.
+Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 68 conquistas dão um, seu para sempre quando você desbloqueia a conquista. Títulos também vêm do fim de uma temporada (a sua patente, o melhor piloto de cada corporação e o piloto com mais pontos PvE) e da equipe do jogo, como o título **Pioneer** para toda conta que existia no dia em que o jogo foi lançado na Steam.
 
 - Você pode ter muitos títulos e **usa um** de cada vez. Você o escolhe no seu **perfil de piloto** e pode tirá-lo de novo.
 - Seu título aparece no seu **perfil**, nos **Rankings**, na janela do **Grupo** e quando você aponta para o seu nome no **chat**. Desde a 0.4.27 ele também aparece no mapa: uma linha pequena e discreta, na cor de raridade do título, **acima do nome da nave de cada piloto**, a sua inclusive. Um título longo é cortado com reticências. Em meio a uma multidão (mais de oito pilotos na tela), só os seus amigos, o seu alvo e a nave que você selecionou mantêm o deles, para que a tela continue legível. Ele não aparece na janela do alvo nem no minimapa.

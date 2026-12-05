@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1f16525228470a4a -->
+<!-- wiki-i18n source: 1a5c566d6f8e12db -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -12,7 +12,7 @@ Le **Deep Void** est le noir au-delà du Dormant Swamp. Sa première carte, **`D
 - Les pilotes du monde remplissent son **Void Gate** avec **20 Dark Matter Plates** et **200 000 Thulium** ; il se construit ensuite pendant **24 heures**, plus vite avec du **Thulium d’accélération**.
 - Un pilote qui possède la **Dormant Keycard** (la récompense du dernier [Signal](/wiki/03-Mechanics/Signals.md)) ouvre la porte pour **5 000 Thulium** : après **120 secondes**, tous ceux qui sont dans son anneau traversent ensemble jusqu’au **Breach**.
 - Dans `DV-1`, vous voyez un cône devant votre vaisseau. La **vraie lumière** (Lanternes allumées, Last Light, le Breach) tient les aliens du Void à l’écart et fait baisser votre Peur. Une fusée éclairante n’est pas de la vraie lumière : elle ne tient personne à l’écart, mais votre Peur n’y monte plus et y baisse deux fois plus lentement.
-- Mourir dans le Deep Void vous renvoie à votre base. Le PvP est actif partout hors des zones sûres. **Retour à la base** exige une zone sûre sur toutes les autres cartes (hors d’une zone sûre, **Quitter quand même** vous fait quitter le jeu après 10 secondes, votre vaisseau restant sur la carte et pouvant être détruit d’ici là), mais dans le Deep Void on peut l’utiliser de n’importe où : **Jouer** remet ensuite votre vaisseau à l’endroit que vous avez quitté.
+- Mourir dans le Deep Void vous renvoie à votre base. Le PvP est actif partout hors des zones sûres. **Retour à la base** exige une zone sûre sur toutes les autres cartes (hors d’une zone sûre, un compte à rebours de 10 secondes commence aussitôt, **Annuler** l’arrête et **Quitter quand même** vous amène tout de suite au hangar, votre vaisseau restant sur la carte et pouvant être détruit jusqu’à la fin du compte à rebours), mais dans le Deep Void on peut l’utiliser de n’importe où : **Jouer** remet ensuite votre vaisseau à l’endroit que vous avez quitté.
 
 ## Le Threshold et le Void Gate {#the-threshold-and-the-void-gate}
 
@@ -51,7 +51,7 @@ La porte ouverte est un mécanisme qui emporte tous ceux qui sont près d’elle
 
 - **Activer.** Un pilote qui porte la **Dormant Keycard**, à moins de 800 unités de la Seed, active la porte et paie **5 000 Thulium**.
 - **Le compte à rebours : 120 secondes.** Le serveur apprend qui l’a ouverte, et de nouveau 30 secondes avant la fin. Un anneau de **1 500 unités** autour de la Seed marque la zone de traversée.
-- **Les vagues.** Quatre vagues de **12, 15, 24 et 27** aliens (78 au total) arrivent du bord du Threshold à 0, 30, 60 et 90 secondes : d’abord des Slumbering Voids et des Lurkers, des Dormant Sentinels dès la deuxième vague et des Inert Masses dans la dernière. Elles chassent les pilotes dans l’anneau et autour, l’activateur en premier. Des rivaux peuvent venir aussi : `DS-4` est en PvP.
+- **Les vagues.** Quatre vagues de **12, 15, 24 et 27** aliens (78 au total) arrivent du bord du Threshold à 0, 30, 60 et 90 secondes : d’abord des Slumbering Voids et des Lurkers, des Dormant Sentinels dès la deuxième vague et des Inert Masses dans la dernière. Elles chassent les pilotes dans l’anneau et autour, l’activateur en premier. Des rivaux peuvent venir aussi : `DS-4` est en PvP. Elles restent quand la porte traverse : sur `DS-4`, jusqu’à ce qu’on les tue. Au plus **312** aliens des traversées (quatre traversées entières) se tiennent sur une carte ; quand une nouvelle vague la dépasserait, les plus anciens retournent d’abord dans l’ombre.
 - **La traversée.** À 0, tous les pilotes vivants dans l’anneau traversent ensemble vers `DV-1` et arrivent au **Breach**. Les passagers n’ont besoin d’aucune carte et ne paient rien ; les vaisseaux occultés traversent aussi. Un pilote qui transporte un objet de mission ne peut pas traverser.
 - **Repos.** La porte se repose **3 minutes** avant de pouvoir être réactivée.
 - **Le retour est gratuit.** Les portails de Last Light et du Breach vous ramènent seul au Void Gate de votre propre monde, comme un saut de portail normal ; un Base CPU fonctionne aussi dans le Deep Void.

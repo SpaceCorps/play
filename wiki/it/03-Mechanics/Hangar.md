@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar -->
 # L’Hangar in volo {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Ciò che è tuo resta tuo: le tue munizioni, i tuoi razzi e il loro timer, le ri
 
 Il reset conserva **ogni nave che possiedi**, con lo scafo integro e gli scudi vuoti. Quale nave conserva ciò che vi è montato lo decide il [Deposito di trasporto](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
 
-L’unica nave che blocchi nel Deposito conserva il suo equipaggiamento e, dopo il reset, diventa la tua nave attiva; se non ne hai bloccata nessuna, la tua nave attiva conserva il suo equipaggiamento. Una nave bloccata è segnata con un lucchetto nell’Hangar e non si può equipaggiare, svuotare, convertire né pilotare fino al reset. Dal giorno 26 della stagione ogni scheda nave dice se la nave conserva l’equipaggiamento al reset o ne viene spogliata.
+L’unica nave che blocchi nel Deposito conserva il suo equipaggiamento e, dopo il reset, diventa la tua nave attiva; se non ne hai bloccata nessuna, la tua nave attiva conserva il suo equipaggiamento. Una nave bloccata è segnata con un lucchetto nell’Hangar e finché è bloccata non si può equipaggiare, svuotare, convertire né pilotare; puoi sbloccarla nel Deposito di trasporto prima del reset. Dal giorno 26 della stagione ogni scheda nave dice se la nave conserva l’equipaggiamento al reset o ne viene spogliata.
 
 ## Richieste da altri strumenti {#requests-from-other-tools}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Wipe-tidslinje -->
 # Wipe-tidslinje och säsonger {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ Ammunition och stridsraketer behålls också utan att ta någon kapacitet i för
 
 Dina bästa **3 Rocket Launcher** och dina bästa **3 Extra CPU av varje typ** behålls också, utan att ta någon kapacitet i förrådet ([mer](#launchers-and-cpus)).
 
+Dina **Premium-kuponger** (1, 7 och 30 dagar, [Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md)) behålls också, var de än ligger, i inventariet eller i förrådet. En lös tar ingen plats i förrådet.
+
 Dina oöppnade containrar, dina [specialföremål](/wiki/06-Items/Special-Items.md) och dina titlar rör wipen aldrig: de ligger i tabeller för sig.
 
 ---
@@ -95,7 +97,7 @@ När alla delar är samlade och Chrono-Gate är helt stabiliserad öppnar portal
 
 Du kan låsa **ett skepp** i förrådet. Ett låst skepp **behåller allt som sitter på det**, i båda konfigurationerna, med förstärkarna, cellerna och styrraketerna som sitter i delarna: sätt din bästa utrustning på det. Efter wipen är det ditt aktiva skepp.
 
-* **Låset är slutgiltigt.** Ett låst skepp kan inte flygas, utrustas, utrustas av, byggas om eller pansras före wipen, och du kan inte låsa upp det själv; bara en administratör kan häva ett lås.
+* **Du kan låsa upp det igen.** Ett låst skepp kan inte flygas, utrustas, utrustas av, byggas om eller pansras så länge det är låst. Tryck på **Lås upp skeppet** på förrådsskeppets kort (du måste vara dockad) så är det ett vanligt skepp igen: dess utrustning sitter kvar. Du kan låsa det igen, eller låsa ett annat skepp, hur många gånger du vill före wipen; ett skepp som inte är låst när wipen kommer töms som alla andra, och det är ditt aktiva skepp som behåller sin utrustning i stället.
 * **Du behöver ett annat skepp att flyga.** Skeppet måste vara dockat, inte förstört och utan ombyggnad i kön, och du måste äga ett annat skepp som du kan flyga. Om du låser ditt aktiva skepp blir det bästa av dina andra skepp det aktiva, och spelet talar om vilket.
 * **Skinn, drönare och P.E.T.s är inte låsta.** Ett utseende kan fortfarande ändras på ett låst skepp.
 * Hangaren märker det låsta skeppet med ett lås, och från säsongens dag 26 säger varje skeppskort om skeppet behåller sin utrustning vid wipen eller töms.
@@ -142,7 +144,7 @@ Varje föremål har en fast vikt. En hög väger den vikten gånger sitt antal, 
 
 ### Frysa förrådet {#confirm-lock}
 
-Knappen **Frys innehållet** på fliken Transportförråd är en säkring för facken och lasten: medan de är frysta kan inget läggas till eller tas ut förrän du tinar dem. Det är inget villkor: det som ligger i förrådet går igenom wipen fryst eller inte. Det har ingenting med förrådsskeppets lås att göra, som är slutgiltigt.
+Knappen **Frys innehållet** på fliken Transportförråd är en säkring för facken och lasten: medan de är frysta kan inget läggas till eller tas ut förrän du tinar dem. Det är inget villkor: det som ligger i förrådet går igenom wipen fryst eller inte. Det har ingenting med förrådsskeppets lås att göra, som du häver med **Lås upp skeppet**.
 
 **VARNING**: Varje föremål som inte behålls enligt reglerna ovan (monterat på skeppet som behåller sin utrustning, monterat i din Skylab, i transportförrådet, en drönare, en drönarformation, en P.E.T. Station eller ammunition och stridsraketer inom gränserna) **förstörs för alltid** under Det svarta hålets utbrott.
 
@@ -150,7 +152,7 @@ Knappen **Frys innehållet** på fliken Transportförråd är en säkring för f
 
 ## Det som nollställs {#what-resets}
 
-* **Din grad för säsongen.** Den skrivs in i din säsongshistorik (sidan Säsong och profil › Framsteg) med din plats på din koncerns lista, och dina rankingpoäng börjar om från noll ([färska poäng](#fresh-points)).
+* **Din grad för säsongen.** Den skrivs in i din säsongshistorik (sidan Säsong › Framsteg) med din plats på din koncerns lista, och dina rankingpoäng börjar om från noll ([färska poäng](#fresh-points)).
 * **Källorna till wipepoäng**: nedskjutningar av utomjordingar och uthämtningarna för uppdrag och Dormant Knowledge, så att du kan tjäna dem igen ([Tjäna wipepoäng](#earning-wipe-points)). Dina wipepoäng och dina buffar finns kvar.
 * **Nedskjutningar av utomjordingar.** De räknas för den wipe du befinner dig i, och dina totalsiffror finns kvar.
 * **Varje föremål som inte behålls**: resurser, boosters, reservutrustning, plåtar, Cluster Chunks och resten. En motor eller laser som du har tagit ut ur en modul i din Skylab är reserv som all annan; de som fortfarande sitter i behålls. Det wipen först ger tillbaka till dig (se nedan) är ett föremål som alla andra.
@@ -241,7 +243,7 @@ Du kan spendera dina intjänade WP på permanenta buffar som följer med över a
 
 ### Tjäna wipepoäng {#earning-wipe-points}
 
-Wipepoäng kommer från milstolpar som du själv hämtar ut, i spelet under **Säsong och profil › WP-källor**. Varje gång du hämtar ut får du med alla milstolpar du har nått och ännu inte hämtat ut. **Källorna börjar om vid varje wipe**, så varje säsong kan du tjäna dem en gång till; de wipepoäng du har och de buffar du har köpt finns kvar.
+Wipepoäng kommer från milstolpar som du själv hämtar ut, i spelet under **Säsong › WP-källor**. Varje gång du hämtar ut får du med alla milstolpar du har nått och ännu inte hämtat ut. **Källorna börjar om vid varje wipe**, så varje säsong kan du tjäna dem en gång till; de wipepoäng du har och de buffar du har köpt finns kvar.
 
 **Nedskjutningar av utomjordingar.** Var och en av de fem utomjordingarna betalar ett fast antal wipepoäng för varje block av sina nedskjutningar, en milstolpe, upp till 50 milstolpar per utomjording och wipe. Nedskjutningar efter den 50:e milstolpen betalar inget mer före wipen, och efter den börjar räkningen om från noll:
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar -->
 # El hangar en vuelo {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Lo que es tuyo sigue siendo tuyo: tu munición, tus cohetes y su temporizador, l
 
 El reinicio conserva **todas las naves que tienes**, con el casco entero y los escudos vacíos. Qué nave conserva lo que lleva montado lo decide el [Alijo de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
 
-La única nave que bloqueas en el Alijo conserva su equipo y, tras el reinicio, pasa a ser tu nave activa; si no hay ninguna bloqueada, tu nave activa conserva su equipo. Una nave bloqueada se marca con un candado en el Hangar y no se puede equipar, desequipar, convertir ni volar hasta el reinicio. Desde el día 26 de la temporada, cada tarjeta de nave dice si la nave conserva su equipo en el reinicio o se queda sin él.
+La única nave que bloqueas en el Alijo conserva su equipo y, tras el reinicio, pasa a ser tu nave activa; si no hay ninguna bloqueada, tu nave activa conserva su equipo. Una nave bloqueada se marca con un candado en el Hangar y no se puede equipar, desequipar, convertir ni volar mientras esté bloqueada; puedes desbloquearla en el Alijo de Transporte antes del reinicio. Desde el día 26 de la temporada, cada tarjeta de nave dice si la nave conserva su equipo en el reinicio o se queda sin él.
 
 ## Peticiones desde otras herramientas {#requests-from-other-tools}
 

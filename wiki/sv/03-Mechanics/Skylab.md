@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 741f6d447e64e731 -->
+<!-- wiki-i18n source: 045f260618aa6d41 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -344,7 +344,7 @@ Trofélagret förvarar det ditt Skylabs nedgjorda fiender ger tills du hämtar d
 
 - **Vad det rymmer**: krediter, Thulium, erfarenhet, heder och bytet från de nedgjorda.
 - **Kapaciteten** räknas i **föremål ur bytet**: bara bytet tar plats. Krediter, Thulium, erfarenhet och heder tar ingen, hur mycket av dem nedgörningarna än ger (sedan 0.4.27; förut fyllde en nedgörnings prispeng lagret). Det rymmer 1 300 föremål på nivå 1 och 91 000 på nivå 20. En Seeker ger ungefär ett föremål per nedgörning, så ett lager fylls ungefär tio gånger långsammare än förut.
-- **Fullt**: ett fullt lager får Skylab att **sluta skjuta**: inget skjuts ned, betalas eller räknas och ingen ammunition går åt förrän du hämtar (skrovet återhämtar sig ändå). Ett meddelande, en kort pop-up, en bärnstensfärgad etikett **Lagret fullt** i stationens fält, en notis på Skylab-sidan och tipset på sidofältets Verkstad-rad säger det, i samma ögonblick som det fylls, även medan Skylab är på väg.
+- **Fullt**: ett fullt lager får Skylab att **sluta skjuta**: inget skjuts ned, betalas eller räknas och ingen ammunition går åt förrän du hämtar (skrovet återhämtar sig ändå). Ett meddelande, en kort pop-up, en bärnstensfärgad etikett **Lagret fullt** i stationens fält, en notis på Skylab-sidan och tipset på sidofältets Skylab-rad säger det, i samma ögonblick som det fylls, även medan Skylab är på väg.
 - **Hämta** i fönstret Universum, med skeppet landat: krediter och Thulium går till ditt konto, erfarenhet och heder till din pilot och bytet till ditt inventarie. Två hämtningar samtidigt betalar en gång.
 - **Bytet** lottas för varje nedgörning ur det utomjordingen tappar, aldrig Dark Matter, Ancient Control Units, N.I.K.E. eller N.U.K.E. Det är **inte säljbart**: det kan inte säljas i [Auktionen](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energi**: 20 på nivå 1, och det ökar med 10 % per nivå. Det går att stänga av, men inte medan Skylab är på väg.
@@ -471,6 +471,8 @@ Vad förhandsvisningen säger, i radernas ordning (varje siffra är serverns, f�
 | **Ammunition** | hur länge magasinet räcker, eller att det räcker för hela vistelsen |
 | **Trofélager** | efter hur lång tid det är fullt, eller att det inte fylls i den här takten |
 
+**Cellen kräver** mycket mer i Beta och Gamma än i Alpha: utomjordingarna där är 1,5 och 2 gånger så starka, och skadan de gör på din Skylab växer med kvadraten på det. Skrovet som står emot den växer med nivåerna på Kärnmodulen och Försvarsmodulen, så en högre nivå på någon av dem sänker siffran.
+
 Över raderna säger en **varning** när resan inte skulle ge något: inget att bekämpa i cellen, inga lasrar monterade, ett tomt magasin som inget fyller på, inget Trofélager eller en mörk Försvarsmodul.
 
 ### Vad en resa betalar {#what-a-trip-pays}
@@ -507,7 +509,7 @@ Skylab har ett **skrov**, en pool av träffpoäng, som **återhämtar 5 % av si
 
 - **Förstört**: när skrovet är slut förstörs Skylab där det stod, i det ögonblicket, och resan är över. Det Trofélagret höll finns kvar i det. Alla stationens producenter stannar från det ögonblicket: farmerna, samlarna, Skrivaren, Fabriken och Malmviken tillverkar ingenting, Smedjan startar ingen ny sats och Forskningscentrumet ingen ny forskning (en sats eller forskning som redan pågår fortsätter), och radarns skanningar står stilla.
 - **Reparation**: tryck på **Reparera** i fönstret Universum. Den är gratis och tar **60 sekunder**; sedan är skrovet helt och Skylab är tillbaka i den cell där resan började. Produktionen börjar igen från reparationens slut. Inget går förlorat utom tiden.
-- **Meddelanden**: Skylab-sidan visar en notis och en bricka på stationens fält medan Skylab är förstört eller repareras, och kortet på sidofältets Verkstad-rad säger det också.
+- **Meddelanden**: Skylab-sidan visar en notis och en bricka på stationens fält medan Skylab är förstört eller repareras, och kortet på sidofältets Skylab-rad säger det också.
 
 ### Montering och ammunition {#fits-and-ammunition}
 
@@ -695,7 +697,7 @@ Varje farm och samlare har ett lager för ungefär 72 timmars produktion. Du hä
 - **Pilotförmågor**: en insamling betalar vad timmarna är värda med de förmågor du har när du samlar in. **Extraction** ökar det som farmarna, samlarna, ammunitionsskrivaren och raketfabriken tillverkar, **Instinct** ökar malmen från de två samlarna ytterligare, och **Logistics** ökar det som resurslagrets bank rymmer.
 - **Trofélager**: hämtas i fönstret Universum, med skeppet landat: krediter och Thulium går till ditt konto, erfarenhet och heder till din pilot och bytet till ditt inventarie. Det behåller det det håller tills du hämtar, men ett fullt lager får Skylab att sluta skjuta (se [Trofélager](#trophies-bay)).
 - **Hämta allt** tar allt på en gång, även från avstängda moduler och moduler under uppgradering, men inte Trofélagret, som du hämtar i fönstret Universum.
-- Ett **(!)**-märke pekar ut ett fullt lager du kan tömma, och plåtar som väntar i Smedjan, på Skylab-sidan och på sidofältets Verkstad-rad.
+- Ett **(!)**-märke pekar ut ett fullt lager du kan tömma, och plåtar som väntar i Smedjan, på Skylab-sidan och på sidofältets Skylab-rad.
 
 ### Wipen {#the-wipe}
 

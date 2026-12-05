@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Kosmetik -->
 # Kosmetik {#cosmetics}
 
@@ -97,7 +97,7 @@ Die acht gewöhnlichen Farben gehören zum Slot: Jeder Pilot hat sie. Ion Blue i
 
 Eine Aura bleibt innerhalb des Rings, der eine Zielerfassung markiert, und wird unter allem anderen um ein Schiff gezeichnet. Ihr eigener Lichtring ist dünn, hat die Farbe der Aura und einen hellen Bogen, der an ihm entlangwandert; der Ring der Zielerfassung liegt außerhalb davon und ist ruhig. Ein Komet ist ein kleines Licht mit kurzem Schweif.
 
-**Event Horizon**, **Accretion**, **Singularity** und **Gravity Well** sind nicht im Chroma-Archiv: Ein Admin vergibt sie.
+**Event Horizon**, **Accretion**, **Singularity** und **Gravity Well** findest du im [Chroma-Archiv](/wiki/06-Items/Containers.md#chroma-archive), alle vier unter seinen mythischen Looks (Singularity ist eine legendäre Aura, aber das Archiv hat keine legendäre Stufe).
 
 ## Die Garderobe {#the-wardrobe}
 

@@ -39,11 +39,11 @@ Containrar når dig på de här sätten:
 
 | Container | Vad den rymmer | Passar | Stängs vid wipen | Garanti | Sällsyntaste belöning |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Provvalv (Specimen Vault)** | Lite av varje: krediter, Thulium, ammunition, raketer, utrustning, plåtar, Dark Matter, boosters och färger | Alla piloter | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 10 öppningar | 60 000 Thulium; 12 000 000 krediter: 0,100 % var |
-| **Gjuteridegel (Foundry Crucible)** | Ammunition, raketer, lasrar, förstärkare, sköldceller, styrraketer och utrustning, och 5 skepp | Nivå 5 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | skepp: Wraith: 0,020 % |
-| **Kromaarkiv (Chroma Archive)** | Bara utseenden: skins, färger, avgaseffekter och auror | Alla piloter | Förblir öppen | En belöning i klassen Episk eller bättre inom 12 öppningar | Crystal Ice; Comet; Halo: 0,667 % var |
+| **Provvalv (Specimen Vault)** | Lite av varje: krediter, Thulium, ammunition, raketer, utrustning, plåtar, Dark Matter, boosters och färger | Alla piloter | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 10 öppningar | 30 Day Premium Voucher: 0,020 % |
+| **Gjuteridegel (Foundry Crucible)** | Ammunition, raketer, lasrar, förstärkare, sköldceller, styrraketer och utrustning, och 5 skepp | Nivå 5 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | skepp: Wraith; Rocket Launcher II: 0,020 % var |
+| **Kromaarkiv (Chroma Archive)** | Bara utseenden: skins, färger, avgaseffekter och auror | Alla piloter | Förblir öppen | En belöning i klassen Episk eller bättre inom 12 öppningar | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 0,286 % var |
 | **Provtagningsburk (Survey Canister)** | Skylab-malm, plåtar, Dark Matter, Cluster Chunks och Thulium | Skylab-kärna 10 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | 32 × Dark Matter Plate; 50 000 Thulium: 0,150 % var |
-| **Reagensställ (Reagent Rack)** | Boosters, EMP Charges, Energetic Walls och ammunition | Nivå 4 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 10 öppningar | **Hela spektrumet**; Cloaking CPU L: 0,100 % var |
+| **Reagensställ (Reagent Rack)** | Boosters, EMP Charges, Energetic Walls och ammunition | Nivå 4 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 10 öppningar | 30 Day Premium Voucher: 0,020 % |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 
 | Klass | Chans | Belöningar i den |
 | :--- | ---: | ---: |
-| Vanlig | 38,000 % | 9 |
-| Ovanlig | 38,000 % | 8 |
+| Vanlig | 38,000 % | 10 |
+| Ovanlig | 38,000 % | 10 |
 | Sällsynt | 17,000 % | 8 |
-| Episk | 5,500 % | 5 |
-| Mytisk | 1,300 % | 4 |
-| Legendarisk | 0,200 % | 2 |
+| Episk | 5,500 % | 7 |
+| Mytisk | 1,300 % | 5 |
+| Legendarisk | 0,200 % | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 
 | Klass | Belöning | Chans |
 | :--- | :--- | ---: |
-| Vanlig | 50 000 krediter | 5,000 % |
-| Vanlig | 250 Thulium | 4,000 % |
-| Vanlig | 10 000 × Standard Battery | 4,000 % |
-| Vanlig | 500 × Advanced Plasma | 4,000 % |
-| Vanlig | 250 × Ultra Core | 3,000 % |
-| Vanlig | **Raketställ I**: 100 av ett av 4, lika chans: Ember I, Lancet I, Rivet I, Scatter I | 6,000 % |
-| Vanlig | **Smidesdamm**: 1 500 × Daraxium + 1 500 × Nyxite | 3,000 % |
-| Vanlig | 4 000 × Ship Fragment | 3,000 % |
-| Vanlig | 1 h Experience Booster | 6,000 % |
-| Ovanlig | 150 000 krediter | 6,000 % |
-| Ovanlig | 750 Thulium | 6,000 % |
-| Ovanlig | 750 × Ultra Core | 4,500 % |
-| Ovanlig | 340 × Experimental Fusion Core | 4,000 % |
-| Ovanlig | **Raketställ II**: 190 av ett av 4, lika chans: Ember II, Lancet II, Rivet II, Scatter II | 6,000 % |
-| Ovanlig | 10 × Velkonite Reinforced Plate | 4,000 % |
-| Ovanlig | 1 h Laser Damage Booster I | 4,000 % |
-| Ovanlig | **Färgprov**: ett av 11, lika chans: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,500 % |
+| Vanlig | 50 000 krediter | 4,868 % |
+| Vanlig | 250 Thulium | 3,895 % |
+| Vanlig | 10 000 × Standard Battery | 3,895 % |
+| Vanlig | 500 × Advanced Plasma | 3,895 % |
+| Vanlig | 250 × Ultra Core | 2,921 % |
+| Vanlig | **Raketställ I**: 100 av ett av 4, lika chans: Ember I, Lancet I, Rivet I, Scatter I | 5,842 % |
+| Vanlig | **Smidesdamm**: 1 500 × Daraxium + 1 500 × Nyxite | 2,921 % |
+| Vanlig | 4 000 × Ship Fragment | 2,921 % |
+| Vanlig | 1 h Experience Booster | 5,842 % |
+| Vanlig | 10 × Echo Shard | 1,000 % |
+| Ovanlig | 150 000 krediter | 5,763 % |
+| Ovanlig | 750 Thulium | 5,763 % |
+| Ovanlig | 750 × Ultra Core | 4,323 % |
+| Ovanlig | 340 × Experimental Fusion Core | 3,842 % |
+| Ovanlig | **Raketställ II**: 190 av ett av 4, lika chans: Ember II, Lancet II, Rivet II, Scatter II | 5,763 % |
+| Ovanlig | 10 × Velkonite Reinforced Plate | 3,842 % |
+| Ovanlig | 1 h Laser Damage Booster I | 3,842 % |
+| Ovanlig | **Färgprov**: ett av 11, lika chans: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,362 % |
+| Ovanlig | 25 × Echo Shard | 1,000 % |
+| Ovanlig | 20 × Lattice Shard | 0,500 % |
 | Sällsynt | 400 000 krediter | 2,500 % |
 | Sällsynt | 2 000 Thulium | 2,500 % |
 | Sällsynt | 10 × Dark Matter | 1,500 % |
@@ -116,17 +119,21 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 | Sällsynt | 9 × Orvium Reinforced Plate | 1,500 % |
 | Sällsynt | 4 h Laser Damage Booster I | 1,500 % |
 | Sällsynt | **En del på nivå II**: ett av 4, lika chans: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,000 % |
-| Episk | 1 200 000 krediter | 1,200 % |
-| Episk | 6 000 Thulium | 1,200 % |
-| Episk | 30 × Dark Matter | 0,900 % |
-| Episk | 26 × Orvium Reinforced Plate | 0,900 % |
-| Episk | **En del på nivå III**: ett av 5, lika chans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,300 % |
-| Mytisk | 18 000 Thulium | 0,400 % |
-| Mytisk | 12 × Dark Matter Plate | 0,300 % |
-| Mytisk | Helios Beam | 0,300 % |
-| Mytisk | **En förstärkare på nivå IV**: ett av 3, lika chans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,300 % |
-| Legendarisk | 60 000 Thulium | 0,100 % |
-| Legendarisk | 12 000 000 krediter | 0,100 % |
+| Episk | 1 200 000 krediter | 1,123 % |
+| Episk | 6 000 Thulium | 1,124 % |
+| Episk | 30 × Dark Matter | 0,843 % |
+| Episk | 26 × Orvium Reinforced Plate | 0,843 % |
+| Episk | **En del på nivå III**: ett av 5, lika chans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,217 % |
+| Episk | Heartshard | 0,100 % |
+| Episk | 1 Day Premium Voucher | 0,250 % |
+| Mytisk | 18 000 Thulium | 0,382 % |
+| Mytisk | 12 × Dark Matter Plate | 0,286 % |
+| Mytisk | Helios Beam | 0,286 % |
+| Mytisk | **En förstärkare på nivå IV**: ett av 3, lika chans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,286 % |
+| Mytisk | 7 Day Premium Voucher | 0,060 % |
+| Legendarisk | 60 000 Thulium | 0,090 % |
+| Legendarisk | 12 000 000 krediter | 0,090 % |
+| Legendarisk | 30 Day Premium Voucher | 0,020 % |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 | Vanlig | 45,000 % | 6 |
 | Ovanlig | 30,000 % | 7 |
 | Sällsynt | 16,000 % | 6 |
-| Episk | 6,500 % | 6 |
-| Mytisk | 2,200 % | 5 |
-| Legendarisk | 0,300 % | 2 |
+| Episk | 6,500 % | 7 |
+| Mytisk | 2,200 % | 7 |
+| Legendarisk | 0,300 % | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 | Sällsynt | **En del på nivå II**: ett av 4, lika chans: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,500 % |
 | Sällsynt | **En förstärkare på nivå III**: ett av 3, lika chans: Damage Amp III, Crit Amp III, Penetration Amp III | 3,500 % |
 | Sällsynt | skepp: Paragon | 0,100 % |
-| Episk | **En cell eller styrraket på nivå III**: ett av 4, lika chans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3,000 % |
-| Episk | Starfire-III | 1,200 % |
-| Episk | Heavy Shield Core | 1,200 % |
-| Episk | Cloaking CPU M | 1,000 % |
+| Episk | **En cell eller styrraket på nivå III**: ett av 4, lika chans: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2,813 % |
+| Episk | Starfire-III | 1,125 % |
+| Episk | Heavy Shield Core | 1,125 % |
+| Episk | Cloaking CPU M | 0,937 % |
 | Episk | skepp: Storm | 0,050 % |
 | Episk | skepp: Ironclad | 0,050 % |
-| Mytisk | Helios Beam | 0,600 % |
-| Mytisk | **En cell eller styrraket på nivå IV**: ett av 4, lika chans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,700 % |
-| Mytisk | **En förstärkare på nivå IV**: ett av 3, lika chans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,480 % |
-| Mytisk | Cloaking CPU L | 0,400 % |
+| Episk | Laser Optics I | 0,400 % |
+| Mytisk | Helios Beam | 0,517 % |
+| Mytisk | **En cell eller styrraket på nivå IV**: ett av 4, lika chans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604 % |
+| Mytisk | **En förstärkare på nivå IV**: ett av 3, lika chans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414 % |
+| Mytisk | Cloaking CPU L | 0,345 % |
 | Mytisk | skepp: Wraith | 0,020 % |
-| Legendarisk | **Helios vapenförråd**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,150 % |
-| Legendarisk | 50 000 Thulium | 0,150 % |
+| Mytisk | Laser Optics II | 0,150 % |
+| Mytisk | Auto-Rocket CPU | 0,150 % |
+| Legendarisk | **Helios vapenförråd**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140 % |
+| Legendarisk | 50 000 Thulium | 0,140 % |
+| Legendarisk | Rocket Launcher II | 0,020 % |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@ Kromaarkivet drar först klassen och sedan ett utseende i den klassen som du int
 | Ovanlig | 50,000 % | 14 |
 | Sällsynt | 30,000 % | 8 |
 | Episk | 12,000 % | 12 |
-| Mytisk | 2,000 % | 3 |
+| Mytisk | 2,000 % | 7 |
 | Legendarisk | 0,000 % | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@ Kromaarkivet drar först klassen och sedan ett utseende i den klassen som du int
 | Episk | Gradient (avgaseffekt) | 1,000 % |
 | Episk | Sparkle (aura) | 1,000 % |
 | Episk | Wreath (aura) | 1,000 % |
-| Mytisk | Crystal Ice (färg) | 0,667 % |
-| Mytisk | Comet (avgaseffekt) | 0,667 % |
-| Mytisk | Halo (aura) | 0,667 % |
+| Mytisk | Crystal Ice (färg) | 0,286 % |
+| Mytisk | Comet (avgaseffekt) | 0,286 % |
+| Mytisk | Halo (aura) | 0,286 % |
+| Mytisk | Event Horizon (aura) | 0,286 % |
+| Mytisk | Accretion (aura) | 0,286 % |
+| Mytisk | Gravity Well (aura) | 0,286 % |
+| Mytisk | Singularity (aura) | 0,286 % |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@ Malm märkt *(till Skylab)* går in i ditt Skylabs malmbank, så mycket som utry
 
 | Klass | Chans | Belöningar i den |
 | :--- | ---: | ---: |
-| Vanlig | 45,000 % | 5 |
-| Ovanlig | 33,000 % | 8 |
-| Sällsynt | 15,000 % | 8 |
-| Episk | 5,500 % | 6 |
-| Mytisk | 1,300 % | 2 |
-| Legendarisk | 0,200 % | 2 |
+| Vanlig | 45,000 % | 6 |
+| Ovanlig | 33,000 % | 10 |
+| Sällsynt | 15,000 % | 10 |
+| Episk | 5,500 % | 8 |
+| Mytisk | 1,300 % | 4 |
+| Legendarisk | 0,200 % | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@ Malm märkt *(till Skylab)* går in i ditt Skylabs malmbank, så mycket som utry
 
 | Klass | Belöning | Chans |
 | :--- | :--- | ---: |
-| Vanlig | 1 h Experience Booster | 11,000 % |
-| Vanlig | 1 h Honor Booster | 11,000 % |
-| Vanlig | 1 h Shield Regen Booster | 9,000 % |
-| Vanlig | Energetic Wall I | 8,000 % |
-| Vanlig | 500 × Advanced Plasma | 6,000 % |
-| Ovanlig | 1 h Laser Damage Booster I | 5,000 % |
-| Ovanlig | 1 h Shield Wall Booster I | 5,000 % |
-| Ovanlig | 1 h Hull Plating Booster I | 5,000 % |
-| Ovanlig | 1 h Resource Magnet Booster | 3,500 % |
-| Ovanlig | 2 h Experience Booster | 4,500 % |
-| Ovanlig | 2 h Honor Booster | 3,500 % |
-| Ovanlig | EMP Charge | 3,500 % |
-| Ovanlig | 3 × Energetic Wall I | 3,000 % |
-| Sällsynt | 2 h Laser Damage Booster I | 2,500 % |
-| Sällsynt | 2 h Shield Wall Booster I | 2,000 % |
-| Sällsynt | 2 h Hull Plating Booster I | 2,000 % |
-| Sällsynt | 4 h Experience Booster | 2,000 % |
-| Sällsynt | 4 h Honor Booster | 2,000 % |
-| Sällsynt | 2 h Loot Luck Booster | 1,500 % |
-| Sällsynt | 3 × EMP Charge | 2,000 % |
-| Sällsynt | 2 h Resource Magnet Booster | 1,000 % |
-| Episk | 4 h Laser Damage Booster I | 1,200 % |
-| Episk | 4 h Shield Wall Booster I | 1,000 % |
-| Episk | 4 h Hull Plating Booster I | 1,000 % |
-| Episk | 4 h Resource Magnet Booster | 0,700 % |
-| Episk | 4 h Loot Luck Booster | 0,900 % |
-| Episk | 8 × EMP Charge | 0,700 % |
-| Mytisk | **Stridsställ**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I | 0,700 % |
-| Mytisk | **Lärdomsställ**: 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,600 % |
-| Legendarisk | **Hela spektrumet**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I + 4 h Shield Regen Booster + 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,100 % |
-| Legendarisk | Cloaking CPU L | 0,100 % |
+| Vanlig | 1 h Experience Booster | 10,634 % |
+| Vanlig | 1 h Honor Booster | 10,633 % |
+| Vanlig | 1 h Shield Regen Booster | 8,700 % |
+| Vanlig | Energetic Wall I | 7,733 % |
+| Vanlig | 500 × Advanced Plasma | 5,800 % |
+| Vanlig | 10 × Echo Shard | 1,500 % |
+| Ovanlig | 1 h Laser Damage Booster I | 4,758 % |
+| Ovanlig | 1 h Shield Wall Booster I | 4,758 % |
+| Ovanlig | 1 h Hull Plating Booster I | 4,758 % |
+| Ovanlig | 1 h Resource Magnet Booster | 3,330 % |
+| Ovanlig | 2 h Experience Booster | 4,282 % |
+| Ovanlig | 2 h Honor Booster | 3,330 % |
+| Ovanlig | EMP Charge | 3,330 % |
+| Ovanlig | 3 × Energetic Wall I | 2,854 % |
+| Ovanlig | 30 × Echo Shard | 1,000 % |
+| Ovanlig | 10 × Lattice Shard | 0,600 % |
+| Sällsynt | 2 h Laser Damage Booster I | 2,333 % |
+| Sällsynt | 2 h Shield Wall Booster I | 1,867 % |
+| Sällsynt | 2 h Hull Plating Booster I | 1,867 % |
+| Sällsynt | 4 h Experience Booster | 1,867 % |
+| Sällsynt | 4 h Honor Booster | 1,867 % |
+| Sällsynt | 2 h Loot Luck Booster | 1,400 % |
+| Sällsynt | 3 × EMP Charge | 1,866 % |
+| Sällsynt | 2 h Resource Magnet Booster | 0,933 % |
+| Sällsynt | 75 × Echo Shard | 0,600 % |
+| Sällsynt | 30 × Lattice Shard | 0,400 % |
+| Episk | 4 h Laser Damage Booster I | 1,102 % |
+| Episk | 4 h Shield Wall Booster I | 0,918 % |
+| Episk | 4 h Hull Plating Booster I | 0,918 % |
+| Episk | 4 h Resource Magnet Booster | 0,643 % |
+| Episk | 4 h Loot Luck Booster | 0,826 % |
+| Episk | 8 × EMP Charge | 0,643 % |
+| Episk | Heartshard | 0,200 % |
+| Episk | 1 Day Premium Voucher | 0,250 % |
+| Mytisk | **Stridsställ**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I | 0,641 % |
+| Mytisk | **Lärdomsställ**: 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,549 % |
+| Mytisk | 3 × Heartshard | 0,050 % |
+| Mytisk | 7 Day Premium Voucher | 0,060 % |
+| Legendarisk | **Hela spektrumet**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I + 4 h Shield Regen Booster + 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,090 % |
+| Legendarisk | Cloaking CPU L | 0,090 % |
+| Legendarisk | 30 Day Premium Voucher | 0,020 % |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ Varje chans på den här sidan är tabellen på spelets server. När en chans el
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Tabellens version**: 2
-- **Tabellens hash (de första 12 tecknen)**: `9f345692845a`
+- **Tabellens version**: 3
+- **Tabellens hash (de första 12 tecknen)**: `021010fd5dfe`
 
 Vad som ändrats:
 
+- Version 3: Nya priser. Gjuteridegel: Laser Optics I (400 delar), Laser Optics II (150), Auto-Rocket CPU (150) och Rocket Launcher II (20). Provvalv och Reagensställ: rader med Echo Shard, Lattice Shard och Heartshard, samt föremålen 1 Day Premium Voucher, 7 Day Premium Voucher och 30 Day Premium Voucher (250, 60 och 20 delar i vardera). Kromaarkiv: de fyra auror med svart hål-tema ansluter till de mytiska looken. Delarna är av 100 000. Klassens övriga rader lämnade ifrån sig de delar som de nya raderna tar, i proportion, så ingen klass chans och ingen skeppschans ändrades.
 - Version 2: Provtagningsburk: de fyra vanliga högarna är mindre. Reinforced Hull Plate från 1 300 till 100, Ship Fragment från 9 000 till 1 000, Power Core från 450 till 20, Regular Cluster Chunk från 4 till 2. Ingen belönings- eller klasschans har ändrats.
 - Version 1: Den första publicerade tabellen.
 

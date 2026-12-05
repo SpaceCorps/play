@@ -101,7 +101,7 @@ La scheda ti propone anche di scegliere il tuo prossimo mondo, se non l’hai an
 
 ## La cronologia delle tue stagioni {#season-history}
 
-**Stagione e profilo › Progressione** tiene una riga per ogni reset che hai volato, la più recente per prima: il numero e le date della stagione, il tuo grado e la tua posizione (12 / 88), i tuoi punti PvE e, in una finestra larga, i tuoi punti PvP, i livelli saliti e gli abbattimenti. Un clic su una riga ne apre il dettaglio con i crediti e il Thulium che hai conservato e perso, le tue ricompense e i tuoi numeri, e **Apri rapporto** riporta il Rapporto di stagione di quella stagione. I reset precedenti a questa pagina compaiono come una riga ciascuno, sotto “Reset precedenti”.
+**Stagione › Progressione** tiene una riga per ogni reset che hai volato, la più recente per prima: il numero e le date della stagione, il tuo grado e la tua posizione (12 / 88), i tuoi punti PvE e, in una finestra larga, i tuoi punti PvP, i livelli saliti e gli abbattimenti. Un clic su una riga ne apre il dettaglio con i crediti e il Thulium che hai conservato e perso, le tue ricompense e i tuoi numeri, e **Apri rapporto** riporta il Rapporto di stagione di quella stagione. I reset precedenti a questa pagina compaiono come una riga ciascuno, sotto “Reset precedenti”.
 
 ## I tetti {#the-caps-and-your-rewards}
 

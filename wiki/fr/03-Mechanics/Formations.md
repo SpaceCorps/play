@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Formations -->
 # Formations de drones {#drone-formations}
 
@@ -80,12 +80,12 @@ Les tableaux indiquent ce que chacune donne et ce qu’elle vous coûte, comme l
 
 | Formation | Bonus | Prix |
 | :--- | :--- | :--- |
-| **Testudo** | Points de bouclier +14 % | Tous les dégâts −5 % |
+| **Testudo** | Points de bouclier +20 % | Tous les dégâts −3 % |
 | **Sanctum** | Points de bouclier +10 %, Points de coque +15 % | Dégâts laser −9 % |
 | **Rampart** | Absorption du bouclier +17 % | Vitesse −17 % |
 | **Adamant** | Régénération du bouclier par seconde +1,2 % (jusqu’à 5 750 points de bouclier par seconde) | Points de coque −15 % |
 | **Redoubt** | Points de bouclier +38 %, Régénération du bouclier par seconde +0,7 % (jusqu’à 4 500 points de bouclier par seconde), Rechargement des roquettes −27 % | Vitesse −11 %, Dégâts laser −12 % |
-| **Cordon** | Points de bouclier +95 % | Vitesse −3 %, Dégâts laser −11 %, Rechargement des roquettes +11 % |
+| **Cordon** | Points de bouclier +95 % | Vitesse −3 %, Dégâts laser −7 %, Rechargement des roquettes +11 % |
 
 ### Frappe et mobilité {#strike-mobility}
 
@@ -94,11 +94,11 @@ Les tableaux indiquent ce que chacune donne et ce qu’elle vous coûte, comme l
 | **Asterism** | Esquive +7 %, Dégâts des roquettes +24 % | Rechargement des roquettes +35 % |
 | **Bodkin** | Dégâts des roquettes +29 % | Dégâts laser −6 % |
 | **Ballista** | Dégâts des roquettes +55 % | Points de coque −13 % |
-| **Gemini** | Pénétration de bouclier +15 % | Points de bouclier −22 % |
-| **Stiletto** | Points de coque +13 %, Pénétration des roquettes +35 % | Perte de bouclier par seconde au combat −3,5 % |
+| **Gemini** | Pénétration de bouclier +12 % | Points de bouclier −22 % |
+| **Stiletto** | Points de coque +13 %, Pénétration des roquettes +25 % | Perte de bouclier par seconde au combat −2,5 % |
 | **Centurion** | Honneur +25 % | Points de bouclier −7 %, Points de coque −5 %, Dégâts laser −5 % |
 | **Shrike** | Dégâts laser aux aliens +10 %, XP des aliens détruits +8 % | Absorption du bouclier −10 % |
-| **Culler** | Dégâts aux aliens +12 %, XP des aliens détruits +12 % | Vitesse −10 % |
+| **Culler** | Dégâts aux aliens +16 %, XP des aliens détruits +12 % | Vitesse −10 % |
 | **Gyre** | Vitesse +10 % | Dégâts laser −11 %, Perte de bouclier par seconde au combat −0,5 % |
 | **Auger** | Dégâts laser +21 % | Vitesse −9 % |
 
@@ -150,9 +150,9 @@ En plus du Thulium, l’Assemblage prélève ces matériaux dans votre inventair
 
 ## Laquelle, et quand {#which-one-when}
 
-- **Chasser les aliens :** Auger (+21 % de laser) pour les costauds, Culler (+12 % de dégâts aux aliens et +12 % d’XP) et Shrike (+10 % de dégâts laser aux aliens, +8 % d’XP) pour l’XP. Mettez une formation à bonus de destruction *avant* d’attaquer : son bonus ne compte qu’après 10 secondes.
-- **Duels :** Gemini (+15 points de pénétration) perce un bouclier, Rampart (+17 % d’absorption) fait tenir le vôtre, et Sanctum (+15 % de coque et +10 % de bouclier) encaisse les coups.
-- **Roquettes :** Ballista (+55 %) est le gros frappeur, Bodkin (+29 %) la plus douce avec un prix plus faible, et Asterism (+24 %, avec 7 % d’esquive) le paie d’un rechargement plus lent. Stiletto (+35 points de pénétration de roquettes et +13 % de coque) fait traverser un bouclier à une roquette directe, surtout une N.I.K.E., mais brûle votre bouclier (3,5 % par seconde) en combat.
+- **Chasser les aliens :** Auger (+21 % de laser) pour les costauds, Culler (+16 % de dégâts aux aliens et +12 % d’XP) et Shrike (+10 % de dégâts laser aux aliens, +8 % d’XP) pour l’XP. Mettez une formation à bonus de destruction *avant* d’attaquer : son bonus ne compte qu’après 10 secondes.
+- **Duels :** Gemini (+12 points de pénétration) perce un bouclier, Rampart (+17 % d’absorption) fait tenir le vôtre, et Sanctum (+15 % de coque et +10 % de bouclier) encaisse les coups.
+- **Roquettes :** Ballista (+55 %) est le gros frappeur, Bodkin (+29 %) la plus douce avec un prix plus faible, et Asterism (+24 %, avec 7 % d’esquive) le paie d’un rechargement plus lent. Stiletto (+25 points de pénétration de roquettes et +13 % de coque) fait traverser un bouclier à une roquette directe, surtout une N.I.K.E., mais brûle votre bouclier (2,5 % par seconde) en combat.
 - **Honneur :** Centurion (+25 % d’honneur sur chaque destruction et chaque mission dont vous réclamez la récompense en vol) le paie d’un peu de laser, de coque et de bouclier.
 - **Encaisser les coups d’un boss ou d’un essaim :** Cordon (+95 % de bouclier), Redoubt (+38 % de bouclier qui se répare) et Sanctum.
 - **Fuir :** Gyre (+10 % de vitesse).

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Sunucular -->
 # Sunucular {#servers}
 
@@ -13,13 +13,13 @@ SpaceCorps üç oyun sunucusunda çalışır: **Helsinki** (Avrupa), **Singapore
 | Hesabın, istasyonun, geminin, eşyaların ve ödüllerin | burada | Helsinki’de |
 | Uçmak, savaşmak, madencilik, ganimet toplamak, görevler | evet | evet |
 | Karşılaştığın pilotlar | Helsinki’den uçanlar | o sunucudan uçanlar |
-| Hangar, Skylab, Montaj, Açık Artırma, mağaza, klan sayfası ve Galaksi Geçitleri | her zamanki gibi | istasyona aittir: pencere bunu söyler ve **Üsse dön** önerir |
+| Hangar, Skylab, Montaj, Açık Artırma, mağaza, klan sayfası ve Galaksi Geçitleri | her zamanki gibi | istasyona aittir: pencere bunu söyler ve **Üsse dön** (güvenli bölgeden) önerir |
 
 ## Bölgesel bir sunucudan uçuş nasıl işler {#how-a-flight-goes}
 
 1. **Oyna.** Sunucuyu listeden seç ([aşağıda](#choosing-a-server)) ve Oyna’ya bas. Ana sunucu seni bölgesel sunucuya gönderir; geminin orada, o anda istasyonunda durduğu haliyle olur.
 2. **Uç.** Her yerde olduğu gibi savaşır, madencilik yapar ve ganimet toplarsın. Kazandıkların şimdilik bölgesel sunucuda kalır: kredi, Thulium, deneyim, onur, istatistiklerin ve dronelarının, evcil hayvanlarının ve pilot becerilerinin deneyimi. Yaklaşık her **30 saniyede** bir Helsinki’ye, eve gönderilir; böylece bir şey ters giderse az şey kaybolur.
-3. **Kenetlen.** Kenetlendiğinde (**Üsse dön**, ya da bir istasyona kenetlenme) uçuş biter, kazandıklarının geri kalanı eve gönderilir ve yeniden istasyonundasın. Sıralama puanların, rütbelerin ve sıralamalar Helsinki’de hesaplanır; bu yüzden uçuş sırasında değil, kenetlendiğinde hareket ederler.
+3. **Kenetlen.** Kenetlendiğinde (güvenli bölgeden kullanılabilen **Üsse dön**, ya da bir istasyona kenetlenme) uçuş biter, kazandıklarının geri kalanı eve gönderilir ve yeniden istasyonundasın. Sıralama puanların, rütbelerin ve sıralamalar Helsinki’de hesaplanır; bu yüzden uçuş sırasında değil, kenetlendiğinde hareket ederler.
 
 Oyun kapanırsa ya da bağlantı kesilirse bölgesel sunucu seni kısa bir süre bekler, sonra uçuşu kendisi bitirir ve bir kenetlenmenin yapacağı gibi eve gönderir. Ne sahip olduğunu bilen tek yer ana sunucu olmaya devam eder: bölgesel sunucu yaptıklarını bildirir, orada seninle ilgili başka hiçbir şey değişmez.
 
@@ -38,7 +38,7 @@ Oyun kapanırsa ya da bağlantı kesilirse bölgesel sunucu seni kısa bir süre
 | [Başarımlar](/wiki/03-Mechanics/Achievements.md) | orada anlatılır |
 | [Klan zindanları](/wiki/03-Mechanics/Dungeons.md) ve Warden’lar | yalnızca Helsinki’de |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | ortaya çıkar ama bölgesel bir sunucuda hiçbir şey ödemez; ödülleri yalnızca ana sunucuda (EU) öldürüldüğünde verilir, herhangi bir sunucuda öldürülmesi ise onu adıyla anan görevlere sayılır |
-| Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), Montaj, Açık Artırma, mağaza, araştırma, klan sayfası ve Galaksi Geçitleri | istasyonda: uçuşta pencere bunu söyler ve **Üsse dön** seni oraya götürür |
+| Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), Montaj, Açık Artırma, mağaza, araştırma, klan sayfası ve Galaksi Geçitleri | istasyonda: uçuşta pencere bunu söyler ve güvenli bölgeden **Üsse dön** seni oraya götürür |
 
 ## Sunucu seçmek {#choosing-a-server}
 

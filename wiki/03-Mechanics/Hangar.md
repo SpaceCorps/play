@@ -41,7 +41,7 @@ What is yours stays yours: your ammo, your rockets and their timer, your ability
 
 The wipe keeps **every ship you own**, with a full hull and empty shields. Which ship keeps what is fitted to it is decided by the [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
 
-The one ship you lock in the Cache keeps its gear and, after the wipe, becomes your active ship; with none locked, your active ship keeps its gear. A locked ship is marked with a lock in the Hangar and can't be fitted, unfitted, converted or flown until the wipe. From season day 26 every ship card says whether the ship keeps its gear at the wipe or is stripped.
+The one ship you lock in the Cache keeps its gear and, after the wipe, becomes your active ship; with none locked, your active ship keeps its gear. A locked ship is marked with a lock in the Hangar and can't be fitted, unfitted, converted or flown while it is locked; you can unlock it in the Transport Cache before the wipe. From season day 26 every ship card says whether the ship keeps its gear at the wipe or is stripped.
 
 ## Requests From Other Tools
 

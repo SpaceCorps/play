@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar im Flug -->
 # Der Hangar im Flug {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Was dir gehört, bleibt dir: deine Munition, deine Raketen und ihr Timer, die Ab
 
 Der Wipe behält **jedes Schiff, das du besitzt**, mit voller Hülle und leeren Schilden. Welches Schiff behält, was daran ausgerüstet ist, entscheidet der [Transport-Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
 
-Das eine Schiff, das du im Cache sperrst, behält seine Ausrüstung und wird nach dem Wipe dein aktives Schiff; ist keines gesperrt, behält dein aktives Schiff seine Ausrüstung. Ein gesperrtes Schiff ist im Hangar mit einem Schloss markiert und lässt sich bis zum Wipe nicht ausrüsten, entrüsten, umbauen oder fliegen. Ab Saisontag 26 sagt jede Schiffskarte, ob das Schiff beim Wipe seine Ausrüstung behält oder abgerüstet wird.
+Das eine Schiff, das du im Cache sperrst, behält seine Ausrüstung und wird nach dem Wipe dein aktives Schiff; ist keines gesperrt, behält dein aktives Schiff seine Ausrüstung. Ein gesperrtes Schiff ist im Hangar mit einem Schloss markiert und lässt sich, solange es gesperrt ist, nicht ausrüsten, entrüsten, umbauen oder fliegen; du kannst es vor dem Wipe im Transport-Cache entsperren. Ab Saisontag 26 sagt jede Schiffskarte, ob das Schiff beim Wipe seine Ausrüstung behält oder abgerüstet wird.
 
 ## Anfragen von anderen Tools {#requests-from-other-tools}
 

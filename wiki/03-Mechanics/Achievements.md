@@ -1,32 +1,32 @@
 # Achievements
 
-Achievements are the goals of a pilot's whole career: destroy your first alien, reach level 21, hold a billion credits, live through a wipe. The game counts them for you. There are **65** of them, in **8** groups and **5** tiers. Each one pays **once per account, for good**: credits for every one, and for most of them a **title** to wear beside your name. A wipe never takes an achievement, its reward or its title back.
+Achievements are the goals of a pilot's whole career: destroy your first alien, reach level 21, hold a billion credits, live through a wipe. The game counts them for you. There are **68** of them, in **8** groups and **5** tiers. Each one pays **once per account, for good**: credits for every one, and for most of them a **title** to wear beside your name. A wipe never takes an achievement, its reward or its title back.
 
 **In one minute**
 
 - Open **Pilot › Achievements** in the station to see every goal, how far you are and what it pays.
 - The tier (Common, Uncommon, Rare, Epic or Legendary) sets the credits: the harder the goal, the higher the tier.
 - You are paid the moment you reach a goal, in flight or at the station. A card shows the achievement and its reward, and the Game Log keeps a line.
-- **5** of the 65 are hidden: the page shows them as closed cards until you unlock them. They count in the 65 and are not named here.
+- **5** of the 68 are hidden: the page shows them as closed cards until you unlock them. They count in the 68 and are not named here.
 - In the Steam build your achievements also show on your Steam profile, once you have linked your account (see below).
 
 ## Tiers and rewards
 
-The five tiers pay the same for every achievement in them, once. The table counts all 50, the hidden ones too.
+The five tiers pay the same for every achievement in them, once. The table counts all 68, the hidden ones too.
 
 | Tier | Achievements | Credits each |
 | :--- | ---: | ---: |
-| Common | 11 | 50,000 |
-| Uncommon | 13 | 150,000 |
-| Rare | 20 | 500,000 |
+| Common | 12 | 50,000 |
+| Uncommon | 14 | 150,000 |
+| Rare | 21 | 500,000 |
 | Epic | 12 | 2,000,000 |
 | Legendary | 9 | 5,000,000 |
 
-All 65 together pay **81,500,000** credits, once in a pilot's life.
+All 68 together pay **82,200,000** credits, once in a pilot's life.
 
 ## The achievements
 
-The 60 achievements that are not hidden, by group. Where a goal counts something, it counts over your whole career.
+The 63 achievements that are not hidden, by group. Where a goal counts something, it counts over your whole career.
 
 ### Combat {#group-combat}
 
@@ -46,6 +46,9 @@ The 60 achievements that are not hidden, by group. Where a goal counts something
 | Gatekeeper | Clear all five solo gates: Alpha, Beta, Gamma, Delta and Omega. | Legendary |
 | Untouchable | Clear a solo gate without losing a life. | Rare |
 | Against the Clock | Clear a solo gate in no more than its shortest time: 10, 15, 25, 35 or 50 minutes for Alpha to Omega. | Rare |
+| Surprise Package | Destroy an alien that carries a special ability. | Common |
+| Heartbreaker | Break an alien's Regenerate with a burst of damage. | Uncommon |
+| Delta Surprise | Destroy a δ alien that carries a special ability. | Rare |
 
 ### Pilot {#group-pilot}
 
@@ -136,7 +139,7 @@ A hidden achievement that is still locked is a closed card with no goal and no b
 
 ## Titles
 
-A **title** is a short line of text beside a pilot's name. 32 of the 65 achievements give one, yours for good when you unlock the achievement. Titles also come from the end of a season (your rank, the best pilot of each company and the pilot with the most PvE points) and from the game's team, such as the **Pioneer** title for every account that existed on the day the game launched on Steam.
+A **title** is a short line of text beside a pilot's name. 32 of the 68 achievements give one, yours for good when you unlock the achievement. Titles also come from the end of a season (your rank, the best pilot of each company and the pilot with the most PvE points) and from the game's team, such as the **Pioneer** title for every account that existed on the day the game launched on Steam.
 
 - You own many titles and **wear one** at a time. You choose it on your **pilot profile**, and you can take it off again.
 - Your title shows on your **profile**, in the **Rankings**, in the **Group** window and when you point at your name in the **chat**. Since 0.4.27 it also shows on the map: a small, dim line in the title's rarity colour **above the name of every pilot's ship**, yours included. A long title is cut with an ellipsis. In a crowd (more than eight pilots on the screen) only your friends, your target and the ship you selected keep theirs, so the screen stays readable. It does not show in the Target window or on the minimap.

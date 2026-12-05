@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Wipe-idővonal -->
 # Wipe-idővonal és szezonok {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ A lőszer és a harci rakéták is megmaradnak, anélkül hogy a tároló kapaci
 
 A legjobb **3 Rocket Launcher** és típusonként a legjobb **3 Extra CPU** is megmarad, anélkül hogy a tároló kapacitásából használna ([részletek](#launchers-and-cpus)).
 
+A **Prémium utalványaid** (1, 7 és 30 nap, [Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md)) is megmaradnak, bárhol is vannak, a leltárban vagy a tárolóban. Egy szabadon lévő nem foglal helyet a tárolóban.
+
 A fel nem nyitott konténereidhez, a [különleges tárgyaidhoz](/wiki/06-Items/Special-Items.md) és a címeidhez a wipe soha nem nyúl: saját táblákban élnek.
 
 ---
@@ -95,7 +97,7 @@ Amint minden alkatrész megvan, és a Chrono-Gate teljesen stabilizálva van, a 
 
 A tárolóban **egy hajót** zárolhatsz. A zárolt hajó **megtart mindent, ami rá van szerelve**, mindkét konfigurációban, a darabokba szerelt erősítőkkel, cellákkal és fúvókákkal együtt: tedd rá a legjobb felszerelésed. A wipe után ez lesz az aktív hajód.
 
-* **A zárolás végleges.** A zárolt hajót a wipe-ig nem lehet vele repülni, felszerelni, leszerelni, átalakítani vagy páncélozni, és te magad nem oldhatod fel; zárolást csak egy adminisztrátor törölhet.
+* **Újra feloldhatod.** A zárolt hajóval amíg zárolva van, nem lehet repülni, felszerelni, leszerelni, átalakítani vagy páncélozni. Nyomd meg a **Hajó feloldása** gombot a tárolóhajó kártyáján (dokkolva kell lenned), és újra közönséges hajó: a felszerelése rajta marad. A wipe előtt annyiszor zárolhatod újra, vagy zárolhatsz másik hajót, ahányszor csak akarod; az a hajó, amely a wipe érkezésekor nincs zárolva, mint bármelyik másik, lecsupaszodik, és helyette az aktív hajód tartja meg a felszerelését.
 * **Kell egy másik hajó, amivel repülsz.** A hajónak dokkolva kell lennie, nem lehet megsemmisült, és nem állhat sorban rajta átalakítás, neked pedig kell még egy hajó, amellyel tudsz repülni. Ha az aktív hajódat zárolod, a többi hajód közül a legjobb lesz az aktív, és a játék megmondja, melyik.
 * **A skinek, a drónok és a P.E.T.-ek nincsenek zárolva.** A kinézet zárolt hajón is megváltoztatható.
 * A Hangár egy lakattal jelöli a zárolt hajót, a szezon 26. napjától pedig minden hajókártya megmondja, hogy a hajó megtartja-e a felszerelését a wipe-nál, vagy lecsupaszítják.
@@ -142,7 +144,7 @@ Minden tárgynak rögzített súlya van. Egy halom ennek a súlynak és a mennyi
 
 ### A tároló befagyasztása {#confirm-lock}
 
-A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a rekeszeknek és a rakománynak: amíg be vannak fagyasztva, semmit sem lehet beletenni vagy kivenni, amíg fel nem oldod őket. Ez nem feltétel: ami a tárolóban van, befagyasztva vagy sem, átmegy a wipe-on. Semmi köze a tárolóhajó zárolásához, amely végleges.
+A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a rekeszeknek és a rakománynak: amíg be vannak fagyasztva, semmit sem lehet beletenni vagy kivenni, amíg fel nem oldod őket. Ez nem feltétel: ami a tárolóban van, befagyasztva vagy sem, átmegy a wipe-on. Semmi köze a tárolóhajó zárolásához, amelyet a **Hajó feloldása** gombbal oldhatsz fel.
 
 **FIGYELMEZTETÉS**: minden tárgy, amelyet a fenti szabályok nem tartanak meg (azon a hajón van felszerelve, amely megtartja a felszerelését, a Skylabodba van beszerelve, a tranzittárolóban van, drón, drónformáció, P.E.T. Station vagy a határokon belüli lőszer és harci rakéta), **véglegesen megsemmisül** a feketelyuk-kitörés során.
 
@@ -150,7 +152,7 @@ A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a r
 
 ## Mit állít vissza {#what-resets}
 
-* **A szezonbeli rangod.** Bekerül a szezonjaid előzményei közé (Szezon és profil › Fejlődés) a vállalatod ranglistáján elfoglalt helyezéseddel, a rangpontjaid pedig újra nulláról indulnak ([friss pontok](#fresh-points)).
+* **A szezonbeli rangod.** Bekerül a szezonjaid előzményei közé (Szezon › Fejlődés) a vállalatod ranglistáján elfoglalt helyezéseddel, a rangpontjaid pedig újra nulláról indulnak ([friss pontok](#fresh-points)).
 * **A wipe-pontok forrásai**: az idegenek kilövései, valamint a küldetések és a Dormant Knowledge átvételei, hogy újra megszerezhesd őket ([Wipe-pontok szerzése](#earning-wipe-points)). A wipe-pontjaid és a buffjaid megmaradnak.
 * **Az idegenek kilövései.** Annak a wipe-nak számítanak, amelyben vagy, az összesített számaid pedig megmaradnak.
 * **Minden tárgy, amelyet nem tartanak meg**: nyersanyag, boosterek, tartalék felszerelés, lemezek, Cluster Chunkok és a többi. A Skylabod valamelyik moduljából kivett hajtómű vagy lézer ugyanolyan tartalék, mint a többi; amelyek még be vannak szerelve, megmaradnak. Amit a wipe előbb visszaad neked (lásd alább), az ugyanolyan tárgy, mint a többi.
@@ -241,7 +243,7 @@ Az összegyűjtött WP-det állandó buffokra költheted, amelyek örökre átí
 
 ### Wipe-pontok szerzése {#earning-wipe-points}
 
-A wipe-pontok mérföldkövekből jönnek, amelyeket magad veszel át, a játékban a **Szezon és profil › WP-források** alatt. Egy átvétel minden olyan mérföldkövet felvesz, amelyet elértél, de még nem vettél át. **A források minden wipe-nál újra indulnak**, így minden szezonban újra megszerezheted őket; a wipe-pontjaid és a megvásárolt buffjaid megmaradnak.
+A wipe-pontok mérföldkövekből jönnek, amelyeket magad veszel át, a játékban a **Szezon › WP-források** alatt. Egy átvétel minden olyan mérföldkövet felvesz, amelyet elértél, de még nem vettél át. **A források minden wipe-nál újra indulnak**, így minden szezonban újra megszerezheted őket; a wipe-pontjaid és a megvásárolt buffjaid megmaradnak.
 
 **Idegenkilövések.** Az öt idegen mindegyike rögzített számú wipe-pontot fizet kilövései minden blokkja, egy mérföldkő után, wipe-onként és idegenenként legfeljebb 50 mérföldkőig. Az 50. mérföldkő utáni kilövések a wipe-ig már semmit sem fizetnek, utána pedig a számolás nulláról indul:
 

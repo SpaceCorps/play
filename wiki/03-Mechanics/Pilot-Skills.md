@@ -21,7 +21,7 @@ A new pilot is not at full strength. At level 1 a laser and a rocket do less tha
 - **Your rocket at level 1**: It deals 100% of its damage and is a dud 10% of the time, so 90% of the damage the item pages list
 - **Dodging**: Every pilot's ship dodges 3% of the hits that can be dodged, before any skill or formation adds to it
 - **Hull tier**: The rarity of your ship sets it, as the table below shows. The size of your hold and the XP of Heft follow it
-- **Hold**: It counts the resource units you pick up after you launch, up to the size its hull tier gives it. It is full from 90% of that, and a full hold makes Heft pay ×1.5. Nothing is ever refused
+- **Hold**: It counts the resource units you pick up during a flight, up to the size its hull tier gives it. It is full from 90% of that, and a full hold makes Heft pay ×1.5. Nothing is ever refused
 - **Hourly soft cap**: Most stats pay full XP only up to a cap an hour, counted in the stat's own unit over the UTC clock hour. Above it an event pays 25% of its XP
 - **Training**: The XP of a skill also pays 10% of itself to its attribute. An attribute at level 100 trains its skills 25% faster than at level 1
 - **Wipe Points**: A stat pays Wipe Points once ever, the first time it reaches level 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, so 77 for a stat that reaches level 100. Claim them on the Season page

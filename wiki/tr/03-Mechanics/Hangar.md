@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar -->
 # Uçuşta Hangar {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Senin olan senin kalır: cephanen, roketlerin ve zamanlayıcıları, yetenekleri
 
 Sıfırlama **sahip olduğun her gemiyi** gövdesi dolu ve kalkanı boş olarak korur. Hangi geminin üzerindekini koruduğuna [Nakliye Deposu](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) karar verir.
 
-Depoda kilitlediğin tek gemi teçhizatını korur ve sıfırlamadan sonra aktif geminin olur; hiçbiri kilitli değilse aktif geminin teçhizatını korur. Kilitli bir gemi Hangar’da bir kilitle işaretlenir ve sıfırlamaya kadar donatılamaz, söküp alınamaz, dönüştürülemez ya da uçurulamaz. Sezonun 26. gününden itibaren her gemi kartı, geminin sıfırlamada teçhizatını koruyup korumadığını ya da boşaltılıp boşaltılmadığını söyler.
+Depoda kilitlediğin tek gemi teçhizatını korur ve sıfırlamadan sonra aktif geminin olur; hiçbiri kilitli değilse aktif geminin teçhizatını korur. Kilitli bir gemi Hangar’da bir kilitle işaretlenir ve kilitliyken donatılamaz, söküp alınamaz, dönüştürülemez ya da uçurulamaz; sıfırlamadan önce Nakliye Deposu’ndan kilidini açabilirsin. Sezonun 26. gününden itibaren her gemi kartı, geminin sıfırlamada teçhizatını koruyup korumadığını ya da boşaltılıp boşaltılmadığını söyler.
 
 ## Diğer araçlardan gelen istekler {#requests-from-other-tools}
 

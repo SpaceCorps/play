@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangár -->
 # A hangár repülés közben {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Ami a tiéd, a tiéd marad: a lőszered, a rakétáid és az időzítőjük, a k
 
 A wipe **minden hajódat** megtartja, teljes hajótesttel és üres pajzzsal. Hogy melyik hajó tartja meg a rászerelt felszerelést, azt a [tranzittároló](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) dönti el.
 
-Az az egy hajó, amelyet a tárolóban zárolsz, megtartja a felszerelését, és a wipe után az aktív hajód lesz; ha egy sincs zárolva, az aktív hajód tartja meg a felszerelését. A zárolt hajót a Hangár lakattal jelöli, és a wipe-ig nem lehet felszerelni, leszerelni, átalakítani vagy repülni vele. A szezon 26. napjától minden hajókártya megmondja, hogy a hajó megtartja-e a felszerelését a wipe-nál, vagy lecsupaszítják.
+Az az egy hajó, amelyet a tárolóban zárolsz, megtartja a felszerelését, és a wipe után az aktív hajód lesz; ha egy sincs zárolva, az aktív hajód tartja meg a felszerelését. A zárolt hajót a Hangár lakattal jelöli, és amíg zárolva van, nem lehet felszerelni, leszerelni, átalakítani vagy repülni vele; a wipe előtt a tranzittárolóban feloldhatod. A szezon 26. napjától minden hajókártya megmondja, hogy a hajó megtartja-e a felszerelését a wipe-nál, vagy lecsupaszítják.
 
 ## Más eszközökből érkező kérések {#requests-from-other-tools}
 

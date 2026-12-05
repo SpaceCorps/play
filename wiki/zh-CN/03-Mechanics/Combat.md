@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: 战斗 -->
 # 战斗机制 {#combat-mechanics}
 
@@ -31,7 +31,7 @@
 
 最后，应用全局倍率（例如生效中的增益，比如 Laser Damage Booster 的 +10%，或 x2、x3、x4 这样的激光弹药倍率），得到最终伤害输出：
 - 公式：`FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- 正在使用的[无人机编队](/wiki/03-Mechanics/Formations.md)可能会再乘一次：例如 Auger 激光伤害 +21%，Gyre −11%，对外星人则是 Culler +12%（是单独的系数，不属于增益的百分比）。
+- 正在使用的[无人机编队](/wiki/03-Mechanics/Formations.md)可能会再乘一次：例如 Auger 激光伤害 +21%，Gyre −11%，对外星人则是 Culler +16%（是单独的系数，不属于增益的百分比）。
 - 飞行员的[激光技术](#laser-tech)会再对齐射乘一次：基础伤害，以及随之而来的暴击固定伤害。
 - **Siphon Battery** 弹药的倍率是 x1，但作用对象不同：它的伤害只从目标的护盾中扣除（无论吸收率多少，都绝不会伤及船体），并转入你自己的护盾，最高不超过你的护盾上限。见[激光与弹药](/wiki/06-Items/Lasers.md)。
 - **Dark Matter Ammo**（0.5.0）改变了齐射本身：Dark Matter Ammo I 的倍率（x1.5 到 x5）每次齐射重新抽取，Dark Matter Ammo II 以 x6 命中，但每 1.5 秒才一次，并把目标护盾所承受伤害的四分之一还给你。**Antimatter Battery** 弹药穿透目标吸收率的 20%。参见[Antimatter 与 Dark Matter 弹药](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo)。
@@ -125,7 +125,7 @@ Seeker 和 Goombah 从不主动挑起战斗。它们会转向击中自己的飞�
 - **护盾穿透**来自单体火箭（10% 至 35%）以及 x3 和 x4 激光弹药（5% 和 10%）；外星人没有穿透。吸收率超过 100% 的舰船（比如 112%），能让护盾整次承受穿透不超过超出部分（这里是 12%）的攻击。射手激光上的 Penetration Amp（每个槽位 +7% 至 +25%）和无人机编队也会加进来，总和没有上限。
 - 护盾值不足以承担其份额时，差额会转给 HP；如果护盾完全耗尽，剩余的全部伤害的 **100%** 都会打在 HP 上。
 - 外星人没有吸收率属性：它们的护盾承受每次攻击的 80%（再减去该次攻击的穿透），船体承受其余部分。Deep Void 的生物是例外：它们的护盾承受 90%。
-- **无人机编队。** Rampart 把你的吸收率提高 17%（Shrike 降低 10%），Asterism 让每次对你的直接命中都有 7% 的几率完全不造成伤害（会浮现“未命中”），其余命中照常由护盾和船体分摊。Gemini（+15 点）会给你自己的弹药和直接命中火箭增加穿透，Stiletto（火箭穿透 +35 点）只给直接命中火箭，总和没有上限（[无人机编队](/wiki/03-Mechanics/Formations.md)）。对激光来说，它的增幅器也计入其中。
+- **无人机编队。** Rampart 把你的吸收率提高 17%（Shrike 降低 10%），Asterism 让每次对你的直接命中都有 7% 的几率完全不造成伤害（会浮现“未命中”），其余命中照常由护盾和船体分摊。Gemini（+12 点）会给你自己的弹药和直接命中火箭增加穿透，Stiletto（火箭穿透 +25 点）只给直接命中火箭，总和没有上限（[无人机编队](/wiki/03-Mechanics/Formations.md)）。对激光来说，它的增幅器也计入其中。
 
 ### 2. 安全区免疫 {#2-safe-zone-immunity}
 

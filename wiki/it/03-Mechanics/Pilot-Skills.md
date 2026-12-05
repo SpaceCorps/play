@@ -23,7 +23,7 @@ Un pilota nuovo non è a piena forza. Al livello 1 un laser e un razzo fanno men
 - **Il tuo razzo al livello 1**: Fa il 100% del suo danno ed è un fallimento il 10% delle volte, quindi il 90% del danno indicato dalle pagine degli oggetti
 - **Schivata**: La nave di ogni pilota schiva il 3% dei colpi che si possono schivare, prima che qualsiasi competenza o formazione vi aggiunga
 - **Livello dello scafo**: La rarità della tua nave lo fissa, come mostra la tabella qui sotto. La dimensione della tua stiva e gli XP della Massa lo seguono
-- **Stiva**: Conta le unità di risorse che raccogli dopo il lancio, fino alla dimensione che le dà il suo livello dello scafo. È piena a partire dal 90% di questo, e una stiva piena fa pagare la Massa ×1,5. Nulla viene mai rifiutato
+- **Stiva**: Conta le unità di risorse che raccogli durante un volo, fino alla dimensione che le dà il suo livello dello scafo. È piena a partire dal 90% di questo, e una stiva piena fa pagare la Massa ×1,5. Nulla viene mai rifiutato
 - **Limite orario morbido**: La maggior parte delle statistiche paga l’XP piena solo fino a un limite orario, contato nell’unità propria della statistica sull’ora dell’orologio UTC. Oltre, un evento paga il 25% della sua XP
 - **Allenamento**: L’XP di una competenza paga anche il 10% di sé al suo attributo. Un attributo al livello 100 allena le sue competenze il 25% più in fretta che al livello 1
 - **Punti reset**: Una statistica paga punti reset una sola volta, la prima volta che raggiunge il livello 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, quindi 77 per una statistica che raggiunge il livello 100. Riscuotili nella pagina Stagione

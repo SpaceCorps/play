@@ -189,43 +189,43 @@ The Siphon Battery is ammo for stealing shields instead of breaking hulls. It de
 
 ## Shield Penetration of a Laser Hit
 
-Every laser hit takes points off your target's absorbance, from up to three sources that add up: your **ammo** (Ultra Core 5%, Experimental Fusion Core 10%, Antimatter Battery 20%), your **Penetration Amps** and a **drone formation** (Gemini +15%; [Drone Formations](/wiki/03-Mechanics/Formations.md)). **Nothing caps the total** (a direct rocket adds its own penetration and the formation's the same way: [Rockets](/wiki/06-Items/Rockets.md)). The shields then take the target's absorbance less the penetration of the hit, and the hull takes the rest ([Shield Mechanics](/wiki/03-Mechanics/Shields.md#shield-penetration)).
+Every laser hit takes points off your target's absorbance, from up to three sources that add up: your **ammo** (Ultra Core 5%, Experimental Fusion Core 10%, Antimatter Battery 20%), your **Penetration Amps** and a **drone formation** (Gemini +12%; [Drone Formations](/wiki/03-Mechanics/Formations.md)). **Nothing caps the total** (a direct rocket adds its own penetration and the formation's the same way: [Rockets](/wiki/06-Items/Rockets.md)). The shields then take the target's absorbance less the penetration of the hit, and the hull takes the rest ([Shield Mechanics](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
 - **Your amps count as the mean of your lasers.** A volley is one hit, so the game adds up the penetration of each laser's amps (the lasers in your drones count too) and takes the mean over your lasers, each weighing by its damage, as it does for the critical chance. Three Penetration Amp IV in every laser of three slots make 75% (four in every Helios Beam make 100%); one Penetration Amp IV in one laser of thirteen makes about 1.9%. A Wraith has 13 laser slots, so 39 amp slots with lasers of three and 52 with Helios Beams, and every one must be filled to reach 75% (100% with Helios Beams).
 - **The Hangar shows it.** The combat stats of the Hangar have a **Penetration** tile on every ship, with the figure of the laser amps of the configuration it shows (0.0% without a Penetration Amp); ammo and formation are not in it. The **Ship window** in flight has a **Penetration** chip at the end of its bottom row (the Config and Speed chips show only an icon and a number to make room): it shows the total of a laser hit, your amps, the formation you wear and the ammo you fire, added up as you change them, and its tip lists the three parts.
-- **The best laser makes 100% on x4, 110% on Antimatter, with three amps in every laser.** An Experimental Fusion Core (10%), a Gemini (15%) and three Penetration Amp IV in every laser (75%) make 100%; an Antimatter Battery (20%) in its place makes 110%, at x3 damage instead of x4. A Helios Beam has a fourth slot: four Penetration Amp IV in every Helios Beam, with the Fusion Core and the Gemini, make 125%, more than any shield has to give.
-- **A Forge buff on a Penetration Amp IV counts.** A Penetration Amp is forgeable like the other amps, and its one buff multiplies the penetration: an Ascendant buff (+9% to +15%) makes a Penetration Amp IV 27.3 to 28.8 points instead of 25. In the best build, three Ascendant ones add up to 111%, and every point of it counts.
+- **The best laser makes 97% on x4, 107% on Antimatter, with three amps in every laser.** An Experimental Fusion Core (10%), a Gemini (12%) and three Penetration Amp IV in every laser (75%) make 97%; an Antimatter Battery (20%) in its place makes 107%, at x3 damage instead of x4. A Helios Beam has a fourth slot: four Penetration Amp IV in every Helios Beam, with the Fusion Core and the Gemini, make 122%, more than any shield has to give.
+- **A Forge buff on a Penetration Amp IV counts.** A Penetration Amp is forgeable like the other amps, and its one buff multiplies the penetration: an Ascendant buff (+9% to +15%) makes a Penetration Amp IV 27.3 to 28.8 points instead of 25. In the best build, three Ascendant ones add up to 108%, and every point of it counts.
 
 | Laser volley | Ammo | Amps (3 slots) | Formation | Total |
 |---|---|---|---|---|
 | Experimental Fusion Core alone | 10% | – | – | **10%** |
-| Fusion Core + Gemini (the best before the Penetration Amps) | 10% | – | 15% | **25%** |
+| Fusion Core + Gemini (the best before the Penetration Amps) | 10% | – | 12% | **22%** |
 | Fusion Core + 3 Penetration Amp I | 10% | 21% | – | **31%** |
 | Fusion Core + 3 Penetration Amp II | 10% | 45% | – | **55%** |
 | Fusion Core + 3 Penetration Amp III | 10% | 60% | – | **70%** |
 | Fusion Core + 3 Penetration Amp IV | 10% | 75% | – | **85%** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (the best for every day) | 5% | 75% | 15% | **95%** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (the best laser) | 10% | 75% | 15% | **100%** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (the best for every day) | 5% | 75% | 12% | **92%** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (the best laser) | 10% | 75% | 12% | **97%** |
 
 What that does to the target's shields: each cell is the share of one hit that **the shields take / the hull takes**.
 
-| Defender (absorbance) | No amps | Fusion Core alone (10%) | Fusion Core + Gemini (25%) | Fusion Core + 3 Penetration Amp IV (85%) | The best laser (100%) |
+| Defender (absorbance) | No amps | Fusion Core alone (10%) | Fusion Core + Gemini (22%) | Fusion Core + 3 Penetration Amp IV (85%) | The best laser (97%) |
 |---|---|---|---|---|---|
-| Light Shield Core, no cell (45%) | 45 / 55 | 35 / 65 | 20 / 80 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core, no cell (55%) | 55 / 45 | 45 / 55 | 30 / 70 | 0 / 100 | 0 / 100 |
-| Light Shield Core + Absorption Shield Cell IV (57%) | 57 / 43 | 47 / 53 | 32 / 68 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 48 / 52 | 0 / 100 | 0 / 100 |
-| The best shield out of the box (91%) | 91 / 9 | 81 / 19 | 66 / 34 | 6 / 94 | 0 / 100 |
-| The best shield, Ascendant Forge (top roll) and 44 Season Store levels (109%) | 100 / 0 | 99 / 1 | 84 / 16 | 24 / 76 | 9 / 91 |
-| The best shield, Ascendant Forge (top roll) and the Season Store at its limit (114.7%) | 100 / 0 | 100 / 0 | 90 / 10 | 30 / 70 | 15 / 85 |
-| Any alien (80%) | 80 / 20 | 70 / 30 | 55 / 45 | 0 / 100 | 0 / 100 |
+| Light Shield Core, no cell (45%) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core, no cell (55%) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
+| Light Shield Core + Absorption Shield Cell IV (57%) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
+| The best shield out of the box (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
+| The best shield, Ascendant Forge (top roll) and 44 Season Store levels (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
+| The best shield, Ascendant Forge (top roll) and the Season Store at its limit (114.7%) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
+| Any alien (80%) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
 
-The best laser empties every shield core, with its best cell or none, and a Heavy Shield Core with three Capacity cells too (the hull takes the whole hit); the best shield keeps 0% of every hit (9% with the buffs). A rocket on its own never empties a shield (35% at most), but a Lancet III or a Rivet III with a Stiletto (70%) does.
+The best laser empties every shield core, with its best cell or none, and a Heavy Shield Core with three Capacity cells too (the hull takes the whole hit); the best shield keeps 0% of every hit (12% with the buffs). A rocket on its own never empties a shield (35% at most), but a Lancet III or a Rivet III with a Stiletto (60%) does.
 
 ### When is a Penetration Amp worth a slot? {#when-is-a-penetration-amp-worth-a-slot}
 
-**A Penetration Amp counters absorbance, and the higher it is, the more: against a small-hulled ship at about 108% (Season Store, Forge and Rampart builds) a Penetration loadout kills about 12 times faster than the best plain one, and against the best shield out of the box (91%) a trio of Penetration Amps takes about 47% less time than a trio of Crit Amps of the same tier. Against aliens it gains about 18% on a Phantasm or a Goombah with a Gemini and nothing on a Seeker, a Bulwark or a Crystalys.**
+**A Penetration Amp counters absorbance, and the higher it is, the more: against a small-hulled ship at about 108% (Season Store, Forge and Rampart builds) a Penetration loadout kills about 12 times faster than the best plain one, and against the best shield out of the box (91%) a trio of Penetration Amps takes about 47% less time than a trio of Crit Amps of the same tier. Against aliens it gains about 21% on a Phantasm or a Goombah with a Gemini and nothing on a Seeker, a Bulwark or a Crystalys.**
 
 - **It gives no damage.** On a Helios Beam, three Penetration Amp IV make 158 damage a volley (x1 ammo, the mean of the roll and the crits), where three Damage Amp IV make 342 and three Crit Amp IV 416: half of the first and not much over a third of the second. What it buys back is the shield's share, so it pays most where the hull is small next to the shield and the absorbance is high; against a Wraith or an Ironclad on the best shield out of the box, whose big hull holds longer, it gains up to 32%, and an Ironclad whose shields are buffed past 100% is still best met with a plain Crit set.
-- **Aliens.** Their shields take 80% of a hit less your penetration (90% for the creatures of the Deep Void), and the best laser (100%) pierces them whole, so it works on them too: a Penetration Amp is in the best loadout against a Phantasm or a Goombah when you wear a Gemini (it gains about 18%). Against a Seeker, a Bulwark or a Crystalys a set of Crit Amps of the tier kills as fast or faster.
+- **Aliens.** Their shields take 80% of a hit less your penetration (90% for the creatures of the Deep Void), and the best laser (97%) pierces them whole, so it works on them too: a Penetration Amp is in the best loadout against a Phantasm or a Goombah when you wear a Gemini (it gains about 21%). Against a Seeker, a Bulwark or a Crystalys a set of Crit Amps of the tier kills as fast or faster.
 - **What it costs.** Each Penetration Amp IV takes 4 Dark Matter Plates (20 Dark Matter), like every tier IV amp, so a Wraith that fills its 52 slots needs 208 plates, 1,040 Dark Matter.

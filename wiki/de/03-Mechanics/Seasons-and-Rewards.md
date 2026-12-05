@@ -101,7 +101,7 @@ Der Bericht bietet dir auch an, deine nächste Welt zu wählen, falls du das noc
 
 ## Dein Saisonverlauf {#season-history}
 
-**Saison & Profil › Fortschritt** führt für jeden Wipe, den du geflogen bist, eine Zeile, die neueste zuerst: die Nummer und die Daten der Saison, deinen Rang und Platz (12 / 88), deine PvE-Punkte und, in einem breiten Fenster, deine PvP-Punkte, gewonnene Level und Abschüsse. Ein Klick auf eine Zeile öffnet ihre Details mit den Credits und dem Thulium, die du behalten und verloren hast, deinen Belohnungen und deinen Zahlen, und **Bericht öffnen** holt den Saisonbericht dieser Saison zurück. Die Wipes vor dieser Seite stehen als je eine Zeile unter „Frühere Wipes“.
+**Saison › Fortschritt** führt für jeden Wipe, den du geflogen bist, eine Zeile, die neueste zuerst: die Nummer und die Daten der Saison, deinen Rang und Platz (12 / 88), deine PvE-Punkte und, in einem breiten Fenster, deine PvP-Punkte, gewonnene Level und Abschüsse. Ein Klick auf eine Zeile öffnet ihre Details mit den Credits und dem Thulium, die du behalten und verloren hast, deinen Belohnungen und deinen Zahlen, und **Bericht öffnen** holt den Saisonbericht dieser Saison zurück. Die Wipes vor dieser Seite stehen als je eine Zeile unter „Frühere Wipes“.
 
 ## Die Obergrenzen {#the-caps-and-your-rewards}
 

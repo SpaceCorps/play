@@ -29,7 +29,7 @@ Every volley has a chance to be a Critical Hit.
 
 Finally, global multipliers (such as active boosters, for example a Laser Damage Booster's +10%, or laser ammunition multipliers like x2, x3, x4) are applied to obtain the final damage output:
 - Formula: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- A worn [drone formation](/wiki/03-Mechanics/Formations.md) can multiply the result once more: for example Auger +21% laser damage, Gyre −11%, and against aliens Culler +12% (a separate factor, not part of the booster percent).
+- A worn [drone formation](/wiki/03-Mechanics/Formations.md) can multiply the result once more: for example Auger +21% laser damage, Gyre −11%, and against aliens Culler +16% (a separate factor, not part of the booster percent).
 - A pilot's [Laser tech](#laser-tech) multiplies the volley once more: the base damage, and the fixed damage of a critical hit with it.
 - **Siphon Battery** ammo has the x1 multiplier but a different target: its damage comes out of the target's shield alone (never the hull, whatever the absorbance) and goes into your own shield, up to your maximum. See [Lasers & Ammo](/wiki/06-Items/Lasers.md).
 - **Dark Matter Ammo** (0.5.0) changes the volley itself: Dark Matter Ammo I draws its multiplier (x1.5 to x5) for every volley, and Dark Matter Ammo II hits for x6 once every 1.5 seconds and gives you a quarter of the damage your target's shield took. **Antimatter Battery** ammo pierces 20% of the target's absorbance. See [Antimatter and Dark Matter ammo](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -123,7 +123,7 @@ Incoming damage is divided between shields and hitpoints by your ship's **Averag
 - **Shield penetration** comes from direct rockets (10 to 35%) and the x3 and x4 laser ammo (5% and 10%); aliens have none. A ship over 100% (112%, say) holds a whole hit against penetration up to the difference (12% there). The Penetration Amps of the shooter's lasers (+7% to +25% a slot) and a drone formation add to it, and nothing caps the total.
 - A shield too low for its share passes the difference to HP; if shields are fully depleted, **100%** of all remaining damage hits HP.
 - Aliens have no absorbance stat: their shields take 80% of each hit (less the hit's penetration), their hull the rest. The creatures of the Deep Void are the exception: their shields take 90%.
-- **Drone formations.** Rampart raises your absorbance by 17% (Shrike lowers it by 10%), and Asterism gives every direct hit on you a 7% chance to do no damage at all (a floating "Miss" shows), and the hits that land are split between shield and hull as usual. Gemini (+15 points) adds penetration to your own ammo and direct rockets, and Stiletto (+35 points of rocket penetration) to direct rockets alone, with no cap ([Drone Formations](/wiki/03-Mechanics/Formations.md)). For a laser its amps count too.
+- **Drone formations.** Rampart raises your absorbance by 17% (Shrike lowers it by 10%), and Asterism gives every direct hit on you a 7% chance to do no damage at all (a floating "Miss" shows), and the hits that land are split between shield and hull as usual. Gemini (+12 points) adds penetration to your own ammo and direct rockets, and Stiletto (+25 points of rocket penetration) to direct rockets alone, with no cap ([Drone Formations](/wiki/03-Mechanics/Formations.md)). For a laser its amps count too.
 
 ### 2. Safe Zone Immunity
 

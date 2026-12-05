@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar -->
 # Le hangar en vol {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Ce qui est à vous reste à vous : vos munitions, vos roquettes et leur minuteu
 
 La réinitialisation garde **tous les vaisseaux que vous possédez**, avec la coque entière et les boucliers vides. Quel vaisseau garde ce qui y est monté, c’est la [cache de transport](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) qui le décide.
 
-Le vaisseau que vous verrouillez dans la cache garde son équipement et, après la réinitialisation, devient votre vaisseau actif ; si aucun n’est verrouillé, votre vaisseau actif garde son équipement. Un vaisseau verrouillé est marqué d’un cadenas dans le Hangar et ne peut être ni équipé, ni déséquipé, ni converti, ni piloté jusqu’à la réinitialisation. À partir du jour 26 de la saison, chaque carte de vaisseau indique s’il garde son équipement à la réinitialisation ou s’il en est dépouillé.
+Le vaisseau que vous verrouillez dans la cache garde son équipement et, après la réinitialisation, devient votre vaisseau actif ; si aucun n’est verrouillé, votre vaisseau actif garde son équipement. Un vaisseau verrouillé est marqué d’un cadenas dans le Hangar et ne peut être ni équipé, ni déséquipé, ni converti, ni piloté tant qu’il est verrouillé ; vous pouvez le déverrouiller dans la cache de transport avant la réinitialisation. À partir du jour 26 de la saison, chaque carte de vaisseau indique s’il garde son équipement à la réinitialisation ou s’il en est dépouillé.
 
 ## Requêtes provenant d’autres outils {#requests-from-other-tools}
 

@@ -39,11 +39,11 @@
 
 | 容器 | 里面有什么 | 适合 | 重置时关闭 | 保底 | 最稀有的奖励 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **标本库 (Specimen Vault)** | 什么都有一点：信用点、Thulium、弹药、火箭、装备、板材、Dark Matter、增益和颜色 | 任何飞行员 | 从赛季第 30 天起 | 10 次开启内必出 稀有 或更高等级的奖励 | 60,000 Thulium; 12,000,000 信用点：各 0.100% |
-| **铸造坩埚 (Foundry Crucible)** | 弹药、火箭、激光、增幅器、护盾电池、推进器和装备，以及 5 艘飞船 | 等级 5 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 飞船：Wraith：0.020% |
-| **色彩档案库 (Chroma Archive)** | 只有外观：皮肤、颜色、尾焰效果和光环 | 任何飞行员 | 保持开放 | 12 次开启内必出 史诗 或更高等级的奖励 | Crystal Ice; Comet; Halo：各 0.667% |
+| **标本库 (Specimen Vault)** | 什么都有一点：信用点、Thulium、弹药、火箭、装备、板材、Dark Matter、增益和颜色 | 任何飞行员 | 从赛季第 30 天起 | 10 次开启内必出 稀有 或更高等级的奖励 | 30 Day Premium Voucher：0.020% |
+| **铸造坩埚 (Foundry Crucible)** | 弹药、火箭、激光、增幅器、护盾电池、推进器和装备，以及 5 艘飞船 | 等级 5 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 飞船：Wraith; Rocket Launcher II：各 0.020% |
+| **色彩档案库 (Chroma Archive)** | 只有外观：皮肤、颜色、尾焰效果和光环 | 任何飞行员 | 保持开放 | 12 次开启内必出 史诗 或更高等级的奖励 | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity：各 0.286% |
 | **勘测罐 (Survey Canister)** | Skylab 矿石、板材、Dark Matter、Cluster Chunks 和 Thulium | Skylab 核心 10 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 32 × Dark Matter Plate; 50,000 Thulium：各 0.150% |
-| **试剂架 (Reagent Rack)** | 增益、EMP Charges、Energetic Walls 和弹药 | 等级 4 及以上 | 从赛季第 30 天起 | 10 次开启内必出 稀有 或更高等级的奖励 | **全光谱**; Cloaking CPU L：各 0.100% |
+| **试剂架 (Reagent Rack)** | 增益、EMP Charges、Energetic Walls 和弹药 | 等级 4 及以上 | 从赛季第 30 天起 | 10 次开启内必出 稀有 或更高等级的奖励 | 30 Day Premium Voucher：0.020% |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@
 
 | 等级 | 概率 | 包含的奖励 |
 | :--- | ---: | ---: |
-| 普通 | 38.000% | 9 |
-| 优秀 | 38.000% | 8 |
+| 普通 | 38.000% | 10 |
+| 优秀 | 38.000% | 10 |
 | 稀有 | 17.000% | 8 |
-| 史诗 | 5.500% | 5 |
-| 神话 | 1.300% | 4 |
-| 传说 | 0.200% | 2 |
+| 史诗 | 5.500% | 7 |
+| 神话 | 1.300% | 5 |
+| 传说 | 0.200% | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@
 
 | 等级 | 奖励 | 概率 |
 | :--- | :--- | ---: |
-| 普通 | 50,000 信用点 | 5.000% |
-| 普通 | 250 Thulium | 4.000% |
-| 普通 | 10,000 × Standard Battery | 4.000% |
-| 普通 | 500 × Advanced Plasma | 4.000% |
-| 普通 | 250 × Ultra Core | 3.000% |
-| 普通 | **火箭架 I**: 4 选 1，各 100 个，概率相同：Ember I, Lancet I, Rivet I, Scatter I | 6.000% |
-| 普通 | **锻造粉尘**: 1,500 × Daraxium + 1,500 × Nyxite | 3.000% |
-| 普通 | 4,000 × Ship Fragment | 3.000% |
-| 普通 | 1 小时 Experience Booster | 6.000% |
-| 优秀 | 150,000 信用点 | 6.000% |
-| 优秀 | 750 Thulium | 6.000% |
-| 优秀 | 750 × Ultra Core | 4.500% |
-| 优秀 | 340 × Experimental Fusion Core | 4.000% |
-| 优秀 | **火箭架 II**: 4 选 1，各 190 个，概率相同：Ember II, Lancet II, Rivet II, Scatter II | 6.000% |
-| 优秀 | 10 × Velkonite Reinforced Plate | 4.000% |
-| 优秀 | 1 小时 Laser Damage Booster I | 4.000% |
-| 优秀 | **颜色样品**: 11 选 1，概率相同：Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3.500% |
+| 普通 | 50,000 信用点 | 4.868% |
+| 普通 | 250 Thulium | 3.895% |
+| 普通 | 10,000 × Standard Battery | 3.895% |
+| 普通 | 500 × Advanced Plasma | 3.895% |
+| 普通 | 250 × Ultra Core | 2.921% |
+| 普通 | **火箭架 I**: 4 选 1，各 100 个，概率相同：Ember I, Lancet I, Rivet I, Scatter I | 5.842% |
+| 普通 | **锻造粉尘**: 1,500 × Daraxium + 1,500 × Nyxite | 2.921% |
+| 普通 | 4,000 × Ship Fragment | 2.921% |
+| 普通 | 1 小时 Experience Booster | 5.842% |
+| 普通 | 10 × Echo Shard | 1.000% |
+| 优秀 | 150,000 信用点 | 5.763% |
+| 优秀 | 750 Thulium | 5.763% |
+| 优秀 | 750 × Ultra Core | 4.323% |
+| 优秀 | 340 × Experimental Fusion Core | 3.842% |
+| 优秀 | **火箭架 II**: 4 选 1，各 190 个，概率相同：Ember II, Lancet II, Rivet II, Scatter II | 5.763% |
+| 优秀 | 10 × Velkonite Reinforced Plate | 3.842% |
+| 优秀 | 1 小时 Laser Damage Booster I | 3.842% |
+| 优秀 | **颜色样品**: 11 选 1，概率相同：Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3.362% |
+| 优秀 | 25 × Echo Shard | 1.000% |
+| 优秀 | 20 × Lattice Shard | 0.500% |
 | 稀有 | 400,000 信用点 | 2.500% |
 | 稀有 | 2,000 Thulium | 2.500% |
 | 稀有 | 10 × Dark Matter | 1.500% |
@@ -116,17 +119,21 @@
 | 稀有 | 9 × Orvium Reinforced Plate | 1.500% |
 | 稀有 | 4 小时 Laser Damage Booster I | 1.500% |
 | 稀有 | **一件 II 阶部件**: 4 选 1，概率相同：Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4.000% |
-| 史诗 | 1,200,000 信用点 | 1.200% |
-| 史诗 | 6,000 Thulium | 1.200% |
-| 史诗 | 30 × Dark Matter | 0.900% |
-| 史诗 | 26 × Orvium Reinforced Plate | 0.900% |
-| 史诗 | **一件 III 阶部件**: 5 选 1，概率相同：Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1.300% |
-| 神话 | 18,000 Thulium | 0.400% |
-| 神话 | 12 × Dark Matter Plate | 0.300% |
-| 神话 | Helios Beam | 0.300% |
-| 神话 | **一个 IV 阶增幅器**: 3 选 1，概率相同：Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.300% |
-| 传说 | 60,000 Thulium | 0.100% |
-| 传说 | 12,000,000 信用点 | 0.100% |
+| 史诗 | 1,200,000 信用点 | 1.123% |
+| 史诗 | 6,000 Thulium | 1.124% |
+| 史诗 | 30 × Dark Matter | 0.843% |
+| 史诗 | 26 × Orvium Reinforced Plate | 0.843% |
+| 史诗 | **一件 III 阶部件**: 5 选 1，概率相同：Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1.217% |
+| 史诗 | Heartshard | 0.100% |
+| 史诗 | 1 Day Premium Voucher | 0.250% |
+| 神话 | 18,000 Thulium | 0.382% |
+| 神话 | 12 × Dark Matter Plate | 0.286% |
+| 神话 | Helios Beam | 0.286% |
+| 神话 | **一个 IV 阶增幅器**: 3 选 1，概率相同：Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.286% |
+| 神话 | 7 Day Premium Voucher | 0.060% |
+| 传说 | 60,000 Thulium | 0.090% |
+| 传说 | 12,000,000 信用点 | 0.090% |
+| 传说 | 30 Day Premium Voucher | 0.020% |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@
 | 普通 | 45.000% | 6 |
 | 优秀 | 30.000% | 7 |
 | 稀有 | 16.000% | 6 |
-| 史诗 | 6.500% | 6 |
-| 神话 | 2.200% | 5 |
-| 传说 | 0.300% | 2 |
+| 史诗 | 6.500% | 7 |
+| 神话 | 2.200% | 7 |
+| 传说 | 0.300% | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@
 | 稀有 | **一件 II 阶部件**: 4 选 1，概率相同：Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4.500% |
 | 稀有 | **一个 III 阶增幅器**: 3 选 1，概率相同：Damage Amp III, Crit Amp III, Penetration Amp III | 3.500% |
 | 稀有 | 飞船：Paragon | 0.100% |
-| 史诗 | **一个 III 阶电池或推进器**: 4 选 1，概率相同：Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3.000% |
-| 史诗 | Starfire-III | 1.200% |
-| 史诗 | Heavy Shield Core | 1.200% |
-| 史诗 | Cloaking CPU M | 1.000% |
+| 史诗 | **一个 III 阶电池或推进器**: 4 选 1，概率相同：Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2.813% |
+| 史诗 | Starfire-III | 1.125% |
+| 史诗 | Heavy Shield Core | 1.125% |
+| 史诗 | Cloaking CPU M | 0.937% |
 | 史诗 | 飞船：Storm | 0.050% |
 | 史诗 | 飞船：Ironclad | 0.050% |
-| 神话 | Helios Beam | 0.600% |
-| 神话 | **一个 IV 阶电池或推进器**: 4 选 1，概率相同：Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.700% |
-| 神话 | **一个 IV 阶增幅器**: 3 选 1，概率相同：Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.480% |
-| 神话 | Cloaking CPU L | 0.400% |
+| 史诗 | Laser Optics I | 0.400% |
+| 神话 | Helios Beam | 0.517% |
+| 神话 | **一个 IV 阶电池或推进器**: 4 选 1，概率相同：Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
+| 神话 | **一个 IV 阶增幅器**: 3 选 1，概率相同：Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
+| 神话 | Cloaking CPU L | 0.345% |
 | 神话 | 飞船：Wraith | 0.020% |
-| 传说 | **Helios 军械库**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.150% |
-| 传说 | 50,000 Thulium | 0.150% |
+| 神话 | Laser Optics II | 0.150% |
+| 神话 | Auto-Rocket CPU | 0.150% |
+| 传说 | **Helios 军械库**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
+| 传说 | 50,000 Thulium | 0.140% |
+| 传说 | Rocket Launcher II | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@
 | 优秀 | 50.000% | 14 |
 | 稀有 | 30.000% | 8 |
 | 史诗 | 12.000% | 12 |
-| 神话 | 2.000% | 3 |
+| 神话 | 2.000% | 7 |
 | 传说 | 0.000% | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@
 | 史诗 | Gradient（尾焰效果） | 1.000% |
 | 史诗 | Sparkle（光环） | 1.000% |
 | 史诗 | Wreath（光环） | 1.000% |
-| 神话 | Crystal Ice（颜色） | 0.667% |
-| 神话 | Comet（尾焰效果） | 0.667% |
-| 神话 | Halo（光环） | 0.667% |
+| 神话 | Crystal Ice（颜色） | 0.286% |
+| 神话 | Comet（尾焰效果） | 0.286% |
+| 神话 | Halo（光环） | 0.286% |
+| 神话 | Event Horizon（光环） | 0.286% |
+| 神话 | Accretion（光环） | 0.286% |
+| 神话 | Gravity Well（光环） | 0.286% |
+| 神话 | Singularity（光环） | 0.286% |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@
 
 | 等级 | 概率 | 包含的奖励 |
 | :--- | ---: | ---: |
-| 普通 | 45.000% | 5 |
-| 优秀 | 33.000% | 8 |
-| 稀有 | 15.000% | 8 |
-| 史诗 | 5.500% | 6 |
-| 神话 | 1.300% | 2 |
-| 传说 | 0.200% | 2 |
+| 普通 | 45.000% | 6 |
+| 优秀 | 33.000% | 10 |
+| 稀有 | 15.000% | 10 |
+| 史诗 | 5.500% | 8 |
+| 神话 | 1.300% | 4 |
+| 传说 | 0.200% | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@
 
 | 等级 | 奖励 | 概率 |
 | :--- | :--- | ---: |
-| 普通 | 1 小时 Experience Booster | 11.000% |
-| 普通 | 1 小时 Honor Booster | 11.000% |
-| 普通 | 1 小时 Shield Regen Booster | 9.000% |
-| 普通 | Energetic Wall I | 8.000% |
-| 普通 | 500 × Advanced Plasma | 6.000% |
-| 优秀 | 1 小时 Laser Damage Booster I | 5.000% |
-| 优秀 | 1 小时 Shield Wall Booster I | 5.000% |
-| 优秀 | 1 小时 Hull Plating Booster I | 5.000% |
-| 优秀 | 1 小时 Resource Magnet Booster | 3.500% |
-| 优秀 | 2 小时 Experience Booster | 4.500% |
-| 优秀 | 2 小时 Honor Booster | 3.500% |
-| 优秀 | EMP Charge | 3.500% |
-| 优秀 | 3 × Energetic Wall I | 3.000% |
-| 稀有 | 2 小时 Laser Damage Booster I | 2.500% |
-| 稀有 | 2 小时 Shield Wall Booster I | 2.000% |
-| 稀有 | 2 小时 Hull Plating Booster I | 2.000% |
-| 稀有 | 4 小时 Experience Booster | 2.000% |
-| 稀有 | 4 小时 Honor Booster | 2.000% |
-| 稀有 | 2 小时 Loot Luck Booster | 1.500% |
-| 稀有 | 3 × EMP Charge | 2.000% |
-| 稀有 | 2 小时 Resource Magnet Booster | 1.000% |
-| 史诗 | 4 小时 Laser Damage Booster I | 1.200% |
-| 史诗 | 4 小时 Shield Wall Booster I | 1.000% |
-| 史诗 | 4 小时 Hull Plating Booster I | 1.000% |
-| 史诗 | 4 小时 Resource Magnet Booster | 0.700% |
-| 史诗 | 4 小时 Loot Luck Booster | 0.900% |
-| 史诗 | 8 × EMP Charge | 0.700% |
-| 神话 | **战斗架**: 4 小时 Laser Damage Booster I + 4 小时 Shield Wall Booster I + 4 小时 Hull Plating Booster I | 0.700% |
-| 神话 | **学者架**: 4 小时 Experience Booster + 4 小时 Honor Booster + 4 小时 Resource Magnet Booster + 4 小时 Loot Luck Booster | 0.600% |
-| 传说 | **全光谱**: 4 小时 Laser Damage Booster I + 4 小时 Shield Wall Booster I + 4 小时 Hull Plating Booster I + 4 小时 Shield Regen Booster + 4 小时 Experience Booster + 4 小时 Honor Booster + 4 小时 Resource Magnet Booster + 4 小时 Loot Luck Booster | 0.100% |
-| 传说 | Cloaking CPU L | 0.100% |
+| 普通 | 1 小时 Experience Booster | 10.634% |
+| 普通 | 1 小时 Honor Booster | 10.633% |
+| 普通 | 1 小时 Shield Regen Booster | 8.700% |
+| 普通 | Energetic Wall I | 7.733% |
+| 普通 | 500 × Advanced Plasma | 5.800% |
+| 普通 | 10 × Echo Shard | 1.500% |
+| 优秀 | 1 小时 Laser Damage Booster I | 4.758% |
+| 优秀 | 1 小时 Shield Wall Booster I | 4.758% |
+| 优秀 | 1 小时 Hull Plating Booster I | 4.758% |
+| 优秀 | 1 小时 Resource Magnet Booster | 3.330% |
+| 优秀 | 2 小时 Experience Booster | 4.282% |
+| 优秀 | 2 小时 Honor Booster | 3.330% |
+| 优秀 | EMP Charge | 3.330% |
+| 优秀 | 3 × Energetic Wall I | 2.854% |
+| 优秀 | 30 × Echo Shard | 1.000% |
+| 优秀 | 10 × Lattice Shard | 0.600% |
+| 稀有 | 2 小时 Laser Damage Booster I | 2.333% |
+| 稀有 | 2 小时 Shield Wall Booster I | 1.867% |
+| 稀有 | 2 小时 Hull Plating Booster I | 1.867% |
+| 稀有 | 4 小时 Experience Booster | 1.867% |
+| 稀有 | 4 小时 Honor Booster | 1.867% |
+| 稀有 | 2 小时 Loot Luck Booster | 1.400% |
+| 稀有 | 3 × EMP Charge | 1.866% |
+| 稀有 | 2 小时 Resource Magnet Booster | 0.933% |
+| 稀有 | 75 × Echo Shard | 0.600% |
+| 稀有 | 30 × Lattice Shard | 0.400% |
+| 史诗 | 4 小时 Laser Damage Booster I | 1.102% |
+| 史诗 | 4 小时 Shield Wall Booster I | 0.918% |
+| 史诗 | 4 小时 Hull Plating Booster I | 0.918% |
+| 史诗 | 4 小时 Resource Magnet Booster | 0.643% |
+| 史诗 | 4 小时 Loot Luck Booster | 0.826% |
+| 史诗 | 8 × EMP Charge | 0.643% |
+| 史诗 | Heartshard | 0.200% |
+| 史诗 | 1 Day Premium Voucher | 0.250% |
+| 神话 | **战斗架**: 4 小时 Laser Damage Booster I + 4 小时 Shield Wall Booster I + 4 小时 Hull Plating Booster I | 0.641% |
+| 神话 | **学者架**: 4 小时 Experience Booster + 4 小时 Honor Booster + 4 小时 Resource Magnet Booster + 4 小时 Loot Luck Booster | 0.549% |
+| 神话 | 3 × Heartshard | 0.050% |
+| 神话 | 7 Day Premium Voucher | 0.060% |
+| 传说 | **全光谱**: 4 小时 Laser Damage Booster I + 4 小时 Shield Wall Booster I + 4 小时 Hull Plating Booster I + 4 小时 Shield Regen Booster + 4 小时 Experience Booster + 4 小时 Honor Booster + 4 小时 Resource Magnet Booster + 4 小时 Loot Luck Booster | 0.090% |
+| 传说 | Cloaking CPU L | 0.090% |
+| 传说 | 30 Day Premium Voucher | 0.020% |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **表的版本**：2
-- **表的哈希（前 12 个字符）**：`9f345692845a`
+- **表的版本**：3
+- **表的哈希（前 12 个字符）**：`021010fd5dfe`
 
 更改内容：
 
+- 版本 3：新奖品。铸造坩埚：Laser Optics I（400 份）、Laser Optics II（150）、Auto-Rocket CPU（150）和 Rocket Launcher II（20）。标本库和试剂架：Echo Shard、Lattice Shard 和 Heartshard 的条目，以及 1 Day Premium Voucher、7 Day Premium Voucher 和 30 Day Premium Voucher（各 250、60、20 份）。色彩档案库：四个黑洞光环加入神话外观。份数以 100,000 为总数。同一等级的其他条目按比例让出了新条目占用的份数，因此任何等级的概率和飞船概率都没有变化。
 - 版本 2：勘测罐：四个普通奖励的数量变少了。Reinforced Hull Plate 从 1,300 个减到 100 个，Ship Fragment 从 9,000 个减到 1,000 个，Power Core 从 450 个减到 20 个，Regular Cluster Chunk 从 4 个减到 2 个。任何奖励和等级的几率都没有改变。
 - 版本 1：首次公布的表。
 

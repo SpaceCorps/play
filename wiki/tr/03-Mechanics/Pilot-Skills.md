@@ -23,7 +23,7 @@ Yeni bir pilot tam güçte değildir. 1. seviyede bir lazer ve bir roket, eşya 
 - **1. seviyede roketin**: Hasarının %100 kadarını verir ve zamanın %10 kadarında ateşlenmez; yani eşya sayfalarında yazan hasarın %90 kadarı
 - **Kaçınma**: Her pilotun gemisi, kaçınılabilir darbelerin %3 kadarını, herhangi bir beceri ya da diziliş eklemeden önce savuşturur
 - **Gövde kademesi**: Geminin nadirliği belirler, aşağıdaki tablonun gösterdiği gibi. Kargo bölmesinin boyutu ve Kütle’nin XP’si buna uyar
-- **Kargo bölmesi**: Fırlatmadan sonra topladığın kaynak birimlerini, gövde kademesinin verdiği boyuta kadar sayar. Bunun %90 kadarından itibaren doludur ve dolu bir kargo bölmesi Kütle’nin ×1,5 ödemesini sağlar. Hiçbir şey asla reddedilmez
+- **Kargo bölmesi**: Bir uçuş sırasında topladığın kaynak birimlerini, gövde kademesinin verdiği boyuta kadar sayar. Bunun %90 kadarından itibaren doludur ve dolu bir kargo bölmesi Kütle’nin ×1,5 ödemesini sağlar. Hiçbir şey asla reddedilmez
 - **Saatlik yumuşak sınır**: Çoğu değer tam XP’yi yalnızca saatte bir sınıra kadar öder; değerin kendi biriminde, UTC saatine göre bir saat boyunca sayılır. Üstünde bir olay XP’sinin %25 kadarını öder
 - **Eğitim**: Bir becerinin XP’si, kendisinin %10 kadarını niteliğine de öder. 100. seviyedeki bir nitelik becerilerini 1. seviyedekinden %25 kadar daha hızlı eğitir
 - **Sıfırlama puanı**: Bir değer, 10 / 25 / 50 / 75 / 100. seviyeye ilk kez ulaştığında bir kez sıfırlama puanı verir: 2 / 5 / 10 / 20 / 40; yani 100. seviyeye ulaşan bir değer için toplam 77. Bunları Sezon sayfasından al

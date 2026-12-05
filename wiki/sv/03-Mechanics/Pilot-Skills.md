@@ -23,7 +23,7 @@ En ny pilot är inte på full styrka. På nivå 1 gör en laser och en raket min
 - **Din raket på nivå 1**: Den gör 100 % av sin skada och är en blindgångare 10 % av gångerna, alltså 90 % av den skada föremålssidorna anger
 - **Undanmanöver**: Varje pilots skepp viker undan för 3 % av de träffar som går att väja för, innan någon färdighet eller formation lägger till
 - **Skrovnivå**: Skeppets sällsynthet avgör den, som tabellen nedan visar. Lastrummets storlek och Tyngds XP följer den
-- **Lastrum**: Det räknar de resursenheter du plockar upp efter start, upp till den storlek som dess skrovnivå ger det. Det är fullt från 90 % av det, och ett fullt lastrum gör att Tyngd betalar ×1,5. Inget nekas någonsin
+- **Lastrum**: Det räknar de resursenheter du plockar upp under en flygning, upp till den storlek som dess skrovnivå ger det. Det är fullt från 90 % av det, och ett fullt lastrum gör att Tyngd betalar ×1,5. Inget nekas någonsin
 - **Mjuk timgräns**: De flesta värden betalar full XP bara upp till en gräns per timme, räknad i värdets egen enhet över UTC-klockans timme. Över den betalar en händelse 25 % av sin XP
 - **Träning**: En färdighets XP betalar också 10 % av sig själv till sitt attribut. Ett attribut på nivå 100 tränar sina färdigheter 25 % snabbare än på nivå 1
 - **Wipepoäng**: Ett värde betalar wipepoäng en enda gång, första gången det når nivå 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, alltså 77 för ett värde som når nivå 100. Hämta dem på sidan Säsong

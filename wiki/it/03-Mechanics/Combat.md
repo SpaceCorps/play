@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Combattimento -->
 # Meccaniche di combattimento {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Ogni raffica ha una probabilità di essere un colpo critico.
 
 Infine si applicano i moltiplicatori globali (come i booster attivi, per esempio il +10% di un Laser Damage Booster, o i moltiplicatori delle munizioni laser, per esempio x2, x3, x4) per ottenere il danno finale:
 - Formula: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- Una [formazione di droni](/wiki/03-Mechanics/Formations.md) indossata può moltiplicare ancora il risultato: per esempio Auger +21% di danno laser, Gyre −11% e, contro gli alieni, Culler +12% (un fattore a parte, non compreso nella percentuale dei booster).
+- Una [formazione di droni](/wiki/03-Mechanics/Formations.md) indossata può moltiplicare ancora il risultato: per esempio Auger +21% di danno laser, Gyre −11% e, contro gli alieni, Culler +16% (un fattore a parte, non compreso nella percentuale dei booster).
 - La [Tecnica laser](#laser-tech) di un pilota moltiplica ancora la raffica: il danno base e, con esso, il danno fisso di un colpo critico.
 - Le munizioni **Siphon Battery** hanno il moltiplicatore x1 ma un bersaglio diverso: il loro danno esce solo dallo scudo del bersaglio (mai dallo scafo, qualunque sia l’assorbimento) e va nel tuo scudo, fino al tuo massimo. Vedi [Laser e munizioni](/wiki/06-Items/Lasers.md).
 - Le **Dark Matter Ammo** (0.5.0) cambiano la raffica stessa: la Dark Matter Ammo I estrae il suo moltiplicatore (da x1,5 a x5) a ogni raffica, e la Dark Matter Ammo II colpisce a x6 solo una volta ogni 1,5 secondi e ti restituisce un quarto del danno subito dallo scudo del bersaglio. Le **Antimatter Battery** perforano il 20% dell’assorbimento del bersaglio. Vedi [Munizioni Antimatter e Dark Matter](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ Il danno in arrivo viene diviso tra scudi e punti scafo in base all’**assorbim
 - La **penetrazione dello scudo** viene dai razzi diretti (dal 10 al 35%) e dalle munizioni laser x3 e x4 (5% e 10%); gli alieni non ne hanno. Una nave oltre il 100% (il 112%, per esempio) regge un colpo intero contro una penetrazione fino alla differenza (qui il 12%). I Penetration Amp dei laser di chi spara (da +7% a +25% per slot) e una formazione di droni si sommano, e niente limita il totale.
 - Uno scudo troppo basso per la sua quota passa la differenza ai punti scafo; se gli scudi sono completamente esauriti, il **100%** di tutto il danno restante colpisce i punti scafo.
 - Gli alieni non hanno una statistica di assorbimento: i loro scudi prendono l’80% di ogni colpo (meno la penetrazione del colpo), il loro scafo il resto. Le creature della Deep Void sono l’eccezione: i loro scudi prendono il 90%.
-- **Formazioni di droni.** Rampart aumenta il tuo assorbimento del 17% (Shrike lo riduce del 10%), e Asterism dà a ogni colpo diretto contro di te il 7% di probabilità di non fare alcun danno (compare un “Mancato” fluttuante), e i colpi che arrivano si dividono tra scudo e scafo come al solito. Gemini (+15 punti) aggiunge penetrazione alle tue munizioni e ai razzi diretti, e Stiletto (+35 punti di penetrazione dei razzi) solo ai razzi diretti, senza tetto ([Formazioni di droni](/wiki/03-Mechanics/Formations.md)). Per un laser contano anche i suoi amp.
+- **Formazioni di droni.** Rampart aumenta il tuo assorbimento del 17% (Shrike lo riduce del 10%), e Asterism dà a ogni colpo diretto contro di te il 7% di probabilità di non fare alcun danno (compare un “Mancato” fluttuante), e i colpi che arrivano si dividono tra scudo e scafo come al solito. Gemini (+12 punti) aggiunge penetrazione alle tue munizioni e ai razzi diretti, e Stiletto (+25 punti di penetrazione dei razzi) solo ai razzi diretti, senza tetto ([Formazioni di droni](/wiki/03-Mechanics/Formations.md)). Per un laser contano anche i suoi amp.
 
 ### 2. Immunità della zona sicura {#2-safe-zone-immunity}
 

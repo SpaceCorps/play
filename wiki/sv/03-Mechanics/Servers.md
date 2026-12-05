@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Servrar -->
 # Servrar {#servers}
 
@@ -13,13 +13,13 @@ SpaceCorps körs på tre spelservrar: **Helsinki** (Europa), **Singapore** (Asie
 | Ditt konto, din station, ditt skepp, dina föremål och dina belöningar | här | i Helsinki |
 | Flyga, strida, bryta, plundra, uppdrag | ja | ja |
 | Piloterna du möter | de som flyger från Helsinki | de som flyger från den servern |
-| Hangaren, Skylab, Monteringen, Auktionen, butiken, klansidan och Galaxportarna | som vanligt | stationens: fönstret säger det och erbjuder **Tillbaka till basen** |
+| Hangaren, Skylab, Monteringen, Auktionen, butiken, klansidan och Galaxportarna | som vanligt | stationens: fönstret säger det och erbjuder **Tillbaka till basen** (från en säker zon) |
 
 ## Så går en flygning från en regional server till {#how-a-flight-goes}
 
 1. **Spela.** Välj servern i listan ([nedan](#choosing-a-server)) och tryck på Spela. Hemservern skickar dig till den regionala servern, och ditt skepp är där som det står på din station i just det ögonblicket.
 2. **Flyg.** Du strider, bryter och plundrar som överallt annars. Det du tjänar stannar tills vidare på den regionala servern: krediter, Thulium, erfarenhet, heder, din statistik och erfarenheten hos dina drönare, husdjur och pilotfärdigheter. Ungefär var **30:e sekund** skickas det hem till Helsinki, så att lite går förlorat om något går fel.
-3. **Docka.** När du dockar (**Tillbaka till basen**, eller en dockning vid en station) tar flygningen slut, resten av det du tjänat skickas hem och du är tillbaka på din station. Dina rankingpoäng, grader och topplistor räknas ut i Helsinki, så de rör sig när du dockar, inte under flygningen.
+3. **Docka.** När du dockar (**Tillbaka till basen**, som fungerar från en säker zon, eller en dockning vid en station) tar flygningen slut, resten av det du tjänat skickas hem och du är tillbaka på din station. Dina rankingpoäng, grader och topplistor räknas ut i Helsinki, så de rör sig när du dockar, inte under flygningen.
 
 Om spelet stängs eller anslutningen bryts väntar den regionala servern på dig en kort stund, avslutar sedan flygningen själv och skickar hem den, som en dockning skulle göra. Hemservern är fortfarande den enda plats som vet vad du äger: den regionala servern rapporterar vad du gjorde, och inget annat av dig ändras där.
 
@@ -38,7 +38,7 @@ Om spelet stängs eller anslutningen bryts väntar den regionala servern på dig
 | [Prestationer](/wiki/03-Mechanics/Achievements.md) | beskrivs där |
 | [Klan-dungeons](/wiki/03-Mechanics/Dungeons.md) och väktarna | bara i Helsinki |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | han dyker upp, men betalar ingenting på en regional server; hans belöningar betalas bara för en nedskjutning på hemservern (EU), och en nedskjutning på vilken server som helst räknas för de uppdrag som nämner honom |
-| Hangaren, [Skylab](/wiki/03-Mechanics/Skylab.md), Monteringen, Auktionen, butiken, forskningen, klansidan och Galaxportarna | på stationen: under flygning säger fönstret det, och **Tillbaka till basen** tar dig dit |
+| Hangaren, [Skylab](/wiki/03-Mechanics/Skylab.md), Monteringen, Auktionen, butiken, forskningen, klansidan och Galaxportarna | på stationen: under flygning säger fönstret det, och **Tillbaka till basen** tar dig dit från en säker zon |
 
 ## Välja en server {#choosing-a-server}
 

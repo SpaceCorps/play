@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1f16525228470a4a -->
+<!-- wiki-i18n source: 1a5c566d6f8e12db -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -12,7 +12,7 @@
 - Världens piloter fyller dess **Void Gate** med **20 Dark Matter Plates** och **200 000 Thulium**; sedan byggs den i **24 timmar**, snabbare med **Thulium för att skynda på**.
 - En pilot med **Dormant Keycard** (belöningen för den sista [Signalen](/wiki/03-Mechanics/Signals.md)) öppnar porten för **5 000 Thulium**: efter **120 sekunder** far alla inom dess ring över tillsammans till **Breach**.
 - I `DV-1` ser du en kon framför ditt skepp. **Äkta ljus** (tända Lyktor, Last Light, Breach) håller Voidens utomjordingar borta och sänker din Rädsla. En lysraket är inte äkta ljus: den håller ingen borta, men din Rädsla växer inte i den och sjunker i halva farten.
-- Den som dör i Deep Void skickas till sin bas. PvP gäller överallt utanför de säkra zonerna. **Tillbaka till basen** kräver en säker zon på alla andra kartor (utanför en lämnar **Avsluta ändå** spelet efter 10 sekunder, och ditt skepp finns kvar på kartan och kan förstöras till dess), men i Deep Void fungerar den var som helst: **Spela** sätter sedan tillbaka ditt skepp på platsen du lämnade.
+- Den som dör i Deep Void skickas till sin bas. PvP gäller överallt utanför de säkra zonerna. **Tillbaka till basen** kräver en säker zon på alla andra kartor (utanför en börjar en nedräkning på 10 sekunder direkt: **Avbryt** stoppar den, **Avsluta ändå** tar dig genast till hangaren, och ditt skepp finns kvar på kartan och kan förstöras tills nedräkningen är slut), men i Deep Void fungerar den var som helst: **Spela** sätter sedan tillbaka ditt skepp på platsen du lämnade.
 
 ## Threshold och Void Gate {#the-threshold-and-the-void-gate}
 
@@ -51,7 +51,7 @@ Den öppna porten är en mekanism som tar med alla nära den, inte en portal som
 
 - **Aktivera.** En pilot som bär **Dormant Keycard**, inom 800 enheter från Seed, aktiverar porten och betalar **5 000 Thulium**.
 - **Nedräkningen: 120 sekunder.** Servern får veta vem som öppnade den, och igen 30 sekunder före slutet. En ring på **1 500 enheter** runt Seed markerar överfartens område.
-- **Vågorna.** Fyra vågor om **12, 15, 24 och 27** utomjordingar (78 allt som allt) kommer från Thresholds kant vid 0, 30, 60 och 90 sekunder: först Slumbering Voids och Lurkers, från den andra vågen Dormant Sentinels och i den sista Inert Masses. De jagar piloterna i och nära ringen, den som aktiverade först. Rivaler kan också komma: `DS-4` är PvP.
+- **Vågorna.** Fyra vågor om **12, 15, 24 och 27** utomjordingar (78 allt som allt) kommer från Thresholds kant vid 0, 30, 60 och 90 sekunder: först Slumbering Voids och Lurkers, från den andra vågen Dormant Sentinels och i den sista Inert Masses. De jagar piloterna i och nära ringen, den som aktiverade först. Rivaler kan också komma: `DS-4` är PvP. De stannar kvar när porten har gått över: på `DS-4`, tills de dödas. Högst **312** utomjordingar från överfarterna (fyra hela överfarter) står på en karta; när en ny våg skulle gå över det går de äldsta först tillbaka in i mörkret.
 - **Överfarten.** Vid 0 far alla levande piloter inom ringen tillsammans över till `DV-1` och landar vid **Breach**. Passagerare behöver inget kort och betalar inget; kamouflerade skepp följer med. En pilot som bär ett uppdragsföremål kan inte fara över.
 - **Vila.** Porten vilar i **3 minuter** innan den kan aktiveras igen.
 - **Vägen tillbaka är gratis.** Portalerna vid Last Light och Breach tar dig ensam till din egen världs Void Gate, som ett vanligt portalhopp; en Base CPU fungerar också i Deep Void.

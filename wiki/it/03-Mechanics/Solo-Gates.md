@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Porte solo -->
 # Porte solo {#solo-gates}
 
@@ -134,7 +134,7 @@ Alcune ondate portano uno **sciame**: un boss NPC del gioco (un Boss Seeker, Bos
 
 ### I boss {#the-bosses}
 
-Un boss è la nave di un alieno ingrandita, con uno scafo, uno scudo e una raffica suoi, che nessuna impostazione della porta o del mondo cambia. Una fase inizia quando lo scafo del boss scende alla cifra della tabella: il suo scudo può essere reimpostato, la sua raffica o tutto il suo danno cambiano, e può iniziare una mossa. Ogni mossa è annunciata: un cerchio, un anello o un segno sulla tua nave la mostra un attimo prima che colpisca. Gli alieni che un boss chiama non pagano né lasciano nulla.
+Un boss è la nave di un alieno ingrandita, con uno scafo, uno scudo e una raffica suoi, che nessuna impostazione della porta o del mondo cambia. Una fase inizia quando lo scafo del boss scende alla cifra della tabella: il suo scudo può essere reimpostato, la sua raffica o tutto il suo danno cambiano, e può iniziare una mossa. Ogni mossa è annunciata: un cerchio, un anello o un segno sulla tua nave la mostra un attimo prima che colpisca. Gli alieni che un boss chiama non pagano né lasciano nulla. Una mossa già iniziata quando il boss cambia fase non viene annullata: colpisce come era stata annunciata. Un cerchio, un anello o una meteora ti colpisce anche sotto occultamento e nella finestra del tuo EMP, e l’occultamento finisce con il colpo; solo la protezione di un respawn ti risparmia.
 
 **Evil Davidski**, il boss di Davidski's Nightmare, pilota l’Ironclad di Davidski stesso in un oro più scuro. Spara Dormant Lance, razzi guidati che ti seguono per un lungo tratto, e combatte con meteore, un anello e navi Evil che chiama. A un terzo dello scafo diventa **DAVIDSKI FURIOSO**: parte la sua musica, colpisce più forte e intorno a lui compare una **nave dorata di ogni nave del gioco**. Finché una qualsiasi delle navi dorate è viva non può essere ferito affatto: i tuoi laser e i tuoi razzi non possono agganciarlo e nulla di ciò che fai tocca il suo scafo o il suo scudo, quindi prima ti apri la strada tra loro. Quando cade l’ultima, la protezione sparisce per sempre. Ti deride dalla sua finestra all’inizio di ogni ondata. Ucciderlo conta come un’uccisione di Davidski per le missioni che ne chiedono una, in una porta come nei Settori pericolosi. Un gioco non aggiornato non mostra la porta.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Kampf -->
 # Kampfmechanik {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Jede Salve hat eine Chance, ein kritischer Treffer zu sein.
 
 Zuletzt werden globale Multiplikatoren (etwa aktive Booster, zum Beispiel die +10 % eines Laser Damage Booster, oder Multiplikatoren der Lasermunition wie x2, x3, x4) angewendet, um den endgültigen Schaden zu erhalten:
 - Formel: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- Eine getragene [Drohnenformation](/wiki/03-Mechanics/Formations.md) kann das Ergebnis noch einmal multiplizieren: zum Beispiel Auger +21 % Laserschaden, Gyre −11 % und gegen Aliens Culler +12 % (ein eigener Faktor, nicht Teil des Booster-Prozentsatzes).
+- Eine getragene [Drohnenformation](/wiki/03-Mechanics/Formations.md) kann das Ergebnis noch einmal multiplizieren: zum Beispiel Auger +21 % Laserschaden, Gyre −11 % und gegen Aliens Culler +16 % (ein eigener Faktor, nicht Teil des Booster-Prozentsatzes).
 - Die [Lasertechnik](#laser-tech) eines Piloten multipliziert die Salve noch einmal: den Grundschaden und, mit ihm, den festen Schaden eines kritischen Treffers.
 - Die Munition **Siphon Battery** hat den Multiplikator x1, aber ein anderes Ziel: Ihr Schaden geht allein vom Schild des Ziels ab (nie von der Hülle, egal wie hoch die Absorption) und fließt in deinen eigenen Schild, bis zu deinem Maximum. Siehe [Laser & Munition](/wiki/06-Items/Lasers.md).
 - **Dark Matter Ammo** (0.5.0) verändert die Salve selbst: Dark Matter Ammo I zieht ihren Faktor (x1,5 bis x5) bei jeder Salve neu, und Dark Matter Ammo II trifft mit x6 nur alle 1,5 Sekunden und schreibt dir ein Viertel des Schadens gut, den der Schild deines Ziels genommen hat. Die **Antimatter Battery** durchdringt 20 % der Absorption des Ziels. Siehe [Antimatter- und Dark-Matter-Munition](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ Eingehender Schaden wird nach der **durchschnittlichen Absorption** deines Schif
 - **Schilddurchdringung** kommt von direkten Raketen (10 bis 35 %) und der Lasermunition x3 und x4 (5 % und 10 %); Aliens haben keine. Ein Schiff über 100 % (etwa 112 %) hält einen ganzen Treffer gegen eine Durchdringung bis zur Differenz aus (dort 12 %). Die Penetration Amps der Laser des Schützen (+7 % bis +25 % pro Slot) und eine Drohnenformation kommen dazu, und nichts begrenzt die Summe.
 - Ein Schild, der für seinen Anteil zu niedrig ist, gibt die Differenz an die HP weiter; sind die Schilde ganz erschöpft, trifft **100 %** des gesamten restlichen Schadens die HP.
 - Aliens haben keinen Absorptionswert: Ihre Schilde nehmen 80 % jedes Treffers (abzüglich der Durchdringung des Treffers), ihre Hülle den Rest. Die Kreaturen der Deep Void sind die Ausnahme: Ihre Schilde nehmen 90 %.
-- **Drohnenformationen.** Rampart erhöht deine Absorption um 17 % (Shrike senkt sie um 10 %), und Asterism gibt jedem direkten Treffer auf dich eine Chance von 7 %, gar keinen Schaden anzurichten (ein schwebendes „Verfehlt“ erscheint), und die Treffer, die ankommen, teilen sich Schild und Hülle wie gewohnt. Gemini (+15 Punkte) addiert Durchdringung zu deiner eigenen Munition und zu direkten Raketen, Stiletto (+35 Punkte Raketendurchdringung) nur zu direkten Raketen, ohne Obergrenze ([Drohnenformationen](/wiki/03-Mechanics/Formations.md)). Bei einem Laser zählen auch seine Amps mit.
+- **Drohnenformationen.** Rampart erhöht deine Absorption um 17 % (Shrike senkt sie um 10 %), und Asterism gibt jedem direkten Treffer auf dich eine Chance von 7 %, gar keinen Schaden anzurichten (ein schwebendes „Verfehlt“ erscheint), und die Treffer, die ankommen, teilen sich Schild und Hülle wie gewohnt. Gemini (+12 Punkte) addiert Durchdringung zu deiner eigenen Munition und zu direkten Raketen, Stiletto (+25 Punkte Raketendurchdringung) nur zu direkten Raketen, ohne Obergrenze ([Drohnenformationen](/wiki/03-Mechanics/Formations.md)). Bei einem Laser zählen auch seine Amps mit.
 
 ### 2. Immunität in Schutzzonen {#2-safe-zone-immunity}
 

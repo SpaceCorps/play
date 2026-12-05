@@ -23,7 +23,7 @@ Ein neuer Pilot ist nicht bei voller Stärke. Auf Level 1 machen ein Laser und e
 - **Deine Rakete auf Level 1**: Sie macht 100 % ihres Schadens und ist zu 10 % ein Blindgänger, also 90 % des Schadens, den die Gegenstandsseiten nennen
 - **Ausweichen**: Jedes Pilotenschiff weicht 3 % der Treffer aus, denen man ausweichen kann, bevor eine Fertigkeit oder Formation etwas hinzufügt
 - **Hüllenstufe**: Die Seltenheit deines Schiffs legt sie fest, wie die Tabelle unten zeigt. Die Größe deines Frachtraums und die EP von Masse folgen ihr
-- **Frachtraum**: Er zählt die Ressourceneinheiten, die du nach dem Start aufsammelst, bis zu der Größe, die seine Hüllenstufe ihm gibt. Voll ist er ab 90 % davon, und ein voller Frachtraum lässt Masse ×1,5 zahlen. Nichts wird je abgelehnt
+- **Frachtraum**: Er zählt die Ressourceneinheiten, die du während eines Flugs aufsammelst, bis zu der Größe, die seine Hüllenstufe ihm gibt. Voll ist er ab 90 % davon, und ein voller Frachtraum lässt Masse ×1,5 zahlen. Nichts wird je abgelehnt
 - **Weiche Stundengrenze**: Die meisten Werte zahlen nur bis zu einer Obergrenze pro Stunde volle EP, gezählt in der eigenen Einheit des Werts über die UTC-Uhrzeitstunde. Darüber zahlt ein Ereignis 25 % seiner EP
 - **Training**: Die EP einer Fertigkeit zahlen auch 10 % ihrer selbst an ihr Attribut. Ein Attribut auf Level 100 trainiert seine Fertigkeiten 25 % schneller als auf Level 1
 - **Wipe-Punkte**: Ein Wert zahlt Wipe-Punkte genau einmal, wenn er zum ersten Mal Level 10 / 25 / 50 / 75 / 100 erreicht: 2 / 5 / 10 / 20 / 40, also 77 für einen Wert, der Level 100 erreicht. Löse sie auf der Saison-Seite ein

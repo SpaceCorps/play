@@ -39,11 +39,11 @@ I contenitori ti arrivano in questi modi:
 
 | Contenitore | Cosa contiene | Adatto a | Chiude al reset | Garanzia | Premio più raro |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Caveau dei campioni (Specimen Vault)** | Un po’ di tutto: crediti, Thulium, munizioni, razzi, equipaggiamento, piastre, Dark Matter, booster e colori | Ogni pilota | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 10 aperture | 60.000 Thulium; 12.000.000 crediti: 0,100% ciascuno |
-| **Crogiolo della fonderia (Foundry Crucible)** | Munizioni, razzi, laser, amp, celle scudo, propulsori ed equipaggiamento, e 5 navi | Livello 5 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | nave: Wraith: 0,020% |
-| **Archivio cromatico (Chroma Archive)** | Solo look: skin, colori, effetti della scia e aure | Ogni pilota | Resta aperto | Un premio di categoria Epico o migliore entro 12 aperture | Crystal Ice; Comet; Halo: 0,667% ciascuno |
+| **Caveau dei campioni (Specimen Vault)** | Un po’ di tutto: crediti, Thulium, munizioni, razzi, equipaggiamento, piastre, Dark Matter, booster e colori | Ogni pilota | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 10 aperture | 30 Day Premium Voucher: 0,020% |
+| **Crogiolo della fonderia (Foundry Crucible)** | Munizioni, razzi, laser, amp, celle scudo, propulsori ed equipaggiamento, e 5 navi | Livello 5 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | nave: Wraith; Rocket Launcher II: 0,020% ciascuno |
+| **Archivio cromatico (Chroma Archive)** | Solo look: skin, colori, effetti della scia e aure | Ogni pilota | Resta aperto | Un premio di categoria Epico o migliore entro 12 aperture | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 0,286% ciascuno |
 | **Cilindro di rilevamento (Survey Canister)** | Minerale dello Skylab, piastre, Dark Matter, Cluster Chunks e Thulium | Nucleo 10 dello Skylab e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | 32 × Dark Matter Plate; 50.000 Thulium: 0,150% ciascuno |
-| **Rack dei reagenti (Reagent Rack)** | Booster, EMP Charges, Energetic Walls e munizioni | Livello 4 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 10 aperture | **Spettro completo**; Cloaking CPU L: 0,100% ciascuno |
+| **Rack dei reagenti (Reagent Rack)** | Booster, EMP Charges, Energetic Walls e munizioni | Livello 4 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 10 aperture | 30 Day Premium Voucher: 0,020% |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@ Ogni contenitore ha la sua probabilità per ogni categoria, esposta qui sotto. C
 
 | Categoria | Probabilità | Premi inclusi |
 | :--- | ---: | ---: |
-| Comune | 38,000% | 9 |
-| Non comune | 38,000% | 8 |
+| Comune | 38,000% | 10 |
+| Non comune | 38,000% | 10 |
 | Raro | 17,000% | 8 |
-| Epico | 5,500% | 5 |
-| Mitico | 1,300% | 4 |
-| Leggendario | 0,200% | 2 |
+| Epico | 5,500% | 7 |
+| Mitico | 1,300% | 5 |
+| Leggendario | 0,200% | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@ Ogni contenitore ha la sua probabilità per ogni categoria, esposta qui sotto. C
 
 | Categoria | Premio | Probabilità |
 | :--- | :--- | ---: |
-| Comune | 50.000 crediti | 5,000% |
-| Comune | 250 Thulium | 4,000% |
-| Comune | 10.000 × Standard Battery | 4,000% |
-| Comune | 500 × Advanced Plasma | 4,000% |
-| Comune | 250 × Ultra Core | 3,000% |
-| Comune | **Scorta di razzi I**: 100 di uno su 4, stessa probabilità: Ember I, Lancet I, Rivet I, Scatter I | 6,000% |
-| Comune | **Polvere di forgia**: 1.500 × Daraxium + 1.500 × Nyxite | 3,000% |
-| Comune | 4.000 × Ship Fragment | 3,000% |
-| Comune | 1 h Experience Booster | 6,000% |
-| Non comune | 150.000 crediti | 6,000% |
-| Non comune | 750 Thulium | 6,000% |
-| Non comune | 750 × Ultra Core | 4,500% |
-| Non comune | 340 × Experimental Fusion Core | 4,000% |
-| Non comune | **Scorta di razzi II**: 190 di uno su 4, stessa probabilità: Ember II, Lancet II, Rivet II, Scatter II | 6,000% |
-| Non comune | 10 × Velkonite Reinforced Plate | 4,000% |
-| Non comune | 1 h Laser Damage Booster I | 4,000% |
-| Non comune | **Campione di colore**: uno su 11, stessa probabilità: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,500% |
+| Comune | 50.000 crediti | 4,868% |
+| Comune | 250 Thulium | 3,895% |
+| Comune | 10.000 × Standard Battery | 3,895% |
+| Comune | 500 × Advanced Plasma | 3,895% |
+| Comune | 250 × Ultra Core | 2,921% |
+| Comune | **Scorta di razzi I**: 100 di uno su 4, stessa probabilità: Ember I, Lancet I, Rivet I, Scatter I | 5,842% |
+| Comune | **Polvere di forgia**: 1.500 × Daraxium + 1.500 × Nyxite | 2,921% |
+| Comune | 4.000 × Ship Fragment | 2,921% |
+| Comune | 1 h Experience Booster | 5,842% |
+| Comune | 10 × Echo Shard | 1,000% |
+| Non comune | 150.000 crediti | 5,763% |
+| Non comune | 750 Thulium | 5,763% |
+| Non comune | 750 × Ultra Core | 4,323% |
+| Non comune | 340 × Experimental Fusion Core | 3,842% |
+| Non comune | **Scorta di razzi II**: 190 di uno su 4, stessa probabilità: Ember II, Lancet II, Rivet II, Scatter II | 5,763% |
+| Non comune | 10 × Velkonite Reinforced Plate | 3,842% |
+| Non comune | 1 h Laser Damage Booster I | 3,842% |
+| Non comune | **Campione di colore**: uno su 11, stessa probabilità: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3,362% |
+| Non comune | 25 × Echo Shard | 1,000% |
+| Non comune | 20 × Lattice Shard | 0,500% |
 | Raro | 400.000 crediti | 2,500% |
 | Raro | 2.000 Thulium | 2,500% |
 | Raro | 10 × Dark Matter | 1,500% |
@@ -116,17 +119,21 @@ Ogni contenitore ha la sua probabilità per ogni categoria, esposta qui sotto. C
 | Raro | 9 × Orvium Reinforced Plate | 1,500% |
 | Raro | 4 h Laser Damage Booster I | 1,500% |
 | Raro | **Un pezzo di grado II**: uno su 4, stessa probabilità: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,000% |
-| Epico | 1.200.000 crediti | 1,200% |
-| Epico | 6.000 Thulium | 1,200% |
-| Epico | 30 × Dark Matter | 0,900% |
-| Epico | 26 × Orvium Reinforced Plate | 0,900% |
-| Epico | **Un pezzo di grado III**: uno su 5, stessa probabilità: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,300% |
-| Mitico | 18.000 Thulium | 0,400% |
-| Mitico | 12 × Dark Matter Plate | 0,300% |
-| Mitico | Helios Beam | 0,300% |
-| Mitico | **Un amp di grado IV**: uno su 3, stessa probabilità: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,300% |
-| Leggendario | 60.000 Thulium | 0,100% |
-| Leggendario | 12.000.000 crediti | 0,100% |
+| Epico | 1.200.000 crediti | 1,123% |
+| Epico | 6.000 Thulium | 1,124% |
+| Epico | 30 × Dark Matter | 0,843% |
+| Epico | 26 × Orvium Reinforced Plate | 0,843% |
+| Epico | **Un pezzo di grado III**: uno su 5, stessa probabilità: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1,217% |
+| Epico | Heartshard | 0,100% |
+| Epico | 1 Day Premium Voucher | 0,250% |
+| Mitico | 18.000 Thulium | 0,382% |
+| Mitico | 12 × Dark Matter Plate | 0,286% |
+| Mitico | Helios Beam | 0,286% |
+| Mitico | **Un amp di grado IV**: uno su 3, stessa probabilità: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,286% |
+| Mitico | 7 Day Premium Voucher | 0,060% |
+| Leggendario | 60.000 Thulium | 0,090% |
+| Leggendario | 12.000.000 crediti | 0,090% |
+| Leggendario | 30 Day Premium Voucher | 0,020% |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@ Il **Campione di colore** dà un colore che non possiedi ancora. Se possiedi gi�
 | Comune | 45,000% | 6 |
 | Non comune | 30,000% | 7 |
 | Raro | 16,000% | 6 |
-| Epico | 6,500% | 6 |
-| Mitico | 2,200% | 5 |
-| Leggendario | 0,300% | 2 |
+| Epico | 6,500% | 7 |
+| Mitico | 2,200% | 7 |
+| Leggendario | 0,300% | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@ Il **Campione di colore** dà un colore che non possiedi ancora. Se possiedi gi�
 | Raro | **Un pezzo di grado II**: uno su 4, stessa probabilità: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4,500% |
 | Raro | **Un amp di grado III**: uno su 3, stessa probabilità: Damage Amp III, Crit Amp III, Penetration Amp III | 3,500% |
 | Raro | nave: Paragon | 0,100% |
-| Epico | **Una cella o un propulsore di grado III**: uno su 4, stessa probabilità: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3,000% |
-| Epico | Starfire-III | 1,200% |
-| Epico | Heavy Shield Core | 1,200% |
-| Epico | Cloaking CPU M | 1,000% |
+| Epico | **Una cella o un propulsore di grado III**: uno su 4, stessa probabilità: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2,813% |
+| Epico | Starfire-III | 1,125% |
+| Epico | Heavy Shield Core | 1,125% |
+| Epico | Cloaking CPU M | 0,937% |
 | Epico | nave: Storm | 0,050% |
 | Epico | nave: Ironclad | 0,050% |
-| Mitico | Helios Beam | 0,600% |
-| Mitico | **Una cella o un propulsore di grado IV**: uno su 4, stessa probabilità: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,700% |
-| Mitico | **Un amp di grado IV**: uno su 3, stessa probabilità: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,480% |
-| Mitico | Cloaking CPU L | 0,400% |
+| Epico | Laser Optics I | 0,400% |
+| Mitico | Helios Beam | 0,517% |
+| Mitico | **Una cella o un propulsore di grado IV**: uno su 4, stessa probabilità: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604% |
+| Mitico | **Un amp di grado IV**: uno su 3, stessa probabilità: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414% |
+| Mitico | Cloaking CPU L | 0,345% |
 | Mitico | nave: Wraith | 0,020% |
-| Leggendario | **Arsenale Helios**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,150% |
-| Leggendario | 50.000 Thulium | 0,150% |
+| Mitico | Laser Optics II | 0,150% |
+| Mitico | Auto-Rocket CPU | 0,150% |
+| Leggendario | **Arsenale Helios**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140% |
+| Leggendario | 50.000 Thulium | 0,140% |
+| Leggendario | Rocket Launcher II | 0,020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@ L’Archivio cromatico estrae prima la categoria e poi un look di quella categor
 | Non comune | 50,000% | 14 |
 | Raro | 30,000% | 8 |
 | Epico | 12,000% | 12 |
-| Mitico | 2,000% | 3 |
+| Mitico | 2,000% | 7 |
 | Leggendario | 0,000% | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@ L’Archivio cromatico estrae prima la categoria e poi un look di quella categor
 | Epico | Gradient (effetto della scia) | 1,000% |
 | Epico | Sparkle (aura) | 1,000% |
 | Epico | Wreath (aura) | 1,000% |
-| Mitico | Crystal Ice (colore) | 0,667% |
-| Mitico | Comet (effetto della scia) | 0,667% |
-| Mitico | Halo (aura) | 0,667% |
+| Mitico | Crystal Ice (colore) | 0,286% |
+| Mitico | Comet (effetto della scia) | 0,286% |
+| Mitico | Halo (aura) | 0,286% |
+| Mitico | Event Horizon (aura) | 0,286% |
+| Mitico | Accretion (aura) | 0,286% |
+| Mitico | Gravity Well (aura) | 0,286% |
+| Mitico | Singularity (aura) | 0,286% |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@ Il minerale segnato *(nello Skylab)* va nel deposito di minerale del tuo Skylab,
 
 | Categoria | Probabilità | Premi inclusi |
 | :--- | ---: | ---: |
-| Comune | 45,000% | 5 |
-| Non comune | 33,000% | 8 |
-| Raro | 15,000% | 8 |
-| Epico | 5,500% | 6 |
-| Mitico | 1,300% | 2 |
-| Leggendario | 0,200% | 2 |
+| Comune | 45,000% | 6 |
+| Non comune | 33,000% | 10 |
+| Raro | 15,000% | 10 |
+| Epico | 5,500% | 8 |
+| Mitico | 1,300% | 4 |
+| Leggendario | 0,200% | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@ Il minerale segnato *(nello Skylab)* va nel deposito di minerale del tuo Skylab,
 
 | Categoria | Premio | Probabilità |
 | :--- | :--- | ---: |
-| Comune | 1 h Experience Booster | 11,000% |
-| Comune | 1 h Honor Booster | 11,000% |
-| Comune | 1 h Shield Regen Booster | 9,000% |
-| Comune | Energetic Wall I | 8,000% |
-| Comune | 500 × Advanced Plasma | 6,000% |
-| Non comune | 1 h Laser Damage Booster I | 5,000% |
-| Non comune | 1 h Shield Wall Booster I | 5,000% |
-| Non comune | 1 h Hull Plating Booster I | 5,000% |
-| Non comune | 1 h Resource Magnet Booster | 3,500% |
-| Non comune | 2 h Experience Booster | 4,500% |
-| Non comune | 2 h Honor Booster | 3,500% |
-| Non comune | EMP Charge | 3,500% |
-| Non comune | 3 × Energetic Wall I | 3,000% |
-| Raro | 2 h Laser Damage Booster I | 2,500% |
-| Raro | 2 h Shield Wall Booster I | 2,000% |
-| Raro | 2 h Hull Plating Booster I | 2,000% |
-| Raro | 4 h Experience Booster | 2,000% |
-| Raro | 4 h Honor Booster | 2,000% |
-| Raro | 2 h Loot Luck Booster | 1,500% |
-| Raro | 3 × EMP Charge | 2,000% |
-| Raro | 2 h Resource Magnet Booster | 1,000% |
-| Epico | 4 h Laser Damage Booster I | 1,200% |
-| Epico | 4 h Shield Wall Booster I | 1,000% |
-| Epico | 4 h Hull Plating Booster I | 1,000% |
-| Epico | 4 h Resource Magnet Booster | 0,700% |
-| Epico | 4 h Loot Luck Booster | 0,900% |
-| Epico | 8 × EMP Charge | 0,700% |
-| Mitico | **Rack da battaglia**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I | 0,700% |
-| Mitico | **Rack dello studioso**: 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,600% |
-| Leggendario | **Spettro completo**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I + 4 h Shield Regen Booster + 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,100% |
-| Leggendario | Cloaking CPU L | 0,100% |
+| Comune | 1 h Experience Booster | 10,634% |
+| Comune | 1 h Honor Booster | 10,633% |
+| Comune | 1 h Shield Regen Booster | 8,700% |
+| Comune | Energetic Wall I | 7,733% |
+| Comune | 500 × Advanced Plasma | 5,800% |
+| Comune | 10 × Echo Shard | 1,500% |
+| Non comune | 1 h Laser Damage Booster I | 4,758% |
+| Non comune | 1 h Shield Wall Booster I | 4,758% |
+| Non comune | 1 h Hull Plating Booster I | 4,758% |
+| Non comune | 1 h Resource Magnet Booster | 3,330% |
+| Non comune | 2 h Experience Booster | 4,282% |
+| Non comune | 2 h Honor Booster | 3,330% |
+| Non comune | EMP Charge | 3,330% |
+| Non comune | 3 × Energetic Wall I | 2,854% |
+| Non comune | 30 × Echo Shard | 1,000% |
+| Non comune | 10 × Lattice Shard | 0,600% |
+| Raro | 2 h Laser Damage Booster I | 2,333% |
+| Raro | 2 h Shield Wall Booster I | 1,867% |
+| Raro | 2 h Hull Plating Booster I | 1,867% |
+| Raro | 4 h Experience Booster | 1,867% |
+| Raro | 4 h Honor Booster | 1,867% |
+| Raro | 2 h Loot Luck Booster | 1,400% |
+| Raro | 3 × EMP Charge | 1,866% |
+| Raro | 2 h Resource Magnet Booster | 0,933% |
+| Raro | 75 × Echo Shard | 0,600% |
+| Raro | 30 × Lattice Shard | 0,400% |
+| Epico | 4 h Laser Damage Booster I | 1,102% |
+| Epico | 4 h Shield Wall Booster I | 0,918% |
+| Epico | 4 h Hull Plating Booster I | 0,918% |
+| Epico | 4 h Resource Magnet Booster | 0,643% |
+| Epico | 4 h Loot Luck Booster | 0,826% |
+| Epico | 8 × EMP Charge | 0,643% |
+| Epico | Heartshard | 0,200% |
+| Epico | 1 Day Premium Voucher | 0,250% |
+| Mitico | **Rack da battaglia**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I | 0,641% |
+| Mitico | **Rack dello studioso**: 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,549% |
+| Mitico | 3 × Heartshard | 0,050% |
+| Mitico | 7 Day Premium Voucher | 0,060% |
+| Leggendario | **Spettro completo**: 4 h Laser Damage Booster I + 4 h Shield Wall Booster I + 4 h Hull Plating Booster I + 4 h Shield Regen Booster + 4 h Experience Booster + 4 h Honor Booster + 4 h Resource Magnet Booster + 4 h Loot Luck Booster | 0,090% |
+| Leggendario | Cloaking CPU L | 0,090% |
+| Leggendario | 30 Day Premium Voucher | 0,020% |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ Ogni probabilità di questa pagina è la tabella del server del gioco. Quando un
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Versione della tabella**: 2
-- **Hash della tabella (primi 12 caratteri)**: `9f345692845a`
+- **Versione della tabella**: 3
+- **Hash della tabella (primi 12 caratteri)**: `021010fd5dfe`
 
 Cosa è cambiato:
 
+- Versione 3: Nuovi premi. Crogiolo della fonderia: Laser Optics I (400 parti), Laser Optics II (150), Auto-Rocket CPU (150) e Rocket Launcher II (20). Caveau dei campioni e Rack dei reagenti: righe di Echo Shard, Lattice Shard e Heartshard, e gli oggetti 1 Day Premium Voucher, 7 Day Premium Voucher e 30 Day Premium Voucher (250, 60 e 20 parti in ciascuno). Archivio cromatico: le quattro aure del buco nero si uniscono agli aspetti mitici. Le parti sono su 100.000. Le altre righe di una categoria hanno ceduto, in proporzione, le parti prese dalle righe nuove, quindi nessuna probabilità di categoria e nessuna probabilità di nave è cambiata.
 - Versione 2: Cilindro di rilevamento: le quattro scorte comuni sono più piccole. Reinforced Hull Plate da 1.300 a 100, Ship Fragment da 9.000 a 1.000, Power Core da 450 a 20, Regular Cluster Chunk da 4 a 2. Non è cambiata la probabilità di alcun premio né di alcuna categoria.
 - Versione 1: La prima tabella pubblicata.
 

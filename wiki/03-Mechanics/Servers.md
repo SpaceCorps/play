@@ -11,13 +11,13 @@ SpaceCorps runs on three game servers: **Helsinki** (Europe), **Singapore** (Asi
 | Your account, station, ship, items and rewards | here | at Helsinki |
 | Flying, fighting, mining, looting, missions | yes | yes |
 | The pilots you meet | those flying from Helsinki | those flying from that server |
-| The Hangar, Skylab, Assembly, Auction, shop, Clan page and Galaxy Gates | as usual | the station's: the window says so and offers **Return to Base** |
+| The Hangar, Skylab, Assembly, Auction, shop, Clan page and Galaxy Gates | as usual | the station's: the window says so and offers **Return to Base** (from a safe zone) |
 
 ## How a flight from a regional server goes {#how-a-flight-goes}
 
 1. **Play.** Choose the server in the list ([below](#choosing-a-server)) and press Play. The home server sends you to the regional server, and your ship is there as it stands in your station at that moment.
 2. **Fly.** You fight, mine and loot as anywhere. What you earn stays on the regional server for now: credits, Thulium, experience, honor, your statistics, and the experience of your drones, pets and pilot skills. About every **30 seconds** it is sent home to Helsinki, so little is lost if something goes wrong.
-3. **Dock.** When you dock (**Return to Base**, or a dock at a station), the flight ends, the rest of what you earned is sent home and you are back at your station. Your ranking points, ranks and the ladders are worked out at Helsinki, so they move when you dock, not during the flight.
+3. **Dock.** When you dock (**Return to Base**, which works from a safe zone, or a dock at a station), the flight ends, the rest of what you earned is sent home and you are back at your station. Your ranking points, ranks and the ladders are worked out at Helsinki, so they move when you dock, not during the flight.
 
 If the game closes or the connection is lost, the regional server waits for you a short while and then ends the flight itself and sends it home, as a dock would. The home server stays the only place that knows what you own: the regional server reports what you did, and nothing else of yours changes there.
 
@@ -36,7 +36,7 @@ If the game closes or the connection is lost, the regional server waits for you 
 | [Achievements](/wiki/03-Mechanics/Achievements.md) | described there |
 | [Clan dungeons](/wiki/03-Mechanics/Dungeons.md) and the Wardens | at Helsinki only |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | he appears, but pays nothing on a regional server; his rewards are paid only for a kill on the home server (EU), and a kill anywhere counts for the missions that name him |
-| The Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), Assembly, Auction, shop, research, the Clan page and Galaxy Gates | at the station: in flight the window says so, and **Return to Base** takes you there |
+| The Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), Assembly, Auction, shop, research, the Clan page and Galaxy Gates | at the station: in flight the window says so, and **Return to Base** takes you there from a safe zone |
 
 ## Choosing a server
 

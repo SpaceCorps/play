@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Formationer -->
 # Drönarformationer {#drone-formations}
 
@@ -80,12 +80,12 @@ Tabellerna visar vad var och en ger och vad den kostar dig, som föremålskortet
 
 | Formation | Bonusar | Pris |
 | :--- | :--- | :--- |
-| **Testudo** | Sköldpoäng +14 % | All skada −5 % |
+| **Testudo** | Sköldpoäng +20 % | All skada −3 % |
 | **Sanctum** | Sköldpoäng +10 %, Skrovpoäng +15 % | Laserskada −9 % |
 | **Rampart** | Sköldabsorption +17 % | Fart −17 % |
 | **Adamant** | Sköldregenerering per sekund +1,2 % (upp till 5 750 sköldpoäng per sekund) | Skrovpoäng −15 % |
 | **Redoubt** | Sköldpoäng +38 %, Sköldregenerering per sekund +0,7 % (upp till 4 500 sköldpoäng per sekund), Raketernas laddtid −27 % | Fart −11 %, Laserskada −12 % |
-| **Cordon** | Sköldpoäng +95 % | Fart −3 %, Laserskada −11 %, Raketernas laddtid +11 % |
+| **Cordon** | Sköldpoäng +95 % | Fart −3 %, Laserskada −7 %, Raketernas laddtid +11 % |
 
 ### Anfall och rörlighet {#strike-mobility}
 
@@ -94,11 +94,11 @@ Tabellerna visar vad var och en ger och vad den kostar dig, som föremålskortet
 | **Asterism** | Undanmanöver +7 %, Raketskada +24 % | Raketernas laddtid +35 % |
 | **Bodkin** | Raketskada +29 % | Laserskada −6 % |
 | **Ballista** | Raketskada +55 % | Skrovpoäng −13 % |
-| **Gemini** | Sköldgenomträngning +15 % | Sköldpoäng −22 % |
-| **Stiletto** | Skrovpoäng +13 %, Raketgenomträngning +35 % | Sköldförlust per sekund i strid −3,5 % |
+| **Gemini** | Sköldgenomträngning +12 % | Sköldpoäng −22 % |
+| **Stiletto** | Skrovpoäng +13 %, Raketgenomträngning +25 % | Sköldförlust per sekund i strid −2,5 % |
 | **Centurion** | Heder +25 % | Sköldpoäng −7 %, Skrovpoäng −5 %, Laserskada −5 % |
 | **Shrike** | Laserskada mot utomjordingar +10 %, XP för förstörda utomjordingar +8 % | Sköldabsorption −10 % |
-| **Culler** | Skada mot utomjordingar +12 %, XP för förstörda utomjordingar +12 % | Fart −10 % |
+| **Culler** | Skada mot utomjordingar +16 %, XP för förstörda utomjordingar +12 % | Fart −10 % |
 | **Gyre** | Fart +10 % | Laserskada −11 %, Sköldförlust per sekund i strid −0,5 % |
 | **Auger** | Laserskada +21 % | Fart −9 % |
 
@@ -150,9 +150,9 @@ Förutom Thulium tar Monteringen det här materialet ur ditt förråd. Det beror
 
 ## Vilken när {#which-one-when}
 
-- **Jaga utomjordingar:** Auger (+21 % laser) för de hårda, Culler (+12 % skada mot utomjordingar och +12 % XP) och Shrike (+10 % laserskada mot utomjordingar, +8 % XP) för XP. Sätt på en formation med förstörelsebonus *före* anfallet: dess bonus räknas först efter 10 sekunder.
-- **Envig:** Gemini (+15 poäng genomträngning) skär genom en sköld, Rampart (+17 % absorption) får din att hålla, och Sanctum (+15 % skrov och +10 % sköld) tar emot träffarna.
-- **Raketer:** Ballista (+55 %) är tungviktaren, Bodkin (+29 %) den milda med ett mindre pris, och Asterism (+24 %, med 7 % undanmanöver) betalar för det med en långsammare laddtid. Stiletto (+35 poäng raketgenomträngning och +13 % skrov) skickar en direkt raket genom en sköld, helst en N.I.K.E., men bränner din sköld (3,5 % i sekunden) i strid.
+- **Jaga utomjordingar:** Auger (+21 % laser) för de hårda, Culler (+16 % skada mot utomjordingar och +12 % XP) och Shrike (+10 % laserskada mot utomjordingar, +8 % XP) för XP. Sätt på en formation med förstörelsebonus *före* anfallet: dess bonus räknas först efter 10 sekunder.
+- **Envig:** Gemini (+12 poäng genomträngning) skär genom en sköld, Rampart (+17 % absorption) får din att hålla, och Sanctum (+15 % skrov och +10 % sköld) tar emot träffarna.
+- **Raketer:** Ballista (+55 %) är tungviktaren, Bodkin (+29 %) den milda med ett mindre pris, och Asterism (+24 %, med 7 % undanmanöver) betalar för det med en långsammare laddtid. Stiletto (+25 poäng raketgenomträngning och +13 % skrov) skickar en direkt raket genom en sköld, helst en N.I.K.E., men bränner din sköld (2,5 % i sekunden) i strid.
 - **Heder:** Centurion (+25 % heder på varje förstörelse och varje uppdrag du hämtar belöningen för under flygning) betalar för det med lite laser, skrov och sköld.
 - **Ta emot träffar från en boss eller en svärm:** Cordon (+95 % sköld), Redoubt (+38 % sköld som lagar sig själv) och Sanctum.
 - **Fly:** Gyre (+10 % fart).

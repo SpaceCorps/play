@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: Ekstralar -->
 # Ekstralar {#extras}
 
@@ -19,6 +19,8 @@ Cloaking CPU paketleri yalnızca Mağaza’da satılır. Birleştirilemezler ve 
 Yeni bir pilotun **başlangıç paketi**, Protos gemisinin iki ekstra yuvasına iki ekstrayı hazır takılı getirir: bir **Base CPU I** (10 kullanım, şirketinin üssüne ışınlanma) ve bir **Repair Drone I**. Repair Drone I için **REP** düğmesi kısayol çubuğunda zaten hazırdır, 2. yuvada (`2` tuşu), 1. yuvadaki cephanenin yanında; Base CPU I için ise onu kısayol çubuğunun Ekstralar bölümünden kendin bir yuvaya sürüklemen gerekir. Paketi yalnızca yeni pilotlar alır: 0.4.10 öncesinde katılmış bir pilotta yoktur, 0.4.27 öncesinde kayıt olmuş bir pilot da elindeki kısayol çubuğunu korur.
 
 Sekiz CPU daha satılmaz: Skylab’ın Araştırma Merkezi bunları araştırdıktan sonra Montaj üretir (bkz. [Araştırma](/wiki/03-Mechanics/Research.md)). Bunlar: Extra Slots CPU I, II ve III, Jump CPU, Base CPU I ve II, Auto-Repair CPU ile Auto-Rocket CPU; [son bölüm](#research-cpus) her birinin ne yaptığını anlatır. Cloaking CPU gibi, Jump CPU ve Base CPU da sakin bir an içindir: üçü de attığın bir atıştan ya da aldığın bir vuruştan sonraki 10 saniye içinde başlamaz. İki warp CPU, yani Jump CPU ve Base CPU, bir görev eşyası taşırken de reddedilir (“Görev eşyası taşırken warp CPU kullanamazsın.”): bkz. [Görev eşyaları](/wiki/03-Mechanics/Quests.md#quest-items).
+
+**Bir konteynerden de.** Auto-Rocket CPU, Laser Optics I ve II ile Rocket Launcher II çok nadiren [Döküm Potası](/wiki/06-Items/Containers.md#foundry-crucible)’ndan da düşebilir; diğer kademeler yalnızca Montaj’da üretilir.
 
 Her ekstranın kısayol yuvasında kısa bir etiket vardır: Repair Drone için **REP**, Cloaking CPU için **CLK**, Organic Scanner için **SCN**, Auto-Repair, Auto-Rocket, Base ve Jump CPU için de sırasıyla **ARP**, **ARL**, **BSE** ve **JMP** (sarf malzemelerinin kendi etiketleri vardır: **EMP** ve Energetic Wall için **WAL**). Extra Slots CPU için yuva yoktur: Skylab’ına kurulur. Üç **P.E.T. Station** eşyası diğerleri gibi birer ekstradır ve etiketi **PET**’tir: birini tak, yuvası Station’ı **AÇIK** ya da **KAPALI** konuma getirir (iki basış arasında bir saniye) ve hangisi olduğunu gösterir. **AÇIK** iken yanaştırılmış [P.E.T. birimleri](/wiki/03-Mechanics/Pets.md) sayılır, **KAPALI** iken sayılmaz. **Auto-Rocket CPU** da aynı şekilde **AÇIK** ya da **KAPALI** konuma getirilir. Bir yuvanın üstüne gelirsen, basmanın şu an ne yapacağını ya da neden yapamayacağını okursun. **Organic Scanner** ([Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md#scanning)) başlangıçta hiçbir yuvada değildir: onu Ekstralar bölümünden bir yuvaya sürükle, o yuvanın tuşu onu çalıştırır (kendine ait bir tuşu yoktur).
 

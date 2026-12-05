@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1cf179a0a70dff1d -->
+<!-- wiki-i18n source: 7285f54bee91f256 -->
 <!-- wiki-i18n title: Guida del Viaggiatore -->
 # Guida del Viaggiatore {#travelers-guide}
 
@@ -9,7 +9,7 @@ La **Guida del Viaggiatore** è un libro di tutti gli alieni del gioco, e cominc
 ## Voci {#entries}
 
 - **Ogni alieno, ogni livello una voce propria.** Un α Goombah e un β Goombah sono due voci, ciascuna con le sue scansioni e la sua ricerca. La guida li raggruppa secondo dove vivono: i settori delle compagnie, gli sciami, il Dormant Swamp, i Guardiani e i dungeon di clan, i portali in solitaria, Davidski e il Deep Void.
-- **Tre pagine.** **Parametri vitali**: scafo, scudo, assorbimento, danno al secondo, velocità, raggio di aggressione e quanto tempo impiega a tornare. **Comportamento**: una riga per ogni abilità e, per la maggior parte degli alieni, ciò che ignora (un occultamento) e dove vive. **Bottino**: la sua paga, la sua cassa e i suoi drop speciali.
+- **Tre pagine.** **Parametri vitali**: scafo, scudo, assorbimento, danno al secondo, velocità, raggio di aggressione e quanto tempo impiega a tornare. **Comportamento**: una riga per ogni abilità e, per la maggior parte degli alieni, ciò che ignora (un occultamento) e dove vive. Gli alieni dei settori della compagnia e i capi sciame che possono portare un’[abilità speciale](/wiki/03-Mechanics/Special-Abilities.md) hanno una riga in più, **Abilità speciali**: quali abilità quel tipo può portare al suo livello e come rispondere a ciascuna, ma mai quale alieno ne porta una. **Bottino**: la sua paga, la sua cassa e i suoi drop speciali.
 - **Riga per riga.** Ogni riga si impara o si studia a sé. Le pagine si aprono in ordine: Comportamento dopo tutte le righe dei Parametri vitali che né la scansione né la caccia insegnano (assorbimento, raggio di aggressione, ritorno), Bottino dopo tutte quelle del Comportamento. Dentro una pagina scegli tu l’ordine. Quando tutte le righe di una voce sono apprese o ricercate, la finestra della guida dice “Ricerca completa.” Gli obiettivi Xenologo contano queste voci.
 - **La caccia.** Non devi ricercare tutto. Distruggi **10** alieni di una voce (**3** per un boss) e impari tutta la sua pagina **Bottino** (paga, cassa e drop speciali) e le righe dei Parametri vitali che uno scontro mostra: **scafo, scudo, danno al secondo e velocità**. Non servono scansioni né Dark Matter Plate. Ogni livello è una voce a sé, e conta ogni pilota che l’uccisione paga, anche un compagno di gruppo che la condivide. **L’assorbimento, il raggio di aggressione, il tempo di ritorno e tutta la pagina Comportamento sono dello Xenolab.** Una riga appresa non si può mettere in coda, e le pagine continuano ad aprirsi in ordine per le righe rimaste. La finestra della guida conta le tue uccisioni (“Distrutti 7 / 10”), segna con un mirino ogni riga appresa e ti avvisa quando un’uccisione ti insegna qualcosa.
 

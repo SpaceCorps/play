@@ -39,11 +39,11 @@
 
 | コンテナ | 入っているもの | 向いている人 | ワイプ時の閉鎖 | 保証 | 最もレアな報酬 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **標本保管庫 (Specimen Vault)** | いろいろ少しずつ: クレジット、Thulium、弾薬、ロケット、装備、プレート、Dark Matter、ブースター、色 | どのパイロットも | シーズン 30 日目から | 10回の開封以内に レア 以上の等級の報酬 | 60,000 Thulium; 12,000,000 クレジット: それぞれ 0.100% |
-| **鋳造所のるつぼ (Foundry Crucible)** | 弾薬、ロケット、レーザー、アンプ、シールドセル、スラスター、装備、そして艦5隻 | レベル 5 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 艦: Wraith: 0.020% |
-| **クロマ・アーカイブ (Chroma Archive)** | 外観のみ: スキン、色、排気エフェクト、オーラ | どのパイロットも | 開いたまま | 12回の開封以内に エピック 以上の等級の報酬 | Crystal Ice; Comet; Halo: それぞれ 0.667% |
+| **標本保管庫 (Specimen Vault)** | いろいろ少しずつ: クレジット、Thulium、弾薬、ロケット、装備、プレート、Dark Matter、ブースター、色 | どのパイロットも | シーズン 30 日目から | 10回の開封以内に レア 以上の等級の報酬 | 30 Day Premium Voucher: 0.020% |
+| **鋳造所のるつぼ (Foundry Crucible)** | 弾薬、ロケット、レーザー、アンプ、シールドセル、スラスター、装備、そして艦5隻 | レベル 5 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 艦: Wraith; Rocket Launcher II: それぞれ 0.020% |
+| **クロマ・アーカイブ (Chroma Archive)** | 外観のみ: スキン、色、排気エフェクト、オーラ | どのパイロットも | 開いたまま | 12回の開封以内に エピック 以上の等級の報酬 | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: それぞれ 0.286% |
 | **調査キャニスター (Survey Canister)** | Skylab の鉱石、プレート、Dark Matter、Cluster Chunks、Thulium | Skylab のコア 10 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 32 × Dark Matter Plate; 50,000 Thulium: それぞれ 0.150% |
-| **試薬ラック (Reagent Rack)** | ブースター、EMP Charges、Energetic Walls、弾薬 | レベル 4 以上 | シーズン 30 日目から | 10回の開封以内に レア 以上の等級の報酬 | **フルスペクトラム**; Cloaking CPU L: それぞれ 0.100% |
+| **試薬ラック (Reagent Rack)** | ブースター、EMP Charges、Energetic Walls、弾薬 | レベル 4 以上 | シーズン 30 日目から | 10回の開封以内に レア 以上の等級の報酬 | 30 Day Premium Voucher: 0.020% |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@
 
 | 等級 | 確率 | 含まれる報酬 |
 | :--- | ---: | ---: |
-| コモン | 38.000% | 9 |
-| アンコモン | 38.000% | 8 |
+| コモン | 38.000% | 10 |
+| アンコモン | 38.000% | 10 |
 | レア | 17.000% | 8 |
-| エピック | 5.500% | 5 |
-| ミシカル | 1.300% | 4 |
-| レジェンダリー | 0.200% | 2 |
+| エピック | 5.500% | 7 |
+| ミシカル | 1.300% | 5 |
+| レジェンダリー | 0.200% | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@
 
 | 等級 | 報酬 | 確率 |
 | :--- | :--- | ---: |
-| コモン | 50,000 クレジット | 5.000% |
-| コモン | 250 Thulium | 4.000% |
-| コモン | 10,000 × Standard Battery | 4.000% |
-| コモン | 500 × Advanced Plasma | 4.000% |
-| コモン | 250 × Ultra Core | 3.000% |
-| コモン | **ロケットラック I**: 4種から1つを100個（確率は同じ）: Ember I, Lancet I, Rivet I, Scatter I | 6.000% |
-| コモン | **鍛造の粉**: 1,500 × Daraxium + 1,500 × Nyxite | 3.000% |
-| コモン | 4,000 × Ship Fragment | 3.000% |
-| コモン | 1時間 Experience Booster | 6.000% |
-| アンコモン | 150,000 クレジット | 6.000% |
-| アンコモン | 750 Thulium | 6.000% |
-| アンコモン | 750 × Ultra Core | 4.500% |
-| アンコモン | 340 × Experimental Fusion Core | 4.000% |
-| アンコモン | **ロケットラック II**: 4種から1つを190個（確率は同じ）: Ember II, Lancet II, Rivet II, Scatter II | 6.000% |
-| アンコモン | 10 × Velkonite Reinforced Plate | 4.000% |
-| アンコモン | 1時間 Laser Damage Booster I | 4.000% |
-| アンコモン | **カラーサンプル**: 11種から1つ（確率は同じ）: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3.500% |
+| コモン | 50,000 クレジット | 4.868% |
+| コモン | 250 Thulium | 3.895% |
+| コモン | 10,000 × Standard Battery | 3.895% |
+| コモン | 500 × Advanced Plasma | 3.895% |
+| コモン | 250 × Ultra Core | 2.921% |
+| コモン | **ロケットラック I**: 4種から1つを100個（確率は同じ）: Ember I, Lancet I, Rivet I, Scatter I | 5.842% |
+| コモン | **鍛造の粉**: 1,500 × Daraxium + 1,500 × Nyxite | 2.921% |
+| コモン | 4,000 × Ship Fragment | 2.921% |
+| コモン | 1時間 Experience Booster | 5.842% |
+| コモン | 10 × Echo Shard | 1.000% |
+| アンコモン | 150,000 クレジット | 5.763% |
+| アンコモン | 750 Thulium | 5.763% |
+| アンコモン | 750 × Ultra Core | 4.323% |
+| アンコモン | 340 × Experimental Fusion Core | 3.842% |
+| アンコモン | **ロケットラック II**: 4種から1つを190個（確率は同じ）: Ember II, Lancet II, Rivet II, Scatter II | 5.763% |
+| アンコモン | 10 × Velkonite Reinforced Plate | 3.842% |
+| アンコモン | 1時間 Laser Damage Booster I | 3.842% |
+| アンコモン | **カラーサンプル**: 11種から1つ（確率は同じ）: Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3.362% |
+| アンコモン | 25 × Echo Shard | 1.000% |
+| アンコモン | 20 × Lattice Shard | 0.500% |
 | レア | 400,000 クレジット | 2.500% |
 | レア | 2,000 Thulium | 2.500% |
 | レア | 10 × Dark Matter | 1.500% |
@@ -116,17 +119,21 @@
 | レア | 9 × Orvium Reinforced Plate | 1.500% |
 | レア | 4時間 Laser Damage Booster I | 1.500% |
 | レア | **ティア II のパーツ1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4.000% |
-| エピック | 1,200,000 クレジット | 1.200% |
-| エピック | 6,000 Thulium | 1.200% |
-| エピック | 30 × Dark Matter | 0.900% |
-| エピック | 26 × Orvium Reinforced Plate | 0.900% |
-| エピック | **ティア III のパーツ1つ**: 5種から1つ（確率は同じ）: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1.300% |
-| ミシカル | 18,000 Thulium | 0.400% |
-| ミシカル | 12 × Dark Matter Plate | 0.300% |
-| ミシカル | Helios Beam | 0.300% |
-| ミシカル | **ティア IV のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.300% |
-| レジェンダリー | 60,000 Thulium | 0.100% |
-| レジェンダリー | 12,000,000 クレジット | 0.100% |
+| エピック | 1,200,000 クレジット | 1.123% |
+| エピック | 6,000 Thulium | 1.124% |
+| エピック | 30 × Dark Matter | 0.843% |
+| エピック | 26 × Orvium Reinforced Plate | 0.843% |
+| エピック | **ティア III のパーツ1つ**: 5種から1つ（確率は同じ）: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1.217% |
+| エピック | Heartshard | 0.100% |
+| エピック | 1 Day Premium Voucher | 0.250% |
+| ミシカル | 18,000 Thulium | 0.382% |
+| ミシカル | 12 × Dark Matter Plate | 0.286% |
+| ミシカル | Helios Beam | 0.286% |
+| ミシカル | **ティア IV のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.286% |
+| ミシカル | 7 Day Premium Voucher | 0.060% |
+| レジェンダリー | 60,000 Thulium | 0.090% |
+| レジェンダリー | 12,000,000 クレジット | 0.090% |
+| レジェンダリー | 30 Day Premium Voucher | 0.020% |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@
 | コモン | 45.000% | 6 |
 | アンコモン | 30.000% | 7 |
 | レア | 16.000% | 6 |
-| エピック | 6.500% | 6 |
-| ミシカル | 2.200% | 5 |
-| レジェンダリー | 0.300% | 2 |
+| エピック | 6.500% | 7 |
+| ミシカル | 2.200% | 7 |
+| レジェンダリー | 0.300% | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@
 | レア | **ティア II のパーツ1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4.500% |
 | レア | **ティア III のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp III, Crit Amp III, Penetration Amp III | 3.500% |
 | レア | 艦: Paragon | 0.100% |
-| エピック | **ティア III のセルまたはスラスター1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3.000% |
-| エピック | Starfire-III | 1.200% |
-| エピック | Heavy Shield Core | 1.200% |
-| エピック | Cloaking CPU M | 1.000% |
+| エピック | **ティア III のセルまたはスラスター1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2.813% |
+| エピック | Starfire-III | 1.125% |
+| エピック | Heavy Shield Core | 1.125% |
+| エピック | Cloaking CPU M | 0.937% |
 | エピック | 艦: Storm | 0.050% |
 | エピック | 艦: Ironclad | 0.050% |
-| ミシカル | Helios Beam | 0.600% |
-| ミシカル | **ティア IV のセルまたはスラスター1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.700% |
-| ミシカル | **ティア IV のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.480% |
-| ミシカル | Cloaking CPU L | 0.400% |
+| エピック | Laser Optics I | 0.400% |
+| ミシカル | Helios Beam | 0.517% |
+| ミシカル | **ティア IV のセルまたはスラスター1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
+| ミシカル | **ティア IV のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
+| ミシカル | Cloaking CPU L | 0.345% |
 | ミシカル | 艦: Wraith | 0.020% |
-| レジェンダリー | **ヘリオス武器庫**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.150% |
-| レジェンダリー | 50,000 Thulium | 0.150% |
+| ミシカル | Laser Optics II | 0.150% |
+| ミシカル | Auto-Rocket CPU | 0.150% |
+| レジェンダリー | **ヘリオス武器庫**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
+| レジェンダリー | 50,000 Thulium | 0.140% |
+| レジェンダリー | Rocket Launcher II | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@
 | アンコモン | 50.000% | 14 |
 | レア | 30.000% | 8 |
 | エピック | 12.000% | 12 |
-| ミシカル | 2.000% | 3 |
+| ミシカル | 2.000% | 7 |
 | レジェンダリー | 0.000% | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@
 | エピック | Gradient（排気エフェクト） | 1.000% |
 | エピック | Sparkle（オーラ） | 1.000% |
 | エピック | Wreath（オーラ） | 1.000% |
-| ミシカル | Crystal Ice（色） | 0.667% |
-| ミシカル | Comet（排気エフェクト） | 0.667% |
-| ミシカル | Halo（オーラ） | 0.667% |
+| ミシカル | Crystal Ice（色） | 0.286% |
+| ミシカル | Comet（排気エフェクト） | 0.286% |
+| ミシカル | Halo（オーラ） | 0.286% |
+| ミシカル | Event Horizon（オーラ） | 0.286% |
+| ミシカル | Accretion（オーラ） | 0.286% |
+| ミシカル | Gravity Well（オーラ） | 0.286% |
+| ミシカル | Singularity（オーラ） | 0.286% |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@
 
 | 等級 | 確率 | 含まれる報酬 |
 | :--- | ---: | ---: |
-| コモン | 45.000% | 5 |
-| アンコモン | 33.000% | 8 |
-| レア | 15.000% | 8 |
-| エピック | 5.500% | 6 |
-| ミシカル | 1.300% | 2 |
-| レジェンダリー | 0.200% | 2 |
+| コモン | 45.000% | 6 |
+| アンコモン | 33.000% | 10 |
+| レア | 15.000% | 10 |
+| エピック | 5.500% | 8 |
+| ミシカル | 1.300% | 4 |
+| レジェンダリー | 0.200% | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@
 
 | 等級 | 報酬 | 確率 |
 | :--- | :--- | ---: |
-| コモン | 1時間 Experience Booster | 11.000% |
-| コモン | 1時間 Honor Booster | 11.000% |
-| コモン | 1時間 Shield Regen Booster | 9.000% |
-| コモン | Energetic Wall I | 8.000% |
-| コモン | 500 × Advanced Plasma | 6.000% |
-| アンコモン | 1時間 Laser Damage Booster I | 5.000% |
-| アンコモン | 1時間 Shield Wall Booster I | 5.000% |
-| アンコモン | 1時間 Hull Plating Booster I | 5.000% |
-| アンコモン | 1時間 Resource Magnet Booster | 3.500% |
-| アンコモン | 2時間 Experience Booster | 4.500% |
-| アンコモン | 2時間 Honor Booster | 3.500% |
-| アンコモン | EMP Charge | 3.500% |
-| アンコモン | 3 × Energetic Wall I | 3.000% |
-| レア | 2時間 Laser Damage Booster I | 2.500% |
-| レア | 2時間 Shield Wall Booster I | 2.000% |
-| レア | 2時間 Hull Plating Booster I | 2.000% |
-| レア | 4時間 Experience Booster | 2.000% |
-| レア | 4時間 Honor Booster | 2.000% |
-| レア | 2時間 Loot Luck Booster | 1.500% |
-| レア | 3 × EMP Charge | 2.000% |
-| レア | 2時間 Resource Magnet Booster | 1.000% |
-| エピック | 4時間 Laser Damage Booster I | 1.200% |
-| エピック | 4時間 Shield Wall Booster I | 1.000% |
-| エピック | 4時間 Hull Plating Booster I | 1.000% |
-| エピック | 4時間 Resource Magnet Booster | 0.700% |
-| エピック | 4時間 Loot Luck Booster | 0.900% |
-| エピック | 8 × EMP Charge | 0.700% |
-| ミシカル | **戦闘ラック**: 4時間 Laser Damage Booster I + 4時間 Shield Wall Booster I + 4時間 Hull Plating Booster I | 0.700% |
-| ミシカル | **学者のラック**: 4時間 Experience Booster + 4時間 Honor Booster + 4時間 Resource Magnet Booster + 4時間 Loot Luck Booster | 0.600% |
-| レジェンダリー | **フルスペクトラム**: 4時間 Laser Damage Booster I + 4時間 Shield Wall Booster I + 4時間 Hull Plating Booster I + 4時間 Shield Regen Booster + 4時間 Experience Booster + 4時間 Honor Booster + 4時間 Resource Magnet Booster + 4時間 Loot Luck Booster | 0.100% |
-| レジェンダリー | Cloaking CPU L | 0.100% |
+| コモン | 1時間 Experience Booster | 10.634% |
+| コモン | 1時間 Honor Booster | 10.633% |
+| コモン | 1時間 Shield Regen Booster | 8.700% |
+| コモン | Energetic Wall I | 7.733% |
+| コモン | 500 × Advanced Plasma | 5.800% |
+| コモン | 10 × Echo Shard | 1.500% |
+| アンコモン | 1時間 Laser Damage Booster I | 4.758% |
+| アンコモン | 1時間 Shield Wall Booster I | 4.758% |
+| アンコモン | 1時間 Hull Plating Booster I | 4.758% |
+| アンコモン | 1時間 Resource Magnet Booster | 3.330% |
+| アンコモン | 2時間 Experience Booster | 4.282% |
+| アンコモン | 2時間 Honor Booster | 3.330% |
+| アンコモン | EMP Charge | 3.330% |
+| アンコモン | 3 × Energetic Wall I | 2.854% |
+| アンコモン | 30 × Echo Shard | 1.000% |
+| アンコモン | 10 × Lattice Shard | 0.600% |
+| レア | 2時間 Laser Damage Booster I | 2.333% |
+| レア | 2時間 Shield Wall Booster I | 1.867% |
+| レア | 2時間 Hull Plating Booster I | 1.867% |
+| レア | 4時間 Experience Booster | 1.867% |
+| レア | 4時間 Honor Booster | 1.867% |
+| レア | 2時間 Loot Luck Booster | 1.400% |
+| レア | 3 × EMP Charge | 1.866% |
+| レア | 2時間 Resource Magnet Booster | 0.933% |
+| レア | 75 × Echo Shard | 0.600% |
+| レア | 30 × Lattice Shard | 0.400% |
+| エピック | 4時間 Laser Damage Booster I | 1.102% |
+| エピック | 4時間 Shield Wall Booster I | 0.918% |
+| エピック | 4時間 Hull Plating Booster I | 0.918% |
+| エピック | 4時間 Resource Magnet Booster | 0.643% |
+| エピック | 4時間 Loot Luck Booster | 0.826% |
+| エピック | 8 × EMP Charge | 0.643% |
+| エピック | Heartshard | 0.200% |
+| エピック | 1 Day Premium Voucher | 0.250% |
+| ミシカル | **戦闘ラック**: 4時間 Laser Damage Booster I + 4時間 Shield Wall Booster I + 4時間 Hull Plating Booster I | 0.641% |
+| ミシカル | **学者のラック**: 4時間 Experience Booster + 4時間 Honor Booster + 4時間 Resource Magnet Booster + 4時間 Loot Luck Booster | 0.549% |
+| ミシカル | 3 × Heartshard | 0.050% |
+| ミシカル | 7 Day Premium Voucher | 0.060% |
+| レジェンダリー | **フルスペクトラム**: 4時間 Laser Damage Booster I + 4時間 Shield Wall Booster I + 4時間 Hull Plating Booster I + 4時間 Shield Regen Booster + 4時間 Experience Booster + 4時間 Honor Booster + 4時間 Resource Magnet Booster + 4時間 Loot Luck Booster | 0.090% |
+| レジェンダリー | Cloaking CPU L | 0.090% |
+| レジェンダリー | 30 Day Premium Voucher | 0.020% |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **テーブルのバージョン**: 2
-- **テーブルのハッシュ（先頭12文字）**: `9f345692845a`
+- **テーブルのバージョン**: 3
+- **テーブルのハッシュ（先頭12文字）**: `021010fd5dfe`
 
 変更点:
 
+- バージョン 3: 新しい報酬。鋳造所のるつぼ：Laser Optics I（400 部分）、Laser Optics II（150）、Auto-Rocket CPU（150）、Rocket Launcher II（20）。標本保管庫と試薬ラック：Echo Shard、Lattice Shard、Heartshard の行と、1 Day Premium Voucher・7 Day Premium Voucher・30 Day Premium Voucher（それぞれ 250、60、20 部分）。クロマ・アーカイブ：ブラックホールのオーラ 4 種がミシカルのルックに加わりました。部分は 100,000 のうちの数です。同じ等級のほかの行は、新しい行が取る部分を比率に応じて譲ったため、どの等級の確率も艦の確率も変わっていません。
 - バージョン 2: 調査キャニスター: コモンの4つの山が小さくなりました。Reinforced Hull Plate は1,300個から100個、Ship Fragment は9,000個から1,000個、Power Core は450個から20個、Regular Cluster Chunk は4個から2個。どの報酬も、どの等級も、確率は変わっていません。
 - バージョン 1: 最初に公開されたテーブル。
 

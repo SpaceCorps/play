@@ -23,7 +23,7 @@ Un piloto nuevo no tiene toda su fuerza. En el nivel 1 un láser y un cohete hac
 - **Tu cohete en el nivel 1**: Hace el 100 % de su daño y falla al encenderse el 10 % de las veces, es decir, el 90 % del daño que indican las páginas de objetos
 - **Esquiva**: La nave de todo piloto esquiva el 3 % de los impactos que se pueden esquivar, antes de que ninguna destreza o formación sume
 - **Nivel de casco**: La rareza de tu nave lo fija, como muestra la tabla de abajo. El tamaño de tu bodega y la XP de la Masa lo siguen
-- **Bodega**: Cuenta las unidades de recursos que recoges después de despegar, hasta el tamaño que le da su nivel de casco. Está llena desde el 90 % de eso, y una bodega llena hace que la Masa pague ×1,5. Nunca se rechaza nada
+- **Bodega**: Cuenta las unidades de recursos que recoges durante un vuelo, hasta el tamaño que le da su nivel de casco. Está llena desde el 90 % de eso, y una bodega llena hace que la Masa pague ×1,5. Nunca se rechaza nada
 - **Límite blando por hora**: La mayoría de las estadísticas pagan la XP completa solo hasta un límite por hora, contado en la unidad propia de la estadística durante la hora del reloj UTC. Por encima, un evento paga el 25 % de su XP
 - **Entrenamiento**: La XP de una destreza también paga el 10 % de sí misma a su atributo. Un atributo en el nivel 100 entrena sus destrezas un 25 % más rápido que en el nivel 1
 - **Puntos de reinicio**: Una estadística paga puntos de reinicio una sola vez, la primera vez que alcanza el nivel 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, es decir, 77 por una estadística que llega al nivel 100. Reclámalos en la página de Temporada

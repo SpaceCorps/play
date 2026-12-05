@@ -63,6 +63,8 @@ Ammo and combat rockets are kept too, without using any Cache capacity: up to **
 
 Your best **3 Rocket Launchers** and your best **3 Extra CPUs of each type** are kept too, also without using any Cache capacity ([details](#launchers-and-cpus)).
 
+Your **Premium Vouchers** (1, 7 and 30 days, [Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md)) are kept too, wherever they are, in your inventory or in the Cache. A loose one needs no room in the Cache.
+
 Your unopened containers, your [special items](/wiki/06-Items/Special-Items.md) and your titles are never touched by the wipe: they live in tables of their own.
 
 ---
@@ -93,7 +95,7 @@ Once all the parts are collected and the Chrono-Gate is fully stabilized, the po
 
 You can lock **one ship** in the Cache. A locked ship **keeps everything fitted to it**, in both configurations, with the amps, cells and thrusters fitted into the pieces: put your best gear on it. After the wipe it is your active ship.
 
-* **The lock is final.** A locked ship can't be flown, fitted, unfitted, converted or plated until the wipe, and you can't unlock it yourself; only an administrator can clear a lock.
+* **You can unlock it again.** A locked ship can't be flown, fitted, unfitted, converted or plated while it is locked. Press **Unlock ship** on the cache ship card (you must be docked) and it is an ordinary ship again: its gear stays on it. You can lock it again, or lock another ship, as often as you like before the wipe; a ship that is not locked when the wipe comes is stripped like any other, and your active ship keeps its gear instead.
 * **You need another ship to fly.** The ship must be docked, not wrecked and with no conversion queued, and you must own another ship you can fly. If you lock your active ship, the best of your other ships becomes the active one and the game tells you which.
 * **Skins, drones and P.E.T.s are not locked.** A look can still be changed on a locked ship.
 * The Hangar marks the locked ship with a lock, and from season day 26 every ship card says whether the ship keeps its gear at the wipe or is stripped.
@@ -140,7 +142,7 @@ Every item has one fixed weight. A stack weighs that weight times its quantity, 
 
 ### Freezing the cache {#confirm-lock}
 
-The **Freeze contents** button on the Transport Cache tab is a safety catch for the bays and the cargo: while they are frozen nothing can be added or taken out until you unfreeze them. It is not a condition: what is in the Cache goes through the wipe frozen or not. It has nothing to do with the cache ship's lock, which is final.
+The **Freeze contents** button on the Transport Cache tab is a safety catch for the bays and the cargo: while they are frozen nothing can be added or taken out until you unfreeze them. It is not a condition: what is in the Cache goes through the wipe frozen or not. It has nothing to do with the cache ship's lock, which you take off with **Unlock ship**.
 
 **WARNING**: Any item that is not kept by the rules above (fitted to the ship that keeps its gear, fitted in your Skylab, in the Transport Cache, a drone, a drone formation, a P.E.T. Station, or ammo and combat rockets within the limits) is **permanently destroyed** during the Blackhole Eruption.
 

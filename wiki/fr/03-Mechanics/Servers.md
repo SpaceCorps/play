@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Serveurs -->
 # Serveurs {#servers}
 
@@ -13,13 +13,13 @@ SpaceCorps tourne sur trois serveurs de jeu : **Helsinki** (Europe), **Singapor
 | Votre compte, votre station, votre vaisseau, vos objets et vos récompenses | ici | à Helsinki |
 | Voler, combattre, miner, récupérer du butin, missions | oui | oui |
 | Les pilotes que vous croisez | ceux qui volent depuis Helsinki | ceux qui volent depuis ce serveur |
-| Le Hangar, Skylab, l’Assemblage, les Enchères, la boutique, la page du clan et les Portes galactiques | comme d’habitude | ceux de la station : la fenêtre le dit et propose **Retour à la base** |
+| Le Hangar, Skylab, l’Assemblage, les Enchères, la boutique, la page du clan et les Portes galactiques | comme d’habitude | ceux de la station : la fenêtre le dit et propose **Retour à la base** (depuis une zone sûre) |
 
 ## Comment se passe un vol depuis un serveur régional {#how-a-flight-goes}
 
 1. **Jouer.** Choisissez le serveur dans la liste ([ci-dessous](#choosing-a-server)) et appuyez sur Jouer. Le serveur d’origine vous envoie au serveur régional, et votre vaisseau y est tel qu’il se trouve dans votre station à ce moment-là.
 2. **Voler.** Vous combattez, minez et récupérez du butin comme partout. Ce que vous gagnez reste pour l’instant sur le serveur régional : crédits, Thulium, expérience, honneur, vos statistiques et l’expérience de vos drones, de vos familiers et de vos aptitudes de pilote. Environ toutes les **30 secondes**, cela est envoyé à Helsinki, pour que peu de choses soient perdues si quelque chose tourne mal.
-3. **S’amarrer.** Quand vous vous amarrez (**Retour à la base**, ou un amarrage à une station), le vol se termine, le reste de vos gains est envoyé à Helsinki et vous êtes de retour dans votre station. Vos points de classement, vos rangs et les classements sont calculés à Helsinki : ils bougent donc à l’amarrage, pas pendant le vol.
+3. **S’amarrer.** Quand vous vous amarrez (**Retour à la base**, qui marche depuis une zone sûre, ou un amarrage à une station), le vol se termine, le reste de vos gains est envoyé à Helsinki et vous êtes de retour dans votre station. Vos points de classement, vos rangs et les classements sont calculés à Helsinki : ils bougent donc à l’amarrage, pas pendant le vol.
 
 Si le jeu se ferme ou si la connexion est perdue, le serveur régional vous attend un court moment, puis met fin lui-même au vol et le renvoie à Helsinki, comme le ferait un amarrage. Le serveur d’origine reste le seul endroit qui sait ce que vous possédez : le serveur régional rapporte ce que vous avez fait, et rien d’autre de ce qui est à vous n’y change.
 
@@ -38,7 +38,7 @@ Si le jeu se ferme ou si la connexion est perdue, le serveur régional vous atte
 | [Succès](/wiki/03-Mechanics/Achievements.md) | décrits là-bas |
 | [Donjons de clan](/wiki/03-Mechanics/Dungeons.md) et les Gardiens | à Helsinki seulement |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | il apparaît, mais ne paie rien sur un serveur régional ; ses récompenses ne sont payées que pour une élimination sur le serveur d’origine (EU), et une élimination sur n’importe quel serveur compte pour les missions qui le nomment |
-| Le Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), l’Assemblage, les Enchères, la boutique, la recherche, la page du clan et les Portes galactiques | à la station : en vol, la fenêtre le dit, et **Retour à la base** vous y amène |
+| Le Hangar, [Skylab](/wiki/03-Mechanics/Skylab.md), l’Assemblage, les Enchères, la boutique, la recherche, la page du clan et les Portes galactiques | à la station : en vol, la fenêtre le dit, et **Retour à la base** vous y amène depuis une zone sûre |
 
 ## Choisir un serveur {#choosing-a-server}
 

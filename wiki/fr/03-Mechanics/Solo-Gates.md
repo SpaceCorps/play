@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Portes solo -->
 # Portes solo {#solo-gates}
 
@@ -134,7 +134,7 @@ Certaines vagues amènent un **essaim** : un boss PNJ du jeu (un Boss Seeker, B
 
 ### Les boss {#the-bosses}
 
-Un boss est le vaisseau d’un alien agrandi, avec une coque, un bouclier et une salve à lui, qu’aucun réglage de la porte ni du monde ne change. Une phase commence quand la coque du boss tombe au chiffre du tableau : son bouclier peut être refixé, sa salve ou tous ses dégâts changent, et il peut lancer une attaque. Chaque attaque est annoncée : un cercle, un anneau ou une marque sur votre vaisseau la montre un instant avant qu’elle ne frappe. Les aliens qu’un boss appelle ne paient ni ne lâchent rien.
+Un boss est le vaisseau d’un alien agrandi, avec une coque, un bouclier et une salve à lui, qu’aucun réglage de la porte ni du monde ne change. Une phase commence quand la coque du boss tombe au chiffre du tableau : son bouclier peut être refixé, sa salve ou tous ses dégâts changent, et il peut lancer une attaque. Chaque attaque est annoncée : un cercle, un anneau ou une marque sur votre vaisseau la montre un instant avant qu’elle ne frappe. Les aliens qu’un boss appelle ne paient ni ne lâchent rien. Une attaque déjà commencée quand le boss change de phase n’est pas annulée : elle frappe comme annoncé. Un cercle, un anneau ou un météore vous touche aussi sous une occultation et dans la fenêtre de votre EMP, et l’occultation prend fin au coup ; seule la protection d’une réapparition vous épargne.
 
 **Evil Davidski**, le boss de Davidski's Nightmare, pilote l’Ironclad de Davidski lui-même, dans un or plus sombre. Il tire des Dormant Lance, des roquettes guidées qui vous suivent sur une longue distance, et se bat avec des météores, un anneau et des vaisseaux Evil qu’il appelle. Au tiers de sa coque, il devient **DAVIDSKI FURIEUX** : son thème se joue, il frappe plus fort, et un **vaisseau doré de chaque vaisseau du jeu** apparaît autour de lui. Tant qu’un des vaisseaux dorés est en vie, il est invulnérable : vos lasers et vos roquettes ne peuvent pas le verrouiller et rien de ce que vous faites n’atteint sa coque ni son bouclier, donc vous vous frayez d’abord un chemin à travers eux. Quand le dernier tombe, la protection disparaît pour de bon. Il se moque de vous depuis sa propre fenêtre au début de chaque vague. Le tuer compte comme une élimination de Davidski pour les missions qui en demandent une, dans une porte comme dans les secteurs dangereux. Un jeu qui n’est pas à jour n’affiche pas la porte.
 

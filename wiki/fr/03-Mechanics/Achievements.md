@@ -1,15 +1,15 @@
-<!-- wiki-i18n source: 60eecb01e8fe1e2c -->
+<!-- wiki-i18n source: e83679b33cf09591 -->
 <!-- wiki-i18n title: Succès -->
 # Succès {#achievements}
 
-Les succès sont les objectifs de toute la carrière d’un pilote : détruire votre premier alien, atteindre le niveau 21, détenir un milliard de crédits, survivre à une réinitialisation. Le jeu les compte pour vous. Il y en a **65**, répartis en **8** groupes et **5** paliers. Chacun paie **une fois par compte, pour toujours** : des crédits pour chacun et, pour la plupart, un **titre** à porter à côté de votre nom. Une réinitialisation ne vous reprend jamais un succès, sa récompense ni son titre.
+Les succès sont les objectifs de toute la carrière d’un pilote : détruire votre premier alien, atteindre le niveau 21, détenir un milliard de crédits, survivre à une réinitialisation. Le jeu les compte pour vous. Il y en a **68**, répartis en **8** groupes et **5** paliers. Chacun paie **une fois par compte, pour toujours** : des crédits pour chacun et, pour la plupart, un **titre** à porter à côté de votre nom. Une réinitialisation ne vous reprend jamais un succès, sa récompense ni son titre.
 
 **En une minute**
 
 - Ouvrez **Pilote › Succès** à la station pour voir chaque objectif, votre avancement et ce qu’il rapporte.
 - Le palier (Commun, Peu commun, Rare, Épique ou Légendaire) fixe les crédits : plus l’objectif est difficile, plus le palier est haut.
 - Vous êtes payé dès que vous atteignez un objectif, en vol ou à la station. Une carte montre le succès et sa récompense, et le Journal de jeu en garde une ligne.
-- **5** des 65 sont cachés : la page les montre comme des cartes fermées jusqu’à ce que vous les débloquiez. Ils comptent dans les 65 et ne sont pas nommés ici.
+- **5** des 68 sont cachés : la page les montre comme des cartes fermées jusqu’à ce que vous les débloquiez. Ils comptent dans les 68 et ne sont pas nommés ici.
 - Dans la version Steam, vos succès apparaissent aussi sur votre profil Steam, une fois votre compte lié (voir plus bas).
 
 ## Paliers et récompenses {#tiers-and-rewards}
@@ -18,17 +18,17 @@ Les cinq paliers paient la même chose pour chaque succès qu’ils contiennent,
 
 | Palier | Succès | Crédits par succès |
 | :--- | ---: | ---: |
-| Commun | 11 | 50 000 |
-| Peu commun | 13 | 150 000 |
-| Rare | 20 | 500 000 |
+| Commun | 12 | 50 000 |
+| Peu commun | 14 | 150 000 |
+| Rare | 21 | 500 000 |
 | Épique | 12 | 2 000 000 |
 | Légendaire | 9 | 5 000 000 |
 
-Les 65 ensemble paient **81 500 000** crédits, une fois dans la vie d’un pilote.
+Les 68 ensemble paient **82 200 000** crédits, une fois dans la vie d’un pilote.
 
 ## Les succès {#the-achievements}
 
-Les 60 succès qui ne sont pas cachés, par groupe. Quand un objectif compte quelque chose, il le compte sur toute votre carrière.
+Les 63 succès qui ne sont pas cachés, par groupe. Quand un objectif compte quelque chose, il le compte sur toute votre carrière.
 
 ### Combat {#group-combat}
 
@@ -48,6 +48,9 @@ Les 60 succès qui ne sont pas cachés, par groupe. Quand un objectif compte que
 | Gardien des portes | Terminez les cinq portes solo : Alpha, Beta, Gamma, Delta et Omega. | Légendaire |
 | Intouchable | Terminez une porte solo sans perdre une vie. | Rare |
 | Contre la montre | Terminez une porte solo dans son temps le plus court ou moins : 10, 15, 25, 35 ou 50 minutes, de l’Alpha à l’Omega. | Rare |
+| Colis surprise | Détruisez un alien qui porte une capacité spéciale. | Commun |
+| Briseur de cœurs | Interrompez la Régénération d’un alien avec une rafale de dégâts. | Peu commun |
+| Surprise Delta | Détruisez un alien δ qui porte une capacité spéciale. | Rare |
 
 ### Pilote {#group-pilot}
 
@@ -138,7 +141,7 @@ Un succès caché encore verrouillé est une carte fermée, sans objectif et san
 
 ## Titres {#titles}
 
-Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 des 65 succès en donnent un, à vous pour toujours dès que vous débloquez le succès. Des titres viennent aussi de la fin d’une saison (votre grade, le meilleur pilote de chaque corporation et le pilote qui a le plus de points PvE) et de l’équipe du jeu, comme le titre **Pioneer** pour chaque compte qui existait le jour du lancement du jeu sur Steam.
+Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 des 68 succès en donnent un, à vous pour toujours dès que vous débloquez le succès. Des titres viennent aussi de la fin d’une saison (votre grade, le meilleur pilote de chaque corporation et le pilote qui a le plus de points PvE) et de l’équipe du jeu, comme le titre **Pioneer** pour chaque compte qui existait le jour du lancement du jeu sur Steam.
 
 - Vous possédez de nombreux titres et vous en **portez un** à la fois. Vous le choisissez sur votre **profil de pilote** et vous pouvez l’enlever.
 - Votre titre s’affiche sur votre **profil**, dans les **Classements**, dans la fenêtre du **Groupe** et quand vous pointez votre nom dans le **chat**. Depuis la 0.4.27, il s’affiche aussi sur la carte : une petite ligne discrète, dans la couleur de rareté du titre, **au-dessus du nom du vaisseau de chaque pilote**, le vôtre compris. Un titre trop long est coupé par des points de suspension. Dans la foule (plus de huit pilotes à l’écran), seuls vos amis, votre cible et le vaisseau que vous avez sélectionné gardent le leur, pour que l’écran reste lisible. Il ne s’affiche ni dans la fenêtre Cible ni sur la mini-carte.

@@ -23,7 +23,7 @@ Az új pilóta nem teljes erejű. Az 1. szinten a lézer és a rakéta kevesebb 
 - **A rakétád az 1. szinten**: A sebzésének 100%-át okozza, és az idő 10%-ában hibás gyújtású, vagyis a tárgyoldalak által megadott sebzés 90%-át
 - **Kitérés**: Minden pilóta hajója kikerüli a kitérhető találatok 3%-át, mielőtt bármely készség vagy formáció hozzátenne
 - **Hajótestszint**: A hajód ritkasága határozza meg, ahogy az alábbi táblázat mutatja. A raktéred mérete és a Tömeg XP-je ezt követi
-- **Raktér**: Az indulás után felvett erőforrás-egységeket számolja, a hajótestszintje által adott méretig. Ennek 90%-ától tele van, és teli raktérnél a Tömeg fizetése ×1,5. Soha semmit nem utasít el
+- **Raktér**: Az egy repülés során felvett erőforrás-egységeket számolja, a hajótestszintje által adott méretig. Ennek 90%-ától tele van, és teli raktérnél a Tömeg fizetése ×1,5. Soha semmit nem utasít el
 - **Óránkénti puha plafon**: A legtöbb érték csak óránként egy plafonig fizet teljes XP-t, az érték saját egységében számolva az UTC óra szerinti órára. Fölötte egy esemény az XP-jének 25%-át fizeti
 - **Edzés**: Egy készség XP-jének 10%-át a készség az attribútumának is kifizeti. A 100. szintű attribútum 25%-kal gyorsabban edzi a készségeit, mint az 1. szinten
 - **Wipe-pont**: Egy érték egyszer fizet wipe-pontot, amikor először eléri a(z) 10 / 25 / 50 / 75 / 100 szintet: 2 / 5 / 10 / 20 / 40, vagyis 77 egy olyan értékért, amely eléri a(z) 100 szintet. Vedd át a Szezon oldalon

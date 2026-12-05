@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0e642923ed5789a7 -->
+<!-- wiki-i18n source: ccfee588933d694c -->
 <!-- wiki-i18n title: Boucliers -->
 # Mécaniques des boucliers {#shield-mechanics}
 
@@ -41,21 +41,21 @@ Certaines attaques ont une **pénétration de bouclier** : des points retranch�
 \[\text{Part du bouclier} = \text{borner}(\text{Absorption} - \text{Pénétration},\ 0,\ 100\ \%)\]
 
 - Les boucliers prennent au plus `round(damage x share)` du tir ; la coque prend le reste. Un bouclier trop faible pour sa part reporte la différence sur les PV, et si les boucliers sont à 0, tous les dégâts frappent directement les PV.
-- **D’où vient la pénétration** : la *pénétration de bouclier* d’une roquette directe (Lancet I 10 %, Lancet II 25 %, Lancet III 35 %, Rivet I 5 %, Rivet II 25 %, Rivet III 35 %, N.I.K.E. 35 % ; les explosions de zone n’en ont pas, voir [Roquettes](/wiki/06-Items/Rockets.md)) et celle des munitions laser (Ultra Core 5 %, Experimental Fusion Core 10 % ; voir [Lasers et munitions](/wiki/06-Items/Lasers.md)). Les aliens n’en ont pas, et les munitions x1 et x2 non plus. Un tir laser retranche aussi les Penetration Amps des lasers du tireur (+5 % à +20 % par emplacement, la moyenne de ses lasers) et la pénétration d’une formation de drones (Gemini +15 % ; le Stiletto donne +35 % à une roquette directe seulement) ; une roquette directe ajoute celle de la formation à la sienne. **Rien ne plafonne le total** : les boucliers encaissent l’absorption moins tout cela, jusqu’à ne plus rien encaisser du tir ([comment un tir laser s’additionne](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
-- **Exemples** : avec 91 % d’absorption face à une Lancet III (35 %), les boucliers prennent 56 % du tir, la coque 44 %. Avec 100 % : 65 % et 35 %. Avec 112 % face à 12 % de pénétration : la totalité du tir. Avec 45 % (un Light Shield Core seul) face à 35 % : 10 % sur le bouclier, le reste sur la coque. Une roquette seule ne pénètre complètement aucun noyau, mais une Lancet III avec un Stiletto (35 % + 35 % = 70 %) ne laisse rien du tir à un Light Shield Core seul (45 %), et le meilleur laser (85 %) non plus : contre ce laser, le meilleur bouclier (91 %) encaisse 6 % du tir et la coque 94 %.
+- **D’où vient la pénétration** : la *pénétration de bouclier* d’une roquette directe (Lancet I 10 %, Lancet II 25 %, Lancet III 35 %, Rivet I 5 %, Rivet II 25 %, Rivet III 35 %, N.I.K.E. 35 % ; les explosions de zone n’en ont pas, voir [Roquettes](/wiki/06-Items/Rockets.md)) et celle des munitions laser (Ultra Core 5 %, Experimental Fusion Core 10 % ; voir [Lasers et munitions](/wiki/06-Items/Lasers.md)). Les aliens n’en ont pas, et les munitions x1 et x2 non plus. Un tir laser retranche aussi les Penetration Amps des lasers du tireur (+5 % à +20 % par emplacement, la moyenne de ses lasers) et la pénétration d’une formation de drones (Gemini +12 % ; le Stiletto donne +25 % à une roquette directe seulement) ; une roquette directe ajoute celle de la formation à la sienne. **Rien ne plafonne le total** : les boucliers encaissent l’absorption moins tout cela, jusqu’à ne plus rien encaisser du tir ([comment un tir laser s’additionne](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
+- **Exemples** : avec 91 % d’absorption face à une Lancet III (35 %), les boucliers prennent 56 % du tir, la coque 44 %. Avec 100 % : 65 % et 35 %. Avec 112 % face à 12 % de pénétration : la totalité du tir. Avec 45 % (un Light Shield Core seul) face à 35 % : 10 % sur le bouclier, le reste sur la coque. Une roquette seule ne pénètre complètement aucun noyau, mais une Lancet III avec un Stiletto (35 % + 25 % = 60 %) ne laisse rien du tir à un Light Shield Core seul (45 %), et le meilleur laser (97 %) non plus : contre ce laser, le meilleur bouclier (91 %) encaisse 0 % du tir et la coque 100 %.
 - Les aliens n’ont pas de statistique d’absorption : ils répartissent chaque tir 80 % / 20 %, moins la pénétration du tir. Les créatures de la Deep Void font exception : elles répartissent chaque tir 90 % / 10 %.
 - Les dégâts d’une Siphon Battery sont pris sur le seul bouclier : l’absorption et la pénétration n’entrent pas en jeu.
 
-**Là où les boucliers n’encaissent rien.** Une pénétration égale ou supérieure à l’absorption ne laisse rien du tir aux boucliers : la coque prend tout. Le tableau montre ce que les boucliers encaissent d’un tir du meilleur laser (100 % ; une Antimatter Battery à la place de l’Experimental Fusion Core la porte à 110 % à x3 de dégâts) et de la meilleure roquette directe (une Lancet III ou une Rivet III avec un Stiletto, 70 %) :
+**Là où les boucliers n’encaissent rien.** Une pénétration égale ou supérieure à l’absorption ne laisse rien du tir aux boucliers : la coque prend tout. Le tableau montre ce que les boucliers encaissent d’un tir du meilleur laser (97 % ; une Antimatter Battery à la place de l’Experimental Fusion Core la porte à 107 % à x3 de dégâts) et de la meilleure roquette directe (une Lancet III ou une Rivet III avec un Stiletto, 60 %) :
 
-| Bouclier | Absorption | Les boucliers encaissent, meilleur laser (100 %) | Les boucliers encaissent, meilleure roquette directe (70 %) |
+| Bouclier | Absorption | Les boucliers encaissent, meilleur laser (97 %) | Les boucliers encaissent, meilleure roquette directe (60 %) |
 | :--- | ---: | ---: | ---: |
 | Light Shield Core | 45 % | 0 % | 0 % |
 | Basic Shield Core | 50 % | 0 % | 0 % |
 | Heavy Shield Core | 55 % | 0 % | 0 % |
-| Le meilleur bouclier d’origine | 91 % | 0 % | 21 % |
-| Un bouclier à 100 % | 100 % | 0 % | 30 % |
-| Un bouclier à 120 % | 120 % | 20 % | 50 % |
+| Le meilleur bouclier d’origine | 91 % | 0 % | 31 % |
+| Un bouclier à 100 % | 100 % | 3 % | 40 % |
+| Un bouclier à 120 % | 120 % | 23 % | 60 % |
 
 #### Atteindre et dépasser 100 % {#reaching-and-passing-100-}
 

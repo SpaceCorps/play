@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d63cabc4771409f4 -->
+<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
 <!-- wiki-i18n title: レーザー -->
 # レーザーと弾薬 {#lasers-ammo}
 
@@ -192,43 +192,43 @@ Siphon Battery は、船体を壊す代わりにシールドを奪うための�
 
 ## レーザーの命中のシールド貫通 {#shield-penetration-of-a-laser-hit}
 
-レーザーの命中はどれも、ターゲットの吸収率からポイントを差し引きます。差し引くものは最大3つあり、足し合わされます。あなたの**弾薬**（Ultra Core 5%、Experimental Fusion Core 10%、Antimatter Battery 20%）、あなたの **Penetration Amp**、そして**ドローン編成**（Gemini +15%、[ドローン編成](/wiki/03-Mechanics/Formations.md)）です。**合計に上限はありません**（直撃ロケットも、自身の貫通と編成の貫通を同じように足します：[ロケット](/wiki/06-Items/Rockets.md)）。シールドは、ターゲットの吸収率から命中の貫通を引いた割合を受け、残りを船体が受けます（[シールドの仕組み](/wiki/03-Mechanics/Shields.md#shield-penetration)）。
+レーザーの命中はどれも、ターゲットの吸収率からポイントを差し引きます。差し引くものは最大3つあり、足し合わされます。あなたの**弾薬**（Ultra Core 5%、Experimental Fusion Core 10%、Antimatter Battery 20%）、あなたの **Penetration Amp**、そして**ドローン編成**（Gemini +12%、[ドローン編成](/wiki/03-Mechanics/Formations.md)）です。**合計に上限はありません**（直撃ロケットも、自身の貫通と編成の貫通を同じように足します：[ロケット](/wiki/06-Items/Rockets.md)）。シールドは、ターゲットの吸収率から命中の貫通を引いた割合を受け、残りを船体が受けます（[シールドの仕組み](/wiki/03-Mechanics/Shields.md#shield-penetration)）。
 
 - **アンプはレーザーの平均として数えられます。** 斉射は1回の命中なので、ゲームは各レーザーのアンプの貫通を足し合わせ（ドローンの中のレーザーも数えます）、クリティカル率と同じように、ダメージで重みを付けてレーザー全体の平均を取ります。スロットが3つのレーザーそれぞれに Penetration Amp IV を3つずつ載せれば75%（Helios Beam に4つずつ載せれば100%）、13本のレーザーのうち1本に Penetration Amp IV を1つ載せても約1.9%です。Wraith のレーザースロットは13個で、アンプスロットは3スロットのレーザーなら39個、Helios Beam なら52個あり、75%（Helios Beam なら100%）にするにはそのすべてを埋める必要があります。
 - **ハンガーに表示されます。** ハンガーの戦闘ステータスには、どの機体でも、表示中の構成のレーザーアンプの値を示す**貫通**タイルがあります（Penetration Amp がなければ0.0%）。弾薬と編成はそこに含まれません。飛行中の**艦船**ウィンドウには、下の行の端に**貫通**チップがあります（場所を空けるため、構成と速度のチップはアイコンと数字だけを表示します）。レーザーの命中の合計、つまりアンプ、装着中の編成、撃っている弾薬を、切り替えるたびに足し合わせた値を示し、ツールチップに3つの内訳が並びます。
-- **最強のレーザーは x4 で100%、Antimatter で110%になります（どちらも各レーザーにアンプ3つの場合）。** Experimental Fusion Core（10%）、Gemini（15%）、各レーザーに Penetration Amp IV を3つ（75%）で、合計は100%です。その代わりに Antimatter Battery（20%）を使うと110%になり、ダメージは x4 ではなく x3 です。Helios Beam には4つ目のスロットがあり、各 Helios Beam に Penetration Amp IV を4つ載せると、Fusion Core と Gemini を合わせて125%になり、どのシールドの吸収率をも上回ります。
-- **Penetration Amp IV への鍛冶場のボーナスは効きます。** Penetration Amp も、ほかのアンプと同じように鍛造できます。ステータスは1つだけで、そのボーナスが貫通を倍化します。「昇華」のボーナス（+9%～+15%）なら、Penetration Amp IV は25ではなく27.3～28.8ポイントになります。最強の構成では、「昇華」が3つなら合計は111%になり、そのすべてのポイントが効きます。
+- **最強のレーザーは x4 で97%、Antimatter で107%になります（どちらも各レーザーにアンプ3つの場合）。** Experimental Fusion Core（10%）、Gemini（12%）、各レーザーに Penetration Amp IV を3つ（75%）で、合計は97%です。その代わりに Antimatter Battery（20%）を使うと107%になり、ダメージは x4 ではなく x3 です。Helios Beam には4つ目のスロットがあり、各 Helios Beam に Penetration Amp IV を4つ載せると、Fusion Core と Gemini を合わせて122%になり、どのシールドの吸収率をも上回ります。
+- **Penetration Amp IV への鍛冶場のボーナスは効きます。** Penetration Amp も、ほかのアンプと同じように鍛造できます。ステータスは1つだけで、そのボーナスが貫通を倍化します。「昇華」のボーナス（+9%～+15%）なら、Penetration Amp IV は25ではなく27.3～28.8ポイントになります。最強の構成では、「昇華」が3つなら合計は108%になり、そのすべてのポイントが効きます。
 
 | レーザーの斉射 | 弾薬 | アンプ（3スロット） | 編成 | 合計 |
 |---|---|---|---|---|
 | Experimental Fusion Core のみ | 10% | – | – | **10%** |
-| Fusion Core + Gemini（Penetration Amp 以前の最強） | 10% | – | 15% | **25%** |
+| Fusion Core + Gemini（Penetration Amp 以前の最強） | 10% | – | 12% | **22%** |
 | Fusion Core + 3 Penetration Amp I | 10% | 21% | – | **31%** |
 | Fusion Core + 3 Penetration Amp II | 10% | 45% | – | **55%** |
 | Fusion Core + 3 Penetration Amp III | 10% | 60% | – | **70%** |
 | Fusion Core + 3 Penetration Amp IV | 10% | 75% | – | **85%** |
-| Ultra Core + Penetration Amp IV 3つ + Gemini（普段使いの最強） | 5% | 75% | 15% | **95%** |
-| Fusion Core + Penetration Amp IV 3つ + Gemini（最強のレーザー） | 10% | 75% | 15% | **100%** |
+| Ultra Core + Penetration Amp IV 3つ + Gemini（普段使いの最強） | 5% | 75% | 12% | **92%** |
+| Fusion Core + Penetration Amp IV 3つ + Gemini（最強のレーザー） | 10% | 75% | 12% | **97%** |
 
 それがターゲットのシールドに何をするか。各マスは、命中のうち**シールドが受ける割合 / 船体が受ける割合**です。
 
-| 防御側（吸収率） | アンプなし | Fusion Core のみ（10%） | Fusion Core + Gemini（25%） | Fusion Core + 3 Penetration Amp IV（85%） | 最強のレーザー（100%） |
+| 防御側（吸収率） | アンプなし | Fusion Core のみ（10%） | Fusion Core + Gemini（22%） | Fusion Core + 3 Penetration Amp IV（85%） | 最強のレーザー（97%） |
 |---|---|---|---|---|---|
-| Light Shield Core、セルなし（45%） | 45 / 55 | 35 / 65 | 20 / 80 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core、セルなし（55%） | 55 / 45 | 45 / 55 | 30 / 70 | 0 / 100 | 0 / 100 |
-| Light Shield Core + Absorption Shield Cell IV（57%） | 57 / 43 | 47 / 53 | 32 / 68 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + Capacity Shield Cell IV 3つ（73%） | 73 / 27 | 63 / 37 | 48 / 52 | 0 / 100 | 0 / 100 |
-| 標準で最高のシールド（91%） | 91 / 9 | 81 / 19 | 66 / 34 | 6 / 94 | 0 / 100 |
-| 最高のシールド、「昇華」の鍛冶場（最高の引き）とシーズンストア44レベル（109%） | 100 / 0 | 99 / 1 | 84 / 16 | 24 / 76 | 9 / 91 |
-| 最高のシールド、「昇華」の鍛冶場（最高の引き）とシーズンストアの上限（114.7%） | 100 / 0 | 100 / 0 | 90 / 10 | 30 / 70 | 15 / 85 |
-| どのエイリアンでも（80%） | 80 / 20 | 70 / 30 | 55 / 45 | 0 / 100 | 0 / 100 |
+| Light Shield Core、セルなし（45%） | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core、セルなし（55%） | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
+| Light Shield Core + Absorption Shield Cell IV（57%） | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + Capacity Shield Cell IV 3つ（73%） | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
+| 標準で最高のシールド（91%） | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
+| 最高のシールド、「昇華」の鍛冶場（最高の引き）とシーズンストア44レベル（109%） | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
+| 最高のシールド、「昇華」の鍛冶場（最高の引き）とシーズンストアの上限（114.7%） | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
+| どのエイリアンでも（80%） | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
 
-最強のレーザーは、最良のセルを入れてもセルがなくても、どのシールドコアも空にします。Capacity セル3つの Heavy Shield Core も同様です（船体が命中を丸ごと受けます）。最高のシールドが保つのは命中の0%です（バフがあれば9%）。ロケット単体がシールドを空にすることはありません（最大35%）が、Lancet III か Rivet III に Stiletto を合わせた場合（70%）は空になります。
+最強のレーザーは、最良のセルを入れてもセルがなくても、どのシールドコアも空にします。Capacity セル3つの Heavy Shield Core も同様です（船体が命中を丸ごと受けます）。最高のシールドが保つのは命中の0%です（バフがあれば12%）。ロケット単体がシールドを空にすることはありません（最大35%）が、Lancet III か Rivet III に Stiletto を合わせた場合（60%）は空になります。
 
 ### Penetration Amp は、スロットを使う価値がいつあるのか？ {#when-is-a-penetration-amp-worth-a-slot}
 
-**Penetration Amp は吸収率に対抗し、吸収率が高いほど効きます。船体の小さい船に対して約108%（シーズンストア、鍛冶場、Rampart の構成）では、Penetration 構成が最良の通常構成より約12倍速く倒し、標準で最高のシールド（91%）に対しては、Penetration Amp 3つが同じティアの Crit Amp 3つより約47%短い時間で済みます。エイリアンに対しては、Gemini を使えば Phantasm や Goombah で約18%得られ、Seeker、Bulwark、Crystalys では何も得られません。**
+**Penetration Amp は吸収率に対抗し、吸収率が高いほど効きます。船体の小さい船に対して約108%（シーズンストア、鍛冶場、Rampart の構成）では、Penetration 構成が最良の通常構成より約12倍速く倒し、標準で最高のシールド（91%）に対しては、Penetration Amp 3つが同じティアの Crit Amp 3つより約47%短い時間で済みます。エイリアンに対しては、Gemini を使えば Phantasm や Goombah で約21%得られ、Seeker、Bulwark、Crystalys では何も得られません。**
 
 - **ダメージは与えません。** Helios Beam では、Penetration Amp IV を3つ載せると1回の斉射で158ダメージ（弾薬x1、ダメージの振れ幅とクリティカルの平均）です。Damage Amp IV を3つなら342、Crit Amp IV を3つなら416で、前者の半分、後者の3分の1を少し上回る程度です。取り戻すのはシールドの割合なので、シールドに比べて船体が小さく、吸収率が高い場合に最も見合います。標準で最高のシールドを積んだ、大きな船体が長く持ちこたえる Wraith や Ironclad に対しては、得られるのは最大32%です。シールドがバフで100%を超えた Ironclad には、素朴な Crit の組み合わせで当たるのが今でも最善です。
-- **エイリアン。** そのシールドは命中の80%（Deep Void の生物は90%）からあなたの貫通を引いた分を受けますが、最強のレーザー（100%）はそれを丸ごと貫くので、エイリアンにも効きます。Gemini を装備していれば、Phantasm や Goombah には Penetration Amp が最良の構成に入ります（約18%得られます）。Seeker、Bulwark、Crystalys に対しては、同じティアの Crit Amp の組み合わせのほうが同じ速さかそれ以上に速く倒せます。
+- **エイリアン。** そのシールドは命中の80%（Deep Void の生物は90%）からあなたの貫通を引いた分を受けますが、最強のレーザー（97%）はそれを丸ごと貫くので、エイリアンにも効きます。Gemini を装備していれば、Phantasm や Goombah には Penetration Amp が最良の構成に入ります（約21%得られます）。Seeker、Bulwark、Crystalys に対しては、同じティアの Crit Amp の組み合わせのほうが同じ速さかそれ以上に速く倒せます。
 - **コスト。** Penetration Amp IV 1つにつき Dark Matter Plate が4枚（Dark Matter 20個）必要です。ティアIVのアンプはどれも同じなので、52スロットすべてを埋める Wraith には、プレート208枚、Dark Matter 1,040個が必要です。

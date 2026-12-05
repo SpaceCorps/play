@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 741f6d447e64e731 -->
+<!-- wiki-i18n source: 045f260618aa6d41 -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -344,7 +344,7 @@ A Baía de troféus guarda o que os abates do seu Skylab rendem até você colet
 
 - **O que guarda**: créditos, Thulium, experiência, honra e o espólio dos abates.
 - **A capacidade** é contada em **itens de espólio**: só o espólio ocupa espaço. Créditos, Thulium, experiência e honra não ocupam nenhum, por mais que os abates tragam deles (desde a 0.4.27; antes, a recompensa de um abate enchia a baía). Ela guarda 1.300 itens no nível 1 e 91.000 no nível 20. Um Seeker rende cerca de um item por abate, então uma baía enche cerca de dez vezes mais devagar do que enchia.
-- **Cheia**: uma baía cheia faz o Skylab **parar de atirar**: nada é abatido, pago nem contado e nenhuma munição é gasta até você coletar (o casco continua se regenerando). Uma mensagem, um aviso rápido, uma etiqueta âmbar **Baía cheia** na barra da estação, um aviso na página do Skylab e a dica da linha Oficina na barra lateral avisam, no momento em que ela enche, também enquanto o Skylab está em viagem.
+- **Cheia**: uma baía cheia faz o Skylab **parar de atirar**: nada é abatido, pago nem contado e nenhuma munição é gasta até você coletar (o casco continua se regenerando). Uma mensagem, um aviso rápido, uma etiqueta âmbar **Baía cheia** na barra da estação, um aviso na página do Skylab e a dica da linha Skylab na barra lateral avisam, no momento em que ela enche, também enquanto o Skylab está em viagem.
 - **Coletar** na janela Universo, com a nave pousada: créditos e Thulium vão para a sua conta, experiência e honra para o seu piloto e o espólio para o seu inventário. Duas coletas ao mesmo tempo pagam uma vez só.
 - **O espólio** é sorteado a cada abate a partir do que o alienígena solta, nunca Dark Matter, Ancient Control Units, N.I.K.E.s ou N.U.K.E.s. Ele é **não vendável**: não pode ser vendido no [Leilão](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Energia**: 20 no nível 1, crescendo 10% por nível. Pode ser desligada, mas não enquanto o Skylab está em viagem.
@@ -471,6 +471,8 @@ O que a prévia diz, na ordem das linhas (cada número é o do servidor, para o 
 | **Munição** | quanto tempo o carregador dura, ou que ela basta para toda a estadia |
 | **Baía de troféus** | depois de quanto tempo ela enche, ou que não enche nesse ritmo |
 
+**A célula exige** muito mais em Beta e Gamma do que em Alpha: lá os alienígenas são 1,5 e 2 vezes mais fortes, e o dano que causam ao seu Skylab cresce com o quadrado disso. O casco que o aguenta cresce com os níveis do seu Módulo Núcleo e do seu Módulo de defesa, então um nível mais alto de qualquer um dos dois reduz o valor.
+
 Acima das linhas, um **aviso** diz quando a viagem não renderia nada: nada para combater na célula, nenhum laser montado, um carregador vazio que nada alimenta, nenhuma Baía de troféus ou um Módulo de defesa apagado.
 
 ### O que uma viagem paga {#what-a-trip-pays}
@@ -507,7 +509,7 @@ O Skylab tem um **casco**, uma reserva de pontos de vida, que **se regenera 5% d
 
 - **Destruído**: quando o casco acaba, o Skylab é destruído onde estava, naquele momento, e a viagem termina. O que a Baía de troféus guardava fica nela. Todo produtor da estação para a partir desse momento: as minas, os coletores, a Impressora, a Fábrica e a Baía de minério não produzem nada, a Forja não começa nenhum lote novo e o Centro de Pesquisa nenhuma pesquisa nova (um lote ou uma pesquisa que já está em andamento continua), e os escaneamentos do radar ficam parados.
 - **Reparo**: aperte **Reparar** na janela Universo. É de graça e leva **60 segundos**; depois disso o casco está inteiro e o Skylab volta para a célula em que a viagem dele começou. A produção recomeça a partir do fim do reparo. Nada se perde além do tempo.
-- **Avisos**: a página do Skylab mostra um aviso e uma etiqueta na barra da estação enquanto o Skylab está destruído ou em reparo, e o cartão da linha da Oficina na barra lateral também avisa.
+- **Avisos**: a página do Skylab mostra um aviso e uma etiqueta na barra da estação enquanto o Skylab está destruído ou em reparo, e o cartão da linha do Skylab na barra lateral também avisa.
 
 ### Montagem e munição {#fits-and-ammunition}
 
@@ -695,7 +697,7 @@ Cada mina e cada coletor tem um armazenamento para cerca de 72 horas do que prod
 - **Habilidades de piloto**: uma coleta paga o que as horas valem com as habilidades que você tem na hora de coletar. **Extraction** aumenta o que as minas, os coletores, a Impressora de munição e a Fábrica de foguetes produzem, **Instinct** aumenta ainda mais o minério dos dois coletores, e **Logistics** amplia o que o banco do Depósito de recursos comporta.
 - **Baía de troféus**: coletada na janela Universo, com a nave pousada: créditos e Thulium vão para a sua conta, experiência e honra para o seu piloto e o espólio para o seu inventário. Ela guarda o que contém até você coletar, mas uma baía cheia faz o Skylab parar de atirar (veja [Baía de troféus](#trophies-bay)).
 - **Coletar tudo** leva tudo de uma vez, também de módulos desligados ou em melhoria, mas não a Baía de troféus, que você coleta na janela Universo.
-- Um selo **(!)** aponta um armazenamento cheio que você pode esvaziar, e as placas que esperam na Forja, na página do Skylab e na linha da Oficina da barra lateral.
+- Um selo **(!)** aponta um armazenamento cheio que você pode esvaziar, e as placas que esperam na Forja, na página do Skylab e na linha do Skylab da barra lateral.
 
 ### O reset {#the-wipe}
 

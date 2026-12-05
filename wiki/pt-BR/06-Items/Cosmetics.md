@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Cosméticos -->
 # Cosméticos {#cosmetics}
 
@@ -97,7 +97,7 @@ As oito cores comuns vêm com o slot: todo piloto as tem. Ion Blue é a cor dos 
 
 Uma aura fica dentro do anel que marca uma trava e é desenhada por baixo de todo o resto em volta de uma nave. O anel de luz dela é fino, tem a cor da aura e um arco brilhante que percorre a sua volta; o anel de trava fica por fora dele e é fixo. Um cometa é uma luzinha com uma cauda curta.
 
-**Event Horizon**, **Accretion**, **Singularity** e **Gravity Well** não estão no Arquivo Cromático: um administrador os emite.
+**Event Horizon**, **Accretion**, **Singularity** e **Gravity Well** são encontradas no [Arquivo Cromático](/wiki/06-Items/Containers.md#chroma-archive), as quatro entre os visuais míticos (Singularity é uma aura lendária, mas o Arquivo não tem categoria lendária).
 
 ## O Guarda-roupa {#the-wardrobe}
 

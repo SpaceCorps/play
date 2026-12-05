@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 81b7e6b939647ea1 -->
+<!-- wiki-i18n source: bf71e87e91b02852 -->
 <!-- wiki-i18n title: Hangar -->
 # Hangaren under flygning {#the-hangar-in-flight}
 
@@ -43,7 +43,7 @@ Det som är ditt förblir ditt: din ammunition, dina raketer och deras omladdnin
 
 Wipen behåller **varje skepp du äger**, med helt skrov och tomma sköldar. Vilket skepp som behåller det som sitter på det avgör [transportförrådet](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
 
-Det ena skepp du låser i förrådet behåller sin utrustning och blir efter wipen ditt aktiva skepp; om inget är låst behåller ditt aktiva skepp sin utrustning. Ett låst skepp märks med ett lås i Hangaren och kan inte utrustas, utrustas av, byggas om eller flygas före wipen. Från säsongens dag 26 säger varje skeppskort om skeppet behåller sin utrustning vid wipen eller töms.
+Det ena skepp du låser i förrådet behåller sin utrustning och blir efter wipen ditt aktiva skepp; om inget är låst behåller ditt aktiva skepp sin utrustning. Ett låst skepp märks med ett lås i Hangaren och kan inte utrustas, utrustas av, byggas om eller flygas så länge det är låst; du kan låsa upp det i förrådet före wipen. Från säsongens dag 26 säger varje skeppskort om skeppet behåller sin utrustning vid wipen eller töms.
 
 ## Förfrågningar från andra verktyg {#requests-from-other-tools}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1f16525228470a4a -->
+<!-- wiki-i18n source: 1a5c566d6f8e12db -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -12,7 +12,7 @@ A **Deep Void** a sötétség a Dormant Swampon túl. Első térképe, a **`DV-1
 - A világ pilótái **20 Dark Matter Plate**-tel és **200 000 Thuliummal** töltik meg a **Void Gate**-et; ezután **24 órán** át épül, **gyorsító Thuliummal** gyorsabban.
 - Egy **Dormant Keycard**-dal rendelkező pilóta (az utolsó [Jel](/wiki/03-Mechanics/Signals.md) jutalma) **5 000 Thuliumért** nyitja ki a kaput: **120 másodperc** után mindenki, aki a gyűrűjén belül van, együtt kel át a **Breachre**.
 - A `DV-1`-ben egy kúpot látsz a hajód előtt. Az **igazi fény** (égő Lámpások, Last Light, a Breach) távol tartja a Void idegenjeit, és csökkenti a Félelmedet. A fényrakéta nem igazi fény: senkit sem tart távol, de a Félelmed nem nő benne, és fele olyan gyorsan csökken.
-- Aki a Deep Voidban hal meg, a bázisára kerül vissza. A biztonságos zónákon kívül mindenhol PvP van. A **Vissza a bázisra** minden más térképen biztonságos zónát kér (azon kívül a **Kilépés mégis** 10 másodperc múlva kilép a játékból, a hajód addig a térképen marad, és megsemmisülhet), a Deep Voidban viszont bárhonnan használható: a **Játék** ezután ugyanoda teszi vissza a hajódat, ahol elhagytad.
+- Aki a Deep Voidban hal meg, a bázisára kerül vissza. A biztonságos zónákon kívül mindenhol PvP van. A **Vissza a bázisra** minden más térképen biztonságos zónát kér (azon kívül azonnal elindul egy 10 másodperces visszaszámlálás: a **Mégse** leállítja, a **Kilépés mégis** rögtön a hangárba visz, a hajód pedig a visszaszámlálás végéig a térképen marad, és megsemmisülhet), a Deep Voidban viszont bárhonnan használható: a **Játék** ezután ugyanoda teszi vissza a hajódat, ahol elhagytad.
 
 ## A Threshold és a Void Gate {#the-threshold-and-the-void-gate}
 
@@ -51,7 +51,7 @@ A nyitott kapu egy szerkezet, amely mindenkit visz, aki a közelében van, nem e
 
 - **Aktiválás.** Egy pilóta, akinél ott a **Dormant Keycard**, a Seedtől 800 egységen belül aktiválja a kaput, és fizet **5 000 Thuliumot**.
 - **A visszaszámlálás: 120 másodperc.** A szerver megtudja, ki nyitotta ki, és még egyszer 30 másodperccel a vége előtt. A Seed körüli **1 500 egységes** gyűrű jelöli az átkelés területét.
-- **A hullámok.** Négy hullám, **12, 15, 24 és 27** idegennel (összesen 78), érkezik a Threshold széléről 0, 30, 60 és 90 másodpercnél: előbb Slumbering Voidok és Lurkerek, a második hullámtól Dormant Sentinelek, az utolsóban Inert Massek. A gyűrűben és a közelében lévő pilótákra vadásznak, elsőként az aktiválóra. Riválisok is jöhetnek: a `DS-4` PvP.
+- **A hullámok.** Négy hullám, **12, 15, 24 és 27** idegennel (összesen 78), érkezik a Threshold széléről 0, 30, 60 és 90 másodpercnél: előbb Slumbering Voidok és Lurkerek, a második hullámtól Dormant Sentinelek, az utolsóban Inert Massek. A gyűrűben és a közelében lévő pilótákra vadásznak, elsőként az aktiválóra. Riválisok is jöhetnek: a `DS-4` PvP. Maradnak, amikor a kapu átkel: a `DS-4`-en, amíg meg nem ölik őket. Egy térképen legfeljebb **312** átkelési idegen áll (négy teljes átkelés); ha egy új hullám túllépné, a legrégebbiek térnek vissza először a sötétbe.
 - **Az átkelés.** 0-nál a gyűrűben lévő összes élő pilóta együtt kel át a `DV-1`-be, és a **Breachnél** ér földet. Az utasoknak nem kell kulcskártya, és nem fizetnek semmit; az álcázott hajók is átkelnek. Küldetéstárgyat vivő pilóta nem kelhet át.
 - **Pihenés.** A kapu **3 percig** pihen, mielőtt újra aktiválható.
 - **Visszafelé ingyenes.** Last Light és a Breach portálja egyedül visz vissza a saját világod Void Gate-jéhez, mint egy szokásos portálugrás; egy Base CPU a Deep Voidban is működik.

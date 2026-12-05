@@ -95,7 +95,7 @@ The eight Common colours come with the slot: every pilot has them. Ion Blue is t
 
 An aura stays inside the ring that marks a lock-on and is drawn under everything else round a ship. Its own ring of light is thin, has the aura's colour and a bright arc that travels round it; the lock-on ring is outside it and steady. A comet is a small light with a short tail.
 
-**Event Horizon**, **Accretion**, **Singularity** and **Gravity Well** are not in the Chroma Archive: an admin issues them.
+**Event Horizon**, **Accretion**, **Singularity** and **Gravity Well** are found in the [Chroma Archive](/wiki/06-Items/Containers.md#chroma-archive), all four among its Mythical looks (Singularity is a Legendary aura, but the Archive has no Legendary grade).
 
 ## The Wardrobe
 

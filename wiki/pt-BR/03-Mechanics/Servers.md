@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 42f2d6d73f4eb5be -->
+<!-- wiki-i18n source: a9baa0c1461e16df -->
 <!-- wiki-i18n title: Servidores -->
 # Servidores {#servers}
 
@@ -13,13 +13,13 @@ O SpaceCorps roda em três servidores de jogo: **Helsinki** (Europa), **Singapor
 | Sua conta, estação, nave, itens e recompensas | aqui | em Helsinki |
 | Voar, lutar, minerar, saquear, missões | sim | sim |
 | Os pilotos que você encontra | os que voam a partir de Helsinki | os que voam a partir daquele servidor |
-| O Hangar, o Skylab, a Montagem, o Leilão, a loja, a página do clã e os Portões Galácticos | como de costume | são da estação: a janela avisa e oferece **Voltar à base** |
+| O Hangar, o Skylab, a Montagem, o Leilão, a loja, a página do clã e os Portões Galácticos | como de costume | são da estação: a janela avisa e oferece **Voltar à base** (a partir de uma zona segura) |
 
 ## Como é um voo a partir de um servidor regional {#how-a-flight-goes}
 
 1. **Jogar.** Escolha o servidor na lista ([abaixo](#choosing-a-server)) e aperte Jogar. O servidor principal envia você ao servidor regional, e sua nave está lá como está na sua estação naquele momento.
 2. **Voar.** Você luta, minera e saqueia como em qualquer lugar. O que você ganha fica por enquanto no servidor regional: créditos, Thulium, experiência, honra, suas estatísticas e a experiência dos seus drones, mascotes e perícias do piloto. A cada **30 segundos**, mais ou menos, isso é mandado para casa, em Helsinki, para que pouco se perca se algo der errado.
-3. **Atracar.** Quando você atraca (**Voltar à base**, ou uma atracação em uma estação), o voo termina, o resto do que você ganhou é mandado para casa e você volta à sua estação. Seus pontos de ranking, suas patentes e os rankings são calculados em Helsinki, então eles se movem quando você atraca, não durante o voo.
+3. **Atracar.** Quando você atraca (**Voltar à base**, que funciona a partir de uma zona segura, ou uma atracação em uma estação), o voo termina, o resto do que você ganhou é mandado para casa e você volta à sua estação. Seus pontos de ranking, suas patentes e os rankings são calculados em Helsinki, então eles se movem quando você atraca, não durante o voo.
 
 Se o jogo fechar ou a conexão cair, o servidor regional espera por você um curto tempo e depois encerra o voo por conta própria e o manda para casa, como uma atracação faria. O servidor principal continua sendo o único lugar que sabe o que você possui: o servidor regional informa o que você fez, e nada mais seu muda lá.
 
@@ -38,7 +38,7 @@ Se o jogo fechar ou a conexão cair, o servidor regional espera por você um cur
 | [Conquistas](/wiki/03-Mechanics/Achievements.md) | descritas lá |
 | [Masmorras de clã](/wiki/03-Mechanics/Dungeons.md) e os Warden | só em Helsinki |
 | [Davidski](/wiki/03-Mechanics/Davidski.md) | ele aparece, mas em um servidor regional não paga nada; as recompensas dele só são pagas por uma baixa no servidor principal (EU), e uma baixa em qualquer servidor conta para as missões que o citam |
-| O Hangar, o [Skylab](/wiki/03-Mechanics/Skylab.md), a Montagem, o Leilão, a loja, a pesquisa, a página do clã e os Portões Galácticos | na estação: em voo a janela avisa, e **Voltar à base** leva você até lá |
+| O Hangar, o [Skylab](/wiki/03-Mechanics/Skylab.md), a Montagem, o Leilão, a loja, a pesquisa, a página do clã e os Portões Galácticos | na estação: em voo a janela avisa, e **Voltar à base** leva você até lá a partir de uma zona segura |
 
 ## Escolher um servidor {#choosing-a-server}
 

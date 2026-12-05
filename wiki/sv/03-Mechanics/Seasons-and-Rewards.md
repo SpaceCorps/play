@@ -101,7 +101,7 @@ Bladet erbjuder dig också att välja din nästa värld om du inte har gjort det
 
 ## Din säsongshistorik {#season-history}
 
-**Säsong och profil › Framsteg** har en rad för varje wipe du har flugit, den nyaste först: säsongens nummer och datum, din grad och plats (12 / 88), dina PvE-poäng och, i ett brett fönster, dina PvP-poäng, nivåer du gått upp och nedskjutningar. Ett klick på en rad öppnar dess detaljer med krediterna och Thuliumet du behöll och förlorade, dina belöningar och dina siffror, och **Öppna rapport** tar fram den säsongens Säsongsrapport igen. Wipes från före den här sidan visas som en rad vardera under ”Tidigare wipes”.
+**Säsong › Framsteg** har en rad för varje wipe du har flugit, den nyaste först: säsongens nummer och datum, din grad och plats (12 / 88), dina PvE-poäng och, i ett brett fönster, dina PvP-poäng, nivåer du gått upp och nedskjutningar. Ett klick på en rad öppnar dess detaljer med krediterna och Thuliumet du behöll och förlorade, dina belöningar och dina siffror, och **Öppna rapport** tar fram den säsongens Säsongsrapport igen. Wipes från före den här sidan visas som en rad vardera under ”Tidigare wipes”.
 
 ## Taken {#the-caps-and-your-rewards}
 

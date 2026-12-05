@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84b0ab47ba5e4435 -->
+<!-- wiki-i18n source: 9761e4012351e69c -->
 <!-- wiki-i18n title: Sıfırlama zaman çizelgesi -->
 # Sıfırlama zaman çizelgesi ve sezonlar {#wipe-timeline-seasons}
 
@@ -65,6 +65,8 @@ Cephane ve savaş roketleri de depo kapasitesi harcamadan korunur: her savaş ro
 
 En iyi **3 Rocket Launcher** ile her türden en iyi **3 Extra CPU** de depo kapasitesi harcamadan korunur ([ayrıntılar](#launchers-and-cpus)).
 
+**Premium kuponların** (1, 7 ve 30 gün, [Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md)) de nerede olursa olsun, envanterinde ya da depoda korunur. Dışarıda duran bir kupon depoda yer kaplamaz.
+
 Açılmamış konteynerlerine, [özel eşyalarına](/wiki/06-Items/Special-Items.md) ve unvanlarına sıfırlama asla dokunmaz: onlar kendi tablolarında durur.
 
 ---
@@ -95,7 +97,7 @@ Tüm parçalar toplandığında ve Chrono-Gate geçidi tamamen dengelendiğinde 
 
 Depoda **bir gemiyi** kilitleyebilirsin. Kilitli gemi, **üzerindeki her şeyi korur**, iki konfigürasyonda da, parçalara takılı yükselticiler, hücreler ve iticilerle birlikte: en iyi teçhizatını ona tak. Sıfırlamadan sonra aktif geminin olur.
 
-* **Kilit kesindir.** Kilitli bir gemi, sıfırlamaya kadar uçurulamaz, donatılamaz, söküp alınamaz, dönüştürülemez ya da zırhlanamaz ve kilidi kendin açamazsın; bir kilidi ancak bir yönetici kaldırabilir.
+* **Kilidi yeniden açabilirsin.** Kilitli bir gemi, kilitliyken uçurulamaz, donatılamaz, söküp alınamaz, dönüştürülemez ya da zırhlanamaz. Depo gemisi kartındaki **Gemi kilidini aç** düğmesine bas (kenetlenmiş olman gerekir), gemi yeniden sıradan bir gemi olur: teçhizatı üzerinde kalır. Sıfırlamadan önce istediğin kadar yeniden kilitleyebilir ya da başka bir gemiyi kilitleyebilirsin; sıfırlama geldiğinde kilitli olmayan gemi diğerleri gibi boşaltılır, teçhizatı bunun yerine aktif geminin korur.
 * **Uçmak için başka bir gemiye ihtiyacın var.** Gemi yanaşmış olmalı, yok edilmemiş olmalı ve sırada bekleyen bir dönüşümü olmamalı; ayrıca uçurabileceğin başka bir gemin olmalı. Aktif gemini kilitlersen, diğer gemilerinin en iyisi aktif gemi olur ve oyun hangisi olduğunu söyler.
 * **Skinler, dronlar ve P.E.T.’ler kilitlenmez.** Bir görünüm, kilitli bir gemide de değiştirilebilir.
 * Hangar kilitli gemiyi bir kilitle işaretler ve sezonun 26. gününden itibaren her gemi kartı, geminin sıfırlamada teçhizatını koruyup korumadığını ya da boşaltılıp boşaltılmadığını söyler.
@@ -142,7 +144,7 @@ Her eşyanın sabit bir ağırlığı vardır. Bir yığın, o ağırlığın mi
 
 ### Depoyu dondurma {#confirm-lock}
 
-Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo için bir emniyettir: donuk olduğu sürece sen çözene kadar hiçbir şey eklenemez ya da çıkarılamaz. Bu bir koşul değildir: depodakiler, dondurulmuş olsun olmasın sıfırlamadan geçer. Kesin olan depo gemisi kilidiyle bir ilgisi yoktur.
+Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo için bir emniyettir: donuk olduğu sürece sen çözene kadar hiçbir şey eklenemez ya da çıkarılamaz. Bu bir koşul değildir: depodakiler, dondurulmuş olsun olmasın sıfırlamadan geçer. **Gemi kilidini aç** ile kaldırabildiğin depo gemisi kilidiyle bir ilgisi yoktur.
 
 **UYARI**: Yukarıdaki kurallarla korunmayan her eşya (teçhizatını koruyan gemiye takılı olmayan, Skylab’ına takılı olmayan, Nakliye Deposu’nda olmayan, dron, dron formasyonu, P.E.T. Station ya da sınırlar içindeki cephane ve savaş roketi olmayan) Kara Delik Patlaması sırasında **kalıcı olarak yok edilir**.
 
@@ -150,7 +152,7 @@ Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo 
 
 ## Neler sıfırlanır {#what-resets}
 
-* **Sezon rütben.** Şirket listesindeki yerinle birlikte sezon geçmişine (Sezon ve Profil sayfası › İlerleme) yazılır ve sıralama puanların sıfırdan yeniden başlar ([taze puanlar](#fresh-points)).
+* **Sezon rütben.** Şirket listesindeki yerinle birlikte sezon geçmişine (Sezon sayfası › İlerleme) yazılır ve sıralama puanların sıfırdan yeniden başlar ([taze puanlar](#fresh-points)).
 * **Sıfırlama puanı kaynakları**: uzaylı öldürmeleri ile görev ve Dormant Knowledge tahsilleri, onları yeniden kazanabilmen için sıfırlanır ([Sıfırlama puanı kazanmak](#earning-wipe-points)). Sıfırlama puanların ve güçlendirmelerin kalır.
 * **Uzaylı öldürmeleri.** İçinde bulunduğun sıfırlama için sayılır ve toplam sayıların kalır.
 * **Korunmayan her eşya**: kaynaklar, güçlendiriciler, yedek teçhizat, plakalar, Cluster Chunk’lar ve gerisi. Skylab’ındaki bir modülden çıkardığın motor ya da lazer diğer yedekler gibidir; hâlâ takılı olanlar korunur. Sıfırlamanın önce sana geri verdiği şey (aşağıya bak) diğerleri gibi bir eşyadır.
@@ -241,7 +243,7 @@ Biriktirdiğin WP’yi, tüm sezonlar boyunca sonsuza dek taşınan kalıcı gü
 
 ### Sıfırlama puanı kazanmak {#earning-wipe-points}
 
-Sıfırlama puanları, oyunda **Sezon ve Profil › WP kaynakları** altında kendin aldığın kilometre taşlarından gelir. Bir **Ödülü al** işlemi, ulaştığın ve henüz almadığın her kilometre taşını alır. **Kaynaklar her sıfırlamada yeniden başlar**, bu yüzden her sezon onları bir kez daha kazanabilirsin; elindeki sıfırlama puanları ve satın aldığın güçlendirmeler kalır.
+Sıfırlama puanları, oyunda **Sezon › WP kaynakları** altında kendin aldığın kilometre taşlarından gelir. Bir **Ödülü al** işlemi, ulaştığın ve henüz almadığın her kilometre taşını alır. **Kaynaklar her sıfırlamada yeniden başlar**, bu yüzden her sezon onları bir kez daha kazanabilirsin; elindeki sıfırlama puanları ve satın aldığın güçlendirmeler kalır.
 
 **Uzaylı öldürmeleri.** Beş uzaylının her biri, öldürmelerinin her bloğu, yani her kilometre taşı için sabit sayıda sıfırlama puanı öder; sıfırlama başına uzaylı başına en fazla 50 kilometre taşı. 50. kilometre taşından sonraki öldürmeler sıfırlamaya kadar artık bir şey ödemez ve sıfırlamadan sonra sayım sıfırdan başlar:
 

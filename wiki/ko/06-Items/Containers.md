@@ -39,11 +39,11 @@
 
 | 컨테이너 | 들어 있는 것 | 적합한 대상 | 초기화 때 닫힘 | 보장 | 가장 희귀한 보상 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **표본 금고 (Specimen Vault)** | 이것저것 조금씩: 크레딧, Thulium, 탄약, 로켓, 장비, 플레이트, Dark Matter, 부스터, 색상 | 모든 파일럿 | 시즌 30일째부터 | 개봉 10회 안에 희귀 등급 이상의 보상 | 60,000 Thulium; 12,000,000 크레딧: 각각 0.100% |
-| **주조소 도가니 (Foundry Crucible)** | 탄약, 로켓, 레이저, 증폭기, 실드 셀, 추진기, 장비, 그리고 함선 5척 | 레벨 5 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 함선: Wraith: 0.020% |
-| **크로마 기록보관소 (Chroma Archive)** | 외형만: 스킨, 색상, 배기 효과, 오라 | 모든 파일럿 | 계속 열려 있음 | 개봉 12회 안에 영웅 등급 이상의 보상 | Crystal Ice; Comet; Halo: 각각 0.667% |
+| **표본 금고 (Specimen Vault)** | 이것저것 조금씩: 크레딧, Thulium, 탄약, 로켓, 장비, 플레이트, Dark Matter, 부스터, 색상 | 모든 파일럿 | 시즌 30일째부터 | 개봉 10회 안에 희귀 등급 이상의 보상 | 30 Day Premium Voucher: 0.020% |
+| **주조소 도가니 (Foundry Crucible)** | 탄약, 로켓, 레이저, 증폭기, 실드 셀, 추진기, 장비, 그리고 함선 5척 | 레벨 5 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 함선: Wraith; Rocket Launcher II: 각각 0.020% |
+| **크로마 기록보관소 (Chroma Archive)** | 외형만: 스킨, 색상, 배기 효과, 오라 | 모든 파일럿 | 계속 열려 있음 | 개봉 12회 안에 영웅 등급 이상의 보상 | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 각각 0.286% |
 | **탐사 캐니스터 (Survey Canister)** | Skylab 광석, 플레이트, Dark Matter, Cluster Chunks, Thulium | Skylab 코어 10 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 32 × Dark Matter Plate; 50,000 Thulium: 각각 0.150% |
-| **시약 랙 (Reagent Rack)** | 부스터, EMP Charges, Energetic Walls, 탄약 | 레벨 4 이상 | 시즌 30일째부터 | 개봉 10회 안에 희귀 등급 이상의 보상 | **풀 스펙트럼**; Cloaking CPU L: 각각 0.100% |
+| **시약 랙 (Reagent Rack)** | 부스터, EMP Charges, Energetic Walls, 탄약 | 레벨 4 이상 | 시즌 30일째부터 | 개봉 10회 안에 희귀 등급 이상의 보상 | 30 Day Premium Voucher: 0.020% |
 
 <!-- containers-glance:end -->
 
@@ -75,12 +75,12 @@
 
 | 등급 | 확률 | 포함된 보상 |
 | :--- | ---: | ---: |
-| 일반 | 38.000% | 9 |
-| 고급 | 38.000% | 8 |
+| 일반 | 38.000% | 10 |
+| 고급 | 38.000% | 10 |
 | 희귀 | 17.000% | 8 |
-| 영웅 | 5.500% | 5 |
-| 신화 | 1.300% | 4 |
-| 전설 | 0.200% | 2 |
+| 영웅 | 5.500% | 7 |
+| 신화 | 1.300% | 5 |
+| 전설 | 0.200% | 3 |
 
 <!-- containers-specimen-vault-grades:end -->
 
@@ -91,23 +91,26 @@
 
 | 등급 | 보상 | 확률 |
 | :--- | :--- | ---: |
-| 일반 | 50,000 크레딧 | 5.000% |
-| 일반 | 250 Thulium | 4.000% |
-| 일반 | 10,000 × Standard Battery | 4.000% |
-| 일반 | 500 × Advanced Plasma | 4.000% |
-| 일반 | 250 × Ultra Core | 3.000% |
-| 일반 | **로켓 랙 I**: 4개 중 하나를 100개 (확률 동일): Ember I, Lancet I, Rivet I, Scatter I | 6.000% |
-| 일반 | **단조 가루**: 1,500 × Daraxium + 1,500 × Nyxite | 3.000% |
-| 일반 | 4,000 × Ship Fragment | 3.000% |
-| 일반 | 1시간 Experience Booster | 6.000% |
-| 고급 | 150,000 크레딧 | 6.000% |
-| 고급 | 750 Thulium | 6.000% |
-| 고급 | 750 × Ultra Core | 4.500% |
-| 고급 | 340 × Experimental Fusion Core | 4.000% |
-| 고급 | **로켓 랙 II**: 4개 중 하나를 190개 (확률 동일): Ember II, Lancet II, Rivet II, Scatter II | 6.000% |
-| 고급 | 10 × Velkonite Reinforced Plate | 4.000% |
-| 고급 | 1시간 Laser Damage Booster I | 4.000% |
-| 고급 | **색상 샘플**: 11개 중 하나 (확률 동일): Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3.500% |
+| 일반 | 50,000 크레딧 | 4.868% |
+| 일반 | 250 Thulium | 3.895% |
+| 일반 | 10,000 × Standard Battery | 3.895% |
+| 일반 | 500 × Advanced Plasma | 3.895% |
+| 일반 | 250 × Ultra Core | 2.921% |
+| 일반 | **로켓 랙 I**: 4개 중 하나를 100개 (확률 동일): Ember I, Lancet I, Rivet I, Scatter I | 5.842% |
+| 일반 | **단조 가루**: 1,500 × Daraxium + 1,500 × Nyxite | 2.921% |
+| 일반 | 4,000 × Ship Fragment | 2.921% |
+| 일반 | 1시간 Experience Booster | 5.842% |
+| 일반 | 10 × Echo Shard | 1.000% |
+| 고급 | 150,000 크레딧 | 5.763% |
+| 고급 | 750 Thulium | 5.763% |
+| 고급 | 750 × Ultra Core | 4.323% |
+| 고급 | 340 × Experimental Fusion Core | 3.842% |
+| 고급 | **로켓 랙 II**: 4개 중 하나를 190개 (확률 동일): Ember II, Lancet II, Rivet II, Scatter II | 5.763% |
+| 고급 | 10 × Velkonite Reinforced Plate | 3.842% |
+| 고급 | 1시간 Laser Damage Booster I | 3.842% |
+| 고급 | **색상 샘플**: 11개 중 하나 (확률 동일): Cobalt, Indigo, Violet, Magenta, Crimson, Ember, Sunset, Gold, Emerald, Jade, Teal | 3.362% |
+| 고급 | 25 × Echo Shard | 1.000% |
+| 고급 | 20 × Lattice Shard | 0.500% |
 | 희귀 | 400,000 크레딧 | 2.500% |
 | 희귀 | 2,000 Thulium | 2.500% |
 | 희귀 | 10 × Dark Matter | 1.500% |
@@ -116,17 +119,21 @@
 | 희귀 | 9 × Orvium Reinforced Plate | 1.500% |
 | 희귀 | 4시간 Laser Damage Booster I | 1.500% |
 | 희귀 | **티어 II 부품 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4.000% |
-| 영웅 | 1,200,000 크레딧 | 1.200% |
-| 영웅 | 6,000 Thulium | 1.200% |
-| 영웅 | 30 × Dark Matter | 0.900% |
-| 영웅 | 26 × Orvium Reinforced Plate | 0.900% |
-| 영웅 | **티어 III 부품 1개**: 5개 중 하나 (확률 동일): Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1.300% |
-| 신화 | 18,000 Thulium | 0.400% |
-| 신화 | 12 × Dark Matter Plate | 0.300% |
-| 신화 | Helios Beam | 0.300% |
-| 신화 | **티어 IV 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.300% |
-| 전설 | 60,000 Thulium | 0.100% |
-| 전설 | 12,000,000 크레딧 | 0.100% |
+| 영웅 | 1,200,000 크레딧 | 1.123% |
+| 영웅 | 6,000 Thulium | 1.124% |
+| 영웅 | 30 × Dark Matter | 0.843% |
+| 영웅 | 26 × Orvium Reinforced Plate | 0.843% |
+| 영웅 | **티어 III 부품 1개**: 5개 중 하나 (확률 동일): Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III, Starfire-III | 1.217% |
+| 영웅 | Heartshard | 0.100% |
+| 영웅 | 1 Day Premium Voucher | 0.250% |
+| 신화 | 18,000 Thulium | 0.382% |
+| 신화 | 12 × Dark Matter Plate | 0.286% |
+| 신화 | Helios Beam | 0.286% |
+| 신화 | **티어 IV 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.286% |
+| 신화 | 7 Day Premium Voucher | 0.060% |
+| 전설 | 60,000 Thulium | 0.090% |
+| 전설 | 12,000,000 크레딧 | 0.090% |
+| 전설 | 30 Day Premium Voucher | 0.020% |
 
 <!-- containers-specimen-vault-prizes:end -->
 
@@ -159,9 +166,9 @@
 | 일반 | 45.000% | 6 |
 | 고급 | 30.000% | 7 |
 | 희귀 | 16.000% | 6 |
-| 영웅 | 6.500% | 6 |
-| 신화 | 2.200% | 5 |
-| 전설 | 0.300% | 2 |
+| 영웅 | 6.500% | 7 |
+| 신화 | 2.200% | 7 |
+| 전설 | 0.300% | 3 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -191,19 +198,23 @@
 | 희귀 | **티어 II 부품 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell II, Capacity Shield Cell II, Impulse Thruster II, Momentum Thruster II | 4.500% |
 | 희귀 | **티어 III 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp III, Crit Amp III, Penetration Amp III | 3.500% |
 | 희귀 | 함선: Paragon | 0.100% |
-| 영웅 | **티어 III 셀 또는 추진기 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 3.000% |
-| 영웅 | Starfire-III | 1.200% |
-| 영웅 | Heavy Shield Core | 1.200% |
-| 영웅 | Cloaking CPU M | 1.000% |
+| 영웅 | **티어 III 셀 또는 추진기 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell III, Capacity Shield Cell III, Impulse Thruster III, Momentum Thruster III | 2.813% |
+| 영웅 | Starfire-III | 1.125% |
+| 영웅 | Heavy Shield Core | 1.125% |
+| 영웅 | Cloaking CPU M | 0.937% |
 | 영웅 | 함선: Storm | 0.050% |
 | 영웅 | 함선: Ironclad | 0.050% |
-| 신화 | Helios Beam | 0.600% |
-| 신화 | **티어 IV 셀 또는 추진기 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.700% |
-| 신화 | **티어 IV 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.480% |
-| 신화 | Cloaking CPU L | 0.400% |
+| 영웅 | Laser Optics I | 0.400% |
+| 신화 | Helios Beam | 0.517% |
+| 신화 | **티어 IV 셀 또는 추진기 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
+| 신화 | **티어 IV 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
+| 신화 | Cloaking CPU L | 0.345% |
 | 신화 | 함선: Wraith | 0.020% |
-| 전설 | **헬리오스 무기고**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.150% |
-| 전설 | 50,000 Thulium | 0.150% |
+| 신화 | Laser Optics II | 0.150% |
+| 신화 | Auto-Rocket CPU | 0.150% |
+| 전설 | **헬리오스 무기고**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
+| 전설 | 50,000 Thulium | 0.140% |
+| 전설 | Rocket Launcher II | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -239,7 +250,7 @@
 | 고급 | 50.000% | 14 |
 | 희귀 | 30.000% | 8 |
 | 영웅 | 12.000% | 12 |
-| 신화 | 2.000% | 3 |
+| 신화 | 2.000% | 7 |
 | 전설 | 0.000% | – |
 
 <!-- containers-chroma-archive-grades:end -->
@@ -286,9 +297,13 @@
 | 영웅 | Gradient (배기 효과) | 1.000% |
 | 영웅 | Sparkle (오라) | 1.000% |
 | 영웅 | Wreath (오라) | 1.000% |
-| 신화 | Crystal Ice (색상) | 0.667% |
-| 신화 | Comet (배기 효과) | 0.667% |
-| 신화 | Halo (오라) | 0.667% |
+| 신화 | Crystal Ice (색상) | 0.286% |
+| 신화 | Comet (배기 효과) | 0.286% |
+| 신화 | Halo (오라) | 0.286% |
+| 신화 | Event Horizon (오라) | 0.286% |
+| 신화 | Accretion (오라) | 0.286% |
+| 신화 | Gravity Well (오라) | 0.286% |
+| 신화 | Singularity (오라) | 0.286% |
 
 <!-- containers-chroma-archive-prizes:end -->
 
@@ -392,12 +407,12 @@
 
 | 등급 | 확률 | 포함된 보상 |
 | :--- | ---: | ---: |
-| 일반 | 45.000% | 5 |
-| 고급 | 33.000% | 8 |
-| 희귀 | 15.000% | 8 |
-| 영웅 | 5.500% | 6 |
-| 신화 | 1.300% | 2 |
-| 전설 | 0.200% | 2 |
+| 일반 | 45.000% | 6 |
+| 고급 | 33.000% | 10 |
+| 희귀 | 15.000% | 10 |
+| 영웅 | 5.500% | 8 |
+| 신화 | 1.300% | 4 |
+| 전설 | 0.200% | 3 |
 
 <!-- containers-reagent-rack-grades:end -->
 
@@ -408,37 +423,47 @@
 
 | 등급 | 보상 | 확률 |
 | :--- | :--- | ---: |
-| 일반 | 1시간 Experience Booster | 11.000% |
-| 일반 | 1시간 Honor Booster | 11.000% |
-| 일반 | 1시간 Shield Regen Booster | 9.000% |
-| 일반 | Energetic Wall I | 8.000% |
-| 일반 | 500 × Advanced Plasma | 6.000% |
-| 고급 | 1시간 Laser Damage Booster I | 5.000% |
-| 고급 | 1시간 Shield Wall Booster I | 5.000% |
-| 고급 | 1시간 Hull Plating Booster I | 5.000% |
-| 고급 | 1시간 Resource Magnet Booster | 3.500% |
-| 고급 | 2시간 Experience Booster | 4.500% |
-| 고급 | 2시간 Honor Booster | 3.500% |
-| 고급 | EMP Charge | 3.500% |
-| 고급 | 3 × Energetic Wall I | 3.000% |
-| 희귀 | 2시간 Laser Damage Booster I | 2.500% |
-| 희귀 | 2시간 Shield Wall Booster I | 2.000% |
-| 희귀 | 2시간 Hull Plating Booster I | 2.000% |
-| 희귀 | 4시간 Experience Booster | 2.000% |
-| 희귀 | 4시간 Honor Booster | 2.000% |
-| 희귀 | 2시간 Loot Luck Booster | 1.500% |
-| 희귀 | 3 × EMP Charge | 2.000% |
-| 희귀 | 2시간 Resource Magnet Booster | 1.000% |
-| 영웅 | 4시간 Laser Damage Booster I | 1.200% |
-| 영웅 | 4시간 Shield Wall Booster I | 1.000% |
-| 영웅 | 4시간 Hull Plating Booster I | 1.000% |
-| 영웅 | 4시간 Resource Magnet Booster | 0.700% |
-| 영웅 | 4시간 Loot Luck Booster | 0.900% |
-| 영웅 | 8 × EMP Charge | 0.700% |
-| 신화 | **전투 랙**: 4시간 Laser Damage Booster I + 4시간 Shield Wall Booster I + 4시간 Hull Plating Booster I | 0.700% |
-| 신화 | **학자의 랙**: 4시간 Experience Booster + 4시간 Honor Booster + 4시간 Resource Magnet Booster + 4시간 Loot Luck Booster | 0.600% |
-| 전설 | **풀 스펙트럼**: 4시간 Laser Damage Booster I + 4시간 Shield Wall Booster I + 4시간 Hull Plating Booster I + 4시간 Shield Regen Booster + 4시간 Experience Booster + 4시간 Honor Booster + 4시간 Resource Magnet Booster + 4시간 Loot Luck Booster | 0.100% |
-| 전설 | Cloaking CPU L | 0.100% |
+| 일반 | 1시간 Experience Booster | 10.634% |
+| 일반 | 1시간 Honor Booster | 10.633% |
+| 일반 | 1시간 Shield Regen Booster | 8.700% |
+| 일반 | Energetic Wall I | 7.733% |
+| 일반 | 500 × Advanced Plasma | 5.800% |
+| 일반 | 10 × Echo Shard | 1.500% |
+| 고급 | 1시간 Laser Damage Booster I | 4.758% |
+| 고급 | 1시간 Shield Wall Booster I | 4.758% |
+| 고급 | 1시간 Hull Plating Booster I | 4.758% |
+| 고급 | 1시간 Resource Magnet Booster | 3.330% |
+| 고급 | 2시간 Experience Booster | 4.282% |
+| 고급 | 2시간 Honor Booster | 3.330% |
+| 고급 | EMP Charge | 3.330% |
+| 고급 | 3 × Energetic Wall I | 2.854% |
+| 고급 | 30 × Echo Shard | 1.000% |
+| 고급 | 10 × Lattice Shard | 0.600% |
+| 희귀 | 2시간 Laser Damage Booster I | 2.333% |
+| 희귀 | 2시간 Shield Wall Booster I | 1.867% |
+| 희귀 | 2시간 Hull Plating Booster I | 1.867% |
+| 희귀 | 4시간 Experience Booster | 1.867% |
+| 희귀 | 4시간 Honor Booster | 1.867% |
+| 희귀 | 2시간 Loot Luck Booster | 1.400% |
+| 희귀 | 3 × EMP Charge | 1.866% |
+| 희귀 | 2시간 Resource Magnet Booster | 0.933% |
+| 희귀 | 75 × Echo Shard | 0.600% |
+| 희귀 | 30 × Lattice Shard | 0.400% |
+| 영웅 | 4시간 Laser Damage Booster I | 1.102% |
+| 영웅 | 4시간 Shield Wall Booster I | 0.918% |
+| 영웅 | 4시간 Hull Plating Booster I | 0.918% |
+| 영웅 | 4시간 Resource Magnet Booster | 0.643% |
+| 영웅 | 4시간 Loot Luck Booster | 0.826% |
+| 영웅 | 8 × EMP Charge | 0.643% |
+| 영웅 | Heartshard | 0.200% |
+| 영웅 | 1 Day Premium Voucher | 0.250% |
+| 신화 | **전투 랙**: 4시간 Laser Damage Booster I + 4시간 Shield Wall Booster I + 4시간 Hull Plating Booster I | 0.641% |
+| 신화 | **학자의 랙**: 4시간 Experience Booster + 4시간 Honor Booster + 4시간 Resource Magnet Booster + 4시간 Loot Luck Booster | 0.549% |
+| 신화 | 3 × Heartshard | 0.050% |
+| 신화 | 7 Day Premium Voucher | 0.060% |
+| 전설 | **풀 스펙트럼**: 4시간 Laser Damage Booster I + 4시간 Shield Wall Booster I + 4시간 Hull Plating Booster I + 4시간 Shield Regen Booster + 4시간 Experience Booster + 4시간 Honor Booster + 4시간 Resource Magnet Booster + 4시간 Loot Luck Booster | 0.090% |
+| 전설 | Cloaking CPU L | 0.090% |
+| 전설 | 30 Day Premium Voucher | 0.020% |
 
 <!-- containers-reagent-rack-prizes:end -->
 
@@ -577,11 +602,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **표 버전**: 2
-- **표 해시 (앞 12자)**: `9f345692845a`
+- **표 버전**: 3
+- **표 해시 (앞 12자)**: `021010fd5dfe`
 
 바뀐 내용:
 
+- 버전 3: 새 보상. 주조소 도가니: Laser Optics I(400 몫), Laser Optics II(150), Auto-Rocket CPU(150), Rocket Launcher II(20). 표본 금고와 시약 랙: Echo Shard, Lattice Shard, Heartshard 줄과 1 Day Premium Voucher, 7 Day Premium Voucher, 30 Day Premium Voucher(각각 250, 60, 20 몫). 크로마 기록보관소: 블랙홀 오라 네 개가 신화 외형에 추가되었습니다. 몫은 100,000 중의 수입니다. 같은 등급의 다른 줄은 새 줄이 차지하는 몫을 비율대로 내놓았으므로 어떤 등급의 확률도, 함선 확률도 바뀌지 않았습니다.
 - 버전 2: 탐사 캐니스터: 일반 등급 묶음 네 개가 작아졌습니다. Reinforced Hull Plate 1,300개에서 100개, Ship Fragment 9,000개에서 1,000개, Power Core 450개에서 20개, Regular Cluster Chunk 4개에서 2개. 어떤 보상이나 등급의 확률도 바뀌지 않았습니다.
 - 버전 1: 처음 공개된 표.
 

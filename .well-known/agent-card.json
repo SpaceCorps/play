@@ -2,7 +2,7 @@
   "name": "SpaceCorps 2027",
   "description": "Download page of SpaceCorps 2027, a free space MMO for macOS, Windows and Linux built on the Space3d engine: release packages with SHA-256 checksums, patch notes and the game wiki.",
   "url": "https://play.spacecorps.tech/",
-  "version": "0.5.14",
+  "version": "0.5.15",
   "capabilities": [
     "game-client-download",
     "sha256-verification",

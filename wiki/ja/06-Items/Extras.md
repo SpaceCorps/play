@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: エクストラ -->
 # エクストラ {#extras}
 
@@ -19,6 +19,8 @@ Cloaking CPU は、ショップでのみ販売されています。統合はで�
 新しいパイロットの**スターターキット**では、Protos の2つのエクストラスロットに、すでに2つのエクストラが装着されています。**Base CPU I**（10回使用でき、自分の企業の基地へテレポートします）と **Repair Drone I** です。Repair Drone I の **REP** ボタンは、すでにホットバーのスロット2（キー `2`）にあり、スロット1の弾薬の隣に並んでいます。Base CPU I は、ホットバーの「エクストラ」の選択画面から自分でスロットにドラッグしてください。キットがもらえるのは新しいパイロットだけです。0.4.10より前に登録したパイロットには、ありません。また、0.4.27より前に登録したパイロットは、今あるホットバーのままです。
 
 さらに8つの CPU は販売されていません。Skylab の研究センターが研究を終えると、アセンブリで製作できます（[研究](/wiki/03-Mechanics/Research.md)を参照）。Extra Slots CPU I・II・III、Jump CPU、Base CPU I・II、Auto-Repair CPU、Auto-Rocket CPU で、それぞれの働きは[最後のセクション](#research-cpus)にあります。Cloaking CPU と同じく、Jump CPU と Base CPU は落ち着いたときのためのものです。自分が撃ったり攻撃を受けたりしてから10秒以内は、この3つのどれも始動しません。2つのワープ CPU、つまり Jump CPU と Base CPU も、ミッションアイテムを運搬中は使えません（「ミッションアイテムを運搬中はワープ CPU を使えません。」）。[ミッションアイテム](/wiki/03-Mechanics/Quests.md#quest-items)を参照してください。
+
+**コンテナからも。** Auto-Rocket CPU、Laser Optics I・II、Rocket Launcher II は、ごくまれに[鋳造所のるつぼ](/wiki/06-Items/Containers.md#foundry-crucible)からも出ます。ほかの段階はアセンブリでしか作れません。
 
 エクストラは、ホットバーのスロットに短い略称が付きます。Repair Drone は **REP**、Cloaking CPU は **CLK**、Organic Scanner は **SCN**、Auto-Repair CPU・Auto-Rocket CPU・Base CPU・Jump CPU は順に **ARP**、**ARL**、**BSE**、**JMP** です。消耗品にもそれぞれ略称があります。**EMP** と、Energetic Wall の **WAL** です。Extra Slots CPU にはスロットがなく、Skylab に取り付けられます。3つの **P.E.T. Station** のアイテムはほかのエクストラと同じで、略称は **PET** です。装備すると、そのスロットで Station を **ON** と **OFF** に切り替えられ（2回の押下の間は1秒）、どちらかが表示されます。ON の間はドッキング中の[P.E.T.](/wiki/03-Mechanics/Pets.md)が数えられ、OFF の間は数えられません。**Auto-Rocket CPU** も同じように ON と OFF を切り替えます。スロットにポインターを合わせると、今押すと何が起こるか、または押しても起こらない理由が読めます。**Organic Scanner**（[旅人のガイド](/wiki/03-Mechanics/Travelers-Guide.md#scanning)）は、最初はどのスロットにも入っていません。ホットバーの「エクストラ」の選択画面からスロットにドラッグすると、そのスロットのキーで使えます（専用のキーはありません）。
 

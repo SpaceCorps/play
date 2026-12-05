@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Strid -->
 # Stridsmekanik {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Varje salva har en chans att bli en kritisk träff.
 
 Till sist tillämpas globala multiplikatorer (som aktiva boosters, till exempel en Laser Damage Boosters +10 %, eller multiplikatorer för laserammunition som x2, x3, x4) för att få den slutliga skadan:
 - Formel: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- En buren [drönarformation](/wiki/03-Mechanics/Formations.md) kan multiplicera resultatet en gång till: till exempel Auger +21 % laserskada, Gyre −11 % och, mot utomjordingar, Culler +12 % (en egen faktor, inte en del av boosterprocenten).
+- En buren [drönarformation](/wiki/03-Mechanics/Formations.md) kan multiplicera resultatet en gång till: till exempel Auger +21 % laserskada, Gyre −11 % och, mot utomjordingar, Culler +16 % (en egen faktor, inte en del av boosterprocenten).
 - En pilots [Laserteknik](#laser-tech) multiplicerar salvan en gång till: grundskadan och, med den, den fasta skadan hos en kritisk träff.
 - Ammunitionen **Siphon Battery** har multiplikatorn x1 men ett annat mål: dess skada tas enbart ur målets sköld (aldrig skrovet, oavsett absorption) och går in i din egen sköld, upp till ditt maximum. Se [Lasrar och ammunition](/wiki/06-Items/Lasers.md).
 - **Dark Matter Ammo** (0.5.0) ändrar själva salvan: Dark Matter Ammo I slumpar sin multiplikator (x1,5 till x5) för varje salva, och Dark Matter Ammo II träffar med x6 bara var 1,5:e sekund och ger dig en fjärdedel av den skada som målets sköld tog. **Antimatter Battery**-ammunition tränger igenom 20 % av målets absorption. Se [Antimatter- och Dark Matter-ammunition](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ Inkommande skada delas mellan sköldar och träffpoäng efter ditt skepps **geno
 - **Sköldgenomträngning** kommer från enkelmålsraketer (10 till 35 %) och x3- och x4-laserammunitionen (5 % och 10 %); utomjordingar har ingen. Ett skepp över 100 % (112 %, till exempel) tål en hel träff mot genomträngning upp till skillnaden (12 % där). Penetration Amps i skyttens lasrar (+7 % till +25 % per plats) och en drönarformation läggs till, och inget sätter tak för summan.
 - En sköld som är för låg för sin andel för över skillnaden till HP; om sköldarna är helt tömda träffar **100 %** av all återstående skada HP.
 - Utomjordingar har inget absorptionsvärde: deras sköldar tar 80 % av varje träff (minus träffens genomträngning), deras skrov resten. Varelserna i Deep Void är undantaget: deras sköldar tar 90 %.
-- **Drönarformationer.** Rampart höjer din absorption med 17 % (Shrike sänker den med 10 %), och Asterism ger varje direkt träff på dig 7 % chans att inte göra någon skada alls (ett flytande ”Miss” visas), och de träffar som landar delas av sköld och skrov som vanligt. Gemini (+15 poäng) lägger genomträngning till din egen ammunition och direkta raketer, och Stiletto (+35 poäng raketgenomträngning) bara till direkta raketer, utan tak ([Drönarformationer](/wiki/03-Mechanics/Formations.md)). För en laser räknas även dess förstärkare.
+- **Drönarformationer.** Rampart höjer din absorption med 17 % (Shrike sänker den med 10 %), och Asterism ger varje direkt träff på dig 7 % chans att inte göra någon skada alls (ett flytande ”Miss” visas), och de träffar som landar delas av sköld och skrov som vanligt. Gemini (+12 poäng) lägger genomträngning till din egen ammunition och direkta raketer, och Stiletto (+25 poäng raketgenomträngning) bara till direkta raketer, utan tak ([Drönarformationer](/wiki/03-Mechanics/Formations.md)). För en laser räknas även dess förstärkare.
 
 ### 2. Immunitet i säker zon {#2-safe-zone-immunity}
 

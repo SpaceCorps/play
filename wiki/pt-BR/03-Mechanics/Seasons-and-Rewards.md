@@ -101,7 +101,7 @@ A folha também oferece escolher o seu próximo mundo, caso você ainda não ten
 
 ## O histórico das suas temporadas {#season-history}
 
-**Temporada e perfil › Progresso** guarda uma linha para cada reset que você voou, a mais nova primeiro: o número e as datas da temporada, a sua patente e posição (12 / 88), os seus pontos PvE e, numa janela larga, os seus pontos PvP, níveis subidos e abates. Um clique numa linha abre o detalhe dela, com os créditos e o Thulium que você manteve e perdeu, as suas recompensas e os seus números, e **Abrir relatório** traz de volta o Relatório da temporada daquela temporada. Os resets anteriores a esta página aparecem como uma linha cada um, em “Resets anteriores”.
+**Temporada › Progresso** guarda uma linha para cada reset que você voou, a mais nova primeiro: o número e as datas da temporada, a sua patente e posição (12 / 88), os seus pontos PvE e, numa janela larga, os seus pontos PvP, níveis subidos e abates. Um clique numa linha abre o detalhe dela, com os créditos e o Thulium que você manteve e perdeu, as suas recompensas e os seus números, e **Abrir relatório** traz de volta o Relatório da temporada daquela temporada. Os resets anteriores a esta página aparecem como uma linha cada um, em “Resets anteriores”.
 
 ## Os tetos {#the-caps-and-your-rewards}
 

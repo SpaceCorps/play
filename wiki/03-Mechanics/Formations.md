@@ -78,12 +78,12 @@ The tables list what each one gives and what it costs you, as the item card in t
 
 | Formation | Bonuses | Prices |
 | :--- | :--- | :--- |
-| **Testudo** | Shield points +14% | All damage −5% |
+| **Testudo** | Shield points +20% | All damage −3% |
 | **Sanctum** | Shield points +10%, Hull points +15% | Laser damage −9% |
 | **Rampart** | Shield absorption +17% | Speed −17% |
 | **Adamant** | Shield regeneration a second +1.2% (up to 5,750 shield points a second) | Hull points −15% |
 | **Redoubt** | Shield points +38%, Shield regeneration a second +0.7% (up to 4,500 shield points a second), Rocket reload time −27% | Speed −11%, Laser damage −12% |
-| **Cordon** | Shield points +95% | Speed −3%, Laser damage −11%, Rocket reload time +11% |
+| **Cordon** | Shield points +95% | Speed −3%, Laser damage −7%, Rocket reload time +11% |
 
 ### Strike & Mobility
 
@@ -92,11 +92,11 @@ The tables list what each one gives and what it costs you, as the item card in t
 | **Asterism** | Evasion +7%, Rocket damage +24% | Rocket reload time +35% |
 | **Bodkin** | Rocket damage +29% | Laser damage −6% |
 | **Ballista** | Rocket damage +55% | Hull points −13% |
-| **Gemini** | Shield penetration +15% | Shield points −22% |
-| **Stiletto** | Hull points +13%, Rocket penetration +35% | Shield drain a second in a fight −3.5% |
+| **Gemini** | Shield penetration +12% | Shield points −22% |
+| **Stiletto** | Hull points +13%, Rocket penetration +25% | Shield drain a second in a fight −2.5% |
 | **Centurion** | Honor +25% | Shield points −7%, Hull points −5%, Laser damage −5% |
 | **Shrike** | Laser damage to aliens +10%, XP from alien kills +8% | Shield absorption −10% |
-| **Culler** | Damage to aliens +12%, XP from alien kills +12% | Speed −10% |
+| **Culler** | Damage to aliens +16%, XP from alien kills +12% | Speed −10% |
 | **Gyre** | Speed +10% | Laser damage −11%, Shield drain a second in a fight −0.5% |
 | **Auger** | Laser damage +21% | Speed −9% |
 
@@ -148,9 +148,9 @@ Besides the Thulium, Assembly takes these from your inventory. They depend on th
 
 ## Which one when
 
-- **Hunting aliens:** Auger (+21% laser) for the hard ones, Culler (+12% damage to aliens and +12% XP) and Shrike (+10% laser damage to aliens, +8% XP) for the XP. Put on a kill-bonus formation *before* the pull: its bonus counts only after 10 seconds.
-- **Duels:** Gemini (+15 points of penetration) cuts through a shield, Rampart (+17% absorption) makes yours hold, and Sanctum (+15% hull and +10% shield) takes the hits.
-- **Rockets:** Ballista (+55%) is the heavy hitter, Bodkin (+29%) the mild one with a smaller price, and Asterism (+24%, with 7% evasion) pays for it with a slower reload. Stiletto (+35 points of rocket penetration and +13% hull) sends a direct rocket through a shield, a N.I.K.E. above all, but burns your shield (3.5% a second) in a fight.
+- **Hunting aliens:** Auger (+21% laser) for the hard ones, Culler (+16% damage to aliens and +12% XP) and Shrike (+10% laser damage to aliens, +8% XP) for the XP. Put on a kill-bonus formation *before* the pull: its bonus counts only after 10 seconds.
+- **Duels:** Gemini (+12 points of penetration) cuts through a shield, Rampart (+17% absorption) makes yours hold, and Sanctum (+15% hull and +10% shield) takes the hits.
+- **Rockets:** Ballista (+55%) is the heavy hitter, Bodkin (+29%) the mild one with a smaller price, and Asterism (+24%, with 7% evasion) pays for it with a slower reload. Stiletto (+25 points of rocket penetration and +13% hull) sends a direct rocket through a shield, a N.I.K.E. above all, but burns your shield (2.5% a second) in a fight.
 - **Honor:** Centurion (+25% honor on every kill and every quest you claim in flight) pays for it with a little laser, hull and shield.
 - **Taking hits from a boss or a swarm:** Cordon (+95% shield), Redoubt (+38% shield that mends) and Sanctum.
 - **Running away:** Gyre (+10% speed).

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0e642923ed5789a7 -->
+<!-- wiki-i18n source: ccfee588933d694c -->
 <!-- wiki-i18n title: Scudi -->
 # Meccaniche degli scudi {#shield-mechanics}
 
@@ -41,21 +41,21 @@ Alcuni attacchi hanno una **penetrazione dello scudo**: punti che vengono tolti 
 \[\text{Quota dello scudo} = \text{clamp}(\text{Assorbimento} - \text{Penetrazione},\ 0,\ 100\%)\]
 
 - Gli scudi prendono al massimo `round(damage x share)` del colpo; lo scafo prende il resto. Uno scudo troppo basso per la sua quota passa la differenza ai punti scafo, e se gli scudi sono a 0 tutto il danno colpisce direttamente i punti scafo.
-- **Da dove viene la penetrazione**: dalla *penetrazione dello scudo* di un razzo diretto (Lancet I 10%, Lancet II 25%, Lancet III 35%, Rivet I 5%, Rivet II 25%, Rivet III 35%, N.I.K.E. 35%; le esplosioni ad area non ne hanno, vedi [Razzi](/wiki/06-Items/Rockets.md)) e da quella delle munizioni laser (Ultra Core 5%, Experimental Fusion Core 10%; vedi [Laser e munizioni](/wiki/06-Items/Lasers.md)). Gli alieni non ne hanno, e nemmeno le munizioni x1 e x2. Un colpo laser toglie anche i Penetration Amp dei laser di chi spara (da +5% a +20% per slot, la media dei suoi laser) e la penetrazione di una formazione di droni (Gemini +15%; lo Stiletto dà +35% solo a un razzo diretto); un razzo diretto somma quella della formazione alla propria. **Niente limita il totale**: gli scudi prendono l’assorbimento meno tutto questo, fino a non prendere nulla del colpo ([come si somma un colpo laser](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
-- **Esempi**: con un assorbimento dell’91% contro un Lancet III (35%) gli scudi prendono il 56% del colpo, lo scafo il 44%. Con il 100%: 65% e 35%. Con il 112% contro una penetrazione del 12%: tutto il colpo. Con il 45% (un Light Shield Core da solo) contro il 35%: il 10% sullo scudo, il resto sullo scafo. Un razzo da solo non penetra completamente alcun nucleo, ma un Lancet III con uno Stiletto (35% + 35% = 70%) non lascia nulla del colpo a un Light Shield Core da solo (45%), e così fa il miglior laser (85%): contro quel laser il miglior scudo (91%) prende il 6% del colpo e lo scafo il 94%.
+- **Da dove viene la penetrazione**: dalla *penetrazione dello scudo* di un razzo diretto (Lancet I 10%, Lancet II 25%, Lancet III 35%, Rivet I 5%, Rivet II 25%, Rivet III 35%, N.I.K.E. 35%; le esplosioni ad area non ne hanno, vedi [Razzi](/wiki/06-Items/Rockets.md)) e da quella delle munizioni laser (Ultra Core 5%, Experimental Fusion Core 10%; vedi [Laser e munizioni](/wiki/06-Items/Lasers.md)). Gli alieni non ne hanno, e nemmeno le munizioni x1 e x2. Un colpo laser toglie anche i Penetration Amp dei laser di chi spara (da +5% a +20% per slot, la media dei suoi laser) e la penetrazione di una formazione di droni (Gemini +12%; lo Stiletto dà +25% solo a un razzo diretto); un razzo diretto somma quella della formazione alla propria. **Niente limita il totale**: gli scudi prendono l’assorbimento meno tutto questo, fino a non prendere nulla del colpo ([come si somma un colpo laser](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
+- **Esempi**: con un assorbimento dell’91% contro un Lancet III (35%) gli scudi prendono il 56% del colpo, lo scafo il 44%. Con il 100%: 65% e 35%. Con il 112% contro una penetrazione del 12%: tutto il colpo. Con il 45% (un Light Shield Core da solo) contro il 35%: il 10% sullo scudo, il resto sullo scafo. Un razzo da solo non penetra completamente alcun nucleo, ma un Lancet III con uno Stiletto (35% + 25% = 60%) non lascia nulla del colpo a un Light Shield Core da solo (45%), e così fa il miglior laser (97%): contro quel laser il miglior scudo (91%) prende il 0% del colpo e lo scafo il 100%.
 - Gli alieni non hanno una statistica di assorbimento: ripartiscono ogni colpo 80% / 20%, meno la penetrazione del colpo. Le creature della Deep Void sono l’eccezione: ripartiscono ogni colpo 90% / 10%.
 - Il danno di una Siphon Battery esce solo dallo scudo: assorbimento e penetrazione non c’entrano.
 
-**Dove gli scudi non prendono nulla.** Una penetrazione pari o superiore all’assorbimento non lascia agli scudi nulla del colpo: lo scafo prende tutto. La tabella mostra quanto prendono gli scudi di un colpo del miglior laser (100%; con una Antimatter Battery al posto dell’Experimental Fusion Core diventa 110% con danno x3) e del miglior razzo diretto (un Lancet III o un Rivet III con uno Stiletto, 70%):
+**Dove gli scudi non prendono nulla.** Una penetrazione pari o superiore all’assorbimento non lascia agli scudi nulla del colpo: lo scafo prende tutto. La tabella mostra quanto prendono gli scudi di un colpo del miglior laser (97%; con una Antimatter Battery al posto dell’Experimental Fusion Core diventa 107% con danno x3) e del miglior razzo diretto (un Lancet III o un Rivet III con uno Stiletto, 60%):
 
-| Scudo | Assorbimento | Gli scudi prendono, miglior laser (100%) | Gli scudi prendono, miglior razzo diretto (70%) |
+| Scudo | Assorbimento | Gli scudi prendono, miglior laser (97%) | Gli scudi prendono, miglior razzo diretto (60%) |
 | :--- | ---: | ---: | ---: |
 | Light Shield Core | 45% | 0% | 0% |
 | Basic Shield Core | 50% | 0% | 0% |
 | Heavy Shield Core | 55% | 0% | 0% |
-| Il miglior scudo di serie | 91% | 0% | 21% |
-| Uno scudo al 100% | 100% | 0% | 30% |
-| Uno scudo al 120% | 120% | 20% | 50% |
+| Il miglior scudo di serie | 91% | 0% | 31% |
+| Uno scudo al 100% | 100% | 3% | 40% |
+| Uno scudo al 120% | 120% | 23% | 60% |
 
 #### Raggiungere e superare il 100% {#reaching-and-passing-100-}
 

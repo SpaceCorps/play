@@ -101,7 +101,7 @@ Sayfa, henüz seçmediysen bir sonraki dünyanı seçmeyi de önerir.
 
 ## Sezon geçmişin {#season-history}
 
-**Sezon ve Profil › İlerleme**, uçtuğun her sıfırlama için bir satır tutar, en yenisi başta: sezonun numarası ve tarihleri, rütben ve yerin (12 / 88), PvE puanların ve geniş bir pencerede PvP puanların, yükselen seviyeler ve öldürmeler. Bir satıra tıklamak, korunan ve kaybolan kredi ve Thulium, ödüllerin ve sayılarınla ayrıntısını açar; **Raporu aç** o sezonun Sezon Raporu’nu geri getirir. Bu sayfadan önceki sıfırlamalar “Önceki sıfırlamalar” altında birer satır olarak durur.
+**Sezon › İlerleme**, uçtuğun her sıfırlama için bir satır tutar, en yenisi başta: sezonun numarası ve tarihleri, rütben ve yerin (12 / 88), PvE puanların ve geniş bir pencerede PvP puanların, yükselen seviyeler ve öldürmeler. Bir satıra tıklamak, korunan ve kaybolan kredi ve Thulium, ödüllerin ve sayılarınla ayrıntısını açar; **Raporu aç** o sezonun Sezon Raporu’nu geri getirir. Bu sayfadan önceki sıfırlamalar “Önceki sıfırlamalar” altında birer satır olarak durur.
 
 ## Üst sınırlar {#the-caps-and-your-rewards}
 

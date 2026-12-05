@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d63cabc4771409f4 -->
+<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
 <!-- wiki-i18n title: Laser -->
 # Laser e munizioni {#lasers-ammo}
 
@@ -192,43 +192,43 @@ La **Dark Matter Ammo II** colpisce a **x6**, ma solo **una raffica ogni 1,5 sec
 
 ## Penetrazione dello scudo di un colpo laser {#shield-penetration-of-a-laser-hit}
 
-Ogni colpo laser toglie punti all’assorbimento del tuo bersaglio, da un massimo di tre fonti che si sommano: le tue **munizioni** (Ultra Core 5%, Experimental Fusion Core 10%, Antimatter Battery 20%), i tuoi **Penetration Amp** e una **formazione di droni** (Gemini +15%; [Formazioni di droni](/wiki/03-Mechanics/Formations.md)). **Niente limita il totale** (un razzo diretto somma allo stesso modo la propria penetrazione e quella della formazione: [Razzi](/wiki/06-Items/Rockets.md)). Gli scudi prendono poi l’assorbimento del bersaglio meno la penetrazione del colpo, lo scafo il resto ([Meccaniche degli scudi](/wiki/03-Mechanics/Shields.md#shield-penetration)).
+Ogni colpo laser toglie punti all’assorbimento del tuo bersaglio, da un massimo di tre fonti che si sommano: le tue **munizioni** (Ultra Core 5%, Experimental Fusion Core 10%, Antimatter Battery 20%), i tuoi **Penetration Amp** e una **formazione di droni** (Gemini +12%; [Formazioni di droni](/wiki/03-Mechanics/Formations.md)). **Niente limita il totale** (un razzo diretto somma allo stesso modo la propria penetrazione e quella della formazione: [Razzi](/wiki/06-Items/Rockets.md)). Gli scudi prendono poi l’assorbimento del bersaglio meno la penetrazione del colpo, lo scafo il resto ([Meccaniche degli scudi](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
 - **I tuoi amp contano come la media dei tuoi laser.** Una raffica è un solo colpo, quindi il gioco somma la penetrazione degli amp di ciascun laser (contano anche i laser nei tuoi droni) e fa la media sui tuoi laser, ciascuno pesato per il suo danno, come per la probabilità critica. Tre Penetration Amp IV in ogni laser da tre slot fanno 75% (quattro in ogni Helios Beam fanno 100%); un Penetration Amp IV in un laser su tredici fa circa l’1,9%. Un Wraith ha 13 slot laser, quindi 39 slot amp con laser da tre e 52 con Helios Beam, e vanno riempiti tutti per arrivare al 75% (100% con gli Helios Beam).
 - **L’Hangar lo mostra.** Le statistiche di combattimento dell’Hangar hanno un riquadro **Penetrazione** su ogni nave, con il valore degli amp laser della configurazione mostrata (0,0% senza Penetration Amp); munizioni e formazione non ne fanno parte. La finestra **Nave** in volo ha un chip **Penetrazione** in fondo alla riga in basso (i chip della configurazione e della velocità mostrano solo un’icona e un numero per fargli posto): mostra il totale di un colpo laser, i tuoi amp, la formazione che indossi e le munizioni che spari, sommati non appena cambi qualcosa, e il suo suggerimento elenca le tre parti.
-- **Il miglior laser fa il 100% con l’x4, il 110% con l’Antimatter, con tre amp in ogni laser.** Un Experimental Fusion Core (10%), un Gemini (15%) e tre Penetration Amp IV in ogni laser (75%) fanno 100%; una Antimatter Battery (20%) al suo posto fa 110%, con danno x3 invece di x4. Un Helios Beam ha un quarto slot: quattro Penetration Amp IV in ogni Helios Beam, con il Fusion Core e il Gemini, fanno 125%, più di quanto qualsiasi scudo abbia da dare.
-- **Un bonus della Forgia su un Penetration Amp IV conta.** Un Penetration Amp si forgia come gli altri amp, e il suo unico bonus moltiplica la penetrazione: un bonus Ascendente (da +9% a +15%) porta un Penetration Amp IV a 27,3–28,8 punti invece di 25. Nella configurazione migliore, tre Ascendenti fanno 111%, e ogni punto conta.
+- **Il miglior laser fa il 97% con l’x4, il 107% con l’Antimatter, con tre amp in ogni laser.** Un Experimental Fusion Core (10%), un Gemini (12%) e tre Penetration Amp IV in ogni laser (75%) fanno 97%; una Antimatter Battery (20%) al suo posto fa 107%, con danno x3 invece di x4. Un Helios Beam ha un quarto slot: quattro Penetration Amp IV in ogni Helios Beam, con il Fusion Core e il Gemini, fanno 122%, più di quanto qualsiasi scudo abbia da dare.
+- **Un bonus della Forgia su un Penetration Amp IV conta.** Un Penetration Amp si forgia come gli altri amp, e il suo unico bonus moltiplica la penetrazione: un bonus Ascendente (da +9% a +15%) porta un Penetration Amp IV a 27,3–28,8 punti invece di 25. Nella configurazione migliore, tre Ascendenti fanno 108%, e ogni punto conta.
 
 | Raffica laser | Munizioni | Amp (3 slot) | Formazione | Totale |
 |---|---|---|---|---|
 | Experimental Fusion Core da solo | 10% | – | – | **10%** |
-| Fusion Core + Gemini (il migliore prima dei Penetration Amp) | 10% | – | 15% | **25%** |
+| Fusion Core + Gemini (il migliore prima dei Penetration Amp) | 10% | – | 12% | **22%** |
 | Fusion Core + 3 Penetration Amp I | 10% | 21% | – | **31%** |
 | Fusion Core + 3 Penetration Amp II | 10% | 45% | – | **55%** |
 | Fusion Core + 3 Penetration Amp III | 10% | 60% | – | **70%** |
 | Fusion Core + 3 Penetration Amp IV | 10% | 75% | – | **85%** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (il migliore di ogni giorno) | 5% | 75% | 15% | **95%** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (il miglior laser) | 10% | 75% | 15% | **100%** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (il migliore di ogni giorno) | 5% | 75% | 12% | **92%** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (il miglior laser) | 10% | 75% | 12% | **97%** |
 
 Cosa fa questo agli scudi del bersaglio: ogni cella è la quota di un colpo che **gli scudi prendono / lo scafo prende**.
 
-| Difensore (assorbimento) | Senza amp | Fusion Core da solo (10%) | Fusion Core + Gemini (25%) | Fusion Core + 3 Penetration Amp IV (85%) | Il miglior laser (100%) |
+| Difensore (assorbimento) | Senza amp | Fusion Core da solo (10%) | Fusion Core + Gemini (22%) | Fusion Core + 3 Penetration Amp IV (85%) | Il miglior laser (97%) |
 |---|---|---|---|---|---|
-| Light Shield Core, senza celle (45%) | 45 / 55 | 35 / 65 | 20 / 80 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core, senza celle (55%) | 55 / 45 | 45 / 55 | 30 / 70 | 0 / 100 | 0 / 100 |
-| Light Shield Core + Absorption Shield Cell IV (57%) | 57 / 43 | 47 / 53 | 32 / 68 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 48 / 52 | 0 / 100 | 0 / 100 |
-| Il miglior scudo di serie (91%) | 91 / 9 | 81 / 19 | 66 / 34 | 6 / 94 | 0 / 100 |
-| Il miglior scudo, Forgia Ascendente (miglior tiro) e 44 livelli dell’Emporio (109%) | 100 / 0 | 99 / 1 | 84 / 16 | 24 / 76 | 9 / 91 |
-| Il miglior scudo, Forgia Ascendente (miglior tiro) e l’Emporio al suo limite (114,7%) | 100 / 0 | 100 / 0 | 90 / 10 | 30 / 70 | 15 / 85 |
-| Qualsiasi alieno (80%) | 80 / 20 | 70 / 30 | 55 / 45 | 0 / 100 | 0 / 100 |
+| Light Shield Core, senza celle (45%) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core, senza celle (55%) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
+| Light Shield Core + Absorption Shield Cell IV (57%) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
+| Il miglior scudo di serie (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
+| Il miglior scudo, Forgia Ascendente (miglior tiro) e 44 livelli dell’Emporio (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
+| Il miglior scudo, Forgia Ascendente (miglior tiro) e l’Emporio al suo limite (114,7%) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
+| Qualsiasi alieno (80%) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
 
-Il miglior laser svuota ogni nucleo scudo, con la sua cella migliore o senza, e anche un Heavy Shield Core con tre celle Capacity (lo scafo prende tutto il colpo); il miglior scudo conserva il 0% di ogni colpo (il 9% con i bonus). Un razzo da solo non svuota mai uno scudo (al massimo il 35%), ma un Lancet III o un Rivet III con uno Stiletto (il 70%) sì.
+Il miglior laser svuota ogni nucleo scudo, con la sua cella migliore o senza, e anche un Heavy Shield Core con tre celle Capacity (lo scafo prende tutto il colpo); il miglior scudo conserva il 0% di ogni colpo (il 12% con i bonus). Un razzo da solo non svuota mai uno scudo (al massimo il 35%), ma un Lancet III o un Rivet III con uno Stiletto (il 60%) sì.
 
 ### Quando vale uno slot un Penetration Amp? {#when-is-a-penetration-amp-worth-a-slot}
 
-**Un Penetration Amp contrasta l’assorbimento, e più è alto, più conta: contro una nave con scafo piccolo a circa il 108% (configurazioni con Emporio, Forgia e Rampart) un assetto di Penetration uccide circa 12 volte più in fretta del miglior assetto semplice, e contro il miglior scudo di serie (91%) un trio di Penetration Amp impiega circa il 47% di tempo in meno di un trio di Crit Amp dello stesso tier. Contro gli alieni guadagna circa il 18% su un Phantasm o un Goombah con un Gemini e nulla su un Seeker, un Bulwark o un Crystalys.**
+**Un Penetration Amp contrasta l’assorbimento, e più è alto, più conta: contro una nave con scafo piccolo a circa il 108% (configurazioni con Emporio, Forgia e Rampart) un assetto di Penetration uccide circa 12 volte più in fretta del miglior assetto semplice, e contro il miglior scudo di serie (91%) un trio di Penetration Amp impiega circa il 47% di tempo in meno di un trio di Crit Amp dello stesso tier. Contro gli alieni guadagna circa il 21% su un Phantasm o un Goombah con un Gemini e nulla su un Seeker, un Bulwark o un Crystalys.**
 
 - **Non dà danno.** Su un Helios Beam, tre Penetration Amp IV fanno 158 di danno a raffica (munizioni x1, la media del tiro e dei critici), dove tre Damage Amp IV ne fanno 342 e tre Crit Amp IV 416: la metà del primo e poco più di un terzo del secondo. Ciò che riguadagna è la quota dello scudo, quindi rende di più dove lo scafo è piccolo rispetto allo scudo e l’assorbimento è alto; contro un Wraith o un Ironclad con il miglior scudo di serie, il cui grande scafo regge più a lungo, guadagna fino al 32%, e un Ironclad con gli scudi potenziati oltre il 100% si affronta ancora meglio con un set semplice di Crit.
-- **Alieni.** I loro scudi prendono l’80% di un colpo meno la tua penetrazione (il 90% per le creature della Deep Void), e il miglior laser (100%) li trapassa interi, quindi funziona anche su di loro: un Penetration Amp è nel miglior assetto contro un Phantasm o un Goombah quando porti un Gemini (guadagna circa il 18%). Contro un Seeker, un Bulwark o un Crystalys un set di Crit Amp del tier uccide altrettanto in fretta o più in fretta.
+- **Alieni.** I loro scudi prendono l’80% di un colpo meno la tua penetrazione (il 90% per le creature della Deep Void), e il miglior laser (97%) li trapassa interi, quindi funziona anche su di loro: un Penetration Amp è nel miglior assetto contro un Phantasm o un Goombah quando porti un Gemini (guadagna circa il 21%). Contro un Seeker, un Bulwark o un Crystalys un set di Crit Amp del tier uccide altrettanto in fretta o più in fretta.
 - **Quanto costa.** Ogni Penetration Amp IV richiede 4 Dark Matter Plate (20 Dark Matter), come ogni amp del tier IV, quindi un Wraith che riempie i suoi 52 slot ha bisogno di 208 plate, 1.040 Dark Matter.

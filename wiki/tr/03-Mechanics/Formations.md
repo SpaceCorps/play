@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a10908c090a0ef8b -->
+<!-- wiki-i18n source: 57cde87f872f03a5 -->
 <!-- wiki-i18n title: Dron formasyonları -->
 # Dron formasyonları {#drone-formations}
 
@@ -80,12 +80,12 @@ Tablolar, oyundaki eşya kartının yaptığı gibi, her birinin ne verdiğini v
 
 | Formasyon | Bonuslar | Bedeller |
 | :--- | :--- | :--- |
-| **Testudo** | Kalkan puanı +%14 | Tüm hasar −%5 |
+| **Testudo** | Kalkan puanı +%20 | Tüm hasar −%3 |
 | **Sanctum** | Kalkan puanı +%10, Gövde puanı +%15 | Lazer hasarı −%9 |
 | **Rampart** | Kalkan soğurması +%17 | Hız −%17 |
 | **Adamant** | Saniyede kalkan yenilenmesi +%1,2 (saniyede en fazla 5.750 kalkan puanı) | Gövde puanı −%15 |
 | **Redoubt** | Kalkan puanı +%38, Saniyede kalkan yenilenmesi +%0,7 (saniyede en fazla 4.500 kalkan puanı), Roket yeniden doldurma süresi −%27 | Hız −%11, Lazer hasarı −%12 |
-| **Cordon** | Kalkan puanı +%95 | Hız −%3, Lazer hasarı −%11, Roket yeniden doldurma süresi +%11 |
+| **Cordon** | Kalkan puanı +%95 | Hız −%3, Lazer hasarı −%7, Roket yeniden doldurma süresi +%11 |
 
 ### Saldırı ve Hareketlilik {#strike-mobility}
 
@@ -94,11 +94,11 @@ Tablolar, oyundaki eşya kartının yaptığı gibi, her birinin ne verdiğini v
 | **Asterism** | Kaçınma +%7, Roket hasarı +%24 | Roket yeniden doldurma süresi +%35 |
 | **Bodkin** | Roket hasarı +%29 | Lazer hasarı −%6 |
 | **Ballista** | Roket hasarı +%55 | Gövde puanı −%13 |
-| **Gemini** | Kalkan delme +%15 | Kalkan puanı −%22 |
-| **Stiletto** | Gövde puanı +%13, Roket delme +%35 | Savaşta saniyede kalkan kaybı −%3,5 |
+| **Gemini** | Kalkan delme +%12 | Kalkan puanı −%22 |
+| **Stiletto** | Gövde puanı +%13, Roket delme +%25 | Savaşta saniyede kalkan kaybı −%2,5 |
 | **Centurion** | Onur +%25 | Kalkan puanı −%7, Gövde puanı −%5, Lazer hasarı −%5 |
 | **Shrike** | Uzaylılara lazer hasarı +%10, Uzaylı öldürmelerinden XP +%8 | Kalkan soğurması −%10 |
-| **Culler** | Uzaylılara hasar +%12, Uzaylı öldürmelerinden XP +%12 | Hız −%10 |
+| **Culler** | Uzaylılara hasar +%16, Uzaylı öldürmelerinden XP +%12 | Hız −%10 |
 | **Gyre** | Hız +%10 | Lazer hasarı −%11, Savaşta saniyede kalkan kaybı −%0,5 |
 | **Auger** | Lazer hasarı +%21 | Hız −%9 |
 
@@ -150,9 +150,9 @@ Thulium’un yanı sıra Montaj bunları envanterinden alır. Formasyonun araşt
 
 ## Hangisi ne zaman {#which-one-when}
 
-- **Uzaylı avı:** zorlular için Auger (+%21 lazer), XP için Culler (uzaylılara +%12 hasar ve +%12 XP) ile Shrike (uzaylılara +%10 lazer hasarı, +%8 XP). Öldürme bonuslu bir formasyonu işe başlamadan *önce* kuşan: bonusu yalnızca 10 saniye sonra sayılır.
-- **Düellolar:** Gemini (+15 puan delme) bir kalkanı keser, Rampart (+%17 soğurma) seninkinin dayanmasını sağlar, Sanctum (+%15 gövde ve +%10 kalkan) vuruşları karşılar.
-- **Roketler:** Ballista (+%55) ağır vurandır, Bodkin (+%29) daha küçük bedelli ılımlı olandır, Asterism (+%24, %7 kaçınmayla) bunun bedelini daha yavaş bir yeniden dolumla öder. Stiletto (+35 puan roket delmesi ve +%13 gövde) doğrudan bir roketi, en çok da bir N.I.K.E. roketini, kalkandan geçirir ama savaşta kalkanını yakar (saniyede %3,5).
+- **Uzaylı avı:** zorlular için Auger (+%21 lazer), XP için Culler (uzaylılara +%16 hasar ve +%12 XP) ile Shrike (uzaylılara +%10 lazer hasarı, +%8 XP). Öldürme bonuslu bir formasyonu işe başlamadan *önce* kuşan: bonusu yalnızca 10 saniye sonra sayılır.
+- **Düellolar:** Gemini (+12 puan delme) bir kalkanı keser, Rampart (+%17 soğurma) seninkinin dayanmasını sağlar, Sanctum (+%15 gövde ve +%10 kalkan) vuruşları karşılar.
+- **Roketler:** Ballista (+%55) ağır vurandır, Bodkin (+%29) daha küçük bedelli ılımlı olandır, Asterism (+%24, %7 kaçınmayla) bunun bedelini daha yavaş bir yeniden dolumla öder. Stiletto (+25 puan roket delmesi ve +%13 gövde) doğrudan bir roketi, en çok da bir N.I.K.E. roketini, kalkandan geçirir ama savaşta kalkanını yakar (saniyede %2,5).
 - **Onur:** Centurion (her öldürmede ve uçarken ödülünü aldığın her görevde +%25 onur) bunun bedelini biraz lazer, gövde ve kalkanla öder.
 - **Bir patrondan ya da sürüden vuruş yemek:** Cordon (+%95 kalkan), Redoubt (+%38 yenilenen kalkan) ve Sanctum.
 - **Kaçmak:** Gyre (+%10 hız).

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d8c3ccdb239ab865 -->
+<!-- wiki-i18n source: 8d78fa867a684446 -->
 <!-- wiki-i18n title: Combate -->
 # Mecânica de combate {#combat-mechanics}
 
@@ -31,7 +31,7 @@ Toda rajada tem uma chance de ser um acerto crítico.
 
 Por fim, os multiplicadores globais (como boosters ativos, por exemplo os +10% de um Laser Damage Booster, ou multiplicadores de munição de laser como x2, x3, x4) são aplicados para obter o dano final:
 - Fórmula: `FinalDamage = Damage * AmmoMultiplier * (1.0 + BoosterDamagePercent)`
-- Uma [formação de drones](/wiki/03-Mechanics/Formations.md) em uso pode multiplicar o resultado mais uma vez: por exemplo, Auger +21% de dano de laser, Gyre −11% e, contra alienígenas, Culler +12% (um fator à parte, que não faz parte da porcentagem dos boosters).
+- Uma [formação de drones](/wiki/03-Mechanics/Formations.md) em uso pode multiplicar o resultado mais uma vez: por exemplo, Auger +21% de dano de laser, Gyre −11% e, contra alienígenas, Culler +16% (um fator à parte, que não faz parte da porcentagem dos boosters).
 - A [Tecnologia laser](#laser-tech) de um piloto multiplica a rajada mais uma vez: o dano base e, com ele, o dano fixo de um acerto crítico.
 - A munição **Siphon Battery** tem o multiplicador x1, mas um alvo diferente: o dano dela sai só do escudo do alvo (nunca do casco, seja qual for a absorção) e vai para o seu próprio escudo, até o seu máximo. Veja [Lasers e munição](/wiki/06-Items/Lasers.md).
 - A **Dark Matter Ammo** (0.5.0) muda a própria rajada: a Dark Matter Ammo I sorteia o multiplicador (de x1,5 a x5) a cada rajada, e a Dark Matter Ammo II acerta com x6 só uma vez a cada 1,5 segundo e devolve a você um quarto do dano que o escudo do alvo sofreu. A **Antimatter Battery** atravessa 20% da absorção do alvo. Veja [Munição Antimatter e Dark Matter](/wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo).
@@ -125,7 +125,7 @@ O dano recebido é dividido entre os escudos e os pontos de vida pela **Absorç�
 - A **penetração de escudo** vem dos foguetes de alvo único (10 a 35%) e da munição de laser x3 e x4 (5% e 10%); os alienígenas não têm nenhuma. Uma nave acima de 100% (112%, por exemplo) segura um impacto inteiro contra uma penetração de até a diferença (12% nesse caso). Os Penetration Amps dos lasers de quem atira (+7% a +25% por slot) e uma formação de drones se somam a ela, e nada limita o total.
 - Um escudo baixo demais para a sua parte passa a diferença para os HP; se os escudos estão totalmente esgotados, **100%** de todo o dano restante atinge os HP.
 - Os alienígenas não têm atributo de absorção: os escudos deles recebem 80% de cada impacto (menos a penetração do impacto), e o casco, o resto. As criaturas da Deep Void são a exceção: os escudos delas recebem 90%.
-- **Formações de drones.** Rampart aumenta a sua absorção em 17% (Shrike a reduz em 10%), e Asterism dá a cada acerto direto em você 7% de chance de não causar dano nenhum (um “Errou” flutuante aparece), e os acertos que chegam são divididos entre escudo e casco como de costume. Gemini (+15 pontos) soma penetração à sua própria munição e aos foguetes diretos, e Stiletto (+35 pontos de penetração de foguetes) só aos foguetes diretos, sem limite ([Formações de drones](/wiki/03-Mechanics/Formations.md)). Para um laser, os amps dele também contam.
+- **Formações de drones.** Rampart aumenta a sua absorção em 17% (Shrike a reduz em 10%), e Asterism dá a cada acerto direto em você 7% de chance de não causar dano nenhum (um “Errou” flutuante aparece), e os acertos que chegam são divididos entre escudo e casco como de costume. Gemini (+12 pontos) soma penetração à sua própria munição e aos foguetes diretos, e Stiletto (+25 pontos de penetração de foguetes) só aos foguetes diretos, sem limite ([Formações de drones](/wiki/03-Mechanics/Formations.md)). Para um laser, os amps dele também contam.
 
 ### 2. Imunidade na zona segura {#2-safe-zone-immunity}
 

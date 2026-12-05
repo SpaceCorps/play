@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: Extrautrustning -->
 # Extrautrustning {#extras}
 
@@ -19,6 +19,8 @@ Cloaking CPU säljs bara i butiken. De kan inte slås ihop, och ingenting ger di
 En ny pilots **startpaket** monterar redan två extrautrustningar på Protos två extraplatser: en **Base CPU I** (10 användningar, en teleport till din koncerns bas) och en **Repair Drone I**. **REP**-knappen för Repair Drone I ligger redan i ditt snabbfält, på plats 2 (tangent `2`), bredvid din ammunition på plats 1; Base CPU I drar du själv från väljaren Extra till en plats. Bara nya piloter får paketet: den som tog värvning före 0.4.10 har det inte, och den som registrerade sig före 0.4.27 behåller det snabbfält som finns.
 
 Åtta CPU:er till säljs inte: Monteringen tillverkar dem när Skylabs forskningscentrum har forskat fram dem (se [Forskning](/wiki/03-Mechanics/Research.md)). De är Extra Slots CPU I, II och III, Jump CPU, Base CPU I och II, Auto-Repair CPU samt Auto-Rocket CPU, och [det sista avsnittet](#research-cpus) säger vad var och en gör. Liksom Cloaking CPU är Jump CPU och Base CPU till för ett lugnt ögonblick: ingen av de tre startar inom 10 sekunder efter ett skott du skjuter eller en träff du får. De två warp-CPU:erna, Jump CPU och Base CPU, nekas också medan du bär på ett uppdragsföremål (”Du kan inte använda en warp-CPU medan du bär på ett uppdragsföremål.”): se [Uppdragsföremål](/wiki/03-Mechanics/Quests.md#quest-items).
+
+**Också från en container.** Auto-Rocket CPU, Laser Optics I och II och Rocket Launcher II kan också, mycket sällan, droppa från [Gjuteridegel](/wiki/06-Items/Containers.md#foundry-crucible)n; de andra nivåerna tillverkas bara i Monteringen.
 
 Varje extra har en kort etikett på sin plats i snabbfältet: **REP** för en Repair Drone, **CLK** för en Cloaking CPU, **SCN** för Organic Scanner och **ARP**, **ARL**, **BSE** och **JMP** för Auto-Repair CPU, Auto-Rocket CPU, Base CPU och Jump CPU. Förbrukningsvaror har egna: **EMP** och **WAL** (för en Energetic Wall). Extra Slots CPU har ingen plats: de installeras i din Skylab. De tre **P.E.T. Station**-föremålen är extrautrustning som den andra, med etiketten **PET**: montera ett, så slår dess plats om Stationen **PÅ** eller **AV** (en sekund mellan två tryck) och visar vilket. När den är PÅ räknas de dockade [P.E.T.s](/wiki/03-Mechanics/Pets.md), när den är AV räknas de inte. **Auto-Rocket CPU** slås om på samma sätt, PÅ eller AV. Peka på en plats för att läsa vad ett tryck gör just nu, eller varför det inte kan. **Organic Scanner** ([Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md#scanning)) sitter först på ingen plats: dra den från väljaren Extra till en plats, så används den med den platsens tangent (den har ingen egen tangent).
 

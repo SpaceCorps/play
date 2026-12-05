@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b593b9f59f917e67 -->
+<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
 <!-- wiki-i18n title: Szólókapuk -->
 # Szólókapuk {#solo-gates}
 
@@ -134,7 +134,7 @@ Egyes hullámok **rajt** hoznak: a játék egy boss NPC-jét (Boss Seeker, Boss 
 
 ### A bossok {#the-bosses}
 
-A boss egy idegen megnövelt hajója, saját hajótesttel, pajzzsal és sorozattal, amelyet a kapu vagy a világ egyetlen beállítása sem változtat. A fázis akkor kezdődik, amikor a boss hajóteste a táblázatbeli értékre esik: a pajzsa újra beállítható, a sorozata vagy az összes sebzése változik, és mozdulatba kezdhet. Minden mozdulatot bejelentenek: egy kör, egy gyűrű vagy egy jel a hajódon egy pillanattal a becsapódás előtt mutatja. A bossok által hívott idegenek nem fizetnek és nem ejtenek semmit.
+A boss egy idegen megnövelt hajója, saját hajótesttel, pajzzsal és sorozattal, amelyet a kapu vagy a világ egyetlen beállítása sem változtat. A fázis akkor kezdődik, amikor a boss hajóteste a táblázatbeli értékre esik: a pajzsa újra beállítható, a sorozata vagy az összes sebzése változik, és mozdulatba kezdhet. Minden mozdulatot bejelentenek: egy kör, egy gyűrű vagy egy jel a hajódon egy pillanattal a becsapódás előtt mutatja. A bossok által hívott idegenek nem fizetnek és nem ejtenek semmit. A mozdulat, amely már elkezdődött, amikor a boss fázist vált, nem szakad meg: úgy csapódik be, ahogy bejelentették. Egy kör, egy gyűrű vagy egy meteor álcázás alatt és az EMP-d ablakában is megsebez, az álcázás pedig a találattal véget ér; csak az újraéledés védelme kímél meg.
 
 Az **Evil Davidski**, a Davidski's Nightmare bossa, Davidski saját Ironcladját repüli sötétebb aranyban. Dormant Lance-eket lő, vezérelt rakétákat, amelyek hosszú úton követnek, és meteorokkal, egy gyűrűvel és általa hívott Evil hajókkal harcol. A hajótestének harmadánál **DÜHÖS DAVIDSKI**-vá válik: szól a dallama, erősebben üt, és körülötte megjelenik **a játék minden hajójának egy arany hajója**. Amíg bármelyik arany hajó él, egyáltalán nem sebezhető: a lézereid és a rakétáid nem tudnak ráreteszelni, és semmi, amit teszel, nem éri a hajótestét vagy a pajzsát, ezért előbb átvágod magad rajtuk. Amikor az utolsó elesik, a védelem végleg megszűnik. Minden hullám elején a saját ablakából gúnyol téged. Megölése Davidski megöléseként számít azoknak a küldetéseknek, amelyek ilyet kérnek, kapuban éppúgy, mint a veszélyes szektorokban. A nem naprakész játék nem mutatja a kaput.
 

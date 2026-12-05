@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b27666559551770c -->
+<!-- wiki-i18n source: 6824d91f142c9274 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
@@ -19,6 +19,8 @@ As Cloaking CPUs são vendidas só na Loja. Elas não podem ser fundidas, e nada
 O **kit inicial** de um piloto novo já equipa dois extras nos dois slots extras da Protos: uma **Base CPU I** (10 usos, um teletransporte até a base da sua corporação) e um **Repair Drone I**. O botão **REP** do Repair Drone I já está na sua barra de atalhos, no slot 2 (tecla `2`), ao lado da sua munição no slot 1; a Base CPU I você mesmo arrasta do seletor de Extras para um slot. Só os pilotos novos recebem o kit: quem se alistou antes da 0.4.10 não o tem, e quem se registrou antes da 0.4.27 mantém a barra de atalhos que tem.
 
 Mais oito CPUs não são vendidas: a Montagem as cria depois que o Centro de Pesquisa do Skylab as pesquisou (veja [Pesquisa](/wiki/03-Mechanics/Research.md)). São a Extra Slots CPU I, II e III, a Jump CPU, a Base CPU I e II, a Auto-Repair CPU e a Auto-Rocket CPU, e [a última seção](#research-cpus) diz o que cada uma faz. Como a Cloaking CPU, a Jump CPU e as Base CPUs são para um momento tranquilo: nenhuma das três inicia em até 10 segundos depois de um tiro seu ou de um acerto que você sofra. As duas CPUs de warp, a Jump CPU e as Base CPUs, também são recusadas enquanto você carrega um item de missão (“Você não pode usar um CPU de warp enquanto carrega um item de missão.”): veja [Itens de missão](/wiki/03-Mechanics/Quests.md#quest-items).
+
+**Também de um contêiner.** A Auto-Rocket CPU, as Laser Optics I e II e o Rocket Launcher II também podem cair, muito raramente, do [Cadinho da Fundição](/wiki/06-Items/Containers.md#foundry-crucible); os outros níveis só são feitos na Montagem.
 
 Cada extra tem uma etiqueta curta no seu slot da barra de atalhos: **REP** para um Repair Drone, **CLK** para uma Cloaking CPU, **SCN** para o Organic Scanner e **ARP**, **ARL**, **BSE** e **JMP** para a Auto-Repair CPU, a Auto-Rocket CPU, as Base CPUs e a Jump CPU. Os consumíveis têm as suas: **EMP** e **WAL** (para uma Energetic Wall). As Extra Slots CPUs não têm slot: elas se instalam no seu Skylab. Os três itens **P.E.T. Station** são extras como os outros, com a etiqueta **PET**: equipe um, e o slot dele põe a Station em **ON** ou **OFF** (um segundo entre dois cliques) e mostra qual. Em ON, os [P.E.T.s](/wiki/03-Mechanics/Pets.md) acoplados contam; em OFF, não. A **Auto-Rocket CPU** é ligada do mesmo modo, em ON ou OFF. Aponte para um slot para ler o que um clique faz agora, ou por que não pode fazer nada. O **Organic Scanner** ([Guia do Viajante](/wiki/03-Mechanics/Travelers-Guide.md#scanning)) não está em nenhum slot no começo: arraste-o do seletor de Extras para um slot, e a tecla desse slot o aciona (ele não tem tecla própria).
 

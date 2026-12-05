@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de708f46f677b42c -->
+<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
 <!-- wiki-i18n title: Kozmetika -->
 # Kozmetika {#cosmetics}
 
@@ -97,7 +97,7 @@ A nyolc gyakori szín a foglalattal jár: minden pilótának megvan. Az Ion Blue
 
 Az aura a célbavételt jelző gyűrűn belül marad, és minden másnál alulra rajzolódik a hajó körül. Saját fénygyűrűje vékony, az aura színét viseli, és egy fényes ív jár rajta körbe; a célbavételt jelző gyűrű ezen kívül van, és egyenletes. Az üstökös egy kis fény rövid csóvával.
 
-Az **Event Horizon**, az **Accretion**, a **Singularity** és a **Gravity Well** nincs benne a Króma-archívumban: ezeket egy admin adja ki.
+Az **Event Horizon**, az **Accretion**, a **Singularity** és a **Gravity Well** megtalálható a [Króma-archívumban](/wiki/06-Items/Containers.md#chroma-archive), mind a négy a mitikus külsői között (a Singularity legendás aura, de az Archívumnak nincs legendás fokozata).
 
 ## A Ruhatár {#the-wardrobe}
 
