@@ -39,7 +39,7 @@ The numbers in the picture belong to the test fit used for the capture, not a pr
 
 ## How do I get an Ironclad?
 
-An Ironclad costs no Credits and no Thulium: it is crafted in Assembly. But Assembly makes the ship only after you have researched its technology, which takes 1 day of research and 10 Dark Matter plugged into the Skylab's Research Centre. The technology sits in the Ships tree of the [Research wiki article](https://play.spacecorps.tech/wiki/03-Mechanics/Research.md).
+An Ironclad costs no Credits and no Thulium: it is crafted in Assembly. But Assembly makes the ship only after you have researched its technology, which takes 1 day of research and 10 Dark Matter plugged into the Skylab's Research Centre. The technology sits in the Ships tree of the [Research wiki article](https://play.spacecorps.tech/wiki/03-Mechanics/Research.md). Our [Research Centre article](https://play.spacecorps.tech/blog/2026-12-05-research-centre/) explains how that research works, and the [Skylab article](https://play.spacecorps.tech/blog/2026-12-05-skylab/) the station it lives in. For the fastest ship in the game, the opposite choice, read about the [Storm](https://play.spacecorps.tech/blog/2026-12-05-storm/).
 
 Dark Matter is the late-game resource, and the [Dark Matter wiki article](https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md) shows where it comes from. One source is the black hole at the centre of Danger Sector 4, described in our [black hole article](https://play.spacecorps.tech/blog/2026-12-04-black-hole/): the Ironclad matters there too, because as the slowest ship it reaches its point of no return at about 1,808 units, while a stock Storm can turn back from about 793.
 
