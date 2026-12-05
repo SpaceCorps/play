@@ -91,6 +91,6 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 - [The Storm: Fastest Ship in SpaceCorps, 15 Lasers](https://play.spacecorps.tech/blog/2026-12-05-storm/)
 - [N.U.K.E. Rocket: The Biggest Blast in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-05-nuke/)
 - [The Ironclad: SpaceCorps' 500,000 HP Tank Ship](https://play.spacecorps.tech/blog/2026-12-05-ironclad/)
-- [The SpaceCorps Black Hole: A Ray-Traced Gravity Well](https://play.spacecorps.tech/blog/2026-12-04-black-hole/)
+- [Groups in SpaceCorps: Fly With Up to 10 Pilots](https://play.spacecorps.tech/blog/2026-12-05-groups/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
