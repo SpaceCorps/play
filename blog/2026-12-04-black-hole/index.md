@@ -6,7 +6,7 @@
 
 Most space games give you a black hole as a backdrop. In SpaceCorps 2027 it is a place you can fly into, and a very good reason not to. This screenshot is a real frame from the game's own client, rendered by the Space3d engine: a black shadow, a thin white photon ring, and a glowing accretion disk bent over the top of the hole the way light really bends around one.
 
-This post explains what you are looking at, how the black hole behaves, what it costs you to get close, and why pilots fly to it on purpose.
+This post explains what you are looking at, how the black hole behaves, what it costs you to get close, what the interface tells you on the way in, and why pilots fly to it on purpose. The real thing it is modelled on is explained well by [NASA's black hole pages](https://science.nasa.gov/universe/black-holes/) and in the [Wikipedia article on black holes](https://en.wikipedia.org/wiki/Black_hole).
 
 ## Where the black hole is
 
@@ -37,7 +37,7 @@ One detail catches pilots out: a ship that stops cannot be still. If you reach t
 
 ## How the black hole is drawn
 
-From Medium graphics up, the black hole is rendered by following light ray by ray, in real time, inside the game's own Rust engine. There is no pre-rendered video. What you see:
+From Medium graphics up, the black hole is rendered by following light ray by ray, in real time, inside the game's own Rust engine, [Space3d](https://space3d.dev/). There is no pre-rendered video. What you see:
 
 - A black shadow at the kill radius, with a thin white photon ring around it.
 - An accretion disk whose far side arches over the top of the hole and under it when the camera is low.
@@ -45,13 +45,36 @@ From Medium graphics up, the black hole is rendered by following light ray by ra
 - Ships drawn in front of the hole, no longer blacked out by it.
 - Rocks and pieces of wrecked hulls that fall in along spirals, glow orange in the disk's light, and are stretched into needles before they reach the horizon.
 
-Low graphics keeps an older picture: a black disc, a bright ring and a three-layer disk, with no bend of the sky. On the Mac we measured, the lens costs about 0.1 to 0.4 milliseconds a frame while the hole covers up to a quarter of the screen. If the picture is heavy or hard on the eyes, the Reduce Motion and Reduce screen shaking settings calm it down.
+Low graphics keeps an older picture: a black disc, a bright ring and a three-layer disk, with no bend of the sky, and draws fewer streaks (40, against 100 on Medium and 200 above) and fewer pieces of debris (30, against 80 on Medium and 160 above). On the Mac we measured, the lens costs about 0.1 to 0.4 milliseconds a frame while the hole covers up to a quarter of the screen. If the picture is heavy or hard on the eyes, the Reduce Motion and Reduce screen shaking settings calm it down.
+
+## The view from above
+
+With the camera high, the lens picture turns into a ring. This second frame, also straight from the game client, looks down on the hole: the black shadow, the thin white photon ring around it, an orange accretion disk and debris streaks, with a green and purple nebula behind.
+
+![Looking straight down on the SpaceCorps 2027 black hole: a black shadow with a thin white photon ring inside an orange accretion disk, with torn debris streaks, a bright star and a green and purple nebula behind](https://play.spacecorps.tech/img/blog/black-hole-face-on.webp)
+
+The shadow is black and the photon ring is the thin white line at its edge, the in-game version of the [photon sphere](https://en.wikipedia.org/wiki/Photon_sphere). The orange band is light from the [accretion disk](https://en.wikipedia.org/wiki/Accretion_disk), and the way the sky bends around it is [gravitational lensing](https://en.wikipedia.org/wiki/Gravitational_lens): stars, nebula, planets and asteroids are pushed outward around the shadow and their lines bow around it. Tip the camera low and the far side of the disk bends up over the top of the hole while its underside shows beneath it.
+
+## The debris is falling in
+
+The streaks and rocks around the ring are not scattered at random. Rocks and pieces of wrecked hulls circle the black hole and fall in along spirals, from the edge of its pull to the horizon: slowly at first, then faster, tumbling quicker the closer they get. They glow orange in the disk's light, are stretched into needles as they are torn apart, and are gone before they reach the [event horizon](https://en.wikipedia.org/wiki/Event_horizon). They are scenery only: nothing hits them and they hit nothing, and some drift above the flight plane so that ships pass under them.
+
+## What the interface tells you
+
+The view in SpaceCorps is small (about 1,900 by 1,150 units at the default zoom), so the black hole's own picture only shows within about three thousand units of it. Near the hole the interface takes over:
+
+- **Rings on the flight plane:** a violet band marks the radiation rim and a thinner amber one the edge of the pull. Inside the pull a red line shows your own point of no return, and it moves with your speed.
+- **The gauge** above the hotbar appears within a thousand units of the rim and shows the dose in percent of your HP a second, how long until it burns through what is left, and the distance to your point of no return.
+- **Screen edges and sound:** the edges glow violet and turn red as the dose climbs; a radiation counter clicks faster, and a two-tone warning sounds at the rim and again at your point of no return.
+- **The minimap** draws the hole and its rings as ellipses.
+
+The full list is in the [in-game wiki article on the black hole](https://play.spacecorps.tech/wiki/03-Mechanics/Black-Hole.md), and the [Getting Started page](https://play.spacecorps.tech/wiki/01-General/Getting-Started.md) explains how you come back after a death.
 
 ## Why pilots fly to it: Dark Matter
 
 The black hole gives back one thing, and it is valuable. Fire a N.I.K.E. rocket so that it crosses the event horizon, and the hole returns 1, 2 or 3 Dark Matter in small crates on the rim of its zone, 3,050 to 3,950 units from the centre. The crates are yours, and your clan's, for 60 seconds. After that anyone on the map can take them, so expect company: this is a PvP sector.
 
-Dark Matter is what the late game asks for. It presses into Dark Matter Plates, it raises items through the Forge, and it unlocks the top of the Research Centre's technology tree. The whole path is in the [Dark Matter wiki article](https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md).
+Dark Matter is what the late game asks for. It presses into Dark Matter Plates, it raises items through the [Forge](https://play.spacecorps.tech/wiki/06-Items/Forge.md), and it unlocks the top of the [Research Centre](https://play.spacecorps.tech/wiki/03-Mechanics/Research.md)'s technology tree. The rockets that feed the hole are covered in the [Rockets wiki article](https://play.spacecorps.tech/wiki/06-Items/Rockets.md). The whole path is in the [Dark Matter wiki article](https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md).
 
 ## It grows before the wipe
 
