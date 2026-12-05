@@ -98,4 +98,8 @@ Medium graphics and up draw it, including integrated GPUs, and you can switch to
 
 SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. The ray-traced black hole arrived in [version 0.4.9](https://play.spacecorps.tech/patchnotes-v0.4.9.html). Download the game, fly to the middle of Danger Sector 4, and tilt the camera low. Then tell us on Discord how close you dared to go.
 
+## More from the blog
+
+- [The Ironclad: SpaceCorps' 500,000 HP Tank Ship](https://play.spacecorps.tech/blog/2026-12-05-ironclad/)
+
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
