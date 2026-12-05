@@ -86,8 +86,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [The Storm: Fastest Ship in SpaceCorps, 15 Lasers](https://play.spacecorps.tech/blog/2026-12-05-storm/)
 - [Skylab: Your Real 3D Space Station in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-05-skylab/)
+- [Respawn in SpaceCorps: Choose Where You Come Back](https://play.spacecorps.tech/blog/2026-12-05-respawn/)
 - [Research Centre: How SpaceCorps Tech Research Works](https://play.spacecorps.tech/blog/2026-12-05-research-centre/)
 - [The Ironclad: SpaceCorps' 500,000 HP Tank Ship](https://play.spacecorps.tech/blog/2026-12-05-ironclad/)
-- [Groups in SpaceCorps: Fly With Up to 10 Pilots](https://play.spacecorps.tech/blog/2026-12-05-groups/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
