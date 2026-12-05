@@ -2,7 +2,7 @@
 
 2026-12-04 · graphics, engine, pvp, danger sectors
 
-![The ray-traced black hole in SpaceCorps 2027: a black shadow with a thin white photon ring inside a bent orange accretion disk, with a grey planet and tumbling asteroids pulled around it](https://play.spacecorps.tech/img/daily/2026-12-04-black-hole.webp)
+![The ray-traced black hole in SpaceCorps 2027: a black shadow with a thin white photon ring inside a bent orange accretion disk, with a grey planet and tumbling asteroids pulled around it](https://play.spacecorps.tech/img/blog/2026-12-04-black-hole.webp)
 
 Most space games give you a black hole as a backdrop. In SpaceCorps 2027 it is a place you can fly into, and a very good reason not to. This screenshot is a real frame from the game's own client, rendered by the Space3d engine: a black shadow, a thin white photon ring, and a glowing accretion disk bent over the top of the hole the way light really bends around one.
 
