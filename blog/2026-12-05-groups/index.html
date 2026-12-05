@@ -45,6 +45,10 @@
   .card div { padding:12px 14px; } .card small { color:var(--muted); }
   .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
   .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
   .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
   .related ul { padding-left:20px; }
   .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
@@ -69,13 +73,13 @@
 <p>Press <strong>B</strong>, or its button in the toolbar, to show or hide it. Every member has a small row:</p>
 <ul><li>their ship, name and level;</li><li>the <strong>hull bar</strong> in green with the <strong>shield bar</strong> in blue beneath it;</li><li>how far away they are and in which direction (like the minimap), or the name of their map if they are elsewhere;</li><li>a crown for the leader, and words such as Docked or Away for a mate who does not fly.</li></ul>
 <p>In the screenshot the title bar shows 5/10, the leader (the crown) is on top, one mate is 1,110 m away, another is on map M-2, one is docked and one is away for 45 seconds. A member who is shooting also shows its target at the right end of its bars, with the target&#x27;s hull and shield. On the map, group pilots are pink on the minimap. Company mates outside the group stay green.</p>
-<p>!<a href="https://play.spacecorps.tech/img/blog/groups-2.webp">A close view of the Group window in SpaceCorps 2027: five pilots with company tags, levels, green hull bars and blue shield bars, one 1,110 metres away, one on map M-2, one docked and one away for 45 seconds</a></p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/groups-2.webp" alt="A close view of the Group window in SpaceCorps 2027: five pilots with company tags, levels, green hull bars and blue shield bars, one 1,110 metres away, one on map M-2, one docked and one away for 45 seconds" loading="lazy"><figcaption>A close view of the Group window in SpaceCorps 2027: five pilots with company tags, levels, green hull bars and blue shield bars, one 1,110 metres away, one on map M-2, one docked and one away for 45 seconds</figcaption></figure>
 <h2 id="how-are-rewards-shared-in-a-group">How are rewards shared in a group?</h2>
 <p>When a member destroys an alien, the Credits, Thulium, experience and honor are shared among the members who are:</p>
 <ul><li>on the same map, in the same world,</li><li>alive and within 4,000 units of the wreck, and</li><li>shooting: they fired a laser or a rocket at anything in the last 15 seconds.</li></ul>
 <p>Each gets a part in proportion to their level, whatever their company. The wiki&#x27;s example is a level 15 pilot with a level 5 mate, who take 75 percent and 25 percent. Every credit is handed out, and the killer gets what is left after rounding. A pilot who stands near the fight without firing gets no part.</p>
 <p>What stays the killer&#x27;s alone: the cargo crate with the loot, the kill in their statistics and ranking, and the drones&#x27; experience. Kills of other pilots are not shared. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Combat.md">Combat wiki article</a> explains how an alien is claimed and who is paid for it. For what the target in the screenshot is worth, the <a href="https://play.spacecorps.tech/wiki/04-Aliens/Goombah.md">Goombah wiki article</a> has its stats: 32,000 hull and 48,000 shield, which is what the target card shows.</p>
-<p>!<a href="https://play.spacecorps.tech/img/blog/groups-3.webp">A grey SpaceCorps 2027 ship firing at a Goombah: the alien&#x27;s target card shows 30,699 of 32,000 hull and 42,798 of 48,000 shield, and red damage numbers rise from the hit</a></p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/groups-3.webp" alt="A grey SpaceCorps 2027 ship firing at a Goombah: the alien&#x27;s target card shows 30,699 of 32,000 hull and 42,798 of 48,000 shield, and red damage numbers rise from the hit" loading="lazy"><figcaption>A grey SpaceCorps 2027 ship firing at a Goombah: the alien&#x27;s target card shows 30,699 of 32,000 hull and 42,798 of 48,000 shield, and red damage numbers rise from the hit</figcaption></figure>
 <h2 id="do-group-kills-count-for-missions">Do group kills count for missions?</h2>
 <p>Yes. A kill also counts for the kill missions of every other member who is on the same map and fired a laser or rocket at anything in the last 15 seconds, wherever they are on that map, as if they had destroyed the alien themselves. The mission&#x27;s own rules still decide: the alien must be the mission&#x27;s kind and the sector the one the mission names. A mate who did not shoot, or is on another map, gets no count. See the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Quests.md">Quests wiki article</a> for the missions themselves.</p>
 <h2 id="what-are-the-chat-channels-for-a-group">What are the chat channels for a group?</h2>
