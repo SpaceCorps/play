@@ -18,12 +18,10 @@ It has no room for armour. By the game's rating, a ship with more than 10 laser 
 
 The numbers below are the base ships, before plates, boosters, formations and engines.
 
-| Ship | Hull | Base speed | Laser slots | Hull plate slots |
-| :--- | ---: | ---: | ---: | ---: |
-| Storm | 180,000 | 350 | 15 | 8 |
-| Paragon | 128,000 | 270 | 10 | 5 |
-| Wraith | 256,000 | 210 | 14 | 10 |
-| Ironclad | 500,000 | 100 | 8 | 15 |
+- **Storm**: Hull: 180,000; Base speed: 350; Laser slots: 15; Hull plate slots: 8
+- **Paragon**: Hull: 128,000; Base speed: 270; Laser slots: 10; Hull plate slots: 5
+- **Wraith**: Hull: 256,000; Base speed: 210; Laser slots: 14; Hull plate slots: 10
+- **Ironclad**: Hull: 500,000; Base speed: 100; Laser slots: 8; Hull plate slots: 15
 
 The Storm is the fastest and has the most guns, and its hull is about seven tenths of a Wraith's and a little over a third of an Ironclad's. The wiki says plainly that on equal lasers it loses to a Wraith or an Ironclad one on one. That is the design: pilots strike first, strike hard and leave before anything bigger turns round. Read the [Wraith](https://play.spacecorps.tech/wiki/02-Ships/Wraith.md) and [Paragon](https://play.spacecorps.tech/wiki/02-Ships/Paragon.md) articles for the rivals.
 
@@ -49,11 +47,9 @@ The [Resources wiki article](https://play.spacecorps.tech/wiki/06-Items/Resource
 
 A design is the Storm with a few numbers changed on purpose. You research one (10 hours and 10 Dark Matter), then convert your ship in Assembly. **The conversion cannot be undone.** All three cost 100,000 Thulium plus materials.
 
-| Design | What it changes | Hull | Speed | Lasers | Ability |
-| :--- | :--- | ---: | ---: | ---: | :--- |
-| NOTSUM | -10% base hull, +50 base speed, +2% speed | 162,000 | 400 | 15 | Blink |
-| BRATAN | -50 base speed, +2 laser slots, -25% shields, +10% shield penetration | 180,000 | 300 | 17 | Heal Pod |
-| RECON | -20% base hull, +5% speed, -1 laser slot | 144,000 | 350 | 14 | Chameleon |
+- **NOTSUM**: What it changes: -10% base hull, +50 base speed, +2% speed; Hull: 162,000; Speed: 400; Lasers: 15; Ability: Blink
+- **BRATAN**: What it changes: -50 base speed, +2 laser slots, -25% shields, +10% shield penetration; Hull: 180,000; Speed: 300; Lasers: 17; Ability: Heal Pod
+- **RECON**: What it changes: -20% base hull, +5% speed, -1 laser slot; Hull: 144,000; Speed: 350; Lasers: 14; Ability: Chameleon
 
 NOTSUM pushes the idea to its end: the base speed is 400 and the Blink ability throws the ship forward for one second at speed 2,500, then rests for 120 seconds. BRATAN gives up speed for 17 lasers and a Heal Pod that heals friendly ships within 600 units. RECON becomes a scout: Chameleon hides it from other pilots and from the minimap until it fires, takes damage or enters a safe zone. The [Ship Designs](https://play.spacecorps.tech/wiki/03-Mechanics/Ship-Designs.md) and [Abilities](https://play.spacecorps.tech/wiki/03-Mechanics/Abilities.md) wiki articles have the full tables.
 

@@ -16,11 +16,9 @@ You lose no items. The choice only decides where you appear. Your abilities are 
 
 ## What are the three respawn choices?
 
-| Choice | Key | Where you appear | Locked after use |
-| :--- | :---: | :--- | :--- |
-| At base | 1 | Your company's base in your world (M-1, T-1 or G-1), inside the station's safe zone, wherever you were destroyed | Never |
-| At the nearest portal | 2 | Next to the nearest portal of that sector, 150 to 300 units from it | 3 minutes |
-| On the spot | 3 | The place where you were destroyed, in the same sector | 5 minutes |
+- **At base**: Key: 1; Where you appear: Your company's base in your world (M-1, T-1 or G-1), inside the station's safe zone, wherever you were destroyed; Locked after use: Never
+- **At the nearest portal**: Key: 2; Where you appear: Next to the nearest portal of that sector, 150 to 300 units from it; Locked after use: 3 minutes
+- **On the spot**: Key: 3; Where you appear: The place where you were destroyed, in the same sector; Locked after use: 5 minutes
 
 In the screenshot, At base is open ("Your company's base, M-1. Never locked"), the portal choice is greyed out with a padlock and a 2:22 countdown ("Used lately. Locked 3 min after every use"), and On the spot says it is locked for 5 minutes after use. The base is the safe default: it is always open, and it costs nothing.
 

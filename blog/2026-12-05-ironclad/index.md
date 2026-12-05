@@ -18,12 +18,10 @@ Its two oversized engine nacelles are there for one reason, to move the weight. 
 
 Side by side with the other three crafted ships, the trade is easy to see. All numbers are the base ship, before plates, boosters, formations and engines.
 
-| Ship | Hull | Base speed | Laser slots | Core slots |
-| :--- | ---: | ---: | ---: | ---: |
-| Ironclad | 500,000 | 100 | 8 | 7 |
-| Wraith | 256,000 | 210 | 14 | 4 |
-| Paragon | 128,000 | 270 | 10 | 3 |
-| Storm | 180,000 | 350 | 15 | 3 |
+- **Ironclad**: Hull: 500,000; Base speed: 100; Laser slots: 8; Core slots: 7
+- **Wraith**: Hull: 256,000; Base speed: 210; Laser slots: 14; Core slots: 4
+- **Paragon**: Hull: 128,000; Base speed: 270; Laser slots: 10; Core slots: 3
+- **Storm**: Hull: 180,000; Base speed: 350; Laser slots: 15; Core slots: 3
 
 The Ironclad has almost twice the hull of the Wraith and the most room for generators, which feed the shield. It pays for that with the lowest speed and the fewest lasers of the four. The [Wraith](https://play.spacecorps.tech/wiki/02-Ships/Wraith.md), the [Paragon](https://play.spacecorps.tech/wiki/02-Ships/Paragon.md) and the [Storm](https://play.spacecorps.tech/wiki/02-Ships/Storm.md) each have their own wiki article if you want the full picture of a rival hull. The wiki also says that on equal lasers the Storm loses to a Wraith or an Ironclad one on one.
 
@@ -58,10 +56,8 @@ The plating rules and the Dark Matter Plates it takes are in the [Hull Plating w
 
 A design is the Ironclad with a few numbers changed on purpose. You research one (10 hours and 10 Dark Matter), then convert your ship in Assembly. **The conversion cannot be undone**, so choose with care.
 
-| Design | What it changes | Hull | Speed | Lasers |
-| :--- | :--- | ---: | ---: | ---: |
-| Ironclad DUMA | +20% base hull, -20 base speed, -3 laser slots, +10% shield absorption, Focus Fire | 600,000 | 80 | 5 |
-| Ironclad TITANIC | +2 laser slots, +1 core slot, +20% shields, +20% model size, Blink | 500,000 | 100 | 10 |
+- **Ironclad DUMA**: What it changes: +20% base hull, -20 base speed, -3 laser slots, +10% shield absorption, Focus Fire; Hull: 600,000; Speed: 80; Lasers: 5
+- **Ironclad TITANIC**: What it changes: +2 laser slots, +1 core slot, +20% shields, +20% model size, Blink; Hull: 500,000; Speed: 100; Lasers: 10
 
 DUMA goes all the way to a wall: the most hull of any design in the game's table and the slowest speed, with five lasers and the Focus Fire ability. TITANIC goes the other way and turns the Ironclad into a ship that shoots: ten lasers, a bigger shield and a Blink ability, with the same hull. The conversion itself costs 100,000 Thulium for either design, plus materials: for DUMA 9 Dark Matter Plates, 50 Ship Fragments, 100 Reinforced Hull Plates, 15 Power Cores and 5 Ancient Control Units, and for TITANIC the same except 24 Dark Matter Plates. All designs are listed on the [Ship Designs wiki page](https://play.spacecorps.tech/wiki/03-Mechanics/Ship-Designs.md), with the [Abilities wiki page](https://play.spacecorps.tech/wiki/03-Mechanics/Abilities.md) for what Blink and Focus Fire do.
 

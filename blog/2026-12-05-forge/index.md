@@ -20,12 +20,10 @@ In the screenshot the left panel lists 13 pieces of equipment, among them Quantu
 
 Pick an item and the panel shows its tier, the tier it would reach, what that changes and the price with what you have of each part: green when you have enough, red when you do not and how many you are short. When you have everything, **Tier up** raises the item by exactly one tier. There is no jump: to reach Eternal an item goes through Tainted, Godly and Rupturing, each with its own price. A tier-up is instant.
 
-| Step | Success | Credits | Thulium | Materials |
-| :--- | :---: | ---: | ---: | :--- |
-| Standard to Tainted | 100% | 10,000 | none | 5 Ship Fragment, 15 Daraxium |
-| Tainted to Godly | 90% | 50,000 | none | 30 Ship Fragment, 45 Nyxite |
-| Godly to Rupturing | 75% | 200,000 | none | 20 Reinforced Hull Plate, 120 Cataclysite, 2 Dark Matter Plate |
-| Rupturing to Eternal | 60% | 500,000 | 2,000 | 8 Power Core, 240 Quorvium, 2 Dark Matter Plate |
+- **Standard to Tainted**: Success: 100%; Credits: 10,000; Thulium: none; Materials: 5 Ship Fragment, 15 Daraxium
+- **Tainted to Godly**: Success: 90%; Credits: 50,000; Thulium: none; Materials: 30 Ship Fragment, 45 Nyxite
+- **Godly to Rupturing**: Success: 75%; Credits: 200,000; Thulium: none; Materials: 20 Reinforced Hull Plate, 120 Cataclysite, 2 Dark Matter Plate
+- **Rupturing to Eternal**: Success: 60%; Credits: 500,000; Thulium: 2,000; Materials: 8 Power Core, 240 Quorvium, 2 Dark Matter Plate
 
 The panel in the screenshot is the first step: Standard to Tainted for a Quantum Laser III, which "always works" and asks for 10,000 Credits, 5 Ship Fragments and 15 Daraxium. The account in the capture has the Credits but none of the materials, so the panel shows them in red as short and the button reads "Missing resources". The same prices were in [version 0.4.3](https://play.spacecorps.tech/patchnotes-v0.4.3.html), the release that brought the Forge, apart from the Dark Matter Plates that were added to the last two steps afterwards.
 
@@ -41,12 +39,10 @@ If you would rather not gamble, a **Tinkerer's Badge**, a special item, raises a
 
 A tier-up rolls every buff the item has again in the new tier's range and keeps the better value. The first buff is always given; each other slot the tier opens is filled with a 50 percent chance on its own roll, and a slot that misses can fill at a later tier-up.
 
-| Tier | Buffs held at most | Size of each buff |
-| :--- | :---: | :---: |
-| Tainted | 1 | +2% to +5% |
-| Godly | 2 | +4% to +8% |
-| Rupturing | 3 | +6% to +11% |
-| Eternal | 4 | +9% to +15% |
+- **Tainted**: Buffs held at most: 1; Size of each buff: +2% to +5%
+- **Godly**: Buffs held at most: 2; Size of each buff: +4% to +8%
+- **Rupturing**: Buffs held at most: 3; Size of each buff: +6% to +11%
+- **Eternal**: Buffs held at most: 4; Size of each buff: +9% to +15%
 
 An item cannot hold more buffs than it has stats: a Shield Core has four, a laser three, an engine or Adaptive Core two, and a Hull Plating one (its hull). That is why the panel in the screenshot says "0 to up to 1 of 3" for the first step of a laser: it has three stats, and Tainted holds one buff at most. Range buffs never pass +5 percent. The [Lasers & Ammo](https://play.spacecorps.tech/wiki/06-Items/Lasers.md) and [Shields](https://play.spacecorps.tech/wiki/03-Mechanics/Shields.md) articles explain what those stats do.
 
