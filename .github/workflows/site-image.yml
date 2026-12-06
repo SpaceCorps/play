@@ -34,7 +34,7 @@ jobs:
           test "$(curl -s -o /dev/null -w '%{http_code} %{content_type}' -H 'Accept: text/markdown' $B/nope)" = "404 text/markdown; charset=utf-8"
           test "$(curl -s -o /dev/null -w '%{http_code}' $B/scripts/build-wiki.py)" = "404"
           curl -fsS -D - -o /dev/null $B/.well-known/ard.json | grep -qi '^content-type: application/json'
-          for p in /release.json /llms.txt /sitemap.xml /robots.txt /privacy/ /terms/ /status/ /premium/ /wiki.html /patchnotes-v0.5.14.html; do
+          for p in /release.json /llms.txt /sitemap.xml /robots.txt /privacy/ /terms/ /status/ /premium/ /blog/2026-12-06-space-mmo-comparison/ /blog/2026-12-06-spacecorps-vs-darkorbit/ /wiki.html /patchnotes-v0.5.14.html; do
             test "$(curl -s -o /dev/null -w '%{http_code}' $B$p)" = "200" || { echo "FAIL $p"; exit 1; }
           done
           docker rm -f site
