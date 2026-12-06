@@ -359,11 +359,12 @@ def strip_ours(text, slugs, pattern):
 
 
 def insert_by_date(text, entries, item_re, date_of):
-    """Put each (date, html) entry before the first existing item with an earlier date."""
-    for date, entry in sorted(entries, key=lambda e: e[0]):
+    """Put the entries, in their order, before the first existing item of the same or an earlier date,
+    so on a day with daily posts the comparison posts come first."""
+    for date, entry in sorted(list(reversed(entries)), key=lambda e: e[0]):
         pos = None
         for m in re.finditer(item_re, text, flags=re.S):
-            if date_of(m.group(0)) < date:
+            if date_of(m.group(0)) <= date:
                 pos = m.start()
                 break
         if pos is None:
