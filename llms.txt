@@ -15,6 +15,7 @@
 - [Issue Tracker](https://github.com/SpaceCorps/play/issues)
 - [Game Server Health](https://spacecorps-game.sliplane.app/health) (pilots online over time: https://play.spacecorps.tech/status/)
 - [Company](https://spacecorps.tech/) (company llms.txt: https://spacecorps.tech/llms.txt)
+- [Compare](https://play.spacecorps.tech/compare/index.md): SpaceCorps 2027 against DarkOrbit Reloaded, EVE Online, EVE Echoes, Elite Dangerous, Star Citizen, No Man's Sky, X4: Foundations and Star Conflict, one article each and an overall comparison
 - [About](https://play.spacecorps.tech/about/index.md): what the game is, how it is made, and SpaceCorps Technology AB
 - [Contact](https://play.spacecorps.tech/contact/index.md): support email, bug reports, Discord, security reports, company address
 - [Privacy Policy](https://play.spacecorps.tech/privacy/) and [Terms of Use](https://play.spacecorps.tech/terms/)
