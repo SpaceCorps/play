@@ -103,10 +103,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [Daily Rewards in SpaceCorps 2027: 29 Gifts, No Streak](https://play.spacecorps.tech/blog/2026-12-06-daily-rewards/)
 - [Skylab: Your Real 3D Space Station in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-05-skylab/)
-- [The Storm: Fastest Ship in SpaceCorps, 15 Lasers](https://play.spacecorps.tech/blog/2026-12-05-storm/)
-- [Respawn in SpaceCorps: Choose Where You Come Back](https://play.spacecorps.tech/blog/2026-12-05-respawn/)
-- [N.U.K.E. Rocket: The Biggest Blast in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-05-nuke/)
-- [The Ironclad: SpaceCorps' 500,000 HP Tank Ship](https://play.spacecorps.tech/blog/2026-12-05-ironclad/)
+- [The Wraith: 14-Laser Battleship Guide, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-wraith/)
+- [The Recipe Book in SpaceCorps 2027: What Every Item Takes](https://play.spacecorps.tech/blog/2026-12-06-recipe-book/)
+- [The Paragon: Balanced Heavy Cruiser, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-paragon/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
