@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs No Man's Sky, No Man's Sky alternative, games like
 rival: "No Man's Sky"
 rival_url: "https://www.nomanssky.com/"
 card: "A universe to wander against a galaxy at war."
+series: "compare"
 order: 5
 date: "2026-12-06"
 updated: "2026-12-06"

@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs EVE Echoes, EVE Echoes alternative, mobile space M
 rival: "EVE Echoes"
 rival_url: "https://www.eveechoes.com/"
 card: "EVE's sandbox on a phone against a fast MMO on phone and computer alike."
+series: "compare"
 order: 7
 date: "2026-12-06"
 updated: "2026-12-06"
@@ -83,4 +84,4 @@ Yes. Every version of the game plays on the same server with the same account.
 
 ### Is SpaceCorps 2027 like EVE?
 
-Only loosely. It is a real-time, click-to-fly action MMO, not a sandbox: see our [EVE Online comparison](https://play.spacecorps.tech/compare/eve-online/).
+Only loosely. It is a real-time, click-to-fly action MMO, not a sandbox: see our [EVE Online comparison](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-online/).

@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs EVE Online, EVE Online alternative, games like EVE
 rival: "EVE Online"
 rival_url: "https://www.eveonline.com/"
 card: "Twenty years of sandbox politics against fast fights you can learn tonight."
+series: "compare"
 order: 2
 date: "2026-12-06"
 updated: "2026-12-06"

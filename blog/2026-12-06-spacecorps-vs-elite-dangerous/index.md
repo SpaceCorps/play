@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs Elite Dangerous, Elite Dangerous alternative, game
 rival: "Elite Dangerous"
 rival_url: "https://www.elitedangerous.com/"
 card: "A cockpit and the whole Milky Way against a top-down MMO built for groups."
+series: "compare"
 order: 3
 date: "2026-12-06"
 updated: "2026-12-06"

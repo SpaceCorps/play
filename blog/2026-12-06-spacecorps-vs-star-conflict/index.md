@@ -5,6 +5,7 @@ keywords: "Star Conflict shutdown, Star Conflict alternative, games like Star Co
 rival: "Star Conflict"
 rival_url: "https://star-conflict.com/"
 card: "Star Conflict closed in October 2026. What carries over, and what is different."
+series: "compare"
 order: 6
 date: "2026-12-06"
 updated: "2026-12-06"
@@ -63,7 +64,7 @@ This is the big one. If what you loved in Star Conflict was aiming your own guns
 
 ## What you will miss
 
-Star Conflict's fast, hand-aimed dogfights, its big ship roster and thirteen years of polish are not something we can replace, and we will not pretend to. If you want hand-aimed space combat above all, a cockpit game such as [Elite Dangerous](https://play.spacecorps.tech/compare/elite-dangerous/) may suit you better.
+Star Conflict's fast, hand-aimed dogfights, its big ship roster and thirteen years of polish are not something we can replace, and we will not pretend to. If you want hand-aimed space combat above all, a cockpit game such as [Elite Dangerous](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-elite-dangerous/) may suit you better.
 
 ## Questions pilots ask
 

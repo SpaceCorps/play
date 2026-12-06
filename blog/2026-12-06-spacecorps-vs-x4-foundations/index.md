@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs X4 Foundations, X4 alternative, games like X4, spa
 rival: "X4: Foundations"
 rival_url: "https://www.egosoft.com/"
 card: "Build a single-player empire, or fight with other pilots online."
+series: "compare"
 order: 8
 date: "2026-12-06"
 updated: "2026-12-06"

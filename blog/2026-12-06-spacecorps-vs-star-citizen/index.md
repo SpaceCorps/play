@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs Star Citizen, Star Citizen alternative, games like
 rival: "Star Citizen"
 rival_url: "https://robertsspaceindustries.com/"
 card: "First-person everything on a high-end PC against a light free MMO for any computer."
+series: "compare"
 order: 4
 date: "2026-12-06"
 updated: "2026-12-06"

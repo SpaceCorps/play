@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Build the comparison articles of play.spacecorps.tech/compare/.
+"""Build the blog's comparison posts: SpaceCorps 2027 against other space games.
 
-Each article is written by hand as Markdown with a small front matter, in compare/<slug>/index.md
-(the hub, the overall comparison, is compare/index.md). This script turns every one into the page
-beside it (index.html), makes its social card (img/compare/<slug>-og.jpg, only when missing) and writes
-the <!-- compare:begin --> ... <!-- compare:end --> block of sitemap.xml.
+They are written by hand, unlike the daily posts: blog/<slug>/index.md with a small front matter that
+says `series: "compare"` (the overall comparison also says `hub: "yes"`). This script
+  - turns every one into the page beside it (blog/<slug>/index.html);
+  - makes its social card img/blog/<slug>-og.jpg (only when missing);
+  - puts the posts into the blog's index (blog/index.html, blog/index.md) and RSS feed (blog/feed.xml),
+    by date among the daily posts, removing its own earlier copies first;
+  - writes the <!-- compare:begin --> ... <!-- compare:end --> block of sitemap.xml.
 
-The sitemap's lastmod of a page is its front matter's `updated` date, written by hand when the text
+The daily blog job rewrites blog/index.html, blog/index.md and blog/feed.xml from its own posts, so run
+this script after it (it is idempotent): python3 scripts/build-blog-compare.py
+
+The sitemap's lastmod of a post is its front matter's `updated` date, written by hand when the text
 changes, so a rebuild or a redeploy never moves it. Stdlib only, plus Pillow for the social cards.
-
-Run it after editing an article (it is idempotent):  python3 scripts/build-compare.py
 """
 import html
 import json
@@ -19,7 +23,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://play.spacecorps.tech"
-SRC = os.path.join(ROOT, "compare")
+SRC = os.path.join(ROOT, "blog")
 
 
 # ---------------------------------------------------------------- front matter and Markdown
@@ -209,15 +213,19 @@ def abs_url(src):
     return src if src.startswith("http") else SITE + "/" + src.lstrip("/")
 
 
-def page(slug, meta, md, articles):
-    url = f"{SITE}/compare/{slug + '/' if slug else ''}"
+def post_url(slug):
+    return f"{SITE}/blog/{slug}/"
+
+
+def page(slug, meta, md, articles, hub):
+    url = post_url(slug)
     title = meta["title"]
     body, toc = render(md)
     n = words(md)
     image = abs_url(meta["image"])
-    og = f"{SITE}/img/compare/{slug or 'overview'}-og.jpg"
+    og = f"{SITE}/img/blog/{slug}-og.jpg"
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
-    rel = "../.." if slug else ".."
+    rel = "../.."
     ld_article = {
         "@context": "https://schema.org", "@type": "Article", "headline": title,
         "description": meta["description"], "image": [image],
@@ -234,9 +242,7 @@ def page(slug, meta, md, articles):
         if meta.get("rival_url"):
             rival["url"] = meta["rival_url"]
         ld_article["about"].append(rival)
-    crumbs = [("SpaceCorps 2027", SITE + "/"), ("Compare", f"{SITE}/compare/")]
-    if slug:
-        crumbs.append((title, url))
+    crumbs = [("SpaceCorps 2027", SITE + "/"), ("Blog", f"{SITE}/blog/"), (title, url)]
     ld_crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n_, "item": u} for i, (n_, u) in enumerate(crumbs)]}
     faq = re.findall(r"^### (.+\?)\n\n(.+?)(?=\n\n|\Z)", md.split("## Questions pilots ask")[-1], re.M | re.S) \
@@ -248,7 +254,8 @@ def page(slug, meta, md, articles):
              "text": re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", a).replace("**", "")}} for q, a in faq]})
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
 
-    if not slug and "<!-- grid -->" in md:
+    is_hub = slug == hub
+    if is_hub and "<!-- grid -->" in md:
         at = md.split("<!-- grid -->")[0].count("\n## ")
         toc.insert(at, ("every-comparison", "Every comparison"))
     toc_html = ""
@@ -257,12 +264,12 @@ def page(slug, meta, md, articles):
                     + "".join(f'<li><a href="#{h}">{inline(t)}</a></li>' for h, t in toc) + "</ol></nav>")
 
     grid = ""
-    if not slug:
+    if is_hub:
         cards = []
         for s, m in articles:
-            if not s:
+            if s == hub:
                 continue
-            cards.append(f'<a class="card" href="{SITE}/compare/{s}/"><img src="{esc(abs_url(m.get("thumb", m["image"])))}" '
+            cards.append(f'<a class="card" href="{post_url(s)}"><img src="{esc(abs_url(m.get("thumb", m["image"])))}" '
                          f'alt="" loading="lazy"><div><strong>SpaceCorps 2027 vs {esc(m["rival"])}</strong>'
                          f'<small>{esc(m.get("card", ""))}</small></div></a>')
         grid = '<h2 id="every-comparison">Every comparison</h2><div class="grid">' + "".join(cards) + "</div>"
@@ -270,11 +277,11 @@ def page(slug, meta, md, articles):
         body = body.replace(marker, grid) if marker in body else body + grid
 
     related = ""
-    if slug:
-        others = [(s, m) for s, m in articles if s and s != slug]
+    if not is_hub:
+        others = [(s, m) for s, m in articles if s != hub and s != slug]
         related = ('<section class="related"><h2 id="more-comparisons">More comparisons</h2><ul>'
-                   f'<li><a href="{SITE}/compare/">SpaceCorps 2027 against every space MMO: the overall comparison</a></li>'
-                   + "".join(f'<li><a href="{SITE}/compare/{s}/">SpaceCorps 2027 vs {esc(m["rival"])}</a></li>' for s, m in others)
+                   f'<li><a href="{post_url(hub)}">SpaceCorps 2027 against every space MMO: the overall comparison</a></li>'
+                   + "".join(f'<li><a href="{post_url(s)}">SpaceCorps 2027 vs {esc(m["rival"])}</a></li>' for s, m in others)
                    + "</ul></section>")
 
     mins = max(1, round(n / 220))
@@ -301,7 +308,7 @@ def page(slug, meta, md, articles):
 </head>
 <body>
 <main class="container">
-  <a class="back" href="{SITE}/compare/">&larr; {'All comparisons' if slug else 'SpaceCorps 2027'}</a>{'' if slug else ''}
+  <a class="back" href="{SITE}/blog/">&larr; SpaceCorps 2027 blog</a>
 <article><h1>{esc(title)}</h1><div class="meta">Published <time datetime="{meta['date']}">{meta['date']}</time> · updated <time datetime="{meta['updated']}">{meta['updated']}</time> · {mins} min read</div><div class="tags">{''.join(f'<span>{esc(t)}</span>' for t in tags)}</div><figure><img class="hero" src="{esc(image)}" alt="{esc(meta['image_alt'])}" fetchpriority="high"><figcaption>{esc(meta['image_alt'])}</figcaption></figure>
 {toc_html}
 {body}
@@ -318,7 +325,7 @@ def page(slug, meta, md, articles):
 # ---------------------------------------------------------------- social card
 
 def og_card(slug, meta):
-    out = os.path.join(ROOT, "img", "compare", f"{slug or 'overview'}-og.jpg")
+    out = os.path.join(ROOT, "img", "blog", f"{slug}-og.jpg")
     if os.path.exists(out):
         return
     src = meta["image"]
@@ -343,27 +350,112 @@ def og_card(slug, meta):
     im.resize((1200, 630), Image.LANCZOS).save(out, "JPEG", quality=85, optimize=True)
 
 
+# ---------------------------------------------------------------- blog index, feed, sitemap
+
+def strip_ours(text, slugs, pattern):
+    for s in slugs:
+        text = re.sub(pattern.format(re.escape(post_url(s))), "", text, flags=re.S)
+    return text
+
+
+def insert_by_date(text, entries, item_re, date_of):
+    """Put each (date, html) entry before the first existing item with an earlier date."""
+    for date, entry in sorted(entries, key=lambda e: e[0]):
+        pos = None
+        for m in re.finditer(item_re, text, flags=re.S):
+            if date_of(m.group(0)) < date:
+                pos = m.start()
+                break
+        if pos is None:
+            ends = [m.end() for m in re.finditer(item_re, text, flags=re.S)]
+            if not ends:
+                raise SystemExit("no items found to anchor on")
+            pos = ends[-1]
+        text = text[:pos] + entry + text[pos:]
+    return text
+
+
+def merge_index(posts):
+    slugs = [s for s, _ in posts]
+    path = os.path.join(SRC, "index.html")
+    text = open(path, encoding="utf-8").read()
+    text = strip_ours(text, slugs, r'<a class="card" href="{}">.*?</a>')
+    entries = []
+    for s, m in posts:
+        thumb = abs_url(m.get("thumb", m["image"]))
+        entries.append((m["date"], f'<a class="card" href="{post_url(s)}"><img loading="lazy" src="{esc(thumb)}" '
+                        f'alt="{esc(m["image_alt"])}"><div><strong>{esc(m["title"])}</strong><br><small>{m["date"]}</small></div></a>'))
+    text = insert_by_date(text, entries, r'<a class="card" href="[^"]+">.*?</a>',
+                          lambda h: re.search(r"<small>(\d{4}-\d\d-\d\d)", h).group(1))
+    open(path, "w", encoding="utf-8").write(text)
+
+    path = os.path.join(SRC, "index.md")
+    text = open(path, encoding="utf-8").read()
+    text = strip_ours(text, slugs, r"- \d{{4}}-\d\d-\d\d: \[[^\n]*\]\({}index\.md\)[^\n]*\n")
+    entries = [(m["date"], f"- {m['date']}: [{m['title']}]({post_url(s)}index.md): {m['description']}\n") for s, m in posts]
+    text = insert_by_date(text, entries, r"- \d{4}-\d\d-\d\d: [^\n]*\n", lambda l: l[2:12])
+    open(path, "w", encoding="utf-8").write(text)
+
+
+def merge_feed(posts, bodies):
+    import email.utils
+    from datetime import datetime, timezone
+    slugs = [s for s, _ in posts]
+    path = os.path.join(SRC, "feed.xml")
+    text = open(path, encoding="utf-8").read()
+    text = strip_ours(text, slugs, r"<item><title>[^<]*</title><link>{}</link>.*?</item>")
+    entries = []
+    for s, m in posts:
+        day = datetime.strptime(m["date"], "%Y-%m-%d").replace(hour=12, tzinfo=timezone.utc)
+        og = os.path.join(ROOT, "img", "blog", f"{s}-og.jpg")
+        size = os.path.getsize(og) if os.path.exists(og) else 0
+        content = bodies[s].replace("]]>", "]]]]><![CDATA[>")
+        entries.append((m["date"], f"<item><title>{esc(m['title'])}</title><link>{post_url(s)}</link><guid>{post_url(s)}</guid>"
+                        f"<pubDate>{email.utils.format_datetime(day)}</pubDate><description>{esc(m['description'])}</description>"
+                        f"<content:encoded><![CDATA[{content}]]></content:encoded>"
+                        f'<enclosure url="{SITE}/img/blog/{s}-og.jpg" type="image/jpeg" length="{size}"/></item>'))
+
+    def feed_date(item):
+        d = re.search(r"<pubDate>([^<]+)</pubDate>", item).group(1)
+        return email.utils.parsedate_to_datetime(d).strftime("%Y-%m-%d")
+
+    text = insert_by_date(text, entries, r"<item>.*?</item>", feed_date)
+    open(path, "w", encoding="utf-8").write(text)
+
+
 # ---------------------------------------------------------------- main
 
 def main():
-    articles = []
+    posts = []
     for name in sorted(os.listdir(SRC)):
         p = os.path.join(SRC, name, "index.md")
-        if os.path.isdir(os.path.join(SRC, name)) and os.path.exists(p):
-            meta, md = parse(p)
-            articles.append((name, meta, md))
-    hub_meta, hub_md = parse(os.path.join(SRC, "index.md"))
-    order = [(s, m) for s, m, _ in sorted(articles, key=lambda a: (int(a[1].get("order", 99)), a[0]))]
+        if not os.path.exists(p):
+            continue
+        with open(p, encoding="utf-8") as f:
+            head = f.read(2000)
+        if not re.search(r'^series: "compare"$', head, re.M):
+            continue
+        meta, md = parse(p)
+        posts.append((name, meta, md))
+    hubs = [s for s, m, _ in posts if m.get("hub") == "yes"]
+    if len(hubs) != 1:
+        sys.exit(f"want exactly one comparison post with hub: \"yes\", found {len(hubs)}")
+    hub = hubs[0]
+    order = [(s, m) for s, m, _ in sorted(posts, key=lambda a: (0 if a[0] == hub else int(a[1].get("order", 99)), a[0]))]
 
-    for slug, meta, md in [("", hub_meta, hub_md)] + articles:
-        out = os.path.join(SRC, slug, "index.html") if slug else os.path.join(SRC, "index.html")
-        with open(out, "w", encoding="utf-8") as f:
-            f.write(page(slug, meta, md, [("", hub_meta)] + order))
+    bodies = {}
+    for slug, meta, md in posts:
+        with open(os.path.join(SRC, slug, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page(slug, meta, md, order, hub))
+        bodies[slug] = render(md)[0].replace("<p>&lt;!-- grid --&gt;</p>", "")
         og_card(slug, meta)
 
-    urls = [f"  <url><loc>{SITE}/compare/</loc><lastmod>{hub_meta['updated']}</lastmod><priority>0.7</priority></url>"]
+    merge_index(order)
+    merge_feed(order, bodies)
+
+    urls = []
     for slug, meta in order:
-        urls.append(f"  <url><loc>{SITE}/compare/{slug}/</loc><lastmod>{meta['updated']}</lastmod><priority>0.6</priority>"
+        urls.append(f"  <url><loc>{post_url(slug)}</loc><lastmod>{meta['updated']}</lastmod><priority>{'0.7' if slug == hub else '0.6'}</priority>"
                     f"<image:image><image:loc>{esc(abs_url(meta['image']))}</image:loc>"
                     f"<image:caption>{esc(meta['image_alt'])}</image:caption></image:image></url>")
     block = "<!-- compare:begin -->\n" + "\n".join(urls) + "\n<!-- compare:end -->\n"
@@ -378,7 +470,7 @@ def main():
         sitemap = sitemap.replace("</urlset>", block + "</urlset>")
     with open(sm, "w", encoding="utf-8") as f:
         f.write(sitemap)
-    print(f"built {len(articles) + 1} pages, sitemap block of {len(urls)} urls")
+    print(f"built {len(posts)} comparison posts into the blog, its index and feed; sitemap block of {len(urls)} urls")
     return 0
 
 

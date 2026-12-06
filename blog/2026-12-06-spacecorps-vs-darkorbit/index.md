@@ -5,6 +5,7 @@ keywords: "SpaceCorps 2027 vs DarkOrbit, DarkOrbit alternative, games like DarkO
 rival: "DarkOrbit Reloaded"
 rival_url: "https://www.darkorbit.com/"
 card: "The closest relative: three companies, click-to-fly, gates and drones."
+series: "compare"
 order: 1
 date: "2026-12-06"
 updated: "2026-12-06"

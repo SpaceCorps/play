@@ -2,6 +2,8 @@
 title: "SpaceCorps 2027 Compared: How It Stacks Up Against Every Major Space MMO"
 description: "SpaceCorps 2027 against DarkOrbit, EVE Online, EVE Echoes, Elite Dangerous, Star Citizen, No Man's Sky, Star Conflict and X4: one table, a fair verdict and a 1v1 article for each."
 keywords: "best space MMO 2026, space MMO comparison, free space MMO, space MMO for Mac, space MMO for Linux, DarkOrbit alternative, EVE Online alternative, Star Conflict alternative, SpaceCorps 2027"
+series: "compare"
+hub: "yes"
 date: "2026-12-06"
 updated: "2026-12-06"
 tags: "compare, space MMO, overview"
@@ -28,22 +30,22 @@ It runs natively on Windows, macOS and Linux, on x86-64 and ARM64, with an early
 | Game | Maker | Since | Platforms | Price | Kind of game |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **SpaceCorps 2027** | SpaceCorps Technology AB | 2026, Early Access | Windows, macOS, Linux (x86-64 and ARM64), Android APK, browser (early) | Free; optional Premium | Click-to-fly action MMO with 30-day seasons |
-| [DarkOrbit Reloaded](https://play.spacecorps.tech/compare/darkorbit/) | Bigpoint | 2006 | Windows, macOS, Linux | Free; Premium and Uridium sold | Click-to-fly action MMO, permanent |
-| [EVE Online](https://play.spacecorps.tech/compare/eve-online/) | CCP Games | 2003 | Windows, macOS | Free Alpha; Omega subscription | Single-shard sandbox MMO |
-| [EVE Echoes](https://play.spacecorps.tech/compare/eve-echoes/) | NetEase with CCP | 2020 | iOS, Android | Free; in-app purchases | EVE-style sandbox on mobile |
-| [Elite Dangerous](https://play.spacecorps.tech/compare/elite-dangerous/) | Frontier Developments | 2014 | Windows (consoles no longer updated) | Buy the game | Cockpit flight sim in a 1:1 Milky Way |
-| [Star Citizen](https://play.spacecorps.tech/compare/star-citizen/) | Cloud Imperium Games | Alpha since 2017 | Windows | Buy a game package; ships sold | First-person space sim, in development |
-| [No Man's Sky](https://play.spacecorps.tech/compare/no-mans-sky/) | Hello Games | 2016 | Windows, macOS, PlayStation, Xbox, Switch | Buy the game | Exploration and survival |
-| [X4: Foundations](https://play.spacecorps.tech/compare/x4-foundations/) | Egosoft | 2018 | Windows, Linux | Buy the game; expansions | Single-player space empire sandbox |
-| [Star Conflict](https://play.spacecorps.tech/compare/star-conflict/) | StarGem, Gaijin | 2012 to 2026 | Closed on 10 October 2026 | Was free | Team PvP space shooter |
+| [DarkOrbit Reloaded](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/) | Bigpoint | 2006 | Windows, macOS, Linux | Free; Premium and Uridium sold | Click-to-fly action MMO, permanent |
+| [EVE Online](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-online/) | CCP Games | 2003 | Windows, macOS | Free Alpha; Omega subscription | Single-shard sandbox MMO |
+| [EVE Echoes](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-echoes/) | NetEase with CCP | 2020 | iOS, Android | Free; in-app purchases | EVE-style sandbox on mobile |
+| [Elite Dangerous](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-elite-dangerous/) | Frontier Developments | 2014 | Windows (consoles no longer updated) | Buy the game | Cockpit flight sim in a 1:1 Milky Way |
+| [Star Citizen](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-star-citizen/) | Cloud Imperium Games | Alpha since 2017 | Windows | Buy a game package; ships sold | First-person space sim, in development |
+| [No Man's Sky](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-no-mans-sky/) | Hello Games | 2016 | Windows, macOS, PlayStation, Xbox, Switch | Buy the game | Exploration and survival |
+| [X4: Foundations](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-x4-foundations/) | Egosoft | 2018 | Windows, Linux | Buy the game; expansions | Single-player space empire sandbox |
+| [Star Conflict](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-star-conflict/) | StarGem, Gaijin | 2012 to 2026 | Closed on 10 October 2026 | Was free | Team PvP space shooter |
 
 ## Who should play what
 
-- **You want the click-to-fly company war.** [DarkOrbit](https://play.spacecorps.tech/compare/darkorbit/) has twenty years of it and a huge community. SpaceCorps 2027 is the young alternative: seasons that let newcomers compete, crafted ships, published odds and patch notes several times a week.
-- **You want a sandbox where players run everything.** [EVE Online](https://play.spacecorps.tech/compare/eve-online/) on a computer, [EVE Echoes](https://play.spacecorps.tech/compare/eve-echoes/) on a phone. Nothing else is quite like them.
-- **You want to sit in a cockpit.** [Elite Dangerous](https://play.spacecorps.tech/compare/elite-dangerous/) for the galaxy and VR, [Star Citizen](https://play.spacecorps.tech/compare/star-citizen/) for the first-person dream, if you have the PC for it.
-- **You want calm, exploring and building.** [No Man's Sky](https://play.spacecorps.tech/compare/no-mans-sky/), or [X4](https://play.spacecorps.tech/compare/x4-foundations/) if you want an empire and a deep economy.
-- **You want fast fights with friends, for free, on any computer.** That is what SpaceCorps 2027 is for, and [Star Conflict pilots](https://play.spacecorps.tech/compare/star-conflict/) looking for a new home on Linux or macOS are very welcome.
+- **You want the click-to-fly company war.** [DarkOrbit](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/) has twenty years of it and a huge community. SpaceCorps 2027 is the young alternative: seasons that let newcomers compete, crafted ships, published odds and patch notes several times a week.
+- **You want a sandbox where players run everything.** [EVE Online](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-online/) on a computer, [EVE Echoes](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-echoes/) on a phone. Nothing else is quite like them.
+- **You want to sit in a cockpit.** [Elite Dangerous](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-elite-dangerous/) for the galaxy and VR, [Star Citizen](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-star-citizen/) for the first-person dream, if you have the PC for it.
+- **You want calm, exploring and building.** [No Man's Sky](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-no-mans-sky/), or [X4](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-x4-foundations/) if you want an empire and a deep economy.
+- **You want fast fights with friends, for free, on any computer.** That is what SpaceCorps 2027 is for, and [Star Conflict pilots](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-star-conflict/) looking for a new home on Linux or macOS are very welcome.
 
 ## Where SpaceCorps 2027 stands out
 
