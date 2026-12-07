@@ -210,3 +210,50 @@ export function platformModel(json, scope, color) {
     down: [...down].sort((a, b) => a - b),
   };
 }
+
+/* ---- pilots per day (the second chart: `GET /api/status/daily`) ---- */
+
+/**
+ * What the daily chart draws. `json.days` is [[t, pilots, avg7], ...] (t the start of the UTC day,
+ * avg7 null for today and where the week is not complete). `mode` "avg": the 7-day rolling average,
+ * a point per day that has one; "day": the pilots of each day, today flagged as not over.
+ * A point is { t, value, pilots, avg, today }.
+ */
+export function dailyModel(json, mode) {
+  const days = json?.days ?? [];
+  const today = json?.to ?? null;
+  const all = days.map(([t, pilots, avg]) => ({
+    t,
+    pilots,
+    avg: avg ?? null,
+    today: t === today,
+    value: mode === "avg" ? (avg ?? null) : pilots,
+  }));
+  return {
+    mode,
+    from: json?.from ?? null,
+    to: today,
+    all,
+    points: all.filter((p) => p.value !== null),
+  };
+}
+
+/** The indexes of `n` days to label on the axis: every k-th day, the newest always, at most `max`. */
+export function dayTicks(n, max = 6) {
+  if (n <= 0) return [];
+  const k =
+    [1, 2, 7, 14, 30, 61, 91, 182, 365].find((s) => Math.ceil(n / s) <= max) ?? Math.ceil(n / max);
+  const out = [];
+  for (let i = n - 1; i >= 0; i -= k) out.unshift(i);
+  return out;
+}
+
+/** A UTC day as the visitor reads dates: "7 Dec"; with the year when `withYear`. */
+export function dayLabel(t, withYear, locale) {
+  return new Date(t * 1000).toLocaleDateString(locale, {
+    day: "numeric",
+    month: "short",
+    ...(withYear ? { year: "numeric" } : {}),
+    timeZone: "UTC",
+  });
+}

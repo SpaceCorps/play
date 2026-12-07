@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Players online · SpaceCorps 2027</title>
-<meta name="description" content="How many pilots are online on the SpaceCorps 2027 game servers, and on which platform (Steam, desktop, iOS, Android): now, today, this week and month, the last 3 months, the last year and since the very beginning.">
+<meta name="description" content="How many pilots are online on the SpaceCorps 2027 game servers, and on which platform (Steam, desktop, iOS, Android), and how many different pilots play each day: now, today, this week and month, the last 3 months, the last year and since the very beginning.">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://spacecorps.tech; base-uri 'none'; form-action 'none'">
 <meta name="color-scheme" content="dark">
@@ -63,6 +63,29 @@
     <details class="st-table"><summary>Show as table</summary><div id="st-table"></div></details>
     <noscript><p class="st-note">The chart needs JavaScript. The numbers behind it are at <a href="https://spacecorps.tech/api/status/series?range=day">spacecorps.tech/api/status/series</a>.</p></noscript>
   </section>
+  <section class="st-root st-daily" id="daily" data-endpoint="https://spacecorps.tech/api/status/daily" aria-labelledby="dy-title">
+    <h2 id="dy-title">Pilots per day</h2>
+    <p class="lede">How many different pilots played each day. Players online shows how many are on at the same time; this shows how many people use the game.</p>
+    <div class="st-pills dy-mode" role="group" aria-label="How to count">
+      <button type="button" data-mode="avg" aria-pressed="true">7-day average</button>
+      <button type="button" data-mode="day" aria-pressed="false">Per day</button>
+    </div>
+    <div class="st-now" id="dy-now" aria-live="polite"></div>
+    <div class="st-range" role="group" aria-label="Time range of pilots per day">
+      <button type="button" data-range="week" aria-pressed="false">Week</button>
+      <button type="button" data-range="month" aria-pressed="true">Month</button>
+      <button type="button" data-range="quarter" aria-pressed="false">3 months</button>
+      <button type="button" data-range="year" aria-pressed="false">Year</button>
+      <button type="button" data-range="all" aria-pressed="false">All time</button>
+    </div>
+    <figure class="st-card">
+      <figcaption id="dy-caption"></figcaption>
+      <div class="st-plot" id="dy-plot" tabindex="0" role="group" aria-label="Chart of different pilots per day. Use the left and right arrow keys to read values, or open the table below."><p class="st-msg">Loading&hellip;</p></div>
+      <p class="st-note" id="dy-note"></p>
+    </figure>
+    <details class="st-table"><summary>Show as table</summary><div id="dy-table"></div></details>
+    <noscript><p class="st-note">The chart needs JavaScript. The numbers behind it are at <a href="https://spacecorps.tech/api/status/daily?range=month">spacecorps.tech/api/status/daily</a>.</p></noscript>
+  </section>
 </main>
 
 <footer class="footer">
@@ -82,5 +105,6 @@
 </footer>
 
 <script type="module" src="status.js"></script>
+<script type="module" src="daily.js"></script>
 </body>
 </html>
