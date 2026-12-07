@@ -96,6 +96,9 @@
 		header @img Cache-Control "public, max-age=604800"
 		@pages path *.html */
 		header @pages Cache-Control "public, max-age=300, must-revalidate"
+		# Scripts and styles: a page that changed must not run with an old module next to a new one.
+		@code path *.js *.css
+		header @code Cache-Control "public, max-age=300, must-revalidate"
 
 		# Repository files that are not part of the site.
 		@private path /scripts/* /deploy/* /Dockerfile /README.md /CNAME /.git/* /.github/*

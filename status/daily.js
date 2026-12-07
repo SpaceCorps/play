@@ -2,7 +2,15 @@
 // average or day by day. The numbers come from the SpaceCorps status service
 // (https://spacecorps.tech/api/status/daily, read-only, no cookies; see data-endpoint in index.html),
 // which keeps the game's own count. Plain SVG, no library. All text from the API goes in with textContent.
-import { dailyModel, dayLabel, dayTicks, fmtNum, nearest, pathOf, yScale } from "./status-chart.js";
+import {
+  dailyModel,
+  dayLabel,
+  dayTicks,
+  fmtNum,
+  nearest,
+  pathOf,
+  yScale,
+} from "./status-chart.js?v=daily1";
 
 const root = document.getElementById("daily");
 const ENDPOINT = root.dataset.endpoint;
@@ -53,7 +61,11 @@ const longDate = (t) =>
 async function load(r, { quiet = false } = {}) {
   if (!quiet && r === range) plot.classList.add("busy");
   try {
-    const res = await fetch(`${ENDPOINT}?range=${r}`, { headers: { accept: "application/json" } });
+    // (no answer in 15 s counts as a failure: the page must never stay on "Loading")
+    const res = await fetch(`${ENDPOINT}?range=${r}`, {
+      headers: { accept: "application/json" },
+      signal: AbortSignal.timeout(15_000),
+    });
     if (!res.ok) throw new Error(String(res.status));
     const json = await res.json();
     cache.set(r, json);
