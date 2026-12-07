@@ -3,6 +3,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   PLATFORM_NAMES,
+  dailyModel,
+  dayLabel,
+  dayTicks,
   fmtNum,
   nearest,
   pathOf,
@@ -170,4 +173,46 @@ test("a server that did not report has no points, never zeros", () => {
 
 test("every platform has a name for the page", () => {
   assert.deepEqual(Object.keys(PLATFORM_NAMES), ["steam", "desktop", "ios", "android", "web", "unknown"]);
+});
+
+test("dailyModel draws the average where there is one, and every day per day with today flagged", () => {
+  const json = {
+    from: 100 * 86400,
+    to: 102 * 86400,
+    days: [
+      [100 * 86400, 10, null],
+      [101 * 86400, 12, 11.4],
+      [102 * 86400, 4, null],
+    ],
+  };
+  const avg = dailyModel(json, "avg");
+  assert.equal(avg.all.length, 3);
+  assert.deepEqual(avg.points.map((p) => [p.t / 86400, p.value]), [[101, 11.4]]);
+  const day = dailyModel(json, "day");
+  assert.deepEqual(
+    day.points.map((p) => [p.value, p.today]),
+    [
+      [10, false],
+      [12, false],
+      [4, true],
+    ],
+  );
+  assert.deepEqual(dailyModel({}, "day").points, []);
+});
+
+test("dayTicks labels every k-th day, the newest always, never more than asked", () => {
+  assert.deepEqual(dayTicks(0), []);
+  assert.deepEqual(dayTicks(7, 7), [0, 1, 2, 3, 4, 5, 6]);
+  assert.deepEqual(dayTicks(7, 4), [0, 2, 4, 6]);
+  for (const n of [1, 5, 30, 91, 365, 400, 1200]) {
+    const t = dayTicks(n, 6);
+    assert.ok(t.length <= 6, `${n}: ${t.length} ticks`);
+    assert.equal(t[t.length - 1], n - 1);
+  }
+});
+
+test("dayLabel reads the UTC day, whatever the visitor's zone", () => {
+  // 2026-12-07 00:00 UTC is still 6 December west of Greenwich
+  assert.equal(dayLabel(1796601600, false, "en-GB"), "7 Dec");
+  assert.equal(dayLabel(1796601600, true, "en-GB"), "7 Dec 2026");
 });

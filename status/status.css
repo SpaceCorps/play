@@ -62,6 +62,16 @@
 .st-table th { position: sticky; top: 0; background: var(--surface); font: 600 12px var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--text); }
 .st-table .num { text-align: right; font-variant-numeric: tabular-nums; }
 
+/* Pilots per day: the second chart, under the first */
+.st-daily { margin-top: 56px; }
+.st-daily h2 { font-size: clamp(26px, 4vw, 34px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.st-daily .lede { max-width: 640px; color: var(--text-2); margin: 8px 0 20px; }
+.st-daily .dy-mode { margin-bottom: 16px; }
+.st-plot .bar { fill: var(--st-c1); }
+.st-plot .bar.today { fill-opacity: 0.45; }
+.st-plot .line.avg { stroke: var(--st-c1); }
+.st-plot .avg-dot { fill: var(--st-c1); }
+
 @media (max-width: 520px) {
   .st-page { padding-top: 36px; }
   /* up to seven tiles in the platform view: the server first, then the platforms three to a row */
