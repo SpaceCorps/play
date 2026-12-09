@@ -92,10 +92,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [Rockets in SpaceCorps 2027: Types, Tiers, Costs](https://play.spacecorps.tech/blog/2026-12-09-rockets/)
 - [Drones in SpaceCorps 2027: Levels, Slots, Master Drone](https://play.spacecorps.tech/blog/2026-12-08-drones/)
 - [N.U.K.E. Rocket: The Biggest Blast in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-05-nuke/)
 - [P.E.T. Guide: Cradle, Station, Retriever and Mole](https://play.spacecorps.tech/blog/2026-12-09-pets/)
 - [Pilot Skills Guide: The 19-Stat Skill Tree Explained](https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/)
-- [Protos Starter Ship Guide: Stats, Slots, Upgrades](https://play.spacecorps.tech/blog/2026-12-07-protos/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
