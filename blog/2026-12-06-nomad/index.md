@@ -88,10 +88,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [Protos Starter Ship Guide: Stats, Slots, Upgrades](https://play.spacecorps.tech/blog/2026-12-07-protos/)
+- [Ostirion Interceptor Guide: Stats, Price, Pirate Fights](https://play.spacecorps.tech/blog/2026-12-07-ostirion/)
 - [The Wraith: 14-Laser Battleship Guide, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-wraith/)
 - [The Paragon: Balanced Heavy Cruiser, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-paragon/)
 - [The Kitefin: Light Gunship Guide, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-kitefin/)
-- [The Storm: Fastest Ship in SpaceCorps, 15 Lasers](https://play.spacecorps.tech/blog/2026-12-05-storm/)
-- [The Ironclad: SpaceCorps' 500,000 HP Tank Ship](https://play.spacecorps.tech/blog/2026-12-05-ironclad/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

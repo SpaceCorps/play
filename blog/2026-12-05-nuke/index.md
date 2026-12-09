@@ -86,10 +86,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
-- [The Wraith: 14-Laser Battleship Guide, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-wraith/)
-- [The Recipe Book in SpaceCorps 2027: What Every Item Takes](https://play.spacecorps.tech/blog/2026-12-06-recipe-book/)
-- [The Paragon: Balanced Heavy Cruiser, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-paragon/)
-- [The Nomad: Hammerhead Cruiser Guide, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-nomad/)
-- [The Kitefin: Light Gunship Guide, SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-kitefin/)
+- [Goombah Alien Guide: Stats, Behaviour, Loot, Rewards](https://play.spacecorps.tech/blog/2026-12-09-goombah/)
+- [Drones in SpaceCorps 2027: Levels, Slots, Master Drone](https://play.spacecorps.tech/blog/2026-12-08-drones/)
+- [P.E.T. Guide: Cradle, Station, Retriever and Mole](https://play.spacecorps.tech/blog/2026-12-09-pets/)
+- [Pilot Skills Guide: The 19-Stat Skill Tree Explained](https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/)
+- [Protos Starter Ship Guide: Stats, Slots, Upgrades](https://play.spacecorps.tech/blog/2026-12-07-protos/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
