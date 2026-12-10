@@ -17,7 +17,8 @@ circle, as small as 48 px, so every design stays inside the circle and carries n
 | `avatars/avatar-3-insignia` | The crest from the ships' hulls as a badge, with one dot per company. |
 | `avatars/avatar-4-hero` | A close-up render of the Wraith over a blue nebula (best from about 96 px up). |
 | `avatars/avatar-5-crescent` | A planet whose lit crescent forms a "C", with an orbit and a small moon. |
-| `avatars/avatar-6-mark` | **The SpaceCorps logo (mark 05, rocket in moon): white on black. Use this one as the server icon.** |
+| `avatars/avatar-6-mark` | The SpaceCorps company logo (mark 05, rocket in moon): white on black. |
+| `avatars/avatar-7-mark-orange` | **Mark 05 in the game's orange (#D97757) on black. The current server icon (set 10 Dec 2026).** |
 
 ## Banners
 
