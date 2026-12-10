@@ -107,6 +107,6 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 - [Pilot Skills Guide: The 19-Stat Skill Tree Explained](https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/)
 - [Daily Rewards in SpaceCorps 2027: 29 Gifts, No Streak](https://play.spacecorps.tech/blog/2026-12-06-daily-rewards/)
 - [Skylab: Your Real 3D Space Station in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-05-skylab/)
-- [Rockets in SpaceCorps 2027: Types, Tiers, Costs](https://play.spacecorps.tech/blog/2026-12-09-rockets/)
+- [Swarms in SpaceCorps 2027: Bosses and Followers](https://play.spacecorps.tech/blog/2026-12-10-swarms/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

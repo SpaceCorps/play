@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-10: [Swarms in SpaceCorps 2027: Bosses and Followers](https://play.spacecorps.tech/blog/2026-12-10-swarms/index.md): Swarms in SpaceCorps 2027: seven groups of aliens led by a boss, where they roam, how they heal, how a kill pays by damage, and when each one comes back.
 - 2026-12-09: [Rockets in SpaceCorps 2027: Types, Tiers, Costs](https://play.spacecorps.tech/blog/2026-12-09-rockets/index.md): Rockets in SpaceCorps 2027: twelve normal rockets in four kinds and three tiers, a shared 3 second timer, ten special rockets, and what each costs in Credits.
 - 2026-12-09: [P.E.T. Guide: Cradle, Station, Retriever and Mole](https://play.spacecorps.tech/blog/2026-12-09-pets/index.md): How P.E.T.s work in SpaceCorps 2027: hatch one in the Cradle from a Cluster Chunk, dock it in a Station for boosts and let a Retriever or Mole work while you fly.
 - 2026-12-09: [Goombah Alien Guide: Stats, Behaviour, Loot, Rewards](https://play.spacecorps.tech/blog/2026-12-09-goombah/index.md): The Goombah in SpaceCorps 2027: a Class IV cruiser with 32,000 hull and 48,000 shield that never starts a fight, how its chase works, what it pays and what it drops.
