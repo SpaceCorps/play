@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-11: [Ship Designs in SpaceCorps 2027: 13 Conversions](https://play.spacecorps.tech/blog/2026-12-11-ship-designs/index.md): Ship designs in SpaceCorps 2027: thirteen conversions of the Paragon, Storm, Ironclad and Wraith, what each trades, how to research one and what it costs in Thulium.
 - 2026-12-10: [Swarms in SpaceCorps 2027: Bosses and Followers](https://play.spacecorps.tech/blog/2026-12-10-swarms/index.md): Swarms in SpaceCorps 2027: seven groups of aliens led by a boss, where they roam, how they heal, how a kill pays by damage, and when each one comes back.
 - 2026-12-09: [Rockets in SpaceCorps 2027: Types, Tiers, Costs](https://play.spacecorps.tech/blog/2026-12-09-rockets/index.md): Rockets in SpaceCorps 2027: twelve normal rockets in four kinds and three tiers, a shared 3 second timer, ten special rockets, and what each costs in Credits.
 - 2026-12-09: [P.E.T. Guide: Cradle, Station, Retriever and Mole](https://play.spacecorps.tech/blog/2026-12-09-pets/index.md): How P.E.T.s work in SpaceCorps 2027: hatch one in the Cradle from a Cluster Chunk, dock it in a Station for boosts and let a Retriever or Mole work while you fly.
