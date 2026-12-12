@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-12: [SpaceCorps Combat: Damage, Crits and Shields Explained](https://play.spacecorps.tech/blog/2026-12-12-combat/index.md): How combat works in SpaceCorps 2027: the damage roll, critical hits, range, shield absorbance, boss fights and repairs, all taken from the wiki.
 - 2026-12-11: [Wipe Timeline: The 30-Day Season Cycle Explained](https://play.spacecorps.tech/blog/2026-12-11-wipe-timeline/index.md): The SpaceCorps 2027 wipe timeline: the five phases of a 30-day season, what the Blackhole Eruption keeps and resets, the Wipe Point store and the caps.
 - 2026-12-11: [Ship Designs in SpaceCorps 2027: 13 Conversions](https://play.spacecorps.tech/blog/2026-12-11-ship-designs/index.md): Ship designs in SpaceCorps 2027: thirteen conversions of the Paragon, Storm, Ironclad and Wraith, what each trades, how to research one and what it costs in Thulium.
 - 2026-12-10: [Swarms in SpaceCorps 2027: Bosses and Followers](https://play.spacecorps.tech/blog/2026-12-10-swarms/index.md): Swarms in SpaceCorps 2027: seven groups of aliens led by a boss, where they roam, how they heal, how a kill pays by damage, and when each one comes back.
