@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Aptitudes de pilote -->
 # Aptitudes de pilote {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; aptitudes; aptitudes de pilote; arbre d’aptitudes; expérience; monter de niveau; statistiques; attributs; masse; ténacité; réflexes; instinct; technique laser; technique des roquettes; antimatière; précision de tir; esquive; tactique; technique anti-radiations; théorie des propulseurs; commerce; plafond horaire; soute; shields tech; shield absorption; technologie des boucliers -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; aptitudes; aptitudes de pilote; arbre d’aptitudes; expérience; monter de niveau; statistiques; attributs; masse; ténacité; réflexes; instinct; technique laser; technique des roquettes; antimatière; précision de tir; esquive; tactique; technique anti-radiations; théorie des propulseurs; commerce; plafond horaire; soute; shields tech; shield absorption; technologie des boucliers; embranchement; embranchements d’aptitude; totaux -->
 
-Votre pilote a un **arbre d’aptitudes** : un ensemble de statistiques qui montent de niveau selon ce que vous faites. Combattez, et votre Technique laser et votre Ténacité montent ; collectez dans votre Skylab, et votre Extraction monte. Chaque niveau donne un petit bonus permanent à quelque chose que vous faites déjà, et rien n’est dépensé ni choisi : il n’y a aucun point à répartir et rien à réinitialiser. Vous faites monter ce que vous utilisez.
+Votre pilote a un **arbre d’aptitudes** : un ensemble de statistiques qui montent de niveau selon ce que vous faites. Combattez, et votre Technique laser et votre Ténacité montent ; collectez dans votre Skylab, et votre Extraction monte. Chaque niveau donne un petit bonus permanent à quelque chose que vous faites déjà. Il n’y a aucun point à répartir : la seule chose que vous choisissez est un [embranchement d’aptitude](#skill-forks) à certains niveaux. Vous faites monter ce que vous utilisez.
 
 L’arbre est **à vous**, pas à un vaisseau. Chaque vaisseau que vous pilotez a vos niveaux, celui que vous achèterez demain aussi, et les niveaux sont conservés à travers chaque réinitialisation ([ce qui est conservé](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Un nouveau pilote n’est pas à pleine puissance. Au niveau 1, un laser et une 
 
 ## Les statistiques {#the-stats}
 
-Les statistiques sont de deux sortes. Les **attributs** (Masse, Ténacité, Réflexes et Instinct) sont les bases d’un pilote. Les **aptitudes** sont réparties en cinq groupes, et chaque aptitude est régie par un attribut, que les tableaux nomment entre parenthèses : l’XP d’une aptitude nourrit aussi son attribut, et un attribut élevé entraîne plus vite ses aptitudes ([comment l’XP est payée](#how-xp-is-paid)). Les noms sont ceux de la page Aptitudes de pilote du jeu.
+Les statistiques sont de deux sortes. Les **attributs** (Masse, Ténacité, Réflexes et Instinct) sont les bases d’un pilote. Les **aptitudes** sont réparties en cinq groupes, et chaque aptitude est régie par un attribut, que les tableaux nomment entre parenthèses : l’XP d’une aptitude nourrit aussi son attribut, et un attribut élevé entraîne plus vite ses aptitudes ([comment l’XP est payée](#how-xp-is-paid)). Les noms sont ceux de la page Aptitudes de pilote du jeu. Les quatre attributs alimentent aussi votre Flux : la moyenne de leurs niveaux fixe la taille de votre réserve de Flux et la vitesse à laquelle elle se remplit.
 
 Les tableaux donnent chaque bonus au niveau 1 et au dernier niveau ; entre les deux, un bonus croît en ligne droite. Un **facteur** multiplie un nombre : au-dessus de 1 il l’augmente, en dessous de 1 il le réduit. La plupart des bonus changent un chiffre de votre vaisseau, et l’infobulle d’un chiffre qu’une aptitude a modifié a une ligne qui dit quelle part vient de vos aptitudes.
 
@@ -202,6 +202,55 @@ Un niveau coûte plus d’XP que le précédent, d’une part fixe, si bien que 
 
 <!-- skills-curve:end -->
 
+## Embranchements d’aptitude {#skill-forks}
+
+À certains niveaux, une statistique propose un **embranchement** : le choix entre deux petits bonus supplémentaires, le côté A et le côté B. Le bonus s’ajoute à ce que donnent déjà les niveaux de la statistique et n’en remplace rien. Les embranchements sont à vous, comme les niveaux : ils agissent sur tous les vaisseaux, et un wipe ne les touche pas.
+
+Vous les choisissez sur la page **Aptitudes de pilote**. Ouvrez une statistique : ses embranchements sont dans le détail. Vous pouvez aussi appuyer sur **Prochain à choisir** sur la carte au-dessus de la feuille. La même carte additionne vos choix, séparés en totaux de combat et d’économie. Choisissez vaisseau amarré : en vol, un choix ou un changement est refusé, et un vaisseau prend vos embranchements au décollage.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Paliers** : Un embranchement s’ouvre quand une statistique atteint le niveau 25 / 50 / 75 / 100 : 4 embranchements par statistique, 84 en tout
+- **Choisir** : Gratuit. Vous choisissez le côté A ou le côté B, et votre choix reste jusqu’à ce que vous le changiez
+- **Changer un choix** : Coûte les crédits ou le Thulium du tableau ci-dessous, une fois par changement ; jamais d’argent réel
+- **Changements gratuits** : À l’arrivée des embranchements, un changement peut être gratuit pendant 7 jours. La page l’indique tant que c’est le cas
+
+| Palier | Crédits | Thulium |
+| :--- | ---: | ---: |
+| Niveau 25 | 100 000 | 20 |
+| Niveau 50 | 400 000 | 80 |
+| Niveau 75 | 900 000 | 180 |
+| Niveau 100 | 1 600 000 | 320 |
+
+| Statistique | Côté A | Côté B |
+| :--- | :--- | :--- |
+| **Masse** | +2 % de coque max | +5 % de taille de la soute (Pas encore d’effet) |
+| **Ténacité** | -1 % de dégâts subis | +1 % de bouclier max |
+| **Réflexes** | -2 % de temps de recharge des compétences | +3 % de régénération de Flux |
+| **Instinct** | +0,5 pts de chance de butin | +2 % d’XP par élimination |
+| **Technique laser** | +2 % de dégâts laser | +1,5 % de chance de toucher au laser |
+| **Technique des roquettes** | +2 % de dégâts de roquette | -3 % de temps de rechargement des roquettes |
+| **Antimatière** | +5 % de Dark Matter | +1 % de chance de Dark Matter double |
+| **Précision de tir** | +4 % de portée de lancer des Mine | +2 % de munitions spéciales |
+| **Sabotage** | +3 % de dégâts de poison et de mine | +5 % de durée du poison |
+| **Esquive** | +0,75 % d’esquive | +4 % de vitesse pendant 2 s après une esquive |
+| **Tactique** | +2 % de durée des compétences | -3 % de coût en Flux |
+| **Technologie des boucliers** | +0,5 pts d’absorption du bouclier | +2 % de recharge du bouclier |
+| **Soins** | +2 % de puissance de réparation | +3 % de soins aux autres vaisseaux |
+| **Furtivité** | -4 % de recharge de l’occultation | +2 % de dégâts d’Ambush |
+| **Technique anti-radiations** | -4 % de dose de radiation | +2 % de dégâts dans la radiation |
+| **Théorie des propulseurs** | +1 % de vitesse | +3 % de durée d’Afterburner |
+| **Science** | +3 % de science par carburant | -3 % de durée de recherche |
+| **Extraction** | +3 % de production du Skylab | +4 % de chance de ressource rare |
+| **Logistique** | +4 % de capacité de la banque | +3 % de capacité des collecteurs |
+| **Fabrication** | -3 % de durée de fabrication | +2 % de chance de fabrication double |
+| **Commerce** | -1,5 % sur les prix de la Boutique | -2 % sur les frais d’Enchères |
+
+<!-- skills-forks:end -->
+
+Certains côtés n’ont encore rien à modifier. Vous pouvez tout de même les choisir et votre choix est enregistré, mais ils ne font rien pour le moment. Le tableau et la page les signalent par **Pas encore d’effet**.
+
 ## La page Aptitudes de pilote {#the-pilot-skills-page}
 
 La page **Aptitudes de pilote** est une page de la station, le premier onglet de la ligne **Pilote** dans la barre latérale. C’est une feuille de tout l’arbre : les attributs et les cinq groupes d’aptitudes sont des **cartes** posées côte à côte (trois sur un écran large, moins sur un écran étroit ; quand la feuille a la place pour quatre colonnes, les six aptitudes de Combat se rangent sur deux colonnes dans leur carte). Une aptitude est une ligne avec un pictogramme sur une pastille à gauche, son nom, et son niveau dans un **anneau** au bord droit qui se remplit à mesure que l’XP du niveau monte. La pastille et l’anneau portent la couleur de l’attribut qui régit l’aptitude (Masse vert, Ténacité bleu, Réflexes or, Instinct violet), de sorte que l’arbre se lit à ses couleurs. Une aptitude qui n’a pas encore gagné d’XP est grise, avec un tiret pour niveau dans un anneau vide (Technique laser et Technique des roquettes montrent toujours le leur). Posez le pointeur sur une ligne pour voir ce que fait l’aptitude, quel attribut la régit ou quelles aptitudes il entraîne, son XP et ce qui la fait croître ; l’attribut qui la régit, ou les aptitudes qu’il entraîne, s’éclairent pendant ce temps.
@@ -213,6 +262,7 @@ En vol, la même feuille est la fenêtre **Aptitudes de pilote**. Ouvrez-la avec
 ## Ce qui est conservé {#what-is-kept}
 
 - **À travers chaque réinitialisation.** L’arbre fait partie de votre compte : une réinitialisation ne change aucun niveau ni aucune XP, et le Cache de transport n’y est pour rien ([Ce que vous conservez](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Vos embranchements.** Un wipe garde chaque choix, et un vaisseau acheté plus tard les prend aussi. Sur un serveur régional, votre vaisseau vole avec les choix faits chez vous. Supprimer un compte les supprime.
 - **Sur les serveurs régionaux.** L’XP que vous gagnez en volant à Singapore ou US East est ajoutée à vos aptitudes à votre retour, y compris pour une statistique utilisée là-bas pour la première fois, et le plafond horaire que vous y avez épuisé vous suit. La page Aptitudes de pilote d’un pilote qui vole là-bas lit les chiffres du serveur régional, avec l’XP que son vaisseau a gagnée depuis sa dernière sauvegarde. Ce qui fonctionne d’autre sur un serveur régional est décrit dans [Serveurs](/wiki/03-Mechanics/Servers.md).
 - **Jusqu’à la suppression du compte.** Supprimer un compte supprime ses niveaux.
 

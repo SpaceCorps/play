@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ Das offene Tor ist ein Mechanismus, der alle in seiner Nähe mitnimmt, kein Port
 - **Leuchtende Dinge** siehst du von Weitem: Void Blooms, Laternen, Last Light, den Seed, den Köder des Anglers, die Schwerkraftsenken der Maw, die Augen des Leviathan. Was kein Licht zeigt, wird nicht gezeichnet: kein Schiff, kein Name, kein Lebensbalken.
 - **Der Server entscheidet.** Was kein Licht zeigt, wird deinem Spiel gar nicht geschickt, daher ist das Dunkel im PvP fair.
 - **Ein anvisiertes Alien außerhalb des Bildschirms.** Ist ein Alien, das du anvisiert hast, beleuchtet, liegt aber außerhalb des Bildschirms, zeigt ein roter Pfeil am Bildschirmrand auf es, mit seinem Namen und seiner Entfernung. Er zeigt nur, was dein Spiel schon hat: Ein Alien, das kein Licht zeigt, wird weiterhin nicht gezeichnet, und eine Anvisierung darauf endet weiterhin nach 3 Sekunden.
-- **Dunkel fliegen.** Drücke **0**, um dein Licht auszuschalten: Andere Piloten sehen dich nur, wenn ein anderes Licht auf dich fällt, und du siehst nur, was leuchtet. Schießen schaltet dein Licht für 5 Sekunden wieder ein. Im Dunkeln ohne dein Licht wächst deine Angst um die Hälfte schneller.
+- **Dunkel fliegen.** Drücke **0** (standardmäßig), um dein Licht auszuschalten: Andere Piloten sehen dich nur, wenn ein anderes Licht auf dich fällt, und du siehst nur, was leuchtet. Schießen schaltet dein Licht für 5 Sekunden wieder ein. Im Dunkeln ohne dein Licht wächst deine Angst um die Hälfte schneller.
 - **Die Karte ist Nebel.** `DV-1` besteht aus 2.304 Feldern zu 2.000 Einheiten, schwarz, bis dein Licht sie findet; was du findest, bleibt für immer deins. Die Galaxiekarte zeigt, wie viel du erkundet hast (**Erkundet 37 %**).
 
 ### Licht und Wände {#light-and-walls}

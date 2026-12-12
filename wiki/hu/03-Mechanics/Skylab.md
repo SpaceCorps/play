@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ A Mag 15. szintjén a Skylab még egyszer nő, és megtanul repülni: egy **más
 
 ## Áttekintés {#overview}
 
-A Skylab a saját óráján jár, a hajódtól függetlenül: a modulok termelnek és kovácsolnak, amíg távol vagy. Te építesz, fejlesztesz, egyensúlyban tartod az energiát, és begyűjtesz. Az oldalnak öt nézete van. Négy ugyanarról az állomásról szól: **Állomás** (a 3D-s állomás, minden modul fölött egy címkével; kattints egyre a lapja megnyitásához, vagy nyomd meg az **1**–**9** billentyűt), **Lista** (egy kártya minden modulhoz), **Táblázat** (az összes modul számai egy táblázatban) és **Kutatás** (a Kutatóközpont saját képernyője, lásd: [Kutatás](/wiki/03-Mechanics/Research.md)). Az ötödik, a **Múzeum**, nem a modulokról szól: azokat a részeket őrzi, amelyeket az [Utazó kalauza](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) bejegyzéseihez találtál (lásd: [Múzeum](#museum)). Ha az **Építés** vagy a **Fejlesztés** fölé viszed az egeret, látod, mit változtat a következő szint, mibe kerül és mennyi ideig tart. Az oldal fejlécében lévő **Univerzum** gomb megnyitja az Expedíció térképét (lásd: [Expedíciók](#expeditions)).
+A Skylab a saját óráján jár, a hajódtól függetlenül: a modulok termelnek és kovácsolnak, amíg távol vagy. Te építesz, fejlesztesz, egyensúlyban tartod az energiát, és begyűjtesz. Az oldalnak öt nézete van. Négy ugyanarról az állomásról szól: **Állomás** (a 3D-s állomás, minden modul fölött egy címkével; kattints egyre a lapja megnyitásához, vagy alapértelmezés szerint nyomd meg az **1**–**9** billentyűt), **Lista** (egy kártya minden modulhoz), **Táblázat** (az összes modul számai egy táblázatban) és **Kutatás** (a Kutatóközpont saját képernyője, lásd: [Kutatás](/wiki/03-Mechanics/Research.md)). Az ötödik, a **Múzeum**, nem a modulokról szól: azokat a részeket őrzi, amelyeket az [Utazó kalauza](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) bejegyzéseihez találtál (lásd: [Múzeum](#museum)). Ha az **Építés** vagy a **Fejlesztés** fölé viszed az egeret, látod, mit változtat a következő szint, mibe kerül és mennyi ideig tart. Az oldal fejlécében lévő **Univerzum** gomb megnyitja az Expedíció térképét (lásd: [Expedíciók](#expeditions)).
 
 Tizenhat modul alkotja az állomást:
 

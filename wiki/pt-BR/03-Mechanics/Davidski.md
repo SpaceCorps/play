@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ Na força de Alpha ele tem **{{guide:vitals.hull@Davidski}} de casco**, **{{guid
 - **Ele revida.** Quem o fere vira alvo: ele voa até o primeiro dos agressores que consegue alcançar, dispara a salva e desiste dez segundos depois do último tiro que levou. Deixado em paz por um minuto e meio, ele está inteiro de novo (o escudo recarrega após 15 segundos e o casco se repara 2% por segundo a partir de 30 segundos depois do último tiro).
 - **Atire nele de propósito.** Um clique duplo não abre fogo contra ele, como na nave de um piloto de corporação: selecione-o e use a tecla de ataque ou um espaço de munição.
 - **Os pilotos de corporação ficam de fora**: como qualquer nave de enxame, ele não é problema deles.
+- **Enquanto o Evento de Inverno durar, ele é Santa Davidski.** A nave dele é vermelha com detalhes brancos e quatro renas voam com ele. Elas não atacam ninguém até que ele ou uma delas seja atingida; então as quatro vão atrás do piloto que atirou primeiro. Não pagam nada e não soltam nada, e o pagamento e os limites do próprio Davidski não mudam. Um piloto sozinho não consegue vencer essa luta: leve uma tripulação.
 
 ### Destruído {#destroyed}
 

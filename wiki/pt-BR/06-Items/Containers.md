@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Contêineres -->
 # Contêineres {#containers}
 
@@ -28,9 +28,12 @@ Os contêineres chegam até você destas formas:
 - Como recompensa pela sua patente no reset
 - No calendário de login
 - Por conquistas
+- Em eventos
 - A cada 30 dias de Premium: 5 Arquivos Cromáticos, que contêm só visuais
 
 <!-- containers-sources:end -->
+
+Os Chroma Archives também vêm do [Passe de temporada](/wiki/03-Mechanics/Season-Pass.md).
 
 ## Os cinco contêineres {#the-five-containers}
 
@@ -501,7 +504,7 @@ Duas coisas de antes contam, sim. O contador da garantia passa de uma abertura p
 
 <!-- containers-draw:end -->
 
-**Toda abertura é registrada** com sua seed (o número aleatório que o servidor usou), os números sorteados, o hash da tabela de que sorteou e os prêmios que o que você tem retirou do sorteio. Você pode lê-los em **Detalhes** no **Histórico** da página Contêineres.
+**Toda abertura é registrada** com sua seed (o número aleatório que o servidor usou), os números sorteados, o hash da tabela de que sorteou e os prêmios que o que você tem retirou do sorteio. Você pode lê-los em **Detalhes** no **Histórico** da página Contêineres. Se um prêmio de um evento em andamento estava no sorteio (os visuais do Evento de Inverno no Arquivo Cromático), o hash registrado vem seguido de `@` e do id do evento; um hash sem `@` pertence a um sorteio sem prêmios de evento. Um prêmio que fica fora do sorteio só porque seu evento não está em andamento não conta entre os que o que você tem retirou.
 
 **Você mesmo pode conferir uma.** A ferramenta `scripts/containers-verify.py` do código-fonte do jogo lê a tabela e os detalhes de uma abertura e diz se a categoria, o prêmio e a escolha decorrem da seed. O método é curto:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Cada chance desta página é a tabela do servidor do jogo. Quando uma chance ou 
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Versão da tabela**: 3
-- **Hash da tabela (primeiros 12 caracteres)**: `021010fd5dfe`
+- **Versão da tabela**: 4
+- **Hash da tabela (primeiros 12 caracteres)**: `b73bb815820e`
 
 O que mudou:
 
+- Versão 4: Arquivo Cromático: sete visuais de inverno (as coleções Santa e Evergreen, as cores Frost, Holly e Pine, o efeito de rastro Candy e a aura Flurry) só podem sair enquanto o evento de inverno está ativo; sem nenhum evento ativo o sorteio é exatamente o da versão 3, e todas as tabelas desta página são esse sorteio. Enquanto o evento está ativo, o grau Incomum tem 17 visuais em vez de 14, o grau Raro 10 em vez de 8 e o grau Épico 14 em vez de 12, então cada um fica um pouco mais raro; a chance de cada grau não muda. Os Arquivos Cromáticos das missões do evento são as mesmas caixas de qualquer outro: seja qual for a origem, os visuais de inverno estão nela enquanto o evento está ativo.
 - Versão 3: Novos prêmios. Cadinho da Fundição: Laser Optics I (400 partes), Laser Optics II (150), Auto-Rocket CPU (150) e Rocket Launcher II (20). Cofre de Espécimes e Estante de Reagentes: linhas de Echo Shard, Lattice Shard e Heartshard, e os itens 1 Day Premium Voucher, 7 Day Premium Voucher e 30 Day Premium Voucher (250, 60 e 20 partes em cada um). Arquivo Cromático: as quatro auras de buraco negro entram entre os visuais míticos. As partes são de 100.000. As outras linhas de uma categoria cederam, na mesma proporção, as partes que as linhas novas ocupam, então nenhuma chance de categoria nem de nave mudou.
 - Versão 2: Cápsula de Sondagem: as quatro pilhas comuns ficaram menores. Reinforced Hull Plate de 1.300 para 100, Ship Fragment de 9.000 para 1.000, Power Core de 450 para 20, Regular Cluster Chunk de 4 para 2. A chance de nenhum prêmio e de nenhuma categoria mudou.
 - Versão 1: A primeira tabela publicada.

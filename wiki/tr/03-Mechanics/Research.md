@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
+<!-- wiki-i18n source: a6c8a62231de92ec -->
 <!-- wiki-i18n title: Araştırma -->
 # Araştırma {#research}
 
@@ -30,7 +30,7 @@ Bu sayfada teknoloji ağacının tamamı, her teknolojinin süresi, her kaynağ�
 
 <!-- research-centre:end -->
 
-**Schematics.** Bir [Schematics](/wiki/06-Items/Special-Items.md#schematics), süren araştırmadan 24 saat götürür: geriye 24 saat ya da daha azı kalmışsa araştırma hemen biter, daha uzun olan 24 saat kaybeder ve sürer (212 teknolojiden 190’ı 24 saat ya da daha kısa sürer, bu yüzden biri onları baştan bitirir; diğer 22’i 2 ila 10 tane ister). Araştırmanın maliyeti başlarken ödenmişti ve geri verilmez, atlanan sürenin yakacağı bilim puanı tankında kalır ve araştırma bitince kuyruğundaki sıradaki teknoloji hemen başlar.
+**Schematics.** Bir [Schematics](/wiki/06-Items/Special-Items.md#schematics), süren araştırmadan 24 saat götürür: geriye 24 saat ya da daha azı kalmışsa araştırma hemen biter, daha uzun olan 24 saat kaybeder ve sürer (227 teknolojiden 205’ı 24 saat ya da daha kısa sürer, bu yüzden biri onları baştan bitirir; diğer 22’i 2 ila 10 tane ister). Araştırmanın maliyeti başlarken ödenmişti ve geri verilmez, atlanan sürenin yakacağı bilim puanı tankında kalır ve araştırma bitince kuyruğundaki sıradaki teknoloji hemen başlar.
 
 **Lazer amfileri ve son kademe.** II ile IV arasındaki kademelerin Damage Amp, Crit Amp ve Penetration Amp eşyaları da diğerleri gibi araştırılan üretimlerdir. Amfi serileri oyuna geldiğinde amfilere sahip olan ya da onları kuyruğa almış olan pilotlar, bu amfilerin her birinin ve altındaki kademelerin teknolojisini aldı. On üç teknoloji başka bir ağacın teknolojisini, Kaynaklar ağacındaki Dark Matter Plate teknolojisini gerektirir, çünkü her yükseltme zincirinin son kademesi dört plaka ve bir Ancient Control Unit ister: IV. kademe Damage Amp, Crit Amp ve Penetration Amp, IV. kademe Absorption Shield Cell ve Capacity Shield Cell, IV. kademe Impulse Thruster ve Momentum Thruster, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III ve Base CPU II. Bunlardan birini daha önce araştırmış bir pilot onu korur ve plakalarını üretmek için plakanın teknolojisine ihtiyaç duyar. Aşağıdaki ağaç bunun için ok çizmez, ama tablo onu listeler ve oyundaki kart onu adıyla anar ([Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -102,9 +102,14 @@ Bir hızlandırmanın, başından itibaren hızlandırılmış bir araştırman�
 | 3 sa | 1 sa 30 dk | 1 | 5.000 |
 | 4 sa | 2 sa | 1 | 5.000 |
 | 6 sa | 3 sa | 1 | 5.000 |
+| 7 sa | 3 sa 30 dk | 1 | 5.000 |
 | 8 sa | 4 sa | 1 | 5.000 |
 | 10 sa | 5 sa | 1 | 5.000 |
+| 11 sa | 5 sa 30 dk | 1 | 5.000 |
+| 15 sa | 7 sa 30 dk | 1 | 5.000 |
 | 16 sa | 8 sa | 1 | 5.000 |
+| 17 sa | 8 sa 30 dk | 1 | 5.000 |
+| 18 sa | 9 sa | 1 | 5.000 |
 | 1 g | 12 sa | 1 | 5.000 |
 | 2 g | 1 g | 1 | 5.000 |
 | 4 g | 2 g | 2 | 10.000 |
@@ -414,6 +419,26 @@ Siphon Battery II => Antimatter Battery I => Antimatter Battery II
 Dark Matter Ammo I => Dark Matter Ammo II
 ```
 
+### Modüller {#tree-modules}
+
+```tree research
+Plating Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Shield Block | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Absorber T | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 10800 s, 4000 science | /wiki/03-Mechanics/Research.md
+Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
+Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
+Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
 
 <!-- research-tree:end -->
 
@@ -588,18 +613,33 @@ Araştırma görünümünün Pilot grubunda, üretim olmayan teknolojiler vardı
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Miyuki IV](/wiki/02-Ships/Miyuki.md) | D | 2 g | 172.800 | 10 |
 | [Organic Scanner I](/wiki/06-Items/Extras.md) | – | A | 30 dk | 1.800 | – |
 | [Organic Scanner II](/wiki/06-Items/Extras.md) | [Organic Scanner I](/wiki/06-Items/Extras.md) | B | 2 sa | 7.200 | – |
+| [Plating Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 sa | 20.000 | – |
+| [Shield Block](/wiki/03-Mechanics/Research.md) | – | D | 15 sa | 20.000 | – |
+| [Absorber T](/wiki/03-Mechanics/Research.md) | – | D | 17 sa | 22.400 | – |
+| [Shield Pip](/wiki/03-Mechanics/Research.md) | – | B | 3 sa | 4.000 | – |
+| [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 sa | 21.600 | – |
+| [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 sa | 24.000 | – |
+| [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 sa | 13.800 | – |
+| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 sa | 8.800 | – |
+| [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 sa | 13.800 | – |
+| [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 sa | 22.400 | – |
+| [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 sa | 14.400 | – |
+| [Flux Cell](/wiki/03-Mechanics/Research.md) | – | D | 15 sa | 20.000 | – |
+| [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 sa | 24.000 | – |
+| [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 sa | 8.800 | – |
+| [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 sa | 20.000 | – |
 
 Sınıflar, araştırma süresine göre:
 
 | Sınıf | Araştırma süresi | Teknolojiler | Art arda | Bilim puanı | Dark Matter |
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | 30 dk – 1 sa | 18 | 10 sa | 36.000 | 0 |
-| B | 2 sa – 6 sa | 38 | 5 g 22 sa | 511.200 | 0 |
-| C | 8 sa – 10 sa | 20 | 8 g 4 sa | 705.600 | 95 |
-| D | 16 sa – 10 g | 35 | 60 g 16 sa | 5.241.600 | 379 |
-| Tümü |  | 111 | 75 g 4 sa | 6.494.400 | 474 |
+| B | 2 sa – 6 sa | 39 | 6 g 1 sa | 515.200 | 0 |
+| C | 7 sa – 10 sa | 24 | 9 g 14 sa | 750.800 | 95 |
+| D | 11 sa – 10 g | 45 | 67 g 5 sa | 5.450.400 | 379 |
+| Tümü |  | 126 | 83 g 6 sa | 6.752.400 | 474 |
 
-Art arda araştırılırsa tüm ağaç 75 g 4 sa sürer. Hızlandırma her zaman açıkken 37 g 14 sa sürer, bu da 38 hızlandırma ve 190.000 Thulium eder; bilim puanı aynıdır.
+Art arda araştırılırsa tüm ağaç 83 g 6 sa sürer. Hızlandırma her zaman açıkken 41 g 15 sa sürer, bu da 42 hızlandırma ve 210.000 Thulium eder; bilim puanı aynıdır.
 
 <!-- research-technologies:end -->
 

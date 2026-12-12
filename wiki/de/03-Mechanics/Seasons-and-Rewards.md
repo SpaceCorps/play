@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Saisons und Belohnungen -->
 # Saisons und Belohnungen {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ Der Rang, den du im Augenblick des Wipes hältst, zahlt dir:
 Die obersten Ränge bekommen außerdem einen **Look** ([Saison-Looks](#season-looks)).
 
 Ein Rang bringt außerdem **Beute-Container** nach seiner Stufe und einen **Saisontitel**.
+
+Der [Saisonpass](/wiki/03-Mechanics/Season-Pass.md) zahlt während der Saison eigene Belohnungen, für die Missionen, die du fliegst, nicht für deinen Rang.
 
 Die Belohnungen werden **nach** den Obergrenzen gezahlt und nie gekappt. Sie werden pro Wipe einmal gezahlt.
 
@@ -102,6 +104,10 @@ Der Bericht bietet dir auch an, deine nächste Welt zu wählen, falls du das noc
 ## Dein Saisonverlauf {#season-history}
 
 **Saison › Fortschritt** führt für jeden Wipe, den du geflogen bist, eine Zeile, die neueste zuerst: die Nummer und die Daten der Saison, deinen Rang und Platz (12 / 88), deine PvE-Punkte und, in einem breiten Fenster, deine PvP-Punkte, gewonnene Level und Abschüsse. Ein Klick auf eine Zeile öffnet ihre Details mit den Credits und dem Thulium, die du behalten und verloren hast, deinen Belohnungen und deinen Zahlen, und **Bericht öffnen** holt den Saisonbericht dieser Saison zurück. Die Wipes vor dieser Seite stehen als je eine Zeile unter „Frühere Wipes“.
+
+## Arena-Saisons {#arena-seasons}
+
+Auch die gewertete Saison der Arena endet mit dem Wipe, und auch sie zahlt: einen Preis für den besten Wettkampf-Rang, den du dann hältst, wenn du deine Platzierungsmatches beendet hast. Es sind Credits, die mit der Stufe wachsen, ein Beutebehälter ab Cataclysite und Quorvium und ein Titel für Leviathan, und er kommt zu den Belohnungen oben hinzu, unter eigenen Obergrenzen. Der Saisonbericht zeigt ihn. Danach geht deine Wertung zur Hälfte zurück auf 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## Die Obergrenzen {#the-caps-and-your-rewards}
 

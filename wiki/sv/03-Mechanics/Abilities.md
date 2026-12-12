@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: Förmågor -->
 # Skeppets aktiva förmågor {#active-ship-abilities}
 
 Förmågor är knapparna du trycker på i stridens hetta: en sköld som kommer tillbaka, ett fartutbrott för att ta dig ur räckvidd, en reparation när skrovet nästan är borta. De kommer från den **sköld, motor eller Repair Drone** du monterar i ditt skepps **förmågeplatser**, och ju bättre föremålet är, desto bättre blir förmågan. De är gjorda för stunden då du behöver dem, inte för att tryckas på vid varje återhämtning: var och en varar tio till femton sekunder och vilar sedan i en och en halv till två minuter. Några [skeppsdesigner](/wiki/03-Mechanics/Ship-Designs.md) har en till, egen: se [Skeppsförmågor](#ship-abilities).
 
-En ny pilot börjar med en: **Repair Drone I** i startpaketet sitter redan i Protos förmågeplats, så knappen för Emergency Repair (`E`) finns där från första minuten. En andra Repair Drone I från paketet sitter på en extraplats: den lagar skrovet långsamt av sig själv och är ingen förmåga (se [Extrautrustning](/wiki/06-Items/Extras.md#repair-drones)).
+En ny pilot börjar med en: **Repair Drone I** i startpaketet sitter redan i Protos förmågeplats, så knappen för Emergency Repair (`E` som standard) finns där från första minuten. En andra Repair Drone I från paketet sitter på en extraplats: den lagar skrovet långsamt av sig själv och är ingen förmåga (se [Extrautrustning](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@ Du kan montera **flera sköldar, motorer eller Repair Drones** i förmågeplatse
 
 ## De tre förmågorna {#the-three-abilities}
 
-### Shield Surge (sköldar), tangent `Q` {#shield-surge-shields-key-q}
+### Shield Surge (sköldar), tangent `Q` (som standard) {#shield-surge-shields-key-q}
 
 Under tio sekunder **repareras** ditt skepps sköld: Surge återställer en andel av din max. sköld jämnt fördelat, upp till max och aldrig över. Det är ingen barriär och ändrar inte hur träffar fördelas; den lägger tillbaka sköld, och det den lade tillbaka stannar kvar. Den avbryts inte när du träffas (den vanliga laddningen väntar 15 sekunder efter en träff; Surge gör det inte). Ett skepp med full sköld har inte mycket nytta av den, så tryck på den när skölden är på väg att ta slut. Totalen är aldrig mindre än 60 % av sköldkärnans egen kapacitet, så ett skepp med lite sköld får ändå en riktig reparation (upp till sitt max).
 
 - Går inte att använda inom en säker zons skydd, och inte på ett skepp utan någon sköld alls, så att ett felklick inte förbrukar den.
 - Genomträngande raketer går fortfarande delvis förbi sköldarna, som de alltid gjort.
 
-### Afterburner (motorer), tangent `W` {#afterburner-engines-key-w}
+### Afterburner (motorer), tangent `W` (som standard) {#afterburner-engines-key-w}
 
 Din slutliga fart multipliceras med rangens bonus under dess varaktighet. Den ändrar inte svängning, siktning eller skada du tar: den gör tid till sträcka. Använd den för att lämna en strid, för att nå en stations eller portals ring, eller för att komma ikapp ett mål som flyr. Den fungerar överallt, säkra zoner inräknade. Fler motorer gör att den varar längre, inte snabbare.
 
-### Emergency Repair (Repair Drones), tangent `E` {#emergency-repair-repair-drones-key-e}
+### Emergency Repair (Repair Drones), tangent `E` (som standard) {#emergency-repair-repair-drones-key-e}
 
 Läker en andel av ditt **max. skrov jämnt fördelat över tio sekunder**, aldrig över max. Träffar avbryter den inte: det är en nödförmåga, och den fungerar under eld, i det svarta hålets strålning, under kamouflage och inom ett EMP-fönster. Den tar slut när tiden är ute eller när ditt skepp förstörs. Den rör inte din sköld, räknas inte som en träff och lämnar den långsamma REP-reparationen som den var. Går inte att använda vid fullt skrov.
 
 ## Skeppsförmågor {#ship-abilities}
 
-Tio av de fjorton [skeppsdesignerna](/wiki/03-Mechanics/Ship-Designs.md) har en förmåga som hör till designen, inte till ett föremål. Den tar **ingen förmågeplats** och kräver inget monterat: den finns där så länge du flyger designen. Den har en egen knapp, den fjärde i snabbfältets kolumn, och dess tangent är `F` (du kan ändra den i inställningarna). Den har sin egen återhämtning, som består som de andras: att byta konfiguration, hoppa och logga ut nollställer den inte, och ett förstört skepp börjar nästa flygning med alla förmågor redo.
+Tio av de fjorton [skeppsdesignerna](/wiki/03-Mechanics/Ship-Designs.md) har en förmåga som hör till designen, inte till ett föremål. Den tar **ingen förmågeplats** och kräver inget monterat: den finns där så länge du flyger designen. Den har en egen knapp, den fjärde i snabbfältets kolumn, och dess tangent är `F` (som standard) (du kan ändra den i inställningarna). Den har sin egen återhämtning, som består som de andras: att byta konfiguration, hoppa och logga ut nollställer den inte, och ett förstört skepp börjar nästa flygning med alla förmågor redo.
 
 | Förmåga | Design | Vad den gör | Varaktighet | Återhämtning |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@ Tio av de fjorton [skeppsdesignerna](/wiki/03-Mechanics/Ship-Designs.md) har en 
 - **Channel Shield.** Samma länk med sköld: 150 000 sköld i sekunden till det andra skeppet och 30 000 till dig, i 5 sekunder, och dessutom får vart och ett av de två skeppen i sekunden tillbaka en del av sin egen maxsköld: 3 % på Miyuki III, 4 % på IV och 5 % på V, så en länk på 5 sekunder från Miyuki V återställer 25 % av varje maximum utöver poängen. Poängen och andelen kommer med varje servertick, precis som skrovet från Channel Heal. Aldrig över maxsköldens värde. På Miyuki V vilar den i 80 sekunder i stället för 120. Läkning gör också dess poäng och andel av maxskölden starkare, och den tar slut på samma sätt.
 - **Revive.** När en pilot i din grupp eller koncern förstörs blir hans skepp kvar på kartan som ett havererat skepp i 30 sekunder: du ser det med hans namn och sekunderna som är kvar, ingen annan gör det, och inget kan skjuta på det eller låsa på det. Klicka på det för att välja det (trycker du utan att ha valt tas det närmaste) och tryck på Revive inom 600 enheter, stanna sedan inom den räckvidden i 10 sekunder. En träff på dig, en EMP, att du lämnar räckvidden, att du själv förstörs eller att de 30 sekunderna går ut avbryter det; ett avbrutet Revive vilar bara 3 sekunder. När det lyckas är piloten tillbaka där han förstördes, med 30 % av skrovet, utan sköld och med skyddet efter en återkomst, och Revive vilar i 120 sekunder från det ögonblicket. Det ger varken erfarenhet eller heder, din färdighet Läkning påverkar det inte, och en pilot som väljer att återkomma ger upp det. Det fungerar på alla kartor utom en solo-gate: i en klandungeon är piloten tillbaka i rundan utan att något återinträde räknas, och i [Deep Void](/wiki/03-Mechanics/Deep-Void.md) blir han kvar där han dog och ingen betalar överfarten igen (den som ingen återupplivar hamnar vid sin bas, som förut). Det fungerar bara för piloter vars spel är uppdaterat.
 
-**Miyuki** är ett stödskepp, inte en design, och bär upp till fyra av dessa: sin Heal Pod på `F`, en Channel Heal från nivå II på `D`, en Channel Shield från nivå III på `S` och på varje nivå Revive, alltid hennes sista knapp: den sitter på `D` på nivå I, på `S` på nivå II och från nivå III på minustangenten `-`. Knapparna för den andra och de följande står i en egen kolumn till vänster om den första, var och en med sin egen återhämtningstid. En länk kräver att skeppet är valt när du trycker; spelet väljer inget åt dig. **Storm RECON** bär tre: sin Chameleon på `F`, och Target och Slow i en egen kolumn, som kräver ett valt eller låst fientligt skepp.
+**Miyuki** är ett stödskepp, inte en design, och bär upp till fyra av dessa: sin Heal Pod på `F` (som standard), en Channel Heal från nivå II på `D`, en Channel Shield från nivå III på `S` och på varje nivå Revive, alltid hennes sista knapp: den sitter på `D` på nivå I, på `S` på nivå II och från nivå III på minustangenten `-`. Knapparna för den andra och de följande står i en egen kolumn till vänster om den första, var och en med sin egen återhämtningstid. En länk kräver att skeppet är valt när du trycker; spelet väljer inget åt dig. **Storm RECON** bär tre: sin Chameleon på `F`, och Target och Slow i en egen kolumn, som kräver ett valt eller låst fientligt skepp.
 
 En **EMP** som detonerar nära dig låser knappen i 5 sekunder: ett tryck nekas och ingen återhämtning börjar. En förmåga som redan pågår fortsätter, och en Chameleon förblir dold. De andra piloterna ser också de här förmågorna: en strimma bakom en Blink, en röd ring och linjer till skeppen som en Focus Fire tvingar, och en Chameleon bara som ett spöke för sin egen koncern. En EMP som träffar dig eller skeppet du är länkad till bryter också en länk.
 
@@ -100,18 +100,18 @@ En förmågas styrka är en **andel av ditt eget skepps värde** (max. sköld, f
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Förmåga | Rang | Föremål | Styrka (en modul) | Varar | Återhämtning | Uppe |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | återställer 18 % av din max. sköld | 10 s | 120 s | 8,3 % |
-| **Shield Surge** | II | Basic Shield Core | återställer 36 % av din max. sköld | 10 s | 105 s | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | återställer 60 % av din max. sköld | 10 s | 90 s | 11,1 % |
-| **Afterburner** | I | Engine I | +20 % fart | 15 s | 120 s | 12,5 % |
-| **Afterburner** | II | Engine II | +30 % fart | 15 s | 105 s | 14,3 % |
-| **Afterburner** | III | Engine III | +40 % fart | 15 s | 90 s | 16,7 % |
-| **Emergency Repair** | I | Repair Drone I | läker 12 % av ditt max. skrov | 10 s | 120 s | 8,3 % |
-| **Emergency Repair** | II | Repair Drone II | läker 15 % av ditt max. skrov | 10 s | 105 s | 9,5 % |
-| **Emergency Repair** | III | Repair Drone III | läker 19,2 % av ditt max. skrov | 10 s | 90 s | 11,1 % |
-| **Emergency Repair** | IV | Repair Drone IV | läker 24 % av ditt max. skrov | 10 s | 75 s | 13,3 % |
+| Förmåga | Rang | Föremål | Styrka (en modul) | Varar | Återhämtning | Flux | Uppe |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | återställer 18 % av din max. sköld | 10 s | 120 s | 38 | 8,3 % |
+| **Shield Surge** | II | Basic Shield Core | återställer 36 % av din max. sköld | 10 s | 105 s | 38 | 9,5 % |
+| **Shield Surge** | III | Heavy Shield Core | återställer 60 % av din max. sköld | 10 s | 90 s | 38 | 11,1 % |
+| **Afterburner** | I | Engine I | +20 % fart | 15 s | 120 s | 28 | 12,5 % |
+| **Afterburner** | II | Engine II | +30 % fart | 15 s | 105 s | 28 | 14,3 % |
+| **Afterburner** | III | Engine III | +40 % fart | 15 s | 90 s | 28 | 16,7 % |
+| **Emergency Repair** | I | Repair Drone I | läker 12 % av ditt max. skrov | 10 s | 120 s | 38 | 8,3 % |
+| **Emergency Repair** | II | Repair Drone II | läker 15 % av ditt max. skrov | 10 s | 105 s | 38 | 9,5 % |
+| **Emergency Repair** | III | Repair Drone III | läker 19,2 % av ditt max. skrov | 10 s | 90 s | 38 | 11,1 % |
+| **Emergency Repair** | IV | Repair Drone IV | läker 24 % av ditt max. skrov | 10 s | 75 s | 38 | 13,3 % |
 
 Flera moduler av ett slag i en konfiguration: den lägst rankade sätter styrkan och återhämtningen ovan, och varje övrig lägger till 50 % av den.
 
@@ -136,7 +136,7 @@ Engine II och sköldar och motorer av rang III (Heavy Shield Core, Engine III) s
 
 ## Pilotfärdigheter {#pilot-skills}
 
-Fyra av dina [pilotfärdigheter](/wiki/03-Mechanics/Pilot-Skills.md) ändrar hur förmågor går, även förmågan `F` hos ditt skepps design:
+Fyra av dina [pilotfärdigheter](/wiki/03-Mechanics/Pilot-Skills.md) ändrar hur förmågor går, även förmågan `F` (som standard) hos ditt skepps design:
 
 - **Reflexer** får återhämtningen att ta slut tidigare, lite mer för varje nivå. En återhämtning börjar fortfarande när du trycker och omfattar förmågans varaktighet.
 - **Taktik** får en förmåga att vara längre. En Shield Surge eller en Emergency Repair ger samma poäng per sekund under den längre tiden, så den ger tillbaka mer sammanlagt, och en Afterburner går längre. Återhämtningen växer inte med den, så väntan efter att förmågan tagit slut blir kortare.
@@ -147,7 +147,7 @@ Siffrorna för varje nivå finns i tabellen på [Pilotfärdigheter](/wiki/03-Mec
 
 ## Tangenter och knappar {#keys-and-buttons}
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair och `F` förmågan hos ditt skepps design; en Miyuki får dessutom `D` Channel Heal, `S` Channel Shield och sist Revive (på `D` eller `S` så länge hon har färre knappar, och från nivå III på minustangenten `-`; alla går att ändra i inställningarna). Varje knapp visas bredvid snabbfältet bara när din konfiguration har den förmågan (knapparna för skeppets förmågor, när skeppet du flyger har dem), så en ny pilots `E` finns där från första minuten. Ringen runt ikonen visar var förmågan står: den är hel i förmågans färg när förmågan är redo, töms medan förmågan pågår, med sekunderna kvar (även för Emergency Repair, nu när den läker över tio sekunder), och fylls på igen medan den laddas om, med sekunderna kvar i mitten. En stapel med flera moduler bär sitt märke (`x2`, `x3`) i knappens hörn. Knappen för Emergency Repair är nedtonad medan ditt skrov är helt, och knappen för Shield Surge på ett skepp helt utan sköld. Håll pekaren över en knapp för siffrorna på ditt skepp, staplingen inräknad (till exempel *Afterburner II x2: +30 % fart i 22,5 s*), och, medan en Surge eller en reparation pågår, hur mycket den ger per sekund och hur mycket som återstår.
+Som standard: `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair och `F` förmågan hos ditt skepps design; en Miyuki får dessutom `D` Channel Heal, `S` Channel Shield och sist Revive (på `D` eller `S` så länge hon har färre knappar, och från nivå III på minustangenten `-`; alla går att ändra i inställningarna). Varje knapp visas bredvid snabbfältet bara när din konfiguration har den förmågan (knapparna för skeppets förmågor, när skeppet du flyger har dem), så en ny pilots `E` finns där från första minuten. Ringen runt ikonen visar var förmågan står: den är hel i förmågans färg när förmågan är redo, töms medan förmågan pågår, med sekunderna kvar (även för Emergency Repair, nu när den läker över tio sekunder), och fylls på igen medan den laddas om, med sekunderna kvar i mitten. En stapel med flera moduler bär sitt märke (`x2`, `x3`) i knappens hörn. Knappen för Emergency Repair är nedtonad medan ditt skrov är helt, och knappen för Shield Surge på ett skepp helt utan sköld. Håll pekaren över en knapp för siffrorna på ditt skepp, staplingen inräknad (till exempel *Afterburner II x2: +30 % fart i 22,5 s*), och, medan en Surge eller en reparation pågår, hur mycket den ger per sekund och hur mycket som återstår.
 
 ## I hangaren {#in-the-hangar}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
+<!-- wiki-i18n source: a6c8a62231de92ec -->
 <!-- wiki-i18n title: Kutatás -->
 # Kutatás {#research}
 
@@ -30,7 +30,7 @@ Ez az oldal tartalmazza a teljes technológiafát az egyes technológiák idejé
 
 <!-- research-centre:end -->
 
-**Schematics.** Egy [Schematics](/wiki/06-Items/Special-Items.md#schematics) 24 órát levesz a most futó kutatásból: ha legfeljebb 24 óra van hátra, azonnal befejeződik, a hosszabb pedig 24 órát veszít, és fut tovább (a 212 technológiából 190 legfeljebb 24 órát vesz igénybe, így egyetlen Schematics az elejétől befejezi őket; a másik 22-nek 2–10 kell). Amibe a kutatás került, azt az elején kifizetted, és nem adják vissza, a tudomány, amelyet a kihagyott idő elégetett volna, a tartályodban marad, és amikor a kutatás befejeződött, a sorod következő technológiája azonnal elindul.
+**Schematics.** Egy [Schematics](/wiki/06-Items/Special-Items.md#schematics) 24 órát levesz a most futó kutatásból: ha legfeljebb 24 óra van hátra, azonnal befejeződik, a hosszabb pedig 24 órát veszít, és fut tovább (a 227 technológiából 205 legfeljebb 24 órát vesz igénybe, így egyetlen Schematics az elejétől befejezi őket; a másik 22-nek 2–10 kell). Amibe a kutatás került, azt az elején kifizetted, és nem adják vissza, a tudomány, amelyet a kihagyott idő elégetett volna, a tartályodban marad, és amikor a kutatás befejeződött, a sorod következő technológiája azonnal elindul.
 
 **A lézererősítők és az utolsó szint.** A II–IV. szintű Damage, Crit és Penetration Amp-eket úgy kell kikutatni, mint minden mást, ami gyártható. Azok a pilóták, akik az erősítővonalak érkezésekor erősítőt birtokoltak vagy sorba állítottak, megkapták mindegyik technológiáját és az alatta lévő szintekét. Tizenhárom technológiához másik fa technológiája kell, a Dark Matter Plate-é, az Erőforrások fáról, mert minden fejlesztési lánc utolsó szintje négy plate-et és egy Ancient Control Unitot kér. Ezek: a IV. szintű Damage, Crit és Penetration Amp, a IV. szintű Absorption és Capacity Shield Cell, a IV. szintű Impulse és Momentum Thruster, a Heavy Shield Core, az Engine III, az Adaptive Core III, a Helios Beam, az Extra Slots CPU III és a Base CPU II. Aki korábban kikutatta valamelyiket, az megtartja, de a plate-jeinek elkészítéséhez szüksége van a plate technológiájára. Az alábbi fa nem rajzol hozzá nyilat, de a táblázat felsorolja, a játékbeli kártya pedig megnevezi ([Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -102,9 +102,14 @@ Mit tesz a boost egy kutatás idejével, ha az elejétől fogva működik:
 | 3 óra | 1 óra 30 perc | 1 | 5 000 |
 | 4 óra | 2 óra | 1 | 5 000 |
 | 6 óra | 3 óra | 1 | 5 000 |
+| 7 óra | 3 óra 30 perc | 1 | 5 000 |
 | 8 óra | 4 óra | 1 | 5 000 |
 | 10 óra | 5 óra | 1 | 5 000 |
+| 11 óra | 5 óra 30 perc | 1 | 5 000 |
+| 15 óra | 7 óra 30 perc | 1 | 5 000 |
 | 16 óra | 8 óra | 1 | 5 000 |
+| 17 óra | 8 óra 30 perc | 1 | 5 000 |
+| 18 óra | 9 óra | 1 | 5 000 |
 | 1 nap | 12 óra | 1 | 5 000 |
 | 2 nap | 1 nap | 1 | 5 000 |
 | 4 nap | 2 nap | 2 | 10 000 |
@@ -414,6 +419,26 @@ Siphon Battery II => Antimatter Battery I => Antimatter Battery II
 Dark Matter Ammo I => Dark Matter Ammo II
 ```
 
+### Modulok {#tree-modules}
+
+```tree research
+Plating Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Shield Block | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Absorber T | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 10800 s, 4000 science | /wiki/03-Mechanics/Research.md
+Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
+Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
+Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
 
 <!-- research-tree:end -->
 
@@ -588,18 +613,33 @@ A Kutatás nézet Pilóta családja olyan technológiákat tartalmaz, amelyek ne
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Miyuki IV](/wiki/02-Ships/Miyuki.md) | D | 2 nap | 172 800 | 10 |
 | [Organic Scanner I](/wiki/06-Items/Extras.md) | – | A | 30 perc | 1 800 | – |
 | [Organic Scanner II](/wiki/06-Items/Extras.md) | [Organic Scanner I](/wiki/06-Items/Extras.md) | B | 2 óra | 7 200 | – |
+| [Plating Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 óra | 20 000 | – |
+| [Shield Block](/wiki/03-Mechanics/Research.md) | – | D | 15 óra | 20 000 | – |
+| [Absorber T](/wiki/03-Mechanics/Research.md) | – | D | 17 óra | 22 400 | – |
+| [Shield Pip](/wiki/03-Mechanics/Research.md) | – | B | 3 óra | 4 000 | – |
+| [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 óra | 21 600 | – |
+| [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 óra | 24 000 | – |
+| [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 óra | 13 800 | – |
+| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 óra | 8 800 | – |
+| [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 óra | 13 800 | – |
+| [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 óra | 22 400 | – |
+| [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 óra | 14 400 | – |
+| [Flux Cell](/wiki/03-Mechanics/Research.md) | – | D | 15 óra | 20 000 | – |
+| [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 óra | 24 000 | – |
+| [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 óra | 8 800 | – |
+| [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 óra | 20 000 | – |
 
 Az osztályok kutatási idő szerint:
 
 | Osztály | Kutatási idő | Technológiák | Egymás után | Tudomány | Dark Matter |
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | 30 perc–1 óra | 18 | 10 óra | 36 000 | 0 |
-| B | 2 óra–6 óra | 38 | 5 nap 22 óra | 511 200 | 0 |
-| C | 8 óra–10 óra | 20 | 8 nap 4 óra | 705 600 | 95 |
-| D | 16 óra–10 nap | 35 | 60 nap 16 óra | 5 241 600 | 379 |
-| Összesen |  | 111 | 75 nap 4 óra | 6 494 400 | 474 |
+| B | 2 óra–6 óra | 39 | 6 nap 1 óra | 515 200 | 0 |
+| C | 7 óra–10 óra | 24 | 9 nap 14 óra | 750 800 | 95 |
+| D | 11 óra–10 nap | 45 | 67 nap 5 óra | 5 450 400 | 379 |
+| Összesen |  | 126 | 83 nap 6 óra | 6 752 400 | 474 |
 
-Egymás után kutatva a teljes fa 75 nap 4 óra alatt készül el. Ha a boost végig be van kapcsolva, 37 nap 14 óra alatt, ami 38 boost és 190 000 Thulium; a tudomány ugyanannyi.
+Egymás után kutatva a teljes fa 83 nap 6 óra alatt készül el. Ha a boost végig be van kapcsolva, 41 nap 15 óra alatt, ami 42 boost és 210 000 Thulium; a tudomány ugyanannyi.
 
 <!-- research-technologies:end -->
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Estatísticas -->
 # Estatísticas {#statistics}
 
@@ -51,6 +51,10 @@ O Hall da Fama (aqui e na página Rankings) lista os cinquenta melhores pilotos 
 ## O seu perfil {#your-profile}
 
 O perfil de um piloto, que qualquer piloto conectado pode abrir, mostra sob os blocos de abates quantos alienígenas e pilotos ele destruiu **neste reset**, e uma faixa com o resultado dele em cada reset que terminou (**R2 #41 PvE · Capitão**: a posição dele na lista PvE de todos os pilotos e a patente). É tudo o que o perfil diz dos resets anteriores. As suas perdas, disparos, distância percorrida, setores, tempo de jogo por reset e honra perdida são privados: só você os vê.
+
+## Replays e o arquivo de PvP {#replays-and-the-pvp-archive}
+
+Enquanto o servidor tem a [Arena](/wiki/03-Mechanics/Arena.md) aberta, a página de Estatísticas tem uma aba **Replays**: suas partidas recentes e uma caixa que abre qualquer replay pelo código ([Replays](/wiki/03-Mechanics/Replays.md)). Com a troca de classificação ligada, o placar de PvP do Hall da Fama é o **arquivo** da última classificação por pontos de abate: ele tem o rótulo **Pontos PvP (arquivo)** e não muda mais ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## O Diário de bordo {#the-logbook}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Recompensas diárias -->
 # Recompensas diárias {#daily-rewards}
 
@@ -123,3 +123,4 @@ Uma temporada nova é um calendário novo. No [Reset](/wiki/03-Mechanics/Wipe-Ti
 - Os presentes, os números e a tolerância são definidos no servidor do jogo e podem mudar com uma atualização; a aba Calendário sempre mostra os que estão em vigor.
 - Um servidor de jogo anterior às Recompensas diárias não tem calendário, e o cartão e a aba ficam escondidos. Um administrador também pode desligar o calendário; o que você coletou continua coletado.
 - Cada calendário novo é preparado antes do reset, para que os administradores do jogo possam olhá-lo antes de ele começar e trocar um presente errado.
+- O [Passe de temporada](/wiki/03-Mechanics/Season-Pass.md) é outra coisa: ele conta as missões que você voa, não os dias em que você aperta Coletar.

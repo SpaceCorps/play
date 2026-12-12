@@ -1,16 +1,16 @@
-<!-- wiki-i18n source: e83679b33cf09591 -->
+<!-- wiki-i18n source: 11a80c161754fa62 -->
 <!-- wiki-i18n title: Succès -->
 # Succès {#achievements}
 
-Les succès sont les objectifs de toute la carrière d’un pilote : détruire votre premier alien, atteindre le niveau 21, détenir un milliard de crédits, survivre à une réinitialisation. Le jeu les compte pour vous. Il y en a **68**, répartis en **8** groupes et **5** paliers. Chacun paie **une fois par compte, pour toujours** : des crédits pour chacun et, pour la plupart, un **titre** à porter à côté de votre nom. Une réinitialisation ne vous reprend jamais un succès, sa récompense ni son titre.
+Les succès sont les objectifs de toute la carrière d’un pilote : détruire votre premier alien, atteindre le niveau 21, détenir un milliard de crédits, survivre à une réinitialisation. Le jeu les compte pour vous. Il y en a **71**, répartis en **8** groupes et **5** paliers. Chacun paie **une fois par compte, pour toujours** : des crédits pour chacun et, pour la plupart, un **titre** à porter à côté de votre nom. Une réinitialisation ne vous reprend jamais un succès, sa récompense ni son titre.
 
 **En une minute**
 
 - Ouvrez **Pilote › Succès** à la station pour voir chaque objectif, votre avancement et ce qu’il rapporte.
 - Le palier (Commun, Peu commun, Rare, Épique ou Légendaire) fixe les crédits : plus l’objectif est difficile, plus le palier est haut.
 - Vous êtes payé dès que vous atteignez un objectif, en vol ou à la station. Une carte montre le succès et sa récompense, et le Journal de jeu en garde une ligne.
-- **5** des 68 sont cachés : la page les montre comme des cartes fermées jusqu’à ce que vous les débloquiez. Ils comptent dans les 68 et ne sont pas nommés ici.
-- Dans la version Steam, vos succès apparaissent aussi sur votre profil Steam, une fois votre compte lié (voir plus bas).
+- **5** des 71 sont cachés : la page les montre comme des cartes fermées jusqu’à ce que vous les débloquiez. Ils comptent dans les 71 et ne sont pas nommés ici.
+- Dans la version Steam, vos succès apparaissent aussi sur votre profil Steam, une fois votre compte lié (voir plus bas). Les trois succès de l’Arène (**Débuts dans l’Arène**, **Grimpeur du classement** et **Dans le dernier carré**) font exception : ils n’apparaissent que dans le jeu, pas sur Steam.
 
 ## Paliers et récompenses {#tiers-and-rewards}
 
@@ -18,17 +18,17 @@ Les cinq paliers paient la même chose pour chaque succès qu’ils contiennent,
 
 | Palier | Succès | Crédits par succès |
 | :--- | ---: | ---: |
-| Commun | 12 | 50 000 |
-| Peu commun | 14 | 150 000 |
-| Rare | 21 | 500 000 |
+| Commun | 13 | 50 000 |
+| Peu commun | 15 | 150 000 |
+| Rare | 22 | 500 000 |
 | Épique | 12 | 2 000 000 |
 | Légendaire | 9 | 5 000 000 |
 
-Les 68 ensemble paient **82 200 000** crédits, une fois dans la vie d’un pilote.
+Les 71 ensemble paient **82 900 000** crédits, une fois dans la vie d’un pilote.
 
 ## Les succès {#the-achievements}
 
-Les 63 succès qui ne sont pas cachés, par groupe. Quand un objectif compte quelque chose, il le compte sur toute votre carrière.
+Les 66 succès qui ne sont pas cachés, par groupe. Quand un objectif compte quelque chose, il le compte sur toute votre carrière.
 
 ### Combat {#group-combat}
 
@@ -51,6 +51,9 @@ Les 63 succès qui ne sont pas cachés, par groupe. Quand un objectif compte que
 | Colis surprise | Détruisez un alien qui porte une capacité spéciale. | Commun |
 | Briseur de cœurs | Interrompez la Régénération d’un alien avec une rafale de dégâts. | Peu commun |
 | Surprise Delta | Détruisez un alien δ qui porte une capacité spéciale. | Rare |
+| Débuts dans l'Arène | Remportez un match dans l'Arène. | Commun |
+| Grimpeur du classement | Remportez 10 matchs compétitifs. | Peu commun |
+| Dans le dernier carré | Terminez parmi les quatre premiers d'un tournoi. | Rare |
 
 ### Pilote {#group-pilot}
 
@@ -80,7 +83,7 @@ Les 63 succès qui ne sont pas cachés, par groupe. Quand un objectif compte que
 | Bâtisseur de station | Construisez 5 modules différents du Skylab. | Commun |
 | Pleinement équipé | Construisez les 16 modules du Skylab. | Épique |
 | Érudit | Recherchez 50 technologies. | Peu commun |
-| Archiviste | Recherchez les 212 technologies. | Légendaire |
+| Archiviste | Recherchez les 227 technologies. | Légendaire |
 
 ### Flotte {#group-fleet}
 
@@ -141,7 +144,7 @@ Un succès caché encore verrouillé est une carte fermée, sans objectif et san
 
 ## Titres {#titles}
 
-Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 des 68 succès en donnent un, à vous pour toujours dès que vous débloquez le succès. Des titres viennent aussi de la fin d’une saison (votre grade, le meilleur pilote de chaque corporation et le pilote qui a le plus de points PvE) et de l’équipe du jeu, comme le titre **Pioneer** pour chaque compte qui existait le jour du lancement du jeu sur Steam.
+Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 des 71 succès en donnent un, à vous pour toujours dès que vous débloquez le succès. Des titres viennent aussi de la fin d’une saison (votre grade, le meilleur pilote de chaque corporation et le pilote qui a le plus de points PvE) et de l’équipe du jeu, comme le titre **Pioneer** pour chaque compte qui existait le jour du lancement du jeu sur Steam.
 
 - Vous possédez de nombreux titres et vous en **portez un** à la fois. Vous le choisissez sur votre **profil de pilote** et vous pouvez l’enlever.
 - Votre titre s’affiche sur votre **profil**, dans les **Classements**, dans la fenêtre du **Groupe** et quand vous pointez votre nom dans le **chat**. Depuis la 0.4.27, il s’affiche aussi sur la carte : une petite ligne discrète, dans la couleur de rareté du titre, **au-dessus du nom du vaisseau de chaque pilote**, le vôtre compris. Un titre trop long est coupé par des points de suspension. Dans la foule (plus de huit pilotes à l’écran), seuls vos amis, votre cible et le vaisseau que vous avez sélectionné gardent le leur, pour que l’écran reste lisible. Il ne s’affiche ni dans la fenêtre Cible ni sur la mini-carte.
@@ -149,7 +152,7 @@ Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 de
 
 ## Steam
 
-Dans la **version Steam**, vous pouvez lier votre compte du jeu à votre compte Steam, et vos succès sont alors aussi validés sur Steam. Les téléchargements directs n’ont pas Steam, donc pas de lien ; les succès, récompenses et titres du jeu fonctionnent de la même façon dans toutes les versions.
+Dans la **version Steam**, vous pouvez lier votre compte du jeu à votre compte Steam, et vos succès sont alors aussi validés sur Steam (sauf les trois de l’Arène). Les téléchargements directs n’ont pas Steam, donc pas de lien ; les succès, récompenses et titres du jeu fonctionnent de la même façon dans toutes les versions.
 
 - **Liez-le** dans **Paramètres › Compte**, sur la carte Steam. Vous saisissez de nouveau votre mot de passe du jeu pour démarrer la liaison. Le jeu demande ensuite à Steam de se porter garant de votre identité, et le serveur ne croit que la réponse de Steam : rien de ce que vous saisissez ne peut désigner un compte Steam.
 - **Un nouveau compte se lie tout seul.** Quand vous vous inscrivez dans la version Steam, le formulaire a un interrupteur **Lier à mon compte Steam**, activé par défaut. Le compte est lié à votre première connexion, avec le mot de passe que vous venez de saisir, et les mêmes contrôles s’appliquent (Steam se porte garant de votre identité ; un pour un). Les comptes qui existent déjà ne sont jamais liés d’eux-mêmes.
@@ -157,6 +160,7 @@ Dans la **version Steam**, vous pouvez lier votre compte du jeu à votre compte 
 - **Ce que garde le serveur**, c’est votre identifiant Steam, le numéro public de votre compte Steam, et le moment de la liaison. Il ne garde rien d’autre de Steam : ni votre nom Steam, ni vos amis, ni vos jeux, ni votre mot de passe. Seuls vous et les administrateurs du jeu pouvez voir cet identifiant ; les autres pilotes, jamais.
 - **Déliez-le** sur la même carte, avec votre mot de passe : l’identifiant Steam enregistré est supprimé aussitôt. Après une déliaison, vous ne pouvez lier un autre compte Steam qu’au bout de 24 heures ; relier le même compte fonctionne tout de suite. Pendant ces 24 heures, le serveur garde une courte note de la déliaison (l’heure, et un code brouillé fabriqué à partir de l’identifiant, seulement pour savoir si vous reliez le même compte) puis la supprime.
 - **Les succès arrivent sur Steam dès que vous les obtenez**, tant que le compte Steam en cours est celui que vous avez lié : Steam affiche son propre pop-up quelques secondes après celui du jeu. À chaque connexion, le jeu vérifie aussi ce qui manque à Steam et le valide ; un succès obtenu dans un téléchargement direct, ou pendant que Steam était fermé, arrive donc à ce moment-là, et une tentative qui échoue est refaite d’elle-même. Pendant que vous volez sur un autre serveur (un nœud régional), rien n’y est débloqué ni envoyé à Steam, les ennemis que vous y détruisez comptent pour les succès de destruction quand le serveur d’origine enregistre le vol (une destruction partagée avec votre groupe ne compte là-bas que pour le pilote qui la réalise, et non pour les autres membres du groupe, contrairement au serveur d’origine), et de retour à la station le jeu rattrape le reste. Hors ligne, rien n’est perdu : le jeu garde l’enregistrement et Steam l’apprend plus tard. Ce qui fonctionne d’autre sur un serveur régional est décrit dans [Serveurs](/wiki/03-Mechanics/Servers.md).
+- **Tous les succès ne vont pas sur Steam.** Les trois succès de l’Arène (Débuts dans l’Arène, Grimpeur du classement et Dans le dernier carré) restent uniquement dans le jeu : ils ne sont jamais envoyés à Steam et n’apparaissent pas sur votre profil Steam.
 - Les crédits et les titres d’un succès viennent de l’enregistrement du serveur du jeu, jamais de Steam.
 
 ## Depuis quand on compte {#when-counting-began}

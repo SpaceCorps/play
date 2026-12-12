@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Statistik -->
 # Statistik {#statistics}
 
@@ -51,6 +51,10 @@ Hedersgalleriet (här och på sidan Ranking) listar de bästa femtio piloterna p
 ## Din profil {#your-profile}
 
 En pilots profil, som varje inloggad pilot kan öppna, visar under nedskjutningsrutorna hur många utomjordingar och piloter han förstört **i denna wipe**, och ett band med hans resultat i varje wipe som tagit slut (**W2 #41 PvE · Kapten**: hans plats på PvE-listan över alla piloter, och hans grad). Det är allt profilen säger om tidigare wipes. Dina förluster, skott, flugna sträcka, sektorer, speltid per wipe och förlorade heder är privata: bara du ser dem.
+
+## Repriser och PvP-arkivet {#replays-and-the-pvp-archive}
+
+Så länge servern har [Arenan](/wiki/03-Mechanics/Arena.md) öppen har Statistiksidan en flik **Repriser**: dina senaste matcher och en ruta som öppnar vilken repris som helst med dess kod ([Repriser](/wiki/03-Mechanics/Replays.md)). Med rankingbytet på är Hedersgalleriets PvP-tavla **arkivet** över den sista rankingen med nedgörningspoäng: den är märkt **PvP-poäng (arkiv)** och ändras inte längre ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## Loggboken {#the-logbook}
 

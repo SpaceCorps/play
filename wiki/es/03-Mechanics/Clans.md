@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8243be21feee54c7 -->
+<!-- wiki-i18n source: 12324559ec5c9b0d -->
 <!-- wiki-i18n title: Clanes -->
 # Clanes {#clans}
 
@@ -8,7 +8,7 @@ Fundar un clan o unirte a uno te permite reunir recursos, mejorar el banco compa
 
 - Cada clan tiene una **página del clan** que puede abrir cualquier piloto de su mundo: nivel, pilotos, líder, descripción, enlace de Discord, requisitos, puntos combinados y mejoras ([La página del clan](#the-clan-page)). El líder y los colíderes la preparan en **Gestión** ([Gestión](#management)).
 - Un clan tiene un **mundo** (el de su fundador), solo admite pilotos de ese mundo, y **el reinicio lo disuelve junto con su tesoro**: paga el Tesoro de la flota antes de que termine la cuenta atrás ([el reinicio](#the-wipe-disbands-every-clan)).
-- El líder y los colíderes escriben [avisos](#clan-posts) para todo el clan, cada miembro ve [en qué mapa](#where-your-clan-mates-are) vuelan los demás, la ventana [Quién está conectado](#who-is-online) (tecla **H**) invita a tu grupo a cualquier piloto de tu mundo, el líder puede pagar una [bonificación diaria](#4-daily-bonus) del Tesoro de la flota, y la pestaña [Registro](#fleet-log) cuenta al clan lo que ha pasado en él.
+- El líder y los colíderes escriben [avisos](#clan-posts) para todo el clan, cada miembro ve [en qué mapa](#where-your-clan-mates-are) vuelan los demás, la ventana [Quién está conectado](#who-is-online) (tecla **H** por defecto) invita a tu grupo a cualquier piloto de tu mundo, el líder puede pagar una [bonificación diaria](#4-daily-bonus) del Tesoro de la flota, y la pestaña [Registro](#fleet-log) cuenta al clan lo que ha pasado en él.
 - En vuelo, el botón **Clan** (un banderín) de la barra de herramientas de arriba a la izquierda abre la **ventana del clan**: la página del clan de la estación en una ventana sobre el juego, con las mismas pestañas, respuestas y botones; se recuerdan la posición y el tamaño de la ventana (versión 0.4.21 del juego o posterior; [Invocar a un guardián](#calling-a-warden) cuenta qué cambia en vuelo).
 - Una guerra solo termina cuando el otro clan está de acuerdo, y una alianza o un pacto termina al instante cuando uno de los dos clanes lo cancela ([Diplomacia](#diplomacy)).
 - Cada día tu clan recibe una [línea diaria](#daily-line): cuatro misiones hechas en orden (derribar alienígenas, volar una distancia y, algunos días, abatir jefes de enjambre) y después un [guardián del clan](#clan-wardens), un jefe que invocas tú y que solo tu clan puede dañar.
@@ -190,7 +190,7 @@ La columna **Skylab** que la acompaña muestra dónde está el [Skylab](/wiki/03
 
 ## Quién está conectado {#who-is-online}
 
-El botón **Quién está conectado** de la barra de herramientas del sistema (arriba a la derecha) o la tecla **H** (reasígnala en Configuración › Controles) abre la ventana **Pilotos conectados**.
+El botón **Quién está conectado** de la barra de herramientas del sistema (arriba a la derecha) o la tecla **H** (por defecto) (reasígnala en Configuración › Controles) abre la ventana **Pilotos conectados**.
 
 - **Quién aparece.** Los pilotos que vuelan ahora en **tu mundo**, sin contarte a ti: Alpha, Beta y Gamma no se encuentran. Un piloto cuya nave camuflada no puedes ver no aparece ni se cuenta. La ventana muestra como máximo **100** filas, primero tus compañeros de clan, luego los niveles más altos y luego por nombre, y arriba el número real de pilotos conectados.
 - **Qué muestra una fila.** El nombre, el nivel, la corporación, la etiqueta del clan y el símbolo de rango del piloto: lo que el chat y las clasificaciones ya muestran. Nunca una posición, un mapa ni el estado de la nave. Un **nombre dorado** significa que el piloto ha apoyado el juego con Premium en algún momento, como en el chat; una **corona dorada** tras el nombre significa que su Premium está activo ahora.
@@ -543,6 +543,10 @@ La pestaña **Registro**, la última de la ventana del clan, es la historia del 
 - **Diplomacia.** Cada alianza, pacto, guerra, cancelación y petición de terminar una guerra, redactado desde el lado de tu clan («Nuestra flota formó una alianza con [TAG] Name.»).
 
 ---
+
+## Puntuación de clan por torneos {#clan-score-from-tournaments}
+
+Con el cambio de clasificación activado, la **puntuación PvP** de un clan ya no es la suma de los puntos por derribos de sus miembros. Es la **puntuación de torneos** del clan en la temporada, calculada solo a partir de eventos de clan: puntos por el puesto de cada equipo, por los emparejamientos ganados y por cada ronda que ganaron sus pilotos. La página del clan la muestra como **Puntuación de torneos**, y la clasificación de clanes ordena por **Torneos**. El Líder o un oficial inscribe al equipo del clan en un evento ([Torneos](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Trae a un amigo {#bringing-a-friend}
 

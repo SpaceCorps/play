@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: コスメティック -->
 # コスメティック {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; 外観; スキン; 塗装; ワードローブ; 排気; オーラ -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; 外観; スキン; 塗装; ワードローブ; 排気; オーラ -->
 
 **外観**とは、あなたの艦が身にまとうものです。4つの部分があります。**スキン**（船体の塗装）、**オーラ**（艦のまわりのやわらかな輝きと光の輪）、**排気**（エンジンの後ろに伸びる航跡の色と形）、そしてドローンの**塗装**です。外観は見た目だけのものです。ダメージも船体も速度も増えず、スロットも使わず、弾が当たるものは何も変わりません。
 
 > [!NOTE]
-> **外観は購入できません。** ワイプは上位の階級にシーズンの外観を付与します（[シーズンと報酬](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)）。 一部の外観はコンテナの[クロマ・アーカイブ (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)で入手でき、そのほかは管理者が発行します。管理者から外観を受け取ったときは通知が出て、やわらかなチャイムが鳴ります。コンテナで手に入れた外観は、結果カードに表示されます。
+> **外観の単体販売はありません。**[シーズンパス](/wiki/03-Mechanics/Season-Pass.md)の有料レーンに外観があります。 ワイプは上位の階級にシーズンの外観を付与します（[シーズンと報酬](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)）。 一部の外観はコンテナの[クロマ・アーカイブ (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)で入手でき、そのほかは管理者が発行します。管理者から外観を受け取ったときは通知が出て、やわらかなチャイムが鳴ります。コンテナで手に入れた外観は、結果カードに表示されます。
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@
 
 ## スキン {#skins}
 
-スキンは艦自身の船体から作られた塗装パターンです。パネルの線、番号、ストライプはそのままで、色だけが変わります。1つの**艦モデル**用で、同じスキンをそのモデルの自分の艦すべてと、そこから作ったすべての[デザイン](/wiki/03-Mechanics/Ship-Designs.md)が着けます。改造しても外観は保たれます。Protos にはまだスキンがなく、Kitefin、Ostirion、Nomad にはコレクションが1つあり、アセンブリで作る4隻と Miyuki には11個すべてがあります。Miyuki のスキンは、5つあるレベルのどれでも着用できます。
+スキンは艦自身の船体から作られた塗装パターンです。パネルの線、番号、ストライプはそのままで、色だけが変わります。1つの**艦モデル**用で、同じスキンをそのモデルの自分の艦すべてと、そこから作ったすべての[デザイン](/wiki/03-Mechanics/Ship-Designs.md)が着けます。改造しても外観は保たれます。Protos にはまだスキンがなく、Kitefin、Ostirion、Nomad にはコレクションが1つあり、アセンブリで作る4隻と Miyuki には11個すべてがあります。これに加えて、ウィンターイベントの2つのコレクションが8隻すべてに用意されています（「ウィンターイベントの外観」を参照）。Miyuki のスキンは、5つあるレベルのどれでも着用できます。
 
 スキンは艦ではなく**アカウント**に属し、[ワイプ](/wiki/03-Mechanics/Wipe-Timeline.md)を越えて残ります。あなたの艦は着けていたものをそのまま着けています。
 
@@ -48,7 +48,7 @@
 
 ## オーラと排気 {#aura-and-exhaust}
 
-**オーラ**と**排気**には、それぞれ**色**と**エフェクト**があります。色は24色のうちの1つで、両方で同じ一覧です。エフェクトは形と動きです。ワードローブにはそれぞれのタブがあります。
+**オーラ**と**排気**には、それぞれ**色**と**エフェクト**があります。色は24色のうちの1つ（ウィンターイベントでさらに3色が加わります。「ウィンターイベントの外観」を参照）で、両方で同じ一覧です。エフェクトは形と動きです。ワードローブにはそれぞれのタブがあります。
 
 ### 24色 {#the-24-colours}
 
@@ -98,6 +98,19 @@
 オーラはロックオンを示すリングの内側にとどまり、艦のまわりのほかのすべてより下に描かれます。オーラ自身の光の輪は細く、オーラの色をしていて、明るい弧がその上を巡ります。ロックオンのリングはその外側にあり、変化しません。彗星とは、短い尾を引く小さな光のことです。
 
 **Event Horizon**、**Accretion**、**Singularity**、**Gravity Well** は[クロマ・アーカイブ](/wiki/06-Items/Containers.md#chroma-archive)で手に入ります。4つともミシカルのルックです（Singularity はレジェンダリーのオーラですが、アーカイブにはレジェンダリー等級がありません）。
+
+## ウィンターイベントの外観 {#winter-event-looks}
+
+**ウィンターイベント**は、ゲームのチームが決めた時間に始まり、終わります。開催中は、[クロマ・アーカイブ](/wiki/06-Items/Containers.md#chroma-archive)から、さらに2つのコレクション **Santa** と **Evergreen** が出ることがあります。どちらもスキンを着けられる8隻すべて用に作られており、イベント専用のクエストの報酬になることもあります。イベントが終わるとアーカイブからは出なくなりますが、手に入れたものはそのまま自分のものです。
+
+| コレクション | 艦 | レアリティ | 見た目 |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | エピック | 温かみのある雪白の船体に、クリムゾンの部品、金白色の光、赤い星 |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | エピック | 緑がかった黒の船体に、若葉色の部品、温かな金色の光、オーナメントの連なり |
+
+Santa の赤は部品だけで、Evergreen の船体はほぼ黒なので、どちらも海賊の赤い船体や Terra サポーターの緑の船体と見間違えることはありません（[色は識別ではありません](#colour-is-not-identity)）。
+
+イベントにはさらに5つの外観が付き、同じようにアーカイブで見つかります。色の **Frost**、**Holly**、**Pine**（アンコモン。これで色の一覧は27色になります）、排気の **Candy**（レア：選んだ色の2つの色合いで互いに絡み合う2本のリボンと、少しの火花）、オーラの **Flurry**（レア：細い光の輪とかすかな2本腕の渦、そしてゆっくり周回してきらめく8つの小さな彗星）です。
 
 ## ワードローブ {#the-wardrobe}
 

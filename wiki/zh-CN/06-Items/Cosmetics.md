@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: 外观装饰 -->
 # 外观装饰 {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; 外观; 皮肤; 涂装; 衣橱; 尾焰; 光环 -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; 外观; 皮肤; 涂装; 衣橱; 尾焰; 光环 -->
 
 **外观**就是你的飞船穿在身上的东西。它有四个部分：**皮肤**（船体的涂装）、**光环**（飞船周围的柔和光晕和一道光圈）、**尾焰**（引擎后面拖出的轨迹的颜色和形状）和你的无人机的**涂装**。外观只是装饰：它不增加伤害、船体或速度，不占用槽位，也不改变弹药能命中的任何东西。
 
 > [!NOTE]
-> **外观无法购买。** 重置会向最高的几个军衔发放赛季外观（[赛季与奖励](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)）。 部分外观可以在容器“[色彩档案库 (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)”中找到，其余由管理员发放。管理员给你外观时，会有提示，并响起一声轻柔的提示音；你在容器中得到的外观会显示在结果卡片上。
+> **外观不单独出售。**[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)的付费通道中有外观。 重置会向最高的几个军衔发放赛季外观（[赛季与奖励](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)）。 部分外观可以在容器“[色彩档案库 (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)”中找到，其余由管理员发放。管理员给你外观时，会有提示，并响起一声轻柔的提示音；你在容器中得到的外观会显示在结果卡片上。
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@
 
 ## 皮肤 {#skins}
 
-皮肤是用舰船自己的船体做出的涂装方案：面板线条、编号和条纹都保留，只有颜色改变。它适用于一种**舰船型号**，该型号的所有舰船和由它制作的每一种[设计](/wiki/03-Mechanics/Ship-Designs.md)都穿同一款皮肤；改装后外观保持不变。Protos 目前没有皮肤，Kitefin、Ostirion 和 Nomad 有一个系列，你在装配站制造的四艘舰船和 Miyuki 则拥有全部十一个。Miyuki 的一个皮肤可由她的全部五个等级穿戴。
+皮肤是用舰船自己的船体做出的涂装方案：面板线条、编号和条纹都保留，只有颜色改变。它适用于一种**舰船型号**，该型号的所有舰船和由它制作的每一种[设计](/wiki/03-Mechanics/Ship-Designs.md)都穿同一款皮肤；改装后外观保持不变。Protos 目前没有皮肤，Kitefin、Ostirion 和 Nomad 有一个系列，你在装配站制造的四艘舰船和 Miyuki 则拥有全部十一个；此外还有冬季活动的两个系列，适用于全部八艘舰船（见“冬季活动外观”）。Miyuki 的一个皮肤可由她的全部五个等级穿戴。
 
 皮肤属于你的**账号**，而不是某一艘舰船，并且能留过[重置](/wiki/03-Mechanics/Wipe-Timeline.md)；你的舰船会继续穿着它们原来穿的东西。
 
@@ -48,7 +48,7 @@
 
 ## 光环与尾焰 {#aura-and-exhaust}
 
-**光环**和**尾焰**各有一种**颜色**和一种**特效**。颜色是 24 种中的一种，两者用同一份列表；特效是形状和动态。衣橱里各有一个标签页。
+**光环**和**尾焰**各有一种**颜色**和一种**特效**。颜色是 24 种中的一种（冬季活动会再增加三种：见“冬季活动外观”），两者用同一份列表；特效是形状和动态。衣橱里各有一个标签页。
 
 ### 24 种颜色 {#the-24-colours}
 
@@ -98,6 +98,19 @@
 光环停留在标记锁定的圆环之内，并画在飞船周围其他一切东西的下面。光环自己的光圈很细，颜色与光环相同，上面有一段明亮的弧光绕着它移动；锁定圆环在它的外面，稳定不动。这里说的光点，是一个拖着短尾的小亮点。
 
 **Event Horizon**、**Accretion**、**Singularity** 和 **Gravity Well** 可在[色彩档案库](/wiki/06-Items/Containers.md#chroma-archive)中找到，四个都是神话外观（Singularity 是传说光环，但档案库没有传说等级）。
+
+## 冬季活动外观 {#winter-event-looks}
+
+**冬季活动**会在游戏团队设定的时间开启和结束。活动进行期间，[色彩档案库](/wiki/06-Items/Containers.md#chroma-archive)还可能给出两个系列：**Santa** 和 **Evergreen**，每个系列都为全部八艘可穿皮肤的舰船制作，活动自己的任务也可能发放它们。活动结束后，档案库不再给出它们；已经赢得的仍然归你。
+
+| 系列 | 舰船 | 稀有度 | 样子 |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | 史诗 | 温暖雪白的船体，深红色部件，金白色光芒和一颗红星 |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | 史诗 | 绿黑色的船体，叶绿色部件，温暖的金色光芒和一串彩球 |
+
+Santa 的红色只在部件上，Evergreen 的船体近乎全黑，所以两者都不会被当成海盗的红色船体或 Terra 支持者的绿色船体（[颜色不是身份](#colour-is-not-identity)）。
+
+活动还附带五个外观，同样可在档案库中找到：颜色 **Frost**、**Holly** 和 **Pine**（优秀；加上它们，颜色列表共有 27 种）、尾焰 **Candy**（稀有：两条缠绕的光带，取所选颜色的两种色调，并带有少量火花）和光环 **Flurry**（稀有：一道细光圈和一道淡淡的双臂螺旋，另有八个缓慢绕行并闪烁的小光点）。
 
 ## 衣橱 {#the-wardrobe}
 

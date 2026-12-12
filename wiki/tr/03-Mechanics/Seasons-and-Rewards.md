@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Sezonlar ve ödüller -->
 # Sezonlar ve ödüller {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ Sıfırlama anında taşıdığın rütbe sana şunları öder:
 En yüksek rütbeler ayrıca bir **görünüm** alır ([Sezon görünümleri](#season-looks)).
 
 Bir rütbe ayrıca kademesine göre **ganimet konteynerleri** ve bir **sezon unvanı** da öder.
+
+[Sezon bileti](/wiki/03-Mechanics/Season-Pass.md) sezon boyunca kendi ödüllerini verir: rütben için değil, uçtuğun görevler için.
 
 Ödüller üst sınırlardan **sonra** ödenir, bu yüzden asla kesilmez. Sıfırlama başına bir kez ödenirler.
 
@@ -102,6 +104,10 @@ Sayfa, henüz seçmediysen bir sonraki dünyanı seçmeyi de önerir.
 ## Sezon geçmişin {#season-history}
 
 **Sezon › İlerleme**, uçtuğun her sıfırlama için bir satır tutar, en yenisi başta: sezonun numarası ve tarihleri, rütben ve yerin (12 / 88), PvE puanların ve geniş bir pencerede PvP puanların, yükselen seviyeler ve öldürmeler. Bir satıra tıklamak, korunan ve kaybolan kredi ve Thulium, ödüllerin ve sayılarınla ayrıntısını açar; **Raporu aç** o sezonun Sezon Raporu’nu geri getirir. Bu sayfadan önceki sıfırlamalar “Önceki sıfırlamalar” altında birer satır olarak durur.
+
+## Arena sezonları {#arena-seasons}
+
+Arena'nın dereceli sezonu da sıfırlamayla biter ve o da öder: yerleştirmelerini bitirdiysen o sırada sahip olduğun en iyi Rekabetçi rütbe için bir ödül. Kademeyle büyüyen krediler, Cataclysite ve Quorvium'dan itibaren bir ganimet konteyneri ve Leviathan için bir unvandır; yukarıdaki ödüllere ek olarak, kendi tavanları altında gelir. Sezon Raporu bunu gösterir. Sonra puanın 1500'e doğru yarı yola geri döner ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## Üst sınırlar {#the-caps-and-your-rewards}
 

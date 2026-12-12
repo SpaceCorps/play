@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Patentes -->
 # Patentes {#ranks}
 
@@ -202,6 +202,10 @@ Abra **Piloto › Corporação**. A seção **Ranking da corporação** mostra, 
 
 - Quando você chega a uma nova melhor patente, recebe um aviso («Promoção: Sargento sênior») e um som curto e discreto. «Melhor» quer dizer a melhor patente de que você foi avisado desde a última vez que iniciou um voo: se você perde um grau e o recupera, não há segunda mensagem. Uma patente que você ganhou enquanto estava fora é avisada uma vez, no seu próximo login. Uma queda nunca é avisada.
 - A partir de **Major júnior**, uma promoção também aparece na aba **Sistema** do chat para os pilotos da sua corporação que voam no seu mundo: «Nova foi promovido a Major júnior.» A corporação só fica sabendo quando os seus próprios pontos PvE levaram você para cima; se você subiu porque outros pilotos saíram do ranking, você recebe o seu aviso e mais ninguém é avisado.
+
+## Ranks da Arena {#arena-ranks}
+
+Os ranks desta página são os seus ranks de **empresa**, feitos de pontos de PvE. A Arena tem uma escada própria, de **Velkonite** a **Leviathan**, que vem da sua pontuação na fila Competitiva e recomeça a cada temporada ([Ranked](/wiki/03-Mechanics/Ranked.md)). Os dois não se misturam: uma partida da Arena nunca muda seus pontos de PvE nem seu rank de empresa.
 
 ## Patentes e o reset {#ranks-and-the-wipe}
 

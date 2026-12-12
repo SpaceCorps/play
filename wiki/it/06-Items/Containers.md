@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Contenitori -->
 # Contenitori {#containers}
 
@@ -28,9 +28,12 @@ I contenitori ti arrivano in questi modi:
 - Come ricompensa per il tuo rango al reset
 - Nel calendario di accesso
 - Per i traguardi
+- Negli eventi
 - Con ogni 30 giorni di Premium: 5 archivi cromatici, che contengono solo look
 
 <!-- containers-sources:end -->
+
+I Chroma Archive arrivano anche dal [Pass stagionale](/wiki/03-Mechanics/Season-Pass.md).
 
 ## I cinque contenitori {#the-five-containers}
 
@@ -501,7 +504,7 @@ Due cose di prima però contano. Il contatore della garanzia passa da un’apert
 
 <!-- containers-draw:end -->
 
-**Ogni apertura è registrata** con il suo seed (il numero casuale usato dal server), i numeri estratti, l’hash della tabella da cui ha estratto e i premi che ciò che possiedi ha tolto dall’estrazione. Puoi leggerli sotto **Dettagli** nella **Cronologia** della pagina Contenitori.
+**Ogni apertura è registrata** con il suo seed (il numero casuale usato dal server), i numeri estratti, l’hash della tabella da cui ha estratto e i premi che ciò che possiedi ha tolto dall’estrazione. Puoi leggerli sotto **Dettagli** nella **Cronologia** della pagina Contenitori. Se un premio di un evento in corso era nell’estrazione (i look dell’Evento invernale nell’Archivio cromatico), l’hash registrato è seguito da `@` e dall’id dell’evento; un hash senza `@` appartiene a un’estrazione senza premi di evento. Un premio che è fuori dall’estrazione solo perché il suo evento non è in corso non conta tra quelli che ciò che possiedi ha tolto.
 
 **Puoi controllarne una tu stesso.** Lo strumento `scripts/containers-verify.py` nel codice sorgente del gioco legge la tabella e i dettagli di un’apertura e dice se la categoria, il premio e la scelta derivano dal seed. Il metodo è breve:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Ogni probabilità di questa pagina è la tabella del server del gioco. Quando un
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Versione della tabella**: 3
-- **Hash della tabella (primi 12 caratteri)**: `021010fd5dfe`
+- **Versione della tabella**: 4
+- **Hash della tabella (primi 12 caratteri)**: `b73bb815820e`
 
 Cosa è cambiato:
 
+- Versione 4: Archivio cromatico: sette look invernali (le collezioni Santa ed Evergreen, i colori Frost, Holly e Pine, l'effetto della scia Candy e l'aura Flurry) possono uscire solo mentre l'evento invernale è in corso; senza eventi in corso l'estrazione è esattamente quella della versione 3, e ogni tabella di questa pagina descrive quell'estrazione. Mentre l'evento è in corso, il grado Non comune contiene 17 look invece di 14, il grado Raro 10 invece di 8 e il grado Epico 14 invece di 12, quindi ciascuno è un po' più raro; la probabilità dei gradi non cambia. Gli Archivi cromatici delle missioni dell'evento sono gli stessi contenitori di tutti gli altri: qualunque sia la loro origine, i look invernali ci sono dentro finché l'evento è in corso.
 - Versione 3: Nuovi premi. Crogiolo della fonderia: Laser Optics I (400 parti), Laser Optics II (150), Auto-Rocket CPU (150) e Rocket Launcher II (20). Caveau dei campioni e Rack dei reagenti: righe di Echo Shard, Lattice Shard e Heartshard, e gli oggetti 1 Day Premium Voucher, 7 Day Premium Voucher e 30 Day Premium Voucher (250, 60 e 20 parti in ciascuno). Archivio cromatico: le quattro aure del buco nero si uniscono agli aspetti mitici. Le parti sono su 100.000. Le altre righe di una categoria hanno ceduto, in proporzione, le parti prese dalle righe nuove, quindi nessuna probabilità di categoria e nessuna probabilità di nave è cambiata.
 - Versione 2: Cilindro di rilevamento: le quattro scorte comuni sono più piccole. Reinforced Hull Plate da 1.300 a 100, Ship Fragment da 9.000 a 1.000, Power Core da 450 a 20, Regular Cluster Chunk da 4 a 2. Non è cambiata la probabilità di alcun premio né di alcuna categoria.
 - Versione 1: La prima tabella pubblicata.

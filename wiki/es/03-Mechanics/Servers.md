@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a9baa0c1461e16df -->
+<!-- wiki-i18n source: 36f074030a153dcb -->
 <!-- wiki-i18n title: Servidores -->
 # Servidores {#servers}
 
@@ -66,6 +66,10 @@ Un servidor también puede tener una **ruta alternativa**, una segunda direcció
 ## Traer mi nave a casa {#bring-my-ship-home}
 
 Si cierras el juego mientras vuelas desde un servidor regional, tu nave puede seguir en su vuelo cuando vuelvas a la estación. Entonces la estación dice **Tu nave sigue volando en otro servidor**, y el botón **Traer mi nave a casa** termina ese vuelo y trae la nave a casa, para que la estación vuelva a funcionar.
+
+## La Arena y los otros servidores {#the-arena-and-the-other-servers}
+
+Las partidas de la [Arena](/wiki/03-Mechanics/Arena.md) se juegan en el servidor de origen y en los servidores regionales. El formulario de Entrenamiento tiene una fila **Servidor**, una invitación nombra su servidor, y Competitivo empareja a los pilotos dentro de su propia región (tras 60 segundos la búsqueda también puede mirar en la región más cercana, y la oferta muestra el servidor y tu latencia antes de que aceptes). El Arcade y los torneos se juegan solo en el servidor de origen. Las puntuaciones, las recompensas y las repeticiones se guardan en casa. En un vuelo en un servidor regional, el botón Arena está atenuado. Si tu juego se cierra durante una partida en un servidor regional, la página de la Arena ofrece **Volver a la partida** durante un rato.
 
 ## Actualizaciones y el reinicio {#updates-and-the-wipe}
 

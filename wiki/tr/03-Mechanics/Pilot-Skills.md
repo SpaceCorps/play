@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Pilot Becerileri -->
 # Pilot Becerileri {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; beceriler; pilot becerileri; beceri ağacı; deneyim; seviye atlama; değerler; nitelikler; kütle; dayanıklılık; refleks; içgüdü; lazer teknolojisi; roket teknolojisi; antimadde; nişancılık; sabotaj; kaçınma; taktik; radyasyon teknolojisi; itici teorisi; bilim; çıkarma; lojistik; imalat; ticaret; saatlik yumuşak sınır; kargo bölmesi; shields tech; shield absorption; kalkan teknolojisi -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; beceriler; pilot becerileri; beceri ağacı; deneyim; seviye atlama; değerler; nitelikler; kütle; dayanıklılık; refleks; içgüdü; lazer teknolojisi; roket teknolojisi; antimadde; nişancılık; sabotaj; kaçınma; taktik; radyasyon teknolojisi; itici teorisi; bilim; çıkarma; lojistik; imalat; ticaret; saatlik yumuşak sınır; kargo bölmesi; shields tech; shield absorption; kalkan teknolojisi; dallanma; beceri dallanmaları; toplamlar -->
 
-Pilotunun bir **beceri ağacı** var: yaptığın şeylere göre seviye atlayan değerler kümesi. Savaşırsan Lazer teknolojin ve Dayanıklılığın yükselir; Skylab’ından toplarsan Çıkarma yükselir. Her seviye zaten yaptığın bir şeye küçük, kalıcı bir buff verir ve hiçbir şey harcanmaz ya da seçilmez: dağıtılacak puan ve sıfırlanacak bir şey yoktur. Kullandığını geliştirirsin.
+Pilotunun bir **beceri ağacı** var: yaptığın şeylere göre seviye atlayan değerler kümesi. Savaşırsan Lazer teknolojin ve Dayanıklılığın yükselir; Skylab’ından toplarsan Çıkarma yükselir. Her seviye zaten yaptığın bir şeye küçük, kalıcı bir buff verir. Dağıtılacak puan yoktur: seçtiğin tek şey, belirli seviyelerde açılan [beceri dallanmasıdır](#skill-forks). Kullandığını geliştirirsin.
 
 Ağaç bir gemiye değil **sana** aittir. Uçurduğun her geminin senin seviyelerin vardır, yarın alacağın geminin de, ve seviyeler her sıfırlamada korunur ([nelerin korunduğu](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Yeni bir pilot tam güçte değildir. 1. seviyede bir lazer ve bir roket, eşya 
 
 ## Değerler {#the-stats}
 
-Değerler iki türdür. **Nitelikler** (Kütle, Dayanıklılık, Refleks ve İçgüdü) bir pilotun temelidir. **Beceriler** beş grupta yer alır ve her beceriyi tabloların parantez içinde andığı bir nitelik yönetir: bir becerinin XP’si niteliğini de besler, yüksek bir nitelik de becerilerini daha hızlı eğitir ([XP nasıl ödenir](#how-xp-is-paid)). Adlar, oyundaki Pilot Becerileri sayfasındaki adlardır.
+Değerler iki türdür. **Nitelikler** (Kütle, Dayanıklılık, Refleks ve İçgüdü) bir pilotun temelidir. **Beceriler** beş grupta yer alır ve her beceriyi tabloların parantez içinde andığı bir nitelik yönetir: bir becerinin XP’si niteliğini de besler, yüksek bir nitelik de becerilerini daha hızlı eğitir ([XP nasıl ödenir](#how-xp-is-paid)). Adlar, oyundaki Pilot Becerileri sayfasındaki adlardır. Dört nitelik de Flux’ını besler: seviyelerinin ortalaması, Flux havuzunun ne kadar büyük olduğunu ve ne kadar hızlı dolduğunu belirler.
 
 Tablolar her buff’ı 1. seviyede ve son seviyede verir; arada buff düz bir çizgide artar. Bir **çarpan** bir sayıyı çarpar: 1’in üstündeki büyütür, 1’in altındaki küçültür. Çoğu buff geminin bir sayısını değiştirir ve bir becerinin oynattığı sayının ipucunda, ne kadarının becerilerinden geldiğini söyleyen bir satır bulunur.
 
@@ -202,6 +202,55 @@ Bir seviye, öncekinden sabit bir oranda daha fazla XP’ye mal olur; böylece i
 
 <!-- skills-curve:end -->
 
+## Beceri dallanmaları {#skill-forks}
+
+Bazı seviyelerde bir değer **dallanma** sunar: A tarafı ve B tarafı olan iki küçük ek bonustan birini seçersin. Bonus, değerin seviyelerinin zaten verdiğine eklenir ve onun yerine geçmez. Dallanmalar da seviyeler gibi sana aittir: her gemide işler ve wipe onlara dokunmaz.
+
+Onları **Pilot Becerileri** sayfasında seçersin. Bir değeri açınca dallanmaları ayrıntılarda durur; sayfanın üstündeki karttaki **Sıradaki seçim** düğmesine de basabilirsin. Aynı kart seçtiklerini savaş ve ekonomi toplamları olarak ayrı ayrı toplar. Seçimi gemin yanaşıkken yap: uçuş sırasında seçim ve değişiklik reddedilir, gemi dallanmalarını kalkışta alır.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Kilometre taşları**: Bir değer 25 / 50 / 75 / 100. seviyeye ulaşınca dallanma açılır: her değerde 4 dallanma, toplam 84
+- **Seçmek**: Ücretsizdir. A veya B tarafını seçersin; seçimin sen değiştirene kadar kalır
+- **Seçimi değiştirmek**: Aşağıdaki tablodaki kredi veya Thulium, her değişiklikte bir kez ödenir; asla gerçek para değil
+- **Ücretsiz değişiklik**: Dallanmalar ilk açıldığında değişiklik 7 gün boyunca ücretsiz olabilir. Ücretsiz olduğu sürece sayfa bunu söyler
+
+| Kilometre taşı | Kredi | Thulium |
+| :--- | ---: | ---: |
+| Seviye 25 | 100.000 | 20 |
+| Seviye 50 | 400.000 | 80 |
+| Seviye 75 | 900.000 | 180 |
+| Seviye 100 | 1.600.000 | 320 |
+
+| Değer | A tarafı | B tarafı |
+| :--- | :--- | :--- |
+| **Kütle** | +%2 azami gövde | +%5 ambar boyutu (Henüz etkisi yok) |
+| **Dayanıklılık** | -%1 alınan hasar | +%1 azami kalkan |
+| **Refleks** | -%2 yetenek bekleme süresi | +%3 Flux yenilenmesi |
+| **İçgüdü** | +0,5 puan ganimet şansı | +%2 öldürmelerden XP |
+| **Lazer teknolojisi** | +%2 lazer hasarı | +%1,5 lazer isabet şansı |
+| **Roket teknolojisi** | +%2 roket hasarı | -%3 roket doldurma süresi |
+| **Antimadde** | +%5 Dark Matter | +%1 çift Dark Matter şansı |
+| **Nişancılık** | +%4 Mine fırlatma menzili | +%2 özel mühimmat |
+| **Sabotaj** | +%3 zehir ve mayın hasarı | +%5 zehir süresi |
+| **Kaçınma** | +%0,75 kaçınma | +%4 kaçıştan sonra 2 sn hız |
+| **Taktik** | +%2 yetenek süresi | -%3 Flux maliyeti |
+| **Kalkan teknolojisi** | +0,5 puan kalkan soğurması | +%2 kalkan dolumu |
+| **İyileştirme** | +%2 onarım gücü | +%3 diğer gemileri iyileştirme |
+| **Gizlilik** | -%4 gizlenme dolum süresi | +%2 Ambush hasarı |
+| **Radyasyon teknolojisi** | -%4 radyasyon dozu | +%2 radyasyon içinde hasar |
+| **İtici teorisi** | +%1 hız | +%3 Afterburner süresi |
+| **Bilim** | +%3 yakıt başına bilim puanı | -%3 araştırma süresi |
+| **Çıkarma** | +%3 Skylab üretimi | +%4 nadir kaynak şansı |
+| **Lojistik** | +%4 banka kapasitesi | +%3 toplayıcı kapasitesi |
+| **İmalat** | -%3 üretim süresi | +%2 çift üretim şansı |
+| **Ticaret** | -%1,5 Mağaza fiyatları | -%2 Açık Artırma ücretleri |
+
+<!-- skills-forks:end -->
+
+Bazı tarafların henüz değiştirebileceği bir şey yok. Yine de seçebilirsin ve seçimin kaydedilir, ama şimdilik bir etkileri olmaz. Tablo ve sayfa bunları **Henüz etkisi yok** diye gösterir.
+
 ## Pilot Becerileri sayfası {#the-pilot-skills-page}
 
 **Pilot Becerileri** sayfası istasyonun bir sayfasıdır; kenar çubuğundaki **Pilot** satırının ilk sekmesidir. Bütün ağacı tek bir sayfada gösterir: nitelikler ve beceriler beş grup halinde yan yana duran **kartlardır** (geniş ekranda üç, dar ekranda daha az; sayfada dört sütuna yer olduğunda Savaş’ın altı becerisi kartının içinde iki sütunda durur). Bir beceri, solda bir kutucuğun içinde bir simge, adı ve sağ kenarda seviyesi olan bir satırdır; seviye, o seviyenin XP’si büyüdükçe dolan bir **halkanın** içindedir. Kutucuk ve halka, becerinin bağlı olduğu niteliğin rengini taşır (Kütle yeşil, Dayanıklılık mavi, Refleks altın, İçgüdü mor); böylece ağaç renklerinden okunur. Henüz XP kazanmamış bir beceri gridir, boş bir halkanın içinde seviyesi yerinde bir çizgi görünür (Lazer teknolojisi ve Roket teknolojisi seviyelerini her zaman gösterir). Becerinin ne yaptığını, hangi niteliğin yönettiğini ya da hangi becerileri eğittiğini, XP’sini ve neyle büyüdüğünü görmek için işaretçiyi bir satırın üzerinde beklet; bu sırada onu yöneten nitelik ya da eğittiği beceriler aydınlanır.
@@ -213,6 +262,7 @@ Uçuşta aynı sayfa **Pilot Becerileri** penceresidir. Araç çubuğundaki Pilo
 ## Nelerin korunduğu {#what-is-kept}
 
 - **Her sıfırlamada.** Ağaç hesabının bir parçasıdır: bir sıfırlama hiçbir seviyeyi ya da XP’yi değiştirmez ve Nakliye Deposu’nun bununla bir ilgisi yoktur ([Neleri korursun](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Dallanmaların.** Wipe her seçimi korur, sonradan aldığın gemi de onları alır. Bölge sunucusunda gemin, merkezde yaptığın seçimlerle uçar. Hesap silinince onlar da silinir.
 - **Bölgesel sunucularda.** Singapore ya da US East’te uçarken kazandığın XP, eve döndüğünde becerilerine eklenir; orada ilk kez kullandığın değer de dahildir, orada tükettiğin saatlik sınır da seninle gelir. Orada uçan bir pilotun Pilot Becerileri sayfası bölgesel sunucunun sayılarını okur, gemisinin son kaydından beri kazandığı XP ile birlikte. Bölgesel bir sunucuda başka nelerin çalıştığı [Sunucular](/wiki/03-Mechanics/Servers.md) sayfasında.
 - **Hesap silinene kadar.** Bir hesabı silmek seviyelerini siler.
 

@@ -201,6 +201,10 @@ Open **Pilot › Company**. Its **Company ranking** section shows, from the top:
 - When you reach a new best rank you get a toast ("Promoted: Senior Sergeant") and a short, quiet sound. "Best" means the best rank you have been told since you last started a flight: if you fall a grade and win it back, there is no second message. A rank you rose to while you were away is told once, at your next login. A fall is never told.
 - From **Junior Major** up, a promotion also shows in the chat's **System** tab for the pilots of your company who are flying in your world: "Nova was promoted to Junior Major." The company hears it only when your own PvE points lifted you; if you rose because other pilots left the ladder, you get your toast and nobody else is told.
 
+## Arena ranks
+
+The ranks on this page are your **company** ranks, made of PvE points. The Arena has a ladder of its own, **Velkonite** to **Leviathan**, which comes from your rating in the Competitive queue and starts again every season ([Ranked](/wiki/03-Mechanics/Ranked.md)). The two do not mix: an Arena match never changes your PvE points or your company rank.
+
 ## Ranks and the wipe
 
 At the wipe your PvE points start again from zero, so the ladder of your company starts over and every season is a new climb. Only what you earn after a wipe counts: the levels you gain, the experience, the honor and the alien kills of the new season ([Fresh points](/wiki/03-Mechanics/Wipe-Timeline.md#fresh-points)). Your level, experience and kill statistics stay in your totals. The rank you held at the instant of the wipe goes into your season history, with your place on the ladder, and pays its rewards ([Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Your rank is not for life, either: the six best ranks move with the other pilots of your company, and a pilot who stays away for 30 days leaves the ladder until he flies again.

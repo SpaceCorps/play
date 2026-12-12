@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Schmiede -->
 # Die Schmiede {#the-forge}
 
@@ -128,6 +128,8 @@ Jedes Ausrüstungsstück hat eine **Integrität** von 0 bis 100. Ein Stück, an 
 Je 12 Punkte unter 100 ist ein **Riss**, und angefangene 12 zählen mit: Ein Stück bei 99 bis 88 hat einen, bei 87 bis 76 zwei und so weiter, höchstens 8. Ein Riss nimmt dem Bonus eines Werts 2 Punkte: Ein Bonus von +9 % mit zwei Rissen darauf ist +5 %. Die Risse treffen die Werte des Gegenstands der Reihe nach, in einer Reihenfolge, die für jedes Stück feststeht: Der erste Riss trifft einen Wert, der zweite den nächsten, und wenn jeder Wert einen hatte, beginnt die Runde von vorn. Auch ein Wert ohne Bonus wird getroffen: Seine Risse warten und zählen in dem Moment, in dem du einen Bonus in ihn abstimmst. Ein Bonus fällt nie unter +0 %, ein Riss macht ein Stück also nie schlechter als den schlichten Gegenstand. Ein Gegenstand mit nur einem Wert für einen Bonus (eine Hull Plating, eine Repair Drone, ein Crit Amp I, ein Penetration Amp, ein Impulse Thruster) nimmt alle Risse auf diesem Wert: Bei 8 Rissen, 16 Punkten, bleibt nicht einmal ein Bonus von +15 % übrig.
 
 Was Inventar, Hangar, Auktion und Schmiede für ein beschädigtes Stück zeigen, ist das, **womit es fliegt**: Die Risse sind schon abgezogen, und daneben steht eine Liste der Risse. Ein Aufwerten und ein Modul-Upgrade lassen die Integrität, wie sie ist; ein [Zusammenführen](#merge) setzt sie auf den Durchschnitt beider Stücke minus 6.
+
+**Die Module für das Modulraster eines Schiffs nutzen sich nie ab.** Ein neues ist immer heil, eine Neubelegung nimmt ihm keine Integrität und ein Zusammenführen lässt es heil. Neu belegen kostet weiterhin Lattice Shards, und dieser Preis steigt mit jeder Neubelegung.
 
 ## Der Saison-Wipe {#the-season-wipe}
 

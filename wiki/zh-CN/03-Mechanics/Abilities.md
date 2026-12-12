@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: 技能 -->
 # 舰船主动技能 {#active-ship-abilities}
 
 技能是你在激战中按下的按钮：失而复得的护盾、用来脱离射程的一阵加速、船体将毁时的一次修理。它们来自你装入舰船**技能槽位**的**护盾、引擎或 Repair Drone**，物品越好，技能越强。它们是为你最需要的那一刻准备的，而不是每次冷却一好就按：每个技能持续十到十五秒，然后要冷却一分半到两分钟。一些[舰船设计](/wiki/03-Mechanics/Ship-Designs.md)还多一个自己专属的技能：见[舰船技能](#ship-abilities)。
 
-新飞行员一开始就拥有一个技能：初始装备中的 **Repair Drone I** 已经装在 Protos 的技能槽位里，所以 Emergency Repair 按钮（`E`）从第一分钟起就在那里。套装里的第二个 Repair Drone I 放在附加槽位里：它会自行缓慢修复船体，不属于技能（见[附加装置](/wiki/06-Items/Extras.md#repair-drones)）。
+新飞行员一开始就拥有一个技能：初始装备中的 **Repair Drone I** 已经装在 Protos 的技能槽位里，所以 Emergency Repair 按钮（`E`，默认）从第一分钟起就在那里。套装里的第二个 Repair Drone I 放在附加槽位里：它会自行缓慢修复船体，不属于技能（见[附加装置](/wiki/06-Items/Extras.md#repair-drones)）。
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@
 
 ## 三种技能 {#the-three-abilities}
 
-### Shield Surge（护盾），按键 `Q` {#shield-surge-shields-key-q}
+### Shield Surge（护盾），按键 `Q`（默认） {#shield-surge-shields-key-q}
 
 在十秒内，你舰船的护盾会得到**恢复**：Surge 会均匀地恢复最大护盾的一部分，最多恢复到上限，绝不会超过。它不是屏障，也不会改变攻击伤害在护盾与船体之间的分摊方式；它只是把护盾补回来，而补回来的部分会保留。受到攻击时它不会中断（普通充能在受击后要等 15 秒；Surge 不用）。护盾已满的舰船从中获益很少，所以请在护盾告急时再按。总量不会低于核心自身容量的 60%，因此护盾很少的舰船也能得到一次实实在在的修复（最高恢复到上限）。
 
 - 在安全区保护期间，以及在完全没有护盾的舰船上，会被拒绝使用，以免误点白白消耗掉它。
 - 穿透型火箭仍会部分绕过护盾，这一点和以前一样。
 
-### Afterburner（引擎），按键 `W` {#afterburner-engines-key-w}
+### Afterburner（引擎），按键 `W`（默认） {#afterburner-engines-key-w}
 
 在持续时间内，你的最终速度会乘以该等级的加成。它不会改变转向、瞄准或所受伤害：它把时间换成距离。用它来脱离战斗、赶到空间站或传送门的保护环，或者追上正在逃跑的目标。它在任何地方都能使用，包括安全区。更多的引擎只会让它持续更久，而不会更快。
 
-### Emergency Repair（Repair Drone），按键 `E` {#emergency-repair-repair-drones-key-e}
+### Emergency Repair（Repair Drone），按键 `E`（默认） {#emergency-repair-repair-drones-key-e}
 
 在**十秒内均匀修复你最大船体**的一部分，最高不超过上限。受击不会打断它：这是应急技能，在炮火下、在黑洞的辐射中、在隐形状态下以及在 EMP 生效期内都能生效。时间一到，或你的舰船被摧毁时，它就会结束。它不影响你的护盾，不算作一次受击，也不改变缓慢的 REP 修理的状态。船体已满时会被拒绝使用。
 
 ## 舰船技能 {#ship-abilities}
 
-十四种[舰船设计](/wiki/03-Mechanics/Ship-Designs.md)中有十种带有一个技能，它属于设计，而不属于某件物品。它**不占技能槽位**，也不需要装任何东西：只要你驾驶这种设计，它就在。它有自己的按钮，是快捷栏那一列里的第四个，按键是 `F`（可以在设置中更改）。它有自己的冷却，和其他技能一样会被保留：切换配置、跃迁和下线都不会重置它，被击毁的舰船会带着所有技能就绪开始下一次飞行。
+十四种[舰船设计](/wiki/03-Mechanics/Ship-Designs.md)中有十种带有一个技能，它属于设计，而不属于某件物品。它**不占技能槽位**，也不需要装任何东西：只要你驾驶这种设计，它就在。它有自己的按钮，是快捷栏那一列里的第四个，按键是 `F`（默认）（可以在设置中更改）。它有自己的冷却，和其他技能一样会被保留：切换配置、跃迁和下线都不会重置它，被击毁的舰船会带着所有技能就绪开始下一次飞行。
 
 | 技能 | 设计 | 作用 | 持续 | 冷却 |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@
 - **Channel Shield。** 同样的连接，作用于护盾：5 秒内每秒为另一艘舰船提供 150,000 护盾，为你提供 30,000，另外双方每秒各恢复自身最大护盾的一部分：Miyuki III 为 3%，IV 为 4%，V 为 5%，因此 Miyuki V 的一次 5 秒连接在点数之外共恢复每艘舰船最大护盾的 25%。点数和比例与 Channel Heal 的船体一样，随每个服务器帧到账。不会超过最大护盾。Miyuki V 的冷却是 80 秒，而不是 120 秒。治疗技能会同时增强它的点数和占最大护盾的比例，它也以同样的方式结束。
 - **Revive。** 当你小队或企业中的一名飞行员被摧毁时，他的舰船会作为瘫痪的舰船在地图上保留 30 秒：只有你和他的友军看得到它，并显示他的名字和剩余秒数，没有任何东西能向它开火或锁定它。点击它来选中（不选就按下，则取最近的一艘），在 600 单位内按下 Revive，然后在该范围内停留 10 秒。你被击中、被 EMP 命中、飞出范围、你自己被摧毁，或 30 秒耗尽，都会中断它；被中断的 Revive 只冷却 3 秒。成功后，飞行员会在他阵亡的地方回归，带有 30% 的船体、没有护盾，并享有重生保护，Revive 从那一刻起冷却 120 秒。它不提供经验或荣誉，你的治疗专长对它无效，选择重生的飞行员即放弃被复活。它可用于除单人传送门以外的所有地图：在副本中，飞行员会回到进行中的副本里，且不计入重新进入；在 [Deep Void](/wiki/03-Mechanics/Deep-Void.md) 中，他会留在阵亡的地方，也无需再次支付穿越的费用（无人复活的飞行员仍像以前一样回到基地）。它只对游戏已更新的飞行员有效。
 
-**Miyuki** 是支援舰，不是设计型号，最多带有其中四个：`F` 键的 Heal Pod、II 级起 `D` 键的 Channel Heal、III 级起 `S` 键的 Channel Shield，以及每个等级都有的 Revive，它始终是最后一个按钮：I 级在 `D` 键，II 级在 `S` 键，III 级起在 减号 `-` 键。第二个及之后的按钮位于第一个左侧的单独一列，各有自己的冷却。连接需要你按下时已选中舰船；游戏不会替你选择。**Storm RECON** 带有三个：`F` 键的 Chameleon，以及单独一列中的 Target 和 Slow，它们需要选中或锁定一艘敌方舰船。
+**Miyuki** 是支援舰，不是设计型号，最多带有其中四个：`F`（默认）键的 Heal Pod、II 级起 `D` 键的 Channel Heal、III 级起 `S` 键的 Channel Shield，以及每个等级都有的 Revive，它始终是最后一个按钮：I 级在 `D` 键，II 级在 `S` 键，III 级起在 减号 `-` 键。第二个及之后的按钮位于第一个左侧的单独一列，各有自己的冷却。连接需要你按下时已选中舰船；游戏不会替你选择。**Storm RECON** 带有三个：`F` 键的 Chameleon，以及单独一列中的 Target 和 Slow，它们需要选中或锁定一艘敌方舰船。
 
 在你附近引爆的 **EMP** 会让这个按钮锁定 5 秒：按下会被拒绝，冷却也不会开始。已经在运行的技能会继续，Chameleon 也依然保持隐藏。其他飞行员同样能看到这些技能：Blink 身后的一道轨迹，Focus Fire 所迫舰船的红色圆环和连线，而 Chameleon 只会作为幽灵出现在它自己的企业眼中。命中你或你所连接舰船的 EMP 也会中断连接。
 
@@ -100,18 +100,18 @@
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| 技能 | 等级 | 物品 | 强度（单个模块） | 持续时间 | 冷却 | 生效占比 |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | 恢复你最大护盾的 18% | 10 秒 | 120 秒 | 8.3% |
-| **Shield Surge** | II | Basic Shield Core | 恢复你最大护盾的 36% | 10 秒 | 105 秒 | 9.5% |
-| **Shield Surge** | III | Heavy Shield Core | 恢复你最大护盾的 60% | 10 秒 | 90 秒 | 11.1% |
-| **Afterburner** | I | Engine I | 速度 +20% | 15 秒 | 120 秒 | 12.5% |
-| **Afterburner** | II | Engine II | 速度 +30% | 15 秒 | 105 秒 | 14.3% |
-| **Afterburner** | III | Engine III | 速度 +40% | 15 秒 | 90 秒 | 16.7% |
-| **Emergency Repair** | I | Repair Drone I | 修复你最大船体的 12% | 10 秒 | 120 秒 | 8.3% |
-| **Emergency Repair** | II | Repair Drone II | 修复你最大船体的 15% | 10 秒 | 105 秒 | 9.5% |
-| **Emergency Repair** | III | Repair Drone III | 修复你最大船体的 19.2% | 10 秒 | 90 秒 | 11.1% |
-| **Emergency Repair** | IV | Repair Drone IV | 修复你最大船体的 24% | 10 秒 | 75 秒 | 13.3% |
+| 技能 | 等级 | 物品 | 强度（单个模块） | 持续时间 | 冷却 | Flux | 生效占比 |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | 恢复你最大护盾的 18% | 10 秒 | 120 秒 | 38 | 8.3% |
+| **Shield Surge** | II | Basic Shield Core | 恢复你最大护盾的 36% | 10 秒 | 105 秒 | 38 | 9.5% |
+| **Shield Surge** | III | Heavy Shield Core | 恢复你最大护盾的 60% | 10 秒 | 90 秒 | 38 | 11.1% |
+| **Afterburner** | I | Engine I | 速度 +20% | 15 秒 | 120 秒 | 28 | 12.5% |
+| **Afterburner** | II | Engine II | 速度 +30% | 15 秒 | 105 秒 | 28 | 14.3% |
+| **Afterburner** | III | Engine III | 速度 +40% | 15 秒 | 90 秒 | 28 | 16.7% |
+| **Emergency Repair** | I | Repair Drone I | 修复你最大船体的 12% | 10 秒 | 120 秒 | 38 | 8.3% |
+| **Emergency Repair** | II | Repair Drone II | 修复你最大船体的 15% | 10 秒 | 105 秒 | 38 | 9.5% |
+| **Emergency Repair** | III | Repair Drone III | 修复你最大船体的 19.2% | 10 秒 | 90 秒 | 38 | 11.1% |
+| **Emergency Repair** | IV | Repair Drone IV | 修复你最大船体的 24% | 10 秒 | 75 秒 | 38 | 13.3% |
 
 同一套配置中的多个同类模块：等级最低的模块决定上面的强度和冷却，其余每个模块再增加其 50%。
 
@@ -136,7 +136,7 @@ Engine II 以及 III 级的护盾和引擎（Heavy Shield Core、Engine III）�
 
 ## 飞行员专长 {#pilot-skills}
 
-你的[飞行员专长](/wiki/03-Mechanics/Pilot-Skills.md)中有四项会改变技能的运作方式，包括你的舰船设计所带的 `F` 技能：
+你的[飞行员专长](/wiki/03-Mechanics/Pilot-Skills.md)中有四项会改变技能的运作方式，包括你的舰船设计所带的 `F`（默认）技能：
 
 - **反射**让冷却更早结束，每升一级就多快一点。冷却仍然从你按下时开始，并包含该技能的持续时间。
 - **战术**让技能持续更久。Shield Surge 或 Emergency Repair 在更长的时间里每秒给出同样的点数，所以总共恢复得更多；Afterburner 则运行更久。冷却不会随之变长，所以技能结束后的等待会变短。
@@ -147,7 +147,7 @@ Engine II 以及 III 级的护盾和引擎（Heavy Shield Core、Engine III）�
 
 ## 按键与按钮 {#keys-and-buttons}
 
-`Q` 为 Shield Surge，`W` 为 Afterburner，`E` 为 Emergency Repair，`F` 为舰船设计的技能，Miyuki 另有 `D` 为 Channel Heal、`S` 为 Channel Shield，最后是 Revive（按钮较少时在 `D` 或 `S`，III 级起在 减号 `-` 键；都可以在设置中更改）。只有当你的配置拥有对应技能时（舰船技能的按钮则是在你驾驶的舰船有这些技能时），按钮才会出现在快捷栏旁边，所以新飞行员的 `E` 从第一分钟起就在那里。图标周围的圆环显示技能的状态：就绪时以技能的颜色保持完整，运行时随剩余秒数逐渐耗尽（Emergency Repair 现在也是如此，因为它是在十秒内逐步修复的），冷却时则重新逐渐填满，圆环中央显示剩余秒数。叠加了多个模块时，按钮角上会带有叠加标记（`x2`、`x3`）。你的船体已满时，Emergency Repair 按钮会变暗；在完全没有护盾的舰船上，Shield Surge 按钮也会变暗。将指针悬停在按钮上，可以看到针对你舰船、已计入叠加的数值（例如 *Afterburner II x2：速度 +30%，持续 22.5 秒*），以及在 Surge 或修理运行期间，它每秒提供多少、还剩多少尚未到来。
+默认：`Q` 为 Shield Surge，`W` 为 Afterburner，`E` 为 Emergency Repair，`F` 为舰船设计的技能，Miyuki 另有 `D` 为 Channel Heal、`S` 为 Channel Shield，最后是 Revive（按钮较少时在 `D` 或 `S`，III 级起在 减号 `-` 键；都可以在设置中更改）。只有当你的配置拥有对应技能时（舰船技能的按钮则是在你驾驶的舰船有这些技能时），按钮才会出现在快捷栏旁边，所以新飞行员的 `E` 从第一分钟起就在那里。图标周围的圆环显示技能的状态：就绪时以技能的颜色保持完整，运行时随剩余秒数逐渐耗尽（Emergency Repair 现在也是如此，因为它是在十秒内逐步修复的），冷却时则重新逐渐填满，圆环中央显示剩余秒数。叠加了多个模块时，按钮角上会带有叠加标记（`x2`、`x3`）。你的船体已满时，Emergency Repair 按钮会变暗；在完全没有护盾的舰船上，Shield Surge 按钮也会变暗。将指针悬停在按钮上，可以看到针对你舰船、已计入叠加的数值（例如 *Afterburner II x2：速度 +30%，持续 22.5 秒*），以及在 Surge 或修理运行期间，它每秒提供多少、还剩多少尚未到来。
 
 ## 在机库中 {#in-the-hangar}
 

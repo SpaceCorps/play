@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Cosmétiques -->
 # Cosmétiques {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; apparence; livrée; garde-robe; traînée -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; apparence; livrée; garde-robe; traînée -->
 
 Un **look** est ce que porte votre vaisseau. Il a quatre parties : un **skin** (la peinture de la coque), une **aura** (une lueur douce et un anneau de lumière autour du vaisseau), une **traînée** (la couleur et la forme du sillage derrière ses moteurs) et la **livrée** de vos drones. Un look n’est que pour le coup d’œil : il n’ajoute ni dégâts, ni coque, ni vitesse, ne prend aucun emplacement et ne change rien de ce qu’un tir peut toucher.
 
 > [!NOTE]
-> **Les looks ne peuvent pas être achetés.** La réinitialisation attribue les looks de saison des grades les plus hauts ([Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Certains looks se trouvent dans l’[Archive chromatique (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), un conteneur ; un admin délivre les autres. Quand un admin vous donne un look, un message vous le dit et une douce note retentit ; un look que vous gagnez dans le conteneur apparaît sur sa carte de résultat.
+> **Aucun look n’est vendu à l’unité.** Le [Pass de saison](/wiki/03-Mechanics/Season-Pass.md) propose des looks sur ses voies payantes. La réinitialisation attribue les looks de saison des grades les plus hauts ([Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Certains looks se trouvent dans l’[Archive chromatique (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), un conteneur ; un admin délivre les autres. Quand un admin vous donne un look, un message vous le dit et une douce note retentit ; un look que vous gagnez dans le conteneur apparaît sur sa carte de résultat.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Un **look** est ce que porte votre vaisseau. Il a quatre parties : un **skin** 
 
 ## Skins
 
-Un skin est un schéma de peinture fait à partir de la coque même du vaisseau : ses lignes de panneaux, ses numéros et ses bandes restent, seules les couleurs changent. Il est pour un **modèle de vaisseau**, et le même skin est porté par chacun de vos vaisseaux de ce modèle et par chaque [design](/wiki/03-Mechanics/Ship-Designs.md) qui en est issu ; une transformation garde le look. Le Protos n’a pas encore de skin, le Kitefin, l’Ostirion et le Nomad ont une collection, et les quatre vaisseaux que vous fabriquez à l’Assemblage et le Miyuki ont les onze. Un skin du Miyuki est porté par ses cinq niveaux.
+Un skin est un schéma de peinture fait à partir de la coque même du vaisseau : ses lignes de panneaux, ses numéros et ses bandes restent, seules les couleurs changent. Il est pour un **modèle de vaisseau**, et le même skin est porté par chacun de vos vaisseaux de ce modèle et par chaque [design](/wiki/03-Mechanics/Ship-Designs.md) qui en est issu ; une transformation garde le look. Le Protos n’a pas encore de skin, le Kitefin, l’Ostirion et le Nomad ont une collection, et les quatre vaisseaux que vous fabriquez à l’Assemblage et le Miyuki ont les onze ; s’y ajoutent les deux collections de l’Événement d’hiver, pour les huit vaisseaux (voir « Apparences de l’Événement d’hiver »). Un skin du Miyuki est porté par ses cinq niveaux.
 
 Les skins appartiennent à votre **compte**, pas à un vaisseau, et ils restent à travers la [réinitialisation](/wiki/03-Mechanics/Wipe-Timeline.md) ; vos vaisseaux portent ce qu’ils portaient.
 
@@ -48,7 +48,7 @@ Chaque collection a une livrée pour vos drones dans les mêmes couleurs, et un 
 
 ## Aura et traînée {#aura-and-exhaust}
 
-Une **aura** et une **traînée** ont chacune une **couleur** et un **effet**. La couleur est l’une de 24, la même liste pour les deux ; l’effet est la forme et le mouvement. La Garde-robe a un onglet pour chacune.
+Une **aura** et une **traînée** ont chacune une **couleur** et un **effet**. La couleur est l’une de 24 (l’Événement d’hiver en ajoute trois : voir « Apparences de l’Événement d’hiver »), la même liste pour les deux ; l’effet est la forme et le mouvement. La Garde-robe a un onglet pour chacune.
 
 ### Les 24 couleurs {#the-24-colours}
 
@@ -98,6 +98,19 @@ Les huit couleurs communes viennent avec l’emplacement : tous les pilotes les
 Une aura reste à l’intérieur de l’anneau qui marque un verrouillage et se dessine sous tout le reste autour d’un vaisseau. Son propre anneau de lumière est fin, a la couleur de l’aura et porte un arc brillant qui en fait le tour ; l’anneau de verrouillage est à l’extérieur et reste fixe. Une comète est une petite lumière avec une courte queue.
 
 **Event Horizon**, **Accretion**, **Singularity** et **Gravity Well** se trouvent dans l’[Archive chromatique](/wiki/06-Items/Containers.md#chroma-archive), toutes les quatre parmi ses apparences mythiques (Singularity est une aura légendaire, mais l’Archive n’a pas de catégorie légendaire).
+
+## Apparences de l’Événement d’hiver {#winter-event-looks}
+
+L’**Événement d’hiver** s’ouvre et se ferme aux dates que fixe l’équipe du jeu. Tant qu’il est en cours, l’[Archive chromatique](/wiki/06-Items/Containers.md#chroma-archive) peut aussi donner deux collections de plus, **Santa** et **Evergreen**, faites chacune pour les huit vaisseaux qui portent un skin, et les quêtes propres à l’événement peuvent aussi les accorder. Quand l’événement se termine, l’Archive ne les donne plus ; ce que vous avez gagné reste à vous.
+
+| Collection | Vaisseaux | Rareté | Son aspect |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Épique | Une coque d’un blanc neige chaud avec des parties cramoisies, une lueur or et blanc et une étoile rouge |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Épique | Une coque noir verdâtre avec des parties vert feuille, une lueur dorée chaude et une guirlande de boules |
+
+Le rouge de Santa n’est que dans les parties et la coque d’Evergreen est presque noire : aucune des deux ne se prend pour la coque rouge d’un pirate ni pour la verte d’un soutien de Terra ([La couleur n’est pas l’identité](#colour-is-not-identity)).
+
+Cinq autres apparences accompagnent l’événement et se trouvent de la même façon dans l’Archive : les couleurs **Frost**, **Holly** et **Pine** (Peu commun ; avec elles la liste des couleurs passe à 27), la traînée **Candy** (Rare : deux rubans qui s’enroulent l’un autour de l’autre en deux teintes de la couleur, avec quelques étincelles) et l’aura **Flurry** (Rare : un anneau de lumière fin et une spirale pâle à deux bras, avec huit petites comètes qui tournent lentement en scintillant).
 
 ## La Garde-robe {#the-wardrobe}
 

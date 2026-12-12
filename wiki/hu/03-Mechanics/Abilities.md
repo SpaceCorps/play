@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: Képességek -->
 # Aktív hajóképességek {#active-ship-abilities}
 
 A képességek azok a gombok, amelyeket a harc hevében nyomsz meg: egy visszatérő pajzs, egy sebességlöket, hogy hatótávon kívülre kerülj, egy javítás, amikor a hajótestednek már alig van hátra. A hajód **képességfoglalataiba** szerelt **pajzsból, hajtóműből vagy Repair Drone-ból** származnak, és minél jobb az a tárgy, annál jobb a képesség. Arra a pillanatra valók, amikor szükséged van rájuk, nem arra, hogy minden töltődésnél megnyomd őket: mindegyik tíz-tizenöt másodpercig tart, aztán másfél-két percet pihen. Néhány [hajódizájnnak](/wiki/03-Mechanics/Ship-Designs.md) van még egy, a sajátja: lásd a [hajóképességeket](#ship-abilities).
 
-Az új pilóta eggyel indul: a kezdőcsomagban lévő **Repair Drone I** már be van szerelve a Protos képességfoglalatába, így az Emergency Repair gombja (`E`) az első perctől ott van. A csomag egy második Repair Drone I-e egy extrafoglalatban van: az magától, lassan javítja a hajótestet, és nem képesség (lásd: [Extrák](/wiki/06-Items/Extras.md#repair-drones)).
+Az új pilóta eggyel indul: a kezdőcsomagban lévő **Repair Drone I** már be van szerelve a Protos képességfoglalatába, így az Emergency Repair gombja (`E`, alapértelmezés szerint) az első perctől ott van. A csomag egy második Repair Drone I-e egy extrafoglalatban van: az magától, lassan javítja a hajótestet, és nem képesség (lásd: [Extrák](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@ Egy konfiguráció képességfoglalataiba **több pajzsot, hajtóművet vagy Rep
 
 ## A három képesség {#the-three-abilities}
 
-### Shield Surge (pajzsok), `Q` billentyű {#shield-surge-shields-key-q}
+### Shield Surge (pajzsok), `Q` (alapértelmezés szerint) billentyű {#shield-surge-shields-key-q}
 
 Tíz másodpercig a hajód pajzsa **javul**: a Surge a maximális pajzsod egy részét állítja vissza egyenletesen, a maximumig, soha azon túl. Nem gát, és nem változtatja meg, hogyan oszlanak meg a találatok; pajzsot ad vissza, és ami visszakerült, az marad. Nem áll le, ha eltalálnak (a szokásos újratöltés találat után 15 másodpercet vár; a Surge nem). Egy teli pajzsú hajónak keveset ér, ezért akkor nyomd meg, amikor a pajzs fogy. Az összeg sosem kevesebb a pajzsmag saját kapacitásának 60%-ánál, így egy kevés pajzzsal bíró hajó is valódi javítást kap (a maximumáig).
 
 - Biztonságos zóna védelme alatt és pajzs nélküli hajón nem indítható, hogy egy félrekattintás ne égesse el.
 - Az áthatoló rakéták továbbra is részben megkerülik a pajzsokat, mint mindig.
 
-### Afterburner (hajtóművek), `W` billentyű {#afterburner-engines-key-w}
+### Afterburner (hajtóművek), `W` (alapértelmezés szerint) billentyű {#afterburner-engines-key-w}
 
 A végső sebességedet megszorozza a rang bónuszával az időtartama alatt. Nem változtatja meg a fordulást, a célzást és a kapott sebzést: az időt távolsággá alakítja. Használd harc elhagyására, egy állomás- vagy portálgyűrű elérésére, vagy egy menekülő célpont utolérésére. Bárhol működik, a biztonságos zónákban is. Több hajtómű hosszabb ideig tartóvá teszi, nem gyorsabbá.
 
-### Emergency Repair (Repair Drone-ok), `E` billentyű {#emergency-repair-repair-drones-key-e}
+### Emergency Repair (Repair Drone-ok), `E` (alapértelmezés szerint) billentyű {#emergency-repair-repair-drones-key-e}
 
 A **maximális hajótestednek** egy részét gyógyítja **egyenletesen tíz másodperc alatt**, a maximum fölé soha. A találatok nem szakítják meg: vészképesség, és tűz alatt, a feketelyuk sugárzásában, álcázás alatt és EMP-ablakon belül is működik. Akkor ér véget, amikor letelik az idő, vagy a hajód megsemmisül. A pajzsodhoz nem nyúl, nem számít találatnak, és a lassú REP-javítást úgy hagyja, ahogy volt. Teli hajótestnél nem indítható.
 
 ## Hajóképességek {#ship-abilities}
 
-A tizennégy [hajódizájn](/wiki/03-Mechanics/Ship-Designs.md) közül tíznek van egy képessége, amely a dizájnhoz tartozik, nem egy tárgyhoz. **Nem foglal képességfoglalatot**, és semmit nem kell hozzá felszerelni: ott van, amíg a dizájnt repülöd. Saját gombja van, a negyedik a gyorssáv oszlopában, a billentyűje pedig az `F` (a beállításokban átállítható). Saját töltődése van, amely a többiekéhez hasonlóan megmarad: a konfigurációváltás, az ugrás és a kijelentkezés nem nullázza, és a megsemmisült hajó minden képességgel készen kezdi a következő repülést.
+A tizennégy [hajódizájn](/wiki/03-Mechanics/Ship-Designs.md) közül tíznek van egy képessége, amely a dizájnhoz tartozik, nem egy tárgyhoz. **Nem foglal képességfoglalatot**, és semmit nem kell hozzá felszerelni: ott van, amíg a dizájnt repülöd. Saját gombja van, a negyedik a gyorssáv oszlopában, a billentyűje pedig az `F` (alapértelmezés szerint) (a beállításokban átállítható). Saját töltődése van, amely a többiekéhez hasonlóan megmarad: a konfigurációváltás, az ugrás és a kijelentkezés nem nullázza, és a megsemmisült hajó minden képességgel készen kezdi a következő repülést.
 
 | Képesség | Dizájn | Mit csinál | Tartam | Töltődés |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@ A tizennégy [hajódizájn](/wiki/03-Mechanics/Ship-Designs.md) közül tíznek 
 - **Channel Shield.** Ugyanez a kapcsolat pajzzsal: másodpercenként 150 000 pajzs a másik hajónak és 30 000 neked, 5 másodpercig, és ezen felül mindkét hajó másodpercenként visszakapja a saját maximális pajzsának egy részét: a Miyuki III-nál 3%-ot, a IV-nél 4%-ot, az V-nél 5%-ot, így a Miyuki V 5 másodperces kapcsolata a pontokon felül összesen minden maximum 25%-át pótolja. A pontok és a hányad minden szerver-tickkel érkeznek, mint a Channel Heal hajóteste. Soha nem a maximális pajzs fölé. A Miyuki V-nél 120 helyett 80 másodpercig pihen. A Gyógyításod a pontjait és a maximális pajzsból vett hányadát is erősíti, és ugyanúgy ér véget.
 - **Revive.** Ha a csoportod vagy a vállalatod egy pilótája megsemmisül, a hajója 30 másodpercig lerobbant hajóként marad a térképen: te látod a nevével és a hátralévő másodpercekkel, senki más nem, és semmi sem lőhet rá, sem zárolhatja. Kattints rá a kiválasztásához (ha választás nélkül nyomod meg, a legközelebbit veszi), és nyomd meg a Revive-ot 600 egységen belül, aztán maradj 10 másodpercig ezen a hatótávon belül. Egy rád mért találat, egy EMP, a hatótávból való kilépés, a saját megsemmisülésed vagy a 30 másodperc lejárta megszakítja; a megszakított Revive csak 3 másodpercet pihen. Ha sikerül, a pilóta ott van újra, ahol meghalt, a hajótestének 30%-ával, pajzs nélkül és az újraéledés védelmével, a Revive pedig ettől a pillanattól 120 másodpercet pihen. Nem ad tapasztalatot és becsületet, a Gyógyítás készséged nem hat rá, és aki újraéledést választ, az lemond róla. Minden térképen működik, kivéve a szóló kaput: a klán dungeonben a pilóta újra bent van a menetben anélkül, hogy újrabelépést számolnának, a [Deep Void](/wiki/03-Mechanics/Deep-Void.md) térképén pedig ott marad, ahol meghalt, és senki nem fizeti ki újra az átkelést (akit senki nem éleszt fel, az a bázisára kerül, mint eddig). Csak olyan pilótának működik, akinek a játéka naprakész.
 
-A **Miyuki** támogató hajó, nem variáns, és legfeljebb négyet hordoz ezek közül: a Heal Podját az `F` gombon, a Channel Healt a II. szinttől a `D` gombon, a Channel Shieldet a III. szinttől az `S` gombon, és minden szinten a Revive-ot, mindig az utolsó gombként: az I. szinten a `D`, a II. szinten az `S`, a III. szinttől pedig a mínusz `-` billentyű. A második és a további gombjai külön oszlopban állnak az első bal oldalán, mindegyiknek saját újratöltési ideje van. A kapcsolathoz a nyomáskor kijelölt hajó kell; a játék nem választ helyetted. A **Storm RECON** hármat hordoz: a Chameleont az `F` gombon, a Targetet és a Slow-t pedig külön oszlopban; ezekhez kijelölt vagy célzott ellenséges hajó kell.
+A **Miyuki** támogató hajó, nem variáns, és legfeljebb négyet hordoz ezek közül: a Heal Podját az `F` (alapértelmezés szerint) gombon, a Channel Healt a II. szinttől a `D` gombon, a Channel Shieldet a III. szinttől az `S` gombon, és minden szinten a Revive-ot, mindig az utolsó gombként: az I. szinten a `D`, a II. szinten az `S`, a III. szinttől pedig a mínusz `-` billentyű. A második és a további gombjai külön oszlopban állnak az első bal oldalán, mindegyiknek saját újratöltési ideje van. A kapcsolathoz a nyomáskor kijelölt hajó kell; a játék nem választ helyetted. A **Storm RECON** hármat hordoz: a Chameleont az `F` gombon, a Targetet és a Slow-t pedig külön oszlopban; ezekhez kijelölt vagy célzott ellenséges hajó kell.
 
 Egy **EMP**, amely a közeledben robban, 5 másodpercre lezárja a gombot: a megnyomást visszautasítják, és semmilyen töltődés nem indul. A már futó képesség megy tovább, a Chameleon pedig rejtve marad. A többi pilóta is látja ezeket a képességeket: csíkot a Blink mögött, piros gyűrűt és vonalakat a Focus Fire által kényszerített hajókhoz, a Chameleont pedig csak szellemként a saját vállalata. Egy EMP, amely téged vagy a hajót találja el, amellyel össze vagy kapcsolva, szintén megszakít egy kapcsolatot.
 
@@ -100,18 +100,18 @@ Egy képesség ereje a **saját hajód számának egy része** (maximális pajzs
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Képesség | Rang | Tárgy | Erő (egy modul) | Tartam | Töltődés | Aktív |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | a maximális pajzsod 18%-át állítja vissza | 10 mp | 120 mp | 8,3% |
-| **Shield Surge** | II | Basic Shield Core | a maximális pajzsod 36%-át állítja vissza | 10 mp | 105 mp | 9,5% |
-| **Shield Surge** | III | Heavy Shield Core | a maximális pajzsod 60%-át állítja vissza | 10 mp | 90 mp | 11,1% |
-| **Afterburner** | I | Engine I | +20% sebesség | 15 mp | 120 mp | 12,5% |
-| **Afterburner** | II | Engine II | +30% sebesség | 15 mp | 105 mp | 14,3% |
-| **Afterburner** | III | Engine III | +40% sebesség | 15 mp | 90 mp | 16,7% |
-| **Emergency Repair** | I | Repair Drone I | a maximális hajótested 12%-át gyógyítja | 10 mp | 120 mp | 8,3% |
-| **Emergency Repair** | II | Repair Drone II | a maximális hajótested 15%-át gyógyítja | 10 mp | 105 mp | 9,5% |
-| **Emergency Repair** | III | Repair Drone III | a maximális hajótested 19,2%-át gyógyítja | 10 mp | 90 mp | 11,1% |
-| **Emergency Repair** | IV | Repair Drone IV | a maximális hajótested 24%-át gyógyítja | 10 mp | 75 mp | 13,3% |
+| Képesség | Rang | Tárgy | Erő (egy modul) | Tartam | Töltődés | Flux | Aktív |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | a maximális pajzsod 18%-át állítja vissza | 10 mp | 120 mp | 38 | 8,3% |
+| **Shield Surge** | II | Basic Shield Core | a maximális pajzsod 36%-át állítja vissza | 10 mp | 105 mp | 38 | 9,5% |
+| **Shield Surge** | III | Heavy Shield Core | a maximális pajzsod 60%-át állítja vissza | 10 mp | 90 mp | 38 | 11,1% |
+| **Afterburner** | I | Engine I | +20% sebesség | 15 mp | 120 mp | 28 | 12,5% |
+| **Afterburner** | II | Engine II | +30% sebesség | 15 mp | 105 mp | 28 | 14,3% |
+| **Afterburner** | III | Engine III | +40% sebesség | 15 mp | 90 mp | 28 | 16,7% |
+| **Emergency Repair** | I | Repair Drone I | a maximális hajótested 12%-át gyógyítja | 10 mp | 120 mp | 38 | 8,3% |
+| **Emergency Repair** | II | Repair Drone II | a maximális hajótested 15%-át gyógyítja | 10 mp | 105 mp | 38 | 9,5% |
+| **Emergency Repair** | III | Repair Drone III | a maximális hajótested 19,2%-át gyógyítja | 10 mp | 90 mp | 38 | 11,1% |
+| **Emergency Repair** | IV | Repair Drone IV | a maximális hajótested 24%-át gyógyítja | 10 mp | 75 mp | 38 | 13,3% |
 
 Egy konfiguráción belül több azonos fajtájú modul esetén a legalacsonyabb rangú szabja meg a fenti erőt és töltődést, minden további pedig ennek 50%-át adja hozzá.
 
@@ -136,7 +136,7 @@ Az Engine II-t, valamint a III. rangú pajzsokat és hajtóműveket (a Heavy Shi
 
 ## Pilótakészségek {#pilot-skills}
 
-A [pilótakészségeid](/wiki/03-Mechanics/Pilot-Skills.md) közül négy változtatja meg, hogyan futnak a képességek, a hajód típusának `F` képességét is beleértve:
+A [pilótakészségeid](/wiki/03-Mechanics/Pilot-Skills.md) közül négy változtatja meg, hogyan futnak a képességek, a hajód típusának `F` (alapértelmezés szerint) képességét is beleértve:
 
 - A **Reflexek** hamarabb leteltetik a töltődést, szintenként egy kicsit jobban. A töltődés továbbra is akkor indul, amikor megnyomod, és magában foglalja a képesség időtartamát.
 - A **Taktika** hosszabb ideig tartóvá teszi a képességet. Egy Shield Surge vagy egy Emergency Repair a hosszabb idő alatt is ugyanannyi pontot ad másodpercenként, vagyis összesen többet pótol, egy Afterburner pedig tovább fut. A töltődés nem nő vele együtt, így a képesség vége utáni várakozás rövidebb lesz.
@@ -147,7 +147,7 @@ Az egyes szintek értékei a [Pilótakészségek](/wiki/03-Mechanics/Pilot-Skill
 
 ## Billentyűk és gombok {#keys-and-buttons}
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair és `F` a hajód dizájnjának képessége; a Miyukin ezekhez még a `D` Channel Heal, az `S` Channel Shield és utolsóként a Revive jön (a `D` vagy az `S` gombon, amíg kevesebb gombja van, a III. szinttől pedig a mínusz `-` billentyűn; mind átállítható a beállításokban). Mindegyik gomb csak akkor jelenik meg a gyorssáv mellett, ha a konfigurációdban megvan az a képesség (a hajód képességeinek gombjai, ha a repült hajónak vannak ilyenek), így egy új pilóta `E` gombja az első perctől ott van. Az ikonja körüli gyűrű megmutatja, hol tart a képesség: teljes a képesség színében, amikor kész, fogy a hátralévő másodpercekkel, amíg fut (az Emergency Repair is, most, hogy tíz másodperc alatt gyógyít), és újra telik, amíg töltődik, közepén a hátralévő másodpercekkel. Több modul halmozása a jelét (`x2`, `x3`) viseli a gomb sarkában. Az Emergency Repair gombja halvány, amíg a hajótested teli van, a Shield Surge gombja pedig a pajzs nélküli hajón. Vidd az egeret egy gomb fölé a hajódon érvényes számokért, a halmozást beszámítva (például *Afterburner II x2: +30% sebesség 22,5 mp-ig*), és, amíg egy Surge vagy egy javítás fut, azért, hogy másodpercenként mennyit ad, és mennyi van még hátra.
+Alapértelmezés szerint: `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair és `F` a hajód dizájnjának képessége; a Miyukin ezekhez még a `D` Channel Heal, az `S` Channel Shield és utolsóként a Revive jön (a `D` vagy az `S` gombon, amíg kevesebb gombja van, a III. szinttől pedig a mínusz `-` billentyűn; mind átállítható a beállításokban). Mindegyik gomb csak akkor jelenik meg a gyorssáv mellett, ha a konfigurációdban megvan az a képesség (a hajód képességeinek gombjai, ha a repült hajónak vannak ilyenek), így egy új pilóta `E` gombja az első perctől ott van. Az ikonja körüli gyűrű megmutatja, hol tart a képesség: teljes a képesség színében, amikor kész, fogy a hátralévő másodpercekkel, amíg fut (az Emergency Repair is, most, hogy tíz másodperc alatt gyógyít), és újra telik, amíg töltődik, közepén a hátralévő másodpercekkel. Több modul halmozása a jelét (`x2`, `x3`) viseli a gomb sarkában. Az Emergency Repair gombja halvány, amíg a hajótested teli van, a Shield Surge gombja pedig a pajzs nélküli hajón. Vidd az egeret egy gomb fölé a hajódon érvényes számokért, a halmozást beszámítva (például *Afterburner II x2: +30% sebesség 22,5 mp-ig*), és, amíg egy Surge vagy egy javítás fut, azért, hogy másodpercenként mennyit ad, és mennyi van még hátra.
 
 ## A hangárban {#in-the-hangar}
 

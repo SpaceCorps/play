@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a9baa0c1461e16df -->
+<!-- wiki-i18n source: 36f074030a153dcb -->
 <!-- wiki-i18n title: Server -->
 # Server {#servers}
 
@@ -66,6 +66,10 @@ Ein Server kann außerdem eine **Ersatzroute** haben, eine zweite Adresse dessel
 ## Mein Schiff nach Hause holen {#bring-my-ship-home}
 
 Wenn du das Spiel schließt, während du von einem Regionalserver aus fliegst, kann dein Schiff noch auf seinem Flug sein, wenn du in die Station zurückkehrst. Die Station sagt dann **Dein Schiff fliegt noch auf einem anderen Server**, und die Schaltfläche **Mein Schiff nach Hause holen** beendet diesen Flug und holt das Schiff nach Hause, damit die Station wieder funktioniert.
+
+## Die Arena und die anderen Server {#the-arena-and-the-other-servers}
+
+[Arena](/wiki/03-Mechanics/Arena.md)-Kämpfe laufen auf dem Heimserver und auf den regionalen Servern. Das Trainingsformular hat eine Zeile **Server**, eine Einladung nennt ihren Server, und der Wettkampf paart Piloten innerhalb ihrer eigenen Region (nach 60 Sekunden darf eine Suche auch in der nächsten Region schauen, und das Angebot zeigt den Server und deine Verzögerung, bevor du annimmst). Die Arcade und Turniere laufen nur auf dem Heimserver. Wertungen, Belohnungen und Wiederholungen werden zu Hause aufbewahrt. Bei einem Flug auf einem regionalen Server ist der Arena-Knopf abgedunkelt. Schließt sich dein Spiel während eines Kampfs auf einem regionalen Server, bietet die Arena-Seite eine Weile **Zurück in den Kampf** an.
 
 ## Updates und der Wipe {#updates-and-the-wipe}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Contenedores -->
 # Contenedores {#containers}
 
@@ -28,9 +28,12 @@ Los contenedores te llegan de estas formas:
 - Como recompensa por tu rango en el reinicio
 - En el calendario de inicio de sesión
 - Por logros
+- En eventos
 - Con cada 30 días de Premium: 5 archivos cromáticos, que solo contienen aspectos
 
 <!-- containers-sources:end -->
+
+Los Chroma Archives también llegan con el [Pase de temporada](/wiki/03-Mechanics/Season-Pass.md).
 
 ## Los cinco contenedores {#the-five-containers}
 
@@ -501,7 +504,7 @@ Dos cosas de antes sí cuentan. El contador de la garantía pasa de una apertura
 
 <!-- containers-draw:end -->
 
-**Cada apertura queda registrada** con su semilla (el número aleatorio que usó el servidor), los números que sacó, el hash de la tabla de la que sacó y los premios que tu inventario retiró del sorteo. Puedes leerlos en **Detalles** dentro de **Historial** en la página Contenedores.
+**Cada apertura queda registrada** con su semilla (el número aleatorio que usó el servidor), los números que sacó, el hash de la tabla de la que sacó y los premios que tu inventario retiró del sorteo. Puedes leerlos en **Detalles** dentro de **Historial** en la página Contenedores. Si un premio de un evento en marcha estaba en el sorteo (los aspectos del Evento de Invierno en el Archivo cromático), el hash registrado va seguido de `@` y del id del evento; un hash sin `@` corresponde a un sorteo sin premios de evento. Un premio que queda fuera del sorteo solo porque su evento no está en marcha no cuenta entre los que retiró tu inventario.
 
 **Puedes comprobar una tú mismo.** La herramienta `scripts/containers-verify.py` del código fuente del juego lee la tabla y los detalles de una apertura y dice si la categoría, el premio y la elección se deducen de la semilla. El método es corto:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Cada probabilidad de esta página es la tabla del servidor del juego. Cuando cam
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Versión de la tabla**: 3
-- **Hash de la tabla (primeros 12 caracteres)**: `021010fd5dfe`
+- **Versión de la tabla**: 4
+- **Hash de la tabla (primeros 12 caracteres)**: `b73bb815820e`
 
 Qué cambió:
 
+- Versión 4: Archivo cromático: siete aspectos de invierno (las colecciones Santa y Evergreen, los colores Frost, Holly y Pine, el efecto de estela Candy y el aura Flurry) solo pueden salir mientras el evento de invierno está activo; sin ningún evento activo el sorteo es exactamente el de la versión 3, y todas las tablas de esta página son ese sorteo. Mientras el evento está activo, el grado Poco común tiene 17 aspectos en lugar de 14, el grado Raro 10 en lugar de 8 y el grado Épico 14 en lugar de 12, así que cada uno es algo menos probable; la probabilidad de cada grado no cambia. Los Archivos cromáticos de las misiones del evento son los mismos contenedores que cualquier otro: vengan de donde vengan, los aspectos de invierno están dentro mientras el evento está activo.
 - Versión 3: Premios nuevos. Crisol de la fundición: Laser Optics I (400 partes), Laser Optics II (150), Auto-Rocket CPU (150) y Rocket Launcher II (20). Bóveda de especímenes y Gradilla de reactivos: filas de Echo Shard, Lattice Shard y Heartshard, y los objetos 1 Day Premium Voucher, 7 Day Premium Voucher y 30 Day Premium Voucher (250, 60 y 20 partes en cada uno). Archivo cromático: las cuatro auras de agujero negro se suman a los aspectos míticos. Las partes son sobre 100.000. Las demás filas de una categoría cedieron, en proporción, las partes que ocupan las filas nuevas, así que no cambió ninguna probabilidad de categoría ni de nave.
 - Versión 2: Cilindro de sondeo: las cuatro pilas comunes son más pequeñas. Reinforced Hull Plate de 1.300 a 100, Ship Fragment de 9.000 a 1.000, Power Core de 450 a 20, Regular Cluster Chunk de 4 a 2. No ha cambiado la probabilidad de ningún premio ni de ninguna categoría.
 - Versión 1: La primera tabla publicada.

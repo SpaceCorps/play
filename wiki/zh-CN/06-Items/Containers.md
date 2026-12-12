@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: 容器 -->
 # 容器 {#containers}
 
@@ -28,9 +28,12 @@
 - 作为重置时军衔的奖励
 - 在登录日历中
 - 作为成就奖励
+- 在活动中
 - 每 30 天的高级会员：5 个只含外观的色彩档案库
 
 <!-- containers-sources:end -->
+
+Chroma Archive 也可以从[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)获得。
 
 ## 五种容器 {#the-five-containers}
 
@@ -501,7 +504,7 @@
 
 <!-- containers-draw:end -->
 
-**每次开启都会被记录**，包括它的种子（服务器所用的随机数）、抽到的数、所抽取的表的哈希，以及你已拥有的东西从抽取中去掉的奖励。你可以在容器页面的**记录**里的**详情**下读到它们。
+**每次开启都会被记录**，包括它的种子（服务器所用的随机数）、抽到的数、所抽取的表的哈希，以及你已拥有的东西从抽取中去掉的奖励。你可以在容器页面的**记录**里的**详情**下读到它们。 如果某个进行中活动的奖励在抽取之内（例如色彩档案库中的冬季活动外观），记录的哈希后面会跟着 `@` 和该活动的 ID；没有 `@` 的哈希对应的抽取中没有活动奖励。仅因其活动未进行而不在抽取中的奖励，不算在你已拥有的东西去掉的奖励之内。
 
 **你也可以自己核对一次。** 游戏源码中的工具 `scripts/containers-verify.py` 会读取表和一次开启的详情，并告诉你等级、奖励和选择是否由种子推出。方法很短：
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **表的版本**：3
-- **表的哈希（前 12 个字符）**：`021010fd5dfe`
+- **表的版本**：4
+- **表的哈希（前 12 个字符）**：`b73bb815820e`
 
 更改内容：
 
+- 版本 4：色彩档案库：七种冬季外观（Santa 和 Evergreen 系列、Frost、Holly 和 Pine 颜色、Candy 尾焰效果以及 Flurry 光环）只会在冬季活动进行期间掉落；没有活动进行时，抽取与第 3 版完全相同，本页的所有表格都是这种抽取。活动进行期间，优秀等级的外观由 14 种变为 17 种，稀有等级由 8 种变为 10 种，史诗等级由 12 种变为 14 种，因此每一种都稍微少见一些；各等级本身的概率不变。活动任务给出的色彩档案库与其他档案库是同样的箱子：无论来源如何，活动进行期间冬季外观都在其中。
 - 版本 3：新奖品。铸造坩埚：Laser Optics I（400 份）、Laser Optics II（150）、Auto-Rocket CPU（150）和 Rocket Launcher II（20）。标本库和试剂架：Echo Shard、Lattice Shard 和 Heartshard 的条目，以及 1 Day Premium Voucher、7 Day Premium Voucher 和 30 Day Premium Voucher（各 250、60、20 份）。色彩档案库：四个黑洞光环加入神话外观。份数以 100,000 为总数。同一等级的其他条目按比例让出了新条目占用的份数，因此任何等级的概率和飞船概率都没有变化。
 - 版本 2：勘测罐：四个普通奖励的数量变少了。Reinforced Hull Plate 从 1,300 个减到 100 个，Ship Fragment 从 9,000 个减到 1,000 个，Power Core 从 450 个减到 20 个，Regular Cluster Chunk 从 4 个减到 2 个。任何奖励和等级的几率都没有改变。
 - 版本 1：首次公布的表。

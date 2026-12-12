@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Buraco negro -->
 # O buraco negro {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 No exato centro do Setor de perigo 4 (`DS-4`, o centro da zona PvP), um buraco negro paira na escuridão. Ele é o mesmo em todos os mundos (Alpha, Beta e Gamma), em todos os dias da temporada, inclusive durante o Protocolo de Paz. Ele leva o que chega perto demais e devolve uma única coisa: [Dark Matter](#dark-matter), por um foguete N.I.K.E. disparado nele. O caminho inteiro, da pesquisa à plate, está em [Dark Matter e Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). Nas últimas 72 horas antes do [reset do universo](/wiki/03-Mechanics/Wipe-Timeline.md) de cada temporada, ele cresce até 1,8 vez o seu tamanho ([Crescimento antes do reset](#growing-before-the-wipe)); todo o resto desta página vale para o seu tamanho normal.
+
+Durante o evento de inverno, o buraco negro é desenhado como uma bola de neve gigante. Só a aparência muda: a atração, a radiação, os anéis, os avisos e o ponto sem retorno são os do buraco negro, exatamente como descrito nesta página.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

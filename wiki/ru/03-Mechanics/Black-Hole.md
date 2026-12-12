@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Чёрная дыра -->
 # Чёрная дыра {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 Точно в середине Опасного сектора 4 (`DS-4`, центра PvP-зоны) в темноте висит чёрная дыра. Она одинакова в каждом мире (Alpha, Beta и Gamma) и в каждый день сезона, в том числе при Мирном протоколе. Она забирает всё, что подходит слишком близко, и возвращает одно: [Dark Matter](#dark-matter) за ракету N.I.K.E., запущенную в неё. Весь путь от исследования до пластины описан на странице [Dark Matter и Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md). В последние 72 часа перед [вайпом вселенной](/wiki/03-Mechanics/Wipe-Timeline.md) каждого сезона она вырастает в 1,8 раза ([Рост перед вайпом](#growing-before-the-wipe)); всё остальное на этой странице относится к её обычному размеру.
+
+Во время зимнего события чёрная дыра рисуется как гигантский снежок. Меняется только картинка: притяжение, радиация, кольца, предупреждения и точка невозврата остаются настоящими, чёрной дыры, ровно как описано на этой странице.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

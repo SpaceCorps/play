@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Inventaire -->
 # Inventaire et équipement {#inventory-equipment}
 
@@ -58,3 +58,7 @@ Les munitions laser sont une ressource consommable.
 - Les munitions s’empilent dans votre inventaire.
 - Vous pouvez changer de munitions laser actives via la barre rapide de votre HUD.
 - Les munitions de meilleure qualité apportent des multiplicateurs de dégâts (p. ex. standard x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4 ; les munitions Antimatter, Dark Matter et Siphon Battery II de la 0.5.0 se fabriquent uniquement et figurent dans la liste avec les autres munitions). La Siphon Battery inflige des dégâts x1 aux boucliers uniquement et les ajoute à votre bouclier.
+
+## Cadenas et filtres {#padlocks-and-filters}
+
+Survolez un objet seul et appuyez sur le bouton **cadenas** pour le verrouiller : il ne peut alors être ni vendu, ni mis en vente aux enchères, ni consommé tant que vous n’avez pas retiré le cadenas. Les objets d’un [équipement](/wiki/03-Mechanics/Loadouts.md) sont aussi verrouillés, et une marque sur la tuile dit pourquoi. Les munitions, roquettes et ressources viennent en piles et ne peuvent pas recevoir de cadenas. Les puces **Tous**, **Verrouillés**, **Dans un équipement**, **Cadenas** et **Libres**, les menus de rareté et de palier de forge, **Comparer** et les **Filtres** enregistrés restreignent la liste.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ Den öppna porten är en mekanism som tar med alla nära den, inte en portal som
 - **Saker som lyser** syns på långt håll: Void Blooms, Lyktor, Last Light, Seed, Anglerns bete, gravitationssänkorna i Maw, Leviathans ögon. Det inget ljus visar ritas inte: inget skepp, inget namn, ingen hälsostapel.
 - **Servern bestämmer.** Det inget ljus visar skickas inte ens till ditt spel, så mörkret är rättvist i PvP.
 - **En låst utomjording utanför skärmen.** Om en utomjording du har låst på är upplyst men ligger utanför skärmen pekar en röd pil vid skärmens kant mot den, med dess namn och avstånd. Den visar bara det ditt spel redan har: en utomjording som inget ljus visar ritas fortfarande inte, och ett lås på den släpper fortfarande efter 3 sekunder.
-- **Flyga mörk.** Tryck **0** för att släcka ditt ljus: andra piloter ser dig bara när ett annat ljus faller på dig, och du ser bara det som lyser. Att skjuta tänder ditt ljus igen i 5 sekunder. I mörkret utan ditt ljus växer din Rädsla en och en halv gång så fort.
+- **Flyga mörk.** Tryck **0** (som standard) för att släcka ditt ljus: andra piloter ser dig bara när ett annat ljus faller på dig, och du ser bara det som lyser. Att skjuta tänder ditt ljus igen i 5 sekunder. I mörkret utan ditt ljus växer din Rädsla en och en halv gång så fort.
 - **Kartan är dimma.** `DV-1` består av 2 304 rutor på 2 000 enheter, svarta tills ditt ljus hittar dem; det du hittar är ditt för alltid. Galaxkartan visar hur mycket du har utforskat (**Utforskat 37 %**).
 
 ### Ljus och väggar {#light-and-walls}

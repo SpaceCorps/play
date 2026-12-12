@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Feketelyuk -->
 # A feketelyuk {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 A Veszélyes szektor 4 (`DS-4`, a PvP-zóna központja) pontos közepén egy feketelyuk lebeg a sötétben. Minden világban ugyanolyan (Alpha, Beta és Gamma), a szezon minden napján, a Békeprotokoll idején is. Elnyel mindent, ami túl közel kerül, és egyetlen dolgot ad vissza cserébe: [Dark Mattert](#dark-matter), a beléje lőtt N.I.K.E. rakétáért. A teljes utat a kutatástól a plate-ig a [Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md) írja le. Minden szezon [univerzum-wipe-ja](/wiki/03-Mechanics/Wipe-Timeline.md) előtti utolsó 72 órában az 1,8-szeresére nő ([A wipe előtt nő](#growing-before-the-wipe)); ezen az oldalon minden más a normál méretére vonatkozik.
+
+A téli esemény alatt a feketelyuk óriási hógolyóként jelenik meg. Csak a képe változik: a vonzás, a sugárzás, a gyűrűk, a figyelmeztetések és a nincs visszaút pontja a feketelyuké, pontosan úgy, ahogy ezen az oldalon le van írva.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

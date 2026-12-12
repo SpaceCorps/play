@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Stagioni e ricompense -->
 # Stagioni e ricompense {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ Il grado che hai nell’istante del reset ti paga:
 I gradi più alti ricevono anche un **look** ([Look di stagione](#season-looks)).
 
 Un grado paga anche **contenitori di bottino** in base al suo livello e un **titolo di stagione**.
+
+Il [Pass stagionale](/wiki/03-Mechanics/Season-Pass.md) dà ricompense proprie nel corso della stagione, per le missioni che voli e non per il tuo grado.
 
 Le ricompense vengono pagate **dopo** i tetti, quindi non vengono mai tagliate. Vengono pagate una volta per reset.
 
@@ -102,6 +104,10 @@ La scheda ti propone anche di scegliere il tuo prossimo mondo, se non l’hai an
 ## La cronologia delle tue stagioni {#season-history}
 
 **Stagione › Progressione** tiene una riga per ogni reset che hai volato, la più recente per prima: il numero e le date della stagione, il tuo grado e la tua posizione (12 / 88), i tuoi punti PvE e, in una finestra larga, i tuoi punti PvP, i livelli saliti e gli abbattimenti. Un clic su una riga ne apre il dettaglio con i crediti e il Thulium che hai conservato e perso, le tue ricompense e i tuoi numeri, e **Apri rapporto** riporta il Rapporto di stagione di quella stagione. I reset precedenti a questa pagina compaiono come una riga ciascuno, sotto “Reset precedenti”.
+
+## Stagioni dell’Arena {#arena-seasons}
+
+Anche la stagione classificata dell’Arena finisce con il wipe, e anch’essa paga: un premio per il miglior rango Competitivo che detieni allora, se hai finito i piazzamenti. Sono crediti che crescono con il livello, un contenitore di bottino da Cataclysite e Quorvium e un titolo per Leviathan, e si aggiunge alle ricompense qui sopra, con tetti propri. Il Rapporto di stagione lo mostra. Poi la tua valutazione torna a metà strada verso 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## I tetti {#the-caps-and-your-rewards}
 

@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: 블랙홀 -->
 # 블랙홀 {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 위험 섹터 4(`DS-4`, PvP 구역의 중심) 한가운데에는 어둠 속에 블랙홀이 떠 있습니다. 모든 월드(Alpha, Beta, Gamma)에서, 평화 프로토콜 기간을 포함해 시즌의 모든 날에 똑같이 존재합니다. 블랙홀은 너무 가까이 다가온 것을 모두 삼키지만, 단 하나는 돌려줍니다. 바로 블랙홀에 N.I.K.E. 로켓을 쏘았을 때 나오는 [Dark Matter](#dark-matter)입니다. 연구에서 플레이트까지의 전체 과정은 [Dark Matter와 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)에 있습니다. 각 시즌의 [우주 초기화](/wiki/03-Mechanics/Wipe-Timeline.md) 72시간 전부터 블랙홀은 원래 크기의 1.8배까지 커집니다([초기화 전의 성장](#growing-before-the-wipe)). 이 문서의 나머지 내용은 모두 평소 크기 기준입니다.
+
+겨울 이벤트 동안 블랙홀은 거대한 눈덩이로 그려집니다. 바뀌는 것은 모습뿐입니다. 인력, 방사선, 고리, 경고, 귀환 불능 지점은 모두 블랙홀 그대로이며 이 페이지에 설명된 것과 같습니다.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

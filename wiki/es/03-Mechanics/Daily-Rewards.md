@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Recompensas diarias -->
 # Recompensas diarias {#daily-rewards}
 
@@ -123,3 +123,4 @@ Una temporada nueva es un calendario nuevo. En el [Reinicio](/wiki/03-Mechanics/
 - Los regalos, los números y el margen de gracia se fijan en el servidor del juego y pueden cambiar con una actualización; la pestaña Calendario muestra siempre los vigentes.
 - Un servidor de juego anterior a las Recompensas diarias no tiene calendario, y la tarjeta y la pestaña siguen ocultas. Un administrador también puede desactivar el calendario; lo que recogiste sigue recogido.
 - Cada calendario nuevo se prepara antes del reinicio, para que los administradores del juego puedan revisarlo antes de que empiece y cambiar un regalo que esté mal.
+- El [Pase de temporada](/wiki/03-Mechanics/Season-Pass.md) es otra cosa: cuenta las misiones que vuelas, no los días que pulsas Recoger.

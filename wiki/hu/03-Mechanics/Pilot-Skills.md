@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Pilótakészségek -->
 # Pilótakészségek {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; készségek; pilótakészségek; készségfa; tapasztalat; szintlépés; értékek; attribútumok; tömeg; szívósság; reflexek; ösztön; lézertechnika; rakétatechnika; antianyag; lövészet; szabotázs; kitérés; taktika; sugárzásvédelem; hajtóműelmélet; tudomány; kitermelés; logisztika; gyártás; kereskedelem; óránkénti plafon; raktér; shields tech; shield absorption; pajzstechnika -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; készségek; pilótakészségek; készségfa; tapasztalat; szintlépés; értékek; attribútumok; tömeg; szívósság; reflexek; ösztön; lézertechnika; rakétatechnika; antianyag; lövészet; szabotázs; kitérés; taktika; sugárzásvédelem; hajtóműelmélet; tudomány; kitermelés; logisztika; gyártás; kereskedelem; óránkénti plafon; raktér; shields tech; shield absorption; pajzstechnika; elágazás; képességelágazások; összegzés -->
 
-A pilótádnak van egy **készségfája**: olyan értékek halmaza, amelyek attól lépnek szintet, amit csinálsz. Harcolj, és nő a Lézertechnikád és a Szívósságod; gyűjts a Skylabodból, és nő a Kitermelésed. Minden szint egy kis, tartós buffot ad valamire, amit amúgy is csinálsz, és semmit sem költesz el, semmit sem választasz: nincs elosztandó pont, és nincs mit újraosztani. Azt fejleszted, amit használsz.
+A pilótádnak van egy **készségfája**: olyan értékek halmaza, amelyek attól lépnek szintet, amit csinálsz. Harcolj, és nő a Lézertechnikád és a Szívósságod; gyűjts a Skylabodból, és nő a Kitermelésed. Minden szint egy kis, tartós buffot ad valamire, amit amúgy is csinálsz. Nincs elosztandó pont: az egyetlen, amit választasz, egy [képességelágazás](#skill-forks) bizonyos szinteken. Azt fejleszted, amit használsz.
 
 A fa **a tiéd**, nem egy hajóé. Minden hajónak, amelyet vezetsz, megvannak a szintjeid, a holnap vásárolt hajónak is, és a szintek minden wipe-on át megmaradnak ([mi marad meg](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Az új pilóta nem teljes erejű. Az 1. szinten a lézer és a rakéta kevesebb 
 
 ## Az értékek {#the-stats}
 
-Az értékek kétfélék. Az **attribútumok** (Tömeg, Szívósság, Reflexek és Ösztön) a pilóta alapjai. A **készségek** öt csoportban vannak, és mindegyiket egy attribútum irányítja, amelyet a táblázatok zárójelben neveznek meg: egy készség XP-je az attribútumát is táplálja, a magas attribútum pedig gyorsabban edzi a készségeit ([hogyan fizet az XP](#how-xp-is-paid)). A nevek a játék Pilótakészségek oldalának nevei.
+Az értékek kétfélék. Az **attribútumok** (Tömeg, Szívósság, Reflexek és Ösztön) a pilóta alapjai. A **készségek** öt csoportban vannak, és mindegyiket egy attribútum irányítja, amelyet a táblázatok zárójelben neveznek meg: egy készség XP-je az attribútumát is táplálja, a magas attribútum pedig gyorsabban edzi a készségeit ([hogyan fizet az XP](#how-xp-is-paid)). A nevek a játék Pilótakészségek oldalának nevei. A négy attribútum a Fluxodat is táplálja: a szintjeik átlaga adja meg, mekkora a Flux-készleted, és milyen gyorsan töltődik újra.
 
 A táblázatok minden buffot az 1. és az utolsó szinten adnak meg; közöttük a buff egyenesen nő. A **szorzó** megszoroz egy számot: az 1 fölötti nagyobbá, az 1 alatti kisebbé teszi. A legtöbb buff a hajód egy számát változtatja, és annak a számnak a tooltipjében, amelyet egy készség mozdított, van egy sor, amely megmondja, mennyi jön belőle a készségeidből.
 
@@ -202,6 +202,55 @@ Egy szint több XP-be kerül, mint az előző, egy rögzített aránnyal, így a
 
 <!-- skills-curve:end -->
 
+## Képességelágazások {#skill-forks}
+
+Egyes szinteken egy érték **elágazást** kínál: választást két kis külön bónusz, az A és a B oldal között. A bónusz ahhoz adódik, amit az érték szintjei már adnak, és semmit sem vált le belőle. Az elágazások a tieid, mint a szintek: minden hajóban hatnak, és a wipe nem nyúl hozzájuk.
+
+A **Pilótakészségek** oldalon választhatod ki őket. Nyiss meg egy értéket, és az elágazásai a részleteknél vannak, vagy nyomd meg a **Következő választás** gombot a lap fölötti kártyán. Ugyanez a kártya összeadja a választásaidat, harci és gazdasági összegzésre bontva. Akkor válassz, amikor a hajód dokkolva van: repülés közben a választást és a módosítást elutasítja a játék, a hajó pedig felszálláskor veszi fel az elágazásaidat.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Mérföldkövek**: Elágazás akkor nyílik, amikor egy érték eléri a 25 / 50 / 75 / 100. szintet: értékenként 4 elágazás, összesen 84
+- **Választás**: Ingyenes. Az A vagy a B oldalt választod, és a választásod megmarad, amíg meg nem változtatod
+- **Választás módosítása**: Az alábbi táblázat kreditjébe vagy Thuliumába kerül, módosításonként egyszer; valódi pénzbe soha
+- **Ingyenes módosítás**: Az elágazások megjelenésekor a módosítás 7 napig ingyenes lehet. Amíg az, az oldal jelzi
+
+| Mérföldkő | Kredit | Thulium |
+| :--- | ---: | ---: |
+| 25. szint | 100 000 | 20 |
+| 50. szint | 400 000 | 80 |
+| 75. szint | 900 000 | 180 |
+| 100. szint | 1 600 000 | 320 |
+
+| Érték | A oldal | B oldal |
+| :--- | :--- | :--- |
+| **Tömeg** | +2% maximális hajótest | +5% raktér mérete (Még nincs hatása) |
+| **Szívósság** | -1% kapott sebzés | +1% maximális pajzs |
+| **Reflexek** | -2% képességek újratöltési ideje | +3% Flux-visszatöltés |
+| **Ösztön** | +0,5 pont zsákmányesély | +2% XP kilövésekből |
+| **Lézertechnika** | +2% lézersebzés | +1,5% lézer-találati esély |
+| **Rakétatechnika** | +2% rakétasebzés | -3% rakéta-újratöltési idő |
+| **Antianyag** | +5% Dark Matter | +1% esély dupla Dark Matterre |
+| **Lövészet** | +4% Mine dobótávolság | +2% különleges lőszer |
+| **Szabotázs** | +3% méreg- és aknasebzés | +5% méreg időtartama |
+| **Kitérés** | +0,75% kitérés | +4% sebesség 2 mp-ig kitérés után |
+| **Taktika** | +2% képességek időtartama | -3% Flux-költség |
+| **Pajzstechnika** | +0,5 pont pajzselnyelés | +2% pajzstöltődés |
+| **Gyógyítás** | +2% javítóerő | +3% gyógyítás más hajókon |
+| **Lopakodás** | -4% álcázás újratöltési ideje | +2% Ambush-sebzés |
+| **Sugárzásvédelem** | -4% sugárdózis | +2% sebzés sugárzásban |
+| **Hajtóműelmélet** | +1% sebesség | +3% Afterburner időtartama |
+| **Tudomány** | +3% tudománypont üzemanyagonként | -3% kutatási idő |
+| **Kitermelés** | +3% Skylab-termelés | +4% ritka nyersanyag esélye |
+| **Logisztika** | +4% banki kapacitás | +3% gyűjtőkapacitás |
+| **Gyártás** | -3% gyártási idő | +2% esély dupla gyártásra |
+| **Kereskedelem** | -1,5% bolti árak | -2% aukciós díjak |
+
+<!-- skills-forks:end -->
+
+Néhány oldalnak még nincs mit megváltoztatnia. Ettől még kiválaszthatod, és a választásod mentődik, de egyelőre nem csinál semmit. A táblázat és az oldal **Még nincs hatása** jelzéssel jelöli őket.
+
 ## A Pilótakészségek oldal {#the-pilot-skills-page}
 
 A **Pilótakészségek** oldal az állomás egyik oldala, az oldalsáv **Pilóta** sorának első füle. Az egész fát egyetlen lapon mutatja: az attribútumok és a készségek öt csoportja **kártyák**, egymás mellett (széles képernyőn három, keskenyen kevesebb; ha a lapon négy oszlopnak van hely, a Harc hat készsége két oszlopban áll a kártyáján belül). Egy készség egy sor: bal oldalt egy ikon egy csempén, a neve, a jobb szélen pedig a szintje egy **gyűrűben**, amely az adott szint XP-jével töltődik. A csempe és a gyűrű a készséget irányító attribútum színét viseli (Tömeg zöld, Szívósság kék, Reflexek arany, Ösztön lila), így a fa a színekről leolvasható. Az a készség, amely még nem keresett XP-t, szürke, a szintje helyén kötőjellel, üres gyűrűben (a Lézertechnika és a Rakétatechnika mindig mutatja a sajátját). Tartsd az egérmutatót egy soron, hogy lásd, mit csinál a készség, melyik attribútum irányítja vagy mely készségeket edzi, az XP-jét és mitől nő; eközben kivilágosodik az attribútum, amely irányítja, vagy a készségek, amelyeket edz.
@@ -213,6 +262,7 @@ Repülés közben ugyanez a lap a **Pilótakészségek** ablak. Nyisd meg az esz
 ## Mi marad meg {#what-is-kept}
 
 - **Minden wipe-on át.** A fa a fiókod része: a wipe nem változtat egyetlen szinten és XP-n sem, és a Tranzittárolónak semmi köze hozzá ([Amit megtartasz](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Az elágazásaid.** A wipe minden választást megtart, és a később vett hajó is átveszi őket. Regionális szerveren a hajód az otthon meghozott választásaiddal repül. A fiók törlésekor ezek is törlődnek.
 - **A regionális szervereken.** Az XP, amelyet a Singaporen vagy az US Easten repülve keresel, hazatértedkor hozzáadódik a készségeidhez, az ott először használt érték is, és az ott felhasznált óránkénti plafon veled jön. Az ott repülő pilóta Pilótakészségek oldala a regionális szerver számait olvassa, azzal az XP-vel, amelyet a hajója az utolsó mentése óta keresett. Hogy mi más működik regionális szerveren, azt a [Szerverek](/wiki/03-Mechanics/Servers.md) írja le.
 - **A fiók törléséig.** Egy fiók törlése törli a szintjeit.
 

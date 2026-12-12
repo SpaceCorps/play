@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Kosmetik -->
 # Kosmetik {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; aussehen; lackierung; garderobe; triebwerksspur -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; aussehen; lackierung; garderobe; triebwerksspur -->
 
 Ein **Look** ist das, was dein Schiff trägt. Er hat vier Teile: einen **Skin** (die Lackierung des Rumpfs), eine **Aura** (ein weiches Leuchten und ein Lichtring um das Schiff), eine **Triebwerksspur** (Farbe und Form der Spur hinter den Triebwerken) und die **Lackierung** deiner Drohnen. Ein Look ist nur zum Anschauen: Er bringt keinen Schaden, keine Hülle und keine Geschwindigkeit, belegt keinen Slot und ändert nichts, was ein Schuss treffen kann.
 
 > [!NOTE]
-> **Looks können nicht gekauft werden.** Der Wipe vergibt die Saison-Looks der obersten Ränge ([Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Manche Looks findest du im [Chroma-Archiv (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), einem Container; die übrigen vergibt ein Admin. Wenn ein Admin dir einen Look gibt, sagt es dir ein Hinweis und ein sanfter Gong ertönt; einen Look, den du im Container gewinnst, zeigt die Ergebniskarte.
+> **Kein Look wird einzeln verkauft.** Der [Saisonpass](/wiki/03-Mechanics/Season-Pass.md) hat Looks auf seinen bezahlten Spuren. Der Wipe vergibt die Saison-Looks der obersten Ränge ([Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Manche Looks findest du im [Chroma-Archiv (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), einem Container; die übrigen vergibt ein Admin. Wenn ein Admin dir einen Look gibt, sagt es dir ein Hinweis und ein sanfter Gong ertönt; einen Look, den du im Container gewinnst, zeigt die Ergebniskarte.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Ein **Look** ist das, was dein Schiff trägt. Er hat vier Teile: einen **Skin** 
 
 ## Skins
 
-Ein Skin ist ein Farbschema, gemacht aus dem eigenen Rumpf des Schiffs: Plattenfugen, Nummern und Streifen bleiben, nur die Farben ändern sich. Er gilt für ein **Schiffsmodell**, und denselben Skin tragen alle deine Schiffe dieses Modells und jedes [Design](/wiki/03-Mechanics/Ship-Designs.md), das daraus gemacht wurde; ein Umbau behält den Look. Die Protos hat noch keinen Skin, Kitefin, Ostirion und Nomad haben eine Kollektion, und die vier Schiffe, die du in der Montage baust, und die Miyuki haben alle elf. Ein Skin der Miyuki wird von allen fünf ihrer Stufen getragen.
+Ein Skin ist ein Farbschema, gemacht aus dem eigenen Rumpf des Schiffs: Plattenfugen, Nummern und Streifen bleiben, nur die Farben ändern sich. Er gilt für ein **Schiffsmodell**, und denselben Skin tragen alle deine Schiffe dieses Modells und jedes [Design](/wiki/03-Mechanics/Ship-Designs.md), das daraus gemacht wurde; ein Umbau behält den Look. Die Protos hat noch keinen Skin, Kitefin, Ostirion und Nomad haben eine Kollektion, und die vier Schiffe, die du in der Montage baust, und die Miyuki haben alle elf; dazu kommen die zwei Kollektionen des Winter-Events für alle acht Schiffe (siehe „Looks des Winter-Events“). Ein Skin der Miyuki wird von allen fünf ihrer Stufen getragen.
 
 Skins gehören zu deinem **Konto**, nicht zu einem Schiff, und sie bleiben über den [Wipe](/wiki/03-Mechanics/Wipe-Timeline.md) hinweg; deine Schiffe tragen, was sie getragen haben.
 
@@ -48,7 +48,7 @@ Jede Kollektion hat eine Lackierung für deine Drohnen in denselben Farben, und 
 
 ## Aura und Triebwerksspur {#aura-and-exhaust}
 
-Eine **Aura** und eine **Triebwerksspur** haben je eine **Farbe** und einen **Effekt**. Die Farbe ist eine von 24, dieselbe Liste für beide; der Effekt ist Form und Bewegung. Die Garderobe hat für jede einen Reiter.
+Eine **Aura** und eine **Triebwerksspur** haben je eine **Farbe** und einen **Effekt**. Die Farbe ist eine von 24 (das Winter-Event fügt drei hinzu: siehe „Looks des Winter-Events“), dieselbe Liste für beide; der Effekt ist Form und Bewegung. Die Garderobe hat für jede einen Reiter.
 
 ### Die 24 Farben {#the-24-colours}
 
@@ -98,6 +98,19 @@ Die acht gewöhnlichen Farben gehören zum Slot: Jeder Pilot hat sie. Ion Blue i
 Eine Aura bleibt innerhalb des Rings, der eine Zielerfassung markiert, und wird unter allem anderen um ein Schiff gezeichnet. Ihr eigener Lichtring ist dünn, hat die Farbe der Aura und einen hellen Bogen, der an ihm entlangwandert; der Ring der Zielerfassung liegt außerhalb davon und ist ruhig. Ein Komet ist ein kleines Licht mit kurzem Schweif.
 
 **Event Horizon**, **Accretion**, **Singularity** und **Gravity Well** findest du im [Chroma-Archiv](/wiki/06-Items/Containers.md#chroma-archive), alle vier unter seinen mythischen Looks (Singularity ist eine legendäre Aura, aber das Archiv hat keine legendäre Stufe).
+
+## Looks des Winter-Events {#winter-event-looks}
+
+Das **Winter-Event** beginnt und endet zu Zeiten, die das Team des Spiels festlegt. Solange es läuft, kann das [Chroma-Archiv](/wiki/06-Items/Containers.md#chroma-archive) zusätzlich zwei weitere Kollektionen geben, **Santa** und **Evergreen**, jede für alle acht Schiffe gemacht, die einen Skin tragen, und die eigenen Quests des Events können sie ebenfalls auszahlen. Wenn das Event endet, gibt das Archiv sie nicht mehr her; was du gewonnen hast, bleibt dein.
+
+| Kollektion | Schiffe | Seltenheit | Wie sie aussieht |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Episch | Ein warmer, schneeweißer Rumpf mit karminroten Teilen, einem goldweißen Leuchten und einem roten Stern |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Episch | Ein grünschwarzer Rumpf mit laubgrünen Teilen, einem warmen goldenen Leuchten und einer Kette aus Christbaumkugeln |
+
+Das Rot von Santa sitzt nur in den Teilen und der Rumpf von Evergreen ist fast schwarz, daher hält man keines von beiden für den roten Rumpf eines Piraten oder den grünen eines Terra-Unterstützers ([Farbe ist keine Identität](#colour-is-not-identity)).
+
+Fünf weitere Looks gehören zum Event und werden auf dieselbe Weise im Archiv gefunden: die Farben **Frost**, **Holly** und **Pine** (Ungewöhnlich; mit ihnen hat die Farbliste 27 Einträge), die Triebwerksspur **Candy** (Selten: zwei Bänder, die sich in zwei Farbtönen der gewählten Farbe umeinander winden, mit ein paar Funken) und die Aura **Flurry** (Selten: ein dünner Lichtring und eine schwache Spirale mit zwei Armen, dazu acht kleine Kometen, die langsam kreisen und funkeln).
 
 ## Die Garderobe {#the-wardrobe}
 

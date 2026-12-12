@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 57cde87f872f03a5 -->
+<!-- wiki-i18n source: 77863cdb8082437f -->
 <!-- wiki-i18n title: Formációk -->
 # Drónformációk {#drone-formations}
 
@@ -38,7 +38,7 @@ A **drónformáció** egy minta, amelyet a drónjaid a hajó körül felvesznek,
 - **A billentyűk.** A formációnak annak a helynek a billentyűje van, amelyre teszed (eleinte 1–9 és Shift+1–Shift+9). A helyeket a Beállítások › Irányítás alatt átállíthatod.
 - **2 másodpercenként, bárhol.** Nincs harci zár és nincs beállási idő: az új értékek azonnal érvényesek, már a következő sortűztől, és a 2 másodperc csak a következő váltást tartja vissza. Váltás után 2 másodpercet kell várnod a következőig, harcban, nyílt térben és biztonságos zónában egyaránt. A repülés megkezdése vagy az újraéledés utáni első váltás azonnal megtörténik, és elindítja a 2 másodpercet.
 - **A várakozás látszik.** A váltás utáni 2 másodpercben minden más formációhelyet egy sötét ék homályosít el, amely elsöpör, és mutatja a hátralévő másodperceket (1,8, 1,5, 0,4 …); a Formációk lista minden bejegyzése ugyanezt mutatja. Ha túl korán nyomsz meg egy helyet, nem megy el semmi: a hely pirosan felvillan, halk elutasító hang szólal meg, és egy jelzés ezt mondja: „Formáció kész 1,2 mp múlva”. Ha lenyomva tartod a billentyűt, a másodpercek ugyanabban a jelzésben változnak. A **Kevesebb mozgás** esetén a helyek egyszerűen halványak maradnak, egész másodpercekkel és söprés nélkül. Ha egy kérés mégis túl korán ér célba, például lassú kapcsolaton, a chat ezt írja: „A formáció 1,4 mp múlva válthat újra.”
-- **Követ téged.** A játék megjegyzi az utoljára viselt formációt, és a repülés megkezdésekor, újraéledéskor újra kéri. Ez az első váltásodnak számít: azonnal megtörténik, és elindítja a 2 másodpercet, így az utána kézzel végzett váltásnak várnia kell. A konfigurációváltás (`C` gomb) rajta hagyja, várakozás nélkül.
+- **Követ téged.** A játék megjegyzi az utoljára viselt formációt, és a repülés megkezdésekor, újraéledéskor újra kéri. Ez az első váltásodnak számít: azonnal megtörténik, és elindítja a 2 másodpercet, így az utána kézzel végzett váltásnak várnia kell. A konfigurációváltás (`C`, alapértelmezés szerint gomb) rajta hagyja, várakozás nélkül.
 - **Drón kell hozzá.** Ha nincs Slave Droneod vagy Master Droneod a flottádban, a formáció nem csinál semmit. Egy is elég: a drónok száma, a szintjük és az, hogy mit hordoznak, nem számít.
 - **Mások látják.** Minden pilóta, aki látja a hajódat, látja, hogy a drónjaid a formációd alakzatában repülnek. Jelölj ki egy pilótát, és a Célpontablak kiírja: „Formáció:” és a nevét. A csoportoddal semmi sincs megosztva.
 

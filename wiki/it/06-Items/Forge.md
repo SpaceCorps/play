@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Forgia -->
 # La Forgia {#the-forge}
 
@@ -128,6 +128,8 @@ Ogni pezzo di equipaggiamento ha un’**integrità** da 0 a 100. Un pezzo su cui
 Ogni 12 punti sotto 100 è una **frattura**, e conta anche un gruppo di 12 appena iniziato: un pezzo tra 99 e 88 ne ha una, tra 87 e 76 due, e così via, fino a 8. Una frattura toglie 2 punti al bonus di una statistica: un bonus di +9% con due fratture sopra diventa +5%. Le fratture colpiscono le statistiche dell’oggetto a turno, in un ordine fisso per ogni pezzo: la prima frattura colpisce una statistica, la seconda la successiva, e quando ognuna ne ha avuta una il giro ricomincia. Viene colpita anche una statistica senza bonus: le sue fratture aspettano e contano nel momento in cui sintonizzi un bonus su di essa. Un bonus non scende mai sotto +0%, quindi una frattura non rende mai un pezzo peggiore dell’oggetto semplice. Un oggetto con una sola statistica da potenziare (una Hull Plating, un Repair Drone, un Crit Amp I, un Penetration Amp, un Impulse Thruster) prende tutte le fratture su quella statistica: con 8 fratture, 16 punti, non resta nemmeno un bonus di +15%.
 
 Ciò che inventario, hangar, asta e Forgia mostrano di un pezzo danneggiato è ciò con cui **vola**: le fratture sono già sottratte e accanto c’è l’elenco delle fratture. Una salita di grado e un potenziamento di modulo lasciano l’integrità com’è; un’[unione](#merge) la porta alla media dei due pezzi meno 6.
+
+**I moduli della griglia moduli di una nave non si consumano mai.** Un modulo nuovo è sempre integro, una ridisposizione non gli toglie integrità e un’unione lo lascia integro. Ridisporre costa sempre Lattice Shard, e quel prezzo sale a ogni ridisposizione.
 
 ## Il reset di stagione {#the-season-wipe}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Conteneurs -->
 # Conteneurs {#containers}
 
@@ -28,9 +28,12 @@ Les conteneurs vous parviennent de ces façons :
 - En récompense de votre rang à la réinitialisation
 - Dans le calendrier de connexion
 - Pour des succès
+- Lors d’événements
 - Avec chaque tranche de 30 jours de Premium : 5 archives chromatiques, qui ne contiennent que des looks
 
 <!-- containers-sources:end -->
+
+Les Chroma Archives viennent aussi du [Pass de saison](/wiki/03-Mechanics/Season-Pass.md).
 
 ## Les cinq conteneurs {#the-five-containers}
 
@@ -501,7 +504,7 @@ Deux choses d’avant comptent pourtant. Le compteur de garantie passe d’une o
 
 <!-- containers-draw:end -->
 
-**Chaque ouverture est enregistrée** avec sa graine (le nombre aléatoire que le serveur a utilisé), les nombres tirés, l’empreinte de la table d’où elle a été tirée et les récompenses que ce que vous possédez a retirées du tirage. Vous pouvez les lire sous **Détails** dans l’**Historique** de la page Conteneurs.
+**Chaque ouverture est enregistrée** avec sa graine (le nombre aléatoire que le serveur a utilisé), les nombres tirés, l’empreinte de la table d’où elle a été tirée et les récompenses que ce que vous possédez a retirées du tirage. Vous pouvez les lire sous **Détails** dans l’**Historique** de la page Conteneurs. Si une récompense d’un événement en cours faisait partie du tirage (les apparences de l’Événement d’hiver dans l’Archive chromatique), l’empreinte enregistrée est suivie de `@` et de l’identifiant de l’événement ; une empreinte sans `@` correspond à un tirage sans récompense d’événement. Une récompense qui est hors du tirage uniquement parce que son événement n’est pas en cours ne compte pas parmi celles que ce que vous possédez a retirées.
 
 **Vous pouvez en vérifier une vous-même.** L’outil `scripts/containers-verify.py` du code source du jeu lit la table et les détails d’une ouverture et dit si la catégorie, la récompense et le choix découlent de la graine. La méthode est courte :
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Chaque probabilité de cette page est la table du serveur du jeu. Quand une prob
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Version de la table** : 3
-- **Empreinte de la table (12 premiers caractères)** : `021010fd5dfe`
+- **Version de la table** : 4
+- **Empreinte de la table (12 premiers caractères)** : `b73bb815820e`
 
 Ce qui a changé :
 
+- Version 4 : Archive chromatique : sept looks d'hiver (les collections Santa et Evergreen, les couleurs Frost, Holly et Pine, l'effet de traînée Candy et l'aura Flurry) ne peuvent tomber que pendant que l'événement d'hiver est en cours ; sans événement en cours, le tirage est exactement celui de la version 3, et tous les tableaux de cette page décrivent ce tirage. Pendant l'événement, le grade Peu commun compte 17 looks au lieu de 14, le grade Rare 10 au lieu de 8 et le grade Épique 14 au lieu de 12 : chacun est donc un peu plus rare ; la probabilité de chaque grade ne change pas. Les Archives chromatiques des quêtes de l'événement sont des caisses comme les autres : quelle que soit leur origine, les looks d'hiver s'y trouvent tant que l'événement est en cours.
 - Version 3 : Nouveaux lots. Creuset de fonderie : Laser Optics I (400 parts), Laser Optics II (150), Auto-Rocket CPU (150) et Rocket Launcher II (20). Coffre à spécimens et Portoir de réactifs : des lignes d'Echo Shard, de Lattice Shard et de Heartshard, et les objets 1 Day Premium Voucher, 7 Day Premium Voucher et 30 Day Premium Voucher (250, 60 et 20 parts dans chacun). Archive chromatique : les quatre auras de trou noir rejoignent les apparences mythiques. Les parts sont sur 100 000. Les autres lignes d'une catégorie ont cédé, proportionnellement, les parts que prennent les nouvelles lignes : aucune probabilité de catégorie ni de vaisseau n'a changé.
 - Version 2 : Cartouche de sondage : les quatre piles communes sont plus petites. Reinforced Hull Plate de 1 300 à 100, Ship Fragment de 9 000 à 1 000, Power Core de 450 à 20, Regular Cluster Chunk de 4 à 2. Aucune chance de récompense ni de catégorie n’a changé.
 - Version 1 : La première table publiée.

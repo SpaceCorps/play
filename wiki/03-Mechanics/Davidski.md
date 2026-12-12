@@ -29,6 +29,7 @@ At Alpha strength he has **{{guide:vitals.hull@Davidski}} hull**, **{{guide:vita
 - **He shoots back.** Whoever hurts him becomes his target: he flies at the first of his attackers he can reach, fires his volley, and lets go ten seconds after anybody last hit him. Left alone for a minute and a half he is whole again (his shield recharges after 15 seconds, his hull heals 2% a second from 30 seconds after the last hit).
 - **Fire on him on purpose.** A double click does not open fire on him, as on a company pilot's ship: select him, then use the attack key or an ammo slot.
 - **Company pilots stay out of it**: like every swarm ship he is none of their business.
+- **While the Winter event runs he is Santa Davidski.** His ship is red with white trim, and four reindeer fly with him. They attack nobody until he or one of them is hit; then all four go for the pilot who hit first. They pay nothing and drop nothing, and his own pay and limits do not change. A pilot alone cannot win this fight: bring a crew.
 
 ### Destroyed
 

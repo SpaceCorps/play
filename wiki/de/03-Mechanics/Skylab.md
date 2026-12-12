@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ Auf Kern-Level 15 wächst es noch einmal und lernt zu fliegen: Eine **zweite Br�
 
 ## Überblick {#overview}
 
-Das Skylab läuft nach seiner eigenen Uhr, unabhängig von deinem Schiff: Module produzieren und schmieden, während du weg bist. Deine Aufgabe ist es, zu bauen, auszubauen, die Energie im Gleichgewicht zu halten und abzuholen. Die Seite hat fünf Ansichten. Vier sind von derselben Station: **Station** (die 3D-Station, mit einem Chip über jedem Modul; klicke auf einen, um das Fenster des Moduls zu öffnen, oder drücke **1** bis **9**), **Liste** (eine Karte für jedes Modul), **Tabelle** (die Werte aller Module in einer Tabelle) und **Forschung** (der eigene Bildschirm des Forschungszentrums, siehe [Forschung](/wiki/03-Mechanics/Research.md)). Die fünfte, **Museum**, handelt nicht von Modulen: Sie hält die Teile, die du für die Einträge des [Reiseführers](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) gefunden hast (siehe [Museum](#museum)). Zeigst du auf **Bauen** oder **Ausbauen**, siehst du, was das nächste Level ändert, was es kostet und wie lange es dauert. Die Schaltfläche **Universum** im Kopf der Seite öffnet die Karte der Expedition (siehe [Expeditionen](#expeditions)).
+Das Skylab läuft nach seiner eigenen Uhr, unabhängig von deinem Schiff: Module produzieren und schmieden, während du weg bist. Deine Aufgabe ist es, zu bauen, auszubauen, die Energie im Gleichgewicht zu halten und abzuholen. Die Seite hat fünf Ansichten. Vier sind von derselben Station: **Station** (die 3D-Station, mit einem Chip über jedem Modul; klicke auf einen, um das Fenster des Moduls zu öffnen, oder drücke standardmäßig **1** bis **9**), **Liste** (eine Karte für jedes Modul), **Tabelle** (die Werte aller Module in einer Tabelle) und **Forschung** (der eigene Bildschirm des Forschungszentrums, siehe [Forschung](/wiki/03-Mechanics/Research.md)). Die fünfte, **Museum**, handelt nicht von Modulen: Sie hält die Teile, die du für die Einträge des [Reiseführers](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) gefunden hast (siehe [Museum](#museum)). Zeigst du auf **Bauen** oder **Ausbauen**, siehst du, was das nächste Level ändert, was es kostet und wie lange es dauert. Die Schaltfläche **Universum** im Kopf der Seite öffnet die Karte der Expedition (siehe [Expeditionen](#expeditions)).
 
 Sechzehn Module bilden die Station:
 

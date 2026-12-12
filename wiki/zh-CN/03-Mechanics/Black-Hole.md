@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: 黑洞 -->
 # 黑洞 {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 在危险星区 4（`DS-4`，PvP 区域的中心）的正中央，一个黑洞悬在黑暗之中。它在每个世界（Alpha、Beta 和 Gamma）里都一样，赛季的每一天也都一样，和平协议期间同样如此。它会吞噬一切靠得太近的东西，只归还一样东西：向它射入 N.I.K.E. 火箭所换来的 [Dark Matter](#dark-matter)。从研究到板的完整流程见 [Dark Matter 与 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)。每个赛季[宇宙重置](/wiki/03-Mechanics/Wipe-Timeline.md)前的最后 72 小时，它会长到原来的 1.8 倍（见[重置前会变大](#growing-before-the-wipe)）；本页其余内容都是按它的正常大小来写的。
+
+冬季活动期间，黑洞会被画成一个巨大的雪球。只有外观会变：引力、辐射、圆环、警告和不归点仍是黑洞本身的，与本页所述完全一致。
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

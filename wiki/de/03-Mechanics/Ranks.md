@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Ränge -->
 # Ränge {#ranks}
 
@@ -202,6 +202,10 @@ Die **Wörter** (Junior-Sergeant, Hauptmann …) stehen auf der Konzernseite und
 
 - Wenn du einen neuen besten Rang erreichst, bekommst du eine Meldung („Befördert: Senior-Sergeant“) und einen kurzen, leisen Ton. „Bester“ heißt: der beste Rang, der dir seit deinem letzten Flugbeginn gemeldet wurde; fällst du einen Grad und gewinnst ihn zurück, gibt es keine zweite Meldung. Ein Rang, den du in deiner Abwesenheit erreicht hast, wird dir einmal beim nächsten Login gemeldet. Ein Abstieg wird nie gemeldet.
 - Ab **Junior-Major** erscheint eine Beförderung auch im Reiter **System** des Chats für die Piloten deines Konzerns, die in deiner Welt fliegen: „Nova wurde zum Rang Junior-Major befördert.“ Der Konzern erfährt es nur, wenn deine eigenen PvE-Punkte dich nach oben gebracht haben; stiegst du, weil andere Piloten die Rangliste verlassen haben, bekommst du deine Meldung, und niemand sonst erfährt etwas.
+
+## Arena-Ränge {#arena-ranks}
+
+Die Ränge auf dieser Seite sind deine **Unternehmens**ränge, aus PvE-Punkten. Die Arena hat eine eigene Leiter, **Velkonite** bis **Leviathan**, die aus deiner Wertung in der Wettkampf-Warteschlange kommt und jede Saison neu beginnt ([Ranked](/wiki/03-Mechanics/Ranked.md)). Beide vermischen sich nicht: Ein Arena-Kampf ändert nie deine PvE-Punkte oder deinen Unternehmensrang.
 
 ## Ränge und der Wipe {#ranks-and-the-wipe}
 

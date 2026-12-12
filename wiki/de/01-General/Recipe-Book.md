@@ -1,20 +1,20 @@
-<!-- wiki-i18n source: 6ff3251582e96a39 -->
+<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
 <!-- wiki-i18n title: Rezeptbuch -->
 # Rezeptbuch und Builds {#recipe-book-and-builds}
 
 <!-- wiki-search: recipe; recipes; recipe book; bill; steps; chart; craft tree; what do i need; build; builds; loadout; preset; presets; import; export; json; my builds; share a build; rezept; rezepte; kosten; schritte; diagramm; herstellen; ausrüstung; vorlage; importieren; exportieren; meine builds; build teilen -->
 
-Das **Rezeptbuch** beantwortet für jeden Gegenstand des Spiels die Frage „Was braucht man dafür?“: ein Diagramm, woraus er besteht, die Schritte der Reihe nach, die vollständigen Kosten und woher jeder Rohstoff kommt. **Builds** tut dasselbe für ein ganzes Schiff: Importiere die Ausrüstung aus deinem Hangar oder den Build eines Freundes, starte mit einem der 15 Presets oder stelle dir selbst einen zusammen, und sieh dir seine Werte und seine vollständigen Kosten Schritt für Schritt an. Beides findest du in der **Bibliothek** der Station, unter dem Wiki.
+Das **Rezeptbuch** beantwortet für jeden Gegenstand des Spiels die Frage „Was braucht man dafür?“: ein Diagramm, woraus er besteht, die Schritte der Reihe nach, die vollständigen Kosten und woher jeder Rohstoff kommt. **Builds** tut dasselbe für ein ganzes Schiff: Importiere die Ausrüstung aus deinem Hangar oder den Build eines Freundes, starte mit einem der 15 Starter-Builds oder stelle dir selbst einen zusammen, und sieh dir seine Werte und seine vollständigen Kosten Schritt für Schritt an. Beides findest du in der **Bibliothek** der Station, unter dem Wiki.
 
 Das Rezeptbuch führt keine eigene Preisliste: Es rechnet seine Zahlen erst aus, während du hinsiehst, aus den Rezepten, Preisen, Technologien und Beutetabellen, die auch der Shop, die [Montage](/wiki/06-Items/Overview.md#upgrading-modules) und die [Forschung](/wiki/03-Mechanics/Research.md) benutzen, und folgt dem Spiel daher, wenn sich ein Preis oder ein Rezept ändert. Darum nennt diese Seite keinen Preis und keinen Wert: Öffne den Gegenstand oder den Build.
 
-![The Builds page: the presets from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
+![The Builds page: the starter builds from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
 ![The Bill tab: what the item takes in Credits, Thulium and raw items, with what you have and what is missing](../../img/wiki-img/shots/recipe-book-bill.jpg)
 ![An item in the Recipe Book: its ways to get it, the switches for the bill and the chart of what it takes down to the raw items](../../img/wiki-img/shots/recipe-book-chart.jpg)
 
 ## Öffnen {#open-it}
 
-Öffne das Stationsmenü und wähle **Bibliothek › Rezeptbuch** oder **Bibliothek › Builds**. Das Rezeptbuch merkt sich den zuletzt angesehenen Gegenstand, seine Filter und seinen Zoom, und zwar nur auf diesem Computer; deine Builds gehören nicht dazu ([Auf deinem Konto gespeichert](#saved-on-your-account)). Ist das Spiel neuer als der Server, mit dem es spricht, sagt die Seite das und zeigt weniger: Das Rezeptbuch rechnet weiterhin alles aus, was gekauft, hergestellt oder aufgewertet wird, kann aber nicht sagen, wo die Welt einen Gegenstand liefert (es steht dann nur „Besorgen“), und Builds nennt die Teile, die den neueren Server brauchen: die Presets, Meine Builds und die Werte.
+Öffne das Stationsmenü und wähle **Bibliothek › Rezeptbuch** oder **Bibliothek › Builds**. Das Rezeptbuch merkt sich den zuletzt angesehenen Gegenstand, seine Filter und seinen Zoom, und zwar nur auf diesem Computer; deine Builds gehören nicht dazu ([Auf deinem Konto gespeichert](#saved-on-your-account)). Ist das Spiel neuer als der Server, mit dem es spricht, sagt die Seite das und zeigt weniger: Das Rezeptbuch rechnet weiterhin alles aus, was gekauft, hergestellt oder aufgewertet wird, kann aber nicht sagen, wo die Welt einen Gegenstand liefert (es steht dann nur „Besorgen“), und Builds nennt die Teile, die den neueren Server brauchen: die Starter-Builds, Meine Builds und die Werte.
 
 ## Gegenstand finden {#find-an-item}
 
@@ -23,7 +23,7 @@ Die große Liste links enthält jeden Gegenstand des Spiels, nach Typ gruppiert 
 - **Suche.** Fang irgendwo auf der Seite an zu tippen, und der Text landet im Suchfeld. Die Liste wird zu einer einzigen Liste, sortiert danach, wie gut der Name passt (der ganze Name, sein Anfang, der Anfang eines Wortes, irgendein Teil davon, dann der Typ). Groß- und Kleinschreibung und Akzente spielen keine Rolle, und der alte Name eines umbenannten Gegenstands findet den Gegenstand. `Esc` löscht die Suche.
 - **Typ.** Das Aufklappmenü über der Liste beschränkt sie auf einen Typ und zeigt, wie viele Gegenstände jeder Typ hat. Der Schalter daneben sortiert innerhalb jedes Typs von A bis Z.
 - **Zeilen.** Eine Zeile zeigt Bild, Namen, Typ und Seltenheit des Gegenstands, ein kleines Symbol für den Weg, auf dem du ihn normalerweise bekommst (in der Montage hergestellt, im Shop erhältlich, erbeutet oder gefunden, gepresst oder im Schwarzen Loch erzeugt), und einen Haken, wenn du ihn hast.
-- **Tasten.** Mit den Pfeiltasten, Bild auf, Bild ab, Pos1 und Ende läufst du durch die Liste, und `Enter` (Eingabetaste) springt zum Diagramm. `Alt+Left` und `Alt+Right` gehen in den geöffneten Gegenständen zurück und wieder vor.
+- **Tasten.** Mit den Pfeiltasten, Bild auf, Bild ab, Pos1 und Ende läufst du durch die Liste, und `Enter` (Eingabetaste) springt zum Diagramm. `Alt+Left` und `Alt+Right` (standardmäßig) gehen in den geöffneten Gegenständen zurück und wieder vor.
 
 ## Das Diagramm {#the-chart}
 
@@ -33,7 +33,7 @@ Das **Diagramm** zeichnet den Gegenstand als Baum von links nach rechts: links d
 
 - Jedes Kästchen zeigt den Gegenstand, wie viele davon du brauchst und ein Symbol dafür, wie man ihn bekommt (das Symbol des Chips dieses Wegs oben; fahre mit der Maus über das Kästchen, um die Wörter zu lesen, damit die Farbe nie das einzige Zeichen ist). Ein Schloss sagt, dass seine Technologie noch nicht erforscht ist, und ein grüner Haken mit einer Zahl, wie viele du davon hast.
 - Ein Kästchen mit Zweigen hat einen kleinen Griff, der sie einklappt; die tiefen Zweige eines großen Baums sind anfangs eingeklappt. **Alle ausklappen**, **Alle einklappen**, **Einpassen** und die Zoom-Schaltflächen sitzen über dem Diagramm.
-- Klicke ein Kästchen an, um seine Karte unter dem Diagramm zu lesen: den Gegenstand, die Wege, ihn zu bekommen (mit einem Klick auf einen anderen Chip folgst du diesem Weg), was der Weg verlangt (bei einem Herstellen die Durchgänge, die Zeit und die Kosten, bei einem Kauf den Preis im Shop), wie viele du hast und bei einem gesperrten Kästchen die Technologie, die es braucht. Ein Doppelklick oder `Enter` öffnet diesen Gegenstand im Rezeptbuch. Die Pfeiltasten wechseln von Kästchen zu Kästchen, die Leertaste (`Space`) klappt einen Zweig ein oder aus, und `0` passt das Diagramm ein. Scrolle, um dich zu bewegen; `Ctrl` (Strg) und das Mausrad zoomen.
+- Klicke ein Kästchen an, um seine Karte unter dem Diagramm zu lesen: den Gegenstand, die Wege, ihn zu bekommen (mit einem Klick auf einen anderen Chip folgst du diesem Weg), was der Weg verlangt (bei einem Herstellen die Durchgänge, die Zeit und die Kosten, bei einem Kauf den Preis im Shop), wie viele du hast und bei einem gesperrten Kästchen die Technologie, die es braucht. Ein Doppelklick oder `Enter` öffnet diesen Gegenstand im Rezeptbuch. Die Pfeiltasten wechseln von Kästchen zu Kästchen, die Leertaste (`Space`) klappt einen Zweig ein oder aus, und `0` (standardmäßig) passt das Diagramm ein. Scrolle, um dich zu bewegen; `Ctrl` (Strg) und das Mausrad zoomen.
 - Ein Gegenstand, den es nur zu kaufen oder zu finden gibt, ist ein einzelnes Kästchen mit dem Satz „Nichts herzustellen: Das gibt es zu kaufen oder zu finden. Siehe Quellen.“
 
 In einem breiten Fenster nimmt das Diagramm die linke Seite ein, und die übrigen Bereiche stehen in einer Spalte rechts davon; in einem schmalen zeigen die Reiter **Diagramm**, **Schritte**, **Kosten**, **Quellen** und **Verwendet in** jeweils einen Bereich.
@@ -58,7 +58,7 @@ Ein Gegenstand, der in einem Slot sitzt oder mitgeführt wird, hat die Schaltfl�
 
 Ein **Build** ist die Ausrüstung eines Schiffs, als Gegenstandsnamen geschrieben, damit sie auf jedem Server dasselbe bedeutet: das Schiff, die Laser mit ihren Verstärkern, die Schilde, Triebwerke und Adaptive Cores mit ihren Zellen und Schubdüsen, die Extras, die Teile in den Fähigkeits-Slots, die Hüllenpanzerungen, die Drohnen mit dem, was sie tragen, eine Formation sowie die Munition und die Raketen, die man mitführt. Er hat außerdem einen Namen, eine Notiz, eine Phase (Früh, Mitte oder Spät) und einen Typ.
 
-Die Liste links enthält die **Presets** nach Phase, **Meine Builds**, **Neuer Build** und **Importieren**; in einem schmalen Fenster ist sie eine Reihe von Reitern. Wähle einen Build, und du siehst sein Board, seine Werte und seine Kosten.
+Die Liste links enthält die **Starter-Builds** nach Phase, **Meine Builds**, **Neuer Build** und **Importieren**; in einem schmalen Fenster ist sie eine Reihe von Reitern. Wähle einen Build, und du siehst sein Board, seine Werte und seine Kosten.
 
 ### Importieren {#import}
 
@@ -70,9 +70,11 @@ Die Liste links enthält die **Presets** nach Phase, **Meine Builds**, **Neuer B
 
 Du siehst, was hereinkommt, bevor etwas gespeichert wird, und das Spiel sagt dir genau, was es nicht importieren konnte: ein Gegenstand, den es in diesem Spiel nicht gibt, ein Teil, das nicht an seinen Platz gehört, mehr Teile, als das Schiff Slots hat, ein Build von einem neueren Spiel. **Ohne Änderungen importiert** heißt, alles ist hereingekommen. Dann **In Meinen Builds speichern**, **Im Editor öffnen** oder das Fenster schließen. Deine Stufen der [Schmiede](/wiki/06-Items/Forge.md), Schmiede-Boni, Drohnenstufen, Booster, dein P.E.T., das Aussehen deines Schiffs und die andere Konfiguration des [Hangars](/wiki/03-Mechanics/Hangar.md) gehören nicht zu einem Build (importiere die andere Konfiguration als zweiten Build).
 
-### Die 15 Presets {#the-15-presets}
+### Die 15 Starter-Builds {#the-15-presets}
 
-Fünfzehn Builds liegen bereit: drei Phasen des Spiels, **Früh**, **Mitte** und **Spät**, mit je fünf Arten. **Farmen** holt die meisten Abschüsse für das, was es kostet, **Verteidigung** hat den größten Schild und die schnellste Regeneration, **Angriff** den meisten Schaden und die meiste Durchschlagskraft, **Situativ** sucht sich seine Kämpfe mit Tarnung, Sprüngen und Tempo aus, und **Tank** hat Hülle und Schild zusammen am höchsten. Ein Preset lässt sich nicht ändern: **Kopie bearbeiten** öffnet es als deinen eigenen Entwurf, und **Zu Meinen Builds** behält es, wie es ist. Jede Zeile zeigt ihren Wert in wenigen Zeichen, errechnet aus den Rezepten, während du hinsiehst; öffne ein Preset für seine Werte und seine Kosten.
+Fünfzehn Builds liegen bereit: drei Phasen des Spiels, **Früh**, **Mitte** und **Spät**, mit je fünf Arten. **Farmen** holt die meisten Abschüsse für das, was es kostet, **Verteidigung** hat den größten Schild und die schnellste Regeneration, **Angriff** den meisten Schaden und die meiste Durchschlagskraft, **Situativ** sucht sich seine Kämpfe mit Tarnung, Sprüngen und Tempo aus, und **Tank** hat Hülle und Schild zusammen am höchsten. Ein Starter-Build lässt sich nicht ändern: **Kopie bearbeiten** öffnet es als deinen eigenen Entwurf, und **Zu Meinen Builds** behält es, wie es ist. Jede Zeile zeigt ihren Wert in wenigen Zeichen, errechnet aus den Rezepten, während du hinsiehst; öffne einen Starter-Build für seine Werte und seine Kosten.
+
+Wenn das PvP-Update offen ist, kommen drei Dinge zur Seite hinzu. **Ausrüsten** setzt auf das Schiff, das du fliegst, was du von einem Build besitzt: Zuerst zeigt ein Fenster, was angebracht wird, was abgenommen wird, was draußen bleibt und was dir fehlt (der Preis steht in der **Kosten**-Karte); erst sein Knopf ändert dein Schiff. **Als Loadout speichern** behält die Gegenstände, die du von einem Build besitzt, als Loadout und sperrt sie, und in der Loadout-Leiste des Hangars schreibt **Als Build exportieren** ein Loadout in **Meine Builds**. In jeder Power-Klasse (früh, mittel und spät) trägt ein Starter-Build die Markierung **PvP-Start**: Er hat die meiste Power seiner Klasse. Build-Dateien haben eine zweite Version, die auch einen Modus, die Schmiedestufe, die Drohnenstufe, Booster, Haustier und Skin enthält; Dateien der ersten Version lassen sich weiter öffnen.
 
 ### Bearbeiten {#edit}
 
@@ -101,9 +103,13 @@ Drei Schalter: **Besitz abziehen** (an), **Ausgerüstetes einbeziehen** (aus) un
 
 **Exportieren** an einem Build öffnet ein Fenster mit dem Build als Text (JSON). **Kopiere** ihn, um ihn in einen Chat einzufügen, oder wähle **In Datei speichern**: Das schreibt `spacecorps-build-<name>.json` in den Ordner `exports` und überschreibt nie eine ältere Datei. Ein Freund fügt den Text unter **Importieren › Einfügen** ein oder legt die Datei in seinen eigenen Ordner `exports` und wählt sie unter **Aus einer Datei**. Der Text enthält die Gegenstandsnamen der Ausrüstung, das Schiff sowie Namen und Notiz des Builds, und nichts von deinem Konto.
 
+## In der Arena {#in-the-arena}
+
+Im [Training](/wiki/03-Mechanics/Arena.md#training) kannst du einen **Starter-Build**, einen deiner **Meinen Builds** oder jeden Build des Katalogs fliegen, mit der Schmiedestufe und Drohnenstufe, die du wählst, ob du ihn besitzt oder nicht. Ein [Turnier](/wiki/03-Mechanics/Tournaments.md#gear-rules) kann einen Build der Bibliothek als **Leihbuild** ausgeben, eine vorübergehende Kopie für den Kampf, die nie in deinen Hangar gelangt. Die Setups, die du besitzt, sind deine [Loadouts](/wiki/03-Mechanics/Loadouts.md).
+
 ## Tipps {#tips}
 
 1. **Erst nachsehen, dann farmen.** Öffne einen Gegenstand im Rezeptbuch und lies seine Quellen und seine Schritte, bevor du einen Tag mit einer Beute verbringst, die nicht die richtige ist.
 2. **Von null aus rechnen.** Schalte **Eigenen Besitz anrechnen** (in Builds: **Besitz abziehen**) aus, um zu sehen, was ein Gegenstand oder ein Build von Grund auf kostet; lass es an, um zu sehen, was du noch brauchst.
-3. **Mit einem Preset anfangen.** **Kopie bearbeiten**, ein Teil tauschen, und die Werte und die Kosten ziehen mit.
+3. **Mit einem Starter-Build anfangen.** **Kopie bearbeiten**, ein Teil tauschen, und die Werte und die Kosten ziehen mit.
 4. **Auch die Bäume lesen.** Die [Gegenstandsbäume](/wiki/06-Items/Item-Trees.md) zeigen jede Art von Gegenstand nebeneinander, und das Rezeptbuch rechnet dir jeden davon vor.

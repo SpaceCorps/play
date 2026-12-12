@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Viaggiare sulla mappa -->
 # Viaggiare sulla mappa spaziale {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Sulla mappa spaziale si viaggia attraverso le **porte di salto** (portali). La [
 
 1. **Individua un portale**: i portali di solito si trovano agli angoli o ai bordi di una mappa.
 2. **Navigazione**: porta la nave vicino alla struttura del portale.
-3. **Attivazione**: premi **J** entro 500 unità dal portale per avviare il salto, oppure clicca sull’**icona di salto** sospesa sopra il portale. Entro la portata l’icona avvia il salto come il tasto; fuori portata è attenuata, e un clic fa volare la tua nave fino al portale e avvia il salto quando arrivi (qualsiasi altro tuo ordine lo annulla).
+3. **Attivazione**: premi **J** (per impostazione predefinita) entro 500 unità dal portale per avviare il salto, oppure clicca sull’**icona di salto** sospesa sopra il portale. Entro la portata l’icona avvia il salto come il tasto; fuori portata è attenuata, e un clic fa volare la tua nave fino al portale e avvia il salto quando arrivi (qualsiasi altro tuo ordine lo annulla).
 4. **Aspetta**: il salto **dura 3 secondi**. Nel frattempo una barra sopra la barra rapida (“Salto in corso…”) si riempie e il portale brilla sempre di più mentre si carica; gli altri piloti vedono la stessa carica sul portale quando salti. La tua nave continua a volare, ma devi restare entro 500 unità dal portale fino allo scadere del tempo: se esci dal raggio il salto viene annullato (“Portale troppo lontano per saltare.” e la barra diventa rossa). Premere di nuovo **J** durante il salto non fa altro che mostrarti un messaggio.
 5. **Destinazione**: arriverai al portale corrispondente nella mappa di destinazione.
 

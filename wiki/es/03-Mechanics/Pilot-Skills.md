@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Destrezas de piloto -->
 # Destrezas de piloto {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; destrezas; destrezas de piloto; árbol de destrezas; experiencia; subir de nivel; estadísticas; atributos; masa; temple; reflejos; instinto; tecnología láser; tecnología de cohetes; antimateria; puntería; sabotaje; evasión; táctica; tecnología de radiación; teoría de propulsores; ciencia; extracción; logística; fabricación; comercio; límite por hora; bodega; shields tech; shield absorption; tecnología de escudos -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; destrezas; destrezas de piloto; árbol de destrezas; experiencia; subir de nivel; estadísticas; atributos; masa; temple; reflejos; instinto; tecnología láser; tecnología de cohetes; antimateria; puntería; sabotaje; evasión; táctica; tecnología de radiación; teoría de propulsores; ciencia; extracción; logística; fabricación; comercio; límite por hora; bodega; shields tech; shield absorption; tecnología de escudos; bifurcación; bifurcaciones de destreza; totales -->
 
-Tu piloto tiene un **árbol de destrezas**: un conjunto de estadísticas que suben de nivel según lo que haces. Combate, y suben tu Tecnología láser y tu Temple; recoge de tu Skylab, y sube tu Extracción. Cada nivel da un pequeño bonificador permanente a algo que ya haces, y no se gasta ni se elige nada: no hay puntos que repartir ni nada que reasignar. Subes de nivel lo que usas.
+Tu piloto tiene un **árbol de destrezas**: un conjunto de estadísticas que suben de nivel según lo que haces. Combate, y suben tu Tecnología láser y tu Temple; recoge de tu Skylab, y sube tu Extracción. Cada nivel da un pequeño bonificador permanente a algo que ya haces. No hay puntos que repartir: lo único que eliges es una [bifurcación de destreza](#skill-forks) en ciertos niveles. Subes de nivel lo que usas.
 
 El árbol es **tuyo**, no de una nave. Cada nave que pilotas tiene tus niveles, también la que compres mañana, y los niveles se conservan en todos los reinicios ([qué se conserva](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Un piloto nuevo no tiene toda su fuerza. En el nivel 1 un láser y un cohete hac
 
 ## Las estadísticas {#the-stats}
 
-Las estadísticas son de dos tipos. Los **atributos** (Masa, Temple, Reflejos e Instinto) son lo básico de un piloto. Las **destrezas** están en cinco grupos, y cada una está regida por un atributo, que las tablas nombran entre paréntesis: la XP de una destreza también alimenta a su atributo, y un atributo alto entrena más rápido a sus destrezas ([cómo se paga la XP](#how-xp-is-paid)). Los nombres son los de la página Destrezas de piloto del juego.
+Las estadísticas son de dos tipos. Los **atributos** (Masa, Temple, Reflejos e Instinto) son lo básico de un piloto. Las **destrezas** están en cinco grupos, y cada una está regida por un atributo, que las tablas nombran entre paréntesis: la XP de una destreza también alimenta a su atributo, y un atributo alto entrena más rápido a sus destrezas ([cómo se paga la XP](#how-xp-is-paid)). Los nombres son los de la página Destrezas de piloto del juego. Los cuatro atributos también alimentan tu Flux: el promedio de sus niveles fija lo grande que es tu reserva de Flux y lo rápido que se recarga.
 
 Las tablas dan cada bonificador en el nivel 1 y en el último nivel; entre ambos crece en línea recta. Un **factor** multiplica una cifra: uno por encima de 1 la hace mayor, uno por debajo de 1 menor. La mayoría de los bonificadores cambian una cifra de tu nave, y la descripción emergente de una cifra que una destreza ha movido tiene una línea que dice cuánto viene de tus destrezas.
 
@@ -202,6 +202,55 @@ Un nivel cuesta más XP que el anterior, en una proporción fija, así que los p
 
 <!-- skills-curve:end -->
 
+## Bifurcaciones de destreza {#skill-forks}
+
+En algunos niveles una estadística ofrece una **bifurcación**: la elección entre dos pequeñas bonificaciones extra, el lado A y el lado B. La bonificación se suma a lo que ya dan los niveles de la estadística y no sustituye nada. Las bifurcaciones son tuyas, como los niveles: funcionan en todas las naves y un wipe no las toca.
+
+Se eligen en la página **Destrezas de piloto**. Abre una estadística y sus bifurcaciones están en los detalles, o pulsa **Siguiente por elegir** en la tarjeta sobre la hoja. La misma tarjeta suma tus elecciones, separadas en totales de combate y de economía. Elige con la nave atracada: en vuelo se rechaza una elección o un cambio, y una nave toma tus bifurcaciones al despegar.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Hitos**: Una bifurcación se abre cuando una estadística llega al nivel 25 / 50 / 75 / 100: 4 bifurcaciones por estadística, 84 en total
+- **Elegir**: Gratis. Eliges el lado A o el lado B, y tu elección se mantiene hasta que la cambies
+- **Cambiar una elección**: Cuesta los créditos o el Thulium de la tabla de abajo, una vez por cada cambio; nunca dinero real
+- **Cambios gratis**: Cuando las bifurcaciones se estrenen, un cambio puede ser gratis durante 7 días. La página lo dice mientras lo sea
+
+| Hito | Créditos | Thulium |
+| :--- | ---: | ---: |
+| Nivel 25 | 100.000 | 20 |
+| Nivel 50 | 400.000 | 80 |
+| Nivel 75 | 900.000 | 180 |
+| Nivel 100 | 1.600.000 | 320 |
+
+| Estadística | Lado A | Lado B |
+| :--- | :--- | :--- |
+| **Masa** | +2 % de casco máximo | +5 % de tamaño de la bodega (Sin efecto todavía) |
+| **Temple** | -1 % de daño recibido | +1 % de escudo máximo |
+| **Reflejos** | -2 % de enfriamiento de habilidades | +3 % de regeneración de Flux |
+| **Instinto** | +0,5 pts de probabilidad de botín | +2 % de XP por bajas |
+| **Tecnología láser** | +2 % de daño láser | +1,5 % de probabilidad de impacto láser |
+| **Tecnología de cohetes** | +2 % de daño de cohete | -3 % de tiempo de recarga de cohetes |
+| **Antimateria** | +5 % de Dark Matter | +1 % de probabilidad de Dark Matter doble |
+| **Puntería** | +4 % de alcance de lanzamiento de Mine | +2 % de munición especial |
+| **Sabotaje** | +3 % de daño de veneno y minas | +5 % de duración del veneno |
+| **Evasión** | +0,75 % de esquiva | +4 % de velocidad durante 2 s tras esquivar |
+| **Táctica** | +2 % de duración de habilidades | -3 % de coste de Flux |
+| **Tecnología de escudos** | +0,5 pts de absorción de escudo | +2 % de recarga del escudo |
+| **Curación** | +2 % de potencia de reparación | +3 % de curación a otras naves |
+| **Sigilo** | -4 % de recarga del camuflaje | +2 % de daño de Ambush |
+| **Tecnología de radiación** | -4 % de dosis de radiación | +2 % de daño dentro de la radiación |
+| **Teoría de propulsores** | +1 % de velocidad | +3 % de duración de Afterburner |
+| **Ciencia** | +3 % de ciencia por combustible | -3 % de tiempo de investigación |
+| **Extracción** | +3 % de producción del Skylab | +4 % de probabilidad de recursos raros |
+| **Logística** | +4 % de capacidad del banco | +3 % de capacidad de los colectores |
+| **Fabricación** | -3 % de tiempo de fabricación | +2 % de probabilidad de fabricación doble |
+| **Comercio** | -1,5 % en precios de la Tienda | -2 % en tarifas de la Subasta |
+
+<!-- skills-forks:end -->
+
+Algunos lados todavía no tienen nada que cambiar. Puedes elegirlos igualmente y tu elección se guarda, pero por ahora no hacen nada. La tabla y la página los marcan como **Sin efecto todavía**.
+
 ## La página Destrezas de piloto {#the-pilot-skills-page}
 
 La página **Destrezas de piloto** es una página de la estación, la primera pestaña de la fila **Piloto** en la barra lateral. Es una hoja de todo el árbol: los atributos y los cinco grupos de destrezas son **tarjetas** colocadas una junto a otra (tres en una pantalla ancha, menos en una estrecha; cuando la hoja tiene sitio para cuatro columnas, las seis destrezas de Combate se colocan en dos columnas dentro de su tarjeta). Una destreza es una línea con un icono sobre una ficha a la izquierda, su nombre y su nivel en un **anillo** en el borde derecho que se llena a medida que crece el XP del nivel. La ficha y el anillo llevan el color del atributo que rige la destreza (Masa verde, Temple azul, Reflejos dorado, Instinto violeta), así que el árbol se lee por los colores. Una destreza que aún no ha ganado XP aparece en gris, con un guion como nivel en un anillo vacío (Tecnología láser y Tecnología de cohetes muestran siempre el suyo). Deja el puntero sobre una línea para ver qué hace la destreza, qué atributo la rige o qué destrezas entrena, su XP y qué la hace crecer; el atributo que la rige, o las destrezas que entrena, se iluminan mientras tanto.
@@ -213,6 +262,7 @@ En vuelo, la misma hoja es la ventana **Destrezas de piloto**. Ábrela con el bo
 ## Qué se conserva {#what-is-kept}
 
 - **En todos los reinicios.** El árbol es parte de tu cuenta: un reinicio no cambia ningún nivel ni nada de XP, y el Alijo de Transporte no tiene nada que ver con ello ([Lo que conservas](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Tus bifurcaciones.** Un wipe conserva cada elección, y una nave que compres después también las toma. En un servidor regional tu nave vuela con las elecciones que hiciste en casa. Al borrar una cuenta se borran.
 - **En los servidores regionales.** La XP que ganas volando en Singapore o US East se suma a tus destrezas cuando vuelves a casa, incluida una estadística que usaste allí por primera vez, y el límite por hora que gastaste allí te acompaña. La página Destrezas de piloto de un piloto que vuela allí lee las cifras del servidor regional, con la XP que su nave ha ganado desde su último guardado. Qué más funciona en un servidor regional está en [Servidores](/wiki/03-Mechanics/Servers.md).
 - **Hasta que se elimine la cuenta.** Eliminar una cuenta elimina sus niveles.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Forja -->
 # La Forja {#the-forge}
 
@@ -128,6 +128,8 @@ Cada pieza de equipo tiene una **integridad** de 0 a 100. Una pieza en la que na
 Cada 12 puntos por debajo de 100 es una **fractura**, y cuentan también los 12 ya empezados: una pieza entre 99 y 88 tiene una, entre 87 y 76 tiene dos, y así sucesivamente, hasta 8. Una fractura le quita 2 puntos a la bonificación de una estadística: una bonificación de +9 % con dos fracturas encima queda en +5 %. Las fracturas van recorriendo las estadísticas del objeto por turnos, en un orden fijo para cada pieza: la primera fractura cae en una estadística, la segunda en la siguiente, y cuando todas han recibido una la ronda empieza de nuevo. También se golpea una estadística sin bonificación: sus fracturas esperan y cuentan en el momento en que sintonizas una bonificación en ella. Una bonificación nunca baja de +0 %, así que una fractura nunca deja una pieza peor que el objeto sin forjar. Un objeto con una sola estadística que bonificar (una Hull Plating, un Repair Drone, un Crit Amp I, un Penetration Amp, un Impulse Thruster) recibe todas las fracturas en esa estadística: con 8 fracturas, 16 puntos, ni siquiera queda una bonificación de +15 %.
 
 Lo que el inventario, el hangar, la subasta y la Forja muestran de una pieza dañada es con lo que **vuela**: las fracturas ya están descontadas y al lado va la lista de fracturas. Una subida de grado y una mejora de módulo dejan la integridad como está; una [combinación](#merge) la fija en la media de las dos piezas menos 6.
+
+**Los módulos de la cuadrícula de módulos de una nave nunca se desgastan.** Uno nuevo siempre está intacto, una recolocación no le quita integridad y una combinación lo deja intacto. Recolocar sigue costando Lattice Shards, y ese precio sube con cada recolocación.
 
 ## El wipe de temporada {#the-season-wipe}
 

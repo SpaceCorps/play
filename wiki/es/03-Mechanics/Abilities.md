@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: Habilidades -->
 # Habilidades activas de la nave {#active-ship-abilities}
 
 Las habilidades son los botones que pulsas en pleno combate: un escudo que vuelve, una ráfaga de velocidad para salir de alcance, una reparación cuando casi no te queda casco. Provienen del **escudo, motor o Repair Drone** que instalas en las **ranuras de habilidad** de tu nave, y cuanto mejor es ese objeto, mejor es la habilidad. Están pensadas para el momento en que las necesitas, no para pulsarlas en cada recarga: cada una dura de diez a quince segundos y después descansa de un minuto y medio a dos minutos. Algunos [diseños de nave](/wiki/03-Mechanics/Ship-Designs.md) tienen una más, propia: mira [Habilidades de nave](#ship-abilities).
 
-Un piloto nuevo empieza con una: el **Repair Drone I** del kit inicial ya está instalado en la ranura de habilidad de la Protos, así que el botón de Emergency Repair (`E`) está ahí desde el primer minuto. Un segundo Repair Drone I del equipo está en una ranura de extra: ese repara el casco despacio por sí solo y no es una habilidad (consulta [Extras](/wiki/06-Items/Extras.md#repair-drones)).
+Un piloto nuevo empieza con una: el **Repair Drone I** del kit inicial ya está instalado en la ranura de habilidad de la Protos, así que el botón de Emergency Repair (`E` por defecto) está ahí desde el primer minuto. Un segundo Repair Drone I del equipo está en una ranura de extra: ese repara el casco despacio por sí solo y no es una habilidad (consulta [Extras](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@ Puedes instalar **varios escudos, motores o Repair Drones** en las ranuras de ha
 
 ## Las tres habilidades {#the-three-abilities}
 
-### Shield Surge (escudos), tecla `Q` {#shield-surge-shields-key-q}
+### Shield Surge (escudos), tecla `Q` (por defecto) {#shield-surge-shields-key-q}
 
 Durante diez segundos el escudo de tu nave se **repara**: el Surge restaura una parte de tu escudo máx. de manera uniforme, hasta el máximo y nunca por encima. No es una barrera y no cambia cómo se reparten los impactos; devuelve escudo, y lo que devolvió se queda. No se detiene cuando te impactan (la recarga normal espera 15 segundos tras un impacto; el Surge no). Una nave con el escudo lleno saca poco de él, así que púlsalo cuando el escudo se esté agotando. El total nunca es inferior al 60 % de la capacidad del propio núcleo, así que una nave con poco escudo recibe igualmente una reparación real (hasta su máximo).
 
 - Se rechaza dentro de la protección de una zona segura y en una nave sin ningún escudo, para que un clic equivocado no lo gaste.
 - Los cohetes con penetración de escudo siguen atravesando parcialmente los escudos, como siempre.
 
-### Afterburner (motores), tecla `W` {#afterburner-engines-key-w}
+### Afterburner (motores), tecla `W` (por defecto) {#afterburner-engines-key-w}
 
 Tu velocidad final se multiplica por el bono del rango mientras dura. No cambia el giro, la fijación de objetivo ni el daño recibido: convierte el tiempo en distancia. Úsalo para salir de un combate, para llegar al anillo de una estación o de un portal, o para acercarte a un objetivo que huye. Funciona en cualquier sitio, también en las zonas seguras. Más motores lo hacen durar más, no ir más rápido.
 
-### Emergency Repair (Repair Drones), tecla `E` {#emergency-repair-repair-drones-key-e}
+### Emergency Repair (Repair Drones), tecla `E` (por defecto) {#emergency-repair-repair-drones-key-e}
 
 Repara una parte de tu **casco máx. de manera uniforme durante diez segundos**, sin pasar nunca del máximo. Los impactos no la interrumpen: es una habilidad de emergencia y funciona bajo fuego, en la radiación del agujero negro, con el camuflaje activado y dentro de una ventana de EMP. Termina cuando se acaba el tiempo o cuando tu nave es destruida. No toca tu escudo, no cuenta como un impacto y deja la reparación lenta REP como estaba. Se rechaza con el casco lleno.
 
 ## Habilidades de nave {#ship-abilities}
 
-Diez de los catorce [diseños de nave](/wiki/03-Mechanics/Ship-Designs.md) traen una habilidad que pertenece al diseño, no a un objeto. No ocupa **ninguna ranura de habilidad** ni necesita nada equipado: está ahí mientras pilotes el diseño. Tiene un botón propio, el cuarto de la columna de la barra rápida, y su tecla es `F` (se puede cambiar en Configuración). Tiene su propia recarga, que se conserva como las demás: cambiar de configuración, saltar y desconectarte no la reinician, y una nave destruida empieza el siguiente vuelo con todas las habilidades listas.
+Diez de los catorce [diseños de nave](/wiki/03-Mechanics/Ship-Designs.md) traen una habilidad que pertenece al diseño, no a un objeto. No ocupa **ninguna ranura de habilidad** ni necesita nada equipado: está ahí mientras pilotes el diseño. Tiene un botón propio, el cuarto de la columna de la barra rápida, y su tecla es `F` (por defecto) (se puede cambiar en Configuración). Tiene su propia recarga, que se conserva como las demás: cambiar de configuración, saltar y desconectarte no la reinician, y una nave destruida empieza el siguiente vuelo con todas las habilidades listas.
 
 | Habilidad | Diseño | Qué hace | Duración | Recarga |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@ Diez de los catorce [diseños de nave](/wiki/03-Mechanics/Ship-Designs.md) traen
 - **Channel Shield.** El mismo enlace con escudo: 150.000 de escudo por segundo para la otra nave y 30.000 para ti, durante 5 segundos, y además cada una de las dos naves recupera por segundo una parte de su propio escudo máximo: el 3 % en la Miyuki III, el 4 % en la IV y el 5 % en la V, de modo que un enlace de 5 segundos de la Miyuki V repone en total el 25 % de cada máximo además de los puntos. Los puntos y la parte llegan con cada tick del servidor, como el casco del Channel Heal. Nunca por encima del escudo máximo. En la Miyuki V descansa 80 segundos en lugar de 120. Tu Curación también refuerza sus puntos y su parte del escudo máximo, y termina de las mismas maneras.
 - **Revive.** Cuando un piloto de tu grupo o de tu corporación es destruido, su nave se queda en el mapa como nave averiada durante 30 segundos: tú la ves con su nombre y los segundos que quedan, nadie más la ve, y nada puede dispararle ni fijarla. Haz clic en ella para elegirla (si pulsas sin elegir, se toma la más cercana) y pulsa el Revive a menos de 600 unidades; después permanece 10 segundos dentro de ese alcance. Un golpe que te alcance, un EMP, salir del alcance, tu propia destrucción o el fin de los 30 segundos lo interrumpen; un Revive interrumpido solo descansa 3 segundos. Si se completa, el piloto vuelve donde murió con el 30 % de su casco, sin escudo y con la protección de una reaparición, y el Revive descansa 120 segundos desde ese momento. No da experiencia ni honor, tu destreza Curación no lo toca, y un piloto que elige reaparecer lo abandona. Funciona en todos los mapas salvo en una puerta en solitario: en una mazmorra de clan, el piloto vuelve a estar dentro de la partida sin que se cuente un reingreso, y en el [Deep Void](/wiki/03-Mechanics/Deep-Void.md) se queda donde murió y nadie vuelve a pagar el cruce (a quien nadie revive vuelve a su base, como antes). Solo funciona para pilotos cuyo juego esté actualizado.
 
-La **Miyuki** es una nave de apoyo, no un diseño, y lleva hasta cuatro de estas: su Heal Pod en `F`, un Channel Heal desde el nivel II en `D`, un Channel Shield desde el nivel III en `S` y, en todos los niveles, el Revive, siempre su último botón: está en `D` en el nivel I, en `S` en el nivel II y desde el nivel III en la tecla del menos `-`. Los botones de la segunda y de las siguientes están en una columna propia a la izquierda del primero, cada uno con su propio tiempo de recarga. Un enlace necesita la nave seleccionada cuando pulsas; el juego no elige ninguna por ti. La **Storm RECON** lleva tres: su Chameleon en `F`, y Target y Slow en una columna propia, que necesitan una nave enemiga seleccionada o fijada.
+La **Miyuki** es una nave de apoyo, no un diseño, y lleva hasta cuatro de estas: su Heal Pod en `F` (por defecto), un Channel Heal desde el nivel II en `D`, un Channel Shield desde el nivel III en `S` y, en todos los niveles, el Revive, siempre su último botón: está en `D` en el nivel I, en `S` en el nivel II y desde el nivel III en la tecla del menos `-`. Los botones de la segunda y de las siguientes están en una columna propia a la izquierda del primero, cada uno con su propio tiempo de recarga. Un enlace necesita la nave seleccionada cuando pulsas; el juego no elige ninguna por ti. La **Storm RECON** lleva tres: su Chameleon en `F`, y Target y Slow en una columna propia, que necesitan una nave enemiga seleccionada o fijada.
 
 Un **EMP** que estalla cerca de ti bloquea el botón durante 5 segundos: se rechaza la pulsación y no empieza ninguna recarga. Una habilidad que ya está en marcha sigue, y un Chameleon sigue oculto. Los demás pilotos también ven estas habilidades: una estela detrás de un Blink, un anillo rojo y líneas hacia las naves que obliga un Focus Fire, un Chameleon solo como fantasma para su propia corporación. Un EMP que te alcance a ti o a la nave con la que estás enlazado también rompe un enlace.
 
@@ -100,18 +100,18 @@ La potencia de una habilidad es una **parte de la cifra de tu propia nave** (esc
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Habilidad | Rango | Objeto | Potencia (un módulo) | Duración | Recarga | Activa |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | restaura el 18 % de tu escudo máx. | 10 s | 120 s | 8,3 % |
-| **Shield Surge** | II | Basic Shield Core | restaura el 36 % de tu escudo máx. | 10 s | 105 s | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | restaura el 60 % de tu escudo máx. | 10 s | 90 s | 11,1 % |
-| **Afterburner** | I | Engine I | +20 % de velocidad | 15 s | 120 s | 12,5 % |
-| **Afterburner** | II | Engine II | +30 % de velocidad | 15 s | 105 s | 14,3 % |
-| **Afterburner** | III | Engine III | +40 % de velocidad | 15 s | 90 s | 16,7 % |
-| **Emergency Repair** | I | Repair Drone I | repara el 12 % de tu casco máx. | 10 s | 120 s | 8,3 % |
-| **Emergency Repair** | II | Repair Drone II | repara el 15 % de tu casco máx. | 10 s | 105 s | 9,5 % |
-| **Emergency Repair** | III | Repair Drone III | repara el 19,2 % de tu casco máx. | 10 s | 90 s | 11,1 % |
-| **Emergency Repair** | IV | Repair Drone IV | repara el 24 % de tu casco máx. | 10 s | 75 s | 13,3 % |
+| Habilidad | Rango | Objeto | Potencia (un módulo) | Duración | Recarga | Flux | Activa |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | restaura el 18 % de tu escudo máx. | 10 s | 120 s | 38 | 8,3 % |
+| **Shield Surge** | II | Basic Shield Core | restaura el 36 % de tu escudo máx. | 10 s | 105 s | 38 | 9,5 % |
+| **Shield Surge** | III | Heavy Shield Core | restaura el 60 % de tu escudo máx. | 10 s | 90 s | 38 | 11,1 % |
+| **Afterburner** | I | Engine I | +20 % de velocidad | 15 s | 120 s | 28 | 12,5 % |
+| **Afterburner** | II | Engine II | +30 % de velocidad | 15 s | 105 s | 28 | 14,3 % |
+| **Afterburner** | III | Engine III | +40 % de velocidad | 15 s | 90 s | 28 | 16,7 % |
+| **Emergency Repair** | I | Repair Drone I | repara el 12 % de tu casco máx. | 10 s | 120 s | 38 | 8,3 % |
+| **Emergency Repair** | II | Repair Drone II | repara el 15 % de tu casco máx. | 10 s | 105 s | 38 | 9,5 % |
+| **Emergency Repair** | III | Repair Drone III | repara el 19,2 % de tu casco máx. | 10 s | 90 s | 38 | 11,1 % |
+| **Emergency Repair** | IV | Repair Drone IV | repara el 24 % de tu casco máx. | 10 s | 75 s | 38 | 13,3 % |
 
 Varios módulos de un mismo tipo en una configuración: el de peor rango fija la potencia y la recarga de arriba, y cada uno de los demás suma el 50 % de esa base.
 
@@ -136,7 +136,7 @@ El Engine II y los escudos y motores de rango III (el Heavy Shield Core, el Engi
 
 ## Destrezas de piloto {#pilot-skills}
 
-Cuatro de tus [destrezas de piloto](/wiki/03-Mechanics/Pilot-Skills.md) cambian cómo se ejecutan las habilidades, incluida la habilidad `F` del diseño de tu nave:
+Cuatro de tus [destrezas de piloto](/wiki/03-Mechanics/Pilot-Skills.md) cambian cómo se ejecutan las habilidades, incluida la habilidad `F` (por defecto) del diseño de tu nave:
 
 - **Reflejos** hace que las recargas terminen antes, un poco más con cada nivel. Una recarga sigue empezando cuando pulsas e incluye la duración de la habilidad.
 - **Táctica** hace que una habilidad dure más. Un Shield Surge o una Emergency Repair da los mismos puntos por segundo durante el tiempo más largo, así que devuelve más en total, y un Afterburner funciona más tiempo. La recarga no crece con ella, así que la espera tras acabar la habilidad se acorta.
@@ -147,7 +147,7 @@ Las cifras de cada nivel están en la tabla de [Destrezas de piloto](/wiki/03-Me
 
 ## Teclas y botones {#keys-and-buttons}
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair y `F` la habilidad del diseño de tu nave; una Miyuki añade `D` Channel Heal, `S` Channel Shield y, el último, el Revive (en `D` o `S` mientras tenga menos botones, y desde el nivel III en la tecla del menos `-`; todas se pueden cambiar en Configuración). Cada botón aparece junto a la barra rápida solo cuando tu configuración tiene esa habilidad (los botones de las habilidades de tu nave, cuando la nave que pilotas las tiene), así que la `E` de un piloto nuevo está ahí desde el primer minuto. El anillo alrededor de su icono indica en qué estado está la habilidad: completo y del color de la habilidad cuando está lista, vaciándose con los segundos que quedan mientras está en marcha (también Emergency Repair, ahora que repara durante diez segundos), y volviéndose a llenar mientras se recarga, con los segundos que faltan en el centro. Una pila de varios módulos lleva su marca (`x2`, `x3`) en la esquina del botón. El botón de Emergency Repair se atenúa mientras tu casco está lleno, y el de Shield Surge en una nave sin ningún escudo. Pasa el cursor por un botón para ver las cifras en tu nave, con la pila contada (por ejemplo, *Afterburner II x2: +30 % de velocidad durante 22,5 s*) y, mientras un Surge o una reparación están en marcha, cuánto da por segundo y cuánto falta por llegar.
+Por defecto: `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair y `F` la habilidad del diseño de tu nave; una Miyuki añade `D` Channel Heal, `S` Channel Shield y, el último, el Revive (en `D` o `S` mientras tenga menos botones, y desde el nivel III en la tecla del menos `-`; todas se pueden cambiar en Configuración). Cada botón aparece junto a la barra rápida solo cuando tu configuración tiene esa habilidad (los botones de las habilidades de tu nave, cuando la nave que pilotas las tiene), así que la `E` de un piloto nuevo está ahí desde el primer minuto. El anillo alrededor de su icono indica en qué estado está la habilidad: completo y del color de la habilidad cuando está lista, vaciándose con los segundos que quedan mientras está en marcha (también Emergency Repair, ahora que repara durante diez segundos), y volviéndose a llenar mientras se recarga, con los segundos que faltan en el centro. Una pila de varios módulos lleva su marca (`x2`, `x3`) en la esquina del botón. El botón de Emergency Repair se atenúa mientras tu casco está lleno, y el de Shield Surge en una nave sin ningún escudo. Pasa el cursor por un botón para ver las cifras en tu nave, con la pila contada (por ejemplo, *Afterburner II x2: +30 % de velocidad durante 22,5 s*) y, mientras un Surge o una reparación están en marcha, cuánto da por segundo y cuánto falta por llegar.
 
 ## En el hangar {#in-the-hangar}
 

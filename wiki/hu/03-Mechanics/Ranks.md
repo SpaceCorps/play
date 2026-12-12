@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Rangok -->
 # Rangok {#ranks}
 
@@ -202,6 +202,10 @@ Nyisd meg a **Pilóta › Vállalat** oldalt. A **Vállalati ranglista** szakasz
 
 - Amikor új legjobb rangot érsz el, kapsz egy értesítést („Előléptetés: Senior őrmester”) és egy rövid, halk hangot. A „legjobb” azt jelenti: a legjobb rang, amelyről az utolsó repülésed kezdete óta értesítettek; ha egy szintet esel, majd visszanyered, nincs második üzenet. Egy rangot, amelyet távollétedben értél el, egyszer közölnek veled, a következő bejelentkezéskor. A visszaesést sosem közlik.
 - **Junior őrnagytól** kezdve az előléptetés a chat **Rendszer** fülén is megjelenik a vállalatod azon pilótáinak, akik a világodban repülnek: „Nova előléptetést kapott: Junior őrnagy.” A vállalat csak akkor értesül, ha a saját PvE-pontjaid emeltek fel; ha azért léptél följebb, mert más pilóták lekerültek a ranglistáról, megkapod az értesítésed, és senki más nem tud róla.
+
+## Aréna-rangok {#arena-ranks}
+
+Az ezen az oldalon szereplő rangok a **vállalati** rangjaid, PvE-pontokból. Az Arénának saját létrája van, **Velkonite**-tól **Leviathan**-ig, amely a Versenymód-sorban elért értékelésedből jön, és minden szezonban újrakezdődik ([Ranked](/wiki/03-Mechanics/Ranked.md)). A kettő nem keveredik: egy Aréna-meccs soha nem változtatja a PvE-pontjaidat vagy a vállalati rangodat.
 
 ## Rangok és a wipe {#ranks-and-the-wipe}
 

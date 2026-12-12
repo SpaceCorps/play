@@ -57,6 +57,7 @@ Everything below is yours after the wipe.
 * **Your quest progress.** Missions done and in progress stay, and the ones you completed can be redone for their full rewards (a Repeat still running at the wipe is dropped).
 * **Your solo-gate parts**, the guarantee's count and the record of what you spent on spins and what the gates paid back ([Solo Gates](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Your looks** (skins, auras and exhausts), which are not items either ([Cosmetics](/wiki/06-Items/Cosmetics.md)).
+* **Your booster time.** A booster you bought or were given is time on your account, not an item, so the wipe does not touch it.
 * **What is in your Transport Cache**, below.
 
 Ammo and combat rockets are kept too, without using any Cache capacity: up to **1,000** of each combat rocket and up to **1,000,000** of each type of laser ammo ([details](#ammo-and-rockets)).
@@ -153,7 +154,8 @@ The **Freeze contents** button on the Transport Cache tab is a safety catch for 
 * **Your rank for the season.** It is written into your season history (Season page › Progression) with your place on your company's ladder, and your ranking points start again from zero ([fresh points](#fresh-points)).
 * **The Wipe Point sources**: the alien kills and the claims of missions and Dormant Knowledge, so you can earn them again ([Earning Wipe Points](#earning-wipe-points)). Your Wipe Points and your buffs stay.
 * **Alien kills.** They are counted for the wipe you are in, and your all-time numbers stay.
-* **Every item that is not kept**: resources, boosters, spare gear, plates, Cluster Chunks and the rest. An engine or a laser that you have taken out of your Skylab's module is a spare like any other; the ones still fitted in it are kept. Whatever the wipe returns to you first (see below) is an item like any other.
+* **Every item that is not kept**: resources, spare gear, plates, Cluster Chunks and the rest. An engine or a laser that you have taken out of your Skylab's module is a spare like any other; the ones still fitted in it are kept. Whatever the wipe returns to you first (see below) is an item like any other.
+* **The Season Pass.** The new season starts at level 0 with no lanes bought. What you reached on your lanes and did not claim is sent to you after the wipe ([Season Pass](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Clans.** Every clan is disbanded with its Fleet Treasury, posts, treaties, points and boost levels ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **The Chrono-Gate parts**: the gate starts again, and you find its parts again. A solo-gate run under way ends and gives its parts back; the parts you hold of the solo gates stay ([Solo Gates](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Your Skylab expedition** ends: a trip under way is over and the Trophies Bay pays out its Credits, Thulium, experience and honor and is emptied ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

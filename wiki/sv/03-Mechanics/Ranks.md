@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Grader -->
 # Grader {#ranks}
 
@@ -202,6 +202,10 @@ Under flygning ser du **bara symbolen**, aldrig orden. Den står framför pilote
 
 - När du når en ny bästa grad får du ett meddelande (»Befordran: Senior sergeant«) och ett kort, stilla ljud. »Bästa« betyder den bästa grad du har fått veta om sedan du senast började flyga: tappar du ett steg och vinner tillbaka det kommer inget andra meddelande. En grad du fick medan du var borta berättas en gång, vid din nästa inloggning. Ett fall berättas aldrig.
 - Från **Junior major** och uppåt visas en befordran också i chattens **System**-flik för piloterna i din koncern som flyger i din värld: »Nova har befordrats till Junior major.« Koncernen får bara veta det när dina egna PvE-poäng lyfte dig; steg du för att andra piloter lämnade listan får du ditt meddelande och ingen annan får veta något.
+
+## Arena-ranker {#arena-ranks}
+
+Rankerna på den här sidan är dina **företags**ranker, gjorda av PvE-poäng. Arenan har en egen stege, **Velkonite** till **Leviathan**, som kommer från din ranking i Tävlingskön och börjar om varje säsong ([Ranked](/wiki/03-Mechanics/Ranked.md)). De två blandas inte: en Arena-match ändrar aldrig dina PvE-poäng eller din företagsrank.
 
 ## Grader och wipe {#ranks-and-the-wipe}
 

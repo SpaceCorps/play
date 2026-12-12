@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Statistiques -->
 # Statistiques {#statistics}
 
@@ -51,6 +51,10 @@ Le Panthéon (ici et sur la page Classements) liste les cinquante meilleurs pilo
 ## Votre profil {#your-profile}
 
 Le profil d’un pilote, que tout pilote connecté peut ouvrir, montre sous les tuiles d’éliminations combien d’aliens et de pilotes il a détruits **dans cette réinitialisation**, et une bande avec son résultat dans chaque réinitialisation terminée (**R2 #41 PvE · Capitaine** : sa place dans la liste PvE de tous les pilotes, et son grade). C’est tout ce que le profil dit des réinitialisations passées. Vos pertes, tirs, distance parcourue, secteurs, temps de jeu par réinitialisation et honneur perdu sont privés : vous seul les voyez.
+
+## Replays et archive PvP {#replays-and-the-pvp-archive}
+
+Tant que le serveur a l’[Arène](/wiki/03-Mechanics/Arena.md) ouverte, la page Statistiques a un onglet **Replays** : vos matchs récents et une case qui ouvre n’importe quel replay par son code ([Replays](/wiki/03-Mechanics/Replays.md)). Avec le changement de classement activé, le tableau PvP du Panthéon est l’**archive** du dernier classement par points d’éliminations : il porte l’étiquette **Points PvP (archive)** et ne change plus ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## Le Journal de bord {#the-logbook}
 

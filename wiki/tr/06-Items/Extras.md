@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6824d91f142c9274 -->
+<!-- wiki-i18n source: d4304df92668c836 -->
 <!-- wiki-i18n title: Ekstralar -->
 # Ekstralar {#extras}
 
@@ -16,7 +16,7 @@ Ekstralar, geminin **ekstra yuvalarındaki** aletlerdir (başladığın ya da sa
 
 Cloaking CPU paketleri yalnızca Mağaza’da satılır. Birleştirilemezler ve hiçbir şey onları ödül olarak vermez. **EMP Charge** artık bir ekstra değildir: 0.4.21 sürümünden beri bir sarf malzemesidir; roket gibi bir yığın olarak taşınır ve hiçbir yuvaya takılmaz, bu yüzden ekstra yuvalarından hiçbirini kaplamaz (bkz. [Roketler](/wiki/06-Items/Rockets.md#emp-charge)). İki **Energetic Wall** da artık ekstra değildir: 0.4.22 sürümünden beri onlar da sarf malzemesidir; bir yığın olarak taşınır ve hiçbir yuvaya takılmaz (bkz. [Energetic Wall](#energetic-wall)).
 
-Yeni bir pilotun **başlangıç paketi**, Protos gemisinin iki ekstra yuvasına iki ekstrayı hazır takılı getirir: bir **Base CPU I** (10 kullanım, şirketinin üssüne ışınlanma) ve bir **Repair Drone I**. Repair Drone I için **REP** düğmesi kısayol çubuğunda zaten hazırdır, 2. yuvada (`2` tuşu), 1. yuvadaki cephanenin yanında; Base CPU I için ise onu kısayol çubuğunun Ekstralar bölümünden kendin bir yuvaya sürüklemen gerekir. Paketi yalnızca yeni pilotlar alır: 0.4.10 öncesinde katılmış bir pilotta yoktur, 0.4.27 öncesinde kayıt olmuş bir pilot da elindeki kısayol çubuğunu korur.
+Yeni bir pilotun **başlangıç paketi**, Protos gemisinin iki ekstra yuvasına iki ekstrayı hazır takılı getirir: bir **Base CPU I** (10 kullanım, şirketinin üssüne ışınlanma) ve bir **Repair Drone I**. Repair Drone I için **REP** düğmesi kısayol çubuğunda zaten hazırdır, 2. yuvada (varsayılan `2` tuşu), 1. yuvadaki cephanenin yanında; Base CPU I için ise onu kısayol çubuğunun Ekstralar bölümünden kendin bir yuvaya sürüklemen gerekir. Paketi yalnızca yeni pilotlar alır: 0.4.10 öncesinde katılmış bir pilotta yoktur, 0.4.27 öncesinde kayıt olmuş bir pilot da elindeki kısayol çubuğunu korur.
 
 Sekiz CPU daha satılmaz: Skylab’ın Araştırma Merkezi bunları araştırdıktan sonra Montaj üretir (bkz. [Araştırma](/wiki/03-Mechanics/Research.md)). Bunlar: Extra Slots CPU I, II ve III, Jump CPU, Base CPU I ve II, Auto-Repair CPU ile Auto-Rocket CPU; [son bölüm](#research-cpus) her birinin ne yaptığını anlatır. Cloaking CPU gibi, Jump CPU ve Base CPU da sakin bir an içindir: üçü de attığın bir atıştan ya da aldığın bir vuruştan sonraki 10 saniye içinde başlamaz. İki warp CPU, yani Jump CPU ve Base CPU, bir görev eşyası taşırken de reddedilir (“Görev eşyası taşırken warp CPU kullanamazsın.”): bkz. [Görev eşyaları](/wiki/03-Mechanics/Quests.md#quest-items).
 

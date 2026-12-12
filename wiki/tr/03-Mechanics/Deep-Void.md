@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ Açık kapı, yakınındaki herkesi götüren bir mekanizmadır; her pilotun tek
 - **Parlayan şeyler** uzaktan görünür: Void Bloom'lar, Fenerler, Last Light, Seed, Angler'ın yemi, Maw'ın yerçekimi çukurları, Leviathan'ın gözleri. Hiçbir ışığın göstermediği şey çizilmez: ne gemi, ne isim, ne can çubuğu.
 - **Sunucu karar verir.** Hiçbir ışığın göstermediği şey oyununa hiç gönderilmez, bu yüzden karanlık PvP'de adildir.
 - **Ekran dışındaki kilitlenmiş uzaylı.** Kilitlendiğin bir uzaylı aydınlatılmış ama ekranın dışındaysa, ekranın kenarındaki kırmızı bir ok onu gösterir; yanında adı ve uzaklığı yazar. Yalnızca oyununun zaten bildiğini gösterir: hiçbir ışığın göstermediği uzaylı yine çizilmez ve ona kilit yine 3 saniye sonra düşer.
-- **Karanlıkta uçmak.** Işığını kapatmak için **0**'a bas: diğer pilotlar seni yalnızca üzerine başka bir ışık düştüğünde görür, sen de yalnızca parlayanı görürsün. Ateş etmek ışığını 5 saniyeliğine yeniden yakar. Işığın kapalıyken karanlıkta Korkun bir buçuk kat hızlı artar.
+- **Karanlıkta uçmak.** Işığını kapatmak için **0** (varsayılan)'a bas: diğer pilotlar seni yalnızca üzerine başka bir ışık düştüğünde görür, sen de yalnızca parlayanı görürsün. Ateş etmek ışığını 5 saniyeliğine yeniden yakar. Işığın kapalıyken karanlıkta Korkun bir buçuk kat hızlı artar.
 - **Harita sistir.** `DV-1`, ışığın onları bulana kadar siyah kalan 2.000 birimlik 2.304 kareden oluşur; bulduğun şey sonsuza dek senindir. Galaksi haritası ne kadarını keşfettiğini gösterir (**Keşfedilen %37**).
 
 ### Işık ve duvarlar {#light-and-walls}

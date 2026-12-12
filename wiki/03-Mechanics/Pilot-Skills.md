@@ -1,8 +1,8 @@
 # Pilot Skills
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; shields tech; shield absorption -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; shields tech; shield absorption; skill forks; fork; totals -->
 
-Your pilot has a **skill tree**: a set of stats that level up by what you do. Fight, and your Laser tech and Grit rise; collect from your Skylab, and your Extraction rises. Each level gives a small permanent buff to something you already do, and nothing is spent or chosen: there are no points to place and nothing to respec. You level what you use.
+Your pilot has a **skill tree**: a set of stats that level up by what you do. Fight, and your Laser tech and Grit rise; collect from your Skylab, and your Extraction rises. Each level gives a small permanent buff to something you already do. There are no points to place: the only thing you choose is a [skill fork](#skill-forks) at certain levels. You level what you use.
 
 The tree belongs to **you**, not to a ship. Every ship you fly has your levels, a ship you buy tomorrow too, and the levels are kept through every wipe ([what is kept](#what-is-kept)).
 
@@ -38,7 +38,7 @@ A new pilot is not at full strength. At level 1 a laser and a rocket do less tha
 
 ## The stats
 
-The stats are of two kinds. The **attributes** (Heft, Grit, Reflex and Instinct) are the basics of a pilot. The **skills** are in five groups, and each skill is governed by one attribute, which the tables name in brackets: the XP of a skill also feeds its attribute, and a high attribute trains its skills faster ([how XP is paid](#how-xp-is-paid)). The names are the ones of the Pilot Skills page of the game.
+The stats are of two kinds. The **attributes** (Heft, Grit, Reflex and Instinct) are the basics of a pilot. The **skills** are in five groups, and each skill is governed by one attribute, which the tables name in brackets: the XP of a skill also feeds its attribute, and a high attribute trains its skills faster ([how XP is paid](#how-xp-is-paid)). The names are the ones of the Pilot Skills page of the game. The four attributes also feed your Flux: the average of their levels sets how large your Flux pool is and how fast it refills.
 
 The tables give every buff at level 1 and at the last level; between them a buff grows in a straight line. A **factor** multiplies a number: one above 1 makes it bigger, one below 1 smaller. Most buffs change a number of your ship, and the tooltip of a number that a skill moved has a line that says how much of it comes from your skills.
 
@@ -200,6 +200,55 @@ A level costs more XP than the one before it, by a fixed share, so the first lev
 
 <!-- skills-curve:end -->
 
+## Skill forks
+
+At some levels a stat offers a **fork**: a choice between two small extra bonuses, side A and side B. The bonus comes on top of what the levels of the stat already give and replaces none of it. Forks belong to you as the levels do: they work in every ship, and a wipe leaves them alone.
+
+You pick them on the **Pilot Skills** page. Open a stat and its forks stand in the details, or press **Next to pick** on the card over the sheet. The same card adds up your picks, split into combat totals and economy totals. Pick while your ship is docked: a pick or a change is refused while it flies, and a ship takes your forks when it launches.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Milestones**: A fork opens when a stat reaches level 25 / 50 / 75 / 100: 4 forks for each stat, 84 in all
+- **Picking**: Free. You choose side A or side B, and your choice stays until you change it
+- **Changing a pick**: Costs the credits or the Thulium of the table below, paid once for each change; never real money
+- **Free changes**: When skill forks first open, a change can be free for 7 days. The page says so while it is
+
+| Milestone | Credits | Thulium |
+| :--- | ---: | ---: |
+| Level 25 | 100,000 | 20 |
+| Level 50 | 400,000 | 80 |
+| Level 75 | 900,000 | 180 |
+| Level 100 | 1,600,000 | 320 |
+
+| Stat | Side A | Side B |
+| :--- | :--- | :--- |
+| **Heft** | +2% max hull | +5% hold size (No effect yet) |
+| **Grit** | -1% damage taken | +1% max shield |
+| **Reflex** | -2% ability cooldowns | +3% Flux regeneration |
+| **Instinct** | +0.5 pts loot chance | +2% XP from kills |
+| **Laser tech** | +2% laser damage | +1.5% laser hit chance |
+| **Rocket tech** | +2% rocket damage | -3% rocket reload time |
+| **Antimatter** | +5% Dark Matter | +1% double Dark Matter chance |
+| **Marksmanship** | +4% mine throw range | +2% special ammo |
+| **Sabotage** | +3% poison and mine damage | +5% poison duration |
+| **Evasion** | +0.75% dodge | +4% speed for 2 s after a dodge |
+| **Tactics** | +2% ability duration | -3% Flux costs |
+| **Shields Tech** | +0.5 pts shield absorbance | +2% shield recharge |
+| **Healing** | +2% repair strength | +3% heals on other ships |
+| **Stealth** | -4% cloak recharge time | +2% Ambush damage |
+| **Radiation tech** | -4% radiation dose | +2% damage inside radiation |
+| **Thruster theory** | +1% speed | +3% Afterburner duration |
+| **Science** | +3% science per fuel | -3% research time |
+| **Extraction** | +3% Skylab output | +4% rare resource chance |
+| **Logistics** | +4% storage bank | +3% collector capacity |
+| **Fabrication** | -3% craft time | +2% double craft chance |
+| **Commerce** | -1.5% Shop prices | -2% Auction fees |
+
+<!-- skills-forks:end -->
+
+Some sides have nothing to change yet. You can still pick them and your choice is saved, but they do nothing for now. The table and the page mark them **No effect yet**.
+
 ## The Pilot Skills page
 
 The **Pilot Skills** page is a page of the station, the first tab of the **Pilot** row in the sidebar. It is one sheet of the whole tree: the attributes and the five groups of skills are **cards** laid side by side (three on a wide screen, fewer on a narrow one; when the sheet has room for four columns, Combat's six skills stand in two columns inside their card). A skill is a line with a glyph on a tile at the left, its name, and its level in a **ring** at the right edge that fills as the XP of the level does. The tile and the ring wear the colour of the attribute that governs the skill (Heft green, Grit blue, Reflex gold, Instinct violet), so the tree can be read off the colours. A skill that has earned no XP yet is grey, with a dash for its level in an empty ring (Laser tech and Rocket tech always show theirs). Rest the pointer on a line to see what the skill does, which attribute governs it or which skills it trains, its XP and what makes it grow; the attribute that governs it, or the skills it trains, light up while you do.
@@ -211,6 +260,7 @@ In flight the same sheet is the **Pilot Skills** window. Open it with the Pilot 
 ## What is kept
 
 - **Through every wipe.** The tree is a part of your account: a wipe changes no level and no XP, and the Transport Cache has nothing to do with it ([What you keep](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Your skill forks.** A wipe keeps every pick, and a ship you buy later takes them too. On a regional server your ship flies with the picks you made at home. Deleting an account deletes them.
 - **On the regional servers.** The XP you earn flying on Singapore or US East is added to your skills when you come home, a stat you used for the first time there included, and the hourly cap you used up there goes with you. The Pilot Skills page of a pilot who is flying there reads the regional server's numbers, with the XP the ship has earned since its last save. What else works on a regional server is in [Servers](/wiki/03-Mechanics/Servers.md).
 - **Until the account is deleted.** Deleting an account deletes its levels.
 

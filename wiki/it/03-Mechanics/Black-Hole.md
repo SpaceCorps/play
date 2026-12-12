@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Buco nero -->
 # Il buco nero {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 Esattamente al centro del Settore pericoloso 4 (`DS-4`, il cuore della zona PvP), un buco nero incombe nel buio. È lo stesso in ogni mondo (Alpha, Beta e Gamma), in ogni giorno della stagione, Protocollo di pace compreso. Prende ciò che si avvicina troppo e restituisce una sola cosa: [Dark Matter](#dark-matter), in cambio di un razzo N.I.K.E. lanciato al suo interno. Il percorso completo, dalla ricerca alla plate, è in [Dark Matter e Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md). Nelle ultime 72 ore prima del [reset dell’universo](/wiki/03-Mechanics/Wipe-Timeline.md) di ogni stagione cresce fino a 1,8 volte la sua dimensione ([Crescita prima del reset](#growing-before-the-wipe)); tutto il resto di questa pagina vale per la sua dimensione normale.
+
+Durante l’evento invernale il buco nero è disegnato come una gigantesca palla di neve. Cambia solo il suo aspetto: l’attrazione, le radiazioni, gli anelli, gli avvisi e il punto di non ritorno sono quelli del buco nero, esattamente come descritto in questa pagina.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

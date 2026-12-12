@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Svart hål -->
 # Det svarta hålet {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 Mitt i Farosektor 4 (`DS-4`, mitten av PvP-zonen) hänger ett svart hål i mörkret. Det är likadant i alla världar (Alpha, Beta och Gamma), varje dag under säsongen, Fredsprotokollet inräknat. Det tar det som kommer för nära, och det ger tillbaka en enda sak: [Dark Matter](#dark-matter), för en N.I.K.E.-raket som avfyras in i det. Hela vägen, från forskningen till plattan, finns i [Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). Under de sista 72 timmarna före varje säsongs [universumåterställning](/wiki/03-Mechanics/Wipe-Timeline.md) växer det till 1,8 gånger sin storlek ([Tillväxt före återställningen](#growing-before-the-wipe)); allt annat på den här sidan gäller dess normala storlek.
+
+Under vinterhändelsen ritas det svarta hålet som en gigantisk snöboll. Det är bara bilden som ändras: dragningen, strålningen, ringarna, varningarna och punkten utan återvändo är det svarta hålets egna, precis som de beskrivs på den här sidan.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

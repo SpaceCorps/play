@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a9baa0c1461e16df -->
+<!-- wiki-i18n source: 36f074030a153dcb -->
 <!-- wiki-i18n title: Sunucular -->
 # Sunucular {#servers}
 
@@ -66,6 +66,10 @@ Bir sunucunun ayrıca **yedek yolu**, yani aynı sunucunun ikinci bir adresi ola
 ## Gemimi eve getir {#bring-my-ship-home}
 
 Bölgesel bir sunucudan uçarken oyunu kapatırsan, istasyona döndüğünde geminin hâlâ uçuşunda olabilir. İstasyon o zaman **Gemin hâlâ başka bir sunucuda uçuyor** der ve **Gemimi eve getir** düğmesi o uçuşu bitirir ve gemiyi eve getirir; böylece istasyon yeniden çalışır.
+
+## Arena ve diğer sunucular {#the-arena-and-the-other-servers}
+
+[Arena](/wiki/03-Mechanics/Arena.md) maçları ana sunucuda ve bölgesel sunucularda oynanır. Antrenman formunda bir **Sunucu** satırı vardır, bir davet sunucusunu belirtir ve Rekabetçi pilotları kendi bölgeleri içinde eşleştirir (60 saniye sonra bir arama en yakın bölgeye de bakabilir ve teklif, kabul etmeden önce sunucuyu ve gecikmeni gösterir). Arcade ve turnuvalar yalnızca ana sunucuda oynanır. Puanlar, ödüller ve tekrarlar evde saklanır. Bölgesel bir sunucudaki uçuşta Arena düğmesi soluktur. Bölgesel bir sunucudaki maç sırasında oyunun kapanırsa Arena sayfası bir süre **Maça dön** önerir.
 
 ## Güncellemeler ve sıfırlama {#updates-and-the-wipe}
 

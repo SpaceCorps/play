@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Säsonger och belöningar -->
 # Säsonger och belöningar {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ Graden du har i wipens ögonblick ger dig:
 De högsta graderna får också ett **utseende** ([Säsongsutseenden](#season-looks)).
 
 En grad ger också **bytescontainrar** efter sin nivå och en **säsongstitel**.
+
+[Säsongspasset](/wiki/03-Mechanics/Season-Pass.md) ger egna belöningar under säsongen, för uppdragen du flyger, inte för din grad.
 
 Belöningarna betalas ut **efter** taken, så de kapas aldrig. De betalas en gång per wipe.
 
@@ -102,6 +104,10 @@ Bladet erbjuder dig också att välja din nästa värld om du inte har gjort det
 ## Din säsongshistorik {#season-history}
 
 **Säsong › Framsteg** har en rad för varje wipe du har flugit, den nyaste först: säsongens nummer och datum, din grad och plats (12 / 88), dina PvE-poäng och, i ett brett fönster, dina PvP-poäng, nivåer du gått upp och nedskjutningar. Ett klick på en rad öppnar dess detaljer med krediterna och Thuliumet du behöll och förlorade, dina belöningar och dina siffror, och **Öppna rapport** tar fram den säsongens Säsongsrapport igen. Wipes från före den här sidan visas som en rad vardera under ”Tidigare wipes”.
+
+## Arenans säsonger {#arena-seasons}
+
+Arenans rankade säsong slutar också med wipen, och den betalar också: ett pris för den bästa Tävlingsrank du har då, om du avslutade dina placeringsmatcher. Det är krediter som växer med nivån, en bytescontainer från Cataclysite och Quorvium och en titel för Leviathan, och det kommer utöver belöningarna ovan, under egna tak. Säsongsrapporten visar det. Därefter går din ranking halvvägs tillbaka mot 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## Taken {#the-caps-and-your-rewards}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Utazás az űrtérképen -->
 # Utazás az űrtérképen {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Az űrtérképen az utazás **ugrókapukon** (portálokon) át zajlik. A [Jump C
 
 1. **Keress egy portált**: A portálok jellemzően a térkép sarkaiban vagy szélein találhatók.
 2. **Navigáció**: Repüld a hajódat a portál szerkezetének közelébe.
-3. **Aktiválás**: Az ugrás elindításához nyomd meg a **J** gombot a portáltól 500 egységen belül, vagy kattints a portál felett lebegő **ugrás ikonra**. Hatótávolságon belül az ikon ugyanúgy elindítja az ugrást, mint a gomb; azon kívül halvány, és egy kattintás a portálhoz repíti a hajódat, és megérkezéskor elindítja az ugrást (bármely más parancsod megszakítja).
+3. **Aktiválás**: Az ugrás elindításához nyomd meg a **J** gombot (alapértelmezés szerint) a portáltól 500 egységen belül, vagy kattints a portál felett lebegő **ugrás ikonra**. Hatótávolságon belül az ikon ugyanúgy elindítja az ugrást, mint a gomb; azon kívül halvány, és egy kattintás a portálhoz repíti a hajódat, és megérkezéskor elindítja az ugrást (bármely más parancsod megszakítja).
 4. **Várd ki**: Az ugrás **3 másodpercig tart**. A gyorssáv felett közben egy sáv („Ugrás…”) telik meg, a portál pedig egyre fényesebben ragyog, ahogy töltődik; a többi pilóta ugyanezt a töltődést látja a portálon, amikor te ugrasz. A hajód tovább repül, de az idő lejártáig a portáltól 500 egységen belül kell maradnod: ha kirepülsz a hatótávból, az ugrás megszakad („A portál túl messze van az ugráshoz.”, és a sáv pirosra vált). Ha ugrás közben újra megnyomod a **J** gombot, az semmit sem csinál, csak szól erről.
 5. **Úti cél**: A célként kijelölt térkép megfelelő portáljánál érkezel meg.
 

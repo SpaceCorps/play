@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Estadísticas -->
 # Estadísticas {#statistics}
 
@@ -51,6 +51,10 @@ El Salón de la Fama (aquí y en la página Clasificaciones) lista a los cincuen
 ## Tu perfil {#your-profile}
 
 El perfil de un piloto, que puede abrir cualquier piloto con sesión iniciada, muestra bajo las casillas de derribos cuántos alienígenas y pilotos ha destruido **en este reinicio**, y una tira con su resultado en cada reinicio terminado (**R2 #41 PvE · Capitán**: su puesto en la lista PvE de todos los pilotos y su rango). Es todo lo que el perfil dice de los reinicios anteriores. Tus muertes, disparos, distancia recorrida, sectores, tiempo jugado por reinicio y honor perdido son privados: solo tú los ves.
+
+## Repeticiones y el archivo PvP {#replays-and-the-pvp-archive}
+
+Mientras el servidor tenga abierta la [Arena](/wiki/03-Mechanics/Arena.md), la página de Estadísticas tiene una pestaña **Repeticiones**: tus partidas recientes y una casilla que abre cualquier repetición por su código ([Repeticiones](/wiki/03-Mechanics/Replays.md)). Con el cambio de clasificación activado, el tablero PvP del Salón de la Fama es el **archivo** de la última clasificación por puntos de derribos: lleva la etiqueta **Puntos PvP (archivo)** y ya no cambia ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## La Bitácora {#the-logbook}
 

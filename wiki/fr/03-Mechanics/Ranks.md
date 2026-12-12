@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Grades -->
 # Grades {#ranks}
 
@@ -202,6 +202,10 @@ Ouvrez **Pilote › Corporation**. Sa section **Classement de la corporation** a
 
 - Quand vous atteignez un nouveau meilleur grade, vous recevez une notification (« Promotion : Sergent sénior ») et un son bref et discret. « Meilleur » veut dire le meilleur grade qui vous a été annoncé depuis le début de votre dernier vol : si vous perdez un degré et le regagnez, il n’y a pas de second message. Un grade gagné pendant votre absence vous est annoncé une fois, à votre prochaine connexion. Une baisse n’est jamais annoncée.
 - À partir de **Commandant junior**, une promotion s’affiche aussi dans l’onglet **Système** du chat pour les pilotes de votre corporation qui volent dans votre monde : « Nova a été promu au grade de Commandant junior. » La corporation ne l’apprend que si vos propres points PvE vous ont fait monter ; si vous êtes monté parce que d’autres pilotes ont quitté le classement, vous recevez votre notification et personne d’autre n’est prévenu.
+
+## Rangs de l’Arène {#arena-ranks}
+
+Les rangs de cette page sont vos rangs de **société**, faits de points PvE. L’Arène a une échelle à elle, de **Velkonite** à **Leviathan**, qui vient de votre cote dans la file Compétitive et recommence à chaque saison ([Ranked](/wiki/03-Mechanics/Ranked.md)). Les deux ne se mélangent pas : un match d’Arène ne change jamais vos points PvE ni votre rang de société.
 
 ## Grades et réinitialisation {#ranks-and-the-wipe}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Leltár -->
 # Leltár és felszerelés {#inventory-equipment}
 
@@ -58,3 +58,7 @@ A lézerlőszer fogyóeszköz.
 - A lőszer halmozódik a leltáradban.
 - Az aktív lézerlőszert a HUD gyorssávján válthatod.
 - A jobb minőségű lőszer sebzésszorzót ad (pl. Standard Battery x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4; a 0.5.0 Antimatter, Dark Matter és Siphon Battery II lőszere csak gyártható, és a többi lőszerrel együtt szerepel a listában). A Siphon Battery x1 sebzést okoz kizárólag a pajzsoknak, és a sebzést a te pajzsodnak adja.
+
+## Lakatok és szűrők {#padlocks-and-filters}
+
+Vidd az egeret egy tárgy fölé, és nyomd meg a **lakat** gombot, hogy zárold: ekkor nem adható el, nem hirdethető meg az Árverésen és nem használható fel, amíg le nem veszed a lakatot. Egy [felszerelés](/wiki/03-Mechanics/Loadouts.md) tárgyai is zároltak, és a csempén egy jelzés megmondja, miért. A lőszer, a rakéták és az erőforrások halmokban jönnek, és nem lakatolhatók. A **Mind**, **Zárolt**, **Felszerelésben**, **Lakat** és **Szabad** gombok, a ritkaság- és kovácsolásiszint-menük, az **Összevetés** és az elmentett **Szűrők** szűkítik a listát.

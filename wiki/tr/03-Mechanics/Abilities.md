@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: Yetenekler -->
 # Aktif gemi yetenekleri {#active-ship-abilities}
 
 Yetenekler, çatışmanın kızıştığı anda bastığın düğmelerdir: geri gelen bir kalkan, menzilden çıkmak için bir hız patlaması, gövden neredeyse bittiğinde bir onarım. Geminin **yetenek yuvalarına** taktığın **kalkan, motor veya Repair Drone** eşyasından gelirler; eşya ne kadar iyiyse yetenek de o kadar iyidir. İhtiyaç duyduğun an için yapılmışlardır, bekleme süresi biter bitmez basmak için değil: her biri on ile on beş saniye sürer, ardından bir buçuk ile iki dakika arası dinlenir. Bazı [gemi tasarımlarının](/wiki/03-Mechanics/Ship-Designs.md) kendilerine ait bir yetenekleri daha vardır: bkz. [Gemi yetenekleri](#ship-abilities).
 
-Yeni bir pilot bir yetenekle başlar: başlangıç paketindeki **Repair Drone I** zaten Protos gemisinin yetenek yuvasına takılıdır, bu yüzden Emergency Repair düğmesi (`E`) ilk dakikadan itibaren oradadır. Paketteki ikinci Repair Drone I ekstra bir yuvada durur: o gövdeyi yavaş yavaş kendi başına onarır ve bir yetenek değildir (bkz. [Ekstralar](/wiki/06-Items/Extras.md#repair-drones)).
+Yeni bir pilot bir yetenekle başlar: başlangıç paketindeki **Repair Drone I** zaten Protos gemisinin yetenek yuvasına takılıdır, bu yüzden Emergency Repair düğmesi (`E`, varsayılan) ilk dakikadan itibaren oradadır. Paketteki ikinci Repair Drone I ekstra bir yuvada durur: o gövdeyi yavaş yavaş kendi başına onarır ve bir yetenek değildir (bkz. [Ekstralar](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@ Bir konfigürasyonun yetenek yuvalarına **birden fazla kalkan, motor veya Repai
 
 ## Üç yetenek {#the-three-abilities}
 
-### Shield Surge (kalkanlar), `Q` tuşu {#shield-surge-shields-key-q}
+### Shield Surge (kalkanlar), `Q` (varsayılan) tuşu {#shield-surge-shields-key-q}
 
 On saniye boyunca geminin kalkanı **onarılır**: Surge, maksimum kalkanının bir payını on saniyeye eşit olarak yayarak yeniler; en çok maksimuma kadar, asla üstüne çıkmaz. Bir bariyer değildir ve vuruşların nasıl bölüştürüldüğünü değiştirmez; kalkanı geri koyar ve geri koyduğu kalır. Vurulduğunda durmaz (olağan dolum vuruştan sonra 15 saniye bekler; Surge beklemez). Kalkanı dolu bir gemi ondan az fayda görür, bu yüzden kalkan erirken bas. Toplam hiçbir zaman çekirdeğin kendi kapasitesinin %60 kadarından az olmaz, bu yüzden kalkanı az olan bir gemi bile gerçek bir onarım alır (en çok maksimumuna kadar).
 
 - Güvenli bölgenin korumasındayken ve hiç kalkanı olmayan bir gemide reddedilir; böylece yanlış bir tıklama yeteneği boşa harcamaz.
 - Delici roketler kalkanları hâlâ kısmen aşar, her zaman olduğu gibi.
 
-### Afterburner (motorlar), `W` tuşu {#afterburner-engines-key-w}
+### Afterburner (motorlar), `W` (varsayılan) tuşu {#afterburner-engines-key-w}
 
 Süresi boyunca nihai hızın, kademenin bonusuyla çarpılır. Dönüşü, hedeflemeyi veya alınan hasarı değiştirmez: zamanı mesafeye çevirir. Çatışmadan çıkmak, bir istasyonun ya da portalın halkasına ulaşmak veya kaçan bir hedefe yaklaşmak için kullan. Her yerde çalışır, güvenli bölgeler dahil. Daha fazla motor onu daha hızlı değil, daha uzun süreli yapar.
 
-### Emergency Repair (Repair Drone), `E` tuşu {#emergency-repair-repair-drones-key-e}
+### Emergency Repair (Repair Drone), `E` (varsayılan) tuşu {#emergency-repair-repair-drones-key-e}
 
 Maksimum gövdenin bir payını **on saniyeye eşit olarak yayarak** iyileştirir, asla maksimumun üstüne çıkmaz. Vuruşlar onu kesmez: bu bir acil durum yeteneğidir ve ateş altında, kara deliğin radyasyonunda, gizlenmişken ve bir EMP süresinin içindeyken de çalışır. Süre dolunca ya da geminin yok edilince biter. Kalkanına dokunmaz, vuruş sayılmaz ve yavaş REP onarımını olduğu gibi bırakır. Gövde doluyken reddedilir.
 
 ## Gemi yetenekleri {#ship-abilities}
 
-On dört [gemi tasarımının](/wiki/03-Mechanics/Ship-Designs.md) onu, bir eşyaya değil tasarıma ait bir yetenekle gelir. **Yetenek yuvası kullanmaz** ve takılı hiçbir şey gerektirmez: tasarımı uçtuğun sürece oradadır. Kendine ait bir düğmesi vardır, kısayol çubuğunun sütunundaki dördüncü düğme; tuşu `F` (ayarlardan değiştirebilirsin). Kendi bekleme süresi vardır ve diğerleri gibi tutulur: konfigürasyon değiştirmek, sıçramak ve oyundan çıkmak onu sıfırlamaz; yok edilen bir gemi sonraki uçuşa her yetenek hazır başlar.
+On dört [gemi tasarımının](/wiki/03-Mechanics/Ship-Designs.md) onu, bir eşyaya değil tasarıma ait bir yetenekle gelir. **Yetenek yuvası kullanmaz** ve takılı hiçbir şey gerektirmez: tasarımı uçtuğun sürece oradadır. Kendine ait bir düğmesi vardır, kısayol çubuğunun sütunundaki dördüncü düğme; tuşu `F` (varsayılan) (ayarlardan değiştirebilirsin). Kendi bekleme süresi vardır ve diğerleri gibi tutulur: konfigürasyon değiştirmek, sıçramak ve oyundan çıkmak onu sıfırlamaz; yok edilen bir gemi sonraki uçuşa her yetenek hazır başlar.
 
 | Yetenek | Tasarım | Ne yapar | Süre | Bekleme süresi |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@ On dört [gemi tasarımının](/wiki/03-Mechanics/Ship-Designs.md) onu, bir eşy
 - **Channel Shield.** Kalkanla aynı bağlantı: 5 saniye boyunca diğer gemiye her saniye 150.000, sana 30.000 kalkan; bunun üstüne iki gemi de saniyede kendi maksimum kalkanının bir kısmını geri alır: Miyuki III’te %3, IV’te %4, V’te %5; bu yüzden Miyuki V’in 5 saniyelik bağlantısı puanlara ek olarak her maksimumun toplamda %25’ini doldurur. Puanlar ve pay, Channel Heal’in gövdesi gibi her sunucu tikiyle gelir. Asla maksimum kalkanın üstüne çıkmadan. Miyuki V’te 120 yerine 80 saniye dinlenir. İyileştirme becerisi hem puanlarını hem de maksimum kalkandan alınan payı güçlendirir ve aynı şekillerde biter.
 - **Revive.** Grubundan veya şirketinden bir pilot yok edilirse, gemisi 30 saniye boyunca haritada arızalı bir gemi olarak kalır: onu adıyla ve kalan saniyelerle sen görürsün, başkası görmez, ona ateş edilemez ve kilitlenemez. Seçmek için üzerine tıkla (seçmeden basarsan en yakın olanı alınır) ve 600 birim içinde Revive’e bas; sonra 10 saniye bu menzilde kal. Sana bir isabet, bir EMP, menzilden çıkmak, kendi geminin yok olması ya da 30 saniyenin dolması onu keser; kesilen bir Revive yalnızca 3 saniye dinlenir. Tamamlanırsa pilot öldüğü yerde, gövdesinin %30’uyla, kalkansız ve yeniden doğma korumasıyla döner; Revive o andan itibaren 120 saniye dinlenir. Deneyim de onur da vermez, İyileştirme becerin ona etki etmez ve yeniden doğmayı seçen pilot ondan vazgeçmiş olur. Solo geçit dışındaki her haritada çalışır; klan zindanında pilot yeniden giriş sayılmadan koşunun içine geri döner; [Deep Void](/wiki/03-Mechanics/Deep-Void.md)’de ise öldüğü yerde kalır ve geçiş için kimse yeniden ödeme yapmaz (kimsenin diriltmediği pilot eskisi gibi üssüne döner); ve yalnızca oyunu güncel olan pilotlar için.
 
-**Miyuki** bir tasarım değil, bir destek gemisidir ve bunlardan dördüne kadar taşır: `F` tuşunda Heal Pod, II. seviyeden itibaren `D` tuşunda Channel Heal, III. seviyeden itibaren `S` tuşunda Channel Shield ve her seviyede Revive; Revive her zaman son düğmesidir: I. seviyede `D`, II. seviyede `S`, III. seviyeden itibaren eksi `-` tuşundadır. İkincinin ve sonrakilerin düğmeleri, birincinin solunda ayrı bir sütunda durur ve her birinin kendi bekleme süresi vardır. Bir bağlantı için bastığında gemi seçili olmalıdır; oyun senin yerine seçmez. **Storm RECON** üç tane taşır: `F` tuşunda Chameleon, ayrı bir sütunda Target ve Slow; bunlar seçili ya da kilitli bir düşman gemi ister.
+**Miyuki** bir tasarım değil, bir destek gemisidir ve bunlardan dördüne kadar taşır: `F` (varsayılan) tuşunda Heal Pod, II. seviyeden itibaren `D` tuşunda Channel Heal, III. seviyeden itibaren `S` tuşunda Channel Shield ve her seviyede Revive; Revive her zaman son düğmesidir: I. seviyede `D`, II. seviyede `S`, III. seviyeden itibaren eksi `-` tuşundadır. İkincinin ve sonrakilerin düğmeleri, birincinin solunda ayrı bir sütunda durur ve her birinin kendi bekleme süresi vardır. Bir bağlantı için bastığında gemi seçili olmalıdır; oyun senin yerine seçmez. **Storm RECON** üç tane taşır: `F` tuşunda Chameleon, ayrı bir sütunda Target ve Slow; bunlar seçili ya da kilitli bir düşman gemi ister.
 
 Yakınında patlayan bir **EMP** düğmeyi 5 saniye boyunca kilitler: basış reddedilir ve bekleme süresi başlamaz. Zaten çalışan bir yetenek sürer ve Chameleon gizli kalır. Diğer pilotlar da bu yetenekleri görür: Blink yeteneğinin arkasında bir iz, Focus Fire yeteneğinin zorladığı gemilere giden kırmızı bir halka ve çizgiler, Chameleon ise yalnızca kendi şirketine bir hayalet olarak. Seni ya da bağlı olduğun gemiyi bir EMP vurursa bu da bir bağlantıyı koparır.
 
@@ -100,18 +100,18 @@ Bir yeteneğin gücü, **kendi geminin bir değerinin payıdır** (maksimum kalk
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Yetenek | Kademe | Eşya | Güç (tek modül) | Süre | Bekleme süresi | Etkin oran |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | maksimum kalkanının %18 kadarını yeniler | 10 sn | 120 sn | %8,3 |
-| **Shield Surge** | II | Basic Shield Core | maksimum kalkanının %36 kadarını yeniler | 10 sn | 105 sn | %9,5 |
-| **Shield Surge** | III | Heavy Shield Core | maksimum kalkanının %60 kadarını yeniler | 10 sn | 90 sn | %11,1 |
-| **Afterburner** | I | Engine I | +%20 hız | 15 sn | 120 sn | %12,5 |
-| **Afterburner** | II | Engine II | +%30 hız | 15 sn | 105 sn | %14,3 |
-| **Afterburner** | III | Engine III | +%40 hız | 15 sn | 90 sn | %16,7 |
-| **Emergency Repair** | I | Repair Drone I | maksimum gövde puanının %12 kadarını onarır | 10 sn | 120 sn | %8,3 |
-| **Emergency Repair** | II | Repair Drone II | maksimum gövde puanının %15 kadarını onarır | 10 sn | 105 sn | %9,5 |
-| **Emergency Repair** | III | Repair Drone III | maksimum gövde puanının %19,2 kadarını onarır | 10 sn | 90 sn | %11,1 |
-| **Emergency Repair** | IV | Repair Drone IV | maksimum gövde puanının %24 kadarını onarır | 10 sn | 75 sn | %13,3 |
+| Yetenek | Kademe | Eşya | Güç (tek modül) | Süre | Bekleme süresi | Flux | Etkin oran |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | maksimum kalkanının %18 kadarını yeniler | 10 sn | 120 sn | 38 | %8,3 |
+| **Shield Surge** | II | Basic Shield Core | maksimum kalkanının %36 kadarını yeniler | 10 sn | 105 sn | 38 | %9,5 |
+| **Shield Surge** | III | Heavy Shield Core | maksimum kalkanının %60 kadarını yeniler | 10 sn | 90 sn | 38 | %11,1 |
+| **Afterburner** | I | Engine I | +%20 hız | 15 sn | 120 sn | 28 | %12,5 |
+| **Afterburner** | II | Engine II | +%30 hız | 15 sn | 105 sn | 28 | %14,3 |
+| **Afterburner** | III | Engine III | +%40 hız | 15 sn | 90 sn | 28 | %16,7 |
+| **Emergency Repair** | I | Repair Drone I | maksimum gövde puanının %12 kadarını onarır | 10 sn | 120 sn | 38 | %8,3 |
+| **Emergency Repair** | II | Repair Drone II | maksimum gövde puanının %15 kadarını onarır | 10 sn | 105 sn | 38 | %9,5 |
+| **Emergency Repair** | III | Repair Drone III | maksimum gövde puanının %19,2 kadarını onarır | 10 sn | 90 sn | 38 | %11,1 |
+| **Emergency Repair** | IV | Repair Drone IV | maksimum gövde puanının %24 kadarını onarır | 10 sn | 75 sn | 38 | %13,3 |
 
 Bir konfigürasyondaki aynı türden birden fazla modül: en düşük kademeli olan yukarıdaki gücü ve bekleme süresini belirler, diğer her biri bunun %50 kadarını ekler.
 
@@ -136,7 +136,7 @@ Engine II ile III. kademe kalkan ve motorlar (Heavy Shield Core, Engine III) sat
 
 ## Pilot Becerileri {#pilot-skills}
 
-[Pilot Becerilerinden](/wiki/03-Mechanics/Pilot-Skills.md) dördü yeteneklerin nasıl çalıştığını değiştirir; geminin tasarımının `F` yeteneği de buna dahildir:
+[Pilot Becerilerinden](/wiki/03-Mechanics/Pilot-Skills.md) dördü yeteneklerin nasıl çalıştığını değiştirir; geminin tasarımının `F` (varsayılan) yeteneği de buna dahildir:
 
 - **Refleks**, bekleme sürelerinin daha erken bitmesini sağlar, her seviyede biraz daha fazla. Bekleme süresi yine bastığında başlar ve yeteneğin süresini içerir.
 - **Taktik**, bir yeteneğin daha uzun sürmesini sağlar. Bir Shield Surge ya da bir Emergency Repair uzayan süre boyunca saniyede aynı puanı verir, yani toplamda daha fazla geri koyar; Afterburner ise daha uzun çalışır. Bekleme süresi onunla uzamaz, bu yüzden yetenek bittikten sonraki bekleyiş kısalır.
@@ -147,7 +147,7 @@ Her seviyenin değerleri [Pilot Becerileri](/wiki/03-Mechanics/Pilot-Skills.md#t
 
 ## Tuşlar ve düğmeler {#keys-and-buttons}
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair ve `F` geminin tasarımının yeteneği; Miyuki’de buna `D` Channel Heal, `S` Channel Shield ve en sonda Revive eklenir (daha az düğmesi varken `D` ya da `S`, III. seviyeden itibaren eksi `-` tuşu; hepsi ayarlardan değiştirilebilir). Her düğme, kısayol çubuğunun yanında yalnızca konfigürasyonunda o yetenek varsa görünür (geminin yeteneklerinin düğmeleri de yalnızca uçtuğun gemide varsa), bu yüzden yeni bir pilotun `E` düğmesi daha ilk dakikadan oradadır. Simgesinin çevresindeki halka yeteneğin durumunu söyler: hazırken yeteneğin renginde tam, çalışırken kalan saniyelerle boşalan (artık on saniyeye yayılarak iyileştirdiği için Emergency Repair de öyle), dolarken de ortada kalan saniyelerle yeniden dolan bir halka. Birden fazla modülden oluşan bir yığın, işaretini (`x2`, `x3`) düğmenin köşesinde taşır. Gövden doluyken Emergency Repair düğmesi, hiç kalkanı olmayan bir gemide de Shield Surge düğmesi soluk görünür. Düğmenin üzerine gelirsen geminin değerlerini, yığın hesaba katılarak görürsün (örneğin *Afterburner II x2: 22,5sn boyunca +%30 hız*); bir Surge ya da onarım çalışırken saniyede ne kadar verdiğini ve daha ne kadarının geleceğini de.
+Varsayılan: `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair ve `F` geminin tasarımının yeteneği; Miyuki’de buna `D` Channel Heal, `S` Channel Shield ve en sonda Revive eklenir (daha az düğmesi varken `D` ya da `S`, III. seviyeden itibaren eksi `-` tuşu; hepsi ayarlardan değiştirilebilir). Her düğme, kısayol çubuğunun yanında yalnızca konfigürasyonunda o yetenek varsa görünür (geminin yeteneklerinin düğmeleri de yalnızca uçtuğun gemide varsa), bu yüzden yeni bir pilotun `E` düğmesi daha ilk dakikadan oradadır. Simgesinin çevresindeki halka yeteneğin durumunu söyler: hazırken yeteneğin renginde tam, çalışırken kalan saniyelerle boşalan (artık on saniyeye yayılarak iyileştirdiği için Emergency Repair de öyle), dolarken de ortada kalan saniyelerle yeniden dolan bir halka. Birden fazla modülden oluşan bir yığın, işaretini (`x2`, `x3`) düğmenin köşesinde taşır. Gövden doluyken Emergency Repair düğmesi, hiç kalkanı olmayan bir gemide de Shield Surge düğmesi soluk görünür. Düğmenin üzerine gelirsen geminin değerlerini, yığın hesaba katılarak görürsün (örneğin *Afterburner II x2: 22,5sn boyunca +%30 hız*); bir Surge ya da onarım çalışırken saniyede ne kadar verdiğini ve daha ne kadarının geleceğini de.
 
 ## Hangarda {#in-the-hangar}
 

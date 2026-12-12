@@ -2,6 +2,8 @@
 
 In the exact middle of Danger Sector 4 (`DS-4`, the centre of the PvP zone), a black hole hangs in the dark. It is the same in every world (Alpha, Beta and Gamma), on every day of the season, the Peace Protocol included. It takes what comes too close, and it gives back one thing: [Dark Matter](#dark-matter), for a N.I.K.E. rocket fired into it. For the whole path, from the research to the plate, see [Dark Matter and Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). In the last 72 hours before each season's [Universe Wipe](/wiki/03-Mechanics/Wipe-Timeline.md) it grows to 1.8 times its size ([Growing Before the Wipe](#growing-before-the-wipe)); everything else on this page is its normal size.
 
+During the Winter event the black hole is drawn as a giant snowball. Only its picture changes: the pull, the radiation, the rings, the warnings and the point of no return are the black hole's own, exactly as described on this page.
+
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../img/wiki-img/shots/black-hole-closeup.jpg)
 

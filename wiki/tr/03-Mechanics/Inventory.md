@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Envanter -->
 # Envanter ve ekipman {#inventory-equipment}
 
@@ -58,3 +58,7 @@ Lazer cephanesi tüketilen bir kaynaktır.
 - Cephane envanterinde yığın olarak birikir.
 - Aktif lazer cephanesini HUD kısayol çubuğundan değiştirebilirsin.
 - Daha kaliteli cephane hasar çarpanları sağlar (örneğin standart x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4; 0.5.0’ın Antimatter, Dark Matter ve Siphon Battery II cephanesi yalnızca üretilebilir ve listede diğer cephaneyle birlikte yer alır). Siphon Battery yalnızca kalkanlara x1 hasar verir ve verdiği hasarı senin kalkanına aktarır.
+
+## Asma kilitler ve süzgeçler {#padlocks-and-filters}
+
+Tek bir eşyanın üzerine gel ve kilitlemek için **asma kilit** düğmesine bas: asma kilidi çıkarana kadar satılamaz, Açık Artırma'da listelenemez ya da harcanamaz. Bir [donanımın](/wiki/03-Mechanics/Loadouts.md) eşyaları da kilitlidir ve karodaki bir işaret nedenini söyler. Cephane, roketler ve kaynaklar yığınlar halinde gelir ve asma kilitlenemez. **Hepsi**, **Kilitli**, **Donanımda**, **Asma kilit** ve **Serbest** çipleri, nadirlik ve dövme seviyesi menüleri, **Karşılaştır** ve kayıtlı **Süzgeçler** listeyi daraltır.

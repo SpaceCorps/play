@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ Un **Ironclad TITANIC** peint en or, à la taille propre du TITANIC, équipé du
 - **Il riposte.** Qui le blesse devient sa cible : il fonce sur le premier de ses attaquants qu’il peut atteindre, tire sa salve et lâche prise dix secondes après le dernier tir reçu. Laissé tranquille une minute et demie, il est de nouveau intact (son bouclier se recharge après 15 secondes, sa coque se répare de 2 % par seconde à partir de 30 secondes après le dernier tir).
 - **Lui tirer dessus exprès.** Un double clic n’ouvre pas le feu sur lui, comme sur le vaisseau d’un pilote de corporation : le sélectionner, puis utiliser la touche d’attaque ou un emplacement de munitions.
 - **Les pilotes de corporation restent à l’écart** : comme tout vaisseau d’essaim, il ne les regarde pas.
+- **Pendant l’Événement d’hiver, il est Santa Davidski.** Son vaisseau est rouge avec des liserés blancs, et quatre rennes volent avec lui. Ils n’attaquent personne tant que lui ou l’un d’eux n’est pas touché ; alors les quatre foncent sur le pilote qui a tiré le premier. Ils ne paient rien et ne lâchent rien, et la récompense et les limites de Davidski lui-même ne changent pas. Un pilote seul ne peut pas gagner ce combat : venez en équipe.
 
 ### Détruit {#destroyed}
 

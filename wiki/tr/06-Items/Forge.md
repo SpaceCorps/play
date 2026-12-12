@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Demirhane -->
 # Demirhane {#the-forge}
 
@@ -128,6 +128,8 @@ Her teçhizat parçasının 0 ile 100 arasında bir **bütünlüğü** vardır. 
 100’ün altındaki her 12 puan bir **çatlaktır**, başlanmış 12 de sayılır: 99 ile 88 arasındaki bir parçada bir, 87 ile 76 arasında iki, böyle devam ederek en fazla 8 çatlak olur. Bir çatlak bir değerin bonusundan 2 puan alır: üzerinde iki çatlak olan +%9’luk bir bonus +%5 olur. Çatlaklar eşyanın değerlerine sırayla düşer, her parça için sabit bir sırayla: ilk çatlak bir değere, ikincisi bir sonrakine düşer ve her değer birer tane aldığında tur yeniden başlar. Bonusu olmayan bir değere de çatlak düşer: çatlakları bekler ve sen ona bir bonus ayarladığın anda sayılmaya başlar. Bir bonus hiçbir zaman +%0’ın altına inmez; yani bir çatlak parçayı hiçbir zaman sade eşyadan daha kötü yapmaz. Bonus verilecek tek bir değeri olan bir eşya (bir Hull Plating, bir Repair Drone, bir Crit Amp I, bir Penetration Amp, bir Impulse Thruster) bütün çatlakları o tek değerde alır: 8 çatlakta, 16 puanda, +%15’lik bir bonus bile kalmaz.
 
 Envanterin, hangarın, açık artırmanın ve Demirhane’nin hasarlı bir parça için gösterdiği, parçanın **uçtuğu** değerdir: çatlaklar zaten düşülmüştür ve yanında çatlakların listesi durur. Kademe yükseltme ve modül yükseltmesi bütünlüğü olduğu gibi bırakır; bir [birleştirme](#merge) onu iki parçanın ortalamasının 6 eksiğine ayarlar.
+
+**Bir geminin modül ızgarasına yerleşen modüller asla aşınmaz.** Yeni bir modül her zaman sağlamdır, yeniden düzenleme ondan bütünlük götürmez ve birleştirme onu sağlam bırakır. Yeniden düzenleme yine Lattice Shard tutar ve bu fiyat her yeniden düzenlemede artar.
 
 ## Sezon sıfırlaması {#the-season-wipe}
 

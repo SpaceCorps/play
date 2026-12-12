@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bf71e87e91b02852 -->
+<!-- wiki-i18n source: 954ab1d14e3534a1 -->
 <!-- wiki-i18n title: Hangar -->
 # Uçuşta Hangar {#the-hangar-in-flight}
 
@@ -38,6 +38,10 @@ Kütüphane’nin **Build’ler** sayfası, gemilerinden birinde takılı olanla
 Geçtiğin gemi, onunla en son uçtuğunda sahip olduğu **gövde ve kalkanla** gelir; tıpkı onunla yeni bir uçuşa başlamışsın gibi. Halka onarım yapmaz, bu yüzden gemi değiştirmek seni asla iyileştirmez: bıraktığın gemi aldığı hasarı korur ve geri döndüğünde hasarıyla gelir. Yok edilmiş bir gemiyle, canlandırana kadar uçulamaz; canlandırma ücretsizdir ve gemiyi en fazla 10.000 gövde ve kalkansız olarak, yeniden doğmada olduğu gibi geri getirir.
 
 Senin olan senin kalır: cephanen, roketlerin ve zamanlayıcıları, yeteneklerinin bekleme süreleri, boosterların, deneyim puanın ve Slave Drone eşyaların. Gemiye ait olanlar sona erer: çalışan bir Shield Surge ya da Afterburner, onarımlar, hedefe kilitlenmen, saldırın ve izlediğin rota. Takılı eşyalar, takıldıkları gemide kalır.
+
+## Donanımlar {#loadouts}
+
+Hangar sayfasındaki gemi tahtasının altındaki **Donanımlar** çubuğu baktığın gemiyi, üzerindeki her şeyle birlikte kaydeder ve kayıtlı birini tek adımda geri koyar. Pencerede bu sayfanın kurallarını izler: bir güvenli bölge ve çatışmadan birkaç saniye uzak olmak; ve bir sayfa, bir şey değişmeden önce neyin değişeceğini gösterir. Bir donanımın eşyaları kilitlidir ([Donanımlar](/wiki/03-Mechanics/Loadouts.md)). Bir [Arena](/wiki/03-Mechanics/Arena.md) maçında kurulumun maç açılırken kopyalanır.
 
 ## Sıfırlama ve gemilerin {#the-wipe-and-your-ships}
 

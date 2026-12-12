@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Konténerek -->
 # Konténerek {#containers}
 
@@ -28,9 +28,12 @@ A konténerek így jutnak el hozzád:
 - Jutalomként a rangodért a wipe-nál
 - A bejelentkezési naptárban
 - Eredményekért
+- Eseményeken
 - Minden 30 napnyi Prémiummal: 5 króma-archívum, amelyek csak kinézeteket tartalmaznak
 
 <!-- containers-sources:end -->
+
+Chroma Archive a [Szezonbérlet](/wiki/03-Mechanics/Season-Pass.md) jutalmai között is jár.
 
 ## Az öt konténer {#the-five-containers}
 
@@ -501,7 +504,7 @@ Két korábbi dolog viszont számít. A garancia számlálója az egyik nyitásr
 
 <!-- containers-draw:end -->
 
-**Minden nyitás rögzítésre kerül** a magjával (a véletlen számmal, amelyet a szerver használt), a kihúzott számokkal, a tábla hashével, amelyből húzott, és azokkal a jutalmakkal, amelyeket a birtokod kivett a húzásból. Elolvashatod őket a Konténerek oldal **Előzmények** részében, a **Részletek** alatt.
+**Minden nyitás rögzítésre kerül** a magjával (a véletlen számmal, amelyet a szerver használt), a kihúzott számokkal, a tábla hashével, amelyből húzott, és azokkal a jutalmakkal, amelyeket a birtokod kivett a húzásból. Elolvashatod őket a Konténerek oldal **Előzmények** részében, a **Részletek** alatt. Ha egy folyamatban lévő esemény jutalma benne volt a húzásban (a Téli esemény kinézetei a Króma-archívumban), a rögzített hash után `@` és az esemény azonosítója áll; a `@` nélküli hash olyan húzáshoz tartozik, amelyben nem volt eseményjutalom. Az a jutalom, amely csak azért nincs a húzásban, mert az eseménye nem fut, nem számít azok közé, amelyeket a birtokod kivett.
 
 **Egyet magad is ellenőrizhetsz.** A játék forráskódjában lévő `scripts/containers-verify.py` eszköz beolvassa a táblát és egy nyitás részleteit, és megmondja, hogy a fokozat, a jutalom és a választás következik-e a magból. A módszer rövid:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Az oldalon minden esély a játék szerverének táblája. Ha egy esély vagy eg
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **A tábla verziója**: 3
-- **A tábla hashe (az első 12 karakter)**: `021010fd5dfe`
+- **A tábla verziója**: 4
+- **A tábla hashe (az első 12 karakter)**: `b73bb815820e`
 
 Mi változott:
 
+- 4. verzió: Króma-archívum: hét téli kinézet (a Santa és az Evergreen gyűjtemény, a Frost, a Holly és a Pine szín, a Candy kipufogóeffekt és a Flurry aura) csak a téli esemény ideje alatt eshet; ha nincs esemény, a húzás pontosan a 3. verzió húzása, és az oldal minden táblázata ezt a húzást mutatja. Amíg az esemény tart, a Szokatlan fokozatban 17 kinézet van 14 helyett, a Ritka fokozatban 10 8 helyett, az Epikusban 14 12 helyett, így mindegyik egy kicsit ritkább; a fokozatok esélye nem változik. Az esemény küldetéseiből származó Króma-archívumok ugyanolyan ládák, mint a többi: bárhonnan is vannak, a téli kinézetek benne vannak, amíg az esemény tart.
 - 3. verzió: Új nyeremények. Öntödei tégely: Laser Optics I (400 rész), Laser Optics II (150), Auto-Rocket CPU (150) és Rocket Launcher II (20). Mintatrezor és Reagensállvány: Echo Shard, Lattice Shard és Heartshard sorok, valamint az 1 Day Premium Voucher, 7 Day Premium Voucher és 30 Day Premium Voucher tárgyak (250, 60 és 20 rész mindegyikben). Króma-archívum: a négy fekete lyuk aura csatlakozik a mitikus külsőkhöz. A részek összesen 100 000 részből állnak. Egy fokozat többi sora arányosan lemondott az új sorok részeiről, így egyetlen fokozat és egyetlen hajó esélye sem változott.
 - 2. verzió: Felmérő tartály: a négy gyakori készlet kisebb lett. Reinforced Hull Plate 1 300 helyett 100, Ship Fragment 9 000 helyett 1 000, Power Core 450 helyett 20, Regular Cluster Chunk 4 helyett 2. Egyetlen jutalom és egyetlen fokozat esélye sem változott.
 - 1. verzió: Az első közzétett tábla.

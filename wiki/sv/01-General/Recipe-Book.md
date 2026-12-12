@@ -1,20 +1,20 @@
-<!-- wiki-i18n source: 6ff3251582e96a39 -->
+<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
 <!-- wiki-i18n title: Receptbok -->
 # Receptbok och builds {#recipe-book-and-builds}
 
 <!-- wiki-search: recipe; recipes; recipe book; bill; steps; chart; craft tree; what do i need; build; builds; loadout; preset; presets; import; export; json; my builds; share a build; recept; kostnad; steg; diagram; tillverka; utrustning; förinställning; importera; exportera; mina builds; dela en build -->
 
-**Receptboken** svarar på ”vad krävs för det här?” för vilket föremål som helst i spelet: ett diagram över vad det är gjort av, stegen i ordning, hela kostnaden och var varje råvara kommer ifrån. **Builds** gör detsamma för ett helt skepp: importera utrustningen från ditt hangar eller en väns build, börja med en av de 15 förinställningarna eller gör en egen, och se dess värden och hela kostnaden, steg för steg. Båda finns i stationens **Bibliotek**, under Wikin.
+**Receptboken** svarar på ”vad krävs för det här?” för vilket föremål som helst i spelet: ett diagram över vad det är gjort av, stegen i ordning, hela kostnaden och var varje råvara kommer ifrån. **Builds** gör detsamma för ett helt skepp: importera utrustningen från ditt hangar eller en väns build, börja med en av de 15 startbuilds eller gör en egen, och se dess värden och hela kostnaden, steg för steg. Båda finns i stationens **Bibliotek**, under Wikin.
 
 Receptboken har ingen egen prislista: den räknar ut sina siffror medan du tittar, av de recept, priser, teknologier och droptabeller som Butiken, [Monteringen](/wiki/06-Items/Overview.md#upgrading-modules) och [Forskningen](/wiki/03-Mechanics/Research.md) använder, och följer därför spelet när ett pris eller ett recept ändras. Det är därför den här sidan inte anger något pris eller några värden: öppna föremålet eller builden.
 
-![The Builds page: the presets from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
+![The Builds page: the starter builds from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
 ![The Bill tab: what the item takes in Credits, Thulium and raw items, with what you have and what is missing](../../img/wiki-img/shots/recipe-book-bill.jpg)
 ![An item in the Recipe Book: its ways to get it, the switches for the bill and the chart of what it takes down to the raw items](../../img/wiki-img/shots/recipe-book-chart.jpg)
 
 ## Öppna den {#open-it}
 
-Öppna stationens meny och välj **Bibliotek › Receptbok** eller **Bibliotek › Builds**. Receptboken minns det föremål du senast tittade på, dess filter och dess zoom, men bara på den här datorn; dina builds ingår inte i det ([Sparade på ditt konto](#saved-on-your-account)). När spelet är nyare än servern det pratar med säger sidan det och visar mindre: Receptboken räknar fortfarande ut allt som köps, tillverkas eller uppgraderas, men kan inte säga var världen ger ett föremål (det står bara ”Skaffa”), och Builds nämner de delar som kräver den nyare servern: förinställningarna, Mina builds och värdena.
+Öppna stationens meny och välj **Bibliotek › Receptbok** eller **Bibliotek › Builds**. Receptboken minns det föremål du senast tittade på, dess filter och dess zoom, men bara på den här datorn; dina builds ingår inte i det ([Sparade på ditt konto](#saved-on-your-account)). När spelet är nyare än servern det pratar med säger sidan det och visar mindre: Receptboken räknar fortfarande ut allt som köps, tillverkas eller uppgraderas, men kan inte säga var världen ger ett föremål (det står bara ”Skaffa”), och Builds nämner de delar som kräver den nyare servern: startbuilds, Mina builds och värdena.
 
 ## Hitta ett föremål {#find-an-item}
 
@@ -23,7 +23,7 @@ Den stora listan till vänster innehåller alla föremål i spelet, grupperade e
 - **Sök.** Börja skriva var som helst på sidan så hamnar texten i sökfältet. Listan blir en enda lista, rankad efter hur väl namnet stämmer (hela namnet, början av det, början av ett ord, någon del av det, sedan typen). Versaler och accenter spelar ingen roll, och det gamla namnet på ett omdöpt föremål hittar föremålet. `Esc` rensar sökningen.
 - **Typ.** Rullgardinsmenyn ovanför listan snävar in den till en typ och visar hur många föremål varje typ har. Omkopplaren bredvid sorterar A–Z inom varje typ.
 - **Rader.** En rad visar föremålets bild, namn, typ och sällsynthet, en liten symbol för den väg du vanligtvis skaffar det på (tillverkas i Monteringen, säljs i Butiken, droppas eller hittas, pressas eller framställs i det svarta hålet) och en bock när du har det.
-- **Tangenter.** Piltangenterna, Page Up, Page Down, Home och End bläddrar i listan, och `Enter` flyttar till diagrammet. `Alt+Left` och `Alt+Right` går bakåt och framåt bland de föremål du har öppnat.
+- **Tangenter.** Piltangenterna, Page Up, Page Down, Home och End bläddrar i listan, och `Enter` flyttar till diagrammet. `Alt+Left` och `Alt+Right` (som standard) går bakåt och framåt bland de föremål du har öppnat.
 
 ## Diagrammet {#the-chart}
 
@@ -33,7 +33,7 @@ Klicka på ett föremål så visar högersidan det. Överst finns dess bild, nam
 
 - Varje ruta visar föremålet, hur många du behöver och en symbol för hur det skaffas (symbolen på chipet för den vägen ovanför; håll muspekaren över rutan för orden, så att färgen aldrig är det enda tecknet). Ett lås betyder att dess teknologi inte är framforskad än, och en grön bock med ett tal anger hur många du har.
 - En ruta med grenar har ett litet handtag som viker ihop dem; de djupa grenarna i ett stort träd börjar hopvikta. **Fäll ut alla**, **Fäll ihop alla**, **Anpassa** och zoomknapparna finns ovanför diagrammet.
-- Klicka på en ruta för att läsa dess kort under diagrammet: föremålet, vägarna att skaffa det (klicka på ett annat chip för att följa den vägen), vad vägen kräver (omgångarna, tiden och kostnaden för en tillverkning, eller priset i Butiken), hur många du har och, för en låst ruta, teknologin den behöver. Ett dubbelklick, eller `Enter`, öppnar det föremålet i Receptboken. Piltangenterna går från ruta till ruta, `Space` viker ihop eller fäller ut en gren och `0` anpassar diagrammet. Scrolla för att förflytta dig; `Ctrl` och hjulet zoomar.
+- Klicka på en ruta för att läsa dess kort under diagrammet: föremålet, vägarna att skaffa det (klicka på ett annat chip för att följa den vägen), vad vägen kräver (omgångarna, tiden och kostnaden för en tillverkning, eller priset i Butiken), hur många du har och, för en låst ruta, teknologin den behöver. Ett dubbelklick, eller `Enter`, öppnar det föremålet i Receptboken. Piltangenterna går från ruta till ruta, `Space` viker ihop eller fäller ut en gren och `0` (som standard) anpassar diagrammet. Scrolla för att förflytta dig; `Ctrl` och hjulet zoomar.
 - Ett föremål som bara köps eller hittas är en enda ruta som säger ”Inget att tillverka: det köps eller hittas. Se Källor.”
 
 I ett brett fönster tar diagrammet vänstersidan och de andra panelerna står i en kolumn till höger om det; i ett smalt visar flikarna **Diagram**, **Steg**, **Kostnad**, **Källor** och **Används i** en panel i taget.
@@ -58,7 +58,7 @@ Ett föremål som sitter i en plats eller som bärs med har en knapp **Lägg til
 
 En **build** är utrustningen för ett skepp, skriven med föremålsnamn så att den betyder detsamma på varje server: skeppet, lasrarna med sina förstärkare, sköldarna, motorerna och Adaptive Cores med sina celler och styrraketer, extrautrustningen, delarna i förmågeplatserna, skrovpansaren, drönarna med det de bär, en formation samt ammunitionen och raketerna man tar med. Den har också ett namn, en anteckning, en fas (Tidig, Mitten eller Sen) och en typ.
 
-Listan till vänster har **Förinställningar** per fas, **Mina builds**, **Ny build** och **Importera**; i ett smalt fönster är den en rad flikar. Välj en build så ser du dess bräde, dess värden och dess kostnad.
+Listan till vänster har **Startbuilds** per fas, **Mina builds**, **Ny build** och **Importera**; i ett smalt fönster är den en rad flikar. Välj en build så ser du dess bräde, dess värden och dess kostnad.
 
 ### Importera {#import}
 
@@ -70,9 +70,11 @@ Listan till vänster har **Förinställningar** per fas, **Mina builds**, **Ny b
 
 Du ser vad som kommer in innan något sparas, och spelet säger exakt vad det inte kunde importera: ett föremål som inte finns i det här spelet, en del som inte hör hemma på sin plats, fler delar än skeppet har platser, en build gjord av ett nyare spel. **Importerad utan ändringar** betyder att allt kom in. Sedan **Spara i Mina builds**, **Öppna i redigeraren**, eller stäng bladet. Dina nivåer i [Smedjan](/wiki/06-Items/Forge.md), smedjebonusar, drönarnivåer, boosters, P.E.T., skeppets utseende och den andra konfigurationen i [hangaren](/wiki/03-Mechanics/Hangar.md) ingår inte i en build (importera den andra konfigurationen som en andra build).
 
-### De 15 förinställningarna {#the-15-presets}
+### De 15 startbuilds {#the-15-presets}
 
-Femton builds är redo att användas: tre faser i spelet, **Tidig**, **Mitten** och **Sen**, med fem slag i varje. **Farmning** ger flest nedskjutningar för vad den kostar, **Försvar** har den största skölden och den snabbaste regenereringen, **Anfall** mest skada och genomträngning, **Situationsstyrd** väljer sina strider med osynlighet, hopp och fart, och **Tank** har skrov och sköld tillsammans högst. En förinställning kan inte ändras: **Redigera en kopia** öppnar den som ditt eget utkast, och **Lägg till i Mina builds** behåller den som den är. Varje rad visar dess Värde i några få tecken, uträknat av recepten medan du tittar; öppna en förinställning för dess värden och dess kostnad.
+Femton builds är redo att användas: tre faser i spelet, **Tidig**, **Mitten** och **Sen**, med fem slag i varje. **Farmning** ger flest nedskjutningar för vad den kostar, **Försvar** har den största skölden och den snabbaste regenereringen, **Anfall** mest skada och genomträngning, **Situationsstyrd** väljer sina strider med osynlighet, hopp och fart, och **Tank** har skrov och sköld tillsammans högst. En startbuild kan inte ändras: **Redigera en kopia** öppnar den som ditt eget utkast, och **Lägg till i Mina builds** behåller den som den är. Varje rad visar dess Värde i några få tecken, uträknat av recepten medan du tittar; öppna en startbuild för dess värden och dess kostnad.
+
+När PvP-uppdateringen är öppen tillkommer tre saker på sidan. **Utrusta** sätter det du äger av en build på skeppet du flyger: först visar ett fönster vad som sätts på, vad som tas av, vad som blir utanför och vad du saknar (priset står på kortet **Kostnad**), och först dess knapp ändrar ditt skepp. **Spara som utrustning** sparar de föremål du äger av en build som en utrustning och låser dem; och i utrustningsraden i hangaren skriver **Exportera som build** en utrustning till **Mina builds**. I varje styrkeklass (tidig, mellan och sen) bär en startbuild märket **PvP-start**: den har mest Styrka i sin klass. Buildfiler har en andra version som också bär ett läge, smedjenivån, dronnivån, boosters, husdjur och utseende; filer av den första versionen öppnas fortfarande.
 
 ### Redigera {#edit}
 
@@ -101,9 +103,13 @@ Tre omkopplare: **Dra av det jag har** (på), **Räkna med det som är monterat*
 
 **Exportera** på en build öppnar ett blad med builden som text (JSON). **Kopiera** den för att klistra in i en chatt, eller välj **Spara till fil**, som skriver `spacecorps-build-<name>.json` i mappen `exports` och aldrig skriver över en äldre fil. En vän klistrar in texten under **Importera › Klistra in**, eller lägger filen i sin egen `exports`-mapp och väljer den under **Från en fil**. Texten innehåller utrustningens föremålsnamn, skeppet samt buildens namn och anteckning, och inget från ditt konto.
 
+## I Arenan {#in-the-arena}
+
+I [Träning](/wiki/03-Mechanics/Arena.md#training) kan du flyga en **startbuild**, en av **Mina builds** eller vilken build som helst i katalogen med den smidesnivå och dronnivå du väljer, ägd eller inte. En [turnering](/wiki/03-Mechanics/Tournaments.md#gear-rules) kan dela ut en build ur Biblioteket som **lånad**, en tillfällig kopia för matchen som aldrig når din hangar. Uppsättningarna du äger är dina [utrustningar](/wiki/03-Mechanics/Loadouts.md).
+
 ## Tips
 
 1. **Titta innan du farmar.** Öppna ett föremål i Receptboken och läs dess Källor och Steg innan du ägnar en dag åt en drop som inte är den du behöver.
 2. **Räkna från noll.** Stäng av **Räkna det jag äger** (i Builds: **Dra av det jag har**) för att se vad ett föremål eller en build kostar från grunden; låt det vara på för att se vad du fortfarande behöver.
-3. **Börja med en förinställning.** **Redigera en kopia**, byt ut en del, så följer värdena och kostnaden med.
+3. **Börja med en startbuild.** **Redigera en kopia**, byt ut en del, så följer värdena och kostnaden med.
 4. **Läs träden också.** [Föremålsträden](/wiki/06-Items/Item-Trees.md) visar varje slags föremål sida vid sida, och Receptboken räknar ut priset på vilket som helst av dem åt dig.

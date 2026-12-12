@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Inventario -->
 # Inventario y equipamiento {#inventory-equipment}
 
@@ -58,3 +58,7 @@ La munición láser es un recurso consumible.
 - La munición se apila en tu inventario.
 - Puedes cambiar la munición láser activa desde la barra rápida de tu HUD.
 - La munición de mayor calidad aporta multiplicadores de daño (p. ej., Standard Battery x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4; la munición Antimatter, Dark Matter y Siphon Battery II de 0.5.0 es solo fabricable y figura en la lista con el resto de la munición). La Siphon Battery inflige un daño x1 solo a los escudos y se lo da al tuyo.
+
+## Candados y filtros {#padlocks-and-filters}
+
+Pasa el ratón sobre un objeto suelto y pulsa el botón del **candado** para bloquearlo: entonces no se puede vender, poner en la Subasta ni gastar hasta que quites el candado. Los objetos de un [equipamiento](/wiki/03-Mechanics/Loadouts.md) también están bloqueados, y una marca en la casilla dice por qué. La munición, los cohetes y los recursos vienen en pilas y no pueden llevar candado. Los chips **Todos**, **Bloqueados**, **En un equipamiento**, **Candado** y **Libres**, los menús de rareza y de nivel de forja, **Comparar** y los **Filtros** guardados acotan la lista.

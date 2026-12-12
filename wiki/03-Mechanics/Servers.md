@@ -65,6 +65,10 @@ A server can also have a **backup route**, a second address of the same server. 
 
 If you close the game while you fly from a regional server, your ship may still be on its flight when you come back to the station. The station then says **Your ship is still flying on another server**, and the **Bring my ship home** button ends that flight and brings the ship home, so that the station works again.
 
+## The Arena and the other servers
+
+[Arena](/wiki/03-Mechanics/Arena.md) matches run on the home server and on the regional servers. The Training form has a **Server** row, an invitation names its server, and Competitive pairs pilots inside their own region (after 60 seconds a search may also look in the nearest region, and the offer shows the server and your delay before you accept). The Arcade and tournaments run on the home server only. Ratings, rewards and replays are kept at home. In a flight on a regional server the Arena button is dimmed. If your game closes during a match on a regional server, the Arena page offers **Return to the match** for a short while.
+
 ## Updates and the wipe
 
 The servers are updated together: before an update the regional servers are asked to send their flights home, and while one is on another version its row says Updating. All servers follow the home server's season clock. In the last five minutes before a [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) nobody can fly from a regional server (Maintenance), half a minute before it the regional servers send everyone home, and they open again once their sky is rebuilt for the new season.

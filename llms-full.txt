@@ -48,7 +48,7 @@ AI agents, automated test suites, and scripting environments should invoke this 
 ---
 
 <!-- release:packages -->
-## 3. Package Inventory & Release Artifacts (v0.5.15)
+## 3. Package Inventory & Release Artifacts (v0.5.16)
 
 Every release published to `https://github.com/SpaceCorps/play/releases` updates `release.json` with cryptographic digests:
 
@@ -57,58 +57,51 @@ Every release published to `https://github.com/SpaceCorps/play/releases` updates
 1. **macOS Universal:**
    - Filename: `SpaceCorps2027-macos-universal.dmg`
    - Target Architectures: `aarch64` (Apple Silicon M1/M2/M3/M4) + `x86_64` (Intel)
-   - Size: 202,459,889 bytes (202.5 MB)
-   - SHA-256: `a136c384153656dc5175eeab4ae0c254f6fbcec55fabe66e63925b101a520cef`
+   - Size: 212,835,414 bytes (212.8 MB)
+   - SHA-256: `8c25ac9982020e6d8e8e737d9e8a9995d8b3372203f07a6e8641f0f272af385e`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg`
 
 2. **Windows x86_64:**
    - Filename: `SpaceCorps2027-windows-x86_64.zip`
    - Target Architectures: `x86_64` (AMD64 / Intel 64)
-   - Size: 193,305,901 bytes (193.3 MB)
-   - SHA-256: `9845b6c8c1636b7b2fa215e37b8d36ba1c25755cd96453b892711142b739e15f`
+   - Size: 201,647,998 bytes (201.6 MB)
+   - SHA-256: `677a9f81cf7ea407169774065970fbc1749086dc56617670fcbe70c4b992a450`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip`
 
 3. **Linux AppImage:**
    - Filename: `SpaceCorps2027-linux-x86_64.AppImage`
    - Target Architectures: `x86_64`
-   - Size: 187,169,272 bytes (187.2 MB)
-   - SHA-256: `c6a7f7cc950f7a626f47a21ba2e9366ea444dcca724775eea972f4fafc9905bd`
+   - Size: 195,074,552 bytes (195.1 MB)
+   - SHA-256: `9bf4aaa1e5430b38312b3ae70484af642c7bea13fc19539aa99707b85a8353ad`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage`
 
 4. **Linux Tarball:**
    - Filename: `SpaceCorps2027-linux-x86_64.tar.gz`
    - Target Architectures: `x86_64`
-   - Size: 194,202,381 bytes (194.2 MB)
-   - SHA-256: `327db489c53db1237563729a3712161066c636cb239cf1f44b7986e83235494b`
+   - Size: 202,545,093 bytes (202.5 MB)
+   - SHA-256: `88f7675582c8f2e03f932e6648a791303281dd0e857ef3f69dc81ad606aef459`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz`
 
 5. **Windows x86_64:**
    - Filename: `SpaceCorps2027-windows-aarch64.zip`
    - Target Architectures: `aarch64`
-   - Size: 191,253,247 bytes (191.3 MB)
-   - SHA-256: `e921737500779d5d03152034f36185b59de72bc325685bc0cd9c795428c30c3d`
+   - Size: 199,307,414 bytes (199.3 MB)
+   - SHA-256: `4964ea479937d7aca270da74d7899fd88dce4a7495a8c890ea9d7625daa92c1e`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip`
 
 6. **Linux AppImage:**
    - Filename: `SpaceCorps2027-linux-aarch64.AppImage`
    - Target Architectures: `aarch64`
-   - Size: 185,297,416 bytes (185.3 MB)
-   - SHA-256: `b69f879d40976a32b7e69d37b9e76f7173bc69dd7ab1e4aecffb96dd0a385b7a`
+   - Size: 193,075,720 bytes (193.1 MB)
+   - SHA-256: `142094e2e6f460beaa6fc58d51374bf96bc8c2b75bd2a1d232d8927a507df1b1`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage`
 
 7. **Linux Tarball:**
    - Filename: `SpaceCorps2027-linux-aarch64.tar.gz`
    - Target Architectures: `aarch64`
-   - Size: 192,177,601 bytes (192.2 MB)
-   - SHA-256: `3da362a2e799c29507fe5d160830f3d513874e0fec6b31135b35a2ac16f4e7f1`
+   - Size: 200,254,139 bytes (200.3 MB)
+   - SHA-256: `0a5b4ddd216ab628db9016c6706bcd918c8881978041665ffc6dc2f22b838ac4`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz`
-
-8. **Android APK (early access):**
-   - Filename: `SpaceCorps2027-android-aarch64.apk`
-   - Target Architectures: `aarch64` (`arm64-v8a`: 64-bit ARM phones and tablets, Android 9 or later)
-   - Size: 221,647,748 bytes (221.6 MB)
-   - SHA-256: `59c64d0f0162d333f147ce954257ee2e9433776896917d5c81fbd8aa30e4de55`
-   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk`
 
 Signed checksums: each release also carries `SHA256SUMS` (the SHA-256 of every package above,
 `https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS`) and `SHA256SUMS.minisig`, its signature by the
@@ -216,10 +209,10 @@ The complete SpaceCorps 2027 knowledge base is programmatically synchronized fro
 - **Raw Markdown Archive:** `https://play.spacecorps.tech/wiki/`
 
 <!-- release:wiki -->
-The catalog contains 80 articles in 6 modules:
+The catalog contains 90 articles in 6 modules:
 1. `01-General`: Danger Sectors, Getting Started in SpaceCorps, Recipe Book and Builds, Spacemap Travel.
 2. `02-Ships`: Ironclad, Kitefin, Miyuki, Nomad, Ostirion, Paragon, Protos, Storm, Wraith.
-3. `03-Mechanics`: Active Ship Abilities, Achievements, Asteroid Mining, Auction, The Black Hole, Cargo Boxes, Clans, Combat Mechanics, Company Pilots, Daily Rewards, Dark Matter and Dark Matter Plates, Davidski, Deep Void, Dormant Swamp, Drone Mechanics, Dungeons, Drone Formations, Giant Excavator, Groups, The Hangar in Flight, Inventory & Equipment, Invite Friends, P.E.T.s, Pilot Skills, Quests, Ranks, Research, Seasons and Rewards, Servers, Shield Mechanics, Ship Designs, The Signals, Skylab, Solo Gates, Special Abilities, Speed Calculation, Statistics, Traveler's Guide, Wipe Timeline & Seasons.
+3. `03-Mechanics`: Active Ship Abilities, Achievements, The Arcade, The Arena, Asteroid Mining, Auction, The Black Hole, Cargo Boxes, Clans, Classes and Co-pilots, Combat Mechanics, Company Pilots, Daily Rewards, Dark Matter and Dark Matter Plates, Davidski, Deep Void, Dormant Swamp, Drone Mechanics, Dungeons, Drone Formations, Giant Excavator, Groups, The Hangar in Flight, Inventory & Equipment, Invite Friends, Loadouts, Module Bay, P.E.T.s, Pilot Skills, Quests, Ranked: the Competitive Queue, Ranks, Replays, Research, Season Pass, Seasons and Rewards, Servers, Shield Mechanics, Ship Designs, The Signals, Skylab, Solo Gates, Special Abilities, Speed Calculation, Statistics, Tournaments, Traveler's Guide, Winter Toys, Wipe Timeline & Seasons.
 4. `04-Aliens`: Bulwark, Crystalys, Goombah, Phantasm, Seeker.
 5. `05-Swarms`: Crystalys Swarm, Dormant Swarm, Goombah Swarm, Phantasm Swarm, Pirate Swarm, Seeker Swarm, Swarms, Tesseract Swarm.
 6. `06-Items`: Boosters, Containers, Cosmetics, Drones, Extras, The Forge, Hull Plating, Item Trees, Lasers & Ammo, Items Overview, Propulsion & Speed, Resources, Rockets, Shields & Defense, Special Items.

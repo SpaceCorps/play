@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Konteynerler -->
 # Konteynerler {#containers}
 
@@ -28,9 +28,12 @@ Konteynerler sana şu yollarla ulaşır:
 - Sıfırlamada rütben için ödül olarak
 - Giriş takviminde
 - Başarımlar için
+- Etkinliklerde
 - Her 30 günlük Premium ile: yalnızca görünüm içeren 5 Kroma Arşivi
 
 <!-- containers-sources:end -->
+
+Chroma Archive [Sezon bileti](/wiki/03-Mechanics/Season-Pass.md) ile de gelir.
 
 ## Beş konteyner {#the-five-containers}
 
@@ -501,7 +504,7 @@ Sayılar sunucunun işletim sisteminin rastgele sayı üretecinden gelir ve kont
 
 <!-- containers-draw:end -->
 
-**Her açılış kaydedilir**: sunucunun kullandığı tohum (rastgele sayı), çekilen sayılar, çekilen tablonun özeti ve sahip olduklarının çekilişten çıkardığı ödüller. Bunları Konteynerler sayfasındaki **Geçmiş** içinde **Ayrıntılar** altında okuyabilirsin.
+**Her açılış kaydedilir**: sunucunun kullandığı tohum (rastgele sayı), çekilen sayılar, çekilen tablonun özeti ve sahip olduklarının çekilişten çıkardığı ödüller. Bunları Konteynerler sayfasındaki **Geçmiş** içinde **Ayrıntılar** altında okuyabilirsin. Devam eden bir etkinliğin ödülü çekilişte yer alıyorsa (Kroma Arşivi’ndeki Kış Etkinliği görünümleri), kaydedilen özetin ardından `@` ve etkinliğin kimliği gelir; `@` içermeyen bir özet, etkinlik ödülü bulunmayan bir çekilişe aittir. Yalnızca etkinliği sürmediği için çekilişte olmayan bir ödül, sahip olduklarının çekilişten çıkardığı ödüllerden sayılmaz.
 
 **Birini kendin de kontrol edebilirsin.** Oyunun kaynak kodundaki `scripts/containers-verify.py` aracı tabloyu ve bir açılışın ayrıntılarını okur ve sınıfın, ödülün ve seçimin tohumdan çıkıp çıkmadığını söyler. Yöntem kısadır:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Bu sayfadaki her şans, oyunun sunucusunun tablosudur. Bir şans veya miktar de�
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Tablonun sürümü**: 3
-- **Tablonun özeti (ilk 12 karakter)**: `021010fd5dfe`
+- **Tablonun sürümü**: 4
+- **Tablonun özeti (ilk 12 karakter)**: `b73bb815820e`
 
 Ne değişti:
 
+- Sürüm 4: Kroma Arşivi: yedi kış görünümü (Santa ve Evergreen koleksiyonları, Frost, Holly ve Pine renkleri, Candy egzoz efekti ve Flurry aurası) yalnızca kış etkinliği sürerken çıkabilir; hiçbir etkinlik sürmüyorsa çekiliş tam olarak 3. sürümün çekilişidir ve bu sayfadaki her tablo o çekilişi gösterir. Etkinlik sürerken Seyrek kademede 14 yerine 17 görünüm, Nadir kademede 8 yerine 10, Destansı kademede 12 yerine 14 görünüm bulunur; bu yüzden her biri biraz daha az çıkar; kademelerin şansı değişmez. Etkinlik görevlerinden gelen Kroma Arşivleri diğerleriyle aynı kutulardır: nereden gelirse gelsin, etkinlik sürdükçe kış görünümleri içindedir.
 - Sürüm 3: Yeni ödüller. Döküm Potası: Laser Optics I (400 pay), Laser Optics II (150), Auto-Rocket CPU (150) ve Rocket Launcher II (20). Numune Kasası ve Reaktif Rafı: Echo Shard, Lattice Shard ve Heartshard satırları ile 1 Day Premium Voucher, 7 Day Premium Voucher ve 30 Day Premium Voucher eşyaları (her birinde 250, 60 ve 20 pay). Kroma Arşivi: dört kara delik aurası mitik görünümlere katıldı. Paylar 100.000 üzerindendir. Bir sınıfın diğer satırları, yeni satırların aldığı payları oranlı olarak bıraktı; bu yüzden hiçbir sınıfın ve hiçbir geminin şansı değişmedi.
 - Sürüm 2: Keşif Silindiri: dört Sıradan yığın küçüldü. Reinforced Hull Plate 1.300 adetten 100 adede, Ship Fragment 9.000 adetten 1.000 adede, Power Core 450 adetten 20 adede, Regular Cluster Chunk 4 adetten 2 adede. Hiçbir ödülün ve hiçbir sınıfın şansı değişmedi.
 - Sürüm 1: Yayımlanan ilk tablo.

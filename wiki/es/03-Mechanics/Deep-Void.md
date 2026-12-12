@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ La puerta abierta es un mecanismo que se lleva a todos los que están cerca, no 
 - **Las cosas que brillan** se ven desde lejos: Void Blooms, Linternas, Last Light, la Seed, el señuelo del Angler, los sumideros gravitatorios del Maw, los ojos del Leviathan. Lo que ninguna luz muestra no se dibuja: ni nave, ni nombre, ni barra de vida.
 - **El servidor decide.** Lo que ninguna luz muestra ni siquiera se envía a tu juego, así que la oscuridad es justa en PvP.
 - **Un alienígena fijado fuera de la pantalla.** Si un alienígena que has fijado está iluminado pero fuera de la pantalla, una flecha roja en el borde de la pantalla apunta hacia él, con su nombre y su distancia. Solo muestra lo que tu juego ya tiene: un alienígena que ninguna luz muestra sigue sin dibujarse, y el fijado sobre él sigue cayendo a los 3 segundos.
-- **Volar a oscuras.** Pulsa **0** para apagar tu luz: los demás pilotos solo te ven cuando otra luz cae sobre ti, y tú solo ves lo que brilla. Disparar vuelve a encender tu luz 5 segundos. En la oscuridad sin tu luz, tu Miedo crece una vez y media más rápido.
+- **Volar a oscuras.** Pulsa **0** (por defecto) para apagar tu luz: los demás pilotos solo te ven cuando otra luz cae sobre ti, y tú solo ves lo que brilla. Disparar vuelve a encender tu luz 5 segundos. En la oscuridad sin tu luz, tu Miedo crece una vez y media más rápido.
 - **El mapa es niebla.** `DV-1` son 2.304 casillas de 2.000 unidades, negras hasta que tu luz las encuentra; lo que encuentras es tuyo para siempre. El mapa de la galaxia muestra cuánto has explorado (**Explorado 37 %**).
 
 ### Luz y muros {#light-and-walls}

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Spacemap-resor -->
 # Spacemap-resor {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Resor på Spacemap sker via **portaler** (hoppportaler). [Jump CPU](/wiki/06-Ite
 
 1. **Hitta en portal**: Portaler finns oftast i hörnen eller kanterna av en karta.
 2. **Navigering**: Flyg ditt skepp nära portalstrukturen.
-3. **Aktivering**: Tryck på **”J”** inom 500 enheter från portalen för att starta hoppet, eller klicka på **hoppikonen** som hänger över portalen. Inom räckvidd startar ikonen hoppet precis som tangenten; utom räckhåll är den dämpad, och ett klick flyger ditt skepp till portalen och startar hoppet när du kommer fram (varje annan order du ger avbryter det).
+3. **Aktivering**: Tryck på **”J”** (som standard) inom 500 enheter från portalen för att starta hoppet, eller klicka på **hoppikonen** som hänger över portalen. Inom räckvidd startar ikonen hoppet precis som tangenten; utom räckhåll är den dämpad, och ett klick flyger ditt skepp till portalen och startar hoppet när du kommer fram (varje annan order du ger avbryter det).
 4. **Vänta**: Hoppet **tar 3 sekunder**. Ett fält ovanför snabbfältet (”Hoppar…”) fylls under tiden, och portalen lyser starkare när den laddas; andra piloter ser samma laddning på portalen när du hoppar. Ditt skepp fortsätter flyga, men du måste stanna inom 500 enheter från portalen tills tiden är ute: flyger du utom räckhåll avbryts hoppet (”Portalen är för långt bort för att hoppa.”, och fältet blir rött). Att trycka på **”J”** igen medan du hoppar gör ingenting annat än att tala om det för dig.
 5. **Destination**: Du kommer fram vid motsvarande portal på målkartan.
 

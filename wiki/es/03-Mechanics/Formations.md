@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 57cde87f872f03a5 -->
+<!-- wiki-i18n source: 77863cdb8082437f -->
 <!-- wiki-i18n title: Formaciones -->
 # Formaciones de drones {#drone-formations}
 
@@ -38,7 +38,7 @@ Una **formación de drones** es un patrón que adoptan tus drones alrededor de l
 - **Las teclas.** Una formación tiene la tecla de la ranura en que la pones (al principio 1 a 9 y Shift+1 a Shift+9). Puedes reasignar las ranuras en Configuración › Controles.
 - **Cada 2 segundos, en cualquier sitio.** No hay bloqueo de combate ni tiempo de asentamiento: los nuevos valores rigen al instante, desde la siguiente andanada, y los 2 segundos solo retrasan el siguiente cambio. Tras un cambio esperas 2 segundos al siguiente, en combate, en el espacio abierto y en una zona segura por igual. El primer cambio tras iniciar un vuelo o reaparecer se hace al instante y pone en marcha los 2 segundos.
 - **La espera se ve.** Durante los 2 segundos posteriores a un cambio, cada una de las demás ranuras de formación queda atenuada por una cuña oscura que se va retirando y muestra los segundos que faltan (1,8, 1,5, 0,4 …); cada entrada de la lista de Formaciones muestra lo mismo. Si pulsas una ranura demasiado pronto, no se envía nada: la ranura parpadea en rojo, suena un sonido suave de rechazo y un aviso dice «Formación lista en 1,2 s». Si mantienes la tecla pulsada, los segundos cambian en ese mismo aviso. Con **Reducir movimiento** las ranuras simplemente quedan atenuadas, con segundos enteros y sin barrido. Si una petición llega aun así demasiado pronto, por una conexión lenta, el chat dice «La formación podrá cambiar de nuevo en 1,4 s».
-- **Te sigue.** El juego recuerda la última formación que llevaste y la pide de nuevo al iniciar un vuelo o reaparecer. Eso cuenta como tu primer cambio: se hace al instante y pone en marcha los 2 segundos, así que un cambio a mano justo después tiene que esperarlos. Un cambio de configuración (tecla `C`) la deja puesta, sin espera.
+- **Te sigue.** El juego recuerda la última formación que llevaste y la pide de nuevo al iniciar un vuelo o reaparecer. Eso cuenta como tu primer cambio: se hace al instante y pone en marcha los 2 segundos, así que un cambio a mano justo después tiene que esperarlos. Un cambio de configuración (tecla `C` por defecto) la deja puesta, sin espera.
 - **Necesita un dron.** Sin ningún Slave Drone ni Master Drone en tu flota, la formación no hace nada. Basta con uno: no importan el número de drones, sus niveles ni lo que llevan.
 - **Los demás la ven.** Todo piloto que ve tu nave ve a tus drones volar la forma de tu formación. Selecciona a un piloto y la ventana Objetivo dice «Formación:» y su nombre. No se comparte nada con tu grupo.
 

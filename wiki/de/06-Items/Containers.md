@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Container -->
 # Container {#containers}
 
@@ -28,9 +28,12 @@ Container erreichen dich auf diesen Wegen:
 - Als Belohnung für deinen Rang beim Wipe
 - Im Login-Kalender
 - Für Erfolge
+- Bei Events
 - Mit je 30 Tagen Premium: 5 Chroma-Archive, die nur Looks enthalten
 
 <!-- containers-sources:end -->
+
+Chroma Archives gibt es außerdem im [Saisonpass](/wiki/03-Mechanics/Season-Pass.md).
 
 ## Die fünf Container {#the-five-containers}
 
@@ -501,7 +504,7 @@ Zwei Dinge von früher zählen doch. Der Garantiezähler geht von einer Öffnung
 
 <!-- containers-draw:end -->
 
-**Jede Öffnung wird aufgezeichnet**, mit ihrem Seed (der Zufallszahl, die der Server benutzt hat), den gezogenen Zahlen, dem Hash der Tabelle, aus der gezogen wurde, und den Belohnungen, die dein Besitz aus der Ziehung genommen hat. Du kannst sie unter **Details** im **Verlauf** der Container-Seite lesen.
+**Jede Öffnung wird aufgezeichnet**, mit ihrem Seed (der Zufallszahl, die der Server benutzt hat), den gezogenen Zahlen, dem Hash der Tabelle, aus der gezogen wurde, und den Belohnungen, die dein Besitz aus der Ziehung genommen hat. Du kannst sie unter **Details** im **Verlauf** der Container-Seite lesen. Waren Belohnungen eines laufenden Events in der Ziehung (die Looks des Winter-Events im Chroma-Archiv), folgen auf den aufgezeichneten Hash ein `@` und die ID des Events; ein Hash ohne `@` gehört zu einer Ziehung ohne Event-Belohnungen. Eine Belohnung, die nur fehlt, weil ihr Event nicht läuft, zählt nicht zu denen, die dein Besitz herausgenommen hat.
 
 **Du kannst eine selbst prüfen.** Das Werkzeug `scripts/containers-verify.py` im Quellcode des Spiels liest die Tabelle und die Details einer Öffnung und sagt, ob Stufe, Belohnung und Wahl aus dem Seed folgen. Das Verfahren ist kurz:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Jede Chance auf dieser Seite ist die Tabelle des Servers des Spiels. Wenn sich e
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Version der Tabelle**: 3
-- **Hash der Tabelle (erste 12 Zeichen)**: `021010fd5dfe`
+- **Version der Tabelle**: 4
+- **Hash der Tabelle (erste 12 Zeichen)**: `b73bb815820e`
 
 Was sich geändert hat:
 
+- Version 4: Chroma-Archiv: sieben Winter-Looks (die Kollektionen Santa und Evergreen, die Farben Frost, Holly und Pine, die Triebwerksspur Candy und die Aura Flurry) können nur fallen, solange das Winter-Event läuft; ohne laufendes Event ist die Ziehung genau die Ziehung von Version 3, und jede Tabelle dieser Seite zeigt diese Ziehung. Solange das Event läuft, enthält die Stufe Ungewöhnlich 17 Looks statt 14, die Stufe Selten 10 statt 8 und die Stufe Episch 14 statt 12; jeder einzelne Look ist dadurch etwas seltener, die Chance der Stufen ändert sich nicht. Chroma-Archive aus den Aufträgen des Events sind dieselben Behälter wie alle anderen: Woher ein Behälter auch stammt, die Winter-Looks sind darin, solange das Event läuft.
 - Version 3: Neue Belohnungen. Gießerei-Tiegel: Laser Optics I (400 Teile), Laser Optics II (150), Auto-Rocket CPU (150) und Rocket Launcher II (20). Probentresor und Reagenzgestell: Zeilen mit Echo Shards, Lattice Shards und Heartshards sowie die Items 1 Day Premium Voucher, 7 Day Premium Voucher und 30 Day Premium Voucher (250, 60 und 20 Teile in jedem). Chroma-Archiv: Die vier Schwarzes-Loch-Auren kommen zu den mythischen Looks. Die Teile sind aus 100.000. Die übrigen Zeilen einer Stufe haben die Teile der neuen Zeilen anteilig abgegeben, daher hat sich keine Chance einer Stufe und keine Schiffschance geändert.
 - Version 2: Vermessungskanister: Die vier gewöhnlichen Stapel sind kleiner. Reinforced Hull Plate 1.300 auf 100, Ship Fragment 9.000 auf 1.000, Power Core 450 auf 20, Regular Cluster Chunk 4 auf 2. Keine Chance einer Belohnung oder einer Stufe hat sich geändert.
 - Version 1: Die erste veröffentlichte Tabelle.

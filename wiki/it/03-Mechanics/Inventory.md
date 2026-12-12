@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Inventario -->
 # Inventario ed equipaggiamento {#inventory-equipment}
 
@@ -58,3 +58,7 @@ Le munizioni laser sono una risorsa consumabile.
 - Le munizioni si accumulano in pile nell’inventario.
 - Puoi cambiare le munizioni laser attive dalla barra rapida dell’HUD.
 - Le munizioni di qualità superiore offrono moltiplicatori di danno (per esempio standard x1, advanced plasma x2, ultra core x3, experimental fusion core x4; le munizioni Antimatter, Dark Matter e Siphon Battery II della 0.5.0 si ottengono solo creandole e stanno nell’elenco insieme alle altre munizioni). La Siphon Battery infligge danno x1 solo agli scudi e lo cede ai tuoi.
+
+## Lucchetti e filtri {#padlocks-and-filters}
+
+Passa il mouse su un singolo oggetto e premi il pulsante del **lucchetto** per bloccarlo: allora non può essere venduto, messo in Asta o consumato finché non togli il lucchetto. Anche gli oggetti di un [equipaggiamento](/wiki/03-Mechanics/Loadouts.md) sono bloccati, e un segno sul riquadro dice perché. Munizioni, razzi e risorse arrivano in pile e non possono avere un lucchetto. I chip **Tutti**, **Bloccati**, **In un equipaggiamento**, **Lucchetto** e **Liberi**, i menu di rarità e livello di forgia, **Confronta** e i **Filtri** salvati restringono l’elenco.

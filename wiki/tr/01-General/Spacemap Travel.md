@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Uzay haritasında seyahat -->
 # Uzay haritasında seyahat {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Uzay haritasında seyahat **sıçrama geçitleri** (portallar) üzerinden yapıl
 
 1. **Bir portal bul**: portallar genellikle bir haritanın köşelerinde ya da kenarlarında bulunur.
 2. **Seyrüsefer**: geminle portal yapısına yaklaş.
-3. **Etkinleştirme**: sıçramayı başlatmak için portalın 500 birim yakınındayken **J** tuşuna bas ya da portalın üstünde asılı duran **sıçrama simgesine** tıkla. Menzildeyken simge sıçramayı tuş gibi başlatır; menzil dışındayken soluktur ve bir tıklama gemini portala uçurur, vardığında sıçramayı başlatır (verdiğin başka herhangi bir komut bunu iptal eder).
+3. **Etkinleştirme**: sıçramayı başlatmak için portalın 500 birim yakınındayken **J** tuşuna (varsayılan) bas ya da portalın üstünde asılı duran **sıçrama simgesine** tıkla. Menzildeyken simge sıçramayı tuş gibi başlatır; menzil dışındayken soluktur ve bir tıklama gemini portala uçurur, vardığında sıçramayı başlatır (verdiğin başka herhangi bir komut bunu iptal eder).
 4. **Bekle**: sıçrama **3 saniye sürer**. Bu sırada kısayol çubuğunun üstündeki bir çubuk (“Sıçranıyor…”) dolar ve portal şarj oldukça daha parlak parlar; sen sıçradığında diğer pilotlar portalda aynı şarjı görür. Gemin uçmaya devam eder ama süre dolana kadar portalın 500 birim yakınında kalmalısın: menzilden çıkarsan sıçrama iptal edilir (“Portal sıçrama için çok uzakta.” ve çubuk kırmızıya döner). Sıçrarken tekrar **J** tuşuna basmak, bunu söylemekten başka bir şey yapmaz.
 5. **Varış**: hedef haritadaki karşılık gelen portalda belirirsin.
 

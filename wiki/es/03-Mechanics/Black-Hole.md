@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Agujero negro -->
 # El agujero negro {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 En el centro exacto del sector de peligro 4 (`DS-4`, el centro de la zona PvP), un agujero negro cuelga en la oscuridad. Es el mismo en todos los mundos (Alpha, Beta y Gamma), todos los días de la temporada, incluido el Protocolo de paz. Se lleva lo que se acerca demasiado y devuelve una sola cosa: [Dark Matter](#dark-matter), por un cohete N.I.K.E. disparado contra él. El camino entero, de la investigación a la plate, está en [Dark Matter y Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). En las últimas 72 horas antes del [reinicio del universo](/wiki/03-Mechanics/Wipe-Timeline.md) de cada temporada crece hasta 1,8 veces su tamaño ([Crecimiento antes del reinicio](#growing-before-the-wipe)); todo lo demás de esta página es su tamaño normal.
+
+Durante el evento de invierno, el agujero negro se dibuja como una bola de nieve gigante. Solo cambia su aspecto: la atracción, la radiación, los anillos, los avisos y el punto de no retorno son los del agujero negro, tal como se describe en esta página.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Statisztika -->
 # Statisztika {#statistics}
 
@@ -51,6 +51,10 @@ A Dicsőségcsarnok (itt és a Rangsor oldalon) felsorolja minden rangsor (PvE �
 ## A profilod {#your-profile}
 
 Egy pilóta profilja, amelyet minden bejelentkezett pilóta megnyithat, a kilövéscsempék alatt megmutatja, hány idegent és pilótát semmisített meg **ebben a wipe-ban**, valamint egy sávot az eredményével minden befejezett wipe-ban (**W2 #41 PvE · Kapitány**: a helye az összes pilóta PvE-listáján, és a rangja). A profil ennyit mond a korábbi wipe-okról. A veszteségeid, lövéseid, megtett távolságod, szektoraid, wipe-onkénti játékidőd és elvesztett becsületed privát: csak te látod őket.
+
+## Visszajátszások és a PvP-archívum {#replays-and-the-pvp-archive}
+
+Amíg a szerveren nyitva van az [Aréna](/wiki/03-Mechanics/Arena.md), a Statisztika oldalnak van egy **Visszajátszások** füle: a legutóbbi meccseid és egy mező, amely bármelyik visszajátszást megnyitja a kódja alapján ([Visszajátszások](/wiki/03-Mechanics/Replays.md)). Bekapcsolt ranglistaváltásnál a Dicsőségcsarnok PvP-táblája az utolsó kilövéspontos rangsor **archívuma**: **PvP-pontok (archívum)** felirattal szerepel, és többé nem változik ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## A Napló {#the-logbook}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8243be21feee54c7 -->
+<!-- wiki-i18n source: 12324559ec5c9b0d -->
 <!-- wiki-i18n title: Klanlar -->
 # Klanlar {#clans}
 
@@ -8,7 +8,7 @@ Bir klan kurmak ya da bir klana katılmak; kaynakları birleştirmene, ortak ban
 
 - Her klanın, dünyasındaki her pilotun açabildiği bir **Klan sayfası** vardır: seviyesi, pilotları, Lideri, açıklaması, Discord bağlantısı, gereksinimleri, toplam puanları ve güçlendirmeleri ([Klan sayfası](#the-clan-page)). Lider ve Yardımcı liderler onu **Yönetim** sekmesinde düzenler ([Yönetim](#management)).
 - Bir klanın bir **dünyası** vardır (kurucunun dünyası), yalnızca o dünyanın pilotlarını alır ve **sıfırlama onu hazinesiyle birlikte dağıtır**: geri sayım bitmeden Filo hazinesindekini pilotlara öde ([sıfırlama](#the-wipe-disbands-every-clan)).
-- Lider ve Yardımcı liderler tüm klan için [gönderiler](#clan-posts) yazar, her üye diğerlerinin [hangi haritada](#where-your-clan-mates-are) uçtuğunu görür, [Kim çevrimiçi](#who-is-online) penceresi (**H** tuşu) dünyandaki her pilotu grubuna davet etmeni sağlar, Lider Filo hazinesinden bir [günlük bonus](#4-daily-bonus) ödeyebilir ve [Günlük](#fleet-log) sekmesi klana kendi içinde neler olduğunu anlatır.
+- Lider ve Yardımcı liderler tüm klan için [gönderiler](#clan-posts) yazar, her üye diğerlerinin [hangi haritada](#where-your-clan-mates-are) uçtuğunu görür, [Kim çevrimiçi](#who-is-online) penceresi (**H** tuşu, varsayılan) dünyandaki her pilotu grubuna davet etmeni sağlar, Lider Filo hazinesinden bir [günlük bonus](#4-daily-bonus) ödeyebilir ve [Günlük](#fleet-log) sekmesi klana kendi içinde neler olduğunu anlatır.
 - Uçuşta, sol üstteki araç çubuğunda bulunan **Klan** düğmesi (bir flama) **Klan penceresini** açar: istasyondaki Klan sayfası, oyunun üstünde bir pencere olarak; aynı sekmeler, yanıtlar ve düğmelerle, yeri ve boyutu hatırlanır (0.4.21 veya üstü oyun sürümü; uçuşta nelerin farklı olduğunu [Warden çağırma](#calling-a-warden) anlatır).
 - Bir savaş yalnızca karşı klan kabul edince biter; bir ittifak ya da pakt ise klanlardan biri feshettiğinde hemen sona erer ([Diplomasi](#diplomacy)).
 - Klanın her gün bir [günlük hat](#daily-line) alır: sırayla yapılacak dört görev (uzaylı öldür, belli bir mesafe uç, bazı günler sürü patronlarını indir), ardından bir [Clan Warden](#clan-wardens): çağırdığın ve yalnızca klanının zarar verebildiği bir patron.
@@ -190,7 +190,7 @@ Yanındaki **Skylab** sütunu, her pilotun [Skylab’ının](/wiki/03-Mechanics/
 
 ## Kim çevrimiçi {#who-is-online}
 
-Sistem araç çubuğundaki (sağ üst) **Kim çevrimiçi** düğmesi ya da **H** tuşu (Ayarlar › Kontroller bölümünden değiştirebilirsin) **Çevrimiçi pilotlar** penceresini açar.
+Sistem araç çubuğundaki (sağ üst) **Kim çevrimiçi** düğmesi ya da **H** tuşu (varsayılan) (Ayarlar › Kontroller bölümünden değiştirebilirsin) **Çevrimiçi pilotlar** penceresini açar.
 
 - **Kimler listelenir.** Şu an **dünyanda** uçan pilotlar, sen hariç: Alpha, Beta ve Gamma birbiriyle karşılaşmaz. Gizlenmiş gemisini göremediğin bir pilot ne listelenir ne de sayılır. Pencere en çok **100** satır gösterir: önce klan arkadaşların, sonra yüksek seviyeliler, sonra ada göre; en üstte çevrimiçi pilotların gerçek sayısı yazar.
 - **Bir satır ne gösterir.** Pilotun adı, seviyesi, şirketi, klan etiketi ve rütbe simgesi: sohbetin ve sıralamaların zaten gösterdiği şeyler. Asla bir konum, bir harita ya da geminin durumu değil. **Altın isim**, pilotun bir zamanlar Premium ile oyunu desteklediği anlamına gelir, tıpkı sohbetteki gibi; isimden sonra gelen **altın taç** ise pilotun Premium'unun şu an etkin olduğu anlamına gelir.
@@ -543,6 +543,10 @@ Klan penceresinin son sekmesi olan **Günlük** sekmesi, klanın kendi tarihidir
 - **Diplomasi.** Her ittifak, pakt, savaş, fesih ve savaşı bitirme talebi, klanının bakış açısıyla yazılmıştır (“Filomuz [ETK] Ad ile ittifak kurdu”).
 
 ---
+
+## Turnuvalardan klan skoru {#clan-score-from-tournaments}
+
+Sıralama geçişi açıkken bir klanın **PvP skoru** artık üyelerinin öldürme puanlarının toplamı değildir. Klanın sezonluk **turnuva skorudur**, yalnızca klan etkinliklerinden hesaplanır: her takımın yeri, kazanılan eşleşmeler ve pilotlarının kazandığı her tur için puanlar. Klan sayfası onu **Turnuva skoru** olarak gösterir ve klan sıralaması **Turnuvalar**'a göre sıralar. Lider ya da bir subay klanın takımını bir etkinliğe kaydeder ([Turnuvalar](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Bir arkadaşını getir {#bringing-a-friend}
 

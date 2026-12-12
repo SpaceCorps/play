@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Saisons et récompenses -->
 # Saisons et récompenses {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ Le grade que vous détenez à l’instant de la réinitialisation vous rapporte�
 Les grades les plus hauts reçoivent aussi un **look** ([Looks de saison](#season-looks)).
 
 Un grade rapporte aussi des **conteneurs de butin** selon son palier et un **titre de saison**.
+
+Le [Pass de saison](/wiki/03-Mechanics/Season-Pass.md) verse ses propres récompenses au fil de la saison, pour les missions que vous volez et non pour votre grade.
 
 Les récompenses sont versées **après** les plafonds, donc elles ne sont jamais rognées. Elles sont versées une fois par réinitialisation.
 
@@ -102,6 +104,10 @@ La fiche vous propose aussi de choisir votre prochain monde si vous ne l’avez 
 ## L’historique de vos saisons {#season-history}
 
 **Saison › Progression** garde une ligne pour chaque réinitialisation que vous avez vécue, la plus récente en premier : le numéro et les dates de la saison, votre grade et votre place (12 / 88), vos points PvE et, dans une fenêtre large, vos points PvP, niveaux pris et éliminations. Un clic sur une ligne ouvre son détail avec les crédits et le Thulium que vous avez gardés et perdus, vos récompenses et vos chiffres, et **Ouvrir le rapport** ramène le Rapport de saison de cette saison. Les réinitialisations d’avant cette page apparaissent en une ligne chacune, sous « Réinitialisations précédentes ».
+
+## Saisons de l’Arène {#arena-seasons}
+
+La saison classée de l’Arène se termine aussi avec la réinitialisation, et elle paie aussi : un prix pour le meilleur rang Compétitif que vous détenez alors, si vous avez fini vos placements. Ce sont des crédits qui croissent avec le palier, un conteneur de butin à partir de Cataclysite et Quorvium et un titre pour Leviathan, et il s’ajoute aux récompenses ci-dessus, sous ses propres plafonds. Le Rapport de saison le montre. Votre cote revient ensuite à moitié vers 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## Les plafonds {#the-caps-and-your-rewards}
 

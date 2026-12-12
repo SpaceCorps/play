@@ -1,16 +1,16 @@
-<!-- wiki-i18n source: e83679b33cf09591 -->
+<!-- wiki-i18n source: 11a80c161754fa62 -->
 <!-- wiki-i18n title: Logros -->
 # Logros {#achievements}
 
-Los logros son las metas de toda la carrera de un piloto: destruir a tu primer alienígena, alcanzar el nivel 21, tener mil millones de créditos, sobrevivir a un reinicio. El juego los cuenta por ti. Hay **68**, repartidos en **8** grupos y **5** categorías. Cada uno paga **una vez por cuenta, para siempre**: créditos por todos y, por la mayoría, un **título** que llevar junto a tu nombre. Un reinicio nunca te quita un logro, su recompensa ni su título.
+Los logros son las metas de toda la carrera de un piloto: destruir a tu primer alienígena, alcanzar el nivel 21, tener mil millones de créditos, sobrevivir a un reinicio. El juego los cuenta por ti. Hay **71**, repartidos en **8** grupos y **5** categorías. Cada uno paga **una vez por cuenta, para siempre**: créditos por todos y, por la mayoría, un **título** que llevar junto a tu nombre. Un reinicio nunca te quita un logro, su recompensa ni su título.
 
 **En un minuto**
 
 - Abre **Piloto › Logros** en la estación para ver cada meta, cuánto llevas y qué paga.
 - La categoría (Común, Poco común, Raro, Épico o Legendario) fija los créditos: cuanto más difícil es la meta, más alta es la categoría.
 - Cobras en el momento en que alcanzas una meta, en vuelo o en la estación. Una tarjeta muestra el logro y su recompensa, y el Registro de juego guarda una línea.
-- **5** de los 68 están ocultos: la página los muestra como tarjetas cerradas hasta que los desbloqueas. Cuentan entre los 68 y aquí no se nombran.
-- En la versión de Steam tus logros también aparecen en tu perfil de Steam, una vez que hayas vinculado tu cuenta (mira más abajo).
+- **5** de los 71 están ocultos: la página los muestra como tarjetas cerradas hasta que los desbloqueas. Cuentan entre los 71 y aquí no se nombran.
+- En la versión de Steam tus logros también aparecen en tu perfil de Steam, una vez que hayas vinculado tu cuenta (mira más abajo). Los tres logros de la Arena (**Debut en la Arena**, **Trepador de la clasificación** y **Entre los cuatro mejores**) son la excepción: solo aparecen en el juego, no en Steam.
 
 ## Categorías y recompensas {#tiers-and-rewards}
 
@@ -18,17 +18,17 @@ Las cinco categorías pagan lo mismo por cada logro que contienen, una sola vez.
 
 | Categoría | Logros | Créditos por logro |
 | :--- | ---: | ---: |
-| Común | 12 | 50.000 |
-| Poco común | 14 | 150.000 |
-| Raro | 21 | 500.000 |
+| Común | 13 | 50.000 |
+| Poco común | 15 | 150.000 |
+| Raro | 22 | 500.000 |
 | Épico | 12 | 2.000.000 |
 | Legendario | 9 | 5.000.000 |
 
-Los 68 juntos pagan **82.200.000** créditos, una vez en la vida de un piloto.
+Los 71 juntos pagan **82.900.000** créditos, una vez en la vida de un piloto.
 
 ## Los logros {#the-achievements}
 
-Los 63 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo cuenta a lo largo de toda tu carrera.
+Los 66 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo cuenta a lo largo de toda tu carrera.
 
 ### Combate {#group-combat}
 
@@ -51,6 +51,9 @@ Los 63 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo c
 | Paquete sorpresa | Destruye a un alienígena que lleva una habilidad especial. | Común |
 | Rompecorazones | Interrumpe la Regeneración de un alienígena con una ráfaga de daño. | Poco común |
 | Sorpresa Delta | Destruye a un alienígena δ que lleva una habilidad especial. | Raro |
+| Debut en la Arena | Gana una partida en la Arena. | Común |
+| Trepador de la clasificación | Gana 10 partidas competitivas. | Poco común |
+| Entre los cuatro mejores | Termina entre los cuatro primeros de un torneo. | Raro |
 
 ### Piloto {#group-pilot}
 
@@ -80,7 +83,7 @@ Los 63 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo c
 | Constructor de estaciones | Construye 5 módulos distintos del Skylab. | Común |
 | Equipo completo | Construye los 16 módulos del Skylab. | Épico |
 | Erudito | Investiga 50 tecnologías. | Poco común |
-| Archivista | Investiga las 212 tecnologías. | Legendario |
+| Archivista | Investiga las 227 tecnologías. | Legendario |
 
 ### Flota {#group-fleet}
 
@@ -141,7 +144,7 @@ Un logro oculto que sigue bloqueado es una tarjeta cerrada, sin meta y sin barra
 
 ## Títulos {#titles}
 
-Un **título** es una línea corta de texto junto al nombre de un piloto. 32 de los 68 logros dan uno, tuyo para siempre cuando desbloqueas el logro. Los títulos también llegan al final de una temporada (tu rango, el mejor piloto de cada corporación y el piloto con más puntos PvE) y del equipo del juego, como el título **Pioneer** para todas las cuentas que existían el día del lanzamiento del juego en Steam.
+Un **título** es una línea corta de texto junto al nombre de un piloto. 32 de los 71 logros dan uno, tuyo para siempre cuando desbloqueas el logro. Los títulos también llegan al final de una temporada (tu rango, el mejor piloto de cada corporación y el piloto con más puntos PvE) y del equipo del juego, como el título **Pioneer** para todas las cuentas que existían el día del lanzamiento del juego en Steam.
 
 - Tienes muchos títulos y **llevas uno** a la vez. Lo eliges en tu **perfil de piloto** y puedes quitártelo de nuevo.
 - Tu título aparece en tu **perfil**, en las **Clasificaciones**, en la ventana de **Grupo** y cuando pasas el cursor por tu nombre en el **chat**. Desde la 0.4.27 también aparece en el mapa: una línea pequeña y tenue, del color de la rareza del título, **sobre el nombre de la nave de cada piloto**, la tuya incluida. Un título largo se corta con puntos suspensivos. En una multitud (más de ocho pilotos en la pantalla) solo tus amigos, tu objetivo y la nave que has seleccionado conservan el suyo, para que la pantalla siga siendo legible. No aparece en la ventana Objetivo ni en el minimapa.
@@ -149,7 +152,7 @@ Un **título** es una línea corta de texto junto al nombre de un piloto. 32 de 
 
 ## Steam
 
-En la **versión de Steam** puedes vincular tu cuenta del juego con tu cuenta de Steam, y entonces tus logros también se marcan en Steam. Las descargas directas no tienen Steam, así que no tienen vínculo; los logros, recompensas y títulos del propio juego funcionan igual en todas las versiones.
+En la **versión de Steam** puedes vincular tu cuenta del juego con tu cuenta de Steam, y entonces tus logros también se marcan en Steam (salvo los tres de la Arena). Las descargas directas no tienen Steam, así que no tienen vínculo; los logros, recompensas y títulos del propio juego funcionan igual en todas las versiones.
 
 - **Vincúlala** en **Configuración › Cuenta**, en la tarjeta de Steam. Escribes de nuevo tu contraseña del juego para empezar el vínculo. Después el juego pide a Steam que responda por quién eres, y el servidor solo se fía de la respuesta de Steam: nada de lo que escribas puede nombrar una cuenta de Steam.
 - **Una cuenta nueva se vincula sola.** Si te registras en la versión de Steam, el formulario tiene un interruptor **Vincular a mi cuenta de Steam**, activado por defecto. La cuenta se vincula en tu primer inicio de sesión, con la contraseña que acabas de escribir, y valen las mismas comprobaciones (Steam responde por quién eres; uno a uno). Las cuentas que ya existen nunca se vinculan solas.
@@ -157,6 +160,7 @@ En la **versión de Steam** puedes vincular tu cuenta del juego con tu cuenta de
 - **Lo que guarda el servidor** es tu ID de Steam, el número público de tu cuenta de Steam, y el momento en que la vinculaste. No guarda nada más de Steam: ni tu nombre de Steam, ni amigos, ni juegos, ni tu contraseña. Solo tú y los administradores del juego pueden ver el ID; otros pilotos, nunca.
 - **Desvincúlala** en la misma tarjeta, con tu contraseña: el ID de Steam guardado se borra de inmediato. Después de desvincular, solo puedes vincular otra cuenta de Steam pasadas 24 horas; volver a vincular la misma funciona al instante. Durante esas 24 horas el servidor guarda una nota breve de la desvinculación (la hora y un código ofuscado hecho a partir del ID, solo para saber si vuelves a vincular la misma cuenta) y luego la borra.
 - **Los logros llegan a Steam en cuanto los consigues**, mientras la cuenta de Steam que está en marcha sea la que vinculaste: Steam muestra su propio aviso unos segundos después del del juego. En cada inicio de sesión el juego además comprueba qué le falta a Steam y lo marca, así que un logro conseguido en una descarga directa, o con Steam cerrado, llega entonces, y un intento fallido se repite solo. Mientras vuelas en otro servidor (un nodo regional) allí no se desbloquea ni se envía nada a Steam; las bajas que consigas allí cuentan para los logros de bajas cuando el servidor de origen guarda el vuelo (una baja que compartes con tu grupo cuenta allí solo para el piloto que la consigue, no para sus compañeros de grupo, a diferencia del servidor de origen), y de vuelta en la estación el juego se pone al día con el resto. Sin conexión no se pierde nada: el juego guarda el registro y Steam se entera más tarde. Qué más funciona en un servidor regional está en [Servidores](/wiki/03-Mechanics/Servers.md).
+- **No todos los logros van a Steam.** Los tres logros de la Arena (Debut en la Arena, Trepador de la clasificación y Entre los cuatro mejores) se quedan solo en el juego: nunca se envían a Steam y no aparecen en tu perfil de Steam.
 - Los créditos y los títulos de un logro salen del registro del propio servidor del juego, nunca de Steam.
 
 ## Desde cuándo se cuenta {#when-counting-began}

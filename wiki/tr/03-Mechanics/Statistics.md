@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: İstatistikler -->
 # İstatistikler {#statistics}
 
@@ -51,6 +51,10 @@ Sektör istihbaratı, sektör sektör uçtuğun mesafeyi, attığın atışları
 ## Profilin {#your-profile}
 
 Giriş yapmış her pilotun açabildiği bir pilotun profili, öldürme kutucuklarının altında **bu sıfırlamada** kaç uzaylı ve pilot yok ettiğini ve biten her sıfırlamadaki sonucunu gösteren bir şerit gösterir (**S2 #41 PvE · Yüzbaşı**: tüm pilotların PvE listesindeki yeri ve rütbesi). Profilin önceki sıfırlamalar hakkında söylediği bundan ibarettir. Kayıpların, atışların, uçtuğun mesafe, sektörlerin, her sıfırlamada oyun süren ve kaybettiğin onur gizlidir: yalnızca sen görürsün.
+
+## Tekrarlar ve PvP arşivi {#replays-and-the-pvp-archive}
+
+Sunucuda [Arena](/wiki/03-Mechanics/Arena.md) açık olduğu sürece İstatistik sayfasında bir **Tekrarlar** sekmesi vardır: son maçların ve her tekrarı koduyla açan bir kutu ([Tekrarlar](/wiki/03-Mechanics/Replays.md)). Sıralama geçişi açıkken Şeref Salonu'nun PvP tablosu, son öldürme puanı sıralamasının **arşividir**: **PvP puanı (arşiv)** olarak etiketlenir ve artık değişmez ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## Günlük {#the-logbook}
 

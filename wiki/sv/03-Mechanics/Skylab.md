@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ På kärnnivå 15 växer Skylab en gång till och lär sig flyga: en **andra bro
 
 ## Översikt {#overview}
 
-Skylab går på sin egen klocka, vid sidan av ditt skepp: modulerna producerar och smider medan du är borta. Du bygger, uppgraderar, håller energin i balans och hämtar. Sidan har fem vyer. Fyra är av samma station: **Station** (3D-stationen, med en bricka över varje modul; klicka på en för att öppna dess fönster, eller tryck **1** till **9**), **Lista** (ett kort för varje modul), **Tabell** (alla modulers värden i en tabell) och **Forskning** (Forskningscentrumets egen skärm, se [Forskning](/wiki/03-Mechanics/Research.md)). Den femte, **Museum**, handlar inte om moduler: den förvarar de delar du har hittat för posterna i [Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (se [Museum](#museum)). Pekar du på **Bygg** eller **Uppgradera** ser du vad nästa nivå ändrar, vad den kostar och hur lång tid den tar. Knappen **Universum** i sidans huvud öppnar expeditionens karta (se [Expeditioner](#expeditions)).
+Skylab går på sin egen klocka, vid sidan av ditt skepp: modulerna producerar och smider medan du är borta. Du bygger, uppgraderar, håller energin i balans och hämtar. Sidan har fem vyer. Fyra är av samma station: **Station** (3D-stationen, med en bricka över varje modul; klicka på en för att öppna dess fönster, eller tryck **1** till **9** som standard), **Lista** (ett kort för varje modul), **Tabell** (alla modulers värden i en tabell) och **Forskning** (Forskningscentrumets egen skärm, se [Forskning](/wiki/03-Mechanics/Research.md)). Den femte, **Museum**, handlar inte om moduler: den förvarar de delar du har hittat för posterna i [Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (se [Museum](#museum)). Pekar du på **Bygg** eller **Uppgradera** ser du vad nästa nivå ändrar, vad den kostar och hur lång tid den tar. Knappen **Universum** i sidans huvud öppnar expeditionens karta (se [Expeditioner](#expeditions)).
 
 Sexton moduler utgör stationen:
 

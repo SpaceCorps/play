@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Chronologie des réinitialisations -->
 # Chronologie des réinitialisations et saisons {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Tout ce qui suit reste à vous après la réinitialisation.
 * **Votre progression dans les missions.** Les missions accomplies et en cours restent. Celles que vous avez accomplies peuvent être refaites pour leur récompense complète (une Répétition encore en cours au wipe est écartée).
 * **Vos pièces des portes solo**, le compteur de la garantie et le relevé de ce que vous avez dépensé en tirages et de ce que les portes ont rendu ([Portes solo](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Vos looks** (skins, auras et échappements), qui ne sont pas des objets non plus ([Cosmétiques](/wiki/06-Items/Cosmetics.md)).
+* **Votre temps de booster.** Un booster acheté ou reçu est du temps sur votre compte, pas un objet : la réinitialisation n’y touche pas.
 * **Ce qui se trouve dans votre cache de transport**, plus bas.
 
 Les munitions et les roquettes de combat sont conservées aussi, sans utiliser de capacité de la cache : jusqu’à **1 000** de chaque roquette de combat et jusqu’à **1 000 000** de chaque type de munitions laser ([détails](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurit
 * **Votre grade de la saison.** Il est inscrit dans l’historique de vos saisons (page Saison › Progression) avec votre place dans le classement de votre corporation, et vos points de classement repartent de zéro ([points neufs](#fresh-points)).
 * **Les sources de points de réinitialisation** : les éliminations d’aliens et les réclamations de missions et de Dormant Knowledge, pour que vous puissiez les gagner à nouveau ([Gagner des points de réinitialisation](#earning-wipe-points)). Vos points de réinitialisation et vos bonus restent.
 * **Les éliminations d’aliens.** Elles comptent pour la réinitialisation dans laquelle vous êtes, et vos totaux restent.
-* **Tout objet qui n’est pas conservé** : ressources, boosters, équipement de rechange, plaques, Cluster Chunks et le reste. Un moteur ou un laser que vous avez retiré d’un module de votre Skylab est une pièce de rechange comme une autre ; ceux qui y sont encore montés sont conservés. Ce que la réinitialisation vous rend d’abord (voir plus bas) est un objet comme les autres.
+* **Tout objet qui n’est pas conservé** : ressources, équipement de rechange, plaques, Cluster Chunks et le reste. Un moteur ou un laser que vous avez retiré d’un module de votre Skylab est une pièce de rechange comme une autre ; ceux qui y sont encore montés sont conservés. Ce que la réinitialisation vous rend d’abord (voir plus bas) est un objet comme les autres.
+* **Le Pass de saison.** La nouvelle saison commence au niveau 0 sans voie achetée. Ce que vous avez atteint sur vos voies sans le récupérer vous est envoyé après la réinitialisation ([Pass de saison](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Les clans.** Chaque clan est dissous, avec son Trésor de la flotte, ses annonces, ses traités, ses points et ses niveaux de bonus ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **Les pièces du Chrono-Gate** : la porte recommence, et vous retrouvez ses pièces. Une partie ouverte d’une porte solo prend fin et vous rend ses pièces ; les pièces des portes solo que vous détenez sont conservées ([Portes solo](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Votre expédition du Skylab** prend fin : un voyage en cours est terminé, et la Baie des trophées verse ses crédits, son Thulium, son expérience et son honneur et est vidée ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

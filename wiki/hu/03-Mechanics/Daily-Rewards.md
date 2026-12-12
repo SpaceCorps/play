@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Napi jutalmak -->
 # Napi jutalmak {#daily-rewards}
 
@@ -123,3 +123,4 @@ Egy új szezon új naptár. A [wipe](/wiki/03-Mechanics/Wipe-Timeline.md)-nál a
 - Az ajándékokat, a számokat és a türelmi időt a játékszerver állítja, és egy frissítéssel változhatnak; a Naptár fül mindig az érvényeseket mutatja.
 - A Napi jutalmak előtti játékszervernek nincs naptára, és a kártya meg a fül rejtve marad. Az adminisztrátor ki is kapcsolhatja a naptárat; amit átvettél, átvett marad.
 - Minden új naptár a wipe előtt elkészül, hogy a játék adminisztrátorai megnézhessék az indulás előtt, és kicserélhessenek egy hibás ajándékot.
+- A [Szezonbérlet](/wiki/03-Mechanics/Season-Pass.md) külön dolog: a repült küldetéseket számolja, nem azokat a napokat, amikor átveszed a napi ajándékot.

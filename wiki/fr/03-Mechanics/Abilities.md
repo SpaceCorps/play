@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: Compétences -->
 # Compétences actives du vaisseau {#active-ship-abilities}
 
 Les compétences sont les boutons sur lesquels vous appuyez dans le feu de l’action : un bouclier qui revient, une pointe de vitesse pour sortir de portée, une réparation quand votre coque est presque à bout. Elles viennent du **bouclier, du moteur ou du Repair Drone** que vous installez dans les **emplacements de compétence** de votre vaisseau, et meilleur est l’objet, meilleure est la compétence. Elles sont faites pour le moment où vous en avez besoin, pas pour être déclenchées à chaque fin de recharge : chacune dure de dix à quinze secondes, puis se repose entre une minute et demie et deux minutes. Quelques [designs de vaisseaux](/wiki/03-Mechanics/Ship-Designs.md) en ont une de plus, qui leur est propre : voir [Compétences de vaisseau](#ship-abilities).
 
-Un nouveau pilote commence avec une compétence : le **Repair Drone I** du kit de départ est déjà installé dans l’emplacement de compétence du Protos, et le bouton Emergency Repair (`E`) est donc là dès la première minute. Un second Repair Drone I du kit est dans un emplacement extra : celui-là répare la coque lentement tout seul et n’est pas une compétence (voir [Extras](/wiki/06-Items/Extras.md#repair-drones)).
+Un nouveau pilote commence avec une compétence : le **Repair Drone I** du kit de départ est déjà installé dans l’emplacement de compétence du Protos, et le bouton Emergency Repair (`E` par défaut) est donc là dès la première minute. Un second Repair Drone I du kit est dans un emplacement extra : celui-là répare la coque lentement tout seul et n’est pas une compétence (voir [Extras](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@ Vous pouvez installer **plusieurs boucliers, moteurs ou Repair Drones** dans les
 
 ## Les trois compétences {#the-three-abilities}
 
-### Shield Surge (boucliers), touche `Q` {#shield-surge-shields-key-q}
+### Shield Surge (boucliers), touche `Q` (par défaut) {#shield-surge-shields-key-q}
 
 Pendant dix secondes, le bouclier de votre vaisseau est **réparé** : le Surge restaure une part de votre bouclier max de façon régulière, jusqu’au maximum et jamais au-delà. Ce n’est pas une barrière et il ne change pas la répartition des coups ; il remet du bouclier, et ce qu’il a remis reste. Il ne s’arrête pas quand vous êtes touché (la recharge ordinaire attend 15 secondes après un coup ; le Surge, non). Un vaisseau au bouclier plein en tire peu : déclenchez-le quand le bouclier faiblit. Le total n’est jamais inférieur à 60 % de la capacité propre du Shield Core : un vaisseau avec peu de bouclier reçoit quand même une vraie réparation (jusqu’à son maximum).
 
 - Refusé sous la protection d’une zone sûre, et sur un vaisseau sans aucun bouclier, pour qu’un clic malheureux ne le gaspille pas.
 - Les roquettes perforantes contournent toujours en partie les boucliers, comme elles l’ont toujours fait.
 
-### Afterburner (moteurs), touche `W` {#afterburner-engines-key-w}
+### Afterburner (moteurs), touche `W` (par défaut) {#afterburner-engines-key-w}
 
 Votre vitesse finale est multipliée par le bonus du rang pendant toute sa durée. Il ne change ni les virages, ni le ciblage, ni les dégâts subis : il transforme du temps en distance. Utilisez-le pour quitter un combat, pour atteindre l’anneau d’une station ou d’un portail, ou pour rattraper une cible qui fuit. Il fonctionne partout, zones sûres comprises. Plus de moteurs le font durer plus longtemps, pas aller plus vite.
 
-### Emergency Repair (Repair Drones), touche `E` {#emergency-repair-repair-drones-key-e}
+### Emergency Repair (Repair Drones), touche `E` (par défaut) {#emergency-repair-repair-drones-key-e}
 
 Répare une part de votre **coque max de façon régulière sur dix secondes**, jamais au-delà du maximum. Les coups ne l’interrompent pas : c’est une compétence d’urgence, qui fonctionne sous le feu, dans la radiation du trou noir, sous occultation et pendant la fenêtre d’une EMP. L’Emergency Repair prend fin quand le temps est écoulé ou quand votre vaisseau est détruit. Il ne touche pas à votre bouclier, ne compte pas comme un coup, et laisse la réparation lente REP telle qu’elle était. Refusé à coque pleine.
 
 ## Compétences de vaisseau {#ship-abilities}
 
-Dix des quatorze [designs de vaisseaux](/wiki/03-Mechanics/Ship-Designs.md) ont une compétence qui appartient au design, pas à un objet. Elle ne prend **aucun emplacement de compétence** et n’a besoin de rien d’installé : elle est là tant que vous pilotez le design. Elle a un bouton à elle, le quatrième de la colonne de la barre rapide, et sa touche est `F` (modifiable dans les paramètres). Elle a son propre temps de recharge, conservé comme les autres : changer de configuration, sauter et se déconnecter ne le remettent pas à zéro, et un vaisseau détruit commence le vol suivant avec toutes ses compétences prêtes.
+Dix des quatorze [designs de vaisseaux](/wiki/03-Mechanics/Ship-Designs.md) ont une compétence qui appartient au design, pas à un objet. Elle ne prend **aucun emplacement de compétence** et n’a besoin de rien d’installé : elle est là tant que vous pilotez le design. Elle a un bouton à elle, le quatrième de la colonne de la barre rapide, et sa touche est `F` (par défaut) (modifiable dans les paramètres). Elle a son propre temps de recharge, conservé comme les autres : changer de configuration, sauter et se déconnecter ne le remettent pas à zéro, et un vaisseau détruit commence le vol suivant avec toutes ses compétences prêtes.
 
 | Compétence | Design | Ce qu’elle fait | Durée | Temps de recharge |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@ Dix des quatorze [designs de vaisseaux](/wiki/03-Mechanics/Ship-Designs.md) ont 
 - **Channel Shield.** Le même lien avec du bouclier : 150 000 de bouclier par seconde pour l’autre vaisseau et 30 000 pour vous, pendant 5 secondes, et en plus, chacun des deux vaisseaux regagne par seconde une part de son propre bouclier maximum, soit 3 % au niveau III, 4 % au niveau IV et 5 % au niveau V, si bien qu’un lien de 5 secondes du niveau V rend au total 25 % de chaque maximum en plus des points. Les points et la part arrivent à chaque tick du serveur, comme la coque du Channel Heal. Jamais au-delà du bouclier maximum. Au niveau V, la compétence se repose 80 secondes au lieu de 120. Vos Soins renforcent aussi ses points et sa part du bouclier maximum, et il prend fin de la même façon.
 - **Revive.** Quand un pilote de votre groupe ou de votre corporation est détruit, son vaisseau reste sur la carte comme vaisseau en panne pendant 30 secondes : vous le voyez avec son nom et les secondes restantes, personne d’autre ne le voit, et rien ne peut lui tirer dessus ni le verrouiller. Cliquez dessus pour le choisir (si vous appuyez sans choix, le plus proche est pris) et appuyez sur le Revive à moins de 600 unités, puis restez 10 secondes dans cette portée. Un coup sur vous, une EMP, une sortie de portée, votre propre destruction ou la fin des 30 secondes l’interrompent ; un Revive interrompu ne se recharge que 3 secondes. S’il aboutit, le pilote revient là où il est mort, avec 30 % de sa coque, sans bouclier et avec la protection d’une réapparition, et le Revive se recharge 120 secondes à partir de cet instant. Il ne rapporte ni expérience ni honneur, votre aptitude Soins n’y change rien, et un pilote qui choisit une réapparition y renonce. Il fonctionne sur toutes les cartes sauf une porte solo : dans un donjon de clan, le pilote est de nouveau dans la partie sans qu’un retour soit compté, et dans le [Deep Void](/wiki/03-Mechanics/Deep-Void.md) il reste là où il est mort et personne ne repaie la traversée (un pilote que personne ne ranime rentre à sa base, comme avant). Il ne fonctionne que pour un pilote dont le jeu est à jour.
 
-Le **Miyuki** est un vaisseau de soutien, pas un modèle, et porte jusqu’à quatre de ces compétences : son Heal Pod sur `F`, un Channel Heal dès le niveau II sur `D`, un Channel Shield dès le niveau III sur `S` et, à tous les niveaux, le Revive, toujours son dernier bouton : il est sur `D` au niveau I, sur `S` au niveau II et, dès le niveau III, sur la touche moins `-`. Les boutons de la deuxième et des suivantes se trouvent dans une colonne à part, à gauche du premier, chacun avec son propre temps de recharge. Un lien demande le vaisseau sélectionné quand vous appuyez ; le jeu n’en choisit aucun pour vous. Le **Storm RECON** en porte trois : son Chameleon sur `F`, et Target et Slow dans une colonne à part, qui demandent un vaisseau ennemi sélectionné ou verrouillé.
+Le **Miyuki** est un vaisseau de soutien, pas un modèle, et porte jusqu’à quatre de ces compétences : son Heal Pod sur `F` (par défaut), un Channel Heal dès le niveau II sur `D`, un Channel Shield dès le niveau III sur `S` et, à tous les niveaux, le Revive, toujours son dernier bouton : il est sur `D` au niveau I, sur `S` au niveau II et, dès le niveau III, sur la touche moins `-`. Les boutons de la deuxième et des suivantes se trouvent dans une colonne à part, à gauche du premier, chacun avec son propre temps de recharge. Un lien demande le vaisseau sélectionné quand vous appuyez ; le jeu n’en choisit aucun pour vous. Le **Storm RECON** en porte trois : son Chameleon sur `F`, et Target et Slow dans une colonne à part, qui demandent un vaisseau ennemi sélectionné ou verrouillé.
 
 Un **EMP** qui explose près de vous bloque le bouton pendant 5 secondes : un appui est refusé et aucun temps de recharge ne commence. Une compétence déjà en cours continue, et un Chameleon reste caché. Les autres pilotes voient aussi ces compétences : une traînée derrière un Blink, un anneau rouge et des lignes vers les vaisseaux qu’un Focus Fire force, un Chameleon seulement comme un fantôme pour sa propre corporation. Une EMP qui vous touche, ou touche le vaisseau auquel vous êtes lié, rompt aussi un lien.
 
@@ -100,18 +100,18 @@ La puissance d’une compétence est une **part d’une valeur de votre propre v
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Compétence | Rang | Objet | Puissance (un module) | Durée | Temps de recharge | Actif |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | restaure 18 % de votre bouclier max | 10 s | 120 s | 8,3 % |
-| **Shield Surge** | II | Basic Shield Core | restaure 36 % de votre bouclier max | 10 s | 105 s | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | restaure 60 % de votre bouclier max | 10 s | 90 s | 11,1 % |
-| **Afterburner** | I | Engine I | +20 % de vitesse | 15 s | 120 s | 12,5 % |
-| **Afterburner** | II | Engine II | +30 % de vitesse | 15 s | 105 s | 14,3 % |
-| **Afterburner** | III | Engine III | +40 % de vitesse | 15 s | 90 s | 16,7 % |
-| **Emergency Repair** | I | Repair Drone I | répare 12 % de votre coque max | 10 s | 120 s | 8,3 % |
-| **Emergency Repair** | II | Repair Drone II | répare 15 % de votre coque max | 10 s | 105 s | 9,5 % |
-| **Emergency Repair** | III | Repair Drone III | répare 19,2 % de votre coque max | 10 s | 90 s | 11,1 % |
-| **Emergency Repair** | IV | Repair Drone IV | répare 24 % de votre coque max | 10 s | 75 s | 13,3 % |
+| Compétence | Rang | Objet | Puissance (un module) | Durée | Temps de recharge | Flux | Actif |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | restaure 18 % de votre bouclier max | 10 s | 120 s | 38 | 8,3 % |
+| **Shield Surge** | II | Basic Shield Core | restaure 36 % de votre bouclier max | 10 s | 105 s | 38 | 9,5 % |
+| **Shield Surge** | III | Heavy Shield Core | restaure 60 % de votre bouclier max | 10 s | 90 s | 38 | 11,1 % |
+| **Afterburner** | I | Engine I | +20 % de vitesse | 15 s | 120 s | 28 | 12,5 % |
+| **Afterburner** | II | Engine II | +30 % de vitesse | 15 s | 105 s | 28 | 14,3 % |
+| **Afterburner** | III | Engine III | +40 % de vitesse | 15 s | 90 s | 28 | 16,7 % |
+| **Emergency Repair** | I | Repair Drone I | répare 12 % de votre coque max | 10 s | 120 s | 38 | 8,3 % |
+| **Emergency Repair** | II | Repair Drone II | répare 15 % de votre coque max | 10 s | 105 s | 38 | 9,5 % |
+| **Emergency Repair** | III | Repair Drone III | répare 19,2 % de votre coque max | 10 s | 90 s | 38 | 11,1 % |
+| **Emergency Repair** | IV | Repair Drone IV | répare 24 % de votre coque max | 10 s | 75 s | 38 | 13,3 % |
 
 Plusieurs modules d’un même type dans une même configuration : celui de plus bas rang fixe la puissance et le temps de recharge ci-dessus, et chacun des autres en ajoute 50 %.
 
@@ -136,7 +136,7 @@ L’Engine II et les boucliers et moteurs de rang III (le Heavy Shield Core, l�
 
 ## Aptitudes de pilote {#pilot-skills}
 
-Quatre de vos [aptitudes de pilote](/wiki/03-Mechanics/Pilot-Skills.md) changent le déroulement des compétences, y compris la compétence `F` du modèle de votre vaisseau :
+Quatre de vos [aptitudes de pilote](/wiki/03-Mechanics/Pilot-Skills.md) changent le déroulement des compétences, y compris la compétence `F` (par défaut) du modèle de votre vaisseau :
 
 - **Réflexes** fait terminer les temps de recharge plus tôt, un peu plus à chaque niveau. Un temps de recharge démarre toujours quand vous appuyez et comprend la durée de la compétence.
 - **Tactique** fait durer une compétence plus longtemps. Un Shield Surge ou une Emergency Repair donne les mêmes points par seconde sur la durée allongée, donc il rend davantage au total, et un Afterburner dure plus longtemps. Le temps de recharge n’augmente pas avec elle : l’attente après la fin de la compétence devient plus courte.
@@ -147,7 +147,7 @@ Les chiffres de chaque niveau figurent dans le tableau des [Aptitudes de pilote]
 
 ## Touches et boutons {#keys-and-buttons}
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair et `F` la compétence du design de votre vaisseau ; le Miyuki y ajoute `D` Channel Heal, `S` Channel Shield et, en dernier, le Revive (sur `D` ou `S` tant qu’il a moins de boutons, et dès le niveau III sur la touche moins `-` ; toutes configurables dans les paramètres). Chaque bouton n’apparaît à côté de la barre rapide que si votre configuration a cette compétence (les boutons des compétences de votre vaisseau, quand le vaisseau que vous pilotez en a) : le `E` d’un nouveau pilote est donc là dès la première minute. L’anneau autour de son icône indique où en est la compétence : plein, dans la couleur de la compétence, quand elle est prête ; il se vide avec les secondes restantes pendant qu’elle agit (l’Emergency Repair aussi, maintenant qu’il répare sur dix secondes) ; et il se remplit de nouveau pendant la recharge, avec les secondes restantes au centre. Un cumul de plusieurs modules porte sa marque (`x2`, `x3`) dans le coin du bouton. Le bouton Emergency Repair est grisé tant que votre coque est pleine, et le bouton Shield Surge sur un vaisseau sans aucun bouclier. Survolez un bouton pour voir les valeurs sur votre vaisseau, cumul compris (par exemple *Afterburner II x2 : +30 % de vitesse pendant 22,5 s*), et, pendant un Surge ou une réparation, combien il donne par seconde et combien il reste à venir.
+Par défaut : `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair et `F` la compétence du design de votre vaisseau ; le Miyuki y ajoute `D` Channel Heal, `S` Channel Shield et, en dernier, le Revive (sur `D` ou `S` tant qu’il a moins de boutons, et dès le niveau III sur la touche moins `-` ; toutes configurables dans les paramètres). Chaque bouton n’apparaît à côté de la barre rapide que si votre configuration a cette compétence (les boutons des compétences de votre vaisseau, quand le vaisseau que vous pilotez en a) : le `E` d’un nouveau pilote est donc là dès la première minute. L’anneau autour de son icône indique où en est la compétence : plein, dans la couleur de la compétence, quand elle est prête ; il se vide avec les secondes restantes pendant qu’elle agit (l’Emergency Repair aussi, maintenant qu’il répare sur dix secondes) ; et il se remplit de nouveau pendant la recharge, avec les secondes restantes au centre. Un cumul de plusieurs modules porte sa marque (`x2`, `x3`) dans le coin du bouton. Le bouton Emergency Repair est grisé tant que votre coque est pleine, et le bouton Shield Surge sur un vaisseau sans aucun bouclier. Survolez un bouton pour voir les valeurs sur votre vaisseau, cumul compris (par exemple *Afterburner II x2 : +30 % de vitesse pendant 22,5 s*), et, pendant un Surge ou une réparation, combien il donne par seconde et combien il reste à venir.
 
 ## Dans le hangar {#in-the-hangar}
 

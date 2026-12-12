@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: 컨테이너 -->
 # 컨테이너 {#containers}
 
@@ -28,9 +28,12 @@
 - 초기화 때 계급 보상으로
 - 출석 달력에서
 - 업적 보상으로
+- 이벤트에서
 - 프리미엄 30일마다: 외형만 들어 있는 크로마 기록보관소 5개
 
 <!-- containers-sources:end -->
+
+Chroma Archive는 [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)에서도 얻을 수 있습니다.
 
 ## 다섯 종류의 컨테이너 {#the-five-containers}
 
@@ -501,7 +504,7 @@
 
 <!-- containers-draw:end -->
 
-**모든 개봉은 기록됩니다.** 서버가 사용한 시드(난수), 추첨된 숫자, 추첨에 쓴 표의 해시, 보유한 것 때문에 추첨에서 빠진 보상이 함께 기록됩니다. 컨테이너 페이지의 **기록**에 있는 **상세**에서 읽을 수 있습니다.
+**모든 개봉은 기록됩니다.** 서버가 사용한 시드(난수), 추첨된 숫자, 추첨에 쓴 표의 해시, 보유한 것 때문에 추첨에서 빠진 보상이 함께 기록됩니다. 컨테이너 페이지의 **기록**에 있는 **상세**에서 읽을 수 있습니다. 진행 중인 이벤트의 보상이 추첨에 들어 있었다면(크로마 기록보관소의 겨울 이벤트 외형), 기록된 해시 뒤에 `@`와 이벤트의 ID가 붙습니다. `@`가 없는 해시는 이벤트 보상이 없는 추첨의 것입니다. 이벤트가 진행 중이 아니라는 이유만으로 추첨에서 빠진 보상은 보유한 것 때문에 빠진 보상에 포함되지 않습니다.
 
 **직접 확인해 볼 수도 있습니다.** 게임 소스에 있는 도구 `scripts/containers-verify.py`는 표와 개봉의 상세를 읽고, 등급·보상·선택이 시드에서 나오는지 알려 줍니다. 방법은 짧습니다.
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **표 버전**: 3
-- **표 해시 (앞 12자)**: `021010fd5dfe`
+- **표 버전**: 4
+- **표 해시 (앞 12자)**: `b73bb815820e`
 
 바뀐 내용:
 
+- 버전 4: 크로마 기록보관소: 겨울 외형 7종(컬렉션 Santa와 Evergreen, 색상 Frost·Holly·Pine, 배기 효과 Candy, 오라 Flurry)은 겨울 이벤트가 진행 중일 때만 나옵니다. 진행 중인 이벤트가 없으면 추첨은 버전 3의 추첨과 똑같고, 이 페이지의 모든 표는 그 추첨을 보여 줍니다. 이벤트가 진행되는 동안 고급 등급은 외형이 14개가 아니라 17개, 희귀 등급은 8개가 아니라 10개, 영웅 등급은 12개가 아니라 14개가 되어, 각각의 외형은 조금 더 희귀해집니다. 등급별 확률은 바뀌지 않습니다. 이벤트 퀘스트로 받는 크로마 기록보관소는 다른 상자와 같은 상자입니다. 어디서 얻었든 이벤트가 진행되는 동안에는 겨울 외형이 그 안에 들어 있습니다.
 - 버전 3: 새 보상. 주조소 도가니: Laser Optics I(400 몫), Laser Optics II(150), Auto-Rocket CPU(150), Rocket Launcher II(20). 표본 금고와 시약 랙: Echo Shard, Lattice Shard, Heartshard 줄과 1 Day Premium Voucher, 7 Day Premium Voucher, 30 Day Premium Voucher(각각 250, 60, 20 몫). 크로마 기록보관소: 블랙홀 오라 네 개가 신화 외형에 추가되었습니다. 몫은 100,000 중의 수입니다. 같은 등급의 다른 줄은 새 줄이 차지하는 몫을 비율대로 내놓았으므로 어떤 등급의 확률도, 함선 확률도 바뀌지 않았습니다.
 - 버전 2: 탐사 캐니스터: 일반 등급 묶음 네 개가 작아졌습니다. Reinforced Hull Plate 1,300개에서 100개, Ship Fragment 9,000개에서 1,000개, Power Core 450개에서 20개, Regular Cluster Chunk 4개에서 2개. 어떤 보상이나 등급의 확률도 바뀌지 않았습니다.
 - 버전 1: 처음 공개된 표.

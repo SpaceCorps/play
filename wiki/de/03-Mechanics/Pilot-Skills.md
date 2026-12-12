@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Pilotenfertigkeiten -->
 # Pilotenfertigkeiten {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; ep; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; fertigkeiten; fertigkeitenbaum; pilotenfertigkeiten; erfahrung; stufenaufstieg; werte; attribute; masse; zähigkeit; reflexe; lasertechnik; raketentechnik; antimaterie; treffsicherheit; ausweichen; taktik; strahlungstechnik; triebwerkstheorie; forschung; gewinnung; fertigung; handel; stundengrenze; frachtraum; shields tech; shield absorption; schildtechnik -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; ep; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; fertigkeiten; fertigkeitenbaum; pilotenfertigkeiten; erfahrung; stufenaufstieg; werte; attribute; masse; zähigkeit; reflexe; lasertechnik; raketentechnik; antimaterie; treffsicherheit; ausweichen; taktik; strahlungstechnik; triebwerkstheorie; forschung; gewinnung; fertigung; handel; stundengrenze; frachtraum; shields tech; shield absorption; schildtechnik; verzweigung; fertigkeits-verzweigungen; summen -->
 
-Dein Pilot hat einen **Fertigkeitenbaum**: eine Reihe von Werten, die mit dem aufsteigen, was du tust. Kämpfe, und deine Lasertechnik und deine Zähigkeit steigen; sammle aus deinem Skylab ein, und deine Gewinnung steigt. Jedes Level gibt einen kleinen dauerhaften Buff auf etwas, das du ohnehin tust, und nichts wird ausgegeben oder gewählt: Es gibt keine Punkte zu verteilen und nichts zurückzusetzen. Du steigerst, was du benutzt.
+Dein Pilot hat einen **Fertigkeitenbaum**: eine Reihe von Werten, die mit dem aufsteigen, was du tust. Kämpfe, und deine Lasertechnik und deine Zähigkeit steigen; sammle aus deinem Skylab ein, und deine Gewinnung steigt. Jedes Level gibt einen kleinen dauerhaften Buff auf etwas, das du ohnehin tust. Es gibt keine Punkte zu verteilen: Das Einzige, was du wählst, ist auf manchen Leveln eine [Fertigkeits-Verzweigung](#skill-forks). Du steigerst, was du benutzt.
 
 Der Baum gehört **dir**, nicht einem Schiff. Jedes Schiff, das du fliegst, hat deine Level, auch ein Schiff, das du morgen kaufst, und die Level bleiben durch jeden Wipe erhalten ([was bleibt](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Ein neuer Pilot ist nicht bei voller Stärke. Auf Level 1 machen ein Laser und e
 
 ## Die Werte {#the-stats}
 
-Die Werte sind von zweierlei Art. Die **Attribute** (Masse, Zähigkeit, Reflexe und Instinkt) sind die Grundlagen eines Piloten. Die **Fertigkeiten** stehen in fünf Gruppen, und jede Fertigkeit wird von einem Attribut bestimmt, das die Tabellen in Klammern nennen: Die EP einer Fertigkeit füttern auch ihr Attribut, und ein hohes Attribut trainiert seine Fertigkeiten schneller ([wie EP ausgezahlt werden](#how-xp-is-paid)). Die Namen sind die der Seite Pilotenfertigkeiten im Spiel.
+Die Werte sind von zweierlei Art. Die **Attribute** (Masse, Zähigkeit, Reflexe und Instinkt) sind die Grundlagen eines Piloten. Die **Fertigkeiten** stehen in fünf Gruppen, und jede Fertigkeit wird von einem Attribut bestimmt, das die Tabellen in Klammern nennen: Die EP einer Fertigkeit füttern auch ihr Attribut, und ein hohes Attribut trainiert seine Fertigkeiten schneller ([wie EP ausgezahlt werden](#how-xp-is-paid)). Die Namen sind die der Seite Pilotenfertigkeiten im Spiel. Die vier Attribute speisen auch dein Flux: Der Durchschnitt ihrer Stufen bestimmt, wie groß dein Flux-Vorrat ist und wie schnell er sich auffüllt.
 
 Die Tabellen nennen jeden Buff auf Level 1 und auf dem letzten Level; dazwischen wächst ein Buff geradlinig. Ein **Faktor** multipliziert eine Zahl: Einer über 1 macht sie größer, einer unter 1 kleiner. Die meisten Buffs ändern eine Zahl deines Schiffs, und der Tooltip einer Zahl, die eine Fertigkeit bewegt hat, hat eine Zeile, die sagt, wie viel davon aus deinen Fertigkeiten kommt.
 
@@ -202,6 +202,55 @@ Ein Level kostet mehr EP als das davor, um einen festen Anteil, die ersten Level
 
 <!-- skills-curve:end -->
 
+## Fertigkeits-Verzweigungen {#skill-forks}
+
+Auf manchen Leveln bietet ein Wert eine **Verzweigung** an: die Wahl zwischen zwei kleinen Zusatzboni, Seite A und Seite B. Der Bonus kommt zu dem hinzu, was die Level des Werts schon geben, und ersetzt nichts davon. Verzweigungen gehören dir wie die Level: Sie wirken in jedem Schiff, und ein Wipe lässt sie unberührt.
+
+Du wählst sie auf der Seite **Pilotenfertigkeiten**. Öffne einen Wert, und seine Verzweigungen stehen in den Details, oder drücke **Nächste Wahl** auf der Karte über dem Blatt. Dieselbe Karte rechnet deine Wahlen zusammen, getrennt in Kampf und Wirtschaft. Wähle, während dein Schiff angedockt ist: Im Flug wird eine Wahl oder Änderung abgelehnt, und ein Schiff übernimmt deine Verzweigungen beim Start.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Meilensteine**: Eine Verzweigung öffnet sich, wenn ein Wert Level 25 / 50 / 75 / 100 erreicht: 4 Verzweigungen je Wert, 84 insgesamt
+- **Wählen**: Kostenlos. Du wählst Seite A oder Seite B, und deine Wahl bleibt, bis du sie änderst
+- **Eine Wahl ändern**: Kostet die Credits oder das Thulium der Tabelle unten, einmal je Änderung; nie echtes Geld
+- **Kostenlose Änderungen**: Wenn die Verzweigungen neu sind, kann eine Änderung 7 Tage lang kostenlos sein. Die Seite sagt es, solange das gilt
+
+| Meilenstein | Credits | Thulium |
+| :--- | ---: | ---: |
+| Level 25 | 100.000 | 20 |
+| Level 50 | 400.000 | 80 |
+| Level 75 | 900.000 | 180 |
+| Level 100 | 1.600.000 | 320 |
+
+| Wert | Seite A | Seite B |
+| :--- | :--- | :--- |
+| **Masse** | +2 % maximale Hülle | +5 % Frachtraumgröße (Noch ohne Wirkung) |
+| **Zähigkeit** | -1 % erlittener Schaden | +1 % maximaler Schild |
+| **Reflexe** | -2 % Abklingzeiten der Fähigkeiten | +3 % Flux-Regeneration |
+| **Instinkt** | +0,5 Pkt. Beutechance | +2 % EP aus Abschüssen |
+| **Lasertechnik** | +2 % Laserschaden | +1,5 % Laser-Trefferchance |
+| **Raketentechnik** | +2 % Raketenschaden | -3 % Raketen-Nachladezeit |
+| **Antimaterie** | +5 % Dark Matter | +1 % Chance auf doppeltes Dark Matter |
+| **Treffsicherheit** | +4 % Wurfweite der Mines | +2 % Spezialmunition |
+| **Sabotage** | +3 % Gift- und Minenschaden | +5 % Giftdauer |
+| **Ausweichen** | +0,75 % Ausweichen | +4 % Geschwindigkeit für 2 s nach einem Ausweichen |
+| **Taktik** | +2 % Dauer der Fähigkeiten | -3 % Flux-Kosten |
+| **Schildtechnik** | +0,5 Pkt. Schildabsorption | +2 % Schildaufladung |
+| **Heilung** | +2 % Reparaturstärke | +3 % Heilung anderer Schiffe |
+| **Tarnung** | -4 % Aufladezeit der Tarnung | +2 % Ambush-Schaden |
+| **Strahlungstechnik** | -4 % Strahlendosis | +2 % Schaden in Strahlung |
+| **Triebwerkstheorie** | +1 % Geschwindigkeit | +3 % Afterburner-Dauer |
+| **Forschung** | +3 % Forschungspunkte je Treibstoff | -3 % Forschungszeit |
+| **Gewinnung** | +3 % Skylab-Produktion | +4 % Chance auf seltene Ressourcen |
+| **Logistik** | +4 % Kapazität der Bank | +3 % Kollektorkapazität |
+| **Fertigung** | -3 % Herstellungszeit | +2 % Chance auf doppelte Herstellung |
+| **Handel** | -1,5 % Shop-Preise | -2 % Auktionsgebühren |
+
+<!-- skills-forks:end -->
+
+Manche Seiten haben noch nichts, was sie ändern könnten. Du kannst sie trotzdem wählen und deine Wahl wird gespeichert, aber vorerst bewirken sie nichts. Die Tabelle und die Seite markieren sie mit **Noch ohne Wirkung**.
+
 ## Die Seite Pilotenfertigkeiten {#the-pilot-skills-page}
 
 Die Seite **Pilotenfertigkeiten** ist eine Seite der Station, der erste Reiter der Zeile **Pilot** in der Seitenleiste. Sie ist ein Blatt für den ganzen Baum: Die Attribute und die fünf Gruppen von Fertigkeiten sind **Karten**, die nebeneinander liegen (drei auf einem breiten Bildschirm, auf einem schmalen weniger; hat das Blatt Platz für vier Spalten, stehen die sechs Fertigkeiten von Kampf in zwei Spalten innerhalb ihrer Karte). Eine Fertigkeit ist eine Zeile mit einem Symbol auf einer Kachel links, ihrem Namen und ihrem Level in einem **Ring** am rechten Rand, der sich füllt, wie die EP des Levels wachsen. Kachel und Ring tragen die Farbe des Attributs, das die Fertigkeit bestimmt (Masse grün, Zähigkeit blau, Reflexe gold, Instinkt violett), der Baum lässt sich also an den Farben ablesen. Eine Fertigkeit, die noch keine EP verdient hat, ist grau und hat einen Strich als Level in einem leeren Ring (Lasertechnik und Raketentechnik zeigen ihr Level immer). Halte den Mauszeiger auf eine Zeile, um zu sehen, was die Fertigkeit tut, welches Attribut sie bestimmt oder welche Fertigkeiten es trainiert, ihre EP und was sie wachsen lässt; das Attribut, das sie bestimmt, oder die Fertigkeiten, die es trainiert, leuchten dabei auf.
@@ -213,6 +262,7 @@ Im Flug ist dasselbe Blatt das Fenster **Pilotenfertigkeiten**. Öffne es mit de
 ## Was bleibt {#what-is-kept}
 
 - **Durch jeden Wipe.** Der Baum ist ein Teil deines Accounts: Ein Wipe ändert kein Level und keine EP, und der Transport-Cache hat damit nichts zu tun ([Was du behältst](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Deine Verzweigungen.** Ein Wipe behält jede Wahl, und auch ein Schiff, das du später kaufst, übernimmt sie. Auf einem regionalen Server fliegt dein Schiff mit den Wahlen, die du zu Hause getroffen hast. Wer einen Account löscht, löscht auch sie.
 - **Auf den regionalen Servern.** Die EP, die du beim Fliegen auf Singapore oder US East verdienst, werden deinen Fertigkeiten gutgeschrieben, wenn du heimkehrst, auch bei einem Wert, den du dort zum ersten Mal benutzt hast, und die Stundengrenze, die du dort aufgebraucht hast, geht mit dir. Die Seite Pilotenfertigkeiten eines Piloten, der dort fliegt, liest die Zahlen des regionalen Servers, mit den EP, die sein Schiff seit seiner letzten Speicherung verdient hat. Was sonst auf einem Regionalserver funktioniert, steht unter [Server](/wiki/03-Mechanics/Servers.md).
 - **Bis der Account gelöscht wird.** Wer einen Account löscht, löscht auch seine Level.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Szezonok és jutalmak -->
 # Szezonok és jutalmak {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ A rang, amelyet a wipe pillanatában viselsz, ezt fizeti:
 A legmagasabb rangok egy **kinézetet** is kapnak ([Szezonális kinézetek](#season-looks)).
 
 A rang a szintje szerint **zsákmánykonténereket** és egy **szezoncímet** is fizet.
+
+A [Szezonbérlet](/wiki/03-Mechanics/Season-Pass.md) a szezon során saját jutalmakat ad a repült küldetésekért, nem a rangodért.
 
 A jutalmakat a felső határok **után** fizetik ki, ezért sosem csonkulnak. Wipe-onként egyszer fizetik őket.
 
@@ -102,6 +104,10 @@ A lap felajánlja azt is, hogy kiválaszd a következő világodat, ha még nem 
 ## A szezonjaid előzményei {#season-history}
 
 A **Szezon › Fejlődés** minden lerepült wipe-ról egy sort vezet, a legújabbal kezdve: a szezon számát és dátumait, a rangodat és a helyezésedet (12 / 88), a PvE-pontjaidat, széles ablakban pedig a PvP-pontjaidat, a nyert szinteket és a kilövéseket. Egy sorra kattintva megnyílik a részlete a megtartott és elvesztett kreditekkel és Thuliummal, a jutalmaiddal és a számaiddal, a **Jelentés megnyitása** pedig visszahozza annak a szezonnak a Szezonjelentését. Az ezen oldal előtti wipe-ok egy-egy sorként állnak a „Korábbi wipe-ok” alatt.
+
+## Aréna-szezonok {#arena-seasons}
+
+Az Aréna rangsorolt szezonja is a wipe-pal ér véget, és fizet is: egy díjat a legjobb Versenymód-rangodért, amelyet akkor birtokolsz, ha befejezted a besorolásodat. Ez a fokozattal növekvő kredit, a Cataclysite-tól és Quorviumtól egy zsákmánytároló és a Leviathanért egy cím, és a fenti jutalmak mellé jön, saját korlátok alatt. A Szezonjelentés mutatja. Utána az értékelésed félúton visszamozdul 1500 felé ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## A felső határok {#the-caps-and-your-rewards}
 

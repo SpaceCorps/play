@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bf71e87e91b02852 -->
+<!-- wiki-i18n source: 954ab1d14e3534a1 -->
 <!-- wiki-i18n title: Hangar -->
 # El hangar en vuelo {#the-hangar-in-flight}
 
@@ -38,6 +38,10 @@ La página **Builds** de la Biblioteca puede importar lo que está equipado en u
 La nave a la que cambias tiene **el casco y los escudos que tenía** la última vez que la pilotaste, exactamente como si hubieras iniciado un vuelo con ella. El anillo no repara, así que cambiar de nave nunca te cura: la nave que dejas conserva el daño que tiene y vuelve con él. Una nave destruida no se puede pilotar hasta que la repares, lo cual es gratis y la devuelve con un máximo de 10.000 de casco y sin escudo, como una reaparición.
 
 Lo que es tuyo sigue siendo tuyo: tu munición, tus cohetes y su temporizador, las recargas de tus habilidades, tus potenciadores, tu XP y tus Slave Drones. Lo que pertenecía a la nave termina: un Shield Surge o un Afterburner en marcha, las reparaciones, tu fijación de objetivo, tu ataque y el rumbo que seguías. Lo instalado se queda en la nave en la que está instalado.
+
+## Equipamientos {#loadouts}
+
+La barra **Equipamientos** bajo el tablero de naves de la página Hangar guarda la nave que miras, con todo lo que lleva instalado, y devuelve uno guardado en un solo paso. En la ventana sigue las reglas de esta página: una zona segura y unos segundos fuera de combate, y una hoja muestra lo que va a cambiar antes de que cambie nada. Los objetos de un equipamiento están bloqueados ([Equipamientos](/wiki/03-Mechanics/Loadouts.md)). En una partida de la [Arena](/wiki/03-Mechanics/Arena.md) tu equipo se copia cuando se abre la partida.
 
 ## El reinicio y tus naves {#the-wipe-and-your-ships}
 

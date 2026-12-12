@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Kozmetika -->
 # Kozmetika {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; kinézet; festés; ruhatár; kipufogó -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; kinézet; festés; ruhatár; kipufogó -->
 
 A **kinézet** az, amit a hajód visel. Négy része van: egy **skin** (a törzs festése), egy **aura** (lágy ragyogás és egy fénygyűrű a hajó körül), egy **kipufogó** (a hajtóművek mögötti csóva színe és alakja) és a drónjaid **festése**. A kinézet csak látvány: nem ad sebzést, páncélt vagy sebességet, nem foglal helyet, és semmin nem változtat, amit egy lövés eltalálhat.
 
 > [!NOTE]
-> **A kinézeteket nem lehet megvenni.** A wipe a legmagasabb rangok szezonális kinézeteit adja ([Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Néhány kinézet a [Króma-archívum (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive) nevű konténerben található, a többit egy admin adja ki. Amikor egy admin ad neked egy kinézetet, egy üzenet szól róla, és egy halk csengés hallatszik; amit a konténerben nyersz, azt az eredménykártya mutatja.
+> **Kinézetet külön nem lehet megvenni.** A [Szezonbérlet](/wiki/03-Mechanics/Season-Pass.md) fizetős sávjaiban vannak kinézetek. A wipe a legmagasabb rangok szezonális kinézeteit adja ([Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Néhány kinézet a [Króma-archívum (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive) nevű konténerben található, a többit egy admin adja ki. Amikor egy admin ad neked egy kinézetet, egy üzenet szól róla, és egy halk csengés hallatszik; amit a konténerben nyersz, azt az eredménykártya mutatja.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ A **kinézet** az, amit a hajód visel. Négy része van: egy **skin** (a törzs
 
 ## Skinek {#skins}
 
-A skin a hajó saját törzséből készült festési séma: a panelvonalak, a számok és a csíkok megmaradnak, csak a színek változnak. Egy **hajótípusra** szól, és ugyanazt a skint viseli minden ilyen típusú hajód és minden belőle készült [dizájn](/wiki/03-Mechanics/Ship-Designs.md); az átalakítás megtartja a kinézetet. A Protosnak még nincs skinje, a Kitefinnek, az Ostirionnak és a Nomadnak egy kollekciója van, a négy hajónak, amelyet a Gyártásban építesz, és a Miyukinak mind a tizenegy. A Miyuki egy skinjét mind az öt szintje viseli.
+A skin a hajó saját törzséből készült festési séma: a panelvonalak, a számok és a csíkok megmaradnak, csak a színek változnak. Egy **hajótípusra** szól, és ugyanazt a skint viseli minden ilyen típusú hajód és minden belőle készült [dizájn](/wiki/03-Mechanics/Ship-Designs.md); az átalakítás megtartja a kinézetet. A Protosnak még nincs skinje, a Kitefinnek, az Ostirionnak és a Nomadnak egy kollekciója van, a négy hajónak, amelyet a Gyártásban építesz, és a Miyukinak mind a tizenegy; ezekhez jön a Téli esemény két kollekciója mind a nyolc hajóra (lásd: „A Téli esemény kinézetei”). A Miyuki egy skinjét mind az öt szintje viseli.
 
 A skinek a **fiókodhoz** tartoznak, nem egy hajóhoz, és átvészelik a [wipe-ot](/wiki/03-Mechanics/Wipe-Timeline.md); a hajóid azt viselik, amit viseltek.
 
@@ -48,7 +48,7 @@ Minden kollekciónak van festése a drónjaid számára ugyanazokban a színekbe
 
 ## Aura és kipufogó {#aura-and-exhaust}
 
-Az **aurának** és a **kipufogónak** egyaránt van egy **színe** és egy **effektje**. A szín a 24 közül egy, mindkettőnél ugyanaz a lista; az effekt az alak és a mozgás. A Ruhatárban mindkettőnek külön füle van.
+Az **aurának** és a **kipufogónak** egyaránt van egy **színe** és egy **effektje**. A szín a 24 közül egy (a Téli esemény hármat ad hozzá: lásd: „A Téli esemény kinézetei”), mindkettőnél ugyanaz a lista; az effekt az alak és a mozgás. A Ruhatárban mindkettőnek külön füle van.
 
 ### A 24 szín {#the-24-colours}
 
@@ -98,6 +98,19 @@ A nyolc gyakori szín a foglalattal jár: minden pilótának megvan. Az Ion Blue
 Az aura a célbavételt jelző gyűrűn belül marad, és minden másnál alulra rajzolódik a hajó körül. Saját fénygyűrűje vékony, az aura színét viseli, és egy fényes ív jár rajta körbe; a célbavételt jelző gyűrű ezen kívül van, és egyenletes. Az üstökös egy kis fény rövid csóvával.
 
 Az **Event Horizon**, az **Accretion**, a **Singularity** és a **Gravity Well** megtalálható a [Króma-archívumban](/wiki/06-Items/Containers.md#chroma-archive), mind a négy a mitikus külsői között (a Singularity legendás aura, de az Archívumnak nincs legendás fokozata).
+
+## A Téli esemény kinézetei {#winter-event-looks}
+
+A **Téli esemény** a játék csapata által megadott időpontokban nyílik és zárul. Amíg tart, a [Króma-archívum](/wiki/06-Items/Containers.md#chroma-archive) két további kollekciót is adhat, a **Santa** és az **Evergreen** nevűt, amelyek mindegyike mind a nyolc, skint viselő hajóra készült, és az esemény saját küldetései is kifizethetik őket. Amikor az esemény véget ér, az Archívum már nem adja őket; amit megnyertél, az megmarad.
+
+| Kollekció | Hajók | Ritkaság | Hogy néz ki |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Epikus | Meleg hófehér törzs bíborvörös részekkel, arany-fehér fénnyel és egy piros csillaggal |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Epikus | Zöldesfekete törzs levélzöld részekkel, meleg arany fénnyel és egy gömbfüzérrel |
+
+A Santa pirosa csak a részeken van, az Evergreen törzse pedig szinte fekete, így egyiket sem lehet összetéveszteni egy kalóz piros törzsével vagy egy Terra-támogató zöldjével ([A szín nem azonosság](#colour-is-not-identity)).
+
+Az eseménnyel öt további kinézet jár, ugyanúgy megtalálhatók az Archívumban: a **Frost**, a **Holly** és a **Pine** színek (Szokatlan; velük a színlista 27 hosszú lesz), a **Candy** kipufogó (Ritka: két szalag, amely a szín két árnyalatában csavarodik egymás körül, néhány szikrával) és a **Flurry** aura (Ritka: vékony fénygyűrű és halvány, kétkarú spirál, nyolc lassan keringő, csillogó kis üstökössel).
 
 ## A Ruhatár {#the-wardrobe}
 

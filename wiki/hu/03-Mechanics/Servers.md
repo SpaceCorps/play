@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a9baa0c1461e16df -->
+<!-- wiki-i18n source: 36f074030a153dcb -->
 <!-- wiki-i18n title: Szerverek -->
 # Szerverek {#servers}
 
@@ -66,6 +66,10 @@ Egy szervernek lehet **tartalék útvonala** is, ugyanannak a szervernek egy má
 ## Hozd haza a hajómat {#bring-my-ship-home}
 
 Ha bezárod a játékot, miközben regionális szerverről repülsz, a hajód még a repülésén lehet, amikor visszatérsz az állomásra. Az állomás ekkor ezt mondja: **A hajód még egy másik szerveren repül**, a **Hozd haza a hajómat** gomb pedig befejezi azt a repülést, és hazahozza a hajót, hogy az állomás újra működjön.
+
+## Az Aréna és a többi szerver {#the-arena-and-the-other-servers}
+
+Az [Aréna](/wiki/03-Mechanics/Arena.md)-meccsek a saját szerveren és a regionális szervereken futnak. A Gyakorlás űrlapján van egy **Szerver** sor, a meghívás megnevezi a szerverét, és a Versenymód a pilótákat a saját régiójukon belül párosítja (60 másodperc után a keresés a legközelebbi régióban is nézhet, és az ajánlat megmutatja a szervert és a késleltetésedet, mielőtt elfogadnád). Az Arcade és a tornák csak a saját szerveren futnak. Az értékeléseket, jutalmakat és visszajátszásokat otthon őrzik. Regionális szerveren repülésnél az Aréna gomb elhalványul. Ha a játékod bezárul egy regionális szerveren zajló meccs alatt, az Aréna oldal egy ideig felkínálja a **Vissza a meccsre** lehetőséget.
 
 ## Frissítések és a wipe {#updates-and-the-wipe}
 

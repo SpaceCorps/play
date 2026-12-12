@@ -37,6 +37,10 @@ The ship you switch to has **the hull and shields it had** when you last flew it
 
 What is yours stays yours: your ammo, your rockets and their timer, your ability cooldowns, your boosters, your XP and your Slave Drones. What belonged to the ship ends: a running Shield Surge or Afterburner, repairs, your target lock, your attack and the course you were flying. Fittings stay on the ship they are fitted to.
 
+## Loadouts
+
+The **Loadouts** bar under the ship board of the Hangar page saves the ship you look at, with everything fitted to it, and puts a saved one back in one step. In the window it follows the rules of this page: a safe zone and some seconds out of combat, and a sheet shows what will change before anything does. The items of a Loadout are locked ([Loadouts](/wiki/03-Mechanics/Loadouts.md)). In an [Arena](/wiki/03-Mechanics/Arena.md) match your setup is copied when the match opens.
+
 ## The wipe and your ships
 
 The wipe keeps **every ship you own**, with a full hull and empty shields. Which ship keeps what is fitted to it is decided by the [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).

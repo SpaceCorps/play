@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Smedjan -->
 # Smedjan {#the-forge}
 
@@ -128,6 +128,8 @@ Varje utrustningsdel har en **integritet** från 0 till 100. En del som ingen ha
 Varje 12 poäng under 100 är en **spricka**, och påbörjade 12 räknas också: en del på 99 till 88 har en, på 87 till 76 två, och så vidare, högst 8. En spricka tar 2 poäng från ett värdes bonus: en bonus på +9 % med två sprickor på sig blir +5 %. Sprickorna träffar föremålets värden i tur och ordning, i en ordning som är fast för varje del: den första sprickan träffar ett värde, den andra nästa, och när varje värde har fått en börjar varvet om. Ett värde utan bonus träffas också: dess sprickor väntar och räknas i samma stund som du stämmer in en bonus på det. En bonus går aldrig under +0 %, så en spricka gör aldrig en del sämre än det vanliga föremålet. Ett föremål med bara ett enda värde att ge bonus (en Hull Plating, en Repair Drone, en Crit Amp I, en Penetration Amp, en Impulse Thruster) tar alla sprickor på det värdet: vid 8 sprickor, 16 poäng, blir inte ens en bonus på +15 % kvar.
 
 Det som inventariet, hangaren, auktionen och Smedjan visar för en skadad del är det den **flyger med**: sprickorna är redan avdragna och en lista över sprickorna står bredvid. En nivåhöjning och en modulgradering lämnar integriteten som den är; en [sammanslagning](#merge) sätter den till medelvärdet av de två delarna minus 6.
+
+**Modulerna till ett skepps modulrutnät slits aldrig.** En ny modul är alltid hel, en omläggning tar ingen integritet från den och en sammanslagning lämnar den hel. Att lägga om kostar fortfarande Lattice Shards, och det priset stiger för varje omläggning.
 
 ## Säsongens wipe {#the-season-wipe}
 

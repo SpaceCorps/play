@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
+<!-- wiki-i18n source: a6c8a62231de92ec -->
 <!-- wiki-i18n title: Recherche -->
 # Recherche {#research}
 
@@ -30,7 +30,7 @@ Cette page rassemble l’arbre complet des technologies avec la durée de chacun
 
 <!-- research-centre:end -->
 
-**Schematics.** Un [Schematics](/wiki/06-Items/Special-Items.md#schematics) retire 24 heures à la recherche en cours : s’il en reste 24 heures ou moins, elle est terminée sur-le-champ, et une plus longue perd 24 heures et continue (190 des 212 technologies demandent 24 heures ou moins, donc un seul les termine dès le départ ; les 22 autres en demandent de 2 à 10). Ce que la recherche a coûté a été payé au départ et n’est pas rendu, la science que le temps sauté aurait brûlée reste dans votre réservoir, et quand la recherche est terminée, la technologie suivante de votre file démarre aussitôt.
+**Schematics.** Un [Schematics](/wiki/06-Items/Special-Items.md#schematics) retire 24 heures à la recherche en cours : s’il en reste 24 heures ou moins, elle est terminée sur-le-champ, et une plus longue perd 24 heures et continue (205 des 227 technologies demandent 24 heures ou moins, donc un seul les termine dès le départ ; les 22 autres en demandent de 2 à 10). Ce que la recherche a coûté a été payé au départ et n’est pas rendu, la science que le temps sauté aurait brûlée reste dans votre réservoir, et quand la recherche est terminée, la technologie suivante de votre file démarre aussitôt.
 
 **Les amplis laser et le dernier palier.** Les Damage, Crit et Penetration Amps des paliers II à IV se recherchent comme tout ce qui se fabrique. Les pilotes qui possédaient ou avaient en file des amplis à l’arrivée des gammes d’amplis ont reçu la technologie de chacun d’eux et celle des paliers en dessous. Treize technologies demandent une technologie d’un autre arbre, celle de la Dark Matter Plate, de l’arbre Ressources, parce que le dernier palier de chaque chaîne d’amélioration demande quatre plates et une Ancient Control Unit : les Damage, Crit et Penetration Amps du palier IV, les Absorption et Capacity Shield Cells du palier IV, les Impulse et Momentum Thrusters du palier IV, le Heavy Shield Core, l’Engine III, l’Adaptive Core III, le Helios Beam, l’Extra Slots CPU III et le Base CPU II. Un pilote qui a déjà recherché l’une d’elles la garde, mais il lui faut la technologie de la plate pour fabriquer ses plates. L’arbre ci-dessous ne trace aucune flèche pour elle, mais le tableau la liste et la carte en jeu la nomme ([Dark Matter et Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -102,9 +102,14 @@ Ce qu’un boost fait à la durée d’une recherche, avec le boost dès son dé
 | 3 h | 1 h 30 min | 1 | 5 000 |
 | 4 h | 2 h | 1 | 5 000 |
 | 6 h | 3 h | 1 | 5 000 |
+| 7 h | 3 h 30 min | 1 | 5 000 |
 | 8 h | 4 h | 1 | 5 000 |
 | 10 h | 5 h | 1 | 5 000 |
+| 11 h | 5 h 30 min | 1 | 5 000 |
+| 15 h | 7 h 30 min | 1 | 5 000 |
 | 16 h | 8 h | 1 | 5 000 |
+| 17 h | 8 h 30 min | 1 | 5 000 |
+| 18 h | 9 h | 1 | 5 000 |
 | 1 j | 12 h | 1 | 5 000 |
 | 2 j | 1 j | 1 | 5 000 |
 | 4 j | 2 j | 2 | 10 000 |
@@ -414,6 +419,26 @@ Siphon Battery II => Antimatter Battery I => Antimatter Battery II
 Dark Matter Ammo I => Dark Matter Ammo II
 ```
 
+### Modules {#tree-modules}
+
+```tree research
+Plating Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Shield Block | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Absorber T | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 10800 s, 4000 science | /wiki/03-Mechanics/Research.md
+Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
+Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
+Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
 
 <!-- research-tree:end -->
 
@@ -588,18 +613,33 @@ La famille Pilote de la vue Recherche contient des technologies qui ne sont pas 
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Miyuki IV](/wiki/02-Ships/Miyuki.md) | D | 2 j | 172 800 | 10 |
 | [Organic Scanner I](/wiki/06-Items/Extras.md) | – | A | 30 min | 1 800 | – |
 | [Organic Scanner II](/wiki/06-Items/Extras.md) | [Organic Scanner I](/wiki/06-Items/Extras.md) | B | 2 h | 7 200 | – |
+| [Plating Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 h | 20 000 | – |
+| [Shield Block](/wiki/03-Mechanics/Research.md) | – | D | 15 h | 20 000 | – |
+| [Absorber T](/wiki/03-Mechanics/Research.md) | – | D | 17 h | 22 400 | – |
+| [Shield Pip](/wiki/03-Mechanics/Research.md) | – | B | 3 h | 4 000 | – |
+| [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 h | 21 600 | – |
+| [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 h | 24 000 | – |
+| [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 h | 13 800 | – |
+| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 h | 8 800 | – |
+| [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 h | 13 800 | – |
+| [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 h | 22 400 | – |
+| [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 h | 14 400 | – |
+| [Flux Cell](/wiki/03-Mechanics/Research.md) | – | D | 15 h | 20 000 | – |
+| [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 h | 24 000 | – |
+| [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 h | 8 800 | – |
+| [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 h | 20 000 | – |
 
 Les classes, par durée de recherche :
 
 | Classe | Durée de recherche | Technologies | L’une après l’autre | Science | Dark Matter |
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | 30 min à 1 h | 18 | 10 h | 36 000 | 0 |
-| B | 2 h à 6 h | 38 | 5 j 22 h | 511 200 | 0 |
-| C | 8 h à 10 h | 20 | 8 j 4 h | 705 600 | 95 |
-| D | 16 h à 10 j | 35 | 60 j 16 h | 5 241 600 | 379 |
-| Toutes |  | 111 | 75 j 4 h | 6 494 400 | 474 |
+| B | 2 h à 6 h | 39 | 6 j 1 h | 515 200 | 0 |
+| C | 7 h à 10 h | 24 | 9 j 14 h | 750 800 | 95 |
+| D | 11 h à 10 j | 45 | 67 j 5 h | 5 450 400 | 379 |
+| Toutes |  | 126 | 83 j 6 h | 6 752 400 | 474 |
 
-Recherché une technologie après l’autre, l’arbre entier prend 75 j 4 h. Avec le boost actif en permanence, il prend 37 j 14 h, soit 38 boosts et 190 000 Thulium ; la science est la même.
+Recherché une technologie après l’autre, l’arbre entier prend 83 j 6 h. Avec le boost actif en permanence, il prend 41 j 15 h, soit 42 boosts et 210 000 Thulium ; la science est la même.
 
 <!-- research-technologies:end -->
 

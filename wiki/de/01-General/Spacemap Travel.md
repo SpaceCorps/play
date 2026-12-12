@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Reisen im All -->
 # Reisen auf der Weltraumkarte {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Auf der Weltraumkarte reist du über **Sprungtore** (Portale). Die [Jump CPU](/w
 
 1. **Portal finden**: Portale liegen meist in den Ecken oder an den Rändern einer Karte.
 2. **Navigation**: Flieg mit deinem Schiff nah an das Portal heran.
-3. **Aktivierung**: Drücke **'J'** im Umkreis von 500 Einheiten um das Portal, um den Sprung zu starten, oder klicke auf das **Sprung-Symbol**, das über dem Portal hängt. In Reichweite startet das Symbol den Sprung wie die Taste; außerhalb ist es abgedunkelt, und ein Klick fliegt dein Schiff zum Portal und startet den Sprung bei deiner Ankunft (jeder andere Befehl von dir bricht das ab).
+3. **Aktivierung**: Drücke **'J'** (standardmäßig) im Umkreis von 500 Einheiten um das Portal, um den Sprung zu starten, oder klicke auf das **Sprung-Symbol**, das über dem Portal hängt. In Reichweite startet das Symbol den Sprung wie die Taste; außerhalb ist es abgedunkelt, und ein Klick fliegt dein Schiff zum Portal und startet den Sprung bei deiner Ankunft (jeder andere Befehl von dir bricht das ab).
 4. **Abwarten**: Der Sprung **dauert 3 Sekunden**. Währenddessen füllt sich ein Balken über deiner Aktionsleiste („Springe…“), und das Portal leuchtet heller, während es sich auflädt; andere Piloten sehen dieselbe Aufladung am Portal, wenn du springst. Dein Schiff fliegt weiter, aber du musst bis zum Ende der Zeit im Umkreis von 500 Einheiten um das Portal bleiben: Fliegst du aus der Reichweite, wird der Sprung abgebrochen („Das Portal ist zum Springen zu weit entfernt.“, und der Balken wird rot). Drückst du während des Sprungs noch einmal **'J'**, passiert nichts, außer dass dir das Spiel genau das sagt.
 5. **Ziel**: Du kommst am zugehörigen Portal der Zielkarte an.
 

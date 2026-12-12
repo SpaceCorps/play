@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ Al livello 15 del Nucleo lo Skylab cresce ancora e impara a volare: un **secondo
 
 ## Panoramica {#overview}
 
-Lo Skylab segue un suo orologio, a parte dalla tua nave: i moduli producono e forgiano mentre sei via. A te tocca costruire, potenziare, tenere in equilibrio l’energia e raccogliere. La pagina ha cinque viste. Quattro sono della stessa stazione: **Stazione** (la stazione in 3D, con un’etichetta sopra ogni modulo; clicca su una per aprire il suo pannello, oppure premi da **1** a **9**), **Elenco** (una scheda per ogni modulo), **Tabella** (i numeri di tutti i moduli in una tabella) e **Ricerca** (la schermata del Centro ricerche, vedi [Ricerca](/wiki/03-Mechanics/Research.md)). La quinta, **Museo**, non riguarda i moduli: conserva le parti che hai trovato per le voci della [Guida del Viaggiatore](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (vedi [Museo](#museum)). Se passi sopra **Costruisci** o **Potenzia**, vedi cosa cambia il livello successivo, quanto costa e quanto dura. Il pulsante **Universo** nell’intestazione della pagina apre la mappa della Spedizione (vedi [Spedizioni](#expeditions)).
+Lo Skylab segue un suo orologio, a parte dalla tua nave: i moduli producono e forgiano mentre sei via. A te tocca costruire, potenziare, tenere in equilibrio l’energia e raccogliere. La pagina ha cinque viste. Quattro sono della stessa stazione: **Stazione** (la stazione in 3D, con un’etichetta sopra ogni modulo; clicca su una per aprire il suo pannello, oppure premi da **1** a **9** per impostazione predefinita), **Elenco** (una scheda per ogni modulo), **Tabella** (i numeri di tutti i moduli in una tabella) e **Ricerca** (la schermata del Centro ricerche, vedi [Ricerca](/wiki/03-Mechanics/Research.md)). La quinta, **Museo**, non riguarda i moduli: conserva le parti che hai trovato per le voci della [Guida del Viaggiatore](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (vedi [Museo](#museum)). Se passi sopra **Costruisci** o **Potenzia**, vedi cosa cambia il livello successivo, quanto costa e quanto dura. Il pulsante **Universo** nell’intestazione della pagina apre la mappa della Spedizione (vedi [Spedizioni](#expeditions)).
 
 Sedici moduli formano la stazione:
 

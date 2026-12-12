@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Trou noir -->
 # Le trou noir {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 Au centre exact du Secteur dangereux 4 (`DS-4`, le cœur de la zone PvP), un trou noir est suspendu dans l’obscurité. Il est le même dans chaque monde (Alpha, Beta et Gamma), chaque jour de la saison, Protocole de paix compris. Il prend tout ce qui s’approche trop près, et ne rend qu’une chose : de la [Dark Matter](#dark-matter), contre une roquette N.I.K.E. tirée dedans. Le chemin complet, de la recherche à la plate, est dans [Dark Matter et Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). Dans les 72 dernières heures avant la [réinitialisation de l’univers](/wiki/03-Mechanics/Wipe-Timeline.md) de chaque saison, il grandit jusqu’à 1,8 fois sa taille ([Il grandit avant la réinitialisation](#growing-before-the-wipe)) ; tout le reste de cette page décrit sa taille normale.
+
+Pendant l’événement d’hiver, le trou noir est dessiné comme une boule de neige géante. Seule son image change : l’attraction, la radiation, les anneaux, les avertissements et le point de non-retour sont ceux du trou noir, exactement comme décrit sur cette page.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

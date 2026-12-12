@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ Au niveau 15 du Noyau, le Skylab grandit encore et apprend à voler : un **seco
 
 ## Vue d’ensemble {#overview}
 
-Le Skylab suit sa propre horloge, à part de votre vaisseau : les modules produisent et forgent pendant que vous êtes absent. À vous de construire, d’améliorer, de garder l’énergie en équilibre et de récupérer. La page a cinq vues. Quatre sont celles de la même station : **Station** (la station en 3D, avec une pastille au-dessus de chaque module ; cliquez sur l’une pour ouvrir sa fiche, ou appuyez sur **1** à **9**), **Liste** (une carte par module), **Tableau** (les chiffres de tous les modules dans un tableau) et **Recherche** (l’écran propre du Centre de recherche, voir [Recherche](/wiki/03-Mechanics/Research.md)). La cinquième, **Musée**, ne parle pas de modules : elle garde les pièces que vous avez trouvées pour les entrées du [Guide du voyageur](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (voir [Musée](#museum)). Si vous survolez **Construire** ou **Améliorer**, vous voyez ce que le niveau suivant change, ce qu’il coûte et combien de temps il prend. Le bouton **Univers** de l’en-tête de la page ouvre la carte de l’Expédition (voir [Expéditions](#expeditions)).
+Le Skylab suit sa propre horloge, à part de votre vaisseau : les modules produisent et forgent pendant que vous êtes absent. À vous de construire, d’améliorer, de garder l’énergie en équilibre et de récupérer. La page a cinq vues. Quatre sont celles de la même station : **Station** (la station en 3D, avec une pastille au-dessus de chaque module ; cliquez sur l’une pour ouvrir sa fiche, ou appuyez par défaut sur **1** à **9**), **Liste** (une carte par module), **Tableau** (les chiffres de tous les modules dans un tableau) et **Recherche** (l’écran propre du Centre de recherche, voir [Recherche](/wiki/03-Mechanics/Research.md)). La cinquième, **Musée**, ne parle pas de modules : elle garde les pièces que vous avez trouvées pour les entrées du [Guide du voyageur](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (voir [Musée](#museum)). Si vous survolez **Construire** ou **Améliorer**, vous voyez ce que le niveau suivant change, ce qu’il coûte et combien de temps il prend. Le bouton **Univers** de l’en-tête de la page ouvre la carte de l’Expédition (voir [Expéditions](#expeditions)).
 
 Seize modules forment la station :
 

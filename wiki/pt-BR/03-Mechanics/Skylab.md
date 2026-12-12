@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ No nível 15 do Núcleo, o Skylab cresce mais uma vez e aprende a voar: uma **se
 
 ## Visão geral {#overview}
 
-O Skylab anda no seu próprio relógio, à parte da sua nave: os módulos produzem e forjam enquanto você está fora. O seu papel é construir, melhorar, manter a energia em equilíbrio e coletar. A página tem cinco visões. Quatro são da mesma estação: **Estação** (a estação em 3D, com uma etiqueta sobre cada módulo; clique em uma para abrir a ficha dele, ou aperte **1** a **9**), **Lista** (um cartão para cada módulo), **Tabela** (os números de todos os módulos em uma tabela) e **Pesquisa** (a tela própria do Centro de Pesquisa, veja [Pesquisa](/wiki/03-Mechanics/Research.md)). A quinta, **Museu**, não trata de módulos: guarda as peças que você encontrou para os verbetes do [Guia do Viajante](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (veja [Museu](#museum)). Passar o mouse sobre **Construir** ou **Melhorar** mostra o que o próximo nível muda, quanto custa e quanto tempo leva. O botão **Universo** no cabeçalho da página abre o mapa da Expedição (veja [Expedições](#expeditions)).
+O Skylab anda no seu próprio relógio, à parte da sua nave: os módulos produzem e forjam enquanto você está fora. O seu papel é construir, melhorar, manter a energia em equilíbrio e coletar. A página tem cinco visões. Quatro são da mesma estação: **Estação** (a estação em 3D, com uma etiqueta sobre cada módulo; clique em uma para abrir a ficha dele, ou aperte **1** a **9** por padrão), **Lista** (um cartão para cada módulo), **Tabela** (os números de todos os módulos em uma tabela) e **Pesquisa** (a tela própria do Centro de Pesquisa, veja [Pesquisa](/wiki/03-Mechanics/Research.md)). A quinta, **Museu**, não trata de módulos: guarda as peças que você encontrou para os verbetes do [Guia do Viajante](/wiki/03-Mechanics/Travelers-Guide.md#the-museum) (veja [Museu](#museum)). Passar o mouse sobre **Construir** ou **Melhorar** mostra o que o próximo nível muda, quanto custa e quanto tempo leva. O botão **Universo** no cabeçalho da página abre o mapa da Expedição (veja [Expedições](#expeditions)).
 
 Dezesseis módulos formam a estação:
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a9baa0c1461e16df -->
+<!-- wiki-i18n source: 36f074030a153dcb -->
 <!-- wiki-i18n title: Serveurs -->
 # Serveurs {#servers}
 
@@ -66,6 +66,10 @@ Un serveur peut aussi avoir une **voie de secours**, une seconde adresse du mêm
 ## Ramener mon vaisseau à la maison {#bring-my-ship-home}
 
 Si vous fermez le jeu pendant que vous volez depuis un serveur régional, votre vaisseau peut encore être en vol quand vous revenez à la station. La station affiche alors **Votre vaisseau vole encore sur un autre serveur**, et le bouton **Ramener mon vaisseau à la maison** met fin à ce vol et ramène le vaisseau, pour que la station fonctionne de nouveau.
+
+## L’Arène et les autres serveurs {#the-arena-and-the-other-servers}
+
+Les matchs de l’[Arène](/wiki/03-Mechanics/Arena.md) se jouent sur le serveur d’origine et sur les serveurs régionaux. Le formulaire d’Entraînement a une ligne **Serveur**, une invitation nomme son serveur, et le Compétitif apparie les pilotes dans leur propre région (après 60 secondes, une recherche peut aussi regarder dans la région voisine, et l’offre montre le serveur et votre latence avant que vous acceptiez). L’Arcade et les tournois se jouent uniquement sur le serveur d’origine. Les cotes, les récompenses et les replays sont conservés à l’origine. Pendant un vol sur un serveur régional, le bouton Arène est grisé. Si votre jeu se ferme pendant un match sur un serveur régional, la page de l’Arène propose **Revenir au match** pendant un moment.
 
 ## Mises à jour et réinitialisation {#updates-and-the-wipe}
 

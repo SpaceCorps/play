@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 31ee57270d0a55ab -->
+<!-- wiki-i18n source: 3c529b649207f325 -->
 <!-- wiki-i18n title: Containrar -->
 # Containrar {#containers}
 
@@ -28,9 +28,12 @@ Containrar når dig på de här sätten:
 - Som belöning för din grad vid wipen
 - I inloggningskalendern
 - För prestationer
+- På evenemang
 - För var 30:e dag Premium: 5 Kromaarkiv, som bara innehåller utseenden
 
 <!-- containers-sources:end -->
+
+Chroma Archive finns också i [Säsongspasset](/wiki/03-Mechanics/Season-Pass.md).
 
 ## De fem containrarna {#the-five-containers}
 
@@ -501,7 +504,7 @@ Två saker från förut räknas ändå. Garantiräknaren förs över från en ö
 
 <!-- containers-draw:end -->
 
-**Varje öppning registreras** med sin seed (slumptalet servern använde), de tal den drog, hashen för tabellen den drog ur och de belöningar som ditt ägande tog bort ur dragningen. Du kan läsa dem under **Detaljer** i **Historik** på Containrar-sidan.
+**Varje öppning registreras** med sin seed (slumptalet servern använde), de tal den drog, hashen för tabellen den drog ur och de belöningar som ditt ägande tog bort ur dragningen. Du kan läsa dem under **Detaljer** i **Historik** på Containrar-sidan. Om en belöning från ett pågående event ingick i dragningen (Vinterevenemangets looks i Kromaarkivet), följs den registrerade hashen av `@` och eventets id; en hash utan `@` hör till en dragning utan eventbelöningar. En belöning som bara saknas i dragningen för att dess event inte pågår räknas inte bland dem som ditt ägande tog bort.
 
 **Du kan kontrollera en själv.** Verktyget `scripts/containers-verify.py` i spelets källkod läser tabellen och detaljerna för en öppning och säger om klassen, belöningen och valet följer av seeden. Metoden är kort:
 
@@ -519,6 +522,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -602,11 +610,12 @@ Varje chans på den här sidan är tabellen på spelets server. När en chans el
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Tabellens version**: 3
-- **Tabellens hash (de första 12 tecknen)**: `021010fd5dfe`
+- **Tabellens version**: 4
+- **Tabellens hash (de första 12 tecknen)**: `b73bb815820e`
 
 Vad som ändrats:
 
+- Version 4: Kromaarkiv: sju vinterutseenden (kollektionerna Santa och Evergreen, färgerna Frost, Holly och Pine, avgaseffekten Candy och auran Flurry) kan bara falla medan vinterhändelsen pågår; utan någon pågående händelse är dragningen exakt dragningen i version 3, och varje tabell på den här sidan visar den dragningen. Medan händelsen pågår har graden Ovanlig 17 utseenden i stället för 14, graden Sällsynt 10 i stället för 8 och graden Episk 14 i stället för 12, så vart och ett är lite ovanligare; chansen för graderna ändras inte. Kromaarkiv från händelsens uppdrag är samma lådor som alla andra: varifrån en låda än kommer finns vinterutseendena i den medan händelsen pågår.
 - Version 3: Nya priser. Gjuteridegel: Laser Optics I (400 delar), Laser Optics II (150), Auto-Rocket CPU (150) och Rocket Launcher II (20). Provvalv och Reagensställ: rader med Echo Shard, Lattice Shard och Heartshard, samt föremålen 1 Day Premium Voucher, 7 Day Premium Voucher och 30 Day Premium Voucher (250, 60 och 20 delar i vardera). Kromaarkiv: de fyra auror med svart hål-tema ansluter till de mytiska looken. Delarna är av 100 000. Klassens övriga rader lämnade ifrån sig de delar som de nya raderna tar, i proportion, så ingen klass chans och ingen skeppschans ändrades.
 - Version 2: Provtagningsburk: de fyra vanliga högarna är mindre. Reinforced Hull Plate från 1 300 till 100, Ship Fragment från 9 000 till 1 000, Power Core från 450 till 20, Regular Cluster Chunk från 4 till 2. Ingen belönings- eller klasschans har ändrats.
 - Version 1: Den första publicerade tabellen.

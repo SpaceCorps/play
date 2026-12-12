@@ -82,7 +82,7 @@ The open gate is a mechanism that takes everyone near it, not a portal each pilo
 - **Glowing things** are seen from afar: Void Blooms, Lanterns, Last Light, the Seed, the Angler's lure, the Maw's gravity sinks, the Leviathan's eyes. What no light shows is not drawn: no ship, no name, no health bar.
 - **The server decides.** What no light shows is not sent to your game at all, so the dark is fair in PvP.
 - **A locked alien off the screen.** If an alien you have locked is lit but off the screen, a red arrow at the edge of the screen points to it, with its name and its distance. It shows only what your game already has: an alien no light shows is still not drawn, and a lock on it still drops after 3 seconds.
-- **Running dark.** Press **0** to turn your light off: other pilots see you only when another light falls on you, and you see only what glows. Firing turns your light back on for 5 seconds. In the dark without your light your Fear grows half as fast again.
+- **Running dark.** Press **0** (by default) to turn your light off: other pilots see you only when another light falls on you, and you see only what glows. Firing turns your light back on for 5 seconds. In the dark without your light your Fear grows half as fast again.
 - **The map is fog.** `DV-1` is 2,304 squares of 2,000 units, black until your light finds them; what you find is yours for good. The galaxy map shows how much you have explored (**Explored 37 %**).
 
 ### Light and walls

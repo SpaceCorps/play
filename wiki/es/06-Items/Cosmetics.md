@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Cosméticos -->
 # Cosméticos {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; aspecto; pintura; guardarropa; estela -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; aspecto; pintura; guardarropa; estela -->
 
 Un **aspecto** es lo que lleva puesta tu nave. Tiene cuatro partes: una **skin** (la pintura del casco), un **aura** (un resplandor suave y un anillo de luz alrededor de la nave), una **estela** (el color y la forma del rastro tras sus motores) y la **pintura** de tus drones. Un aspecto es solo de adorno: no da daño, ni casco, ni velocidad, no ocupa ranura y no cambia nada de lo que un disparo puede alcanzar.
 
 > [!NOTE]
-> **Los aspectos no se pueden comprar.** El reinicio entrega los aspectos de temporada de los rangos más altos ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Algunos aspectos se encuentran en el [Archivo cromático (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), un contenedor; los demás los concede un administrador. Cuando un administrador te da un aspecto, te lo dice un aviso y suena un tintineo suave; un aspecto que ganas en el contenedor aparece en su tarjeta de resultado.
+> **Ningún aspecto se vende por separado.** El [Pase de temporada](/wiki/03-Mechanics/Season-Pass.md) tiene aspectos en sus carriles de pago. El reinicio entrega los aspectos de temporada de los rangos más altos ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Algunos aspectos se encuentran en el [Archivo cromático (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), un contenedor; los demás los concede un administrador. Cuando un administrador te da un aspecto, te lo dice un aviso y suena un tintineo suave; un aspecto que ganas en el contenedor aparece en su tarjeta de resultado.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Un **aspecto** es lo que lleva puesta tu nave. Tiene cuatro partes: una **skin**
 
 ## Skins
 
-Una skin es un esquema de pintura hecho a partir del propio casco de la nave: sus líneas de panel, números y rayas se quedan y solo cambian los colores. Es para un **modelo de nave**, y la misma skin la llevan todas tus naves de ese modelo y todo [diseño](/wiki/03-Mechanics/Ship-Designs.md) hecho a partir de él; una conversión conserva el aspecto. El Protos aún no tiene skin, el Kitefin, el Ostirion y el Nomad tienen una colección, y las cuatro naves que fabricas en Ensamblaje y la Miyuki tienen las once. Una skin de la Miyuki la llevan sus cinco niveles.
+Una skin es un esquema de pintura hecho a partir del propio casco de la nave: sus líneas de panel, números y rayas se quedan y solo cambian los colores. Es para un **modelo de nave**, y la misma skin la llevan todas tus naves de ese modelo y todo [diseño](/wiki/03-Mechanics/Ship-Designs.md) hecho a partir de él; una conversión conserva el aspecto. El Protos aún no tiene skin, el Kitefin, el Ostirion y el Nomad tienen una colección, y las cuatro naves que fabricas en Ensamblaje y la Miyuki tienen las once; a ellas se suman las dos colecciones del Evento de Invierno, para las ocho naves (véase «Aspectos del Evento de Invierno»). Una skin de la Miyuki la llevan sus cinco niveles.
 
 Las skins pertenecen a tu **cuenta**, no a una nave, y se quedan tras el [reinicio](/wiki/03-Mechanics/Wipe-Timeline.md); tus naves llevan lo que llevaban.
 
@@ -48,7 +48,7 @@ Cada colección tiene una pintura para tus drones en los mismos colores, y un Ma
 
 ## Aura y estela {#aura-and-exhaust}
 
-Un **aura** y una **estela** tienen cada una un **color** y un **efecto**. El color es uno de 24, la misma lista para ambas; el efecto es la forma y el movimiento. El Guardarropa tiene una pestaña para cada una.
+Un **aura** y una **estela** tienen cada una un **color** y un **efecto**. El color es uno de 24 (el Evento de Invierno añade tres: véase «Aspectos del Evento de Invierno»), la misma lista para ambas; el efecto es la forma y el movimiento. El Guardarropa tiene una pestaña para cada una.
 
 ### Los 24 colores {#the-24-colours}
 
@@ -98,6 +98,19 @@ Los ocho colores comunes vienen con la ranura: todos los pilotos los tienen. Ion
 Un aura se queda dentro del anillo que marca una fijación y se dibuja debajo de todo lo demás alrededor de una nave. Su propio anillo de luz es fino, tiene el color del aura y un arco brillante que lo recorre; el anillo de fijación queda por fuera y no se mueve. Un cometa es una lucecita con una cola corta.
 
 **Event Horizon**, **Accretion**, **Singularity** y **Gravity Well** se encuentran en el [Archivo cromático](/wiki/06-Items/Containers.md#chroma-archive), las cuatro entre sus aspectos míticos (Singularity es un aura legendaria, pero el Archivo no tiene categoría legendaria).
+
+## Aspectos del Evento de Invierno {#winter-event-looks}
+
+El **Evento de Invierno** se abre y se cierra en las fechas que fija el equipo del juego. Mientras está activo, el [Archivo cromático](/wiki/06-Items/Containers.md#chroma-archive) también puede dar dos colecciones más, **Santa** y **Evergreen**, hechas cada una para las ocho naves que llevan skin, y las misiones propias del evento también pueden concederlas. Cuando el evento termina, el Archivo deja de darlas; lo que ganaste sigue siendo tuyo.
+
+| Colección | Naves | Rareza | Cómo es |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Épico | Un casco cálido, blanco nieve, con partes carmesí, un brillo dorado blanquecino y una estrella roja |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Épico | Un casco negro verdoso con partes verde hoja, un brillo dorado cálido y una guirnalda de bolas |
+
+El rojo de Santa está solo en las partes y el casco de Evergreen es casi negro, así que ninguna se confunde con el casco rojo de un pirata ni con el verde de un partidario de Terra ([El color no es identidad](#colour-is-not-identity)).
+
+Con el evento llegan cinco aspectos más, que se encuentran en el Archivo del mismo modo: los colores **Frost**, **Holly** y **Pine** (Poco común; con ellos la lista de colores llega a 27), la estela **Candy** (Raro: dos cintas que se entrelazan en dos tonos del color, con unas pocas chispas) y el aura **Flurry** (Raro: un anillo de luz fino y una espiral tenue de dos brazos, con ocho cometas pequeños que giran despacio y centellean).
 
 ## El Guardarropa {#the-wardrobe}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bf71e87e91b02852 -->
+<!-- wiki-i18n source: 954ab1d14e3534a1 -->
 <!-- wiki-i18n title: Hangár -->
 # A hangár repülés közben {#the-hangar-in-flight}
 
@@ -38,6 +38,10 @@ A Könyvtár **Buildek** oldala be tudja importálni, ami az egyik hajódon fel 
 A hajónak, amelyre váltasz, **ugyanaz a hajóteste és ugyanazok a pajzsai** vannak, **mint amikor** utoljára repültél vele, pontosan úgy, mintha repülést kezdtél volna vele. A gyűrű nem javít, így a hajócsere sosem gyógyít: a hajó, amelyet elhagysz, megtartja a sérülését, és azzal tér vissza. Egy megsemmisült hajóval nem repülhetsz, amíg újra nem éleszted; ez ingyen van, és az újraéledéshez hasonlóan legfeljebb 10 000 hajótesttel és pajzs nélkül hozza vissza.
 
 Ami a tiéd, a tiéd marad: a lőszered, a rakétáid és az időzítőjük, a képességeid töltődései, a boosterid, az XP-d és a Slave Drone-jaid. Ami a hajóhoz tartozott, véget ér: egy futó Shield Surge vagy Afterburner, a javítások, a célzásod, a támadásod és az irány, amelyen repültél. A felszerelések azon a hajón maradnak, amelyre fel vannak szerelve.
+
+## Felszerelések {#loadouts}
+
+A Hangár oldal hajótáblája alatti **Felszerelések** sáv elmenti a hajót, amelyet nézel, mindennel, ami rajta van, és egy lépésben visszateszi az elmentettet. Az ablakban ennek az oldalnak a szabályait követi: biztonságos zóna és néhány másodperc harcon kívül, és egy lap megmutatja, mi fog változni, mielőtt bármi változna. A felszerelés tárgyai zároltak ([Felszerelések](/wiki/03-Mechanics/Loadouts.md)). Egy [Aréna](/wiki/03-Mechanics/Arena.md)-meccsen a felszerelésedet a meccs megnyitásakor lemásolják.
 
 ## A wipe és a hajóid {#the-wipe-and-your-ships}
 

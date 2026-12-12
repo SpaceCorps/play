@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 43aae0d29eec9652 -->
+<!-- wiki-i18n source: 4e7b40985e42ef48 -->
 <!-- wiki-i18n title: Fähigkeiten -->
 # Aktive Schiffsfähigkeiten {#active-ship-abilities}
 
 Fähigkeiten sind die Schaltflächen, die du in der Hitze des Gefechts drückst: ein Schild, der zurückkommt, ein Geschwindigkeitsschub, um außer Reichweite zu kommen, eine Reparatur, wenn deine Hülle fast aufgebraucht ist. Sie kommen von einem Gegenstand, den du in die **Fähigkeits-Slots** deines Schiffs einsetzt: einem **Schild, einem Triebwerk oder einer Repair Drone**. Je besser dieser Gegenstand ist, desto besser ist die Fähigkeit. Sie sind für den Moment gemacht, in dem du sie brauchst, nicht dafür, sie jedes Mal zu drücken, sobald die Abklingzeit vorbei ist: Jede läuft zehn bis fünfzehn Sekunden und ruht dann eineinhalb bis zwei Minuten. Einige [Schiffsdesigns](/wiki/03-Mechanics/Ship-Designs.md) haben eine weitere, eigene: siehe [Schiffsfähigkeiten](#ship-abilities).
 
-Ein neuer Pilot beginnt mit einer: Die **Repair Drone I** der Startausrüstung steckt bereits im Fähigkeits-Slot der Protos, also ist die Schaltfläche Emergency Repair (`E`) von der ersten Minute an da. Eine zweite Repair Drone I aus dem Paket sitzt in einem Extra-Slot: Sie repariert die Hülle langsam von allein und ist keine Fähigkeit (siehe [Extras](/wiki/06-Items/Extras.md#repair-drones)).
+Ein neuer Pilot beginnt mit einer: Die **Repair Drone I** der Startausrüstung steckt bereits im Fähigkeits-Slot der Protos, also ist die Schaltfläche Emergency Repair (`E`, standardmäßig) von der ersten Minute an da. Eine zweite Repair Drone I aus dem Paket sitzt in einem Extra-Slot: Sie repariert die Hülle langsam von allein und ist keine Fähigkeit (siehe [Extras](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
@@ -41,24 +41,24 @@ Du kannst **mehrere Schilde, Triebwerke oder Repair Drones** in die Fähigkeits-
 
 ## Die drei Fähigkeiten {#the-three-abilities}
 
-### Shield Surge (Schilde), Taste `Q` {#shield-surge-shields-key-q}
+### Shield Surge (Schilde), Taste `Q` (standardmäßig) {#shield-surge-shields-key-q}
 
 Zehn Sekunden lang wird der Schild deines Schiffs **repariert**: Der Surge stellt einen Anteil deines maximalen Schilds gleichmäßig wieder her, bis zum Maximum und nie darüber. Er ist keine Barriere und ändert nicht, wie Treffer aufgeteilt werden; er bringt Schild zurück, und was er zurückgebracht hat, bleibt. Er endet nicht, wenn du getroffen wirst (die normale Aufladung wartet nach einem Treffer 15 Sekunden; der Surge nicht). Ein Schiff mit vollem Schild hat wenig davon: Drücke ihn also, wenn der Schild schwindet. Der Gesamtwert ist nie kleiner als 60 % der eigenen Kapazität des Shield Core, daher bekommt auch ein Schiff mit wenig Schild eine echte Reparatur (bis zu seinem Maximum).
 
 - Wird innerhalb des Schutzes einer Schutzzone und auf einem Schiff ganz ohne Schild abgelehnt, damit ein Fehlklick den Surge nicht vergeudet.
 - Raketen mit Schilddurchdringung umgehen die Schilde weiterhin teilweise, wie sie es schon immer taten.
 
-### Afterburner (Triebwerke), Taste `W` {#afterburner-engines-key-w}
+### Afterburner (Triebwerke), Taste `W` (standardmäßig) {#afterburner-engines-key-w}
 
 Dein Endtempo wird für die Dauer mit dem Bonus des Rangs multipliziert. Er ändert nichts an Wenden, Anvisieren oder erlittenem Schaden: Er macht aus Zeit Strecke. Nutze ihn, um einen Kampf zu verlassen, um den Stationsring oder Portalring zu erreichen oder um ein fliehendes Ziel einzuholen. Er funktioniert überall, auch in Schutzzonen. Mehr Triebwerke verlängern ihn, machen ihn aber nicht schneller.
 
-### Emergency Repair (Repair Drones), Taste `E` {#emergency-repair-repair-drones-key-e}
+### Emergency Repair (Repair Drones), Taste `E` (standardmäßig) {#emergency-repair-repair-drones-key-e}
 
 Heilt einen Anteil deiner **maximalen Hülle gleichmäßig über zehn Sekunden**, nie über das Maximum. Treffer unterbrechen sie nicht: Es ist eine Notfallfähigkeit, und sie wirkt unter Beschuss, in der Strahlung des Schwarzen Lochs, unter einer Tarnung und innerhalb eines EMP-Fensters. Sie endet, wenn die Zeit um ist oder wenn dein Schiff zerstört wird. Sie berührt deinen Schild nicht, zählt nicht als Treffer und lässt die langsame REP-Reparatur, wie sie war. Bei voller Hülle wird sie abgelehnt.
 
 ## Schiffsfähigkeiten {#ship-abilities}
 
-Zehn der vierzehn [Schiffsdesigns](/wiki/03-Mechanics/Ship-Designs.md) haben eine Fähigkeit, die zum Design gehört, nicht zu einem Gegenstand. Sie braucht **keinen Fähigkeits-Slot** und nichts Eingebautes: Sie ist da, solange du das Design fliegst. Sie hat eine eigene Schaltfläche, die vierte in der Spalte der Aktionsleiste, und ihre Taste ist `F` (in den Einstellungen änderbar). Sie hat eine eigene Abklingzeit, die wie bei den anderen bleibt: Konfiguration wechseln, springen und ausloggen setzen sie nicht zurück, und ein zerstörtes Schiff beginnt den nächsten Flug mit allen Fähigkeiten bereit.
+Zehn der vierzehn [Schiffsdesigns](/wiki/03-Mechanics/Ship-Designs.md) haben eine Fähigkeit, die zum Design gehört, nicht zu einem Gegenstand. Sie braucht **keinen Fähigkeits-Slot** und nichts Eingebautes: Sie ist da, solange du das Design fliegst. Sie hat eine eigene Schaltfläche, die vierte in der Spalte der Aktionsleiste, und ihre Taste ist `F` (standardmäßig) (in den Einstellungen änderbar). Sie hat eine eigene Abklingzeit, die wie bei den anderen bleibt: Konfiguration wechseln, springen und ausloggen setzen sie nicht zurück, und ein zerstörtes Schiff beginnt den nächsten Flug mit allen Fähigkeiten bereit.
 
 | Fähigkeit | Design | Was sie tut | Dauer | Abklingzeit |
 | :--- | :--- | :--- | ---: | ---: |
@@ -89,7 +89,7 @@ Zehn der vierzehn [Schiffsdesigns](/wiki/03-Mechanics/Ship-Designs.md) haben ein
 - **Channel Shield.** Dieselbe Verbindung mit Schild: 150.000 Schild pro Sekunde für das andere Schiff und 30.000 für dich, 5 Sekunden lang, und obendrauf stellt jedes der beiden Schiffe pro Sekunde einen Teil seines eigenen maximalen Schilds wieder her: 3 % bei der Miyuki III, 4 % bei IV und 5 % bei V, sodass eine 5-sekündige Verbindung der Miyuki V zusätzlich zu den Punkten insgesamt 25 % jedes Maximums auffüllt. Punkte und Anteil kommen mit jedem Server-Tick an, wie die Hülle beim Channel Heal. Nie über den maximalen Schild. Bei der Miyuki V ruht sie 80 statt 120 Sekunden. Deine Heilung macht auch ihre Punkte und ihren Anteil stärker, und sie endet auf dieselben Arten.
 - **Revive.** Wird ein Pilot deiner Gruppe oder deines Konzerns zerstört, bleibt sein Schiff 30 Sekunden lang als liegen gebliebenes Schiff auf der Karte: Du siehst es mit seinem Namen und den verbleibenden Sekunden, sonst niemand, und nichts kann es beschießen oder erfassen. Klicke es an, um es zu wählen (drückst du ohne Wahl, wird das nächste genommen), und drücke das Revive im Umkreis von 600 Einheiten; dann bleib 10 Sekunden in diesem Umkreis. Ein Treffer auf dich, ein EMP, das Verlassen der Reichweite, deine eigene Zerstörung oder das Ablaufen der 30 Sekunden unterbricht es; ein unterbrochenes Revive ruht nur 3 Sekunden. Gelingt es, ist der Pilot wieder dort, wo er starb, mit 30 % seiner Hülle, ohne Schild und mit dem Schutz eines Respawns, und das Revive ruht ab diesem Moment 120 Sekunden. Es zahlt weder Erfahrung noch Ehre, deine Fertigkeit Heilung wirkt nicht darauf, und ein Pilot, der einen Respawn wählt, gibt es auf. Es wirkt auf jeder Karte außer in einem Solo-Gate: In einem Clan-Dungeon ist der Pilot wieder im Lauf, ohne dass ein Wiedereintritt gezählt wird, und in der [Deep Void](/wiki/03-Mechanics/Deep-Void.md) bleibt er dort, wo er starb, und niemand zahlt die Überquerung erneut (wen niemand wiederbelebt, landet wie bisher an seiner Basis). Es wirkt nur für Piloten, deren Spiel aktuell ist.
 
-Die **Miyuki** ist ein Unterstützungsschiff, kein Design, und trägt bis zu vier davon: ihren Heal Pod auf `F`, ein Channel Heal ab Stufe II auf `D`, ein Channel Shield ab Stufe III auf `S` und auf jeder Stufe das Revive, immer als letzte Schaltfläche: auf `D` auf Stufe I, auf `S` auf Stufe II und ab Stufe III auf der Minustaste `-`. Die Schaltflächen der zweiten und der weiteren stehen in einer eigenen Spalte links von der ersten, jede mit eigener Abklingzeit. Eine Verbindung braucht das ausgewählte Schiff, wenn du drückst; das Spiel wählt keines für dich. Die **Storm RECON** trägt drei: ihr Chameleon auf `F` sowie Target und Slow in einer eigenen Spalte; sie brauchen ein ausgewähltes oder erfasstes feindliches Schiff.
+Die **Miyuki** ist ein Unterstützungsschiff, kein Design, und trägt bis zu vier davon: ihren Heal Pod auf `F` (standardmäßig), ein Channel Heal ab Stufe II auf `D`, ein Channel Shield ab Stufe III auf `S` und auf jeder Stufe das Revive, immer als letzte Schaltfläche: auf `D` auf Stufe I, auf `S` auf Stufe II und ab Stufe III auf der Minustaste `-`. Die Schaltflächen der zweiten und der weiteren stehen in einer eigenen Spalte links von der ersten, jede mit eigener Abklingzeit. Eine Verbindung braucht das ausgewählte Schiff, wenn du drückst; das Spiel wählt keines für dich. Die **Storm RECON** trägt drei: ihr Chameleon auf `F` sowie Target und Slow in einer eigenen Spalte; sie brauchen ein ausgewähltes oder erfasstes feindliches Schiff.
 
 Ein **EMP**, der in deiner Nähe zündet, sperrt die Schaltfläche für 5 Sekunden: Ein Druck wird abgelehnt, und keine Abklingzeit beginnt. Eine Fähigkeit, die schon läuft, läuft weiter, und ein Chameleon bleibt unsichtbar. Die anderen Piloten sehen diese Fähigkeiten auch: einen Streifen hinter einem Blink, einen roten Ring und Linien zu den Schiffen, die ein Focus Fire zwingt, ein Chameleon nur als Geist für den eigenen Konzern. Ein EMP, der dich oder das Schiff trifft, mit dem du verbunden bist, unterbricht auch eine Verbindung.
 
@@ -100,18 +100,18 @@ Die Stärke einer Fähigkeit ist ein **Anteil an einem Wert deines eigenen Schif
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Fähigkeit | Rang | Gegenstand | Stärke (ein Modul) | Dauer | Abklingzeit | Aktiv |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | stellt 18 % deines maximalen Schilds wieder her | 10 s | 120 s | 8,3 % |
-| **Shield Surge** | II | Basic Shield Core | stellt 36 % deines maximalen Schilds wieder her | 10 s | 105 s | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | stellt 60 % deines maximalen Schilds wieder her | 10 s | 90 s | 11,1 % |
-| **Afterburner** | I | Engine I | +20 % Tempo | 15 s | 120 s | 12,5 % |
-| **Afterburner** | II | Engine II | +30 % Tempo | 15 s | 105 s | 14,3 % |
-| **Afterburner** | III | Engine III | +40 % Tempo | 15 s | 90 s | 16,7 % |
-| **Emergency Repair** | I | Repair Drone I | heilt 12 % deiner maximalen Hülle | 10 s | 120 s | 8,3 % |
-| **Emergency Repair** | II | Repair Drone II | heilt 15 % deiner maximalen Hülle | 10 s | 105 s | 9,5 % |
-| **Emergency Repair** | III | Repair Drone III | heilt 19,2 % deiner maximalen Hülle | 10 s | 90 s | 11,1 % |
-| **Emergency Repair** | IV | Repair Drone IV | heilt 24 % deiner maximalen Hülle | 10 s | 75 s | 13,3 % |
+| Fähigkeit | Rang | Gegenstand | Stärke (ein Modul) | Dauer | Abklingzeit | Flux | Aktiv |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | stellt 18 % deines maximalen Schilds wieder her | 10 s | 120 s | 38 | 8,3 % |
+| **Shield Surge** | II | Basic Shield Core | stellt 36 % deines maximalen Schilds wieder her | 10 s | 105 s | 38 | 9,5 % |
+| **Shield Surge** | III | Heavy Shield Core | stellt 60 % deines maximalen Schilds wieder her | 10 s | 90 s | 38 | 11,1 % |
+| **Afterburner** | I | Engine I | +20 % Tempo | 15 s | 120 s | 28 | 12,5 % |
+| **Afterburner** | II | Engine II | +30 % Tempo | 15 s | 105 s | 28 | 14,3 % |
+| **Afterburner** | III | Engine III | +40 % Tempo | 15 s | 90 s | 28 | 16,7 % |
+| **Emergency Repair** | I | Repair Drone I | heilt 12 % deiner maximalen Hülle | 10 s | 120 s | 38 | 8,3 % |
+| **Emergency Repair** | II | Repair Drone II | heilt 15 % deiner maximalen Hülle | 10 s | 105 s | 38 | 9,5 % |
+| **Emergency Repair** | III | Repair Drone III | heilt 19,2 % deiner maximalen Hülle | 10 s | 90 s | 38 | 11,1 % |
+| **Emergency Repair** | IV | Repair Drone IV | heilt 24 % deiner maximalen Hülle | 10 s | 75 s | 38 | 13,3 % |
 
 Mehrere Module einer Art in einer Konfiguration: Das mit dem niedrigsten Rang bestimmt Stärke und Abklingzeit wie oben, jedes weitere fügt 50 % davon hinzu.
 
@@ -136,7 +136,7 @@ Das Engine II und die Schilde und Triebwerke von Rang III (der Heavy Shield Core
 
 ## Pilotenfertigkeiten {#pilot-skills}
 
-Vier deiner [Pilotenfertigkeiten](/wiki/03-Mechanics/Pilot-Skills.md) verändern, wie Fähigkeiten laufen, auch die `F`-Fähigkeit des Designs deines Schiffs:
+Vier deiner [Pilotenfertigkeiten](/wiki/03-Mechanics/Pilot-Skills.md) verändern, wie Fähigkeiten laufen, auch die `F` (standardmäßig)-Fähigkeit des Designs deines Schiffs:
 
 - **Reflexe** lassen Abklingzeiten schneller ablaufen, mit jeder Stufe etwas mehr. Eine Abklingzeit beginnt weiterhin, wenn du drückst, und schließt die Dauer der Fähigkeit ein.
 - **Taktik** lässt eine Fähigkeit länger wirken. Ein Shield Surge oder eine Emergency Repair gibt über die längere Zeit dieselben Punkte pro Sekunde, stellt also insgesamt mehr wieder her, und ein Afterburner läuft länger. Die Abklingzeit wächst dadurch nicht, die Wartezeit nach dem Ende der Fähigkeit wird also kürzer.
@@ -147,7 +147,7 @@ Die Werte jeder Stufe stehen in der Tabelle der [Pilotenfertigkeiten](/wiki/03-M
 
 ## Tasten und Schaltflächen {#keys-and-buttons}
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair und `F` die Fähigkeit des Designs deines Schiffs; eine Miyuki hat zusätzlich `D` Channel Heal, `S` Channel Shield und als letzte das Revive (auf `D` oder `S`, solange sie weniger Schaltflächen hat, und ab Stufe III auf der Minustaste `-`; alle in den Einstellungen anpassbar). Jede Schaltfläche erscheint neben der Aktionsleiste nur, wenn deine Konfiguration diese Fähigkeit hat (die Schaltflächen der Fähigkeiten deines Schiffs, wenn das Schiff, das du fliegst, sie hat), daher ist das `E` eines neuen Piloten von der ersten Minute an da. Der Ring um ihr Symbol zeigt, wo die Fähigkeit gerade steht: ganz in der Farbe der Fähigkeit, wenn sie bereit ist, mit den verbleibenden Sekunden leerlaufend, solange sie läuft (auch bei Emergency Repair, jetzt, da sie über zehn Sekunden heilt), und sich wieder füllend, während die Abklingzeit läuft, mit den verbleibenden Sekunden in der Mitte. Ein Stapel mehrerer Module trägt sein Zeichen (`x2`, `x3`) in der Ecke der Schaltfläche. Die Schaltfläche von Emergency Repair ist abgedunkelt, solange deine Hülle voll ist, und die von Shield Surge auf einem Schiff ganz ohne Schild. Zeige auf eine Schaltfläche, um die Werte auf deinem Schiff zu sehen, den Stapel eingerechnet (zum Beispiel *Afterburner II x2: +30 % Tempo für 22,5 s*), und, während ein Surge oder eine Reparatur läuft, wie viel sie pro Sekunde gibt und wie viel noch aussteht.
+Standardmäßig: `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair und `F` die Fähigkeit des Designs deines Schiffs; eine Miyuki hat zusätzlich `D` Channel Heal, `S` Channel Shield und als letzte das Revive (auf `D` oder `S`, solange sie weniger Schaltflächen hat, und ab Stufe III auf der Minustaste `-`; alle in den Einstellungen anpassbar). Jede Schaltfläche erscheint neben der Aktionsleiste nur, wenn deine Konfiguration diese Fähigkeit hat (die Schaltflächen der Fähigkeiten deines Schiffs, wenn das Schiff, das du fliegst, sie hat), daher ist das `E` eines neuen Piloten von der ersten Minute an da. Der Ring um ihr Symbol zeigt, wo die Fähigkeit gerade steht: ganz in der Farbe der Fähigkeit, wenn sie bereit ist, mit den verbleibenden Sekunden leerlaufend, solange sie läuft (auch bei Emergency Repair, jetzt, da sie über zehn Sekunden heilt), und sich wieder füllend, während die Abklingzeit läuft, mit den verbleibenden Sekunden in der Mitte. Ein Stapel mehrerer Module trägt sein Zeichen (`x2`, `x3`) in der Ecke der Schaltfläche. Die Schaltfläche von Emergency Repair ist abgedunkelt, solange deine Hülle voll ist, und die von Shield Surge auf einem Schiff ganz ohne Schild. Zeige auf eine Schaltfläche, um die Werte auf deinem Schiff zu sehen, den Stapel eingerechnet (zum Beispiel *Afterburner II x2: +30 % Tempo für 22,5 s*), und, während ein Surge oder eine Reparatur läuft, wie viel sie pro Sekunde gibt und wie viel noch aussteht.
 
 ## Im Hangar {#in-the-hangar}
 

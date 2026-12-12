@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ Alpha-erősségen **{{guide:vitals.hull@Davidski}} hajótestet**, **{{guide:vita
 - **Visszalő.** Aki megsebzi, az lesz a célpontja: az első olyan támadója felé repül, akit elér, leadja a sortüzét, és az utolsó találat után tíz másodperccel elengedi. Másfél percig békén hagyva újra ép (a pajzsa 15 másodperc után töltődik, a hajótestét az utolsó találat után 30 másodperccel kezdve másodpercenként 2%-kal javítja).
 - **Szándékos tűz rá.** A dupla kattintás nem nyit tüzet rá, ahogy a vállalati pilóta hajójára sem: jelöld ki, aztán használd a támadás gombot vagy egy lőszerhelyet.
 - **A vállalati pilóták kimaradnak**: mint minden rajhajó, ő sem tartozik rájuk.
+- **A téli esemény alatt ő Santa Davidski.** A hajója piros, fehér díszítéssel, és négy rénszarvas repül vele. Senkit sem támadnak, amíg őt vagy egyiküket el nem találják; akkor mind a négy az első lövést leadó pilótára támad. Nem fizetnek semmit és nem ejtenek zsákmányt, Davidski saját fizetése és korlátai pedig nem változnak. Egyetlen pilóta nem nyerheti meg ezt a harcot: hozz magaddal csapatot.
 
 ### Megsemmisítve {#destroyed}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ På Alphas styrka har han **{{guide:vitals.hull@Davidski}} skrov**, **{{guide:vi
 - **Han skjuter tillbaka.** Den som skadar honom blir hans mål: han flyger mot den första av sina angripare han kan nå, avfyrar sin salva och släpper tio sekunder efter att någon senast träffade honom. Lämnas han ifred en och en halv minut är han hel igen (hans sköld laddas efter 15 sekunder, hans skrov repareras 2 % per sekund från 30 sekunder efter senaste träffen).
 - **Skjut på honom med flit.** Ett dubbelklick öppnar inte eld mot honom, som på en koncernpilots skepp: markera honom och använd sedan attacktangenten eller en ammunitionsplats.
 - **Koncernpiloterna håller sig utanför**: som varje svärmskepp angår han dem inte.
+- **Medan vinterevenemanget pågår är han Santa Davidski.** Hans skepp är rött med vita kanter, och fyra renar flyger med honom. De anfaller ingen förrän han eller en av dem blir träffad; då går alla fyra på piloten som sköt först. De betalar ingenting och tappar ingenting, och Davidskis egen utbetalning och hans gränser ändras inte. En ensam pilot kan inte vinna den här striden: ta med en besättning.
 
 ### Förstörd {#destroyed}
 

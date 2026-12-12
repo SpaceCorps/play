@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Günlük ödüller -->
 # Günlük ödüller {#daily-rewards}
 
@@ -123,3 +123,4 @@ Yeni bir sezon yeni bir takvimdir. [Sıfırlamada](/wiki/03-Mechanics/Wipe-Timel
 - Hediyeler, sayılar ve ek süre oyun sunucusunda belirlenir ve bir güncellemeyle değişebilir; Takvim sekmesi her zaman geçerli olanları gösterir.
 - Günlük ödüllerden önceki bir oyun sunucusunun takvimi yoktur ve kart ile sekme gizli kalır. Bir yönetici takvimi kapatabilir de; topladığın şey toplanmış kalır.
 - Her yeni takvim sıfırlamadan önce hazırlanır, böylece oyunun yöneticileri başlamadan önce ona bakabilir ve yanlış bir hediyeyi değiştirebilir.
+- [Sezon bileti](/wiki/03-Mechanics/Season-Pass.md) ayrı bir şeydir: Al düğmesine bastığın günleri değil, uçtuğun görevleri sayar.

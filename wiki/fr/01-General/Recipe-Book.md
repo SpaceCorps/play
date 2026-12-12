@@ -1,20 +1,20 @@
-<!-- wiki-i18n source: 6ff3251582e96a39 -->
+<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
 <!-- wiki-i18n title: Livre de recettes -->
 # Livre de recettes et builds {#recipe-book-and-builds}
 
 <!-- wiki-search: recipe; recipes; recipe book; bill; steps; chart; craft tree; what do i need; build; builds; loadout; preset; presets; import; export; json; my builds; share a build; recette; recettes; coût; étapes; schéma; fabriquer; équipement; préréglage; importer; exporter; mes builds; partager un build -->
 
-Le **Livre de recettes** répond à « qu’est-ce que ça demande ? » pour n’importe quel objet du jeu : un schéma de ce dont il est fait, les étapes dans l’ordre, le coût complet et l’origine de chaque matière première. **Builds** fait la même chose pour un vaisseau entier : importez l’équipement de votre hangar ou le build d’un ami, partez de l’un des 15 préréglages ou créez le vôtre, et voyez ses statistiques et son coût complet, étape par étape. Les deux se trouvent dans la **Bibliothèque** de la station, sous le Wiki.
+Le **Livre de recettes** répond à « qu’est-ce que ça demande ? » pour n’importe quel objet du jeu : un schéma de ce dont il est fait, les étapes dans l’ordre, le coût complet et l’origine de chaque matière première. **Builds** fait la même chose pour un vaisseau entier : importez l’équipement de votre hangar ou le build d’un ami, partez de l’un des 15 builds de départ ou créez le vôtre, et voyez ses statistiques et son coût complet, étape par étape. Les deux se trouvent dans la **Bibliothèque** de la station, sous le Wiki.
 
 Le Livre de recettes ne tient aucune liste de prix à lui : il calcule ses chiffres au moment où vous regardez, à partir des recettes, des prix, des technologies et des tables de butin que la Boutique, l’[Assemblage](/wiki/06-Items/Overview.md#upgrading-modules) et la [Recherche](/wiki/03-Mechanics/Research.md) utilisent, et il suit donc le jeu quand un prix ou une recette change. C’est pourquoi cette page ne cite ni prix ni statistique : ouvrez l’objet ou le build.
 
-![The Builds page: the presets from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
+![The Builds page: the starter builds from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
 ![The Bill tab: what the item takes in Credits, Thulium and raw items, with what you have and what is missing](../../img/wiki-img/shots/recipe-book-bill.jpg)
 ![An item in the Recipe Book: its ways to get it, the switches for the bill and the chart of what it takes down to the raw items](../../img/wiki-img/shots/recipe-book-chart.jpg)
 
 ## L’ouvrir {#open-it}
 
-Ouvrez le menu de la station et choisissez **Bibliothèque › Livre de recettes** ou **Bibliothèque › Builds**. Le Livre de recettes se souvient du dernier objet que vous avez regardé, de ses filtres et de son zoom, sur cet ordinateur seulement ; vos builds n’en font pas partie ([Enregistrés sur votre compte](#saved-on-your-account)). Quand le jeu est plus récent que le serveur auquel il parle, la page le dit et en montre moins : le Livre de recettes calcule toujours tout ce qui s’achète, se fabrique ou s’améliore, mais ne peut pas dire où le monde donne un objet (il écrit seulement « Obtenir »), et Builds nomme les parties qui demandent le serveur plus récent : les préréglages, Mes builds et les statistiques.
+Ouvrez le menu de la station et choisissez **Bibliothèque › Livre de recettes** ou **Bibliothèque › Builds**. Le Livre de recettes se souvient du dernier objet que vous avez regardé, de ses filtres et de son zoom, sur cet ordinateur seulement ; vos builds n’en font pas partie ([Enregistrés sur votre compte](#saved-on-your-account)). Quand le jeu est plus récent que le serveur auquel il parle, la page le dit et en montre moins : le Livre de recettes calcule toujours tout ce qui s’achète, se fabrique ou s’améliore, mais ne peut pas dire où le monde donne un objet (il écrit seulement « Obtenir »), et Builds nomme les parties qui demandent le serveur plus récent : les builds de départ, Mes builds et les statistiques.
 
 ## Trouver un objet {#find-an-item}
 
@@ -23,7 +23,7 @@ La grande liste de gauche contient tous les objets du jeu, groupés par type et,
 - **Recherche.** Commencez à taper n’importe où sur la page et le texte va dans le champ de recherche. La liste devient une seule liste, classée selon la qualité de la correspondance avec le nom (le nom entier, son début, le début d’un mot, une partie quelconque, puis le type). Les majuscules et les accents ne comptent pas, et l’ancien nom d’un objet renommé retrouve l’objet. `Esc` efface la recherche.
 - **Type.** Le menu déroulant au-dessus de la liste la limite à un type et indique combien d’objets chaque type compte. Le bouton à côté trie de A à Z dans chaque type.
 - **Lignes.** Une ligne montre l’image, le nom, le type et la rareté de l’objet, un petit symbole pour la voie par laquelle vous l’obtiendriez d’ordinaire (fabriqué à l’Assemblage, vendu à la Boutique, butin ou trouvaille, pressé, ou produit dans le trou noir) et une coche si vous l’avez.
-- **Touches.** Les flèches, Page précédente, Page suivante, Début et Fin parcourent la liste, et `Enter` passe au schéma. `Alt+Left` et `Alt+Right` reculent et avancent dans les objets que vous avez ouverts.
+- **Touches.** Les flèches, Page précédente, Page suivante, Début et Fin parcourent la liste, et `Enter` passe au schéma. `Alt+Left` et `Alt+Right` (par défaut) reculent et avancent dans les objets que vous avez ouverts.
 
 ## Le schéma {#the-chart}
 
@@ -33,7 +33,7 @@ Le **Schéma** dessine l’objet comme un arbre de gauche à droite : l’objet
 
 - Chaque case montre l’objet, combien vous en avez besoin et un symbole pour la façon de l’obtenir (celui de la pastille de cette voie, plus haut ; survolez la case pour lire les mots, la couleur n’est donc jamais le seul signe). Un cadenas dit que sa technologie n’est pas encore recherchée, et une coche verte suivie d’un nombre, combien vous en avez.
 - Une case qui a des branches possède une petite poignée qui les replie ; les branches profondes d’un grand arbre démarrent repliées. **Tout déplier**, **Tout replier**, **Ajuster** et les boutons de zoom se trouvent au-dessus du schéma.
-- Cliquez sur une case pour lire sa fiche sous le schéma : l’objet, les voies pour l’obtenir (cliquez sur une autre pastille pour suivre cette voie), ce que demande la voie (les fournées, le temps et le coût d’une fabrication, ou son prix à la Boutique), combien vous en avez et, pour une case verrouillée, la technologie qu’il faut. Un double-clic, ou `Enter`, ouvre cet objet dans le Livre de recettes. Les flèches passent d’une case à l’autre, `Space` replie ou déplie une branche et `0` ajuste le schéma. Faites défiler pour vous déplacer ; `Ctrl` et la molette zooment.
+- Cliquez sur une case pour lire sa fiche sous le schéma : l’objet, les voies pour l’obtenir (cliquez sur une autre pastille pour suivre cette voie), ce que demande la voie (les fournées, le temps et le coût d’une fabrication, ou son prix à la Boutique), combien vous en avez et, pour une case verrouillée, la technologie qu’il faut. Un double-clic, ou `Enter`, ouvre cet objet dans le Livre de recettes. Les flèches passent d’une case à l’autre, `Space` replie ou déplie une branche et `0` (par défaut) ajuste le schéma. Faites défiler pour vous déplacer ; `Ctrl` et la molette zooment.
 - Un objet qui ne fait que s’acheter ou se trouver est une seule case qui dit « Rien à fabriquer : cela s’achète ou se trouve. Voir Sources. »
 
 Dans une fenêtre large, le schéma prend la gauche et les autres panneaux forment une colonne à sa droite ; dans une fenêtre étroite, les onglets **Schéma**, **Étapes**, **Coût**, **Sources** et **Utilisé dans** montrent un panneau à la fois.
@@ -58,7 +58,7 @@ Un objet qui se place dans un emplacement ou qui s’emporte a un bouton **Ajout
 
 Un **build** est l’équipement d’un vaisseau, écrit en noms d’objets pour qu’il signifie la même chose sur tous les serveurs : le vaisseau, les lasers avec leurs amplificateurs, les boucliers, moteurs et Adaptive Cores avec leurs cellules et propulseurs, les extras, les pièces des emplacements de capacité, les blindages de coque, les drones avec ce qu’ils transportent, une formation, et les munitions et roquettes à emporter. Il a aussi un nom, une note, une phase (Début, Milieu ou Fin) et un type.
 
-La liste de gauche contient les **Préréglages** par phase, **Mes builds**, **Nouveau build** et **Importer** ; dans une fenêtre étroite, c’est une rangée d’onglets. Choisissez un build et vous voyez son plateau, ses statistiques et son coût.
+La liste de gauche contient les **Builds de départ** par phase, **Mes builds**, **Nouveau build** et **Importer** ; dans une fenêtre étroite, c’est une rangée d’onglets. Choisissez un build et vous voyez son plateau, ses statistiques et son coût.
 
 ### Importer {#import}
 
@@ -70,9 +70,11 @@ La liste de gauche contient les **Préréglages** par phase, **Mes builds**, **N
 
 Vous voyez ce qui arrive avant que quoi que ce soit soit enregistré, et le jeu vous dit exactement ce qu’il n’a pas pu importer : un objet qui n’existe pas dans ce jeu, une pièce qui ne va pas à sa place, plus de pièces que le vaisseau n’a d’emplacements, un build fait par un jeu plus récent. **Importé sans changement** veut dire que tout est entré. Ensuite, **Enregistrer dans Mes builds**, **Ouvrir dans l’éditeur**, ou fermez la fenêtre. Vos rangs de [Forge](/wiki/06-Items/Forge.md), les bonus de la Forge, les niveaux des drones, les boosters, le P.E.T., l’apparence de votre vaisseau et l’autre configuration du [Hangar](/wiki/03-Mechanics/Hangar.md) ne font pas partie d’un build (importez l’autre configuration comme un second build).
 
-### Les 15 préréglages {#the-15-presets}
+### Les 15 builds de départ {#the-15-presets}
 
-Quinze builds sont prêts à l’emploi : trois phases du jeu, **Début**, **Milieu** et **Fin**, avec cinq types dans chacune. **Farm** obtient le plus de destructions pour ce qu’il coûte, **Défense** a le plus grand bouclier et la régénération la plus rapide, **Attaque** les plus gros dégâts et la plus forte pénétration, **Situationnel** choisit ses combats grâce à l’occultation, aux sauts et à la vitesse, et **Tank** a la coque et le bouclier les plus élevés ensemble. Un préréglage ne se modifie pas : **Modifier une copie** l’ouvre comme votre propre brouillon, et **Ajouter à Mes builds** le garde tel quel. Chaque ligne montre sa Valeur en quelques caractères, calculée à partir des recettes pendant que vous regardez ; ouvrez un préréglage pour ses statistiques et son coût.
+Quinze builds sont prêts à l’emploi : trois phases du jeu, **Début**, **Milieu** et **Fin**, avec cinq types dans chacune. **Farm** obtient le plus de destructions pour ce qu’il coûte, **Défense** a le plus grand bouclier et la régénération la plus rapide, **Attaque** les plus gros dégâts et la plus forte pénétration, **Situationnel** choisit ses combats grâce à l’occultation, aux sauts et à la vitesse, et **Tank** a la coque et le bouclier les plus élevés ensemble. Un build de départ ne se modifie pas : **Modifier une copie** l’ouvre comme votre propre brouillon, et **Ajouter à Mes builds** le garde tel quel. Chaque ligne montre sa Valeur en quelques caractères, calculée à partir des recettes pendant que vous regardez ; ouvrez un build de départ pour ses statistiques et son coût.
+
+Quand la mise à jour PvP est ouverte, trois choses s’ajoutent à la page. **Équiper** monte sur le vaisseau que tu pilotes ce que tu possèdes d’un build : une fenêtre montre d’abord ce qui est monté, ce qui est retiré, ce qui reste dehors et ce qui te manque (son prix est dans la carte **Coût**), et seul son bouton change ton vaisseau. **Enregistrer comme équipement** garde comme équipement les objets que tu possèdes d’un build, ce qui les verrouille ; et dans la barre d’équipements du hangar, **Exporter comme build** écrit un équipement dans **Mes builds**. Dans chaque tranche de puissance (précoce, moyenne et tardive), un build de départ porte la marque **Départ PvP** : c’est celui qui a le plus de puissance de sa tranche. Les fichiers de build ont une deuxième version, qui porte aussi un mode, le niveau de la Forge, le niveau des drones, les boosters, le familier et l’apparence ; les fichiers de la première version s’ouvrent toujours.
 
 ### Modifier {#edit}
 
@@ -101,9 +103,13 @@ Trois commutateurs : **Déduire ce que j’ai** (activé), **Inclure ce qui est
 
 **Exporter** sur un build ouvre une fenêtre avec le build en texte (JSON). **Copiez**-le pour le coller dans un chat, ou choisissez **Enregistrer dans un fichier**, qui écrit `spacecorps-build-<name>.json` dans le dossier `exports` et n’écrase jamais un fichier plus ancien. Un ami colle le texte sous **Importer › Coller**, ou met le fichier dans son propre dossier `exports` et le choisit sous **Depuis un fichier**. Le texte contient les noms d’objets de l’équipement, le vaisseau et le nom et la note du build, et rien de votre compte.
 
+## Dans l’Arène {#in-the-arena}
+
+En [Entraînement](/wiki/03-Mechanics/Arena.md#training), vous pouvez piloter un **build de départ**, l’un de **Mes builds** ou n’importe quel build du catalogue avec le palier de forge et le niveau de drone que vous choisissez, que vous le possédiez ou non. Un [tournoi](/wiki/03-Mechanics/Tournaments.md#gear-rules) peut distribuer un build de la Bibliothèque comme **build prêté**, une copie temporaire pour le match qui n’arrive jamais dans votre hangar. Les configurations que vous possédez sont vos [équipements](/wiki/03-Mechanics/Loadouts.md).
+
 ## Conseils {#tips}
 
 1. **Regardez avant de farmer.** Ouvrez un objet dans le Livre de recettes et lisez ses Sources et ses Étapes avant de passer une journée sur un butin qui n’est pas le bon.
 2. **Comptez à partir de zéro.** Désactivez **Compter ce que j’ai** (dans Builds : **Déduire ce que j’ai**) pour voir ce que coûte un objet ou un build à partir de rien ; laissez-le activé pour voir ce qu’il vous faut encore.
-3. **Partez d’un préréglage.** **Modifier une copie**, changez une pièce, et les statistiques et le coût suivent.
+3. **Partez d’un build de départ.** **Modifier une copie**, changez une pièce, et les statistiques et le coût suivent.
 4. **Lisez aussi les arbres.** Les [Arbres d’objets](/wiki/06-Items/Item-Trees.md) montrent chaque sorte d’objet côte à côte, et le Livre de recettes en calcule le prix pour vous.

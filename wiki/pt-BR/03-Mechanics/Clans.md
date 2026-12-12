@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8243be21feee54c7 -->
+<!-- wiki-i18n source: 12324559ec5c9b0d -->
 <!-- wiki-i18n title: Clãs -->
 # Clãs {#clans}
 
@@ -8,7 +8,7 @@ Fundar um clã ou entrar em um permite reunir recursos, melhorar o banco compart
 
 - Todo clã tem uma **página do clã** que qualquer piloto do mundo dele pode abrir: nível, pilotos, Líder, descrição, link do Discord, requisitos, pontos somados e bônus ([A página do clã](#the-clan-page)). O Líder e os Vice-líderes a configuram em **Gestão** ([Gestão](#management)).
 - Um clã tem um **mundo** (o do fundador), só aceita pilotos desse mundo, e **o reset o dissolve junto com o tesouro**: pague o Tesouro da frota antes de a contagem regressiva acabar ([o reset](#the-wipe-disbands-every-clan)).
-- O Líder e os Vice-líderes escrevem [avisos](#clan-posts) para o clã inteiro, cada membro vê [em que mapa](#where-your-clan-mates-are) os outros voam, a janela [Quem está online](#who-is-online) (tecla **H**) convida para o seu grupo qualquer piloto do seu mundo, o Líder pode pagar um [bônus diário](#4-daily-bonus) do Tesouro da frota, e a aba [Registro](#fleet-log) conta ao clã o que aconteceu nele.
+- O Líder e os Vice-líderes escrevem [avisos](#clan-posts) para o clã inteiro, cada membro vê [em que mapa](#where-your-clan-mates-are) os outros voam, a janela [Quem está online](#who-is-online) (tecla **H** por padrão) convida para o seu grupo qualquer piloto do seu mundo, o Líder pode pagar um [bônus diário](#4-daily-bonus) do Tesouro da frota, e a aba [Registro](#fleet-log) conta ao clã o que aconteceu nele.
 - Em voo, o botão **Clã** (uma flâmula) da barra de ferramentas, no canto superior esquerdo, abre a **janela do clã**: a página do clã da estação numa janela sobre o jogo, com as mesmas abas, respostas e botões; a posição e o tamanho da janela são lembrados (jogo na versão 0.4.21 ou mais nova; [Invocar um Guardião](#calling-a-warden) diz o que muda em voo).
 - Uma guerra só termina se o outro clã concordar, e uma aliança ou um pacto termina na hora quando um dos dois clãs o cancela ([Diplomacia](#diplomacy)).
 - A cada dia, seu clã recebe uma [linha diária](#daily-line): quatro missões feitas em ordem (abater alienígenas, voar uma distância, em alguns dias derrubar chefes de enxame) e depois um [Guardião do clã](#clan-wardens), um chefe que você invoca e que só o seu clã pode ferir.
@@ -190,7 +190,7 @@ A coluna **Skylab** ao lado mostra onde está o [Skylab](/wiki/03-Mechanics/Skyl
 
 ## Quem está online {#who-is-online}
 
-O botão **Quem está online** na barra de ferramentas do sistema (no alto, à direita) ou a tecla **H** (reatribuível em Configurações › Controles) abre a janela **Pilotos online**.
+O botão **Quem está online** na barra de ferramentas do sistema (no alto, à direita) ou a tecla **H** (por padrão) (reatribuível em Configurações › Controles) abre a janela **Pilotos online**.
 
 - **Quem aparece.** Os pilotos que estão voando agora no **seu mundo**, menos você: Alpha, Beta e Gamma não se encontram. Um piloto cuja nave camuflada você não vê não aparece nem é contado. A janela mostra no máximo **100** linhas, primeiro os seus companheiros de clã, depois os níveis mais altos, depois por nome, e em cima o número real de pilotos online.
 - **O que uma linha mostra.** Nome, nível, corporação, tag do clã e símbolo de patente do piloto: o que o chat e as classificações já mostram. Nunca uma posição, um mapa ou o estado da nave. Um **nome dourado** significa que o piloto já apoiou o jogo com o Premium em algum momento, como no chat; uma **coroa dourada** depois do nome significa que o Premium dele está ativo agora.
@@ -543,6 +543,10 @@ A aba **Registro**, a última da janela do clã, é a história do próprio clã
 - **Diplomacia.** Cada aliança, pacto, guerra, cancelamento e pedido de fim de guerra, redigidos do lado do seu clã («Nossa frota fez uma aliança com [TAG] Name.»).
 
 ---
+
+## Pontuação do clã nos torneios {#clan-score-from-tournaments}
+
+Com a troca de classificação ligada, a **pontuação de PvP** de um clã deixa de ser a soma dos pontos de abate dos seus membros. Ela é a **pontuação de torneios** do clã na temporada, calculada só a partir de eventos de clã: pontos pela colocação de cada equipe, pelos confrontos vencidos e por cada rodada que seus pilotos venceram. A página do clã a mostra como **Pontuação de torneios**, e o placar de clãs ordena por **Torneios**. O Líder ou um oficial inscreve a equipe do clã em um evento ([Torneios](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Convidando um amigo {#bringing-a-friend}
 

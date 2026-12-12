@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Wipe-idővonal -->
 # Wipe-idővonal és szezonok {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Minden, ami alább áll, a wipe után is a tiéd.
 * **A küldetéseid állása.** A teljesített és a folyamatban lévő küldetések megmaradnak. A teljesítetteket újra megcsinálhatod, a teljes jutalmukért (a wipe-kor még futó Ismétlés elvész).
 * **A szólókapuk alkatrészei**, a garancia számlálója, valamint a pörgetésekre költött és a kapuk által visszafizetett összeg nyilvántartása ([Szólókapuk](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **A kinézeteid** (skinek, aurák és kipufogóeffektek), amelyek szintén nem tárgyak ([Kozmetika](/wiki/06-Items/Cosmetics.md)).
+* **A boosteridőd.** A megvett vagy kapott booster idő a fiókodon, nem tárgy, ezért a wipe nem nyúl hozzá.
 * **Ami a tranzittárolódban van**, lásd alább.
 
 A lőszer és a harci rakéták is megmaradnak, anélkül hogy a tároló kapacitásából használnának: minden harci rakétából legfeljebb **1 000**, minden lézerlőszer-fajtából legfeljebb **1 000 000** ([részletek](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a r
 * **A szezonbeli rangod.** Bekerül a szezonjaid előzményei közé (Szezon › Fejlődés) a vállalatod ranglistáján elfoglalt helyezéseddel, a rangpontjaid pedig újra nulláról indulnak ([friss pontok](#fresh-points)).
 * **A wipe-pontok forrásai**: az idegenek kilövései, valamint a küldetések és a Dormant Knowledge átvételei, hogy újra megszerezhesd őket ([Wipe-pontok szerzése](#earning-wipe-points)). A wipe-pontjaid és a buffjaid megmaradnak.
 * **Az idegenek kilövései.** Annak a wipe-nak számítanak, amelyben vagy, az összesített számaid pedig megmaradnak.
-* **Minden tárgy, amelyet nem tartanak meg**: nyersanyag, boosterek, tartalék felszerelés, lemezek, Cluster Chunkok és a többi. A Skylabod valamelyik moduljából kivett hajtómű vagy lézer ugyanolyan tartalék, mint a többi; amelyek még be vannak szerelve, megmaradnak. Amit a wipe előbb visszaad neked (lásd alább), az ugyanolyan tárgy, mint a többi.
+* **Minden tárgy, amelyet nem tartanak meg**: nyersanyag, tartalék felszerelés, lemezek, Cluster Chunkok és a többi. A Skylabod valamelyik moduljából kivett hajtómű vagy lézer ugyanolyan tartalék, mint a többi; amelyek még be vannak szerelve, megmaradnak. Amit a wipe előbb visszaad neked (lásd alább), az ugyanolyan tárgy, mint a többi.
+* **A Szezonbérlet.** Az új szezon a 0. szintről indul, megvett sávok nélkül. Amit a sávjaidon elértél, de nem vettél át, azt a wipe után elküldjük ([Szezonbérlet](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **A klánok.** Minden klán feloszlik a Flottakincstárával, a bejegyzéseivel, a szerződéseivel, a pontjaival és a bónuszszintjeivel együtt ([Klánok](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **A Chrono-Gate-darabok**: a kapu újra kezdődik, és újra megtalálod az alkatrészeit. Egy nyitott szólókapu-menet véget ér, és visszaadja az alkatrészeit; a szólókapuk alkatrészei, amelyek nálad vannak, megmaradnak ([Szólókapuk](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **A Skylab-expedíciód** véget ér: a folyamatban lévő út befejeződik, a Trófeaterem pedig kifizeti a kreditjét, a Thuliumját, a tapasztalatát és a becsületét, és kiürül ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

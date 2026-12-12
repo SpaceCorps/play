@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Temporadas e recompensas -->
 # Temporadas e recompensas {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ A patente que você tem no instante do reset paga:
 As patentes mais altas também recebem um **visual** ([Visuais da temporada](#season-looks)).
 
 Uma patente também paga **contêineres de espólio** conforme a categoria dela e um **título de temporada**.
+
+O [Passe de temporada](/wiki/03-Mechanics/Season-Pass.md) paga recompensas próprias ao longo da temporada, pelas missões que você voa, não pela sua patente.
 
 As recompensas são pagas **depois** dos tetos, então nunca são cortadas. Elas são pagas uma vez por reset.
 
@@ -102,6 +104,10 @@ A folha também oferece escolher o seu próximo mundo, caso você ainda não ten
 ## O histórico das suas temporadas {#season-history}
 
 **Temporada › Progresso** guarda uma linha para cada reset que você voou, a mais nova primeiro: o número e as datas da temporada, a sua patente e posição (12 / 88), os seus pontos PvE e, numa janela larga, os seus pontos PvP, níveis subidos e abates. Um clique numa linha abre o detalhe dela, com os créditos e o Thulium que você manteve e perdeu, as suas recompensas e os seus números, e **Abrir relatório** traz de volta o Relatório da temporada daquela temporada. Os resets anteriores a esta página aparecem como uma linha cada um, em “Resets anteriores”.
+
+## Temporadas da Arena {#arena-seasons}
+
+A temporada classificatória da Arena também termina com o reset, e também paga: um prêmio pelo melhor rank Competitivo que você tiver então, se terminou a classificação inicial. São créditos que crescem com o nível, um contêiner de saque a partir de Cataclysite e Quorvium e um título para o Leviathan, e vem somado às recompensas acima, sob tetos próprios. O Relatório da temporada mostra. Depois disso, sua pontuação volta metade do caminho até 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## Os tetos {#the-caps-and-your-rewards}
 

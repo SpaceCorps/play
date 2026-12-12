@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Linha do tempo do reset -->
 # Linha do tempo do reset e temporadas {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Tudo o que vem a seguir continua seu depois do reset.
 * **O seu progresso nas missões.** As missões concluídas e em andamento ficam. As concluídas podem ser refeitas pela recompensa completa (uma Repetição ainda em andamento no wipe é descartada).
 * **Suas peças dos portões solo**, a contagem da garantia e o registro do que você gastou em giros e do que os portões devolveram ([Portões solo](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Os seus visuais** (skins, auras e escapamentos), que também não são itens ([Cosméticos](/wiki/06-Items/Cosmetics.md)).
+* **Seu tempo de booster.** Um booster comprado ou recebido é tempo na sua conta, não um item, então o reset não mexe nele.
 * **O que está no seu Cache de Transporte**, mais abaixo.
 
 A munição e os foguetes de combate também são mantidos, sem usar capacidade do Cache: até **1.000** de cada foguete de combate e até **1.000.000** de cada tipo de munição de laser ([detalhes](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segur
 * **A sua patente da temporada.** Ela é registrada no histórico das suas temporadas (página Temporada › Progresso) com a sua posição no ranking da sua corporação, e os seus pontos de ranking recomeçam do zero ([pontos novos](#fresh-points)).
 * **As fontes de pontos de reset**: os abates de alienígenas e os resgates de missões e de Dormant Knowledge, para você poder ganhá-los de novo ([Como ganhar pontos de reset](#earning-wipe-points)). Os seus pontos de reset e os seus bônus ficam.
 * **Os abates de alienígenas.** Contam para o reset em que você está, e os seus números totais ficam.
-* **Todo item que não é mantido**: recursos, boosters, equipamento reserva, placas, Cluster Chunks e o resto. Um motor ou laser que você retirou de um módulo do seu Skylab é um reserva como qualquer outro; os que continuam montados são mantidos. O que o reset devolve primeiro (veja abaixo) é um item como qualquer outro.
+* **Todo item que não é mantido**: recursos, equipamento reserva, placas, Cluster Chunks e o resto. Um motor ou laser que você retirou de um módulo do seu Skylab é um reserva como qualquer outro; os que continuam montados são mantidos. O que o reset devolve primeiro (veja abaixo) é um item como qualquer outro.
+* **O Passe de temporada.** A nova temporada começa no nível 0, sem pistas compradas. O que você alcançou nas suas pistas e não resgatou é enviado depois do reset ([Passe de temporada](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Os clãs.** Todo clã é dissolvido, com o Tesouro da frota, os avisos, os tratados, os pontos e os níveis de bônus dele ([Clãs](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **As peças do Chrono-Gate**: o portão recomeça, e você encontra as peças dele de novo. Uma partida aberta de um portão solo termina e devolve as peças dela; as peças dos portões solo que você tem ficam ([Portões solo](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **A sua expedição do Skylab** termina: uma viagem em andamento acaba, e a Baía de troféus paga os créditos, o Thulium, a experiência e a honra e é esvaziada ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

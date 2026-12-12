@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ In Alpha-Stärke hat er **{{guide:vitals.hull@Davidski}} Hülle**, **{{guide:vit
 - **Er schießt zurück.** Wer ihn trifft, wird sein Ziel: Er fliegt auf den ersten seiner Angreifer zu, den er erreichen kann, feuert seine Salve und lässt zehn Sekunden nach dem letzten Treffer von ihm ab. Lässt man ihn eineinhalb Minuten in Ruhe, ist er wieder ganz (sein Schild lädt nach 15 Sekunden nach, seine Hülle regeneriert 2 % pro Sekunde ab 30 Sekunden nach dem letzten Treffer).
 - **Gezielt auf ihn feuern.** Ein Doppelklick eröffnet nicht das Feuer auf ihn, wie bei dem Schiff eines Konzernpiloten: Wähle ihn aus und nutze dann die Angriffstaste oder einen Munitionsplatz.
 - **Konzernpiloten halten sich heraus**: Wie jedes Schwarmschiff geht er sie nichts an.
+- **Solange das Winter-Event läuft, ist er Santa Davidski.** Sein Schiff ist rot mit weißen Akzenten, und vier Rentiere fliegen mit ihm. Sie greifen niemanden an, bis er oder eines von ihnen getroffen wird; dann gehen alle vier auf den Piloten los, der zuerst getroffen hat. Sie zahlen nichts und lassen nichts fallen, und seine eigene Auszahlung und seine Grenzen ändern sich nicht. Ein einzelner Pilot gewinnt diesen Kampf nicht: Bringt eine Crew mit.
 
 ### Zerstört {#destroyed}
 

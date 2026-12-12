@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Statistiche -->
 # Statistiche {#statistics}
 
@@ -51,6 +51,10 @@ L’Albo d’oro (qui e nella pagina Classifiche) elenca i migliori cinquanta pi
 ## Il tuo profilo {#your-profile}
 
 Il profilo di un pilota, che ogni pilota connesso può aprire, mostra sotto i riquadri degli abbattimenti quanti alieni e quanti piloti ha distrutto **in questo reset**, e una striscia con il suo risultato in ogni reset concluso (**R2 #41 PvE · Capitano**: il suo posto nell’elenco PvE di tutti i piloti e il suo grado). Questo è tutto ciò che il profilo dice dei reset passati. Le tue perdite, i colpi, la distanza percorsa, i settori, il tempo di gioco per reset e l’onore perso sono privati: solo tu li vedi.
+
+## Replay e archivio PvP {#replays-and-the-pvp-archive}
+
+Finché il server ha l’[Arena](/wiki/03-Mechanics/Arena.md) aperta, la pagina Statistiche ha una scheda **Replay**: le tue partite recenti e una casella che apre qualsiasi replay con il suo codice ([Replay](/wiki/03-Mechanics/Replays.md)). Con il cambio di classifica attivo, la classifica PvP dell’Albo d’oro è l’**archivio** dell’ultima classifica a punti uccisione: ha l’etichetta **Punti PvP (archivio)** e non cambia più ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## Il Registro {#the-logbook}
 

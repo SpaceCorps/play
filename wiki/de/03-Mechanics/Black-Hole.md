@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Schwarzes Loch -->
 # Das Schwarze Loch {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 Genau in der Mitte von Gefahrensektor 4 (`DS-4`, dem Zentrum der PvP-Zone) hängt ein Schwarzes Loch im Dunkel. Es ist in jeder Welt (Alpha, Beta und Gamma) dasselbe, an jedem Tag der Saison, auch während des Friedensprotokolls. Es nimmt sich, was ihm zu nahe kommt, und gibt nur eines zurück: [Dark Matter](#dark-matter), für eine N.I.K.E.-Rakete, die hineingeschossen wird. Den ganzen Weg, von der Forschung bis zur Plate, beschreibt [Dark Matter und Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). In den letzten 72 Stunden vor dem [Universums-Wipe](/wiki/03-Mechanics/Wipe-Timeline.md) jeder Saison wächst es auf das 1,8-Fache seiner Größe ([Vor dem Wipe wächst es](#growing-before-the-wipe)); alles andere auf dieser Seite gilt für seine normale Größe.
+
+Während des Winter-Events wird das Schwarze Loch als riesiger Schneeball dargestellt. Nur sein Bild ändert sich: Sog, Strahlung, Ringe, Warnungen und der Punkt ohne Wiederkehr sind die des Schwarzen Lochs, genau wie auf dieser Seite beschrieben.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

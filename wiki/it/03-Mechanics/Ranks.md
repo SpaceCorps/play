@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Gradi -->
 # Gradi {#ranks}
 
@@ -202,6 +202,10 @@ Apri **Pilota › Corporazione**. La sua sezione **Classifica della corporazione
 
 - Quando raggiungi un nuovo grado migliore ricevi una notifica («Promozione: Sergente senior») e un suono breve e discreto. «Migliore» significa il miglior grado che ti è stato comunicato dall’ultima volta che hai iniziato un volo: se scendi di una gradazione e la riconquisti, non c’è un secondo messaggio. Un grado che hai ottenuto mentre eri via ti viene comunicato una volta, al tuo prossimo accesso. Una discesa non viene mai comunicata.
 - Da **Maggiore junior** in su, una promozione compare anche nella scheda **Sistema** della chat per i piloti della tua corporazione che volano nel tuo mondo: «Nova ha ottenuto la promozione a Maggiore junior.» La corporazione lo sente solo quando ti hanno fatto salire i tuoi punti PvE; se il tuo grado è salito perché altri piloti hanno lasciato la classifica, ricevi la tua notifica e nessun altro viene avvisato.
+
+## Ranghi dell’Arena {#arena-ranks}
+
+I ranghi di questa pagina sono i tuoi ranghi di **compagnia**, fatti di punti PvE. L’Arena ha una scala sua, da **Velkonite** a **Leviathan**, che viene dalla tua valutazione nella coda Competitiva e ricomincia a ogni stagione ([Ranked](/wiki/03-Mechanics/Ranked.md)). Le due non si mescolano: una partita dell’Arena non cambia mai i tuoi punti PvE né il tuo rango di compagnia.
 
 ## Gradi e reset {#ranks-and-the-wipe}
 

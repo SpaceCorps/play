@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Competenze del pilota -->
 # Competenze del pilota {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; competenze; competenze del pilota; albero delle competenze; esperienza; salire di livello; statistiche; attributi; massa; tenacia; riflessi; istinto; tecnica laser; tecnica dei razzi; antimateria; mira; sabotaggio; evasione; tattica; tecnica antiradiazioni; teoria dei propulsori; scienza; estrazione; logistica; fabbricazione; commercio; limite orario; stiva; shields tech; shield absorption; tecnologia degli scudi -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; competenze; competenze del pilota; albero delle competenze; esperienza; salire di livello; statistiche; attributi; massa; tenacia; riflessi; istinto; tecnica laser; tecnica dei razzi; antimateria; mira; sabotaggio; evasione; tattica; tecnica antiradiazioni; teoria dei propulsori; scienza; estrazione; logistica; fabbricazione; commercio; limite orario; stiva; shields tech; shield absorption; tecnologia degli scudi; bivio; bivi di competenza; totali -->
 
-Il tuo pilota ha un **albero delle competenze**: un insieme di statistiche che salgono di livello in base a quello che fai. Combatti, e salgono la tua Tecnica laser e la tua Tenacia; raccogli dal tuo Skylab, e sale la tua Estrazione. Ogni livello dà un piccolo bonus permanente a qualcosa che già fai, e non si spende né si sceglie nulla: non ci sono punti da assegnare e niente da azzerare. Fai salire ciò che usi.
+Il tuo pilota ha un **albero delle competenze**: un insieme di statistiche che salgono di livello in base a quello che fai. Combatti, e salgono la tua Tecnica laser e la tua Tenacia; raccogli dal tuo Skylab, e sale la tua Estrazione. Ogni livello dà un piccolo bonus permanente a qualcosa che già fai. Non ci sono punti da assegnare: l’unica cosa che scegli è un [bivio di competenza](#skill-forks) a certi livelli. Fai salire ciò che usi.
 
 L’albero è **tuo**, non di una nave. Ogni nave che piloti ha i tuoi livelli, anche una nave che comprerai domani, e i livelli si conservano attraverso ogni reset ([cosa si conserva](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Un pilota nuovo non è a piena forza. Al livello 1 un laser e un razzo fanno men
 
 ## Le statistiche {#the-stats}
 
-Le statistiche sono di due tipi. Gli **attributi** (Massa, Tenacia, Riflessi e Istinto) sono le basi di un pilota. Le **competenze** sono in cinque gruppi, e ciascuna è governata da un attributo, che le tabelle nominano tra parentesi: l’XP di una competenza alimenta anche il suo attributo, e un attributo alto allena più in fretta le sue competenze ([come si paga l’XP](#how-xp-is-paid)). I nomi sono quelli della pagina Competenze del pilota del gioco.
+Le statistiche sono di due tipi. Gli **attributi** (Massa, Tenacia, Riflessi e Istinto) sono le basi di un pilota. Le **competenze** sono in cinque gruppi, e ciascuna è governata da un attributo, che le tabelle nominano tra parentesi: l’XP di una competenza alimenta anche il suo attributo, e un attributo alto allena più in fretta le sue competenze ([come si paga l’XP](#how-xp-is-paid)). I nomi sono quelli della pagina Competenze del pilota del gioco. I quattro attributi alimentano anche il tuo Flux: la media dei loro livelli stabilisce quanto è grande la tua riserva di Flux e quanto in fretta si ricarica.
 
 Le tabelle danno ogni bonus al livello 1 e all’ultimo livello; tra i due un bonus cresce in linea retta. Un **fattore** moltiplica un numero: uno sopra 1 lo rende più grande, uno sotto 1 più piccolo. La maggior parte dei bonus cambia una cifra della tua nave, e il suggerimento di una cifra che una competenza ha mosso ha una riga che dice quanto ne viene dalle tue competenze.
 
@@ -202,6 +202,55 @@ Un livello costa più XP del precedente, di una quota fissa, quindi i primi live
 
 <!-- skills-curve:end -->
 
+## Bivi di competenza {#skill-forks}
+
+A certi livelli una statistica offre un **bivio**: la scelta tra due piccoli bonus extra, il lato A e il lato B. Il bonus si aggiunge a ciò che i livelli della statistica danno già e non sostituisce nulla. I bivi sono tuoi, come i livelli: valgono su ogni nave e un wipe non li tocca.
+
+Li scegli nella pagina **Competenze del pilota**. Apri una statistica e i suoi bivi sono nei dettagli, oppure premi **Prossimo da scegliere** sulla scheda sopra il foglio. La stessa scheda somma le tue scelte, divise in totali di combattimento ed economia. Scegli con la nave attraccata: in volo una scelta o un cambio vengono rifiutati, e una nave prende i tuoi bivi al decollo.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Traguardi**: Un bivio si apre quando una statistica raggiunge il livello 25 / 50 / 75 / 100: 4 bivi per statistica, 84 in tutto
+- **Scegliere**: Gratis. Scegli il lato A o il lato B, e la scelta resta finché non la cambi
+- **Cambiare una scelta**: Costa i crediti o il Thulium della tabella qui sotto, una volta per ogni cambio; mai soldi veri
+- **Cambi gratuiti**: Quando i bivi arrivano, un cambio può essere gratis per 7 giorni. La pagina lo dice finché è così
+
+| Traguardo | Crediti | Thulium |
+| :--- | ---: | ---: |
+| Livello 25 | 100.000 | 20 |
+| Livello 50 | 400.000 | 80 |
+| Livello 75 | 900.000 | 180 |
+| Livello 100 | 1.600.000 | 320 |
+
+| Statistica | Lato A | Lato B |
+| :--- | :--- | :--- |
+| **Massa** | +2% scafo massimo | +5% dimensione della stiva (Ancora senza effetto) |
+| **Tenacia** | -1% danni subiti | +1% scudo massimo |
+| **Riflessi** | -2% ricarica delle abilità | +3% rigenerazione di Flux |
+| **Istinto** | +0,5 pt probabilità di bottino | +2% XP dalle uccisioni |
+| **Tecnica laser** | +2% danno laser | +1,5% probabilità di colpire con il laser |
+| **Tecnica dei razzi** | +2% danno dei razzi | -3% tempo di ricarica dei razzi |
+| **Antimateria** | +5% Dark Matter | +1% probabilità di Dark Matter doppia |
+| **Mira** | +4% gittata di lancio delle Mine | +2% munizioni speciali |
+| **Sabotaggio** | +3% danno di veleni e mine | +5% durata del veleno |
+| **Evasione** | +0,75% schivata | +4% velocità per 2 s dopo una schivata |
+| **Tattica** | +2% durata delle abilità | -3% costi di Flux |
+| **Tecnologia degli scudi** | +0,5 pt assorbimento scudo | +2% ricarica dello scudo |
+| **Guarigione** | +2% potenza di riparazione | +3% cure ad altre navi |
+| **Furtività** | -4% ricarica dell’occultamento | +2% danno di Ambush |
+| **Tecnica antiradiazioni** | -4% dose di radiazioni | +2% danno nelle radiazioni |
+| **Teoria dei propulsori** | +1% velocità | +3% durata di Afterburner |
+| **Scienza** | +3% punti scienza per carburante | -3% tempo di ricerca |
+| **Estrazione** | +3% produzione dello Skylab | +4% probabilità di risorsa rara |
+| **Logistica** | +4% capacità della banca | +3% capacità dei collettori |
+| **Fabbricazione** | -3% tempo di fabbricazione | +2% probabilità di fabbricazione doppia |
+| **Commercio** | -1,5% prezzi del Negozio | -2% costi dell’Asta |
+
+<!-- skills-forks:end -->
+
+Alcuni lati non hanno ancora nulla da cambiare. Puoi sceglierli lo stesso e la scelta viene salvata, ma per ora non fanno niente. La tabella e la pagina li segnano con **Ancora senza effetto**.
+
 ## La pagina Competenze del pilota {#the-pilot-skills-page}
 
 La pagina **Competenze del pilota** è una pagina della stazione, la prima scheda della riga **Pilota** nella barra laterale. È un foglio di tutto l’albero: gli attributi e i cinque gruppi di competenze sono **schede** affiancate (tre su uno schermo largo, meno su uno stretto; quando il foglio ha spazio per quattro colonne, le sei competenze di Combattimento stanno su due colonne dentro la loro scheda). Una competenza è una riga con un’icona su una tessera a sinistra, il suo nome e il suo livello in un **anello** al bordo destro che si riempie man mano che cresce l’XP del livello. La tessera e l’anello portano il colore dell’attributo che governa la competenza (Massa verde, Tenacia blu, Riflessi oro, Istinto viola), così l’albero si legge dai colori. Una competenza che non ha ancora guadagnato XP è grigia, con un trattino al posto del livello in un anello vuoto (Tecnica laser e Tecnica dei razzi mostrano sempre il loro). Fermati con il puntatore su una riga per vedere cosa fa la competenza, quale attributo la governa o quali competenze allena, il suo XP e cosa la fa crescere; nel frattempo si illumina l’attributo che la governa, o le competenze che allena.
@@ -213,6 +262,7 @@ In volo lo stesso foglio è la finestra **Competenze del pilota**. Aprila con il
 ## Cosa si conserva {#what-is-kept}
 
 - **Attraverso ogni reset.** L’albero è parte del tuo account: un reset non cambia alcun livello né alcuna XP, e il Deposito di trasporto non c’entra nulla ([Cosa conservi](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **I tuoi bivi.** Un wipe conserva ogni scelta, e anche una nave comprata in seguito li prende. Su un server regionale la tua nave vola con le scelte fatte a casa. Eliminare un account li elimina.
 - **Sui server regionali.** L’XP che guadagni volando su Singapore o US East viene aggiunta alle tue competenze quando torni a casa, comprese le statistiche usate lì per la prima volta, e il limite orario che hai consumato lì viene con te. La pagina Competenze del pilota di un pilota che vola lì legge i numeri del server regionale, con l’XP che la sua nave ha guadagnato dall’ultimo salvataggio. Che cos’altro funziona su un server regionale è descritto in [Server](/wiki/03-Mechanics/Servers.md).
 - **Fino all’eliminazione dell’account.** Eliminare un account elimina i suoi livelli.
 

@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Pilotfärdigheter -->
 # Pilotfärdigheter {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; färdigheter; pilotfärdigheter; färdighetsträd; erfarenhet; nivåhöjning; värden; attribut; tyngd; seghet; reflexer; instinkt; laserteknik; raketteknik; antimateria; skytte; undanmanöver; taktik; strålningsteknik; thrusterteori; vetenskap; utvinning; logistik; tillverkning; handel; mjuk gräns; lastrum; shields tech; shield absorption; sköldteknik -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; färdigheter; pilotfärdigheter; färdighetsträd; erfarenhet; nivåhöjning; värden; attribut; tyngd; seghet; reflexer; instinkt; laserteknik; raketteknik; antimateria; skytte; undanmanöver; taktik; strålningsteknik; thrusterteori; vetenskap; utvinning; logistik; tillverkning; handel; mjuk gräns; lastrum; shields tech; shield absorption; sköldteknik; förgrening; färdighetsförgreningar; summor -->
 
-Din pilot har ett **färdighetsträd**: en uppsättning värden som stiger i nivå av det du gör. Strid, och din Laserteknik och din Seghet stiger; samla in från din Skylab, och din Utvinning stiger. Varje nivå ger en liten permanent buff på något du redan gör, och inget spenderas eller väljs: det finns inga poäng att fördela och inget att nollställa. Du höjer det du använder.
+Din pilot har ett **färdighetsträd**: en uppsättning värden som stiger i nivå av det du gör. Strid, och din Laserteknik och din Seghet stiger; samla in från din Skylab, och din Utvinning stiger. Varje nivå ger en liten permanent buff på något du redan gör. Det finns inga poäng att fördela: det enda du väljer är en [färdighetsförgrening](#skill-forks) på vissa nivåer. Du höjer det du använder.
 
 Trädet tillhör **dig**, inte ett skepp. Varje skepp du flyger har dina nivåer, ett skepp du köper i morgon också, och nivåerna behålls genom varje wipe ([vad som behålls](#what-is-kept)).
 
@@ -40,7 +40,7 @@ En ny pilot är inte på full styrka. På nivå 1 gör en laser och en raket min
 
 ## Värdena {#the-stats}
 
-Värdena är av två slag. **Attributen** (Tyngd, Seghet, Reflexer och Instinkt) är en pilots grunder. **Färdigheterna** finns i fem grupper, och varje färdighet styrs av ett attribut, som tabellerna nämner inom parentes: en färdighets XP matar också dess attribut, och ett högt attribut tränar sina färdigheter snabbare ([hur XP betalas](#how-xp-is-paid)). Namnen är de på sidan Pilotfärdigheter i spelet.
+Värdena är av två slag. **Attributen** (Tyngd, Seghet, Reflexer och Instinkt) är en pilots grunder. **Färdigheterna** finns i fem grupper, och varje färdighet styrs av ett attribut, som tabellerna nämner inom parentes: en färdighets XP matar också dess attribut, och ett högt attribut tränar sina färdigheter snabbare ([hur XP betalas](#how-xp-is-paid)). Namnen är de på sidan Pilotfärdigheter i spelet. De fyra attributen matar också din Flux: medelvärdet av deras nivåer avgör hur stor din Flux-reserv är och hur snabbt den fylls på.
 
 Tabellerna anger varje buff på nivå 1 och på sista nivån; däremellan växer en buff i rät linje. En **faktor** multiplicerar ett tal: en över 1 gör det större, en under 1 mindre. De flesta buffar ändrar ett tal på ditt skepp, och verktygstipset för ett tal som en färdighet har flyttat har en rad som säger hur mycket av det som kommer från dina färdigheter.
 
@@ -202,6 +202,55 @@ En nivå kostar mer XP än den förra, med en fast andel, så de första nivåer
 
 <!-- skills-curve:end -->
 
+## Färdighetsförgreningar {#skill-forks}
+
+På vissa nivåer erbjuder ett värde en **förgrening**: ett val mellan två små extrabonusar, sida A och sida B. Bonusen läggs till det som värdets nivåer redan ger och ersätter inget av det. Förgreningarna är dina liksom nivåerna: de gäller i alla skepp, och en wipe rör dem inte.
+
+Du väljer dem på sidan **Pilotfärdigheter**. Öppna ett värde så står dess förgreningar bland detaljerna, eller tryck på **Nästa att välja** på kortet ovanför bladet. Samma kort lägger ihop dina val, uppdelade i stridssummor och ekonomisummor. Välj medan skeppet är dockat: ett val eller en ändring nekas under flygning, och ett skepp tar dina förgreningar när det lyfter.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Milstolpar**: En förgrening öppnas när ett värde når nivå 25 / 50 / 75 / 100: 4 förgreningar per värde, 84 totalt
+- **Att välja**: Gratis. Du väljer sida A eller sida B, och ditt val gäller tills du ändrar det
+- **Att ändra ett val**: Kostar krediterna eller Thulium i tabellen nedan, en gång per ändring; aldrig riktiga pengar
+- **Gratis ändringar**: När förgreningarna är nya kan en ändring vara gratis i 7 dagar. Sidan säger det så länge det gäller
+
+| Milstolpe | Krediter | Thulium |
+| :--- | ---: | ---: |
+| Nivå 25 | 100 000 | 20 |
+| Nivå 50 | 400 000 | 80 |
+| Nivå 75 | 900 000 | 180 |
+| Nivå 100 | 1 600 000 | 320 |
+
+| Värde | Sida A | Sida B |
+| :--- | :--- | :--- |
+| **Tyngd** | +2 % maximalt skrov | +5 % lastrummets storlek (Ingen effekt än) |
+| **Seghet** | −1 % skada du tar | +1 % maximal sköld |
+| **Reflexer** | −2 % förmågornas nedkylningstid | +3 % Flux-återhämtning |
+| **Instinkt** | +0,5 p bytessannolikhet | +2 % XP från nedskjutningar |
+| **Laserteknik** | +2 % laserskada | +1,5 % laserträffchans |
+| **Raketteknik** | +2 % raketskada | −3 % laddningstid för raketer |
+| **Antimateria** | +5 % Dark Matter | +1 % chans till dubbel Dark Matter |
+| **Skytte** | +4 % kastlängd för Mine | +2 % specialammunition |
+| **Sabotage** | +3 % gift- och minskada | +5 % giftets varaktighet |
+| **Undanmanöver** | +0,75 % undanmanöver | +4 % fart i 2 s efter en undanmanöver |
+| **Taktik** | +2 % förmågornas varaktighet | −3 % Flux-kostnad |
+| **Sköldteknik** | +0,5 p sköldabsorption | +2 % sköldåterladdning |
+| **Läkning** | +2 % reparationsstyrka | +3 % läkning på andra skepp |
+| **Smygande** | −4 % kamouflagets uppladdningstid | +2 % Ambush-skada |
+| **Strålningsteknik** | −4 % stråldos | +2 % skada inne i strålning |
+| **Thrusterteori** | +1 % fart | +3 % varaktighet för Afterburner |
+| **Vetenskap** | +3 % forskningspoäng per bränsle | −3 % forskningstid |
+| **Utvinning** | +3 % Skylab-produktion | +4 % chans till sällsynta resurser |
+| **Logistik** | +4 % bankens kapacitet | +3 % samlarnas kapacitet |
+| **Tillverkning** | −3 % tillverkningstid | +2 % chans till dubbel tillverkning |
+| **Handel** | −1,5 % priser i Butiken | −2 % avgifter på Auktionen |
+
+<!-- skills-forks:end -->
+
+Vissa sidor har inget att ändra än. Du kan ändå välja dem och ditt val sparas, men tills vidare gör de ingenting. Tabellen och sidan märker dem **Ingen effekt än**.
+
 ## Sidan Pilotfärdigheter {#the-pilot-skills-page}
 
 Sidan **Pilotfärdigheter** är en sida i stationen, den första fliken på raden **Pilot** i sidofältet. Den är ett blad över hela trädet: attributen och de fem grupperna av färdigheter är **kort** som ligger bredvid varandra (tre på en bred skärm, färre på en smal; när bladet har plats för fyra kolumner står Strids sex färdigheter i två kolumner inne i sitt kort). En färdighet är en rad med en symbol på en bricka till vänster, dess namn och dess nivå i en **ring** vid högra kanten som fylls på i takt med att nivåns XP växer. Brickan och ringen har färgen hos det attribut som styr färdigheten (Tyngd grön, Seghet blå, Reflexer guld, Instinkt violett), så trädet går att läsa av på färgerna. En färdighet som ännu inte har tjänat någon XP är grå, med ett streck som nivå i en tom ring (Laserteknik och Raketteknik visar alltid sin nivå). Håll pekaren över en rad för att se vad färdigheten gör, vilket attribut som styr den eller vilka färdigheter den tränar, dess XP och vad som får den att växa; under tiden lyser det attribut som styr den, eller de färdigheter den tränar, upp.
@@ -213,6 +262,7 @@ I flykten är samma blad fönstret **Pilotfärdigheter**. Öppna det med knappen
 ## Vad som behålls {#what-is-kept}
 
 - **Genom varje wipe.** Trädet är en del av ditt konto: en wipe ändrar ingen nivå och ingen XP, och Transportförrådet har inget med det att göra ([Vad du behåller](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Dina förgreningar.** En wipe behåller varje val, och ett skepp du köper senare får dem också. På en regional server flyger ditt skepp med valen du gjorde hemma. Raderas ett konto raderas de.
 - **På de regionala servrarna.** Den XP du tjänar när du flyger på Singapore eller US East läggs till dina färdigheter när du kommer hem, ett värde du använde där för första gången inräknat, och den timgräns du förbrukade där följer med dig. Sidan Pilotfärdigheter för en pilot som flyger där läser den regionala serverns tal, med den XP skeppet har tjänat sedan sin senaste sparning. Vad som mer fungerar på en regional server står i [Servrar](/wiki/03-Mechanics/Servers.md).
 - **Tills kontot raderas.** Att radera ett konto raderar dess nivåer.
 

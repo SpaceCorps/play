@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: Statistik -->
 # Statistik {#statistics}
 
@@ -51,6 +51,10 @@ Die Ruhmeshalle (hier und auf der Seite Ranglisten) listet die besten fünfzig P
 ## Dein Profil {#your-profile}
 
 Das Profil eines Piloten, das jeder angemeldete Pilot öffnen kann, zeigt unter den Kacheln für Abschüsse, wie viele Aliens und Piloten er **in diesem Wipe** zerstört hat, und einen Streifen mit seinem Ergebnis in jedem beendeten Wipe (**W2 #41 PvE · Captain**: sein Platz auf der PvE-Liste aller Piloten und sein Rang). Mehr sagt das Profil über frühere Wipes nicht. Deine Verluste, Schüsse, geflogene Strecke, Sektoren, Spielzeit je Wipe und verlorene Ehre sind privat: nur du siehst sie.
+
+## Wiederholungen und das PvP-Archiv {#replays-and-the-pvp-archive}
+
+Solange der Server die [Arena](/wiki/03-Mechanics/Arena.md) offen hat, hat die Statistikseite einen Reiter **Wiederholungen**: deine letzten Kämpfe und ein Feld, das jede Wiederholung über ihren Code öffnet ([Wiederholungen](/wiki/03-Mechanics/Replays.md)). Bei eingeschalteter Ranglistenumstellung ist die PvP-Liste der Ruhmeshalle das **Archiv** der letzten Abschusspunkte-Rangliste: Sie heißt **PvP-Punkte (Archiv)** und ändert sich nicht mehr ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
 
 ## Das Logbuch {#the-logbook}
 

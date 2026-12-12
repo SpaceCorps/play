@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Cronología del reinicio -->
 # Cronología del reinicio y temporadas {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Todo lo que sigue es tuyo después del reinicio.
 * **Tu progreso de misiones.** Las misiones terminadas y en curso se quedan. Las terminadas se pueden volver a hacer por su recompensa completa (una Repetición que sigue en curso durante el wipe se descarta).
 * **Tus piezas de las puertas en solitario**, la cuenta de la garantía y el registro de lo que gastaste en giros y de lo que las puertas devolvieron ([Puertas en solitario](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Tus aspectos** (skins, auras y estelas de escape), que tampoco son objetos ([Cosméticos](/wiki/06-Items/Cosmetics.md)).
+* **Tu tiempo de potenciador.** Un potenciador comprado o recibido es tiempo en tu cuenta, no un objeto, así que el reinicio no lo toca.
 * **Lo que hay en tu Alijo de Transporte**, más abajo.
 
 La munición y los cohetes de combate también se conservan, sin usar capacidad del Alijo: hasta **1.000** de cada cohete de combate y hasta **1.000.000** de cada tipo de munición láser ([detalles](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro
 * **Tu rango de la temporada.** Se anota en el historial de tus temporadas (página Temporada › Progreso) junto con tu puesto en la clasificación de tu corporación, y tus puntos de clasificación vuelven a empezar de cero ([puntos nuevos](#fresh-points)).
 * **Las fuentes de puntos de reinicio**: los derribos de alienígenas y las reclamaciones de misiones y de Dormant Knowledge, para que puedas ganarlos otra vez ([Cómo ganar puntos de reinicio](#earning-wipe-points)). Tus puntos de reinicio y tus mejoras se quedan.
 * **Los derribos de alienígenas.** Se cuentan para el reinicio en el que estás, y tus cifras totales se quedan.
-* **Todo objeto que no se conserva**: recursos, potenciadores, equipo de repuesto, placas, Cluster Chunks y el resto. Un motor o un láser que hayas sacado de un módulo de tu Skylab es un repuesto como cualquier otro; los que siguen montados se conservan. Lo que el reinicio te devuelve primero (véase más abajo) es un objeto como cualquier otro.
+* **Todo objeto que no se conserva**: recursos, equipo de repuesto, placas, Cluster Chunks y el resto. Un motor o un láser que hayas sacado de un módulo de tu Skylab es un repuesto como cualquier otro; los que siguen montados se conservan. Lo que el reinicio te devuelve primero (véase más abajo) es un objeto como cualquier otro.
+* **El Pase de temporada.** La temporada nueva empieza en el nivel 0 sin carriles comprados. Lo que alcanzaste en tus carriles y no reclamaste se te envía después del reinicio ([Pase de temporada](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Los clanes.** Todos los clanes se disuelven, con su Tesoro de la flota, sus avisos, sus tratados, sus puntos y sus niveles de mejora ([Clanes](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **Las piezas del Chrono-Gate**: la puerta vuelve a empezar y vuelves a encontrar sus piezas. Una partida abierta de una puerta en solitario termina y te devuelve sus piezas; las piezas que tengas de las puertas en solitario se conservan ([Puertas en solitario](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Tu expedición del Skylab** termina: un viaje en curso se acaba y la Bahía de trofeos paga sus créditos, su Thulium, su experiencia y su honor y se vacía ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Cosmetici -->
 # Cosmetici {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; aspetto; livrea; guardaroba; scia -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; aspetto; livrea; guardaroba; scia -->
 
 Un **look** è ciò che indossa la tua nave. Ha quattro parti: una **skin** (la vernice dello scafo), un’**aura** (un morbido bagliore e un anello di luce attorno alla nave), una **scia** (il colore e la forma della scia dietro i motori) e la **livrea** dei tuoi droni. Un look è solo per bellezza: non dà danno, scafo né velocità, non occupa uno slot e non cambia nulla di ciò che un colpo può raggiungere.
 
 > [!NOTE]
-> **I look non si possono comprare.** Il reset assegna i look di stagione dei gradi più alti ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Alcuni look si trovano nell’[Archivio cromatico (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), un contenitore; gli altri li rilascia un admin. Quando un admin ti dà un look te lo dice un avviso e suona un morbido tocco; un look che vinci nel contenitore compare sulla sua scheda del risultato.
+> **Nessun look si vende da solo.** Il [Pass stagionale](/wiki/03-Mechanics/Season-Pass.md) ha dei look nelle corsie a pagamento. Il reset assegna i look di stagione dei gradi più alti ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Alcuni look si trovano nell’[Archivio cromatico (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), un contenitore; gli altri li rilascia un admin. Quando un admin ti dà un look te lo dice un avviso e suona un morbido tocco; un look che vinci nel contenitore compare sulla sua scheda del risultato.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Un **look** è ciò che indossa la tua nave. Ha quattro parti: una **skin** (la 
 
 ## Skin {#skins}
 
-Una skin è uno schema di vernice fatto a partire dallo scafo stesso della nave: le sue linee dei pannelli, i numeri e le strisce restano, cambiano solo i colori. È per un **modello di nave**, e la stessa skin la indossano tutte le tue navi di quel modello e ogni [design](/wiki/03-Mechanics/Ship-Designs.md) ricavato da esso; una conversione mantiene il look. Il Protos non ha ancora una skin, il Kitefin, l’Ostirion e il Nomad hanno una collezione, e le quattro navi che costruisci all’Assemblaggio e la Miyuki le hanno tutte e undici. Una skin della Miyuki è indossata da tutti i suoi cinque livelli.
+Una skin è uno schema di vernice fatto a partire dallo scafo stesso della nave: le sue linee dei pannelli, i numeri e le strisce restano, cambiano solo i colori. È per un **modello di nave**, e la stessa skin la indossano tutte le tue navi di quel modello e ogni [design](/wiki/03-Mechanics/Ship-Designs.md) ricavato da esso; una conversione mantiene il look. Il Protos non ha ancora una skin, il Kitefin, l’Ostirion e il Nomad hanno una collezione, e le quattro navi che costruisci all’Assemblaggio e la Miyuki le hanno tutte e undici; a queste si aggiungono le due collezioni dell’Evento invernale, per tutte e otto le navi (vedi «Look dell’Evento invernale»). Una skin della Miyuki è indossata da tutti i suoi cinque livelli.
 
 Le skin appartengono al tuo **account**, non a una nave, e restano attraverso il [reset](/wiki/03-Mechanics/Wipe-Timeline.md); le tue navi indossano ciò che indossavano.
 
@@ -48,7 +48,7 @@ Ogni collezione ha una livrea per i tuoi droni negli stessi colori, e un Master 
 
 ## Aura e scia {#aura-and-exhaust}
 
-Un’**aura** e una **scia** hanno ciascuna un **colore** e un **effetto**. Il colore è uno di 24, la stessa lista per entrambe; l’effetto è la forma e il movimento. Il Guardaroba ha una scheda per ciascuna.
+Un’**aura** e una **scia** hanno ciascuna un **colore** e un **effetto**. Il colore è uno di 24 (l’Evento invernale ne aggiunge tre: vedi «Look dell’Evento invernale»), la stessa lista per entrambe; l’effetto è la forma e il movimento. Il Guardaroba ha una scheda per ciascuna.
 
 ### I 24 colori {#the-24-colours}
 
@@ -98,6 +98,19 @@ Gli otto colori comuni sono inclusi nello slot: ce l’hanno tutti i piloti. Ion
 Un’aura resta dentro l’anello che segna un aggancio e viene disegnata sotto tutto il resto attorno a una nave. Il suo anello di luce è sottile, ha il colore dell’aura e un arco brillante che lo percorre; l’anello di aggancio sta all’esterno ed è fisso. Una cometa è una piccola luce con una coda corta.
 
 **Event Horizon**, **Accretion**, **Singularity** e **Gravity Well** si trovano nell’[Archivio cromatico](/wiki/06-Items/Containers.md#chroma-archive), tutte e quattro tra i suoi aspetti mitici (Singularity è un’aura leggendaria, ma l’Archivio non ha una categoria leggendaria).
+
+## Look dell’Evento invernale {#winter-event-looks}
+
+L’**Evento invernale** si apre e si chiude negli orari che stabilisce il team del gioco. Finché è attivo, l’[Archivio cromatico](/wiki/06-Items/Containers.md#chroma-archive) può dare anche due collezioni in più, **Santa** ed **Evergreen**, fatte ciascuna per tutte e otto le navi che indossano una skin, e anche le missioni dell’evento possono assegnarle. Quando l’evento finisce, l’Archivio smette di darle; quello che hai vinto resta tuo.
+
+| Collezione | Navi | Rarità | Com’è |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Epico | Uno scafo bianco neve caldo con parti cremisi, un bagliore oro e bianco e una stella rossa |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Epico | Uno scafo nero verdastro con parti verde foglia, un caldo bagliore dorato e un filo di palline |
+
+Il rosso di Santa è solo nelle parti e lo scafo di Evergreen è quasi nero, quindi nessuno dei due si scambia per lo scafo rosso di un pirata o per quello verde di un sostenitore di Terra ([Il colore non è identità](#colour-is-not-identity)).
+
+Con l’evento arrivano altri cinque look, che si trovano nell’Archivio allo stesso modo: i colori **Frost**, **Holly** e **Pine** (Non comune; con loro l’elenco dei colori arriva a 27), la scia **Candy** (Raro: due nastri che si avvolgono l’uno all’altro in due tonalità del colore, con qualche scintilla) e l’aura **Flurry** (Raro: un anello di luce sottile e una spirale tenue a due bracci, con otto piccole comete che girano lentamente e scintillano).
 
 ## Il Guardaroba {#the-wardrobe}
 

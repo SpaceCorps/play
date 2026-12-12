@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: 인벤토리 -->
 # 인벤토리와 장비 {#inventory-equipment}
 
@@ -58,3 +58,7 @@
 - 탄약은 인벤토리에서 겹쳐 쌓입니다.
 - HUD 퀵슬롯에서 사용 중인 레이저 탄약을 바꿀 수 있습니다.
 - 품질이 높은 탄약일수록 피해 배율이 큽니다(예: Standard Battery x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4. 0.5.0의 Antimatter, Dark Matter, Siphon Battery II 탄약은 제작 전용이며 다른 탄약과 함께 목록에 나옵니다). Siphon Battery는 실드에만 x1 피해를 주고 그 피해량을 내 실드로 옮깁니다.
+
+## 자물쇠와 필터 {#padlocks-and-filters}
+
+아이템 하나에 마우스를 올리고 **자물쇠** 버튼을 누르면 잠깁니다. 자물쇠를 풀 때까지 판매, 경매 등록, 소모가 안 됩니다. [로드아웃](/wiki/03-Mechanics/Loadouts.md)의 아이템도 잠기며, 타일의 표시가 이유를 알려 줍니다. 탄약, 로켓, 자원은 묶음으로 다뤄지므로 자물쇠를 걸 수 없습니다. **전체**, **잠김**, **로드아웃 내**, **자물쇠**, **잠금 없음** 칩, 희귀도와 단조 등급 메뉴, **비교**, 저장된 **필터**로 목록을 좁힐 수 있습니다.

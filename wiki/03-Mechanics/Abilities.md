@@ -2,7 +2,7 @@
 
 Abilities are the buttons you press in the heat of a fight: a shield that comes back, a burst of speed to get out of range, a repair when your hull is nearly gone. They come from the **shield, engine or Repair Drone** you fit into your ship's **Ability Slots**, and the better that item, the better the ability. They are made for the moment you need them, not for pressing on every cooldown: each one takes ten to fifteen seconds and then rests for a minute and a half to two minutes. A few [ship designs](/wiki/03-Mechanics/Ship-Designs.md) have one more, of their own: see [Ship abilities](#ship-abilities).
 
-A new pilot starts with one: the **Repair Drone I** of the starter kit is already fitted in the Protos' ability slot, so the Emergency Repair button (`E`) is there from the first minute. A second Repair Drone I from the kit sits in an extra slot: that one mends the hull slowly by itself and is not an ability (see [Extras](/wiki/06-Items/Extras.md#repair-drones)).
+A new pilot starts with one: the **Repair Drone I** of the starter kit is already fitted in the Protos' ability slot, so the Emergency Repair button (`E` by default) is there from the first minute. A second Repair Drone I from the kit sits in an extra slot: that one mends the hull slowly by itself and is not an ability (see [Extras](/wiki/06-Items/Extras.md#repair-drones)).
 
 ![The Afterburner](../img/wiki-img/shots/afterburner.jpg)
 ![Emergency Repair: repair drones beam the hull](../img/wiki-img/shots/emergency-repair.jpg)
@@ -39,24 +39,24 @@ You may fit **several shields, engines or Repair Drones** into the ability slots
 
 ## The three abilities
 
-### Shield Surge (shields), key `Q`
+### Shield Surge (shields), key `Q` (by default) {#shield-surge-shields-key-q}
 
 For ten seconds your ship's shield is **repaired**: the Surge restores a share of your max shield evenly, up to the max and never over it. It is not a barrier and does not change how hits are split; it puts shield back, and what it put back stays. It does not stop when you are hit (the ordinary recharge waits 15 seconds after a hit; the Surge does not). A ship with a full shield gets little from it, so press it when the shield is going. The total is never less than 60% of the core's own capacity, so a ship with little shield still gets a real repair (up to its max).
 
 - Refused inside a safe zone's protection, and on a ship with no shield at all, so a misclick doesn't burn it.
 - Piercing rockets still partly bypass the shields, as they always did.
 
-### Afterburner (engines), key `W`
+### Afterburner (engines), key `W` (by default) {#afterburner-engines-key-w}
 
 Your final speed is multiplied by the rank's bonus for its duration. It does not change turning, targeting or damage taken: it turns time into distance. Use it to leave a fight, to reach a station or gate ring, or to close in on a target that runs. It works anywhere, safe zones included. More engines make it last longer, not faster.
 
-### Emergency Repair (Repair Drones), key `E`
+### Emergency Repair (Repair Drones), key `E` (by default) {#emergency-repair-repair-drones-key-e}
 
 Heals a share of your **max hull evenly over ten seconds**, never above the max. Hits do not interrupt it: it is an emergency ability, and it works under fire, in the black hole's radiation, under a cloak and inside an EMP window. It ends when the time is up or when your ship is destroyed. It does not touch your shield, does not count as a hit, and leaves the slow REP repair as it was. Refused at full hull.
 
 ## Ship abilities
 
-Ten of the fourteen [ship designs](/wiki/03-Mechanics/Ship-Designs.md) come with an ability that belongs to the design, not to an item. It takes **no ability slot** and needs nothing fitted: it is there as long as you fly the design. It has a button of its own, the fourth in the hotbar's column, and its key is `F` (you can change it in the settings). It has its own cooldown, kept like the others: swapping configuration, jumping and logging out do not reset it, and a ship that is destroyed starts the next flight with every ability ready.
+Ten of the fourteen [ship designs](/wiki/03-Mechanics/Ship-Designs.md) come with an ability that belongs to the design, not to an item. It takes **no ability slot** and needs nothing fitted: it is there as long as you fly the design. It has a button of its own, the fourth in the hotbar's column, and its key is `F` (by default) (you can change it in the settings). It has its own cooldown, kept like the others: swapping configuration, jumping and logging out do not reset it, and a ship that is destroyed starts the next flight with every ability ready.
 
 | Ability | Design | What it does | Lasts | Cooldown |
 | :--- | :--- | :--- | ---: | ---: |
@@ -87,7 +87,7 @@ Ten of the fourteen [ship designs](/wiki/03-Mechanics/Ship-Designs.md) come with
 - **Channel Shield.** The same link with shield: 150,000 shield a second to the other ship and 30,000 to you, for 5 seconds, and on top of that each of the two ships gets back a share of its own maximum shield a second: 3% on Miyuki III, 4% on IV and 5% on V, so a Miyuki V link of 5 seconds restores 25% of each maximum in all besides the points. Points and share arrive with every server tick, as the Channel Heal's hull does. Never above the maximum shield. On Miyuki V it rests 80 seconds instead of 120. Your Healing makes its points and its share stronger too, and it ends in the same ways.
 - **Revive.** When a pilot of your group or company is destroyed, his ship stays on the map as a broken-down ship for 30 seconds: you see it with his name and the seconds left, nobody else does, and nothing can shoot it or lock it. Click it to choose it (press with none chosen and the nearest one is taken) and press the Revive within 600 units, then stay within that reach for 10 seconds. A hit on you, an EMP, flying out of reach, your own destruction or the 30 seconds running out breaks it; a broken Revive rests only 3 seconds. When it completes, the pilot is back where he died, with 30% of his hull, no shield and the protection of a respawn, and the Revive rests 120 seconds from that moment. It pays no experience and no honor, your Healing does not touch it, and a pilot who chooses a respawn gives it up. It works on every map but a solo gate: in a clan dungeon the pilot is back inside the run without a rejoin being counted, and on the [Deep Void](/wiki/03-Mechanics/Deep-Void.md) he stays where he died and nobody pays the crossing again (a pilot nobody revives goes to his base, as before). It works only for a pilot whose game is up to date.
 
-The **Miyuki** is a support ship, not a design, and carries up to four of these: her Heal Pod on `F`, a Channel Heal from level II on `D`, a Channel Shield from level III on `S` and, on every level, the Revive, always her last button: it is on `D` on level I, on `S` on level II and from level III on the minus key `-`. The buttons of the second and the ones after it stand in a column of their own to the left of the first, each with its own cooldown. A link needs the ship selected when you press; the game picks none for you. The **Storm RECON** carries three: its Chameleon on `F`, and Target and Slow in the column of their own, which need an enemy ship selected or locked.
+The **Miyuki** is a support ship, not a design, and carries up to four of these: her Heal Pod on `F` (by default), a Channel Heal from level II on `D`, a Channel Shield from level III on `S` and, on every level, the Revive, always her last button: it is on `D` on level I, on `S` on level II and from level III on the minus key `-`. The buttons of the second and the ones after it stand in a column of their own to the left of the first, each with its own cooldown. A link needs the ship selected when you press; the game picks none for you. The **Storm RECON** carries three: its Chameleon on `F`, and Target and Slow in the column of their own, which need an enemy ship selected or locked.
 
 An **EMP** that goes off near you jams the button for 5 seconds: a press is refused and no cooldown starts. An ability that is already running goes on, and a Chameleon stays hidden. The other pilots see these abilities too: a streak behind a Blink, a red ring and lines to the ships a Focus Fire forces, a Chameleon only as a ghost to its own company. An EMP that hits you or the ship you are linked to also breaks a link.
 
@@ -98,18 +98,18 @@ The strength of an ability is a **share of your own ship's number** (max shield,
 <!-- abilities:begin -->
 <!-- Generated from server/Resources/AbilityConfig.json and the items' stats by scripts/abilities-wiki.sh: don't edit by hand. -->
 
-| Ability | Rank | Item | Strength (one module) | Lasts | Cooldown | Up |
-| :--- | :---: | :--- | :--- | --: | --: | --: |
-| **Shield Surge** | I | Light Shield Core | restores 18% of your max shield | 10 s | 120 s | 8.3% |
-| **Shield Surge** | II | Basic Shield Core | restores 36% of your max shield | 10 s | 105 s | 9.5% |
-| **Shield Surge** | III | Heavy Shield Core | restores 60% of your max shield | 10 s | 90 s | 11.1% |
-| **Afterburner** | I | Engine I | +20% speed | 15 s | 120 s | 12.5% |
-| **Afterburner** | II | Engine II | +30% speed | 15 s | 105 s | 14.3% |
-| **Afterburner** | III | Engine III | +40% speed | 15 s | 90 s | 16.7% |
-| **Emergency Repair** | I | Repair Drone I | heals 12% of your max hull | 10 s | 120 s | 8.3% |
-| **Emergency Repair** | II | Repair Drone II | heals 15% of your max hull | 10 s | 105 s | 9.5% |
-| **Emergency Repair** | III | Repair Drone III | heals 19.2% of your max hull | 10 s | 90 s | 11.1% |
-| **Emergency Repair** | IV | Repair Drone IV | heals 24% of your max hull | 10 s | 75 s | 13.3% |
+| Ability | Rank | Item | Strength (one module) | Lasts | Cooldown | Flux | Up |
+| :--- | :---: | :--- | :--- | --: | --: | --: | --: |
+| **Shield Surge** | I | Light Shield Core | restores 18% of your max shield | 10 s | 120 s | 38 | 8.3% |
+| **Shield Surge** | II | Basic Shield Core | restores 36% of your max shield | 10 s | 105 s | 38 | 9.5% |
+| **Shield Surge** | III | Heavy Shield Core | restores 60% of your max shield | 10 s | 90 s | 38 | 11.1% |
+| **Afterburner** | I | Engine I | +20% speed | 15 s | 120 s | 28 | 12.5% |
+| **Afterburner** | II | Engine II | +30% speed | 15 s | 105 s | 28 | 14.3% |
+| **Afterburner** | III | Engine III | +40% speed | 15 s | 90 s | 28 | 16.7% |
+| **Emergency Repair** | I | Repair Drone I | heals 12% of your max hull | 10 s | 120 s | 38 | 8.3% |
+| **Emergency Repair** | II | Repair Drone II | heals 15% of your max hull | 10 s | 105 s | 38 | 9.5% |
+| **Emergency Repair** | III | Repair Drone III | heals 19.2% of your max hull | 10 s | 90 s | 38 | 11.1% |
+| **Emergency Repair** | IV | Repair Drone IV | heals 24% of your max hull | 10 s | 75 s | 38 | 13.3% |
 
 Several modules of a kind in one configuration: the worst-ranked sets the strength and the cooldown above, and every other one adds 50% of it.
 
@@ -134,7 +134,7 @@ The Engine II and the rank III shields and engines (the Heavy Shield Core, Engin
 
 ## Pilot skills
 
-Four of your [Pilot Skills](/wiki/03-Mechanics/Pilot-Skills.md) change how abilities run, the `F` ability of your ship's design included:
+Four of your [Pilot Skills](/wiki/03-Mechanics/Pilot-Skills.md) change how abilities run, the `F` (by default) ability of your ship's design included:
 
 - **Reflex** makes cooldowns run out sooner, a little more with every level. A cooldown still starts when you press and includes the ability's duration.
 - **Tactics** makes an ability last longer. A Shield Surge or an Emergency Repair gives the same points a second over the longer time, so it puts back more in all, and an Afterburner runs longer. The cooldown does not grow with it, so the wait after the ability ends gets shorter.
@@ -145,7 +145,7 @@ The figures of each level are in the table of [Pilot Skills](/wiki/03-Mechanics/
 
 ## Keys and buttons
 
-`Q` Shield Surge, `W` Afterburner, `E` Emergency Repair and `F` the ability of your ship's design; a Miyuki adds `D` Channel Heal, `S` Channel Shield and, last, the Revive (on `D` or `S` while she has fewer buttons, and from level III on the minus key `-`; all configurable in the settings). Each button appears beside the hotbar only when your configuration has that ability (the buttons of your ship's own abilities, when the ship you fly has them), so a new pilot's `E` is there from the first minute. The ring around its icon tells where the ability is: whole in the ability's colour when it is ready, draining with the seconds left while it runs (the Emergency Repair too, now that it heals over ten seconds), and filling up again while it recharges, with the seconds left in the middle. A stack of several modules wears its mark (`x2`, `x3`) in the button's corner. The Emergency Repair button is dimmed while your hull is full, and the Shield Surge button on a ship with no shield at all. Hover a button for the numbers on your ship, the stack counted (for example *Afterburner II x2: +30% speed for 22.5 s*), and, while a Surge or a repair runs, how much it gives a second and how much is still to come.
+By default: `Q` Shield Surge, `W` Afterburner, `E` Emergency Repair and `F` the ability of your ship's design; a Miyuki adds `D` Channel Heal, `S` Channel Shield and, last, the Revive (on `D` or `S` while she has fewer buttons, and from level III on the minus key `-`; all configurable in the settings). Each button appears beside the hotbar only when your configuration has that ability (the buttons of your ship's own abilities, when the ship you fly has them), so a new pilot's `E` is there from the first minute. The ring around its icon tells where the ability is: whole in the ability's colour when it is ready, draining with the seconds left while it runs (the Emergency Repair too, now that it heals over ten seconds), and filling up again while it recharges, with the seconds left in the middle. A stack of several modules wears its mark (`x2`, `x3`) in the button's corner. The Emergency Repair button is dimmed while your hull is full, and the Shield Surge button on a ship with no shield at all. Hover a button for the numbers on your ship, the stack counted (for example *Afterburner II x2: +30% speed for 22.5 s*), and, while a Surge or a repair runs, how much it gives a second and how much is still to come.
 
 ## In the Hangar
 

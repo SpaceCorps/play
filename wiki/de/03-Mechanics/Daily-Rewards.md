@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Tägliche Belohnungen -->
 # Tägliche Belohnungen {#daily-rewards}
 
@@ -123,3 +123,4 @@ Eine neue Saison ist ein neuer Kalender. Beim [Wipe](/wiki/03-Mechanics/Wipe-Tim
 - Die Geschenke, die Zahlen und die Gnadenfrist werden auf dem Spielserver festgelegt und können sich mit einem Update ändern; der Reiter Kalender zeigt immer die geltenden.
 - Ein Spielserver aus der Zeit vor den Täglichen Belohnungen hat keinen Kalender, und die Karte und der Reiter bleiben verborgen. Ein Administrator kann den Kalender auch ausschalten; was du abgeholt hast, bleibt abgeholt.
 - Jeder neue Kalender wird vor dem Wipe angelegt, damit die Administratoren des Spiels ihn vor dem Start ansehen und ein falsches Geschenk ändern können.
+- Der [Saisonpass](/wiki/03-Mechanics/Season-Pass.md) ist etwas Eigenes: Er zählt die Missionen, die du fliegst, nicht die Tage, an denen du Abholen drückst.

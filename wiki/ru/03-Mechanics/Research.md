@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
+<!-- wiki-i18n source: a6c8a62231de92ec -->
 <!-- wiki-i18n title: Исследования -->
 # Исследования {#research}
 
@@ -30,7 +30,7 @@
 
 <!-- research-centre:end -->
 
-**Schematics.** [Schematics](/wiki/06-Items/Special-Items.md#schematics) убирают 24 часа из идущего исследования: если осталось не более 24 часов, оно завершается мгновенно, а более длинное теряет 24 часа и продолжается (190 из 212 технологий занимают не более 24 часов, так что один Schematics завершает их с самого начала; остальным 22 нужно от 2 до 10). То, что стоило исследование, было оплачено в начале и не возвращается, наука, которую сожгло бы пропущенное время, остаётся в вашем баке, а когда исследование завершено, следующая технология из вашей очереди начинается сразу.
+**Schematics.** [Schematics](/wiki/06-Items/Special-Items.md#schematics) убирают 24 часа из идущего исследования: если осталось не более 24 часов, оно завершается мгновенно, а более длинное теряет 24 часа и продолжается (205 из 227 технологий занимают не более 24 часов, так что один Schematics завершает их с самого начала; остальным 22 нужно от 2 до 10). То, что стоило исследование, было оплачено в начале и не возвращается, наука, которую сожгло бы пропущенное время, остаётся в вашем баке, а когда исследование завершено, следующая технология из вашей очереди начинается сразу.
 
 **Лазерные усилители и последняя ступень.** Damage, Crit и Penetration Amp ступеней II–IV исследуются, как и всё остальное, что создаётся. Пилоты, у которых к выходу линеек усилителей были усилители или они стояли в очереди, получили технологию каждого из них и технологии ступеней ниже. Тринадцати технологиям нужна технология из другого дерева — пластины Dark Matter Plate, из дерева «Ресурсы», потому что последняя ступень каждой цепочки улучшений требует четыре пластины и одну Ancient Control Unit: Damage, Crit и Penetration Amp ступени IV, Absorption и Capacity Shield Cell ступени IV, Impulse и Momentum Thruster ступени IV, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III и Base CPU II. Пилот, который изучил одну из них раньше, сохраняет её, но чтобы делать нужные ей пластины, ему нужна технология пластины. Дерево ниже не рисует для неё стрелку, но таблица её перечисляет, а карточка в игре называет ([Dark Matter и Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -102,9 +102,14 @@
 | 3 ч | 1 ч 30 мин | 1 | 5 000 |
 | 4 ч | 2 ч | 1 | 5 000 |
 | 6 ч | 3 ч | 1 | 5 000 |
+| 7 ч | 3 ч 30 мин | 1 | 5 000 |
 | 8 ч | 4 ч | 1 | 5 000 |
 | 10 ч | 5 ч | 1 | 5 000 |
+| 11 ч | 5 ч 30 мин | 1 | 5 000 |
+| 15 ч | 7 ч 30 мин | 1 | 5 000 |
 | 16 ч | 8 ч | 1 | 5 000 |
+| 17 ч | 8 ч 30 мин | 1 | 5 000 |
+| 18 ч | 9 ч | 1 | 5 000 |
 | 1 д | 12 ч | 1 | 5 000 |
 | 2 д | 1 д | 1 | 5 000 |
 | 4 д | 2 д | 2 | 10 000 |
@@ -414,6 +419,26 @@ Siphon Battery II => Antimatter Battery I => Antimatter Battery II
 Dark Matter Ammo I => Dark Matter Ammo II
 ```
 
+### Модули {#tree-modules}
+
+```tree research
+Plating Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Shield Block | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Absorber T | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 10800 s, 4000 science | /wiki/03-Mechanics/Research.md
+Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
+Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
+Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
 
 <!-- research-tree:end -->
 
@@ -588,18 +613,33 @@ Dark Matter Ammo I => Dark Matter Ammo II
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Miyuki IV](/wiki/02-Ships/Miyuki.md) | D | 2 д | 172 800 | 10 |
 | [Organic Scanner I](/wiki/06-Items/Extras.md) | – | A | 30 мин | 1 800 | – |
 | [Organic Scanner II](/wiki/06-Items/Extras.md) | [Organic Scanner I](/wiki/06-Items/Extras.md) | B | 2 ч | 7 200 | – |
+| [Plating Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 ч | 20 000 | – |
+| [Shield Block](/wiki/03-Mechanics/Research.md) | – | D | 15 ч | 20 000 | – |
+| [Absorber T](/wiki/03-Mechanics/Research.md) | – | D | 17 ч | 22 400 | – |
+| [Shield Pip](/wiki/03-Mechanics/Research.md) | – | B | 3 ч | 4 000 | – |
+| [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 ч | 21 600 | – |
+| [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 ч | 24 000 | – |
+| [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 ч | 13 800 | – |
+| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 ч | 8 800 | – |
+| [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 ч | 13 800 | – |
+| [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 ч | 22 400 | – |
+| [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 ч | 14 400 | – |
+| [Flux Cell](/wiki/03-Mechanics/Research.md) | – | D | 15 ч | 20 000 | – |
+| [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 ч | 24 000 | – |
+| [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 ч | 8 800 | – |
+| [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 ч | 20 000 | – |
 
 Классы по времени исследования:
 
 | Класс | Время исследования | Технологий | Одна за другой | Наука | Dark Matter |
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | от 30 мин до 1 ч | 18 | 10 ч | 36 000 | 0 |
-| B | от 2 ч до 6 ч | 38 | 5 д 22 ч | 511 200 | 0 |
-| C | от 8 ч до 10 ч | 20 | 8 д 4 ч | 705 600 | 95 |
-| D | от 16 ч до 10 д | 35 | 60 д 16 ч | 5 241 600 | 379 |
-| Все |  | 111 | 75 д 4 ч | 6 494 400 | 474 |
+| B | от 2 ч до 6 ч | 39 | 6 д 1 ч | 515 200 | 0 |
+| C | от 7 ч до 10 ч | 24 | 9 д 14 ч | 750 800 | 95 |
+| D | от 11 ч до 10 д | 45 | 67 д 5 ч | 5 450 400 | 379 |
+| Все |  | 126 | 83 д 6 ч | 6 752 400 | 474 |
 
-Если исследовать одну за другой, всё дерево займёт 75 д 4 ч. С бустом, включённым всё время, — 37 д 14 ч; для этого нужно бустов: 38, Thulium: 190 000. Науки уходит столько же.
+Если исследовать одну за другой, всё дерево займёт 83 д 6 ч. С бустом, включённым всё время, — 41 д 15 ч; для этого нужно бустов: 42, Thulium: 210 000. Науки уходит столько же.
 
 <!-- research-technologies:end -->
 

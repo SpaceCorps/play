@@ -14,6 +14,8 @@ The top ranks are also given a **look** ([Season looks](#season-looks)).
 
 A rank also pays **loot containers** by its tier and a **season title**.
 
+The [Season Pass](/wiki/03-Mechanics/Season-Pass.md) pays rewards of its own through the season, for the missions you fly, not for your rank.
+
 The rewards are paid **after** the caps, so a reward is never cut. They are paid once for each wipe.
 
 ## The rewards by rank
@@ -100,6 +102,10 @@ The sheet also offers to choose your next world when you have not.
 ## Your season history {#season-history}
 
 **Season page › Progression** keeps one row for every wipe you have flown, newest first: the season's number and dates, your rank and place (12 / 88), your PvE points and, in a wide window, your PvP points, levels gained and kills. A click on a row opens its detail with the credits and Thulium you kept and lost, your rewards and your numbers, and **Open report** brings that season's Season Report back. The wipes before this page was made show as one line each, under "Earlier wipes".
+
+## Arena seasons
+
+The Arena's ranked season ends with the wipe too, and it pays too: one prize for the best Competitive rank you hold then, if you finished your placements. It is credits that grow with the tier, a loot container from Cataclysite and Quorvium and a title for Leviathan, and it comes on top of the rewards above, under its own caps. The Season Report shows it. Your rating then moves half way back to 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## The caps {#the-caps-and-your-rewards}
 

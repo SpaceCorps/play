@@ -127,6 +127,8 @@ Every 12 points under 100 is a **fracture**, and a started 12 counts: a piece at
 
 What the inventory, the Hangar, the Auction and the Forge show for a damaged piece is what it **flies with**: the fractures are already taken off, and a list of the fractures stands beside it. A tier-up and a module upgrade leave the integrity as it is; a [merge](#merge) sets it to the average of the two pieces minus 6.
 
+**The modules that fit a ship's module grid never wear out.** A new one is always whole, a re-lay takes no integrity from it and a merge leaves it whole. A re-lay still costs Lattice Shards, and that price rises with every re-lay.
+
 ## The season wipe
 
 A piece that the [wipe](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) keeps (one fitted on the ship that keeps its gear, one fitted in your Skylab, one in the Transport Cache) keeps everything the Forge did to it: its tier, its tuned sockets and their buffs, its integrity, its re-lay count and an offer that is still open. The wipe repairs nothing and breaks nothing. The shards are resources like the ores: the wipe destroys the loose ones, and the ones you put in the Transport Cache are kept (1 kg each).

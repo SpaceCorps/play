@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Wipe-tidslinje -->
 # Wipe-tidslinje och säsonger {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Allt nedan är ditt efter wipen.
 * **Dina uppdrag.** Slutförda och pågående uppdrag finns kvar. De slutförda kan du göra om för deras fulla belöning (en Upprepning som fortfarande pågår vid wipen slängs).
 * **Dina delar till soloportarna**, garantins räknare och uppgiften om vad du spenderat på snurr och vad portarna betalat tillbaka ([Soloportar](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Ditt utseende** (skinn, auror och avgaseffekter), som inte heller är föremål ([Kosmetik](/wiki/06-Items/Cosmetics.md)).
+* **Din boostertid.** En booster du har köpt eller fått är tid på ditt konto, inte ett föremål, så wipen rör den inte.
 * **Det som ligger i ditt transportförråd**, se nedan.
 
 Ammunition och stridsraketer behålls också utan att ta någon kapacitet i förrådet: upp till **1 000** av varje stridsraket och upp till **1 000 000** av varje typ av laserammunition ([mer](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ Knappen **Frys innehållet** på fliken Transportförråd är en säkring för f
 * **Din grad för säsongen.** Den skrivs in i din säsongshistorik (sidan Säsong › Framsteg) med din plats på din koncerns lista, och dina rankingpoäng börjar om från noll ([färska poäng](#fresh-points)).
 * **Källorna till wipepoäng**: nedskjutningar av utomjordingar och uthämtningarna för uppdrag och Dormant Knowledge, så att du kan tjäna dem igen ([Tjäna wipepoäng](#earning-wipe-points)). Dina wipepoäng och dina buffar finns kvar.
 * **Nedskjutningar av utomjordingar.** De räknas för den wipe du befinner dig i, och dina totalsiffror finns kvar.
-* **Varje föremål som inte behålls**: resurser, boosters, reservutrustning, plåtar, Cluster Chunks och resten. En motor eller laser som du har tagit ut ur en modul i din Skylab är reserv som all annan; de som fortfarande sitter i behålls. Det wipen först ger tillbaka till dig (se nedan) är ett föremål som alla andra.
+* **Varje föremål som inte behålls**: resurser, reservutrustning, plåtar, Cluster Chunks och resten. En motor eller laser som du har tagit ut ur en modul i din Skylab är reserv som all annan; de som fortfarande sitter i behålls. Det wipen först ger tillbaka till dig (se nedan) är ett föremål som alla andra.
+* **Säsongspasset.** Den nya säsongen börjar på nivå 0 utan köpta filer. Det du har nått i dina filer men inte hämtat skickas till dig efter wipen ([Säsongspass](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Klaner.** Varje klan upplöses, med sin Flottans kassa, sina inlägg, avtal, poäng och bonusnivåer ([Klaner](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **Delarna till Chrono-Gate**: porten börjar om, och du hittar dess delar på nytt. En öppen omgång i en soloport tar slut och ger tillbaka sina delar; de delar du har till soloportarna blir kvar ([Soloportar](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Din Skylab-expedition** tar slut: en resa som pågår är över, och Trofélagret betalar ut sina krediter, sitt Thulium, sin erfarenhet och sin heder och töms ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

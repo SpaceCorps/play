@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: ブラックホール -->
 # ブラックホール {#the-black-hole}
 
 <!-- wiki-search: black hole -->
 
 危険セクター 4（`DS-4`、PvP ゾーンの中心）のちょうど真ん中に、ブラックホールが闇の中に浮かんでいます。どのワールド（Alpha、Beta、Gamma）でも、シーズンのどの日でも、平和プロトコル中でも、同じです。近づきすぎたものは飲み込み、返すのはただ1つ、N.I.K.E. ロケットを撃ち込んだときの [Dark Matter](#dark-matter) だけです。研究からプレートまでの全体の流れは [Dark Matter と Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)にあります。各シーズンの[宇宙のワイプ](/wiki/03-Mechanics/Wipe-Timeline.md)の72時間前から、ブラックホールは元の1.8倍の大きさまで成長します（[ワイプ前の成長](#growing-before-the-wipe)）。このページのそれ以外の記述は、すべて通常の大きさでの値です。
+
+冬のイベント中、ブラックホールは巨大な雪玉として描かれます。変わるのは見た目だけです。引力、放射線、リング、警告、帰還不能点はブラックホールそのもので、このページの説明どおりです。
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

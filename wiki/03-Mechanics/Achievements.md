@@ -1,32 +1,32 @@
 # Achievements
 
-Achievements are the goals of a pilot's whole career: destroy your first alien, reach level 21, hold a billion credits, live through a wipe. The game counts them for you. There are **68** of them, in **8** groups and **5** tiers. Each one pays **once per account, for good**: credits for every one, and for most of them a **title** to wear beside your name. A wipe never takes an achievement, its reward or its title back.
+Achievements are the goals of a pilot's whole career: destroy your first alien, reach level 21, hold a billion credits, live through a wipe. The game counts them for you. There are **71** of them, in **8** groups and **5** tiers. Each one pays **once per account, for good**: credits for every one, and for most of them a **title** to wear beside your name. A wipe never takes an achievement, its reward or its title back.
 
 **In one minute**
 
 - Open **Pilot › Achievements** in the station to see every goal, how far you are and what it pays.
 - The tier (Common, Uncommon, Rare, Epic or Legendary) sets the credits: the harder the goal, the higher the tier.
 - You are paid the moment you reach a goal, in flight or at the station. A card shows the achievement and its reward, and the Game Log keeps a line.
-- **5** of the 68 are hidden: the page shows them as closed cards until you unlock them. They count in the 68 and are not named here.
-- In the Steam build your achievements also show on your Steam profile, once you have linked your account (see below).
+- **5** of the 71 are hidden: the page shows them as closed cards until you unlock them. They count in the 71 and are not named here.
+- In the Steam build your achievements also show on your Steam profile, once you have linked your account (see below). The three Arena achievements (**Arena Debut**, **Ladder Climber** and **Final Four**) are the exception: they show in the game only, not on Steam.
 
 ## Tiers and rewards
 
-The five tiers pay the same for every achievement in them, once. The table counts all 68, the hidden ones too.
+The five tiers pay the same for every achievement in them, once. The table counts all 71, the hidden ones too.
 
 | Tier | Achievements | Credits each |
 | :--- | ---: | ---: |
-| Common | 12 | 50,000 |
-| Uncommon | 14 | 150,000 |
-| Rare | 21 | 500,000 |
+| Common | 13 | 50,000 |
+| Uncommon | 15 | 150,000 |
+| Rare | 22 | 500,000 |
 | Epic | 12 | 2,000,000 |
 | Legendary | 9 | 5,000,000 |
 
-All 68 together pay **82,200,000** credits, once in a pilot's life.
+All 71 together pay **82,900,000** credits, once in a pilot's life.
 
 ## The achievements
 
-The 63 achievements that are not hidden, by group. Where a goal counts something, it counts over your whole career.
+The 66 achievements that are not hidden, by group. Where a goal counts something, it counts over your whole career.
 
 ### Combat {#group-combat}
 
@@ -49,6 +49,9 @@ The 63 achievements that are not hidden, by group. Where a goal counts something
 | Surprise Package | Destroy an alien that carries a special ability. | Common |
 | Heartbreaker | Break an alien's Regenerate with a burst of damage. | Uncommon |
 | Delta Surprise | Destroy a δ alien that carries a special ability. | Rare |
+| Arena Debut | Win a match in the Arena. | Common |
+| Ladder Climber | Win 10 Competitive matches. | Uncommon |
+| Final Four | Finish in the top four of a tournament. | Rare |
 
 ### Pilot {#group-pilot}
 
@@ -78,7 +81,7 @@ The 63 achievements that are not hidden, by group. Where a goal counts something
 | Station Builder | Build 5 different Skylab modules. | Common |
 | Fully Fitted | Build all 16 Skylab modules. | Epic |
 | Scholar | Research 50 technologies. | Uncommon |
-| Archivist | Research all 212 technologies. | Legendary |
+| Archivist | Research all 227 technologies. | Legendary |
 
 ### Fleet {#group-fleet}
 
@@ -139,7 +142,7 @@ A hidden achievement that is still locked is a closed card with no goal and no b
 
 ## Titles
 
-A **title** is a short line of text beside a pilot's name. 32 of the 68 achievements give one, yours for good when you unlock the achievement. Titles also come from the end of a season (your rank, the best pilot of each company and the pilot with the most PvE points) and from the game's team, such as the **Pioneer** title for every account that existed on the day the game launched on Steam.
+A **title** is a short line of text beside a pilot's name. 32 of the 71 achievements give one, yours for good when you unlock the achievement. Titles also come from the end of a season (your rank, the best pilot of each company and the pilot with the most PvE points) and from the game's team, such as the **Pioneer** title for every account that existed on the day the game launched on Steam.
 
 - You own many titles and **wear one** at a time. You choose it on your **pilot profile**, and you can take it off again.
 - Your title shows on your **profile**, in the **Rankings**, in the **Group** window and when you point at your name in the **chat**. Since 0.4.27 it also shows on the map: a small, dim line in the title's rarity colour **above the name of every pilot's ship**, yours included. A long title is cut with an ellipsis. In a crowd (more than eight pilots on the screen) only your friends, your target and the ship you selected keep theirs, so the screen stays readable. It does not show in the Target window or on the minimap.
@@ -147,7 +150,7 @@ A **title** is a short line of text beside a pilot's name. 32 of the 68 achievem
 
 ## Steam
 
-In the **Steam build** you can link your game account to your Steam account, and then your achievements are set on Steam too. The direct downloads have no Steam, so they have no link; the game's own achievements, rewards and titles work the same in every build.
+In the **Steam build** you can link your game account to your Steam account, and then your achievements are set on Steam too (the three Arena achievements excepted). The direct downloads have no Steam, so they have no link; the game's own achievements, rewards and titles work the same in every build.
 
 - **Link it** in **Settings › Account**, on the Steam card. You type your game password again to start the link. The game then asks Steam to vouch for who you are, and the server trusts only Steam's answer: nothing you type can name a Steam account.
 - **A new account links itself.** When you register in the Steam build, the form has a switch, **Link to my Steam account**, on by default. The account is linked at your first log-in, with the password you have just typed, and the same checks apply (Steam vouches for who you are; one to one). Accounts that already exist are never linked by themselves.
@@ -155,6 +158,7 @@ In the **Steam build** you can link your game account to your Steam account, and
 - **What the server keeps** is your Steam ID, the public number of your Steam account, and the time you linked it. It keeps nothing else from Steam: not your Steam name, friends, games or password. Only you and the game's administrators can see the ID; other pilots never do.
 - **Unlink** on the same card, with your password; the stored Steam ID is deleted at once. After an unlink you can link a different Steam account only after 24 hours; linking the same one again works at once. For those 24 hours the server keeps a short note of the unlink (the time, and a scrambled code made from the ID, used only to tell whether you link the same account again), then deletes it.
 - **Achievements reach Steam as you unlock them**, while the Steam account that is running is the one you linked: Steam shows its own pop-up a few seconds after the game's. The game also checks what Steam lacks at every sign-in and sets it, so an achievement you earned in a direct download, or while Steam was closed, arrives then, and an attempt that fails is tried again by itself. While you fly on another server (a regional node) nothing is unlocked or sent to Steam there; the kills you make there count for the kill achievements when the home server saves the flight (a kill you share with your group counts there for the pilot who lands it, not for his group mates, as it would at the home server), and back at the station the game catches up. Offline, nothing is lost: the game keeps the record, and Steam is told later. What else works on a regional server is in [Servers](/wiki/03-Mechanics/Servers.md).
+- **Not every achievement goes to Steam.** The three Arena achievements (Arena Debut, Ladder Climber and Final Four) stay in the game only: they are never sent to Steam and do not show on your Steam profile.
 - The credits and titles of an achievement come from the game server's own record, never from Steam.
 
 ## When counting began

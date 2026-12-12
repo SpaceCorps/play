@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ La porte ouverte est un mécanisme qui emporte tous ceux qui sont près d’elle
 - **Ce qui brille** se voit de loin : Void Blooms, Lanternes, Last Light, la Seed, le leurre de l’Angler, les puits gravitationnels du Maw, les yeux du Leviathan. Ce qu’aucune lumière ne montre n’est pas dessiné : ni vaisseau, ni nom, ni barre de vie.
 - **Le serveur décide.** Ce qu’aucune lumière ne montre n’est même pas envoyé à votre jeu, donc le noir est équitable en PvP.
 - **Un alien verrouillé hors de l’écran.** Si un alien que vous avez verrouillé est éclairé mais hors de l’écran, une flèche rouge au bord de l’écran le désigne, avec son nom et sa distance. Elle ne montre que ce que votre jeu a déjà : un alien qu’aucune lumière ne montre n’est toujours pas dessiné, et un verrouillage sur lui tombe toujours au bout de 3 secondes.
-- **Voler sans lumière.** Appuyez sur **0** pour éteindre votre lumière : les autres pilotes ne vous voient que lorsqu’une autre lumière tombe sur vous, et vous ne voyez que ce qui brille. Tirer rallume votre lumière pendant 5 secondes. Dans le noir sans votre lumière, votre Peur monte moitié plus vite.
+- **Voler sans lumière.** Appuyez sur **0** (par défaut) pour éteindre votre lumière : les autres pilotes ne vous voient que lorsqu’une autre lumière tombe sur vous, et vous ne voyez que ce qui brille. Tirer rallume votre lumière pendant 5 secondes. Dans le noir sans votre lumière, votre Peur monte moitié plus vite.
 - **La carte est un brouillard.** `DV-1` compte 2 304 cases de 2 000 unités, noires jusqu’à ce que votre lumière les trouve ; ce que vous trouvez vous appartient pour toujours. La carte de la galaxie montre la part explorée (**Exploré 37 %**).
 
 ### Lumière et murs {#light-and-walls}

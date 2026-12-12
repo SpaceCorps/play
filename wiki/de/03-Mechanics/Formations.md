@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 57cde87f872f03a5 -->
+<!-- wiki-i18n source: 77863cdb8082437f -->
 <!-- wiki-i18n title: Formationen -->
 # Drohnenformationen {#drone-formations}
 
@@ -38,7 +38,7 @@ Eine **Drohnenformation** ist ein Muster, in dem deine Drohnen dein Schiff umgeb
 - **Die Tasten.** Eine Formation hat die Taste des Slots, auf den du sie gelegt hast (anfangs 1 bis 9 und Shift+1 bis Shift+9). Du kannst die Slots in den Einstellungen › Steuerung neu belegen.
 - **Alle 2 Sekunden, überall.** Es gibt keine Kampfsperre und keine Wartezeit zum Einschwingen: Die neuen Werte gelten sofort, schon ab der nächsten Salve, und die 2 Sekunden halten nur den nächsten Wechsel zurück. Nach einem Wechsel wartest du 2 Sekunden auf den nächsten, im Kampf, im freien Raum und in einer Schutzzone gleichermaßen. Der erste Wechsel nach Flugbeginn oder Respawn gilt sofort und startet die 2 Sekunden.
 - **Du siehst die Wartezeit.** In den 2 Sekunden nach einem Wechsel ist jeder andere Formations-Slot von einem dunklen Keil überzogen, der wegläuft und die verbleibenden Sekunden zeigt (1,8, 1,5, 0,4 …); jeder Eintrag der Formationenliste zeigt dasselbe. Drückst du einen Slot zu früh, wird nichts gesendet: Der Slot blitzt rot auf, ein leiser Ablehnungston erklingt und ein Hinweis sagt „Formation bereit in 1,2 s“. Hältst du die Taste gedrückt, ändern sich die Sekunden in demselben Hinweis. Mit **Bewegung reduzieren** bleiben die Slots einfach gedimmt, zeigen ganze Sekunden und kein Wischen. Kommt eine Anfrage doch zu früh durch, etwa bei einer schlechten Verbindung, schreibt der Chat „Die Formation kann in 1,4 s wieder gewechselt werden.“
-- **Sie folgt dir.** Das Spiel merkt sich die Formation, die du zuletzt getragen hast, und verlangt sie bei Flugbeginn und beim Respawn erneut. Das zählt als dein erster Wechsel: Er gilt sofort und startet die 2 Sekunden, ein Wechsel von Hand gleich danach muss also warten. Ein Wechsel der Konfiguration (Taste `C`) lässt sie an, ohne Wartezeit.
+- **Sie folgt dir.** Das Spiel merkt sich die Formation, die du zuletzt getragen hast, und verlangt sie bei Flugbeginn und beim Respawn erneut. Das zählt als dein erster Wechsel: Er gilt sofort und startet die 2 Sekunden, ein Wechsel von Hand gleich danach muss also warten. Ein Wechsel der Konfiguration (Taste `C`, standardmäßig) lässt sie an, ohne Wartezeit.
 - **Sie braucht eine Drohne.** Ohne Slave Drone oder Master Drone in deiner Flotte tut die Formation nichts. Eine genügt: Die Zahl der Drohnen, ihre Level und was sie tragen, spielen keine Rolle.
 - **Andere sehen sie.** Jeder Pilot, der dein Schiff sieht, sieht deine Drohnen die Form deiner Formation fliegen. Wähle einen Piloten an, und das Zielfenster zeigt „Formation:“ und ihren Namen. Mit deiner Gruppe wird nichts geteilt.
 

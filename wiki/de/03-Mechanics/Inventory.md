@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Inventar -->
 # Inventar & Ausrüstung {#inventory-equipment}
 
@@ -58,3 +58,7 @@ Lasermunition ist eine verbrauchbare Ressource.
 - Munition stapelt sich in deinem Inventar.
 - Die aktive Lasermunition kannst du über die Aktionsleiste deines HUDs wechseln.
 - Hochwertigere Munition bringt Schadensfaktoren (z. B. Standard x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4; die Antimatter-, Dark-Matter- und Siphon-Battery-II-Munition aus 0.5.0 ist nur herstellbar und steht mit der übrigen Munition in der Liste). Die Siphon Battery verursacht x1 Schaden nur an Schilden und gibt ihn an deinen eigenen Schild weiter.
+
+## Vorhängeschlösser und Filter {#padlocks-and-filters}
+
+Fahre über einen einzelnen Gegenstand und drücke den Knopf **Vorhängeschloss**, um ihn zu sperren: Er kann dann nicht verkauft, im Auktionshaus angeboten oder verbraucht werden, bis du das Vorhängeschloss abnimmst. Die Gegenstände eines [Loadouts](/wiki/03-Mechanics/Loadouts.md) sind ebenfalls gesperrt, und eine Markierung auf der Kachel sagt, warum. Munition, Raketen und Ressourcen kommen in Stapeln und können kein Vorhängeschloss bekommen. Die Chips **Alle**, **Gesperrt**, **In einem Loadout**, **Vorhängeschloss** und **Frei**, die Menüs für Seltenheit und Schmiedestufe, **Vergleichen** und gespeicherte **Filter** grenzen die Liste ein.

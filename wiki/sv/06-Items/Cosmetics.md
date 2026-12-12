@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Kosmetik -->
 # Kosmetik {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; utseende; lackering; garderob; avgasspår -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; utseende; lackering; garderob; avgasspår -->
 
 Ett **utseende** är det ditt skepp bär. Det har fyra delar: en **skin** (skrovets lackering), en **aura** (ett mjukt sken och en ljusring runt skeppet), ett **avgasspår** (färgen och formen på spåret bakom motorerna) och dina drönares **lackering**. Ett utseende är bara till för syns skull: det ger ingen skada, inget skrov och ingen fart, tar ingen plats och ändrar ingenting som ett skott kan träffa.
 
 > [!NOTE]
-> **Utseenden kan inte köpas.** Wipen ger säsongsutseendena till de högsta graderna ([Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Vissa utseenden finns i [Kromaarkivet (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), en container; resten delar en admin ut. När en admin ger dig ett utseende säger ett meddelande det och en mjuk klang ljuder; ett utseende du vinner i containern visas på dess resultatkort.
+> **Inget utseende säljs styckvis.** [Säsongspasset](/wiki/03-Mechanics/Season-Pass.md) har utseenden i sina betalda filer. Wipen ger säsongsutseendena till de högsta graderna ([Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Vissa utseenden finns i [Kromaarkivet (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), en container; resten delar en admin ut. När en admin ger dig ett utseende säger ett meddelande det och en mjuk klang ljuder; ett utseende du vinner i containern visas på dess resultatkort.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Ett **utseende** är det ditt skepp bär. Det har fyra delar: en **skin** (skrov
 
 ## Skins
 
-En skin är ett färgschema gjort av skeppets eget skrov: panellinjer, nummer och ränder blir kvar och bara färgerna ändras. Den är till för en **skeppsmodell**, och samma skin bärs av alla dina skepp av den modellen och av varje [design](/wiki/03-Mechanics/Ship-Designs.md) som gjorts av den; en ombyggnad behåller utseendet. Protos har ännu ingen skin, Kitefin, Ostirion och Nomad har en kollektion, och de fyra skepp du tillverkar i Monteringen och Miyuki har alla elva. En skin för Miyuki bärs av alla hennes fem nivåer.
+En skin är ett färgschema gjort av skeppets eget skrov: panellinjer, nummer och ränder blir kvar och bara färgerna ändras. Den är till för en **skeppsmodell**, och samma skin bärs av alla dina skepp av den modellen och av varje [design](/wiki/03-Mechanics/Ship-Designs.md) som gjorts av den; en ombyggnad behåller utseendet. Protos har ännu ingen skin, Kitefin, Ostirion och Nomad har en kollektion, och de fyra skepp du tillverkar i Monteringen och Miyuki har alla elva; därtill kommer de två kollektionerna från Vinterevenemanget, för alla åtta skepp (se ”Vinterevenemangets looks”). En skin för Miyuki bärs av alla hennes fem nivåer.
 
 Skins hör till ditt **konto**, inte till ett skepp, och de finns kvar över [wipen](/wiki/03-Mechanics/Wipe-Timeline.md); dina skepp bär det de bar.
 
@@ -48,7 +48,7 @@ Varje kollektion har en lackering för dina drönare i samma färger, och en Mas
 
 ## Aura och avgasspår {#aura-and-exhaust}
 
-En **aura** och ett **avgasspår** har var sin **färg** och sin **effekt**. Färgen är en av 24, samma lista för båda; effekten är formen och rörelsen. Garderoben har en flik för var och en.
+En **aura** och ett **avgasspår** har var sin **färg** och sin **effekt**. Färgen är en av 24 (Vinterevenemanget lägger till tre: se ”Vinterevenemangets looks”), samma lista för båda; effekten är formen och rörelsen. Garderoben har en flik för var och en.
 
 ### De 24 färgerna {#the-24-colours}
 
@@ -98,6 +98,19 @@ De åtta vanliga färgerna följer med platsen: varje pilot har dem. Ion Blue ä
 En aura stannar inom ringen som markerar en målfixering och ritas under allt annat runt ett skepp. Dess egen ljusring är tunn, har aurans färg och en ljus båge som vandrar runt den; målfixeringsringen ligger utanför den och är stilla. En komet är en liten ljuspunkt med en kort svans.
 
 **Event Horizon**, **Accretion**, **Singularity** och **Gravity Well** finns i [Kromaarkivet](/wiki/06-Items/Containers.md#chroma-archive), alla fyra bland dess mytiska looks (Singularity är en legendarisk aura, men Arkivet har ingen legendarisk klass).
+
+## Vinterevenemangets looks {#winter-event-looks}
+
+**Vinterevenemanget** öppnar och stänger vid tider som spelets team bestämmer. Medan det pågår kan [Kromaarkivet](/wiki/06-Items/Containers.md#chroma-archive) även ge två kollektioner till, **Santa** och **Evergreen**, båda gjorda för alla åtta skepp som bär en skin, och evenemangets egna uppdrag kan också betala ut dem. När evenemanget tar slut slutar Arkivet ge dem; det du vunnit är kvar hos dig.
+
+| Kollektion | Skepp | Sällsynthet | Hur den ser ut |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Episk | Ett varmt snövitt skrov med karmosinröda delar, ett guldvitt sken och en röd stjärna |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Episk | Ett grönsvart skrov med lövgröna delar, ett varmt guldsken och en rad julgranskulor |
+
+Santas röda finns bara i delarna och Evergreens skrov är nästan svart, så ingen av dem förväxlas med en pirats röda skrov eller en Terra-anhängares gröna ([Färg är inte identitet](#colour-is-not-identity)).
+
+Fem looks till hör till evenemanget och hittas i Arkivet på samma sätt: färgerna **Frost**, **Holly** och **Pine** (Ovanlig; med dem blir färglistan 27 lång), avgasspåret **Candy** (Sällsynt: två band som tvinnar sig runt varandra i två nyanser av färgen, med några gnistor) och auran **Flurry** (Sällsynt: en tunn ljusring och en svag spiral med två armar, med åtta små kometer som kretsar långsamt och glittrar).
 
 ## Garderoben {#the-wardrobe}
 

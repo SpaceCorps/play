@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Forja -->
 # A Forja {#the-forge}
 
@@ -128,6 +128,8 @@ Toda peça de equipamento tem uma **integridade** de 0 a 100. Uma peça em que n
 Cada 12 pontos abaixo de 100 é uma **fratura**, e 12 já começados contam: uma peça entre 99 e 88 tem uma, entre 87 e 76 tem duas, e assim por diante, até 8. Uma fratura tira 2 pontos do bônus de um atributo: um bônus de +9% com duas fraturas sobre ele fica em +5%. As fraturas atingem os atributos do item em revezamento, numa ordem fixa para cada peça: a primeira fratura atinge um atributo, a segunda o seguinte, e quando todos já tiveram uma a rodada recomeça. Um atributo sem bônus também é atingido: as fraturas dele esperam e passam a contar no momento em que você sintoniza um bônus nele. Um bônus nunca desce abaixo de +0%, então uma fratura nunca deixa uma peça pior que o item simples. Um item com um único atributo para receber bônus (uma Hull Plating, um Repair Drone, um Crit Amp I, um Penetration Amp, um Impulse Thruster) recebe todas as fraturas nesse atributo: com 8 fraturas, 16 pontos, não sobra nem um bônus de +15%.
 
 O que o inventário, o hangar, o leilão e a Forja mostram de uma peça danificada é aquilo com que ela **voa**: as fraturas já foram descontadas e a lista das fraturas fica ao lado. Uma subida de grau e um aprimoramento de módulo deixam a integridade como está; uma [combinação](#merge) a define como a média das duas peças menos 6.
+
+**Os módulos da grade de módulos de uma nave nunca se desgastam.** Um módulo novo está sempre inteiro, uma reorganização não tira integridade dele e uma combinação o deixa inteiro. Reorganizar continua custando Lattice Shards, e esse preço sobe a cada reorganização.
 
 ## O reset da temporada {#the-season-wipe}
 

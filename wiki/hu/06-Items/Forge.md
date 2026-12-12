@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Kovácsműhely -->
 # A Kovácsműhely {#the-forge}
 
@@ -128,6 +128,8 @@ Minden felszerelés-darabnak van egy **integritása** 0 és 100 között. Az a d
 Minden 12 pont 100 alatt egy **repedés**, és a megkezdett 12 is számít: a 99 és 88 közötti darabon egy van, a 87 és 76 közöttin kettő, és így tovább, legfeljebb 8. Egy repedés 2 pontot elvesz egy érték bónuszából: egy +9%-os bónusz két repedéssel +5%. A repedések sorban érik a tárgy értékeit, minden darabnál állandó sorrendben: az első repedés az egyik értéket éri, a második a következőt, és ha minden értéknek jutott egy, a kör elölről kezdődik. A bónusz nélküli értéket is éri repedés: a repedései várnak, és abban a pillanatban számítanak, amikor bónuszt hangolsz be rá. A bónusz sosem megy +0% alá, így egy repedés sosem tesz egy darabot rosszabbá a puszta tárgynál. Az a tárgy, amelynek csak egyetlen értékre van bónusza (egy Hull Plating, egy Repair Drone, egy Crit Amp I, egy Penetration Amp, egy Impulse Thruster), az összes repedést ezen az egy értéken kapja: 8 repedésnél, 16 pontnál még egy +15%-os bónusz sem marad.
 
 Amit a leltár, a hangár, az aukció és a Kovácsműhely egy sérült darabról mutat, azzal **repül** a darab: a repedések már le vannak vonva, mellettük pedig ott a repedések listája. A fokozatemelés és a modulfejlesztés változatlanul hagyja az integritást; az [összevonás](#merge) a két darab átlagára, mínusz 6-ra állítja.
+
+**A hajó modulrácsába illő modulok sosem kopnak el.** Az új modul mindig ép, az újrarendezés nem vesz el tőle integritást, az összevonás pedig épen hagyja. Az újrarendezés továbbra is Lattice Shardba kerül, és ez az ár minden újrarendezéssel nő.
 
 ## A szezon wipe-ja {#the-season-wipe}
 

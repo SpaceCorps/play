@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: 物品栏 -->
 # 物品栏与装备 {#inventory-equipment}
 
@@ -58,3 +58,7 @@
 - 弹药会在物品栏中堆叠。
 - 你可以通过 HUD 快捷栏更换当前使用的激光弹药。
 - 品质更高的弹药提供更高的伤害倍率（例如 Standard Battery x1、Advanced Plasma x2、Ultra Core x3、Experimental Fusion Core x4；0.5.0 的 Antimatter、Dark Matter 和 Siphon Battery II 弹药只能制造，并与其他弹药一起列在清单中）。Siphon Battery 只对护盾造成 x1 伤害，并把这部分转给你的护盾。
+
+## 挂锁与筛选 {#padlocks-and-filters}
+
+悬停在单件物品上，点击**挂锁**按钮来锁定它：在你取下挂锁之前，它不能出售、不能挂上拍卖行，也不能被消耗。[配装](/wiki/03-Mechanics/Loadouts.md)里的物品同样是已锁定的，格子上的标记会说明原因。弹药、导弹和资源是成堆的，不能加挂锁。**全部**、**已锁定**、**在配装中**、**挂锁**和**未锁定**标签，稀有度和锻造阶级菜单，**对比**以及已保存的**筛选**可以缩小列表范围。

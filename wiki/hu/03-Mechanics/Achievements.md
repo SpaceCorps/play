@@ -1,34 +1,34 @@
-<!-- wiki-i18n source: e83679b33cf09591 -->
+<!-- wiki-i18n source: 11a80c161754fa62 -->
 <!-- wiki-i18n title: Eredmények -->
 # Eredmények {#achievements}
 
-Az eredmények egy pilóta egész pályafutásának céljai: pusztítsd el az első idegent, érd el a 21. szintet, birtokolj egymilliárd kreditet, élj túl egy wipe-ot. A játék számolja őket helyetted. **68** van belőlük, **8** csoportban és **5** fokozatban. Mindegyik **fiókonként egyszer, örökre** fizet: krediteket mindegyikért, a legtöbbért pedig egy **címet**, amelyet a neved mellett viselhetsz. A wipe soha nem vesz el tőled eredményt, jutalmat vagy címet.
+Az eredmények egy pilóta egész pályafutásának céljai: pusztítsd el az első idegent, érd el a 21. szintet, birtokolj egymilliárd kreditet, élj túl egy wipe-ot. A játék számolja őket helyetted. **71** van belőlük, **8** csoportban és **5** fokozatban. Mindegyik **fiókonként egyszer, örökre** fizet: krediteket mindegyikért, a legtöbbért pedig egy **címet**, amelyet a neved mellett viselhetsz. A wipe soha nem vesz el tőled eredményt, jutalmat vagy címet.
 
 **Egy perc alatt**
 
 - Nyisd meg az állomáson a **Pilóta › Eredmények** oldalt, és láthatod az összes célt, hogy hol tartasz, és mit fizet.
 - A fokozat (Gyakori, Szokatlan, Ritka, Epikus vagy Legendás) szabja meg a krediteket: minél nehezebb a cél, annál magasabb a fokozat.
 - Abban a pillanatban fizetnek, amikor eléred a célt, repülés közben vagy az állomáson. Egy kártya mutatja az eredményt és a jutalmát, a Játéknapló pedig egy sort őriz belőle.
-- A 68-ből **5** rejtett: az oldal zárt kártyaként mutatja őket, amíg fel nem oldod. A 68-be beleszámítanak, de itt nincsenek megnevezve.
-- A Steames változatban az eredményeid a Steam-profilodon is megjelennek, miután összekötötted a fiókodat (lásd lent).
+- A 71-ből **5** rejtett: az oldal zárt kártyaként mutatja őket, amíg fel nem oldod. A 71-be beleszámítanak, de itt nincsenek megnevezve.
+- A Steames változatban az eredményeid a Steam-profilodon is megjelennek, miután összekötötted a fiókodat (lásd lent). A három Aréna-eredmény (**Aréna-debütálás**, **Ranglétra-mászó** és **A legjobb négy**) kivétel: csak a játékban jelennek meg, a Steamen nem.
 
 ## Fokozatok és jutalmak {#tiers-and-rewards}
 
-Az öt fokozat minden benne lévő eredményért ugyanannyit fizet, egyszer. A táblázat mind a 68-öt számolja, a rejtetteket is.
+Az öt fokozat minden benne lévő eredményért ugyanannyit fizet, egyszer. A táblázat mind a 71-et számolja, a rejtetteket is.
 
 | Fokozat | Eredmények | Kredit darabonként |
 | :--- | ---: | ---: |
-| Gyakori | 12 | 50 000 |
-| Szokatlan | 14 | 150 000 |
-| Ritka | 21 | 500 000 |
+| Gyakori | 13 | 50 000 |
+| Szokatlan | 15 | 150 000 |
+| Ritka | 22 | 500 000 |
 | Epikus | 12 | 2 000 000 |
 | Legendás | 9 | 5 000 000 |
 
-Mind a 68 együtt **82 200 000** kreditet fizet, egyszer egy pilóta életében.
+Mind a 71 együtt **82 900 000** kreditet fizet, egyszer egy pilóta életében.
 
 ## Az eredmények {#the-achievements}
 
-A 63 nem rejtett eredmény csoportonként. Ahol egy cél valamit számol, ott a teljes pályafutásodon át számolja.
+A 66 nem rejtett eredmény csoportonként. Ahol egy cél valamit számol, ott a teljes pályafutásodon át számolja.
 
 ### Harc {#group-combat}
 
@@ -51,6 +51,9 @@ A 63 nem rejtett eredmény csoportonként. Ahol egy cél valamit számol, ott a 
 | Meglepetéscsomag | Pusztíts el egy idegent, amely különleges képességet hordoz. | Gyakori |
 | Szívtörő | Szakítsd meg egy idegen Regenerálását egy sebzéslökettel. | Szokatlan |
 | Delta-meglepetés | Pusztíts el egy δ idegent, amely különleges képességet hordoz. | Ritka |
+| Aréna-debütálás | Nyerj meg egy meccset az Arénában. | Gyakori |
+| Ranglétra-mászó | Nyerj meg 10 versenymódos meccset. | Szokatlan |
+| A legjobb négy | Végezz egy torna első négy helyének egyikén. | Ritka |
 
 ### Pilóta {#group-pilot}
 
@@ -80,7 +83,7 @@ A 63 nem rejtett eredmény csoportonként. Ahol egy cél valamit számol, ott a 
 | Állomásépítő | Építs 5 különböző Skylab-modult. | Gyakori |
 | Teljes felszereltség | Építsd meg mind a 16 Skylab-modult. | Epikus |
 | Tudós | Fejezd be 50 technológia kutatását. | Szokatlan |
-| Levéltáros | Fejezd be mind a 212 technológia kutatását. | Legendás |
+| Levéltáros | Fejezd be mind a 227 technológia kutatását. | Legendás |
 
 ### Flotta {#group-fleet}
 
@@ -141,7 +144,7 @@ A rejtett, még zárt eredmény egy zárt kártya cél és sáv nélkül. Ha fel
 
 ## Címek {#titles}
 
-A **cím** egy rövid szövegsor a pilóta neve mellett. A 68 eredményből 32 ad egyet, amely örökre a tiéd, amint feloldod az eredményt. Címek jönnek egy szezon végéről is (a rangod, minden vállalat legjobb pilótája és a legtöbb PvE-pontos pilóta) és a játék csapatától, például a **Pioneer** cím minden olyan fióknak, amely a játék Steames indulásának napján már létezett.
+A **cím** egy rövid szövegsor a pilóta neve mellett. A 71 eredményből 32 ad egyet, amely örökre a tiéd, amint feloldod az eredményt. Címek jönnek egy szezon végéről is (a rangod, minden vállalat legjobb pilótája és a legtöbb PvE-pontos pilóta) és a játék csapatától, például a **Pioneer** cím minden olyan fióknak, amely a játék Steames indulásának napján már létezett.
 
 - Sok címed lehet, de egyszerre **egyet viselsz**. A **pilótaprofilodon** választod ki, és újra le is veheted.
 - A címed a **profilodon**, a **Rangsorban**, a **Csoport** ablakban és a **csevegésben** jelenik meg, ha a neved fölé viszed az egeret. A 0.4.27 óta a térképen is megjelenik: egy kicsi, halvány sor a cím ritkaságának színében **minden pilóta hajójának neve fölött**, a tiéd fölött is. A hosszú címet a játék három ponttal (…) rövidíti le. Tömegben (több mint nyolc pilóta a képernyőn) csak a barátaid, a célpontod és a kijelölt hajó tartja meg a sajátját, hogy a képernyő olvasható maradjon. A célpontablakban és a minitérképen nem jelenik meg.
@@ -149,7 +152,7 @@ A **cím** egy rövid szövegsor a pilóta neve mellett. A 68 eredményből 32 a
 
 ## Steam
 
-A **Steames változatban** összekötheted a játékfiókodat a Steam-fiókoddal, és akkor az eredményeid a Steamen is beállítódnak. A közvetlen letöltéseknek nincs Steamjük, ezért nincs összekötésük sem; a játék saját eredményei, jutalmai és címei minden változatban ugyanúgy működnek.
+A **Steames változatban** összekötheted a játékfiókodat a Steam-fiókoddal, és akkor az eredményeid a Steamen is beállítódnak (a három Aréna-eredmény kivételével). A közvetlen letöltéseknek nincs Steamjük, ezért nincs összekötésük sem; a játék saját eredményei, jutalmai és címei minden változatban ugyanúgy működnek.
 
 - **Kösd össze** a **Beállítások › Fiók** oldal Steam-kártyáján. Az összekötés indításához újra megadod a játék jelszavadat. A játék ezután megkéri a Steamet, hogy igazolja, ki vagy, és a szerver csak a Steam válaszának hisz: semmi, amit beírsz, nem nevezhet meg Steam-fiókot.
 - **Az új fiók magától összekapcsolódik.** Ha a Steames változatban regisztrálsz, az űrlapon van egy **Összekapcsolás a Steam-fiókommal** kapcsoló, alapból bekapcsolva. A fiók az első bejelentkezéskor kapcsolódik össze, azzal a jelszóval, amelyet az imént beírtál, és ugyanazok az ellenőrzések érvényesek (a Steam igazolja, ki vagy; egy az egyhez). A már meglévő fiókokat a játék sosem köti össze magától.
@@ -157,6 +160,7 @@ A **Steames változatban** összekötheted a játékfiókodat a Steam-fiókoddal
 - **A szerver** a Steam-azonosítódat, a Steam-fiókod nyilvános számát és az összekötés időpontját **őrzi meg**. A Steamből mást nem tárol: sem a Steam-nevedet, sem a barátaidat, sem a játékaidat, sem a jelszavadat. Az azonosítót csak te és a játék adminisztrátorai láthatják, más pilóta soha.
 - **Szétkötés** ugyanazon a kártyán, a jelszavaddal: a tárolt Steam-azonosító rögtön törlődik. Szétkötés után csak 24 óra múlva köthetsz össze másik Steam-fiókot; ugyanazt újra azonnal összeköthetsz. Erre a 24 órára a szerver rövid feljegyzést tart meg a szétkötésről (az időpontot és az azonosítóból képzett kuszált kódot, csak annak eldöntésére, hogy ugyanazt a fiókot kötöd-e újra össze), aztán törli.
 - **Az eredmények a megszerzésük után azonnal elérnek a Steamre**, amíg a futó Steam-fiók az, amelyet összekötöttél: a Steam a játékéhez képest néhány másodperccel később mutatja a saját felugró ablakát. A játék minden bejelentkezéskor is megnézi, mi hiányzik a Steamnek, és beállítja, így a közvetlen letöltésben vagy zárt Steam mellett szerzett eredmény ekkor érkezik meg, a sikertelen kísérletet pedig a játék magától megismétli. Amíg másik szerveren (regionális csomóponton) repülsz, ott semmi sem oldódik fel, és semmi sem megy a Steamnek; az ott elért ölések beleszámítanak az ölésekkel kapcsolatos eredményekbe, amikor a saját szerver elmenti a repülést (a csoportoddal megosztott ölés ott csak annak a pilótának számít, aki leadta, a csoporttársainak nem, ellentétben a saját szerverrel), az állomásra visszatérve pedig a játék pótolja a többit. Offline semmi sem vész el: a játék megőrzi a bejegyzést, és a Steam később értesül róla. Hogy mi más működik regionális szerveren, azt a [Szerverek](/wiki/03-Mechanics/Servers.md) írja le.
+- **Nem minden eredmény megy a Steamre.** A három Aréna-eredmény (Aréna-debütálás, Ranglétra-mászó és A legjobb négy) csak a játékban marad: soha nem kerül a Steamre, és nem jelenik meg a Steam-profilodon.
 - Egy eredmény kreditjei és címei a játékszerver saját nyilvántartásából jönnek, soha nem a Steamből.
 
 ## Mióta számolunk {#when-counting-began}

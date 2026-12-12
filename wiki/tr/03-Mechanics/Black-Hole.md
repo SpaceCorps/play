@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 6d06400bae2999b8 -->
+<!-- wiki-i18n source: b637c119d6a58446 -->
 <!-- wiki-i18n title: Kara delik -->
 # Kara delik {#the-black-hole}
 
 <!-- wiki-search: black hole; karadelik -->
 
 Tehlike Sektörü 4’ün (`DS-4`, PvP bölgesinin merkezi) tam ortasında, karanlıkta bir kara delik asılı durur. Her dünyada (Alpha, Beta ve Gamma) ve sezonun her gününde, Barış Protokolü dahil, aynıdır. Fazla yaklaşan her şeyi yutar ve yalnızca tek bir şey geri verir: içine ateşlenen bir N.I.K.E. roketi karşılığında [Dark Matter](#dark-matter). Araştırmadan plakaya kadar tüm yol için bkz. [Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md). Her sezonun [evren sıfırlamasından](/wiki/03-Mechanics/Wipe-Timeline.md) önceki son 72 saatte boyutunun 1,8 katına büyür ([Sıfırlamadan önce büyür](#growing-before-the-wipe)); bu sayfadaki diğer her şey normal boyutu içindir.
+
+Kış etkinliği sürerken kara delik dev bir kartopu olarak çizilir. Yalnızca görüntüsü değişir: çekim, radyasyon, halkalar, uyarılar ve dönüşü olmayan nokta kara deliğin kendisininkiyle aynıdır; bu sayfada anlatıldığı gibi.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)

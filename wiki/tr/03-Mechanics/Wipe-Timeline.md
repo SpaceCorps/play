@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Sıfırlama zaman çizelgesi -->
 # Sıfırlama zaman çizelgesi ve sezonlar {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Aşağıdakilerin hepsi sıfırlamadan sonra da senindir.
 * **Görev ilerlemen.** Tamamlanmış ve süren görevler kalır. Tamamladıklarını tam ödülleri için yeniden yapabilirsin (sıfırlamada hâlâ süren bir Tekrar bırakılır).
 * **Solo geçit parçaların**, garantinin sayacı ve çevirmelere harcadığın ile geçitlerin geri ödediği tutarların kaydı ([Solo Geçitler](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Görünümlerin** (skinler, auralar ve egzoz efektleri), onlar da eşya değildir ([Kozmetik](/wiki/06-Items/Cosmetics.md)).
+* **Güçlendirici süren.** Satın aldığın ya da sana verilen bir güçlendirici eşya değil, hesabındaki süredir; bu yüzden sıfırlama ona dokunmaz.
 * **Nakliye Deposu’ndakiler**, aşağıda.
 
 Cephane ve savaş roketleri de depo kapasitesi harcamadan korunur: her savaş roketinden en fazla **1.000**, her lazer cephanesi türünden en fazla **1.000.000** tanesi ([ayrıntılar](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo 
 * **Sezon rütben.** Şirket listesindeki yerinle birlikte sezon geçmişine (Sezon sayfası › İlerleme) yazılır ve sıralama puanların sıfırdan yeniden başlar ([taze puanlar](#fresh-points)).
 * **Sıfırlama puanı kaynakları**: uzaylı öldürmeleri ile görev ve Dormant Knowledge tahsilleri, onları yeniden kazanabilmen için sıfırlanır ([Sıfırlama puanı kazanmak](#earning-wipe-points)). Sıfırlama puanların ve güçlendirmelerin kalır.
 * **Uzaylı öldürmeleri.** İçinde bulunduğun sıfırlama için sayılır ve toplam sayıların kalır.
-* **Korunmayan her eşya**: kaynaklar, güçlendiriciler, yedek teçhizat, plakalar, Cluster Chunk’lar ve gerisi. Skylab’ındaki bir modülden çıkardığın motor ya da lazer diğer yedekler gibidir; hâlâ takılı olanlar korunur. Sıfırlamanın önce sana geri verdiği şey (aşağıya bak) diğerleri gibi bir eşyadır.
+* **Korunmayan her eşya**: kaynaklar, yedek teçhizat, plakalar, Cluster Chunk’lar ve gerisi. Skylab’ındaki bir modülden çıkardığın motor ya da lazer diğer yedekler gibidir; hâlâ takılı olanlar korunur. Sıfırlamanın önce sana geri verdiği şey (aşağıya bak) diğerleri gibi bir eşyadır.
+* **Sezon bileti.** Yeni sezon 0. seviyeden, satın alınmış şerit olmadan başlar. Şeritlerinde ulaşıp almadığın ödüller sıfırlamadan sonra sana gönderilir ([Sezon bileti](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Klanlar.** Her klan, filo hazinesi, gönderileri, antlaşmaları, puanları ve güçlendirme seviyeleriyle birlikte dağıtılır ([Klanlar](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **Chrono-Gate parçaları**: geçit baştan başlar ve parçalarını yeniden bulursun. Açık bir solo geçit turu sona erer ve parçalarını geri verir; elindeki solo geçit parçaları kalır ([Solo Geçitler](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Skylab seferin** biter: süren bir sefer sona erer, Trofe Bölmesi kredi, Thulium, deneyim ve onurunu öder ve boşaltılır ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

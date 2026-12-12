@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 8cace2c54c4ad7eb -->
+<!-- wiki-i18n source: de81cbf0f49d08d2 -->
 <!-- wiki-i18n title: Perícias do piloto -->
 # Perícias do piloto {#pilot-skills}
 
-<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; perícias; perícias do piloto; árvore de perícias; experiência; subir de nível; estatísticas; atributos; massa; tenacidade; reflexos; instinto; tecnologia laser; tecnologia de foguetes; antimatéria; pontaria; sabotagem; evasão; tática; tecnologia de radiação; teoria de propulsores; ciência; extração; logística; fabricação; comércio; limite por hora; porão; shields tech; shield absorption; tecnologia de escudos -->
+<!-- wiki-search: skills; skill tree; pilot skill tree; pilot skills; skill xp; xp; level up; stats; attributes; heft; grit; reflex; instinct; laser tech; rocket tech; antimatter; marksmanship; sabotage; evasion; tactics; radiation tech; thruster theory; science; extraction; logistics; fabrication; commerce; soft cap; hold; training; day one; pilot button; pilot page; buffs; perícias; perícias do piloto; árvore de perícias; experiência; subir de nível; estatísticas; atributos; massa; tenacidade; reflexos; instinto; tecnologia laser; tecnologia de foguetes; antimatéria; pontaria; sabotagem; evasão; tática; tecnologia de radiação; teoria de propulsores; ciência; extração; logística; fabricação; comércio; limite por hora; porão; shields tech; shield absorption; tecnologia de escudos; bifurcação; bifurcações de perícia; totais -->
 
-O seu piloto tem uma **árvore de perícias**: um conjunto de estatísticas que sobem de nível pelo que você faz. Lute, e sua Tecnologia laser e sua Tenacidade sobem; colete do seu Skylab, e sua Extração sobe. Cada nível dá um pequeno bônus permanente a algo que você já faz, e nada é gasto nem escolhido: não há pontos para distribuir nem nada para refazer. Você sobe de nível o que usa.
+O seu piloto tem uma **árvore de perícias**: um conjunto de estatísticas que sobem de nível pelo que você faz. Lute, e sua Tecnologia laser e sua Tenacidade sobem; colete do seu Skylab, e sua Extração sobe. Cada nível dá um pequeno bônus permanente a algo que você já faz. Não há pontos para distribuir: a única coisa que você escolhe é uma [bifurcação de perícia](#skill-forks) em certos níveis. Você sobe de nível o que usa.
 
 A árvore é **sua**, não de uma nave. Toda nave que você pilota tem os seus níveis, uma nave que você comprar amanhã também, e os níveis se mantêm em todos os resets ([o que se mantém](#what-is-kept)).
 
@@ -40,7 +40,7 @@ Um piloto novo não está com força total. No nível 1, um laser e um foguete c
 
 ## As estatísticas {#the-stats}
 
-As estatísticas são de dois tipos. Os **atributos** (Massa, Tenacidade, Reflexos e Instinto) são o básico de um piloto. As **perícias** estão em cinco grupos, e cada uma é regida por um atributo, que as tabelas nomeiam entre parênteses: o XP de uma perícia também alimenta o seu atributo, e um atributo alto treina mais rápido as suas perícias ([como o XP é pago](#how-xp-is-paid)). Os nomes são os da página Perícias do piloto do jogo.
+As estatísticas são de dois tipos. Os **atributos** (Massa, Tenacidade, Reflexos e Instinto) são o básico de um piloto. As **perícias** estão em cinco grupos, e cada uma é regida por um atributo, que as tabelas nomeiam entre parênteses: o XP de uma perícia também alimenta o seu atributo, e um atributo alto treina mais rápido as suas perícias ([como o XP é pago](#how-xp-is-paid)). Os nomes são os da página Perícias do piloto do jogo. Os quatro atributos também alimentam o seu Flux: a média dos níveis deles define o tamanho da sua reserva de Flux e a rapidez com que ela se recarrega.
 
 As tabelas dão cada bônus no nível 1 e no último nível; entre os dois, o bônus cresce em linha reta. Um **fator** multiplica um número: um acima de 1 o aumenta, um abaixo de 1 o diminui. A maioria dos bônus muda um número da sua nave, e a dica de um número que uma perícia mexeu tem uma linha que diz quanto dele vem das suas perícias.
 
@@ -202,6 +202,55 @@ Um nível custa mais XP que o anterior, por uma proporção fixa, então os prim
 
 <!-- skills-curve:end -->
 
+## Bifurcações de perícia {#skill-forks}
+
+Em alguns níveis uma estatística oferece uma **bifurcação**: a escolha entre dois pequenos bônus extras, o lado A e o lado B. O bônus se soma ao que os níveis da estatística já dão e não substitui nada. As bifurcações são suas, como os níveis: valem em todas as naves, e um wipe não mexe nelas.
+
+Você as escolhe na página **Perícias do piloto**. Abra uma estatística e as bifurcações dela estão nos detalhes, ou pressione **Próxima escolha** no cartão acima da folha. O mesmo cartão soma suas escolhas, separadas em totais de combate e de economia. Escolha com a nave atracada: em voo, uma escolha ou mudança é recusada, e a nave assume suas bifurcações na decolagem.
+
+<!-- skills-forks:begin -->
+<!-- Generated from server/Resources/Loadout.json and Progression.json by scripts/skills-wiki.sh: don't edit by hand. -->
+
+- **Marcos**: Uma bifurcação abre quando uma estatística chega ao nível 25 / 50 / 75 / 100: 4 bifurcações por estatística, 84 no total
+- **Escolher**: Grátis. Você escolhe o lado A ou o lado B, e a escolha fica até você mudar
+- **Mudar uma escolha**: Custa os créditos ou o Thulium da tabela abaixo, uma vez a cada mudança; nunca dinheiro real
+- **Mudanças grátis**: Quando as bifurcações estrearem, uma mudança pode ser grátis por 7 dias. A página avisa enquanto for
+
+| Marco | Créditos | Thulium |
+| :--- | ---: | ---: |
+| Nível 25 | 100.000 | 20 |
+| Nível 50 | 400.000 | 80 |
+| Nível 75 | 900.000 | 180 |
+| Nível 100 | 1.600.000 | 320 |
+
+| Estatística | Lado A | Lado B |
+| :--- | :--- | :--- |
+| **Massa** | +2% de casco máximo | +5% de tamanho do porão (Ainda sem efeito) |
+| **Tenacidade** | -1% de dano sofrido | +1% de escudo máximo |
+| **Reflexos** | -2% de tempo de recarga das habilidades | +3% de regeneração de Flux |
+| **Instinto** | +0,5 pts de chance de saque | +2% de XP por abates |
+| **Tecnologia laser** | +2% de dano do laser | +1,5% de chance de acerto do laser |
+| **Tecnologia de foguetes** | +2% de dano do foguete | -3% de tempo de recarga dos foguetes |
+| **Antimatéria** | +5% de Dark Matter | +1% de chance de Dark Matter dobrada |
+| **Pontaria** | +4% de alcance de lançamento das Mine | +2% de munição especial |
+| **Sabotagem** | +3% de dano de veneno e minas | +5% de duração do veneno |
+| **Evasão** | +0,75% de esquiva | +4% de velocidade por 2 s após uma esquiva |
+| **Tática** | +2% de duração das habilidades | -3% de custo de Flux |
+| **Tecnologia de escudos** | +0,5 pts de absorção de escudo | +2% de recarga do escudo |
+| **Cura** | +2% de força de reparo | +3% de cura em outras naves |
+| **Furtividade** | -4% de recarga da camuflagem | +2% de dano de Ambush |
+| **Tecnologia de radiação** | -4% de dose de radiação | +2% de dano dentro da radiação |
+| **Teoria de propulsores** | +1% de velocidade | +3% de duração do Afterburner |
+| **Ciência** | +3% de ciência por combustível | -3% de tempo de pesquisa |
+| **Extração** | +3% de produção do Skylab | +4% de chance de recurso raro |
+| **Logística** | +4% de capacidade do banco | +3% de capacidade dos coletores |
+| **Fabricação** | -3% de tempo de fabricação | +2% de chance de fabricação dobrada |
+| **Comércio** | -1,5% nos preços da Loja | -2% nas taxas do Leilão |
+
+<!-- skills-forks:end -->
+
+Alguns lados ainda não têm nada para mudar. Você pode escolhê-los mesmo assim e a escolha fica salva, mas por enquanto eles não fazem nada. A tabela e a página os marcam com **Ainda sem efeito**.
+
 ## A página Perícias do piloto {#the-pilot-skills-page}
 
 A página **Perícias do piloto** é uma página da estação, a primeira aba da linha **Piloto** na barra lateral. É uma folha de toda a árvore: os atributos e os cinco grupos de perícias são **cartões** lado a lado (três em uma tela larga, menos em uma estreita; quando a folha tem espaço para quatro colunas, as seis perícias de Combate ficam em duas colunas dentro do cartão). Uma perícia é uma linha com um ícone em uma peça à esquerda, o seu nome e o seu nível em um **anel** na borda direita que se enche conforme o XP do nível cresce. A peça e o anel têm a cor do atributo que rege a perícia (Massa verde, Tenacidade azul, Reflexos dourado, Instinto violeta), então a árvore se lê pelas cores. Uma perícia que ainda não ganhou XP fica cinza, com um traço no lugar do nível em um anel vazio (Tecnologia laser e Tecnologia de foguetes sempre mostram o seu). Deixe o ponteiro sobre uma linha para ver o que a perícia faz, qual atributo a rege ou quais perícias ele treina, o seu XP e o que a faz crescer; enquanto isso, o atributo que a rege, ou as perícias que ele treina, se acendem.
@@ -213,6 +262,7 @@ Em voo, a mesma folha é a janela **Perícias do piloto**. Abra-a com o botão P
 ## O que se mantém {#what-is-kept}
 
 - **Em todos os resets.** A árvore faz parte da sua conta: um reset não muda nenhum nível nem XP, e o Cache de Transporte não tem nada a ver com ela ([O que você mantém](/wiki/03-Mechanics/Wipe-Timeline.md#what-you-keep)).
+- **Suas bifurcações.** Um wipe mantém cada escolha, e uma nave comprada depois também as usa. Em um servidor regional, sua nave voa com as escolhas feitas em casa. Excluir uma conta as apaga.
 - **Nos servidores regionais.** O XP que você ganha voando em Singapore ou US East é somado às suas perícias quando você volta para casa, inclusive de uma estatística que você usou ali pela primeira vez, e o limite por hora que você gastou ali vai com você. A página Perícias do piloto de um piloto que está voando ali lê os números do servidor regional, com o XP que a nave dele ganhou desde o último salvamento. O que mais funciona em um servidor regional está em [Servidores](/wiki/03-Mechanics/Servers.md).
 - **Até a conta ser excluída.** Excluir uma conta exclui os seus níveis.
 

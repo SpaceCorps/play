@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 50a29774f4b9e8c8 -->
+<!-- wiki-i18n source: a6c8a62231de92ec -->
 <!-- wiki-i18n title: 研究 -->
 # 研究 {#research}
 
@@ -30,7 +30,7 @@
 
 <!-- research-centre:end -->
 
-**Schematics。** 一个 [Schematics](/wiki/06-Items/Special-Items.md#schematics) 会从正在进行的研究中扣除 24 小时：如果剩余不超过 24 小时，研究会立即完成，更长的则减少 24 小时并继续（212 项科技中有 190 项耗时不超过 24 小时，所以一个就能从头完成它们；其余 22 项需要 2 到 10 个）。研究的费用在开始时已支付，不会退还；被跳过的时间本来会烧掉的科研点留在你的储罐里；研究完成后，队列里的下一项科技立即开始。
+**Schematics。** 一个 [Schematics](/wiki/06-Items/Special-Items.md#schematics) 会从正在进行的研究中扣除 24 小时：如果剩余不超过 24 小时，研究会立即完成，更长的则减少 24 小时并继续（227 项科技中有 205 项耗时不超过 24 小时，所以一个就能从头完成它们；其余 22 项需要 2 到 10 个）。研究的费用在开始时已支付，不会退还；被跳过的时间本来会烧掉的科研点留在你的储罐里；研究完成后，队列里的下一项科技立即开始。
 
 **激光增幅器与最后一阶。** II 至 IV 阶的 Damage Amp、Crit Amp 和 Penetration Amp 与其他可制造的东西一样需要研究。增幅器系列推出时持有或排队制作了增幅器的飞行员，获得了这些增幅器各自的科技，以及更低阶的科技。有十三项科技需要另一棵树中的科技，即资源树中 Dark Matter Plate 的科技，因为每条升级链的最后一阶需要四块板和 1 个 Ancient Control Unit：IV 阶的 Damage Amp、Crit Amp 和 Penetration Amp，IV 阶的 Absorption Shield Cell 和 Capacity Shield Cell，IV 阶的 Impulse Thruster 和 Momentum Thruster，以及 Heavy Shield Core、Engine III、Adaptive Core III、Helios Beam、Extra Slots CPU III 和 Base CPU II。以前研究过其中某一项的飞行员会保留它，但要制作它所需的板，需要先研究这块板的科技。下面的树没有为它画箭头，但表格列出了它，游戏里的卡片也会写出它的名字（[Dark Matter 与 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)）。
 
@@ -102,9 +102,14 @@
 | 3 小时 | 1 小时 30 分钟 | 1 | 5,000 |
 | 4 小时 | 2 小时 | 1 | 5,000 |
 | 6 小时 | 3 小时 | 1 | 5,000 |
+| 7 小时 | 3 小时 30 分钟 | 1 | 5,000 |
 | 8 小时 | 4 小时 | 1 | 5,000 |
 | 10 小时 | 5 小时 | 1 | 5,000 |
+| 11 小时 | 5 小时 30 分钟 | 1 | 5,000 |
+| 15 小时 | 7 小时 30 分钟 | 1 | 5,000 |
 | 16 小时 | 8 小时 | 1 | 5,000 |
+| 17 小时 | 8 小时 30 分钟 | 1 | 5,000 |
+| 18 小时 | 9 小时 | 1 | 5,000 |
 | 1 天 | 12 小时 | 1 | 5,000 |
 | 2 天 | 1 天 | 1 | 5,000 |
 | 4 天 | 2 天 | 2 | 10,000 |
@@ -414,6 +419,26 @@ Siphon Battery II => Antimatter Battery I => Antimatter Battery II
 Dark Matter Ammo I => Dark Matter Ammo II
 ```
 
+### 模块 {#tree-modules}
+
+```tree research
+Plating Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Shield Block | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Absorber T | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 10800 s, 4000 science | /wiki/03-Mechanics/Research.md
+Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
+Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
+Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
+Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
+Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
+Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
+Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
 
 <!-- research-tree:end -->
 
@@ -588,18 +613,33 @@ Skylab 研究视图的“舰船”分类里有两种不是制造的科技。上�
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Miyuki IV](/wiki/02-Ships/Miyuki.md) | D | 2 天 | 172,800 | 10 |
 | [Organic Scanner I](/wiki/06-Items/Extras.md) | – | A | 30 分钟 | 1,800 | – |
 | [Organic Scanner II](/wiki/06-Items/Extras.md) | [Organic Scanner I](/wiki/06-Items/Extras.md) | B | 2 小时 | 7,200 | – |
+| [Plating Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 小时 | 20,000 | – |
+| [Shield Block](/wiki/03-Mechanics/Research.md) | – | D | 15 小时 | 20,000 | – |
+| [Absorber T](/wiki/03-Mechanics/Research.md) | – | D | 17 小时 | 22,400 | – |
+| [Shield Pip](/wiki/03-Mechanics/Research.md) | – | B | 3 小时 | 4,000 | – |
+| [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 小时 | 21,600 | – |
+| [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 小时 | 24,000 | – |
+| [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 小时 | 13,800 | – |
+| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 小时 | 8,800 | – |
+| [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 小时 | 13,800 | – |
+| [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 小时 | 22,400 | – |
+| [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 小时 | 14,400 | – |
+| [Flux Cell](/wiki/03-Mechanics/Research.md) | – | D | 15 小时 | 20,000 | – |
+| [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 小时 | 24,000 | – |
+| [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 小时 | 8,800 | – |
+| [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 小时 | 20,000 | – |
 
 按研究时间划分的类别：
 
 | 类别 | 研究时间 | 科技数 | 逐项研究合计 | 科研点 | Dark Matter |
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | 30 分钟 至 1 小时 | 18 | 10 小时 | 36,000 | 0 |
-| B | 2 小时 至 6 小时 | 38 | 5 天 22 小时 | 511,200 | 0 |
-| C | 8 小时 至 10 小时 | 20 | 8 天 4 小时 | 705,600 | 95 |
-| D | 16 小时 至 10 天 | 35 | 60 天 16 小时 | 5,241,600 | 379 |
-| 全部 |  | 111 | 75 天 4 小时 | 6,494,400 | 474 |
+| B | 2 小时 至 6 小时 | 39 | 6 天 1 小时 | 515,200 | 0 |
+| C | 7 小时 至 10 小时 | 24 | 9 天 14 小时 | 750,800 | 95 |
+| D | 11 小时 至 10 天 | 45 | 67 天 5 小时 | 5,450,400 | 379 |
+| 全部 |  | 126 | 83 天 6 小时 | 6,752,400 | 474 |
 
-逐项依次研究，整棵科技树共需 75 天 4 小时。若全程开着加速，需要 37 天 14 小时，即 38 次加速和 190,000 Thulium；消耗的科研点相同。
+逐项依次研究，整棵科技树共需 83 天 6 小时。若全程开着加速，需要 41 天 15 小时，即 42 次加速和 210,000 Thulium；消耗的科研点相同。
 
 <!-- research-technologies:end -->
 

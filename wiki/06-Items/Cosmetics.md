@@ -1,11 +1,11 @@
 # Cosmetics
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas -->
 
 A **look** is what your ship wears. It has four parts: a **skin** (the paint of the hull), an **aura** (a soft glow and a ring of light round the ship), an **exhaust** (the colour and the shape of the trail behind its engines) and the **livery** of your drones. A look is only for show: it adds no damage, no hull and no speed, takes no slot and changes nothing a shot can hit.
 
 > [!NOTE]
-> **Looks can not be bought.** The wipe gives the season looks of the top ranks ([Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)); other looks can be found in the [Chroma Archive](/wiki/06-Items/Containers.md#chroma-archive), a container, and an admin issues the rest. When an admin gives you a look a toast tells you and a soft chime plays; a look you win in the container is shown on its result card.
+> **No look is sold on its own.** The [Season Pass](/wiki/03-Mechanics/Season-Pass.md) has looks in its paid lanes. The wipe gives the season looks of the top ranks ([Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)); other looks can be found in the [Chroma Archive](/wiki/06-Items/Containers.md#chroma-archive), a container, and an admin issues the rest. When an admin gives you a look a toast tells you and a soft chime plays; a look you win in the container is shown on its result card.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../img/wiki-img/shots/looks-section.jpg)
@@ -20,7 +20,7 @@ A **look** is what your ship wears. It has four parts: a **skin** (the paint of 
 
 ## Skins
 
-A skin is a paint scheme made from the ship's own hull: its panel lines, numbers and stripes stay and only the colours change. It is for one **ship model**, and the same skin is worn by every ship of that model you own and by every [design](/wiki/03-Mechanics/Ship-Designs.md) made from it; a conversion keeps the look. The Protos has no skin yet, the Kitefin, Ostirion and Nomad have one collection, and the four ships you craft in Assembly and the Miyuki have all eleven. One skin of the Miyuki is worn by all five of her levels.
+A skin is a paint scheme made from the ship's own hull: its panel lines, numbers and stripes stay and only the colours change. It is for one **ship model**, and the same skin is worn by every ship of that model you own and by every [design](/wiki/03-Mechanics/Ship-Designs.md) made from it; a conversion keeps the look. The Protos has no skin yet, the Kitefin, Ostirion and Nomad have one collection, and the four ships you craft in Assembly and the Miyuki have all eleven; the two collections of the Winter Event come on top, on all eight ships (see Winter Event looks). One skin of the Miyuki is worn by all five of her levels.
 
 Skins belong to your **account**, not to a ship, and they stay through the [wipe](/wiki/03-Mechanics/Wipe-Timeline.md); your ships wear what they wore.
 
@@ -46,7 +46,7 @@ Every collection has a livery for your drones in the same colours, and a Master 
 
 ## Aura and exhaust
 
-An **aura** and an **exhaust** each have a **colour** and an **effect**. The colour is one of 24, the same list for both; the effect is the shape and the motion. The Wardrobe has a tab for each.
+An **aura** and an **exhaust** each have a **colour** and an **effect**. The colour is one of 24 (the Winter Event adds three: see Winter Event looks), the same list for both; the effect is the shape and the motion. The Wardrobe has a tab for each.
 
 ### The 24 colours
 
@@ -96,6 +96,19 @@ The eight Common colours come with the slot: every pilot has them. Ion Blue is t
 An aura stays inside the ring that marks a lock-on and is drawn under everything else round a ship. Its own ring of light is thin, has the aura's colour and a bright arc that travels round it; the lock-on ring is outside it and steady. A comet is a small light with a short tail.
 
 **Event Horizon**, **Accretion**, **Singularity** and **Gravity Well** are found in the [Chroma Archive](/wiki/06-Items/Containers.md#chroma-archive), all four among its Mythical looks (Singularity is a Legendary aura, but the Archive has no Legendary grade).
+
+## Winter Event looks
+
+The **Winter Event** opens and closes at times the game's team sets. While it is live, the [Chroma Archive](/wiki/06-Items/Containers.md#chroma-archive) can also give two more collections, **Santa** and **Evergreen**, each made for all eight ships that wear a skin, and the event's own quests can pay them too. When the event ends the Archive stops giving them; what you won stays yours.
+
+| Collection | Ships | Rarity | What it looks like |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Epic | A warm snow-white hull with crimson parts, a gold-white glow and a red star |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Epic | A green-black hull with leaf-green parts, a warm gold glow and a string of baubles |
+
+Santa's red is only in its parts and Evergreen's hull is nearly black, so neither is mistaken for a pirate's red hull or a Terra supporter's green one ([Colour is not identity](#colour-is-not-identity)).
+
+Five more looks come with the event, found in the Archive in the same way: the colours **Frost**, **Holly** and **Pine** (Uncommon; with them the colour list is 27 long), the exhaust **Candy** (Rare: two ribbons that weave round each other in two hues of the colour, with a few sparks) and the aura **Flurry** (Rare: a thin ring of light and a faint spiral of two arms, with eight small comets circling slowly and twinkling).
 
 ## The Wardrobe
 

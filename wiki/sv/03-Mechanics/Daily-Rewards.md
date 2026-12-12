@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Dagliga belöningar -->
 # Dagliga belöningar {#daily-rewards}
 
@@ -123,3 +123,4 @@ En ny säsong är en ny kalender. Vid [wipen](/wiki/03-Mechanics/Wipe-Timeline.m
 - Presenterna, siffrorna och respiten bestäms på spelservern och kan ändras med en uppdatering; fliken Kalender visar alltid de som gäller.
 - En spelserver från före Dagliga belöningar har ingen kalender, och kortet och fliken förblir dolda. En administratör kan också stänga av kalendern; det du har hämtat förblir hämtat.
 - Varje ny kalender görs i förväg före wipen, så att spelets administratörer kan titta på den innan den startar och byta ut en present som är fel.
+- [Säsongspasset](/wiki/03-Mechanics/Season-Pass.md) är en egen sak: det räknar uppdragen du flyger, inte dagarna du hämtar gåvan.

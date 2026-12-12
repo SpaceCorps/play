@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a9baa0c1461e16df -->
+<!-- wiki-i18n source: 36f074030a153dcb -->
 <!-- wiki-i18n title: Servrar -->
 # Servrar {#servers}
 
@@ -66,6 +66,10 @@ En server kan också ha en **reservväg**, en andra adress till samma server. N�
 ## Hämta hem mitt skepp {#bring-my-ship-home}
 
 Om du stänger spelet medan du flyger från en regional server kan ditt skepp fortfarande vara ute på sin flygning när du kommer tillbaka till stationen. Stationen säger då **Ditt skepp flyger fortfarande på en annan server**, och knappen **Hämta hem mitt skepp** avslutar den flygningen och hämtar hem skeppet, så att stationen fungerar igen.
+
+## Arenan och de andra servrarna {#the-arena-and-the-other-servers}
+
+[Arena](/wiki/03-Mechanics/Arena.md)-matcher körs på hemservern och på de regionala servrarna. Träningsformuläret har en rad **Server**, en inbjudan nämner sin server, och Tävling parar ihop piloter inom deras egen region (efter 60 sekunder kan en sökning också titta i den närmaste regionen, och erbjudandet visar servern och din fördröjning innan du accepterar). Arkad och turneringar körs bara på hemservern. Rankingar, belöningar och repriser sparas hemma. I en flygning på en regional server är Arena-knappen nedtonad. Om ditt spel stängs under en match på en regional server erbjuder Arena-sidan en stund **Tillbaka till matchen**.
 
 ## Uppdateringar och wipen {#updates-and-the-wipe}
 

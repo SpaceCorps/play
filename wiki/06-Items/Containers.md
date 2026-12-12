@@ -26,9 +26,12 @@ Containers reach you in these ways:
 - As a reward for your rank at the wipe
 - In the login calendar
 - For achievements
+- At events
 - With every 30 days of Premium: 5 Chroma Archives, which hold looks only
 
 <!-- containers-sources:end -->
+
+Chroma Archives also come from the [Season Pass](/wiki/03-Mechanics/Season-Pass.md).
 
 ## The five containers
 
@@ -499,7 +502,7 @@ Two things from before do count. The guarantee counter carries over from one ope
 
 <!-- containers-draw:end -->
 
-**Every opening is recorded** with its seed (the random number the server used), the numbers it drew, the hash of the table it drew from and the prizes your ownership took out of the draw. You can read them under **Details** in **History** on the Containers page.
+**Every opening is recorded** with its seed (the random number the server used), the numbers it drew, the hash of the table it drew from and the prizes your ownership took out of the draw. You can read them under **Details** in **History** on the Containers page. If a prize of a live event was in the draw (the Winter Event's looks in the Chroma Archive), the recorded hash is followed by `@` and the event's id; a hash with no `@` belongs to a draw with no event prizes in it. A prize that is out of the draw only because its event is not live is not counted among the ones your ownership took out.
 
 **You can check one yourself.** The tool `scripts/containers-verify.py` in the game's source reads the table and the details of an opening and says whether the grade, the prize and the choice follow from the seed. The method is short:
 
@@ -517,6 +520,11 @@ prize:    sub = below(total of the prizes left in that grade);
   the prize is the first whose running sum is above sub
 choice:   a prize that is "one of N" gives the alternative
   number below(N)
+event:    a prize that belongs to an event is among the prizes left
+  only if the hash saved with the opening has "@" and that event's
+  id after it (for example @winter-2026; several events are
+  separated by commas). A hash with no "@" had no event prizes
+  in its draw.
 seed = the 32 bytes shown under Details; id = the container's id.
 When the guarantee forces an opening, only the guaranteed grade
 and better are in play.
@@ -600,11 +608,12 @@ Every chance on this page is the table of the game's server. When a chance or an
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Table version**: 3
-- **Table hash (first 12 characters)**: `021010fd5dfe`
+- **Table version**: 4
+- **Table hash (first 12 characters)**: `b73bb815820e`
 
 What changed:
 
+- Version 4: Chroma Archive: seven Winter looks (the Santa and Evergreen collections, the colours Frost, Holly and Pine, the Candy exhaust effect and the Flurry aura) can drop only while the Winter event is live; with no event live the draw is exactly the draw of version 3, and every table on this page is that draw. While the event is live the Uncommon grade holds 17 looks instead of 14, the Rare grade 10 instead of 8 and the Epic grade 14 instead of 12, so each of them is a little rarer; no grade chance changes. Chroma Archives from the event's quests are the same cases as any other: whatever a case is from, the Winter looks are in it while the event is live.
 - Version 3: New prizes. Foundry Crucible: Laser Optics I (400 parts), Laser Optics II (150), Auto-Rocket CPU (150) and Rocket Launcher II (20). Specimen Vault and Reagent Rack: rows of Echo Shards, Lattice Shards and Heartshards, and the 1 Day, 7 Day and 30 Day Premium Vouchers (250, 60 and 20 parts in each). Chroma Archive: the four black-hole auras join the Mythical looks. Parts are out of 100,000. The other rows of a grade gave up the parts the new rows take, in proportion, so no grade chance and no ship chance changed.
 - Version 2: Survey Canister: the four Common stacks are smaller. Reinforced Hull Plate 1,300 to 100, Ship Fragment 9,000 to 1,000, Power Core 450 to 20, Regular Cluster Chunk 4 to 2. No chance of any prize or grade changed.
 - Version 1: The first published table.

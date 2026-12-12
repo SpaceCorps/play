@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8243be21feee54c7 -->
+<!-- wiki-i18n source: 12324559ec5c9b0d -->
 <!-- wiki-i18n title: Klánok -->
 # Klánok {#clans}
 
@@ -8,7 +8,7 @@ Klán alapítása vagy belépés egy klánba lehetővé teszi, hogy összevond a
 
 - Minden klánnak van **klánoldala**, amelyet a világának bármelyik pilótája megnyithat: szint, pilóták, Vezér, leírás, Discord-link, követelmények, összesített pontok és bónuszok ([A klánoldal](#the-clan-page)). A Vezér és az Alvezérek a **Kezelés** fülön állítják be ([Kezelés](#management)).
 - A klánnak van egy **világa** (az alapítójáé), csak annak a világnak a pilótáit veszi fel, és **a wipe a kincstárával együtt feloszlatja**: a visszaszámlálás vége előtt fizesd ki a Flottakincstárat ([a wipe](#the-wipe-disbands-every-clan)).
-- A Vezér és az Alvezérek [bejegyzéseket](#clan-posts) írnak az egész klánnak, minden tag látja, [melyik térképen](#where-your-clan-mates-are) repülnek a többiek, a [Ki van online](#who-is-online) ablak (**H** billentyű) a világod bármelyik pilótáját meghívja a csoportodba, a Vezér [napi bónuszt](#4-daily-bonus) fizethet a Flottakincstárból, a [Napló](#fleet-log) fül pedig elmondja a klánnak, mi történt benne.
+- A Vezér és az Alvezérek [bejegyzéseket](#clan-posts) írnak az egész klánnak, minden tag látja, [melyik térképen](#where-your-clan-mates-are) repülnek a többiek, a [Ki van online](#who-is-online) ablak (**H** billentyű, alapértelmezés szerint) a világod bármelyik pilótáját meghívja a csoportodba, a Vezér [napi bónuszt](#4-daily-bonus) fizethet a Flottakincstárból, a [Napló](#fleet-log) fül pedig elmondja a klánnak, mi történt benne.
 - Repülés közben a bal felső eszköztár **Klán** gombja (egy zászlócska) megnyitja a **klánablakot**: az állomás klánoldalát a játék fölötti ablakban, ugyanazokkal a fülekkel, válaszokkal és gombokkal; az ablak helyét és méretét megjegyzi a játék (0.4.21-es vagy újabb játékverzió; azt, hogy mi más repülés közben, az [Őrző megidézése](#calling-a-warden) mondja el).
 - A háború csak akkor ér véget, ha a másik klán beleegyezik, a szövetség vagy az egyezmény pedig azonnal véget ér, ha bármelyik klán felmondja ([Diplomácia](#diplomacy)).
 - Minden napon a klánod kap egy [napi vonalat](#daily-line): négy küldetést sorrendben (idegenek lelövése, egy távolság megtétele, néhány napon rajvezérek legyőzése), majd egy [klánőrzőt](#clan-wardens), egy bosszt, akit te idézel meg, és akit csak a klánod sebezhet.
@@ -190,7 +190,7 @@ Mellette a **Skylab** oszlop megmutatja, hol van az egyes pilóták [Skylabja](/
 
 ## Ki van online {#who-is-online}
 
-A rendszereszköztár **Ki van online** gombja (jobb felül) vagy a **H** billentyű (a Beállítások › Vezérlés alatt átállítható) megnyitja az **Online pilóták** ablakot.
+A rendszereszköztár **Ki van online** gombja (jobb felül) vagy a **H** billentyű (alapértelmezés szerint) (a Beállítások › Vezérlés alatt átállítható) megnyitja az **Online pilóták** ablakot.
 
 - **Ki szerepel.** A pilóták, akik éppen a **te világodban** repülnek, magadat kivéve: az Alpha, a Beta és a Gamma nem találkozik. Az a pilóta, akinek az álcázott hajóját nem látod, nem szerepel és nincs megszámolva. Az ablak legfeljebb **100** sort mutat, előbb a klántársaidat, aztán a magasabb szinteket, aztán név szerint, és felül az online pilóták valódi számát.
 - **Mit mutat egy sor.** A pilóta nevét, szintjét, vállalatát, klánjának címkéjét és rangjelét: amit a chat és a ranglisták már amúgy is mutatnak. Soha nem pozíciót, térképet vagy a hajó állapotát. Az **arany név** azt jelenti, hogy a pilóta valamikor támogatta a játékot Prémiummal, mint a chatben; a név után álló **arany korona** azt jelenti, hogy a Prémiuma éppen aktív.
@@ -543,6 +543,10 @@ A **Napló** fül, a klánablak utolsó füle, a klán saját története. **Csa
 - **Diplomácia.** Minden szövetség, egyezmény, háború, felmondás és békekérés, a te klánod oldaláról megfogalmazva („Flottánk szövetséget kötött: [TAG] Name.”).
 
 ---
+
+## Klánpontszám a tornákból {#clan-score-from-tournaments}
+
+Bekapcsolt ranglistaváltásnál egy klán **PvP-pontszáma** már nem a tagjai kilövéspontjainak összege. A klán szezonbeli **torna-pontszáma**, kizárólag klánesemények alapján számolva: pontok az egyes csapatok helyezéséért, a megnyert párosításokért és minden fordulóért, amelyet a pilótái nyertek. A klánoldal **Torna-pontszám** néven mutatja, és a klán-ranglista a **Tornák** szerint rendez. A Vezér vagy egy tiszt nevezi a klán csapatát egy eseményre ([Tornák](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Barát hozása {#bringing-a-friend}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 569e90eed92f04e6 -->
+<!-- wiki-i18n source: 6c7383f9205372d3 -->
 <!-- wiki-i18n title: Temporadas y recompensas -->
 # Temporadas y recompensas {#seasons-and-rewards}
 
@@ -15,6 +15,8 @@ El rango que tienes en el instante del reinicio te paga:
 Los rangos más altos reciben además un **aspecto** ([Aspectos de temporada](#season-looks)).
 
 Un rango también paga **contenedores de botín** según su categoría y un **título de temporada**.
+
+El [Pase de temporada](/wiki/03-Mechanics/Season-Pass.md) paga sus propias recompensas a lo largo de la temporada, por las misiones que vuelas y no por tu rango.
 
 Las recompensas se pagan **después** de los topes, así que nunca se recortan. Se pagan una vez por reinicio.
 
@@ -102,6 +104,10 @@ La hoja también te ofrece elegir tu próximo mundo cuando no lo has hecho.
 ## Tu historial de temporadas {#season-history}
 
 **Temporada › Progreso** guarda una fila por cada reinicio que has volado, la más reciente primero: el número y las fechas de la temporada, tu rango y tu puesto (12 / 88), tus puntos PvE y, en una ventana ancha, tus puntos PvP, niveles subidos y derribos. Un clic en una fila abre su detalle con los créditos y el Thulium que conservaste y perdiste, tus recompensas y tus cifras, y **Abrir informe** vuelve a traer el Informe de temporada de esa temporada. Los reinicios anteriores a esta página aparecen como una línea cada uno, bajo «Reinicios anteriores».
+
+## Temporadas de la Arena {#arena-seasons}
+
+La temporada clasificatoria de la Arena también acaba con el reinicio, y también paga: un premio por el mejor rango Competitivo que tengas entonces, si terminaste tus partidas de posicionamiento. Son créditos que crecen con el nivel, un contenedor de botín desde Cataclysite y Quorvium y un título para Leviathan, y llega además de las recompensas de arriba, bajo topes propios. El Informe de temporada lo muestra. Después tu puntuación vuelve a medias hacia 1500 ([Ranked](/wiki/03-Mechanics/Ranked.md#seasons-and-prizes)).
 
 ## Los topes {#the-caps-and-your-rewards}
 

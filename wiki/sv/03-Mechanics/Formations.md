@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 57cde87f872f03a5 -->
+<!-- wiki-i18n source: 77863cdb8082437f -->
 <!-- wiki-i18n title: Formationer -->
 # Drönarformationer {#drone-formations}
 
@@ -38,7 +38,7 @@ En **drönarformation** är ett mönster som dina drönare tar runt skeppet, och
 - **Tangenterna.** En formation har tangenten för den plats du lägger den på (först 1 till 9 och Shift+1 till Shift+9). Du kan binda om platserna under Inställningar › Styrning.
 - **Var 2:a sekund, överallt.** Det finns ingen stridsspärr och ingen inställningstid: de nya värdena gäller direkt, redan från nästa salva, och de 2 sekunderna håller bara tillbaka nästa byte. Efter ett byte väntar du 2 sekunder på nästa, i strid, i öppen rymd och i en säker zon lika. Det första bytet efter att du börjat flyga eller återuppstått går direkt och startar de 2 sekunderna.
 - **Väntan syns.** Under de 2 sekunderna efter ett byte är varje annan formationsplats nedtonad av en mörk kil som sveper bort och visar sekunderna som är kvar (1,8, 1,5, 0,4 …); varje post i Formationslistan visar samma sak. Trycker du på en plats för tidigt skickas ingenting: platsen blinkar rött, ett mjukt nekande ljud spelas och en notis säger ”Formationen redo om 1,2 s”. Håll tangenten nere så ändras sekunderna i samma notis. Med **Minska rörelser** förblir platserna bara nedtonade, med hela sekunder och utan svepet. Kommer en begäran ändå fram för tidigt, till exempel på en långsam anslutning, säger chatten ”Formationen kan bytas igen om 1,4 s.”
-- **Den följer dig.** Spelet minns formationen du bar senast och ber om den igen när du börjar flyga och vid återuppstånd. Det räknas som ditt första byte: det går direkt och startar de 2 sekunderna, så ett byte för hand strax efter måste vänta på dem. Ett byte av konfiguration (tangent `C`) låter den sitta kvar, utan väntan.
+- **Den följer dig.** Spelet minns formationen du bar senast och ber om den igen när du börjar flyga och vid återuppstånd. Det räknas som ditt första byte: det går direkt och startar de 2 sekunderna, så ett byte för hand strax efter måste vänta på dem. Ett byte av konfiguration (tangent `C` som standard) låter den sitta kvar, utan väntan.
 - **Den kräver en drönare.** Utan Slave Drone eller Master Drone i din flotta gör formationen ingenting. En räcker: antalet drönare, deras nivåer och vad de bär spelar ingen roll.
 - **Andra kan se den.** Varje pilot som ser ditt skepp ser dina drönare flyga formationens form. Markera en pilot, så skriver Målfönstret ”Formation:” och dess namn. Inget delas med din grupp.
 

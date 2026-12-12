@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Ricompense giornaliere -->
 # Ricompense giornaliere {#daily-rewards}
 
@@ -123,3 +123,4 @@ Una stagione nuova è un calendario nuovo. Al [reset](/wiki/03-Mechanics/Wipe-Ti
 - I regali, i numeri e la tolleranza sono fissati sul server di gioco e possono cambiare con un aggiornamento; la linguetta Calendario mostra sempre quelli in vigore.
 - Un server di gioco precedente alle Ricompense giornaliere non ha calendario, e la scheda e la linguetta restano nascoste. Un amministratore può anche disattivare il calendario; ciò che hai riscosso resta riscosso.
 - Ogni nuovo calendario viene preparato prima del reset, così gli amministratori del gioco possono guardarlo prima che parta e cambiare un regalo sbagliato.
+- Il [Pass stagionale](/wiki/03-Mechanics/Season-Pass.md) è una cosa a parte: conta le missioni che voli, non i giorni in cui premi Ritira.

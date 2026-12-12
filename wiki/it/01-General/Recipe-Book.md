@@ -1,20 +1,20 @@
-<!-- wiki-i18n source: 6ff3251582e96a39 -->
+<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
 <!-- wiki-i18n title: Ricettario -->
 # Ricettario e build {#recipe-book-and-builds}
 
 <!-- wiki-search: recipe; recipes; recipe book; bill; steps; chart; craft tree; what do i need; build; builds; loadout; preset; presets; import; export; json; my builds; share a build; ricetta; ricette; costi; passaggi; diagramma; creare; equipaggiamento; importare; esportare; i miei build; condividere un build -->
 
-Il **Ricettario** risponde a “che cosa serve per questo?” per qualsiasi oggetto del gioco: un diagramma di ciò di cui è fatto, i passaggi in ordine, i costi completi e da dove viene ogni materia prima. **Build** fa lo stesso per un’intera nave: importa l’equipaggiamento del tuo Hangar o il build di un amico, parti da uno dei 15 preset o creane uno tuo, e guarda le sue statistiche e i suoi costi completi, passo dopo passo. Entrambi sono nella **Biblioteca** della stazione, sotto la Wiki.
+Il **Ricettario** risponde a “che cosa serve per questo?” per qualsiasi oggetto del gioco: un diagramma di ciò di cui è fatto, i passaggi in ordine, i costi completi e da dove viene ogni materia prima. **Build** fa lo stesso per un’intera nave: importa l’equipaggiamento del tuo Hangar o il build di un amico, parti da uno dei 15 build iniziali o creane uno tuo, e guarda le sue statistiche e i suoi costi completi, passo dopo passo. Entrambi sono nella **Biblioteca** della stazione, sotto la Wiki.
 
 Il Ricettario non tiene un listino prezzi suo: calcola i numeri nel momento in cui guardi, a partire dalle ricette, dai prezzi, dalle tecnologie e dalle tabelle di bottino che usano il Negozio, l’[Assemblaggio](/wiki/06-Items/Overview.md#upgrading-modules) e la [Ricerca](/wiki/03-Mechanics/Research.md), e quindi segue il gioco quando cambia un prezzo o una ricetta. Per questo questa pagina non cita nessun prezzo e nessuna statistica: apri l’oggetto o il build.
 
-![The Builds page: the presets from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
+![The Builds page: the starter builds from early to late, and a build with its lasers, generators, extras and drones laid out in slots](../../img/wiki-img/shots/builds.jpg)
 ![The Bill tab: what the item takes in Credits, Thulium and raw items, with what you have and what is missing](../../img/wiki-img/shots/recipe-book-bill.jpg)
 ![An item in the Recipe Book: its ways to get it, the switches for the bill and the chart of what it takes down to the raw items](../../img/wiki-img/shots/recipe-book-chart.jpg)
 
 ## Aprirlo {#open-it}
 
-Apri il menu della stazione e scegli **Biblioteca › Ricettario** o **Biblioteca › Build**. Il Ricettario ricorda l’ultimo oggetto che hai guardato, i suoi filtri e il suo zoom, solo su questo computer; i tuoi build non ne fanno parte ([Salvati sul tuo account](#saved-on-your-account)). Quando il gioco è più recente del server con cui parla, la pagina lo dice e mostra meno: il Ricettario calcola comunque tutto ciò che si compra, si crea o si potenzia, ma non può dire dove il mondo dà un oggetto (scrive soltanto “Ottenere”), e Build nomina le parti che richiedono il server più recente: i preset, I miei build e le statistiche.
+Apri il menu della stazione e scegli **Biblioteca › Ricettario** o **Biblioteca › Build**. Il Ricettario ricorda l’ultimo oggetto che hai guardato, i suoi filtri e il suo zoom, solo su questo computer; i tuoi build non ne fanno parte ([Salvati sul tuo account](#saved-on-your-account)). Quando il gioco è più recente del server con cui parla, la pagina lo dice e mostra meno: il Ricettario calcola comunque tutto ciò che si compra, si crea o si potenzia, ma non può dire dove il mondo dà un oggetto (scrive soltanto “Ottenere”), e Build nomina le parti che richiedono il server più recente: i build iniziali, I miei build e le statistiche.
 
 ## Trovare un oggetto {#find-an-item}
 
@@ -23,7 +23,7 @@ La grande lista a sinistra contiene tutti gli oggetti del gioco, raggruppati per
 - **Ricerca.** Comincia a scrivere in un punto qualsiasi della pagina e il testo va nel campo di ricerca. La lista diventa una sola lista, ordinata in base a quanto il nome corrisponde (il nome intero, il suo inizio, l’inizio di una parola, una parte qualsiasi, poi il tipo). Maiuscole e accenti non contano, e il vecchio nome di un oggetto rinominato trova l’oggetto. `Esc` cancella la ricerca.
 - **Tipo.** Il menu a tendina sopra la lista la restringe a un tipo e dice quanti oggetti ha ogni tipo. L’interruttore accanto ordina dalla A alla Z dentro ogni tipo.
 - **Righe.** Una riga mostra l’immagine, il nome, il tipo e la rarità dell’oggetto, un piccolo simbolo per la via con cui di solito lo ottieni (creato in Assemblaggio, in vendita nel Negozio, bottino o scoperta, pressato, oppure prodotto nel buco nero) e un segno di spunta quando ce l’hai.
-- **Tasti.** Le frecce, Pag su, Pag giù, Home e Fine scorrono la lista, e `Enter` passa al diagramma. `Alt+Left` e `Alt+Right` tornano indietro e vanno avanti tra gli oggetti che hai aperto.
+- **Tasti.** Le frecce, Pag su, Pag giù, Home e Fine scorrono la lista, e `Enter` passa al diagramma. `Alt+Left` e `Alt+Right` (per impostazione predefinita) tornano indietro e vanno avanti tra gli oggetti che hai aperto.
 
 ## Il diagramma {#the-chart}
 
@@ -33,7 +33,7 @@ Il **Diagramma** disegna l’oggetto come un albero da sinistra a destra: l’og
 
 - Ogni riquadro mostra l’oggetto, quanti te ne servono e un simbolo di come si ottiene (quello dell’etichetta di quella via, qui sopra; passa il mouse sul riquadro per leggere le parole, così il colore non è mai l’unico segno). Un lucchetto dice che la sua tecnologia non è ancora ricercata, e un segno di spunta verde con un numero dice quanti ne hai.
 - Un riquadro con dei rami ha una piccola maniglia che li ripiega; i rami profondi di un albero grande partono ripiegati. **Espandi tutto**, **Comprimi tutto**, **Adatta** e i pulsanti dello zoom sono sopra il diagramma.
-- Clicca su un riquadro per leggere la sua scheda sotto il diagramma: l’oggetto, le vie per ottenerlo (clicca su un’altra etichetta per seguire quella via), ciò che richiede la via (i cicli, il tempo e il costo di una creazione, o il suo prezzo nel Negozio), quanti ne hai e, per un riquadro bloccato, la tecnologia che serve. Un doppio clic, o `Enter`, apre quell’oggetto nel Ricettario. Le frecce passano da un riquadro all’altro, `Space` ripiega o apre un ramo e `0` adatta il diagramma. Scorri per spostarti; `Ctrl` e la rotellina fanno lo zoom.
+- Clicca su un riquadro per leggere la sua scheda sotto il diagramma: l’oggetto, le vie per ottenerlo (clicca su un’altra etichetta per seguire quella via), ciò che richiede la via (i cicli, il tempo e il costo di una creazione, o il suo prezzo nel Negozio), quanti ne hai e, per un riquadro bloccato, la tecnologia che serve. Un doppio clic, o `Enter`, apre quell’oggetto nel Ricettario. Le frecce passano da un riquadro all’altro, `Space` ripiega o apre un ramo e `0` (per impostazione predefinita) adatta il diagramma. Scorri per spostarti; `Ctrl` e la rotellina fanno lo zoom.
 - Un oggetto che si può solo comprare o trovare è un riquadro singolo che dice “Niente da creare: si compra o si trova. Vedi Fonti.”
 
 In una finestra larga il diagramma occupa la sinistra e gli altri pannelli stanno in una colonna alla sua destra; in una stretta, le schede **Diagramma**, **Passaggi**, **Costi**, **Fonti** e **Usato in** mostrano un pannello alla volta.
@@ -58,7 +58,7 @@ Un oggetto che sta in uno slot o che si porta con sé ha un pulsante **Aggiungi 
 
 Un **build** è l’equipaggiamento di una nave, scritto con i nomi degli oggetti perché significhi la stessa cosa su ogni server: la nave, i laser con i loro amplificatori, gli scudi, i motori e gli Adaptive Core con le loro celle e i loro propulsori, gli extra, i pezzi negli slot delle abilità, le corazze dello scafo, i droni con ciò che portano, una formazione, e le munizioni e i razzi da portare. Ha anche un nome, una nota, una fase (Inizio, Metà o Fine) e un tipo.
 
-La lista a sinistra ha i **Preset** per fase, **I miei build**, **Nuovo build** e **Importa**; in una finestra stretta è una fila di schede. Scegli un build e vedi la sua plancia, le sue statistiche e i suoi costi.
+La lista a sinistra ha i **Build iniziali** per fase, **I miei build**, **Nuovo build** e **Importa**; in una finestra stretta è una fila di schede. Scegli un build e vedi la sua plancia, le sue statistiche e i suoi costi.
 
 ### Importa {#import}
 
@@ -70,9 +70,11 @@ La lista a sinistra ha i **Preset** per fase, **I miei build**, **Nuovo build** 
 
 Vedi ciò che entra prima che venga salvato qualcosa, e il gioco ti dice esattamente che cosa non ha potuto importare: un oggetto che non esiste in questo gioco, un pezzo che non va nel suo posto, più pezzi di quanti slot abbia la nave, un build fatto da un gioco più recente. **Importato senza modifiche** significa che è entrato tutto. Poi **Salva in I miei build**, **Apri nell’editor**, oppure chiudi il foglio. I tuoi livelli di [Forgia](/wiki/06-Items/Forge.md), i bonus della Forgia, i livelli dei droni, i booster, il P.E.T., l’aspetto della tua nave e l’altra configurazione dell’[Hangar](/wiki/03-Mechanics/Hangar.md) non fanno parte di un build (importa l’altra configurazione come secondo build).
 
-### I 15 preset {#the-15-presets}
+### I 15 build iniziali {#the-15-presets}
 
-Quindici build sono pronti all’uso: tre fasi del gioco, **Inizio**, **Metà** e **Fine**, con cinque generi in ciascuna. **Farming** ottiene più distruzioni per ciò che costa, **Difesa** ha lo scudo più grande e la rigenerazione più veloce, **Attacco** il danno e la penetrazione maggiori, **Situazionale** sceglie i suoi scontri con occultamento, salti e velocità, e **Tank** ha lo scafo e lo scudo più alti insieme. Un preset non si può modificare: **Modifica una copia** lo apre come tua bozza, e **Aggiungi a I miei build** lo tiene così com’è. Ogni riga mostra il suo Valore in pochi caratteri, calcolato dalle ricette mentre guardi; apri un preset per le sue statistiche e i suoi costi.
+Quindici build sono pronti all’uso: tre fasi del gioco, **Inizio**, **Metà** e **Fine**, con cinque generi in ciascuna. **Farming** ottiene più distruzioni per ciò che costa, **Difesa** ha lo scudo più grande e la rigenerazione più veloce, **Attacco** il danno e la penetrazione maggiori, **Situazionale** sceglie i suoi scontri con occultamento, salti e velocità, e **Tank** ha lo scafo e lo scudo più alti insieme. Un build iniziale non si può modificare: **Modifica una copia** lo apre come tua bozza, e **Aggiungi a I miei build** lo tiene così com’è. Ogni riga mostra il suo Valore in pochi caratteri, calcolato dalle ricette mentre guardi; apri un build iniziale per le sue statistiche e i suoi costi.
+
+Quando l’aggiornamento PvP è aperto, alla pagina si aggiungono tre cose. **Equipaggia** monta sulla nave che pilotiamo ciò che possiedi di un build: prima una scheda mostra cosa viene montato, cosa viene tolto, cosa resta fuori e cosa ti manca (il prezzo è nella scheda dei **Costi**), e solo il suo pulsante cambia la tua nave. **Salva come equipaggiamento** conserva come equipaggiamento gli oggetti che possiedi di un build, bloccandoli, e nella barra degli equipaggiamenti dell’hangar **Esporta come build** scrive un equipaggiamento in **I miei build**. In ogni fascia di potenza (iniziale, media e avanzata) un build iniziale porta il segno **Base PvP**: è quello con più Potenza della sua fascia. I file di build hanno una seconda versione che porta anche una modalità, il livello della Forgia, il livello dei droni, i booster, il cucciolo e l’aspetto; i file della prima versione si aprono ancora.
 
 ### Modifica {#edit}
 
@@ -101,9 +103,13 @@ Tre interruttori: **Conta quello che ho** (attivo), **Includi quello che è mont
 
 **Esporta** su un build apre un foglio con il build come testo (JSON). **Copialo** per incollarlo in una chat, oppure scegli **Salva su file**, che scrive `spacecorps-build-<name>.json` nella cartella `exports` e non sovrascrive mai un file più vecchio. Un amico incolla il testo in **Importa › Incolla**, oppure mette il file nella propria cartella `exports` e lo sceglie in **Da un file**. Il testo contiene i nomi degli oggetti dell’equipaggiamento, la nave e il nome e la nota del build, e nulla del tuo account.
 
+## Nell’Arena {#in-the-arena}
+
+In [Addestramento](/wiki/03-Mechanics/Arena.md#training) puoi pilotare un **build iniziale**, uno dei **I miei build** o qualsiasi build del catalogo con il livello di forgia e il livello del drone che scegli, che tu lo possieda o no. Un [torneo](/wiki/03-Mechanics/Tournaments.md#gear-rules) può consegnare un build della Biblioteca come **build in prestito**, una copia temporanea per la partita che non arriva mai nel tuo hangar. Gli assetti che possiedi sono i tuoi [equipaggiamenti](/wiki/03-Mechanics/Loadouts.md).
+
 ## Consigli {#tips}
 
 1. **Guarda prima di fare farming.** Apri un oggetto nel Ricettario e leggi le sue Fonti e i suoi Passaggi prima di passare una giornata su un bottino che non è quello che ti serve.
 2. **Conta da zero.** Disattiva **Conta ciò che ho** (in Build: **Conta quello che ho**) per vedere quanto costa un oggetto o un build da zero; lascialo attivo per vedere che cosa ti serve ancora.
-3. **Parti da un preset.** **Modifica una copia**, cambia un pezzo, e le statistiche e i costi ti seguono.
+3. **Parti da un build iniziale.** **Modifica una copia**, cambia un pezzo, e le statistiche e i costi ti seguono.
 4. **Leggi anche gli alberi.** Gli [Alberi degli oggetti](/wiki/06-Items/Item-Trees.md) mostrano ogni genere di oggetto uno accanto all’altro, e il Ricettario calcola il prezzo di ognuno per te.

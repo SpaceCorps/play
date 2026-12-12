@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Cosméticos -->
 # Cosméticos {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; visual; aparência; pintura; guarda-roupa; rastro -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; visual; aparência; pintura; guarda-roupa; rastro -->
 
 Um **visual** é o que a sua nave veste. Ele tem quatro partes: uma **skin** (a pintura do casco), uma **aura** (um brilho suave e um anel de luz em volta da nave), um **rastro** (a cor e a forma do rastro atrás dos motores) e a **pintura** dos seus drones. Um visual é só para enfeitar: não dá dano, casco nem velocidade, não ocupa slot e não muda nada do que um tiro pode acertar.
 
 > [!NOTE]
-> **Os visuais não podem ser comprados.** O reset concede os visuais de temporada das patentes mais altas ([Temporadas e recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Alguns visuais podem ser encontrados no [Arquivo Cromático (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), um contêiner; os outros, um administrador emite. Quando um administrador dá um visual a você, um aviso conta e toca um sino suave; um visual que você ganha no contêiner aparece no cartão de resultado dele.
+> **Nenhum visual é vendido avulso.** O [Passe de temporada](/wiki/03-Mechanics/Season-Pass.md) tem visuais nas pistas pagas. O reset concede os visuais de temporada das patentes mais altas ([Temporadas e recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Alguns visuais podem ser encontrados no [Arquivo Cromático (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive), um contêiner; os outros, um administrador emite. Quando um administrador dá um visual a você, um aviso conta e toca um sino suave; um visual que você ganha no contêiner aparece no cartão de resultado dele.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Um **visual** é o que a sua nave veste. Ele tem quatro partes: uma **skin** (a 
 
 ## Skins
 
-Uma skin é um esquema de pintura feito a partir do próprio casco da nave: as linhas dos painéis, os números e as listras ficam, só as cores mudam. Ela é para um **modelo de nave**, e a mesma skin é usada por todas as suas naves desse modelo e por todo [design](/wiki/03-Mechanics/Ship-Designs.md) feito a partir dele; uma conversão mantém o visual. A Protos ainda não tem skin, a Kitefin, a Ostirion e a Nomad têm uma coleção, e as quatro naves que você fabrica na Montagem e a Miyuki têm as onze. Uma skin da Miyuki serve nos cinco níveis dela.
+Uma skin é um esquema de pintura feito a partir do próprio casco da nave: as linhas dos painéis, os números e as listras ficam, só as cores mudam. Ela é para um **modelo de nave**, e a mesma skin é usada por todas as suas naves desse modelo e por todo [design](/wiki/03-Mechanics/Ship-Designs.md) feito a partir dele; uma conversão mantém o visual. A Protos ainda não tem skin, a Kitefin, a Ostirion e a Nomad têm uma coleção, e as quatro naves que você fabrica na Montagem e a Miyuki têm as onze; a elas se somam as duas coleções do Evento de Inverno, para as oito naves (veja “Visuais do Evento de Inverno”). Uma skin da Miyuki serve nos cinco níveis dela.
 
 As skins pertencem à sua **conta**, não a uma nave, e ficam através do [reset](/wiki/03-Mechanics/Wipe-Timeline.md); as suas naves usam o que usavam.
 
@@ -48,7 +48,7 @@ Cada coleção tem uma pintura para os seus drones nas mesmas cores, e um Master
 
 ## Aura e rastro {#aura-and-exhaust}
 
-Uma **aura** e um **rastro** têm, cada um, uma **cor** e um **efeito**. A cor é uma de 24, a mesma lista para os dois; o efeito é a forma e o movimento. O Guarda-roupa tem uma aba para cada um.
+Uma **aura** e um **rastro** têm, cada um, uma **cor** e um **efeito**. A cor é uma de 24 (o Evento de Inverno adiciona três: veja “Visuais do Evento de Inverno”), a mesma lista para os dois; o efeito é a forma e o movimento. O Guarda-roupa tem uma aba para cada um.
 
 ### As 24 cores {#the-24-colours}
 
@@ -98,6 +98,19 @@ As oito cores comuns vêm com o slot: todo piloto as tem. Ion Blue é a cor dos 
 Uma aura fica dentro do anel que marca uma trava e é desenhada por baixo de todo o resto em volta de uma nave. O anel de luz dela é fino, tem a cor da aura e um arco brilhante que percorre a sua volta; o anel de trava fica por fora dele e é fixo. Um cometa é uma luzinha com uma cauda curta.
 
 **Event Horizon**, **Accretion**, **Singularity** e **Gravity Well** são encontradas no [Arquivo Cromático](/wiki/06-Items/Containers.md#chroma-archive), as quatro entre os visuais míticos (Singularity é uma aura lendária, mas o Arquivo não tem categoria lendária).
+
+## Visuais do Evento de Inverno {#winter-event-looks}
+
+O **Evento de Inverno** abre e fecha nos horários que a equipe do jogo define. Enquanto está ativo, o [Arquivo Cromático](/wiki/06-Items/Containers.md#chroma-archive) também pode dar mais duas coleções, **Santa** e **Evergreen**, feitas cada uma para as oito naves que usam skin, e as missões próprias do evento também podem pagá-las. Quando o evento termina, o Arquivo deixa de dá-las; o que você ganhou continua seu.
+
+| Coleção | Naves | Raridade | Como é |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Épico | Um casco branco neve quente com partes carmesim, um brilho dourado-esbranquiçado e uma estrela vermelha |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Épico | Um casco preto esverdeado com partes verde-folha, um brilho dourado quente e um cordão de bolas |
+
+O vermelho de Santa fica só nas partes e o casco de Evergreen é quase preto, então nenhuma das duas é confundida com o casco vermelho de um pirata nem com o verde de um apoiador de Terra ([Cor não é identidade](#colour-is-not-identity)).
+
+Com o evento vêm mais cinco visuais, encontrados no Arquivo do mesmo jeito: as cores **Frost**, **Holly** e **Pine** (Incomum; com elas a lista de cores chega a 27), o rastro **Candy** (Raro: duas fitas que se entrelaçam em dois tons da cor, com algumas faíscas) e a aura **Flurry** (Raro: um anel de luz fino e uma espiral tênue de dois braços, com oito pequenos cometas girando devagar e cintilando).
 
 ## O Guarda-roupa {#the-wardrobe}
 

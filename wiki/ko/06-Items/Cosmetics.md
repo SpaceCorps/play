@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: 코스메틱 -->
 # 코스메틱 {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; 외형; 스킨; 도색; 옷장; 배기; 오라 -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; 외형; 스킨; 도색; 옷장; 배기; 오라 -->
 
 **외형**은 함선이 입고 있는 것입니다. 네 부분이 있습니다. **스킨**(선체의 도색), **오라**(함선 둘레의 부드러운 빛과 빛의 고리), **배기**(엔진 뒤로 이어지는 궤적의 색과 모양), 그리고 드론의 **도색**입니다. 외형은 보여 주기용일 뿐입니다. 피해도, 선체도, 속도도 더하지 않고, 슬롯을 차지하지 않으며, 탄이 맞히는 것에는 아무것도 바꾸지 않습니다.
 
 > [!NOTE]
-> **외형은 구매할 수 없습니다.** 초기화는 상위 계급에 시즌 외형을 지급합니다([시즌과 보상](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). 일부 외형은 컨테이너인 [크로마 기록보관소 (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)에서 얻을 수 있고, 나머지는 관리자가 발급합니다. 관리자가 외형을 주면 알림이 뜨고 부드러운 차임이 울리며, 컨테이너에서 얻은 외형은 결과 카드에 표시됩니다.
+> **외형은 낱개로 판매하지 않습니다.** [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)의 유료 레인에 외형이 있습니다. 초기화는 상위 계급에 시즌 외형을 지급합니다([시즌과 보상](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). 일부 외형은 컨테이너인 [크로마 기록보관소 (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)에서 얻을 수 있고, 나머지는 관리자가 발급합니다. 관리자가 외형을 주면 알림이 뜨고 부드러운 차임이 울리며, 컨테이너에서 얻은 외형은 결과 카드에 표시됩니다.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@
 
 ## 스킨 {#skins}
 
-스킨은 함선 자체의 선체로 만든 도색 구성입니다. 패널 선, 번호, 줄무늬는 그대로 남고 색만 바뀝니다. **함선 모델** 하나를 위한 것으로, 그 모델의 내 함선 전부와 거기서 만든 모든 [디자인](/wiki/03-Mechanics/Ship-Designs.md)이 같은 스킨을 입으며, 개조해도 외형은 유지됩니다. Protos에는 아직 스킨이 없고, Kitefin, Ostirion, Nomad에는 컬렉션이 하나 있으며, 어셈블리에서 제작하는 네 함선과 Miyuki에는 열한 가지가 모두 있습니다. Miyuki의 스킨은 다섯 단계 모두에서 착용됩니다.
+스킨은 함선 자체의 선체로 만든 도색 구성입니다. 패널 선, 번호, 줄무늬는 그대로 남고 색만 바뀝니다. **함선 모델** 하나를 위한 것으로, 그 모델의 내 함선 전부와 거기서 만든 모든 [디자인](/wiki/03-Mechanics/Ship-Designs.md)이 같은 스킨을 입으며, 개조해도 외형은 유지됩니다. Protos에는 아직 스킨이 없고, Kitefin, Ostirion, Nomad에는 컬렉션이 하나 있으며, 어셈블리에서 제작하는 네 함선과 Miyuki에는 열한 가지가 모두 있으며, 여기에 겨울 이벤트의 컬렉션 두 가지가 여덟 함선 모두에 더해집니다(‘겨울 이벤트 외형’ 참조). Miyuki의 스킨은 다섯 단계 모두에서 착용됩니다.
 
 스킨은 함선이 아니라 **계정**에 속하며 [초기화](/wiki/03-Mechanics/Wipe-Timeline.md) 후에도 남습니다. 내 함선들은 입고 있던 것을 그대로 입고 있습니다.
 
@@ -48,7 +48,7 @@
 
 ## 오라와 배기 {#aura-and-exhaust}
 
-**오라**와 **배기**에는 각각 **색**과 **이펙트**가 있습니다. 색은 24가지 중 하나이며 둘이 같은 목록을 씁니다. 이펙트는 모양과 움직임입니다. 옷장에는 각각의 탭이 있습니다.
+**오라**와 **배기**에는 각각 **색**과 **이펙트**가 있습니다. 색은 24가지 중 하나이며(겨울 이벤트가 세 가지를 더합니다. ‘겨울 이벤트 외형’ 참조) 둘이 같은 목록을 씁니다. 이펙트는 모양과 움직임입니다. 옷장에는 각각의 탭이 있습니다.
 
 ### 24가지 색 {#the-24-colours}
 
@@ -98,6 +98,19 @@
 오라는 락온을 표시하는 고리 안쪽에 머물며, 함선 둘레의 다른 모든 것보다 아래에 그려집니다. 오라 자체의 빛의 고리는 가늘고 오라의 색을 띠며, 밝은 호 하나가 고리를 따라 돕니다. 락온 고리는 그 바깥에 있고 움직이지 않습니다. 혜성은 짧은 꼬리가 달린 작은 빛입니다.
 
 **Event Horizon**, **Accretion**, **Singularity**, **Gravity Well**은 [크로마 기록보관소](/wiki/06-Items/Containers.md#chroma-archive)에서 얻을 수 있으며, 네 개 모두 신화 외형입니다(Singularity는 전설 오라이지만 기록보관소에는 전설 등급이 없습니다).
+
+## 겨울 이벤트 외형 {#winter-event-looks}
+
+**겨울 이벤트**는 게임 팀이 정한 시간에 열리고 닫힙니다. 이벤트가 진행되는 동안 [크로마 기록보관소](/wiki/06-Items/Containers.md#chroma-archive)는 컬렉션 두 가지, **Santa**와 **Evergreen**도 줄 수 있으며, 둘 다 스킨을 입을 수 있는 여덟 함선 모두를 위해 만들어졌고 이벤트 전용 퀘스트도 이를 보상으로 줄 수 있습니다. 이벤트가 끝나면 기록보관소는 더 이상 이를 주지 않으며, 이미 얻은 것은 계속 당신의 것입니다.
+
+| 컬렉션 | 함선 | 희귀도 | 모습 |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | 영웅 | 따뜻한 눈처럼 하얀 선체에 진홍색 부품, 금백색 불빛, 붉은 별 |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | 영웅 | 초록빛이 도는 검은 선체에 잎새 녹색 부품, 따뜻한 금빛 불빛, 장식 구슬 줄 |
+
+Santa의 빨강은 부품에만 있고 Evergreen의 선체는 거의 검은색이라서, 둘 다 해적의 붉은 선체나 Terra 지지자의 녹색 선체로 오해되지 않습니다([색은 신원이 아닙니다](#colour-is-not-identity)).
+
+이벤트에는 외형 다섯 가지가 더 딸려 있으며, 같은 방식으로 기록보관소에서 찾을 수 있습니다. 색 **Frost**, **Holly**, **Pine**(고급, 이로써 색 목록은 27가지가 됩니다), 배기 **Candy**(희귀: 고른 색의 두 가지 색조로 서로 감겨 도는 리본 두 개와 약간의 불꽃), 오라 **Flurry**(희귀: 가는 빛의 고리와 희미한 두 갈래 소용돌이, 그리고 천천히 돌며 반짝이는 작은 혜성 여덟 개)입니다.
 
 ## 옷장 {#the-wardrobe}
 

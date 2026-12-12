@@ -56,3 +56,7 @@ Laser Ammo is a consumable resource.
 - Ammo stacks in your inventory.
 - You can change active laser ammo via your HUD hotbar.
 - Higher quality ammo provides damage multipliers (e.g., standard x1, advanced plasma x2, ultra core x3, experimental fusion core x4; the Antimatter, Dark Matter and Siphon Battery II ammo of 0.5.0 are crafts, listed with the rest of the ammo). The Siphon Battery deals x1 damage to shields only and gives it to yours.
+
+## Padlocks and filters
+
+Hover a single item and press the **padlock** button to lock it: it can then not be sold, listed on the Auction or used up until you take the padlock off. The items of a [Loadout](/wiki/03-Mechanics/Loadouts.md) are locked too, and a mark on the tile says why. Ammunition, rockets and resources come in stacks and cannot be padlocked. The chips **All**, **Locked**, **In a Loadout**, **Padlock** and **Free**, the rarity and Forge tier menus, **Compare** and saved **Filters** narrow the list.

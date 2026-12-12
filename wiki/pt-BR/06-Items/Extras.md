@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6824d91f142c9274 -->
+<!-- wiki-i18n source: d4304df92668c836 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
@@ -16,7 +16,7 @@ Os extras são os equipamentos utilitários dos **slots extras** de uma nave (do
 
 As Cloaking CPUs são vendidas só na Loja. Elas não podem ser fundidas, e nada as dá de graça. A **EMP Charge** não é mais um extra: desde a 0.4.21 é um consumível, levado em uma pilha como um foguete e sem equipar em slot nenhum, então não ocupa nenhum dos seus slots de extra (veja [Foguetes](/wiki/06-Items/Rockets.md#emp-charge)). As duas **Energetic Walls** também não são mais extras: desde a 0.4.22 também são consumíveis, levadas em uma pilha e sem ocupar nenhum slot (veja [Energetic Wall](#energetic-wall)).
 
-O **kit inicial** de um piloto novo já equipa dois extras nos dois slots extras da Protos: uma **Base CPU I** (10 usos, um teletransporte até a base da sua corporação) e um **Repair Drone I**. O botão **REP** do Repair Drone I já está na sua barra de atalhos, no slot 2 (tecla `2`), ao lado da sua munição no slot 1; a Base CPU I você mesmo arrasta do seletor de Extras para um slot. Só os pilotos novos recebem o kit: quem se alistou antes da 0.4.10 não o tem, e quem se registrou antes da 0.4.27 mantém a barra de atalhos que tem.
+O **kit inicial** de um piloto novo já equipa dois extras nos dois slots extras da Protos: uma **Base CPU I** (10 usos, um teletransporte até a base da sua corporação) e um **Repair Drone I**. O botão **REP** do Repair Drone I já está na sua barra de atalhos, no slot 2 (tecla `2` por padrão), ao lado da sua munição no slot 1; a Base CPU I você mesmo arrasta do seletor de Extras para um slot. Só os pilotos novos recebem o kit: quem se alistou antes da 0.4.10 não o tem, e quem se registrou antes da 0.4.27 mantém a barra de atalhos que tem.
 
 Mais oito CPUs não são vendidas: a Montagem as cria depois que o Centro de Pesquisa do Skylab as pesquisou (veja [Pesquisa](/wiki/03-Mechanics/Research.md)). São a Extra Slots CPU I, II e III, a Jump CPU, a Base CPU I e II, a Auto-Repair CPU e a Auto-Rocket CPU, e [a última seção](#research-cpus) diz o que cada uma faz. Como a Cloaking CPU, a Jump CPU e as Base CPUs são para um momento tranquilo: nenhuma das três inicia em até 10 segundos depois de um tiro seu ou de um acerto que você sofra. As duas CPUs de warp, a Jump CPU e as Base CPUs, também são recusadas enquanto você carrega um item de missão (“Você não pode usar um CPU de warp enquanto carrega um item de missão.”): veja [Itens de missão](/wiki/03-Mechanics/Quests.md#quest-items).
 

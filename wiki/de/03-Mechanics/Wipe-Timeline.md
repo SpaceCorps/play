@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9761e4012351e69c -->
+<!-- wiki-i18n source: 78ec31b60c572a92 -->
 <!-- wiki-i18n title: Wipe-Zeitleiste -->
 # Wipe-Zeitleiste & Saisons {#wipe-timeline-seasons}
 
@@ -59,6 +59,7 @@ Alles Folgende gehört nach dem Wipe weiter dir.
 * **Deinen Quest-Fortschritt.** Erledigte und laufende Missionen bleiben. Die erledigten kannst du für ihre volle Belohnung noch einmal machen (eine Wiederholung, die beim Wipe noch läuft, entfällt).
 * **Deine Teile der Solo-Tore**, der Zähler der Garantie und die Aufzeichnung dessen, was du für Scans ausgegeben hast und was die Tore zurückgezahlt haben ([Solo-Tore](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Deine Looks** (Skins, Auren und Abgaseffekte), die ebenfalls keine Gegenstände sind ([Kosmetik](/wiki/06-Items/Cosmetics.md)).
+* **Deine Booster-Zeit.** Ein Booster, den du gekauft oder bekommen hast, ist Zeit auf deinem Konto und kein Gegenstand, deshalb rührt der Wipe sie nicht an.
 * **Was in deinem Transport-Cache liegt**, siehe unten.
 
 Munition und Kampfraketen bleiben ebenfalls erhalten, ohne Platz im Cache zu belegen: bis zu **1.000** von jeder Kampfrakete und bis zu **1.000.000** von jeder Sorte Lasermunition ([Einzelheiten](#ammo-and-rockets)).
@@ -155,7 +156,8 @@ Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine 
 * **Dein Rang der Saison.** Er wird mit deinem Platz in der Rangliste deines Konzerns in deinen Saisonverlauf geschrieben (Seite Saison › Fortschritt), und deine Rangpunkte beginnen wieder bei null ([frische Punkte](#fresh-points)).
 * **Die Quellen der Wipe-Punkte**: die Alien-Abschüsse und die Einlösungen von Missionen und Dormant Knowledge, damit du sie wieder verdienen kannst ([Wipe-Punkte verdienen](#earning-wipe-points)). Deine Wipe-Punkte und deine Buffs bleiben.
 * **Alien-Abschüsse.** Sie zählen für den Wipe, in dem du bist, und deine Gesamtzahlen bleiben.
-* **Jeder Gegenstand, der nicht erhalten bleibt**: Ressourcen, Booster, Ersatzausrüstung, Platten, Cluster Chunks und der Rest. Ein Triebwerk oder Laser, den du aus einem Modul deines Skylab herausgenommen hast, ist Ersatz wie jeder andere; die Teile, die noch eingebaut sind, bleiben erhalten. Was der Wipe dir zuerst zurückgibt (siehe unten), ist ein Gegenstand wie jeder andere.
+* **Jeder Gegenstand, der nicht erhalten bleibt**: Ressourcen, Ersatzausrüstung, Platten, Cluster Chunks und der Rest. Ein Triebwerk oder Laser, den du aus einem Modul deines Skylab herausgenommen hast, ist Ersatz wie jeder andere; die Teile, die noch eingebaut sind, bleiben erhalten. Was der Wipe dir zuerst zurückgibt (siehe unten), ist ein Gegenstand wie jeder andere.
+* **Der Saisonpass.** Die neue Saison beginnt bei Level 0 ohne gekaufte Spuren. Was du auf deinen Spuren erreicht und nicht abgeholt hast, wird dir nach dem Wipe zugeschickt ([Saisonpass](/wiki/03-Mechanics/Season-Pass.md#the-wipe)).
 * **Clans.** Jeder Clan wird aufgelöst, mit seiner Flottenkasse, seinen Beiträgen, Verträgen, Punkten und Boni-Stufen ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)).
 * **Die Chrono-Gate-Teile**: Das Tor beginnt von vorn, und du findest seine Teile neu. Ein offener Lauf eines Solo-Tors endet und gibt seine Teile zurück; die Teile der Solo-Tore, die du hältst, bleiben ([Solo-Tore](/wiki/03-Mechanics/Solo-Gates.md#gates-and-the-wipe)).
 * **Deine Skylab-Expedition** endet: Eine laufende Reise ist zu Ende, und die Trophäenhalle zahlt ihre Credits, ihr Thulium, ihre Erfahrung und ihre Ehre aus und wird geleert ([Skylab](/wiki/03-Mechanics/Skylab.md#the-wipe)).

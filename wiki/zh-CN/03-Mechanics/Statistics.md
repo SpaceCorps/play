@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40288a298b15eb11 -->
+<!-- wiki-i18n source: c8c6a57606d4152b -->
 <!-- wiki-i18n title: 统计 -->
 # 统计 {#statistics}
 
@@ -51,6 +51,10 @@
 ## 你的个人资料 {#your-profile}
 
 任何已登录的飞行员都能打开的飞行员个人资料，在击杀方块下面显示他**在本次重置中**击毁了多少外星人和飞行员，以及一条显示他在每次已结束重置中的结果的条带（**W2 #41 PvE · 上尉**：他在所有飞行员的 PvE 列表中的名次和他的军衔）。个人资料对往期重置只说这些。你的损失、射击次数、飞行距离、星区、每次重置的游戏时长和损失的荣誉是私密的：只有你自己能看到。
+
+## 回放与 PvP 存档 {#replays-and-the-pvp-archive}
+
+只要服务器开放了[竞技场](/wiki/03-Mechanics/Arena.md)，统计页面就有一个**回放**标签页：你最近的比赛，以及一个可以用代码打开任何回放的输入框（[回放](/wiki/03-Mechanics/Replays.md)）。排名切换开启后，名人堂的 PvP 榜单是最后一份击杀积分排名的**存档**：它标为 **PvP 积分（存档）**，不再变化（[Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)）。
 
 ## 日志 {#the-logbook}
 

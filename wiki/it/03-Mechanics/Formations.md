@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 57cde87f872f03a5 -->
+<!-- wiki-i18n source: 77863cdb8082437f -->
 <!-- wiki-i18n title: Formazioni -->
 # Formazioni di droni {#drone-formations}
 
@@ -38,7 +38,7 @@ Una **formazione di droni** è uno schema che i tuoi droni prendono attorno alla
 - **I tasti.** Una formazione ha il tasto dello slot su cui la metti (all’inizio da 1 a 9 e da Shift+1 a Shift+9). Puoi riassegnare gli slot in Impostazioni › Comandi.
 - **Ogni 2 secondi, ovunque.** Non c’è blocco di combattimento né tempo di assestamento: i nuovi valori valgono subito, già dalla raffica successiva, e i 2 secondi frenano solo il cambio successivo. Dopo un cambio aspetti 2 secondi per il successivo, in combattimento, nello spazio aperto e in una zona sicura. Il primo cambio dopo l’inizio di un volo o la rinascita avviene subito e fa partire i 2 secondi.
 - **L’attesa si vede.** Nei 2 secondi dopo un cambio, ogni altro slot di formazione è oscurato da uno spicchio scuro che si ritira e mostra i secondi che restano (1,8, 1,5, 0,4 …); ogni voce dell’elenco Formazioni mostra lo stesso. Se premi uno slot troppo presto non viene inviato nulla: lo slot lampeggia di rosso, si sente un suono di rifiuto lieve e un avviso dice “Formazione pronta tra 1,2 s”. Tieni premuto il tasto e i secondi cambiano nello stesso avviso. Con **Riduci movimento** gli slot restano semplicemente oscurati, con secondi interi e senza scorrimento. Se una richiesta arriva comunque troppo presto, su una connessione lenta, la chat dice “La formazione potrà cambiare di nuovo tra 1,4 s.”
-- **Ti segue.** Il gioco ricorda l’ultima formazione che hai indossato e la richiede di nuovo all’inizio di un volo e alla rinascita. Conta come il tuo primo cambio: avviene subito e fa partire i 2 secondi, quindi un cambio a mano subito dopo deve aspettarli. Un cambio di configurazione (tasto `C`) la lascia addosso, senza attesa.
+- **Ti segue.** Il gioco ricorda l’ultima formazione che hai indossato e la richiede di nuovo all’inizio di un volo e alla rinascita. Conta come il tuo primo cambio: avviene subito e fa partire i 2 secondi, quindi un cambio a mano subito dopo deve aspettarli. Un cambio di configurazione (tasto `C` per impostazione predefinita) la lascia addosso, senza attesa.
 - **Serve un drone.** Senza uno Slave Drone o un Master Drone nella tua flotta, la formazione non fa niente. Ne basta uno: il numero di droni, i loro livelli e ciò che portano non contano.
 - **Gli altri la vedono.** Ogni pilota che vede la tua nave vede i tuoi droni volare nella forma della tua formazione. Seleziona un pilota, e la finestra Bersaglio dice “Formazione:” e il suo nome. Con il tuo gruppo non si condivide niente.
 

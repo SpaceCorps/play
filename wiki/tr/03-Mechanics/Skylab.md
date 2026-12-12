@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 045f260618aa6d41 -->
+<!-- wiki-i18n source: ce59674e3486a89b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -43,7 +43,7 @@ Skylab, sana ait yörünge tesisidir. Kredi ve Thulium üreten, cevher çıkaran
 
 ## Genel bakış {#overview}
 
-Skylab geminden bağımsız, kendi saatiyle işler: modüller sen yokken de üretir ve döker. Senin işin inşa etmek, yükseltmek, gücü dengede tutmak ve toplamaktır. Sayfada beş görünüm var. Dördü aynı istasyonun görünümüdür: **İstasyon** (3D istasyon, her modülün üstünde bir etiket; birine tıkla ya da **1** ile **9** arasındaki bir tuşa bas, modülün sayfası açılır), **Liste** (her modül için bir kart), **Tablo** (tüm modüllerin sayıları tek tabloda) ve **Araştırma** (Araştırma Merkezi’nin kendi ekranı, bkz. [Araştırma](/wiki/03-Mechanics/Research.md)). Beşincisi olan **Müze** modüllerle ilgili değildir: [Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md#the-museum)’nin kayıtları için bulduğun parçaları saklar (bkz. [Müze](#museum)). **İnşa et** veya **Yükselt** düğmesinin üzerine gelince sonraki seviyenin neyi değiştirdiği, neye mal olduğu ve ne kadar sürdüğü görünür. Sayfanın başlığındaki **Evren** düğmesi Sefer haritasını açar (bkz. [Seferler](#expeditions)).
+Skylab geminden bağımsız, kendi saatiyle işler: modüller sen yokken de üretir ve döker. Senin işin inşa etmek, yükseltmek, gücü dengede tutmak ve toplamaktır. Sayfada beş görünüm var. Dördü aynı istasyonun görünümüdür: **İstasyon** (3D istasyon, her modülün üstünde bir etiket; birine tıkla ya da varsayılan olarak **1** ile **9** arasındaki bir tuşa bas, modülün sayfası açılır), **Liste** (her modül için bir kart), **Tablo** (tüm modüllerin sayıları tek tabloda) ve **Araştırma** (Araştırma Merkezi’nin kendi ekranı, bkz. [Araştırma](/wiki/03-Mechanics/Research.md)). Beşincisi olan **Müze** modüllerle ilgili değildir: [Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md#the-museum)’nin kayıtları için bulduğun parçaları saklar (bkz. [Müze](#museum)). **İnşa et** veya **Yükselt** düğmesinin üzerine gelince sonraki seviyenin neyi değiştirdiği, neye mal olduğu ve ne kadar sürdüğü görünür. Sayfanın başlığındaki **Evren** düğmesi Sefer haritasını açar (bkz. [Seferler](#expeditions)).
 
 İstasyon on altı modülden oluşur:
 

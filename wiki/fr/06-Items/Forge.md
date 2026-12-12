@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ea5467156931de3 -->
+<!-- wiki-i18n source: 1468527894611dff -->
 <!-- wiki-i18n title: Forge -->
 # La Forge {#the-forge}
 
@@ -128,6 +128,8 @@ Chaque pièce d’équipement a une **intégrité** de 0 à 100. Une pièce que 
 Chaque tranche de 12 points sous 100 est une **fracture**, et une tranche entamée compte : une pièce entre 99 et 88 en a une, entre 87 et 76 deux, et ainsi de suite, jusqu’à 8. Une fracture retire 2 points au bonus d’une statistique : un bonus de +9 % avec deux fractures dessus devient +5 %. Les fractures touchent les statistiques de l’objet à tour de rôle, dans un ordre fixe pour chaque pièce : la première fracture touche une stat, la deuxième la suivante, et quand chaque stat en a eu une, le tour recommence. Une stat sans bonus est touchée aussi : ses fractures attendent, et comptent à l’instant où vous accordez un bonus dessus. Un bonus ne descend jamais sous +0 %, donc une fracture ne rend jamais une pièce pire que l’objet simple. Un objet qui n’a qu’une seule stat à bonifier (une Hull Plating, un Repair Drone, un Crit Amp I, un Penetration Amp, un Impulse Thruster) prend toutes les fractures sur cette stat : à 8 fractures, 16 points, il ne reste même pas un bonus de +15 %.
 
 Ce que l’inventaire, le hangar, les enchères et la Forge montrent d’une pièce abîmée, c’est ce avec quoi elle **vole** : les fractures sont déjà retirées, et la liste des fractures est à côté. Une montée de rang et une amélioration de module laissent l’intégrité telle quelle ; une [fusion](#merge) la fixe à la moyenne des deux pièces moins 6.
+
+**Les modules de la grille de modules d’un vaisseau ne s’usent jamais.** Un module neuf est toujours intact, un réagencement ne lui retire pas d’intégrité et une fusion le laisse intact. Réagencer coûte toujours des Lattice Shards, et ce prix monte à chaque réagencement.
 
 ## Le wipe de saison {#the-season-wipe}
 

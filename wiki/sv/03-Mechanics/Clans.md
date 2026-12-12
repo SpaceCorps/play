@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8243be21feee54c7 -->
+<!-- wiki-i18n source: 12324559ec5c9b0d -->
 <!-- wiki-i18n title: Klaner -->
 # Klaner {#clans}
 
@@ -8,7 +8,7 @@ Att grunda en klan eller gå med i en låter dig samla resurser, uppgradera den 
 
 - Varje klan har en **klansida** som varje pilot i dess värld kan öppna: nivå, piloter, ledare, beskrivning, Discord-länk, krav, sammanlagda poäng och bonusar ([Klansidan](#the-clan-page)). Ledaren och vice ledarna ställer in den under **Hantering** ([Hantering](#management)).
 - En klan har en **värld** (grundarens), tar bara emot piloter från den världen, och **wipen upplöser den tillsammans med dess kassa**: betala ut Flottans kassa innan nedräkningen tar slut ([wipen](#the-wipe-disbands-every-clan)).
-- Ledaren och vice ledarna skriver [inlägg](#clan-posts) till hela klanen, varje medlem ser [på vilken karta](#where-your-clan-mates-are) de andra flyger, fönstret [Vem är online](#who-is-online) (tangent **H**) bjuder in vilken pilot som helst i din värld till din grupp, ledaren kan betala en [dagsbonus](#4-daily-bonus) ur Flottans kassa, och fliken [Logg](#fleet-log) berättar för klanen vad som hänt i den.
+- Ledaren och vice ledarna skriver [inlägg](#clan-posts) till hela klanen, varje medlem ser [på vilken karta](#where-your-clan-mates-are) de andra flyger, fönstret [Vem är online](#who-is-online) (tangent **H** som standard) bjuder in vilken pilot som helst i din värld till din grupp, ledaren kan betala en [dagsbonus](#4-daily-bonus) ur Flottans kassa, och fliken [Logg](#fleet-log) berättar för klanen vad som hänt i den.
 - Under flygning öppnar knappen **Klan** (en vimpel) i verktygsfältet uppe till vänster **klanfönstret**: stationens klansida i ett fönster över spelet, med samma flikar, svar och knappar; fönstrets plats och storlek kommer ihåg (spelversion 0.4.21 eller senare; [Kalla fram en väktare](#calling-a-warden) säger vad som är annorlunda under flygning).
 - Ett krig tar bara slut om den andra klanen går med på det, och en allians eller en pakt tar slut direkt när någon av de två klanerna säger upp den ([Diplomati](#diplomacy)).
 - Varje dag får din klan en [dagslinje](#daily-line): fyra uppdrag som görs i ordning (skjuta ned utomjordingar, flyga en sträcka, vissa dagar fälla svärmbossar), sedan en [klanväktare](#clan-wardens), en boss som du kallar fram och som bara din klan kan skada.
@@ -190,7 +190,7 @@ Kolumnen **Skylab** bredvid visar var varje pilots [Skylab](/wiki/03-Mechanics/S
 
 ## Vem är online {#who-is-online}
 
-Knappen **Vem är online** i systemverktygsfältet (uppe till höger) eller tangenten **H** (kan bindas om under Inställningar › Kontroller) öppnar fönstret **Piloter online**.
+Knappen **Vem är online** i systemverktygsfältet (uppe till höger) eller tangenten **H** (som standard) (kan bindas om under Inställningar › Kontroller) öppnar fönstret **Piloter online**.
 
 - **Vem som visas.** Piloterna som flyger just nu i **din värld**, utom du själv: Alpha, Beta och Gamma möts inte. En pilot vars kamouflerade skepp du inte kan se visas inte och räknas inte. Fönstret visar högst **100** rader, först dina klankamrater, sedan de högre nivåerna, sedan efter namn, och överst det verkliga antalet piloter som är online.
 - **Vad en rad visar.** Pilotens namn, nivå, koncern, klantagg och gradsymbol: det chatten och topplistorna redan visar. Aldrig en position, en karta eller skeppets tillstånd. Ett **guldnamn** betyder att piloten någon gång har stött spelet med Premium, som i chatten; en **guldkrona** efter namnet betyder att hans Premium är aktivt just nu.
@@ -543,6 +543,10 @@ Fliken **Logg**, den sista i klanfönstret, är klanens egen historia. **Bara kl
 - **Diplomati.** Varje allians, pakt, krig, uppsägning och begäran om fred, formulerad från din klans sida (»Vår flotta slöt en allians med [TAG] Name.«).
 
 ---
+
+## Klanpoäng från turneringar {#clan-score-from-tournaments}
+
+Med rankingbytet på är en klans **PvP-poäng** inte längre summan av medlemmarnas nedgörningspoäng. Den är klanens **turneringspoäng** för säsongen, beräknad enbart från klanevent: poäng för varje lags placering, för vunna matcher och för varje rond dess piloter vann. Klansidan visar den som **Turneringspoäng**, och klantopplistan sorterar efter **Turneringar**. Ledaren eller en officer anmäler klanens lag till ett event ([Turneringar](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Ta med en vän {#bringing-a-friend}
 

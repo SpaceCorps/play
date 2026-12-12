@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 64d206bdff271707 -->
+<!-- wiki-i18n source: c65af1bdfba6d133 -->
 <!-- wiki-i18n title: Récompenses quotidiennes -->
 # Récompenses quotidiennes {#daily-rewards}
 
@@ -123,3 +123,4 @@ Une nouvelle saison, c’est un nouveau calendrier. À la [réinitialisation](/w
 - Les cadeaux, les nombres et le délai de grâce sont fixés sur le serveur de jeu et peuvent changer avec une mise à jour ; l’onglet Calendrier montre toujours ceux en vigueur.
 - Un serveur de jeu antérieur aux Récompenses quotidiennes n’a pas de calendrier, et la carte et l’onglet restent masqués. Un administrateur peut aussi désactiver le calendrier ; ce que vous avez récupéré reste récupéré.
 - Chaque nouveau calendrier est préparé avant la réinitialisation, pour que les administrateurs du jeu puissent le consulter avant son début et changer un cadeau qui serait erroné.
+- Le [Pass de saison](/wiki/03-Mechanics/Season-Pass.md) est à part : il compte les missions que vous volez, pas les jours où vous appuyez sur Récupérer.

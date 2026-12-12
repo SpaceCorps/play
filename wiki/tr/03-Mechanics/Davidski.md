@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ Alpha gücünde **{{guide:vitals.hull@Davidski}} gövde**, **{{guide:vitals.shie
 - **Karşılık verir.** Ona zarar veren herkes hedefi olur: ulaşabildiği ilk saldırganına uçar, salvosunu atar ve ona en son kimse vurduktan on saniye sonra bırakır. Bir buçuk dakika yalnız bırakılırsa yeniden bütündür (kalkanı 15 saniye sonra dolar, gövdesi son vuruştan 30 saniye sonra başlayarak saniyede %2 iyileşir).
 - **Ona bilerek ateş et.** Çift tık, bir şirket pilotunun gemisinde olduğu gibi, ona ateş açmaz: onu seç, sonra saldırı tuşunu ya da bir cephane yuvasını kullan.
 - **Şirket pilotları işe karışmaz**: her sürü gemisi gibi o da onların işi değildir.
+- **Kış Etkinliği sürerken o Santa Davidski’dir.** Gemisi beyaz süslemeli kırmızıdır ve dört ren geyiği onunla birlikte uçar. O ya da onlardan biri vurulana kadar kimseye saldırmazlar; vurulunca dördü de ilk ateş eden pilotun üstüne gider. Hiçbir şey ödemezler ve hiçbir şey düşürmezler; Davidski’nin kendi ödülü ve sınırları değişmez. Tek başına bir pilot bu savaşı kazanamaz: bir ekip getir.
 
 ### Yok edildiğinde {#destroyed}
 

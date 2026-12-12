@@ -50,6 +50,10 @@ The Hall of Fame (here and on the Rankings page) lists the best fifty pilots of 
 
 A pilot's profile, which every signed-in pilot can open, shows under the kills tiles how many aliens and pilots he has destroyed **in this wipe**, and a strip with his result in each wipe that has ended (**W2 #41 PvE · Captain**: his place on the PvE list of all pilots, and his rank). That is all the profile says of past wipes. Your deaths, shots, distance flown, sectors, time played per wipe and honor lost are private: only you see them.
 
+## Replays and the PvP archive
+
+While the server has the [Arena](/wiki/03-Mechanics/Arena.md) open, the Stats page has a **Replays** tab: your recent matches, and a box that opens any replay by its code ([Replays](/wiki/03-Mechanics/Replays.md)). With the ranking switch on, the PvP board of the Hall of Fame is the **archive** of the last kill-point ranking: it is labelled **PvP points (archive)** and no longer changes ([Ranked](/wiki/03-Mechanics/Ranked.md#the-ranking-switch)).
+
 ## The Logbook
 
 The Logbook is your pilot's private diary: a list of what happened, newest first, in your own language. **It is not a chat log: chat is never recorded.**

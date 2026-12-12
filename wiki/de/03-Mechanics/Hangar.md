@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bf71e87e91b02852 -->
+<!-- wiki-i18n source: 954ab1d14e3534a1 -->
 <!-- wiki-i18n title: Hangar im Flug -->
 # Der Hangar im Flug {#the-hangar-in-flight}
 
@@ -38,6 +38,10 @@ Die Seite **Builds** der Bibliothek kann importieren, was auf einem deiner Schif
 Das Schiff, zu dem du wechselst, hat **die Hülle und die Schilde, die es hatte**, als du es zuletzt geflogen bist, genau so, als hättest du mit ihm einen Flug begonnen. Der Ring repariert nicht, also heilt ein Schiffswechsel dich nie: Das Schiff, das du verlässt, behält seinen Schaden und kommt damit zurück. Ein zerstörtes Schiff lässt sich erst fliegen, wenn du es wiederherstellst; das ist kostenlos und bringt es wie ein Respawn mit höchstens 10.000 Hülle und ohne Schild zurück.
 
 Was dir gehört, bleibt dir: deine Munition, deine Raketen und ihr Timer, die Abklingzeiten deiner Fähigkeiten, deine Booster, deine EP und deine Slave Drones. Was zum Schiff gehörte, endet: ein laufender Shield Surge oder Afterburner, Reparaturen, deine Zielerfassung, dein Angriff und der Kurs, den du geflogen bist. Ausrüstung bleibt auf dem Schiff, auf dem sie ausgerüstet ist.
+
+## Loadouts
+
+Die Leiste **Loadouts** unter dem Schiffsbrett der Hangar-Seite speichert das Schiff, das du ansiehst, mit allem, was daran angelegt ist, und stellt ein gespeichertes in einem Schritt wieder her. Im Fenster folgt sie den Regeln dieser Seite: eine Sicherheitszone und einige Sekunden außerhalb des Kampfs, und ein Blatt zeigt, was sich ändern wird, bevor sich etwas ändert. Die Gegenstände eines Loadouts sind gesperrt ([Loadouts](/wiki/03-Mechanics/Loadouts.md)). In einem [Arena](/wiki/03-Mechanics/Arena.md)-Kampf wird dein Setup beim Öffnen des Kampfs kopiert.
 
 ## Der Wipe und deine Schiffe {#the-wipe-and-your-ships}
 

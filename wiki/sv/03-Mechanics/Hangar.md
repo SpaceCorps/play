@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bf71e87e91b02852 -->
+<!-- wiki-i18n source: 954ab1d14e3534a1 -->
 <!-- wiki-i18n title: Hangar -->
 # Hangaren under flygning {#the-hangar-in-flight}
 
@@ -38,6 +38,10 @@ Sidan **Builds** i Biblioteket kan importera det som är monterat på ett av din
 Skeppet du byter till har **det skrov och de sköldar det hade** när du senast flög det, precis som om du hade börjat en flygning med det. Ringen reparerar inte, så att byta skepp läker dig aldrig: skeppet du lämnar behåller sin skada och kommer tillbaka med den. Ett vrakat skepp går inte att flyga förrän du har reparerat det, vilket är gratis och ger det högst 10 000 skrov och ingen sköld, som en återkomst.
 
 Det som är ditt förblir ditt: din ammunition, dina raketer och deras omladdning, dina förmågors återhämtning, dina boosters, din XP och dina Slave Drones. Det som hörde till skeppet upphör: en pågående Shield Surge eller Afterburner, reparationer, din målfixering, ditt anfall och kursen du flög. Utrustning sitter kvar på det skepp den är monterad på.
+
+## Utrustningar {#loadouts}
+
+Fältet **Utrustningar** under skeppsbrädet på Hangar-sidan sparar skeppet du tittar på, med allt som är monterat på det, och sätter tillbaka en sparad i ett steg. I fönstret följer det den här sidans regler: en säker zon och några sekunder utanför strid, och ett blad visar vad som kommer att ändras innan något ändras. Sakerna i en utrustning är låsta ([Utrustningar](/wiki/03-Mechanics/Loadouts.md)). I en [Arena](/wiki/03-Mechanics/Arena.md)-match kopieras din uppsättning när matchen öppnas.
 
 ## Wipen och dina skepp {#the-wipe-and-your-ships}
 

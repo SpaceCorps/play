@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4c08fb4a1e4f417d -->
+<!-- wiki-i18n source: f9bed4ac4b891a06 -->
 <!-- wiki-i18n title: Inventarie -->
 # Inventarie och utrustning {#inventory-equipment}
 
@@ -58,3 +58,7 @@ Laserammunition är en förbrukningsresurs.
 - Ammunition staplas i ditt inventarie.
 - Du kan byta aktiv laserammunition via snabbfältet i din HUD.
 - Ammunition av högre kvalitet ger skademultiplikatorer (t.ex. standard x1, Advanced Plasma x2, Ultra Core x3, Experimental Fusion Core x4; Antimatter-, Dark Matter- och Siphon Battery II-ammunitionen från 0.5.0 kan bara tillverkas och står i listan med den övriga ammunitionen). Siphon Battery gör x1 skada bara mot sköldar och ger den till din egen.
+
+## Hänglås och filter {#padlocks-and-filters}
+
+För musen över en enskild sak och tryck på knappen **hänglås** för att låsa den: den kan då inte säljas, läggas ut på Auktionen eller förbrukas förrän du tar bort hänglåset. Sakerna i en [utrustning](/wiki/03-Mechanics/Loadouts.md) är också låsta, och ett märke på rutan säger varför. Ammunition, raketer och resurser kommer i staplar och kan inte få hänglås. Brickorna **Alla**, **Låsta**, **I en utrustning**, **Hänglås** och **Fria**, menyerna för raritet och smidesnivå, **Jämför** och sparade **Filter** avgränsar listan.

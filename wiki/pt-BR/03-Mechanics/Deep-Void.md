@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ O portão aberto é um mecanismo que leva todos que estão perto dele, não um p
 - **Coisas que brilham** são vistas de longe: Void Blooms, Lanternas, Last Light, a Seed, a isca do Angler, os poços gravitacionais do Maw, os olhos do Leviathan. O que nenhuma luz mostra não é desenhado: nem nave, nem nome, nem barra de vida.
 - **O servidor decide.** O que nenhuma luz mostra nem é enviado ao seu jogo, então o escuro é justo no PvP.
 - **Um alienígena travado fora da tela.** Se um alienígena que você travou está iluminado mas fora da tela, uma seta vermelha na borda da tela aponta para ele, com o nome e a distância. Ela só mostra o que o seu jogo já tem: um alienígena que nenhuma luz mostra continua sem ser desenhado, e a trava nele continua caindo após 3 segundos.
-- **Voar no escuro.** Aperte **0** para apagar sua luz: os outros pilotos só veem você quando outra luz cai sobre você, e você só vê o que brilha. Atirar acende sua luz de novo por 5 segundos. No escuro sem sua luz, seu Medo cresce uma vez e meia mais rápido.
+- **Voar no escuro.** Aperte **0** (por padrão) para apagar sua luz: os outros pilotos só veem você quando outra luz cai sobre você, e você só vê o que brilha. Atirar acende sua luz de novo por 5 segundos. No escuro sem sua luz, seu Medo cresce uma vez e meia mais rápido.
 - **O mapa é névoa.** `DV-1` tem 2.304 quadrados de 2.000 unidades, pretos até sua luz encontrá-los; o que você encontra é seu para sempre. O mapa da galáxia mostra quanto você explorou (**Explorado 37 %**).
 
 ### Luz e paredes {#light-and-walls}

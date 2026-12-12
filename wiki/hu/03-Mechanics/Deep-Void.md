@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ A nyitott kapu egy szerkezet, amely mindenkit visz, aki a közelében van, nem e
 - **A világító dolgok** messziről látszanak: Void Bloomok, Lámpások, Last Light, a Seed, az Angler csalija, a Maw gravitációs nyelői, a Leviathan szemei. Amit semmilyen fény nem mutat, az nincs kirajzolva: se hajó, se név, se életerősáv.
 - **A szerver dönt.** Amit semmilyen fény nem mutat, azt a játékod meg sem kapja, így a sötétség PvP-ben is igazságos.
 - **Befogott idegen a képernyőn kívül.** Ha egy általad befogott idegen meg van világítva, de a képernyőn kívül van, egy piros nyíl a képernyő szélén rámutat, a nevével és a távolságával. Csak azt mutatja, amit a játékod már amúgy is tud: azt az idegent, akit semmilyen fény nem mutat, továbbra sem rajzolja ki, és a befogása továbbra is 3 másodperc után megszűnik.
-- **Sötétben repülés.** Nyomd meg a **0**-t a fényed lekapcsolásához: a többi pilóta csak akkor lát, ha más fény esik rád, te pedig csak azt látod, ami világít. A lövés 5 másodpercre visszakapcsolja a fényedet. Sötétben, fény nélkül a Félelmed másfélszer olyan gyorsan nő.
+- **Sötétben repülés.** Nyomd meg a **0** (alapértelmezés szerint)-t a fényed lekapcsolásához: a többi pilóta csak akkor lát, ha más fény esik rád, te pedig csak azt látod, ami világít. A lövés 5 másodpercre visszakapcsolja a fényedet. Sötétben, fény nélkül a Félelmed másfélszer olyan gyorsan nő.
 - **A térkép köd.** A `DV-1` 2 304 darab 2 000 egységes négyzetből áll, amelyek feketék, amíg a fényed meg nem találja őket; amit megtalálsz, az örökre a tiéd. A galaxistérkép megmutatja, mennyit derítettél fel (**Felderítve 37 %**).
 
 ### Fény és falak {#light-and-walls}

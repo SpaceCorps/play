@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Rütbeler -->
 # Rütbeler {#ranks}
 
@@ -202,6 +202,10 @@ Uçuşta **yalnızca simgeyi** görürsün, sözcükleri asla. Simge pilotun ad�
 
 - Yeni bir en iyi rütbeye ulaştığında bir bildirim (“Terfi ettin: Kıdemli Çavuş”) ve kısa, hafif bir ses alırsın. “En iyi”, son uçuşa başladığından beri sana bildirilen en iyi rütbe demektir: bir derece düşüp geri kazanırsan ikinci bir mesaj gelmez. Uzaktayken yükseldiğin bir rütbe, bir sonraki girişinde bir kez bildirilir. Düşüş asla bildirilmez.
 - **Genç Binbaşı** rütbesinden itibaren terfi, şirketinin senin dünyanda uçan pilotları için sohbetin **Sistem** sekmesinde de görünür: “Nova adlı pilot Genç Binbaşı rütbesine terfi etti.” Şirket bunu yalnızca seni kendi PvE puanın yükselttiyse duyar; başka pilotlar listeden ayrıldığı için yükseldiysen kendi bildirimini alırsın, başka kimseye bildirilmez.
+
+## Arena rütbeleri {#arena-ranks}
+
+Bu sayfadaki rütbeler PvE puanlarından oluşan **şirket** rütbelerindir. Arena'nın **Velkonite**'tan **Leviathan**'a kadar kendi merdiveni vardır; bu merdiven Rekabetçi sıradaki puanından gelir ve her sezon yeniden başlar ([Ranked](/wiki/03-Mechanics/Ranked.md)). İkisi karışmaz: bir Arena maçı PvE puanlarını ya da şirket rütbeni asla değiştirmez.
 
 ## Rütbeler ve sıfırlama {#ranks-and-the-wipe}
 

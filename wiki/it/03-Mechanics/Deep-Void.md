@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 1a5c566d6f8e12db -->
+<!-- wiki-i18n source: 4f67ca874e9a52aa -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -84,7 +84,7 @@ Il portale aperto è un meccanismo che porta con sé tutti quelli vicini, non un
 - **Le cose che brillano** si vedono da lontano: Void Bloom, Lanterne, Last Light, il Seed, l'esca dell'Angler, i pozzi gravitazionali del Maw, gli occhi del Leviathan. Ciò che nessuna luce mostra non viene disegnato: niente nave, niente nome, niente barra della vita.
 - **Decide il server.** Ciò che nessuna luce mostra non viene nemmeno inviato al tuo gioco, quindi il buio è equo nel PvP.
 - **Un alieno agganciato fuori dallo schermo.** Se un alieno che hai agganciato è illuminato ma fuori dallo schermo, una freccia rossa sul bordo dello schermo lo indica, con il suo nome e la sua distanza. Mostra solo ciò che il tuo gioco ha già: un alieno che nessuna luce mostra continua a non essere disegnato, e l’aggancio su di esso continua a cadere dopo 3 secondi.
-- **Volare al buio.** Premi **0** per spegnere la luce: gli altri piloti ti vedono solo quando un'altra luce ti illumina, e tu vedi solo ciò che brilla. Sparare riaccende la tua luce per 5 secondi. Al buio senza la tua luce, la Paura cresce una volta e mezza più in fretta.
+- **Volare al buio.** Premi **0** (per impostazione predefinita) per spegnere la luce: gli altri piloti ti vedono solo quando un'altra luce ti illumina, e tu vedi solo ciò che brilla. Sparare riaccende la tua luce per 5 secondi. Al buio senza la tua luce, la Paura cresce una volta e mezza più in fretta.
 - **La mappa è nebbia.** `DV-1` è fatta di 2.304 caselle da 2.000 unità, nere finché la tua luce non le trova; ciò che trovi resta tuo per sempre. La mappa della galassia mostra quanto hai esplorato (**Esplorato 37 %**).
 
 ### Luce e muri {#light-and-walls}

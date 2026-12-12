@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Navigation spatiale -->
 # Navigation sur la carte spatiale {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Les déplacements sur la carte spatiale passent par les **portes de saut** (les 
 
 1. **Trouvez un portail** : les portails se trouvent généralement dans les coins ou sur les bords d’une carte.
 2. **Navigation** : approchez votre vaisseau de la structure du portail.
-3. **Activation** : appuyez sur **'J'** à moins de 500 unités du portail pour lancer le saut, ou cliquez sur l’**icône de saut** qui flotte au-dessus du portail. À portée, l’icône lance le saut comme la touche ; hors de portée, elle est atténuée, et un clic fait voler votre vaisseau jusqu’au portail et lance le saut à votre arrivée (tout autre ordre de votre part l’annule).
+3. **Activation** : appuyez sur **'J'** (par défaut) à moins de 500 unités du portail pour lancer le saut, ou cliquez sur l’**icône de saut** qui flotte au-dessus du portail. À portée, l’icône lance le saut comme la touche ; hors de portée, elle est atténuée, et un clic fait voler votre vaisseau jusqu’au portail et lance le saut à votre arrivée (tout autre ordre de votre part l’annule).
 4. **Patientez** : le saut **dure 3 secondes**. Pendant ce temps, une barre au-dessus de votre barre rapide (« Saut en cours… ») se remplit, et le portail brille de plus en plus fort à mesure qu’il se charge ; les autres pilotes voient la même charge sur le portail quand vous sautez. Votre vaisseau continue de voler, mais vous devez rester à moins de 500 unités du portail jusqu’à la fin du délai : sortez de la portée et le saut est annulé (« Portail trop éloigné pour sauter. », et la barre devient rouge). Appuyer de nouveau sur **'J'** pendant le saut ne fait rien, sinon vous le signaler.
 5. **Destination** : vous arrivez au portail correspondant de la carte de destination.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 40bc7b6a0ce7e092 -->
+<!-- wiki-i18n source: 9576e6737d6e12e3 -->
 <!-- wiki-i18n title: Rangos -->
 # Rangos {#ranks}
 
@@ -202,6 +202,10 @@ Abre **Piloto › Corporación**. Su sección **Clasificación de la corporació
 
 - Cuando alcanzas un nuevo mejor rango recibes un aviso («Ascenso: Sargento sénior») y un sonido breve y suave. «Mejor» significa el mejor rango que se te ha comunicado desde que iniciaste un vuelo por última vez: si bajas un grado y lo recuperas, no hay un segundo mensaje. Un rango que alcanzaste mientras estabas fuera se te comunica una vez, en tu siguiente inicio de sesión. Una bajada nunca se comunica.
 - Desde **Mayor júnior**, un ascenso también aparece en la pestaña **Sistema** del chat para los pilotos de tu corporación que vuelan en tu mundo: «Nova ha ascendido a Mayor júnior.» La corporación solo lo oye cuando te subieron tus propios puntos PvE; si subiste porque otros pilotos salieron de la clasificación, recibes tu aviso y nadie más se entera.
+
+## Rangos de la Arena {#arena-ranks}
+
+Los rangos de esta página son tus rangos de **empresa**, hechos de puntos PvE. La Arena tiene una escalera propia, de **Velkonite** a **Leviathan**, que sale de tu puntuación en la cola Competitiva y empieza de nuevo cada temporada ([Ranked](/wiki/03-Mechanics/Ranked.md)). Las dos no se mezclan: una partida de la Arena nunca cambia tus puntos PvE ni tu rango de empresa.
 
 ## Rangos y reinicio {#ranks-and-the-wipe}
 

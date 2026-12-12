@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8243be21feee54c7 -->
+<!-- wiki-i18n source: 12324559ec5c9b0d -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -8,7 +8,7 @@ Einen Clan zu gründen oder ihm beizutreten, erlaubt es dir, Ressourcen zu bünd
 
 - Jeder Clan hat eine **Clan-Seite**, die jeder Pilot seiner Welt öffnen kann: Level, Piloten, Anführer, Beschreibung, Discord-Link, Voraussetzungen, gemeinsame Punkte und Boni ([Die Clan-Seite](#the-clan-page)). Der Anführer und die Stellvertreter richten sie im **Management** ein ([Management](#management)).
 - Ein Clan hat eine **Welt** (die seines Gründers), nimmt nur Piloten dieser Welt auf, und **der Wipe löst ihn samt Kasse auf**: Zahle die Flottenkasse aus, bevor der Countdown abläuft ([der Wipe](#the-wipe-disbands-every-clan)).
-- Der Anführer und die Stellvertreter schreiben [Beiträge](#clan-posts) für den ganzen Clan, jedes Mitglied sieht, [auf welcher Karte](#where-your-clan-mates-are) die anderen fliegen, das Fenster [Wer ist online](#who-is-online) (Taste **H**) lädt jeden Piloten deiner Welt in deine Gruppe ein, der Anführer kann einen [Tagesbonus](#4-daily-bonus) aus der Flottenkasse zahlen, und der Reiter [Protokoll](#fleet-log) erzählt dem Clan, was in ihm geschehen ist.
+- Der Anführer und die Stellvertreter schreiben [Beiträge](#clan-posts) für den ganzen Clan, jedes Mitglied sieht, [auf welcher Karte](#where-your-clan-mates-are) die anderen fliegen, das Fenster [Wer ist online](#who-is-online) (Taste **H**, standardmäßig) lädt jeden Piloten deiner Welt in deine Gruppe ein, der Anführer kann einen [Tagesbonus](#4-daily-bonus) aus der Flottenkasse zahlen, und der Reiter [Protokoll](#fleet-log) erzählt dem Clan, was in ihm geschehen ist.
 - Im Flug öffnet die Schaltfläche **Clan** (ein Wimpel) in der Symbolleiste oben links das **Clan-Fenster**: die Clan-Seite der Station in einem Fenster über dem Spiel, mit denselben Reitern, Antworten und Schaltflächen; Position und Größe des Fensters werden gemerkt (ab Spielversion 0.4.21; [Einen Wächter rufen](#calling-a-warden) sagt, was im Flug anders ist).
 - Ein Krieg endet nur, wenn der andere Clan zustimmt, und eine Allianz oder ein Pakt endet sofort, wenn einer der beiden Clans sie kündigt ([Diplomatie](#diplomacy)).
 - Jeden Tag bekommt dein Clan eine [Tageslinie](#daily-line): vier Missionen der Reihe nach (Aliens abschießen, eine Strecke fliegen, an manchen Tagen Schwarm-Bosse erledigen), danach einen [Clan-Wächter](#clan-wardens), einen Boss, den du rufst und den nur dein Clan verletzen kann.
@@ -190,7 +190,7 @@ Die Spalte **Skylab** daneben zeigt, wo das [Skylab](/wiki/03-Mechanics/Skylab.m
 
 ## Wer ist online {#who-is-online}
 
-Die Schaltfläche **Wer ist online** in der System-Symbolleiste (oben rechts) oder die Taste **H** (in Einstellungen › Steuerung belegbar) öffnet das Fenster **Piloten online**.
+Die Schaltfläche **Wer ist online** in der System-Symbolleiste (oben rechts) oder die Taste **H** (standardmäßig) (in Einstellungen › Steuerung belegbar) öffnet das Fenster **Piloten online**.
 
 - **Wer aufgeführt ist.** Die Piloten, die gerade in **deiner Welt** fliegen, außer dir selbst: Alpha, Beta und Gamma begegnen sich nicht. Ein Pilot, dessen getarntes Schiff du nicht sehen kannst, wird weder aufgeführt noch mitgezählt. Das Fenster zeigt höchstens **100** Zeilen, zuerst deine Clan-Kameraden, dann die höheren Level, dann nach Namen, und oben die wahre Zahl der Piloten, die online sind.
 - **Was eine Zeile zeigt.** Name, Level, Konzern, Clan-Tag und Rangsymbol des Piloten: das, was Chat und Ranglisten ohnehin zeigen. Nie eine Position, eine Karte oder den Zustand des Schiffs. Ein **goldener Name** heißt, dass der Pilot das Spiel irgendwann mit Premium unterstützt hat, wie im Chat; eine **goldene Krone** hinter dem Namen heißt, dass sein Premium gerade aktiv ist.
@@ -543,6 +543,10 @@ Der Reiter **Protokoll**, der letzte Reiter des Clan-Fensters, ist die eigene Ge
 - **Diplomatie.** Jede Allianz, jeder Pakt, jeder Krieg, jede Kündigung und jede Bitte um Kriegsende, aus der Sicht deines Clans formuliert („Unsere Flotte hat eine Allianz mit [TAG] Name geschlossen.“).
 
 ---
+
+## Clan-Wertung aus Turnieren {#clan-score-from-tournaments}
+
+Bei eingeschalteter Ranglistenumstellung ist der **PvP-Wert** eines Clans nicht mehr die Summe der Abschusspunkte seiner Mitglieder. Er ist der **Turnierwert** des Clans in der Saison, allein aus Clan-Events berechnet: Punkte für den Platz jedes Teams, für die gewonnenen Paarungen und für jede Runde, die seine Piloten gewonnen haben. Die Clan-Seite zeigt ihn als **Turnierwert**, und die Clan-Bestenliste sortiert nach **Turniere**. Der Leader oder ein Offizier meldet das Team des Clans zu einem Event an ([Turniere](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Einen Freund mitbringen {#bringing-a-friend}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 57cde87f872f03a5 -->
+<!-- wiki-i18n source: 77863cdb8082437f -->
 <!-- wiki-i18n title: Formações -->
 # Formações de drones {#drone-formations}
 
@@ -38,7 +38,7 @@ Uma **formação de drones** é um padrão que seus drones assumem em volta da n
 - **As teclas.** Uma formação tem a tecla do slot em que você a coloca (no início 1 a 9 e Shift+1 a Shift+9). Você pode reatribuir os slots em Configurações › Controles.
 - **A cada 2 segundos, em qualquer lugar.** Não há trava de combate nem tempo de acomodação: os novos valores valem na hora, já na rajada seguinte, e os 2 segundos só seguram a próxima troca. Depois de uma troca você espera 2 segundos pela próxima, em combate, no espaço aberto e numa zona segura. A primeira troca depois de iniciar um voo ou reaparecer vale na hora e inicia os 2 segundos.
 - **A espera aparece.** Nos 2 segundos depois de uma troca, cada um dos outros slots de formação fica escurecido por uma cunha escura que vai sumindo e mostra os segundos que faltam (1,8, 1,5, 0,4 …); cada entrada da lista de Formações mostra o mesmo. Se você pressionar um slot cedo demais, nada é enviado: o slot pisca em vermelho, toca um som suave de recusa e um aviso diz “Formação pronta em 1,2 s”. Segure a tecla e os segundos mudam no mesmo aviso. Com **Reduzir movimento**, os slots só ficam escurecidos, com segundos inteiros e sem a varredura. Se um pedido ainda assim chegar cedo demais, numa conexão lenta, o chat diz “A formação poderá mudar de novo em 1,4 s.”
-- **Ela te acompanha.** O jogo lembra a última formação que você usou e a pede de novo ao iniciar um voo ou reaparecer. Isso conta como a sua primeira troca: ela vale na hora e inicia os 2 segundos, então uma troca manual logo depois precisa esperar por eles. Uma troca de configuração (tecla `C`) a mantém, sem espera.
+- **Ela te acompanha.** O jogo lembra a última formação que você usou e a pede de novo ao iniciar um voo ou reaparecer. Isso conta como a sua primeira troca: ela vale na hora e inicia os 2 segundos, então uma troca manual logo depois precisa esperar por eles. Uma troca de configuração (tecla `C` por padrão) a mantém, sem espera.
 - **Ela precisa de um drone.** Sem nenhum Slave Drone nem Master Drone na sua frota, a formação não faz nada. Um basta: o número de drones, os níveis deles e o que carregam não importam.
 - **Os outros veem.** Todo piloto que vê a sua nave vê seus drones voarem na forma da sua formação. Selecione um piloto, e a janela do alvo mostra “Formação:” e o nome dela. Nada é compartilhado com o seu grupo.
 

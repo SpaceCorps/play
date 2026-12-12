@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d029290762cd46b4 -->
+<!-- wiki-i18n source: 2aa05cb06886fabf -->
 <!-- wiki-i18n title: Davidski -->
 # Davidski
 
@@ -31,6 +31,7 @@ Con la forza di Alpha ha **{{guide:vitals.hull@Davidski}} di scafo**, **{{guide:
 - **Risponde al fuoco.** Chi lo colpisce diventa il suo bersaglio: vola verso il primo dei suoi aggressori che riesce a raggiungere, spara la sua salva e lascia perdere dieci secondi dopo l’ultimo colpo subito. Lasciato in pace per un minuto e mezzo, è di nuovo integro (il suo scudo si ricarica dopo 15 secondi, il suo scafo si ripara del 2% al secondo a partire da 30 secondi dopo l’ultimo colpo).
 - **Sparargli di proposito.** Un doppio clic non apre il fuoco su di lui, come sulla nave di un pilota di corporazione: selezionalo, poi usa il tasto di attacco o uno slot munizioni.
 - **I piloti di corporazione ne restano fuori**: come ogni nave di sciame, non è affar loro.
+- **Durante l’Evento invernale è Santa Davidski.** La sua nave è rossa con finiture bianche e quattro renne volano con lui. Non attaccano nessuno finché non viene colpito lui o una di loro; allora tutte e quattro vanno contro il pilota che ha colpito per primo. Non pagano nulla e non lasciano bottino, e la paga e i limiti dello stesso Davidski non cambiano. Un pilota da solo non può vincere questo scontro: portate un equipaggio.
 
 ### Distrutto {#destroyed}
 

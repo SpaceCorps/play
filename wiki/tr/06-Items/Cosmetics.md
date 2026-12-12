@@ -1,13 +1,13 @@
-<!-- wiki-i18n source: 6ea6ac59d372e1ec -->
+<!-- wiki-i18n source: 9d59121510bbcdbd -->
 <!-- wiki-i18n title: Kozmetikler -->
 # Kozmetikler {#cosmetics}
 
-<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; görünüm; görünümler; kaplama; gardırop; egzoz; boya; koleksiyon; kozmetik -->
+<!-- wiki-search: look; looks; skin; skins; aura; exhaust; livery; wardrobe; paint; collection; nature white; company supporter; bloody red; bloody r.e.d; lou; miyuki; holiday skins; santa; evergreen; winter event; christmas; görünüm; görünümler; kaplama; gardırop; egzoz; boya; koleksiyon; kozmetik -->
 
 Bir **görünüm**, geminin giydiği şeydir. Dört parçası vardır: bir **skin** (gövdenin boyası), bir **aura** (geminin çevresinde yumuşak bir parıltı ve bir ışık halkası), bir **egzoz** (motorlarının arkasındaki izin rengi ve biçimi) ve dronlarının **kaplaması**. Görünüm yalnızca gösteriş içindir: hasar, gövde ya da hız eklemez, yuva kaplamaz ve bir merminin isabet edebileceği hiçbir şeyi değiştirmez.
 
 > [!NOTE]
-> **Görünümler satın alınamaz.** Sıfırlama en yüksek rütbelere sezon görünümlerini verir ([Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Bazı görünümler bir konteyner olan [Kroma Arşivi (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)’nde bulunur, diğerlerini bir yönetici verir. Bir yönetici sana bir görünüm verdiğinde bir bildirim haber verir ve yumuşak bir zil sesi çalar; konteynerde kazandığın görünüm sonuç kartında gösterilir.
+> **Görünümler tek tek satılmaz.** [Sezon bileti](/wiki/03-Mechanics/Season-Pass.md) ücretli şeritlerinde görünümler vardır. Sıfırlama en yüksek rütbelere sezon görünümlerini verir ([Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)). Bazı görünümler bir konteyner olan [Kroma Arşivi (Chroma Archive)](/wiki/06-Items/Containers.md#chroma-archive)’nde bulunur, diğerlerini bir yönetici verir. Bir yönetici sana bir görünüm verdiğinde bir bildirim haber verir ve yumuşak bir zil sesi çalar; konteynerde kazandığın görünüm sonuç kartında gösterilir.
 
 ![Every aura effect on a standing ship (fourteen Wraiths with no trail) and every exhaust effect in flight (nine Wraiths with a trail)](../../img/wiki-img/shots/looks-effects.jpg)
 ![The Look section of the Hangar's Spaceship view: the Skin, Aura and Exhaust the ship wears, each a box that opens the Wardrobe](../../img/wiki-img/shots/looks-section.jpg)
@@ -22,7 +22,7 @@ Bir **görünüm**, geminin giydiği şeydir. Dört parçası vardır: bir **ski
 
 ## Skinler {#skins}
 
-Skin, geminin kendi gövdesinden yapılmış bir boya düzenidir: panel çizgileri, numaralar ve şeritler kalır, yalnızca renkler değişir. Tek bir **gemi modeli** içindir; aynı skini o modelden sahip olduğun her gemi ve ondan yapılmış her [tasarım](/wiki/03-Mechanics/Ship-Designs.md) giyer; dönüştürme görünümü korur. Protos gemisinin henüz skini yok; Kitefin, Ostirion ve Nomad gemilerinin bir koleksiyonu var, Montaj’da ürettiğin dört geminin ve Miyuki’nin ise on bir koleksiyonun tamamı var. Miyuki’nin bir skini beş seviyesinin hepsinde giyilir.
+Skin, geminin kendi gövdesinden yapılmış bir boya düzenidir: panel çizgileri, numaralar ve şeritler kalır, yalnızca renkler değişir. Tek bir **gemi modeli** içindir; aynı skini o modelden sahip olduğun her gemi ve ondan yapılmış her [tasarım](/wiki/03-Mechanics/Ship-Designs.md) giyer; dönüştürme görünümü korur. Protos gemisinin henüz skini yok; Kitefin, Ostirion ve Nomad gemilerinin bir koleksiyonu var, Montaj’da ürettiğin dört geminin ve Miyuki’nin ise on bir koleksiyonun tamamı var; bunlara Kış Etkinliği’nin iki koleksiyonu da sekiz geminin hepsi için eklenir (bkz. “Kış Etkinliği görünümleri”). Miyuki’nin bir skini beş seviyesinin hepsinde giyilir.
 
 Skinler bir gemiye değil, **hesabına** aittir ve [sıfırlama](/wiki/03-Mechanics/Wipe-Timeline.md) boyunca kalır; gemilerin giydiklerini giymeye devam eder.
 
@@ -48,7 +48,7 @@ Her koleksiyonun dronların için aynı renklerde bir kaplaması vardır; Master
 
 ## Aura ve egzoz {#aura-and-exhaust}
 
-Hem **aura** hem **egzoz** bir **renk** ve bir **efekt** taşır. Renk 24 renkten biridir, ikisi için de aynı liste; efekt biçimi ve hareketi belirler. Gardırop’ta her biri için bir sekme vardır.
+Hem **aura** hem **egzoz** bir **renk** ve bir **efekt** taşır. Renk 24 renkten biridir (Kış Etkinliği üç tane ekler: bkz. “Kış Etkinliği görünümleri”), ikisi için de aynı liste; efekt biçimi ve hareketi belirler. Gardırop’ta her biri için bir sekme vardır.
 
 ### 24 renk {#the-24-colours}
 
@@ -98,6 +98,19 @@ Sekiz Sıradan renk yuvayla birlikte gelir: her pilotta vardır. Ion Blue, motor
 Aura, kilitlenmeyi işaretleyen çemberin içinde kalır ve bir geminin çevresinde diğer her şeyin altına çizilir. Auranın kendi ışık halkası incedir, auranın rengini taşır ve üzerinde dolaşan parlak bir yayı vardır; kilitlenme çemberi onun dışında kalır ve sabittir. Kuyruklu yıldız, kısa kuyruklu küçük bir ışıktır.
 
 **Event Horizon**, **Accretion**, **Singularity** ve **Gravity Well**, [Kroma Arşivi](/wiki/06-Items/Containers.md#chroma-archive)’nde bulunur; dördü de mitik görünümleri arasındadır (Singularity efsanevi bir aura, ama Arşivde efsanevi sınıf yoktur).
+
+## Kış Etkinliği görünümleri {#winter-event-looks}
+
+**Kış Etkinliği**, oyunun ekibinin belirlediği zamanlarda açılır ve kapanır. Etkinlik sürerken [Kroma Arşivi](/wiki/06-Items/Containers.md#chroma-archive) iki koleksiyon daha verebilir: **Santa** ve **Evergreen**. İkisi de skin giyen sekiz geminin hepsi için yapılmıştır ve etkinliğin kendi görevleri de bunları ödül olarak verebilir. Etkinlik bitince Arşiv onları vermeyi bırakır; kazandıkların senin olarak kalır.
+
+| Koleksiyon | Gemiler | Nadirlik | Nasıl görünür |
+| :--- | :--- | :--- | :--- |
+| **Santa** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Destansı | Koyu kırmızı parçalı, sıcak kar beyazı bir gövde; altın beyazı bir parıltı ve kırmızı bir yıldız |
+| **Evergreen** | Kitefin, Ostirion, Nomad, Paragon, Storm, Ironclad, Wraith, Miyuki | Destansı | Yaprak yeşili parçalı, yeşilimsi siyah bir gövde; sıcak altın bir parıltı ve bir top dizisi |
+
+Santa’nın kırmızısı yalnızca parçalarında, Evergreen’in gövdesi ise neredeyse siyah; bu yüzden ikisi de bir korsanın kırmızı gövdesiyle ya da bir Terra destekçisinin yeşil gövdesiyle karıştırılmaz ([Renk kimlik değildir](#colour-is-not-identity)).
+
+Etkinlikle beş görünüm daha gelir ve Arşivde aynı şekilde bulunur: **Frost**, **Holly** ve **Pine** renkleri (Seyrek; bunlarla renk listesi 27’ye çıkar), **Candy** egzozu (Nadir: rengin iki tonunda birbirine dolanan iki şerit ve birkaç kıvılcım) ve **Flurry** aurası (Nadir: ince bir ışık halkası ile soluk, iki kollu bir sarmal ve yavaşça dönüp göz kırpan sekiz küçük kuyruklu yıldız).
 
 ## Gardırop {#the-wardrobe}
 

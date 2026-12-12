@@ -121,3 +121,4 @@ A new season is a new calendar. At the [Wipe](/wiki/03-Mechanics/Wipe-Timeline.m
 - The gifts, the numbers and the grace are set on the game server and may change in an update; the Calendar tab always shows the ones in force.
 - A game server from before Daily Rewards has no calendar, and the card and the tab stay hidden. An administrator can also switch the calendar off; what you collected stays collected.
 - Each new calendar is made ahead of the wipe, so the game's administrators can look at it before it starts and change a gift that is wrong.
+- The [Season Pass](/wiki/03-Mechanics/Season-Pass.md) is a separate thing: it counts the missions you fly, not the days you press Collect.

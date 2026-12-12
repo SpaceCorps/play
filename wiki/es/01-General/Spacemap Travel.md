@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 95e9602370e7a658 -->
+<!-- wiki-i18n source: 32d7a4458cae6a04 -->
 <!-- wiki-i18n title: Viajes por el mapa espacial -->
 # Viajes por el mapa espacial {#spacemap-travel}
 
@@ -54,7 +54,7 @@ Los viajes por el mapa espacial se hacen a través de **portales de salto**, o s
 
 1. **Localiza un portal**: Los portales suelen estar en las esquinas o en los bordes de un mapa.
 2. **Navegación**: Acerca tu nave a la estructura del portal.
-3. **Activación**: Pulsa **'J'** a menos de 500 unidades del portal para iniciar el salto, o haz clic en el **icono de salto** que cuelga sobre el portal. Al alcance, el icono inicia el salto igual que la tecla; fuera del alcance aparece atenuado, y un clic hace volar tu nave hasta el portal e inicia el salto cuando llegas (cualquier otra orden tuya lo cancela).
+3. **Activación**: Pulsa **'J'** (por defecto) a menos de 500 unidades del portal para iniciar el salto, o haz clic en el **icono de salto** que cuelga sobre el portal. Al alcance, el icono inicia el salto igual que la tecla; fuera del alcance aparece atenuado, y un clic hace volar tu nave hasta el portal e inicia el salto cuando llegas (cualquier otra orden tuya lo cancela).
 4. **Espera**: El salto **dura 3 segundos**. Mientras tanto se llena una barra sobre tu barra rápida («Saltando…»), y el portal brilla cada vez más a medida que se carga; los demás pilotos ven esa misma carga en el portal cuando saltas. Tu nave sigue volando, pero tienes que quedarte a menos de 500 unidades del portal hasta que se acabe el tiempo: si sales del alcance, el salto se cancela («El portal está demasiado lejos para saltar.», y la barra se vuelve roja). Volver a pulsar **'J'** mientras saltas no hace nada, salvo avisarte de ello.
 5. **Destino**: Llegarás al portal correspondiente del mapa de destino.
 

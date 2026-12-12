@@ -6,7 +6,7 @@ Forming or joining a Clan allows you to pool resources, level up shared banking,
 
 - Every clan has a **Clan Page** that any pilot of its world can open: its level, pilots, Leader, description, Discord link, requirements, combined points and boosts ([The Clan Page](#the-clan-page)). The Leader and the Co-Leaders set it up in **Management** ([Management](#management)).
 - A clan has a **world** (the founder's), takes only pilots of that world, and **the wipe disbands it with its treasury**: pay the Fleet Treasury out before the countdown ends ([the wipe](#the-wipe-disbands-every-clan)).
-- The Leader and the Co-Leaders write [posts](#clan-posts) for the whole clan, every member sees [on which map](#where-your-clan-mates-are) the others fly, the [Who is online](#who-is-online) window (key **H**) invites any pilot of your world to your group, the Leader can pay a [daily bonus](#4-daily-bonus) from the Fleet Treasury, and the [Log](#fleet-log) tab tells the clan what happened in it.
+- The Leader and the Co-Leaders write [posts](#clan-posts) for the whole clan, every member sees [on which map](#where-your-clan-mates-are) the others fly, the [Who is online](#who-is-online) window (key **H** by default) invites any pilot of your world to your group, the Leader can pay a [daily bonus](#4-daily-bonus) from the Fleet Treasury, and the [Log](#fleet-log) tab tells the clan what happened in it.
 - In flight, the **Clan** button (a pennant) in the toolbar at the top left opens the **Clan window**: the station's Clan page in a window over the game, with the same tabs, answers and buttons, and its place and size remembered (game version 0.4.21 or later; [calling a Warden](#calling-a-warden) tells what is different in flight).
 - A war ends only when the other clan agrees, and an alliance or a pact ends at once when either clan cancels it ([Diplomacy](#diplomacy)).
 - Each day your clan gets a [daily line](#daily-line): four missions done in order (kill aliens, fly a distance, sometimes bring down swarm bosses), then a [Clan Warden](#clan-wardens), a boss that you call and only your clan can hurt.
@@ -188,7 +188,7 @@ The **Skylab** column beside it shows where each pilot's [Skylab](/wiki/03-Mecha
 
 ## Who Is Online
 
-The **Who is online** button in the system toolbar (top right) or the key **H** (rebind it in Settings › Controls) opens the **Online pilots** window.
+The **Who is online** button in the system toolbar (top right) or the key **H** (by default) (rebind it in Settings › Controls) opens the **Online pilots** window.
 
 - **Who is listed.** The pilots flying in **your world** right now, not yourself: Alpha, Beta and Gamma do not meet. A pilot whose cloaked ship you cannot see is not listed or counted. The window shows at most **100** rows, your clan mates first, then the higher levels, then by name, and the true number of pilots online at the top.
 - **What a row shows.** The pilot's name, level, company, clan tag and rank symbol: what the chat and the rankings already show. Never a position, a map or the state of the ship. A **gold name** means the pilot has supported the game with Premium at some time, as in the chat; a **gold crown** after the name means his Premium is active now.
@@ -541,6 +541,10 @@ The **Log** tab, the last tab of the clan window, is the clan's own history. **O
 - **Diplomacy.** Every alliance, pact, war, cancel and request to end a war, worded from your clan's side ("Our fleet made an alliance with [TAG] Name").
 
 ---
+
+## Clan score from tournaments
+
+With the ranking switch on, a clan's **PvP score** is no longer the sum of its members' kill points. It is the clan's **tournament score** of the season, worked out from clan events alone: points for the place of each team, for the pairings it won and for every round its pilots won. The clan page shows it as **Tournament score**, and the clan leaderboard sorts by **Tournaments**. The Leader or an officer enters the clan's team in an event ([Tournaments](/wiki/03-Mechanics/Tournaments.md#clan-events)).
 
 ## Bringing a Friend
 
