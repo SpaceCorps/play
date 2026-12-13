@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-13: [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/index.md): How SpaceCorps 2027 ranks work: 24 ranks from Junior Pilot to Senior Admiral, how PvE points are earned, the places per company and the gold crown.
 - 2026-12-13: [SpaceCorps Achievements: 50 Goals, Rewards and Titles](https://play.spacecorps.tech/blog/2026-12-13-achievements/index.md): SpaceCorps 2027 achievements explained: 50 goals in 8 groups and 5 tiers, the credits each tier pays, titles, hidden goals and Steam linking, from the wiki.
 - 2026-12-12: [SpaceCorps Combat: Damage, Crits and Shields Explained](https://play.spacecorps.tech/blog/2026-12-12-combat/index.md): How combat works in SpaceCorps 2027: the damage roll, critical hits, range, shield absorbance, boss fights and repairs, all taken from the wiki.
 - 2026-12-11: [Wipe Timeline: The 30-Day Season Cycle Explained](https://play.spacecorps.tech/blog/2026-12-11-wipe-timeline/index.md): The SpaceCorps 2027 wipe timeline: the five phases of a 30-day season, what the Blackhole Eruption keeps and resets, the Wipe Point store and the caps.
