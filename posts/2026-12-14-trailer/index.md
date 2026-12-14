@@ -9,10 +9,10 @@ tags: "trailer, video"
 image: /img/blog/2026-12-14-trailer.webp
 thumb: /img/blog/2026-12-14-trailer-thumb.webp
 image_alt: "A black hole in the purple sky of a danger sector, with the words SpaceCorps 2027, free space MMO, early alpha"
-video: VIDEO_ID
+video: Mbr-jYsxyNI
 video_name: "SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)"
 video_duration: PT1M42S
-video_uploaded: 2026-12-14T21:00:00+00:00
+video_uploaded: 2026-12-14T21:30:00+01:00
 ---
 
 # SpaceCorps 2027: the new trailer
