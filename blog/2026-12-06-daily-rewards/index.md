@@ -85,8 +85,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [Pilot Skills Guide: The 19-Stat Skill Tree Explained](https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/)
 - [Your pilot record: the Stats page](https://play.spacecorps.tech/blog/2026-12-14-statistics/)
+- [Invite Friends: codes and rewards](https://play.spacecorps.tech/blog/2026-12-14-invite-friends/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
 - [SpaceCorps Achievements: 50 Goals, Rewards and Titles](https://play.spacecorps.tech/blog/2026-12-13-achievements/)
-- [Wipe Timeline: The 30-Day Season Cycle Explained](https://play.spacecorps.tech/blog/2026-12-11-wipe-timeline/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

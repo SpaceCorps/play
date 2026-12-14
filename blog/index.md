@@ -3,6 +3,7 @@
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
 - 2026-12-14: [Your pilot record: the Stats page](https://play.spacecorps.tech/blog/2026-12-14-statistics/index.md): What the SpaceCorps stats page shows: this wipe, total and past wipes, how honor is counted, Sector Intel, the Hall of Fame and the private Logbook diary.
+- 2026-12-14: [Invite Friends: codes and rewards](https://play.spacecorps.tech/blog/2026-12-14-invite-friends/index.md): How invite friends works in SpaceCorps 2027: your one invite code, the starter pack a new pilot gets, the 2,500 Thulium reward and the four milestones.
 - 2026-12-13: [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/index.md): How SpaceCorps 2027 ranks work: 24 ranks from Junior Pilot to Senior Admiral, how PvE points are earned, the places per company and the gold crown.
 - 2026-12-13: [SpaceCorps Achievements: 50 Goals, Rewards and Titles](https://play.spacecorps.tech/blog/2026-12-13-achievements/index.md): SpaceCorps 2027 achievements explained: 50 goals in 8 groups and 5 tiers, the credits each tier pays, titles, hidden goals and Steam linking, from the wiki.
 - 2026-12-12: [SpaceCorps Combat: Damage, Crits and Shields Explained](https://play.spacecorps.tech/blog/2026-12-12-combat/index.md): How combat works in SpaceCorps 2027: the damage roll, critical hits, range, shield absorbance, boss fights and repairs, all taken from the wiki.
