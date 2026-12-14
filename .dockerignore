@@ -1,7 +1,6 @@
 .git
 .github
 .pytest_cache
-scripts
 Dockerfile
 .dockerignore
 README.md

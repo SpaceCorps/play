@@ -37,4 +37,12 @@ jobs:
           for p in /release.json /llms.txt /sitemap.xml /robots.txt /privacy/ /terms/ /status/ /premium/ /blog/2026-12-06-space-mmo-comparison/ /blog/2026-12-06-spacecorps-vs-darkorbit/ /wiki.html /patchnotes-v0.5.14.html; do
             test "$(curl -s -o /dev/null -w '%{http_code}' $B$p)" = "200" || { echo "FAIL $p"; exit 1; }
           done
+          # What scripts/build-site.py makes.
+          for p in /blog/page/2/ /blog/2026-12-14-how-to-play/ /blog/2026-12-14-clan-dungeons/ /wiki/dungeons/ /wiki/de/dungeons/ /sitemap-wiki.xml; do
+            test "$(curl -s -o /dev/null -w '%{http_code}' $B$p)" = "200" || { echo "FAIL $p"; exit 1; }
+          done
+          curl -fsS -D - -o /dev/null "$B/wiki.html?article=protos" | grep -qi '^link: .*/wiki/protos/>; rel="canonical"'
+          curl -fsS -D - -o /dev/null "$B/wiki.html?lang=de&article=protos" | grep -qi '^link: .*/wiki/de/protos/>; rel="canonical"'
+          curl -fsS -D - -o /dev/null $B/wiki.html | grep -qi '^link: .*/wiki.html>; rel="canonical"'
+          curl -fsS -D - -o /dev/null $B/patchnotes.md | grep -qi '^x-robots-tag: noindex'
           docker rm -f site

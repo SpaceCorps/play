@@ -35,6 +35,10 @@
 		redir https://play.spacecorps.tech{uri} permanent
 	}
 
+	# The blog list's first page is /blog/ (scripts/build-site.py makes /blog/page/2/ and on).
+	redir /blog/page/1 /blog/ permanent
+	redir /blog/page/1/ /blog/ permanent
+
 	# Markdown for agents. The twin of a page: / -> /index.md, /about/ -> /about/index.md,
 	# /patchnotes.html -> /patchnotes.md, /patchnotes-v0.5.14.html -> /patchnotes/v0.5.14.md. It is served
 	#  - to a request with Accept: text/markdown (Vary: Accept), or to an AI agent that fetches for a person
@@ -65,6 +69,7 @@
 	@html_md path_regexp html_md ^(.+)\.html\.md$
 	handle @html_md {
 		rewrite * {re.html_md.1}.md
+		header X-Robots-Tag noindex
 		import markdown_response
 	}
 
@@ -76,7 +81,23 @@
 		header @json Content-Type "application/json; charset=utf-8"
 		@md path *.md
 		header @md Content-Type "text/markdown; charset=utf-8"
+		header @md X-Robots-Tag noindex
 		file_server
+	}
+
+	# The one-page wiki answers every article at one file (wiki.html?article=<slug>&lang=<code>), so its
+	# canonical address is a header: the article's own page (scripts/build-site.py), else wiki.html.
+	@wiki_en {
+		path /wiki.html
+		expression `{query.article}.matches('^[a-z0-9-]+$') && !{query.lang}.matches('^(de|es|fr|it|hu|pt-BR|sv|ru|ja|ko|zh-CN|tr)$')`
+	}
+	@wiki_lang {
+		path /wiki.html
+		expression `{query.article}.matches('^[a-z0-9-]+$') && {query.lang}.matches('^(de|es|fr|it|hu|pt-BR|sv|ru|ja|ko|zh-CN|tr)$')`
+	}
+	@wiki_home {
+		path /wiki.html
+		expression `!{query.article}.matches('^[a-z0-9-]+$')`
 	}
 
 	handle {
@@ -85,10 +106,26 @@
 		import static_headers
 		header +Vary User-Agent
 
+		# Deferred, so that they are added after the Link header of static_headers is set.
+		header @wiki_en {
+			+Link "<https://play.spacecorps.tech/wiki/{query.article}/>; rel=\"canonical\""
+			defer
+		}
+		header @wiki_lang {
+			+Link "<https://play.spacecorps.tech/wiki/{query.lang}/{query.article}/>; rel=\"canonical\""
+			defer
+		}
+		header @wiki_home {
+			+Link "<https://play.spacecorps.tech/wiki.html>; rel=\"canonical\""
+			defer
+		}
+
 		@text path *.txt
 		header @text Content-Type "text/plain; charset=utf-8"
 		@md path *.md
 		header @md Content-Type "text/markdown; charset=utf-8"
+		# The Markdown twins are for agents; the pages are what search engines should list.
+		header @md X-Robots-Tag noindex
 		@json path /release.json /web.json /patchnotes.json /wiki.json
 		header @json Access-Control-Allow-Origin *
 

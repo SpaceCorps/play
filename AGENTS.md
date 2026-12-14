@@ -2,9 +2,14 @@
 
 ## The blog
 
-`blog/` holds two kinds of posts:
+The served site is built from this repository at image build time (`scripts/build-site.py`, run by the
+Dockerfile): blog pagination, wiki article pages, sitemap clean-up. Change those there, not in the
+generated files.
+
+`blog/` holds the daily posts; hand-written posts live in `posts/`, out of the daily job's reach:
 
 - **Daily posts**, written by the daily blog job, which also rewrites `blog/index.html`, `blog/index.md`, `blog/feed.xml` and the `daily:begin`/`daily:end` block of `sitemap.xml`.
-- **Comparison posts** (`blog/*-spacecorps-vs-*/`, `blog/*-space-mmo-comparison/`), written by hand. Their front matter says `series: "compare"`. Never delete or regenerate them from the daily job.
+- **Hand-written posts** (`posts/<slug>/index.md`, pictures in `posts/img/`): the comparisons (`series: "compare"`) and the video guides (`series: "guide"`). `scripts/build-blog-compare.py` turns them into `blog/<slug>/`; the image build runs it, so never delete or edit their copies under `blog/`.
 
-**After any change to the blog index or feed, the daily job included, run `python3 scripts/build-blog-compare.py`** and commit what it changes. It puts the comparison posts back into the blog index and feed by date (it is idempotent) and keeps their sitemap block. Without it, a daily run drops them from the blog's list and RSS feed (the pages themselves stay online).
+The image build puts the hand-written posts back into the blog index, the feed and the sitemap by date,
+so the daily job has no extra step to run.
