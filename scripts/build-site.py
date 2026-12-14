@@ -123,7 +123,7 @@ def home_pass(out, cards):
         title = re.search(r"<strong>(.*?)</strong>", card, re.S).group(1)
         date = re.search(r"<small>(\d{4}-\d\d-\d\d)", card).group(1)
         items.append(f'<li><a href="{href}">{title}</a> <small><time datetime="{date}">{date}</time></small></li>')
-    section = ('<section lang="en" aria-labelledby="from-the-blog" style="max-width:var(--page);margin:0 auto 56px;'
+    section = ('<section lang="en" aria-labelledby="from-the-blog" style="max-width:var(--page);margin:40px auto 56px;'
                'padding:0 var(--gutter)"><h2 id="from-the-blog">From the blog</h2><ul style="line-height:2">'
                + "".join(items) + '</ul><p><a href="blog/">All posts</a></p></section>\n')
     text = must(r"</main>", section + "</main>", read(path), "</main> of index.html")
@@ -217,8 +217,13 @@ def wiki_pass(out):
         packs[lang["code"]] = json.loads(read(os.path.join(out, lang["catalog"])))
     names = {lang["code"]: lang["name"] for lang in data["languages"]}
     names["en"] = "English"
+    names.update({k: "Türkçe" for k, v in names.items() if k == "tr" and v == "tr"})
     shell = read(os.path.join(out, "wiki.html"))
     style = "".join(re.findall(r"<style>(.*?)</style>", shell, re.S))
+    # An article page has no top bar and no script: the list does not stick, and on a narrow screen
+    # it follows the article.
+    style += (".wiki-sidebar { position: static; max-height: none; }\n.wiki-top { margin-bottom: 20px; }\n"
+              "@media (max-width: 900px) { .wiki-layout .wiki-sidebar { order: 2; } }\n")
     write(os.path.join(out, "wiki", "article.css"), style)
     order = [s for c in data["categories"] for s in c["article_slugs"] if s in english]
     urls = []
@@ -281,7 +286,7 @@ def wiki_pass(out):
 </head>
 <body>
 <main class="wiki-container">
-<p><a href="/">SpaceCorps 2027</a> · <a href="/wiki.html#{slug}">Wiki with search</a> · <a href="/blog/">Blog</a></p>
+<p class="wiki-top"><a href="/">SpaceCorps 2027</a> · <a href="/wiki.html#{slug}">Wiki with search</a> · <a href="/blog/">Blog</a></p>
 <div class="wiki-layout">
 <aside class="wiki-sidebar" aria-label="Wiki articles">{nav}</aside>
 <article class="wiki-article-card">

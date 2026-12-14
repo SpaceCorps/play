@@ -435,7 +435,7 @@ def merge_index(posts):
     entries = []
     for s, m in posts:
         thumb = abs_url(m.get("thumb", m["image"]))
-        entries.append((m["date"], f'<a class="card" href="{post_url(s)}"><img loading="lazy" src="{esc(thumb)}" '
+        entries.append((m["date"], f'<a class="card" href="{post_url(s)}"><img loading="lazy" width="640" height="360" src="{esc(thumb)}" '
                         f'alt="{esc(m["image_alt"])}"><div><strong>{esc(m["title"])}</strong><br><small>{m["date"]}</small></div></a>'))
     text = insert_by_date(text, entries, r'<a class="card" href="[^"]+">.*?</a>',
                           lambda h: re.search(r"<small>(\d{4}-\d\d-\d\d)", h).group(1))
