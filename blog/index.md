@@ -3,6 +3,7 @@
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
 - 2026-12-15: [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/index.md): How SpaceCorps solo gates work: spin the Energy Materializer for gate parts, the pity guarantee, the five arenas, bosses, lives and what a clear pays.
+- 2026-12-15: [Company pilots: your allies and the Company page](https://play.spacecorps.tech/blog/2026-12-15-company-pilots/index.md): SpaceCorps company pilots explained: the NPC squads on every company sector, what they hunt, the repair ships at base, and how the Company page changes sides.
 - 2026-12-14: [Clan dungeons in SpaceCorps 2027: maze, loot zones, Warlord](https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/index.md): How clan dungeons work in SpaceCorps 2027, with a video of the LAG clan's run: party size, stages, the maze, loot zones, the boss room, the Warlord and the pay.
 - 2026-12-14: [How to play SpaceCorps 2027: a beginner tutorial](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/index.md): A beginner guide to SpaceCorps 2027 with a 24-minute video: worlds and companies, flying, settings, the hangar, quests, equipment, the Skylab, combat and the season.
 - 2026-12-14: [SpaceCorps 2027: the new trailer](https://play.spacecorps.tech/blog/2026-12-14-trailer/index.md): The SpaceCorps 2027 trailer: clan dungeons, ship abilities, a Skylab built from nothing, module builds, play styles, pilot skills, seasons and the Deep Void.

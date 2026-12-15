@@ -102,9 +102,9 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 ## More from the blog
 
 - [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/)
+- [Company pilots: your allies and the Company page](https://play.spacecorps.tech/blog/2026-12-15-company-pilots/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
 - [SpaceCorps Combat: Damage, Crits and Shields Explained](https://play.spacecorps.tech/blog/2026-12-12-combat/)
 - [Wipe Timeline: The 30-Day Season Cycle Explained](https://play.spacecorps.tech/blog/2026-12-11-wipe-timeline/)
-- [P.E.T. Guide: Cradle, Station, Retriever and Mole](https://play.spacecorps.tech/blog/2026-12-09-pets/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
