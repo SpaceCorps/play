@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps ship builds: plan a loadout | SpaceCorps 2027</title>
+<meta name="description" content="How SpaceCorps ship builds work: 15 presets, the editor, the full cost with what you own taken off, import, export and sharing a loadout as text."><meta name="keywords" content="SpaceCorps ship builds, ship loadout planner, SpaceCorps 2027, build presets, space MMORPG loadout, share a build, Library Builds, Early Access">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/blog/2026-12-16-builds/">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/blog/2026-12-16-builds/index.md">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 · Blog" href="https://play.spacecorps.tech/blog/feed.xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
+<meta property="og:site_name" content="SpaceCorps 2027"><meta property="og:title" content="SpaceCorps ship builds: plan a loadout | SpaceCorps 2027"><meta property="og:description" content="How SpaceCorps ship builds work: 15 presets, the editor, the full cost with what you own taken off, import, export and sharing a loadout as text.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://play.spacecorps.tech/blog/2026-12-16-builds/"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2026-12-16">
+<meta property="og:image" content="https://play.spacecorps.tech/img/blog/2026-12-16-builds-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Builds page of SpaceCorps 2027 with the Scrap Hunter preset open, an Ostirion loadout of three lasers, generators, two extras and drones laid out in slots, and the list of presets from Early to Late on the left"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://play.spacecorps.tech/img/blog/2026-12-16-builds-og.jpg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SpaceCorps ship builds: plan a loadout", "description": "How SpaceCorps ship builds work: 15 presets, the editor, the full cost with what you own taken off, import, export and sharing a loadout as text.", "image": ["https://play.spacecorps.tech/img/blog/2026-12-16-builds.webp"], "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "publisher": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "mainEntityOfPage": "https://play.spacecorps.tech/blog/2026-12-16-builds/", "wordCount": 1722, "inLanguage": "en", "keywords": "SpaceCorps ship builds, ship loadout planner, SpaceCorps 2027, build presets, space MMORPG loadout, share a build, Library Builds, Early Access", "about": {"@type": "VideoGame", "name": "SpaceCorps 2027", "url": "https://play.spacecorps.tech/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SpaceCorps 2027", "item": "https://play.spacecorps.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://play.spacecorps.tech/blog/"}, {"@type": "ListItem", "position": 3, "name": "SpaceCorps ship builds: plan a loadout", "item": "https://play.spacecorps.tech/blog/2026-12-16-builds/"}]}</script>
+<style>
+  :root { --bg:#141312; --fg:#e8e4de; --muted:#9c9689; --card:#1d1b19; --border:#332f2b; --accent:#e5a93c; --accent-hover:#f3be5d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:24px; line-height:1.7; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1000px; margin:0 auto; }
+  article { max-width:760px; margin:0 auto; }
+  .back { display:inline-block; margin-bottom:20px; font-size:.95rem; }
+  h1 { font-size:2rem; line-height:1.25; font-weight:700; margin:20px 0 12px; }
+  h2 { font-size:1.4rem; line-height:1.3; margin:40px 0 12px; color:var(--accent); }
+  h3 { font-size:1.12rem; margin:28px 0 8px; }
+  p, li, blockquote { color:#c9c4bb; margin-bottom:14px; }
+  ul, ol { padding-left:24px; margin-bottom:14px; } strong { color:var(--fg); }
+  blockquote { border-left:3px solid var(--accent); padding-left:14px; }
+  code { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:1px 5px; font-size:.92em; }
+  a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-hover); text-decoration:underline; }
+  figure { margin:0 0 32px; } figcaption { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  .hero { width:100%; border-radius:12px; border:1px solid var(--border); background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+  .toc { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin:0 0 32px; }
+  .toc strong { display:block; margin-bottom:6px; } .toc ol { margin:0; } .toc li { margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-top:20px; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; color:var(--fg); }
+  .card:hover { border-color:var(--accent); text-decoration:none; } .card img { width:100%; }
+  .card div { padding:12px 14px; } .card small { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
+  .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
+  .related ul { padding-left:20px; }
+  .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
+  .btn { background:var(--accent); color:#1a1306; padding:9px 18px; border-radius:8px; font-weight:600; } .btn:hover { background:var(--accent-hover); text-decoration:none; color:#1a1306; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  footer p { font-size:.85rem; margin-top:32px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="container">
+  <a class="back" href="https://play.spacecorps.tech/">&larr; SpaceCorps 2027</a>
+<article itemscope itemtype="https://schema.org/Article"><h1 itemprop="headline">SpaceCorps ship builds: plan a loadout</h1><div class="meta"><time datetime="2026-12-16">2026-12-16</time> · 8 min read</div><div class="tags"><span>ui</span><span>ships</span></div><figure><img class="hero" src="https://play.spacecorps.tech/img/blog/2026-12-16-builds.webp" width="1600" height="900" alt="The Builds page of SpaceCorps 2027 with the Scrap Hunter preset open, an Ostirion loadout of three lasers, generators, two extras and drones laid out in slots, and the list of presets from Early to Late on the left" fetchpriority="high"><figcaption>The Builds page of SpaceCorps 2027 with the Scrap Hunter preset open, an Ostirion loadout of three lasers, generators, two extras and drones laid out in slots, and the list of presets from Early to Late on the left</figcaption></figure><nav class="toc" aria-label="Contents"><strong>In this post</strong><ol><li><a href="#what-are-ship-builds-in-spacecorps">What are ship builds in SpaceCorps?</a></li><li><a href="#where-do-i-find-the-builds-page">Where do I find the Builds page?</a></li><li><a href="#what-are-the-15-presets">What are the 15 presets?</a></li><li><a href="#how-do-i-edit-a-ship-build">How do I edit a ship build?</a></li><li><a href="#what-do-the-stats-and-the-cost-show">What do the stats and the cost show?</a></li><li><a href="#how-do-i-import-save-and-share-a-build">How do I import, save and share a build?</a></li><li><a href="#why-plan-a-ship-before-you-buy-it">Why plan a ship before you buy it?</a></li><li><a href="#watch-it">Watch it</a></li><li><a href="#questions-pilots-ask">Questions pilots ask</a></li><li><a href="#see-it-yourself">See it yourself</a></li></ol></nav><p>SpaceCorps ship builds are loadouts you can plan, price and share before you fit a single part. The screenshot shows the Builds page in the Library with the Scrap Hunter preset open: an Ostirion with three Quantum Laser IIs, light shields, two Engine Is and two armed Slave Drones, laid out slot by slot, with the presets from Early to Late in the list on the left.</p>
+<p>The facts below come from the <a href="https://play.spacecorps.tech/wiki/01-General/Recipe-Book.md">Recipe Book and Builds wiki article</a> and the notes of <a href="https://play.spacecorps.tech/patchnotes-v0.4.21.html">version 0.4.21</a>, which brought the page. SpaceCorps 2027 is in Early Access, so details can still change.</p>
+<h2 id="what-are-ship-builds-in-spacecorps">What are ship builds in SpaceCorps?</h2>
+<p>A build is the loadout of one ship, written as item names so that it means the same on every server. It holds the ship, the lasers with their amps, the shields, engines and Adaptive Cores with their cells and thrusters, the extras, the pieces in the ability slots, the hull plates, the drones with what they carry, a formation, and the ammo and rockets to carry. It also has a name, a note, a stage (Early, Mid or Late) and an archetype.</p>
+<p>Think of it as a recipe card for a ship. The idea is old in games, often called a <a href="https://en.wikipedia.org/wiki/Loadout">loadout</a>, but here the card is also a shopping list: the page works out what the whole thing costs.</p>
+<h2 id="where-do-i-find-the-builds-page">Where do I find the Builds page?</h2>
+<p>Open the station menu and choose <strong>Library</strong>, then <strong>Builds</strong>. It sits under the Wiki and next to the <a href="https://play.spacecorps.tech/blog/2026-12-06-recipe-book/">Recipe Book</a>, which answers the same question for a single item. The Library is the planning side of the game: nothing you do there changes your ship or your inventory.</p>
+<p>The list on the left has the presets by stage, then My builds, New build and Import. Pick a build and you see its board, its stats and its cost. In a narrow window the list becomes a row of tabs.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/builds-2.webp" alt="The list of builds: presets by stage, Early, Mid and Late, each with its ship and a rough price" loading="lazy"><figcaption>The list of builds: presets by stage, Early, Mid and Late, each with its ship and a rough price</figcaption></figure>
+<h2 id="what-are-the-15-presets">What are the 15 presets?</h2>
+<p>Fifteen builds are ready to use. There are three stages of the game, Early, Mid and Late, and five kinds in each:</p>
+<ul><li><strong>Farming</strong> gets the most kills for what it costs.</li><li><strong>Defense</strong> has the biggest shield and the fastest regeneration.</li><li><strong>Offense</strong> has the most damage and penetration.</li><li><strong>Situative</strong> picks its fights with cloaking, jumping and speed.</li><li><strong>Tank</strong> has the most hull and shield together.</li></ul>
+<p>The patch notes call this a first set that will be tuned in later releases, so treat the presets as a starting point and not as a verdict. A preset cannot be changed. <strong>Edit a copy</strong> opens it as your own draft, and <strong>Add to My builds</strong> keeps it exactly as it is. Each row shows a rough price worked out from the recipes as you look, which is why the numbers follow the game when a price changes.</p>
+<h2 id="how-do-i-edit-a-ship-build">How do I edit a ship build?</h2>
+<p>A build is drawn like a Hangar: lasers, generators, extras, abilities, plates and drones, then the Extra Slots CPU level, a formation and the ammo and rockets to carry. The second picture shows that board for the preset in the main screenshot.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/builds-3.webp" alt="The board of the Scrap Hunter build: lasers 3 of 5, generators 7 of 9, extras 2 of 2 and drones, with the action buttons above" loading="lazy"><figcaption>The board of the Scrap Hunter build: lasers 3 of 5, generators 7 of 9, extras 2 of 2 and drones, with the action buttons above</figcaption></figure>
+<p>Click an empty slot and a list shows only what fits it, with its price or the way to get it. Click a piece to replace it, add a module or remove it. A drone carries a laser or a shield core. If you change the ship, the pieces that still fit stay and the rest are listed as kept off, so you never lose track of what did not make the move.</p>
+<p>Give the build a name, a stage, an archetype and a note, then Save, Save as copy, Delete or Close. Close asks first when changes are not saved. The slots follow the real ones: the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Hangar.md">Hangar</a> explains them, and so do the articles on <a href="https://play.spacecorps.tech/wiki/06-Items/Extras.md">extras</a>, <a href="https://play.spacecorps.tech/wiki/06-Items/Hull-Plating.md">hull plating</a> and <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Drones.md">drones</a>.</p>
+<h2 id="what-do-the-stats-and-the-cost-show">What do the stats and the cost show?</h2>
+<p>Under the board is the Hangar&#x27;s own stat card: hitpoints, damage, range, critical chance, shields and their recharge, absorbance, speed, the shield and speed bonuses and penetration. The server works the numbers out with the same code as your Hangar, for a build that is not fitted on any ship. Two switches set the Forge tier and the drone level the numbers assume. Formations work in flight, so they are listed as text and are not counted, and nor are boosters or your own <a href="https://play.spacecorps.tech/wiki/06-Items/Forge.md">Forge</a> tiers.</p>
+<p>The cost has four blocks:</p>
+<ul><li><strong>Totals</strong>: Credits, Thulium, Dark Matter and every raw item with what you need, have and miss, plus the times. &quot;You still need&quot; is what is left once what you own is taken off.</li><li><strong>Where the money goes</strong>: every part, the dearest first.</li><li><strong>Steps</strong>: research, get, buy, press and craft, in order, for the whole build.</li><li><strong>Before you start</strong>: what is not a part, such as Extra Slots CPU levels, the research of hull plate slots, drones you still have to buy and the Skylab Core level the Forgery needs.</li></ul>
+<p>Three switches change the sum: Count what I own (on by default), Include what is fitted (off) and Include ammo and rockets (off, because they are used up again and again and so are not the price of the build). Switch the first one off to see what a build costs from nothing, for example before a new season.</p>
+<h2 id="how-do-i-import-save-and-share-a-build">How do I import, save and share a build?</h2>
+<p><strong>Import</strong> opens a sheet with three doors: paste the text of a build, use Paste from clipboard, or pick a file from the exports folder of the game&#x27;s data folder. You see what comes in before anything is saved, and the game says exactly what it could not import: an item that is not in this game, a piece that does not go in its place, more pieces than the ship has slots, or a build made by a newer game. &quot;Imported without changes&quot; means all of it came in.</p>
+<p>You can import the loadout of one of your own ships, in either configuration, as a build you can edit. Forge tiers, enchant rolls, drone levels, boosters, the P.E.T., the look of your ship and the other Hangar configuration are not part of a build, so import the other configuration as a second build if you want it.</p>
+<p>My builds are saved on your account, on the server and not on your computer, so they follow you to any computer. You can keep up to 50. The patch notes add that the season wipe keeps them, which the <a href="https://play.spacecorps.tech/blog/2026-12-11-wipe-timeline/">wipe timeline post</a> explains in full. A saved build holds only item names, a few labels and the name and note you typed, and no other pilot can see it.</p>
+<p>To give one to a friend, press <strong>Export</strong>. The sheet shows the build as text in <a href="https://en.wikipedia.org/wiki/JSON">JSON</a> form. Copy it into a chat, or Save to file, which writes a file into the exports folder and never overwrites an older one. The text holds the item names, the ship and the build&#x27;s name and note, and nothing of your account.</p>
+<h2 id="why-plan-a-ship-before-you-buy-it">Why plan a ship before you buy it?</h2>
+<p>Two ships can share a name and still be very different purchases. The <a href="https://play.spacecorps.tech/blog/2026-12-06-nomad/">Nomad</a> and the <a href="https://play.spacecorps.tech/blog/2026-12-05-storm/">Storm</a> are both ships you can fit for a role, and a build tells you in advance which parts you are missing. The wiki suggests three habits:</p>
+<ol><li>Start from a preset: Edit a copy, swap one part, and the stats and the cost follow.</li><li>Count from nothing by switching Count what I own off, then back on to see what is left.</li><li>Read the <a href="https://play.spacecorps.tech/wiki/06-Items/Item-Trees.md">Item Trees</a> as well, which show every kind of item side by side.</li></ol>
+<p>Parts you lack can often be bought from other pilots: see the <a href="https://play.spacecorps.tech/blog/2026-12-06-auction/">Auction post</a>.</p>
+<h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
+<p>The <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 story page</a> on the main site tells where the game comes from.</p>
+<h2 id="questions-pilots-ask">Questions pilots ask</h2>
+<h3 id="does-a-build-change-my-ship">Does a build change my ship?</h3>
+<p>No. The Builds page is a planner. It does not fit anything, spend anything or touch your inventory. To change a ship you use the Hangar.</p>
+<h3 id="how-many-builds-can-i-keep">How many builds can I keep?</h3>
+<p>Up to 50 on your account. When the list is full, the page asks you to delete one before you can save another.</p>
+<h3 id="can-other-pilots-see-my-builds">Can other pilots see my builds?</h3>
+<p>No. A saved build is private to your account. You share one on purpose, by exporting it as text or as a file and giving it to a friend.</p>
+<h2 id="see-it-yourself">See it yourself</h2>
+<p>SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. Download the game from the <a href="https://play.spacecorps.tech/">play site</a>, open Library then Builds and press Edit a copy on a preset. Tell us on <a href="https://discord.gg/VjW67tkrTb">Discord</a> which build you would share first. The <a href="https://play.spacecorps.tech/blog/">blog index</a> lists more features, and the <a href="https://space3d.dev/">Space3d engine</a> draws the game.</p><aside class="related"><h2>More from the blog</h2><ul><li><a href="https://play.spacecorps.tech/blog/2026-12-15-company-pilots/">Company pilots: your allies and the Company page</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-14-statistics/">Your pilot record: the Stats page</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-14-invite-friends/">Invite Friends: codes and rewards</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-11-ship-designs/">Ship Designs in SpaceCorps 2027: 13 Conversions</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/">Pilot Skills Guide: The 19-Stat Skill Tree Explained</a></li></ul></aside><div class="cta"><a class="btn" href="https://play.spacecorps.tech/">Play SpaceCorps 2027 free</a><a class="btn alt" href="https://discord.gg/VjW67tkrTb">Join the Discord</a></div><p><a href="https://play.spacecorps.tech/blog/2026-12-15-solo-gates/">&larr; Older</a> &nbsp; <a href="https://play.spacecorps.tech/blog/">All posts</a></p></article>
+  <footer><p>Every picture is a real frame from the game, rendered headless by the game's own client. SpaceCorps 2027 is in Early Access.</p></footer>
+</main>
+</body>
+</html>
