@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Bahía de módulos -->
 # Bahía de módulos {#module-bay}
 
@@ -64,9 +64,9 @@ Tus módulos libres aparecen junto a la cuadrícula.
 
 Un módulo solo cabe en celdas abiertas que ningún otro módulo cubra. El juego marca en rojo dónde no puede ir. Haz clic en un módulo instalado para usar **Mover** o **Sacar**.
 
-Un módulo está en una sola cuadrícula a la vez. Para usarlo en otro tipo de nave, sácalo antes. Puedes instalar tantas copias de un módulo como tengas y te quepan, cada una con todo su valor. Un módulo en el Alijo de Transporte no se puede instalar. En el inventario del Hangar, un módulo que está en una cuadrícula lleva una marca de cuadrícula. Mientras esté ahí, no se puede tirar, gastar al combinar en la Forja ni guardar en el Alijo de Transporte.
+Un módulo está en una sola cuadrícula a la vez. Para usarlo en otro tipo de nave, sácalo antes. Puedes instalar tantas copias de un módulo como tengas y te quepan, pero cuando las copias de un módulo suman más de +20 %, cada copia más cuenta menos (consulta [Muchas copias de un módulo](#many-copies)). Un módulo en el Alijo de Transporte no se puede instalar. En el inventario del Hangar, un módulo que está en una cuadrícula lleva una marca de cuadrícula. Mientras esté ahí, no se puede tirar, gastar al combinar en la Forja ni guardar en el Alijo de Transporte.
 
-## Los quince módulos {#the-fifteen-modules}
+## Los catorce módulos {#the-fourteen-modules}
 
 Hay cuatro clases de módulo: **Casco**, **Arma**, **Propulsor** y **Relé**. Cada módulo tiene una forma. Su bonificación es la bonificación por celda, por su número de celdas, por el factor de su forma. Las formas incómodas son más difíciles de colocar y tienen un factor mayor.
 
@@ -79,16 +79,28 @@ Hay cuatro clases de módulo: **Casco**, **Arma**, **Propulsor** y **Relé**. Ca
 | Focus Lens | Arma | L (4) | 1,35 | +1,5 % de daño láser |
 | Crit Coil | Arma | S (4) | 1,5 | +1 % de probabilidad de crítico |
 | Penetrator | Arma | Línea (3) | 1,15 | +1,5 % de penetración de escudo |
-| Ion Coupler | Arma | Dominó (2) | 1,1 | 3 % del daño láser como daño iónico |
 | Drive Line | Propulsor | Línea (3) | 1,15 | +2 % de velocidad |
 | Loop Engine | Propulsor | T (4) | 1,4 | -2 % de recarga de habilidades |
 | Evasion Fin | Propulsor | Esquina (3) | 1,2 | +0,8 % de esquiva |
 | Flux Cell | Relé | O (4) | 1,25 | +8 de Flux máximo |
 | Mender | Relé | S (4) | 1,5 | +4 % de curación realizada |
 | Regen Coil | Relé | Dominó (2) | 1,1 | +0,3 Flux por segundo |
-| Aura Bar | Relé | I (4) | 1,25 | tu grupo regenera 0,25 % de escudo por segundo |
+| Aura Bar | Relé | I (4) | 1,25 | las naves de tu grupo a menos de 800 unidades regeneran 0,25 % de escudo por segundo |
 
 Un Plating Bar, por ejemplo, da 2 % x 4 x 1,25 = 10 % de casco máximo. La lista **Efectos** junto a la cuadrícula suma todo lo instalado.
+
+El **Aura Bar** es un módulo de grupo. Cada nave de tu grupo a menos de 800 unidades de tu nave, la tuya también, regenera cada segundo esa parte de su propio escudo máximo, también en combate. Los Aura Bar de una misma nave se suman, pero las auras de pilotos distintos no: una nave solo recibe el aura más fuerte a su alcance, así que diez pilotos con Aura Bar dan a un grupo un aura, no diez. Cada Aura Bar adicional sigue sumando algo, pero cada vez menos: los primeros 2,5 % por segundo cuentan enteros, de lo que queda entre 2,5 % y 5 % por segundo cuenta el 50 %, y de lo que queda por encima de 5 % por segundo cuenta el 25 %. La bonificación de una fila completa se aplica antes, así que una fila completa sigue valiendo la pena. Lo mismo vale en las partidas de Arena y Ranked, donde una nave sola en su equipo recibe su propia aura.
+
+## Muchas copias de un módulo {#many-copies}
+
+Las copias de un módulo cuentan por completo hasta **+20 %** (20 puntos en probabilidad de crítico y esquiva). Es la suma de todas las copias, después de las celdas, el factor de forma, las filas completas y la Forja. Por encima de +20 %, cada copia más aporta menos y menos, y la suma es como máximo **+30 %**. Una reducción cuenta igual por su tamaño: la reducción de recarga del Loop Engine nunca pasa de -30 %.
+
+Por ejemplo, cuatro Plating Bar suman +40 % de casco máximo y tu nave recibe +28,6 %. Pongas las que pongas, la suma nunca pasa de +30 %.
+
+- La lista **Efectos** junto a la cuadrícula muestra el número que tu nave recibe de verdad. Una línea termina en «(limitado)» cuando las copias de un módulo detrás de ella superan +20 %.
+- Los módulos distintos se siguen sumando. La capacidad de escudo es la única bonificación que dan dos módulos (Shield Block y Shield Pip), así que juntos pueden llegar a casi +60 %.
+- El Flux Cell y el Regen Coil dan una cantidad de Flux, así que se miden contra la base de la nave: 100 de Flux más una bonificación del tipo de nave (un Wraith tiene 125) para el Flux Cell, y 2 de Flux por segundo para el Regen Coil. Hasta +20 % de esa base cuenta por completo y la suma es como máximo +30 % de ella; lo que suman los atributos de tu piloto va aparte. Un solo Flux Cell en un Wraith (+40 de Flux) ya cuenta como +33,7 de Flux.
+- El Aura Bar da un ritmo propio y esta regla no lo toca.
 
 ## Filas completas {#full-rows}
 
@@ -96,9 +108,10 @@ Una fila está **completa** cuando todas sus celdas, sin contar las rocas, está
 
 - Una fila completa da **+10 %** a cada módulo que hay en ella.
 - Si todos los módulos de la fila completa son de una misma clase, da **+20 %** en su lugar.
+- Una fila completa que tiene una roca solo da la **mitad** de eso: **+5 %**, o **+10 %** si todos sus módulos son de una misma clase. Con una roca o con varias, es la misma mitad.
 - Un módulo que está en varias filas completas recibe la mejor de ellas, una sola vez.
 
-El Plating Bar de arriba, en una fila completa de módulos de casco, da 12 % de casco máximo.
+El Plating Bar de arriba, en una fila completa de módulos de casco sin ninguna roca, da 12 % de casco máximo. En una fila completa con una roca da 11 %.
 
 ## Estilo de juego {#play-style}
 

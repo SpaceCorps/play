@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.s -->
 # P.E.T.s {#pets}
 
@@ -74,15 +74,15 @@ Ocho de los diez solo dan bonificaciones. El Retriever y el Mole también trabaj
 
 ## Bonificaciones y niveles {#boosts-and-levels}
 
-Un P.E.T. llega hasta el nivel **20**. Cada nivel suma **0,2 puntos** a cada una de sus bonificaciones (una bonificación de vida del 2 % es el 2,2 % en el nivel 1 y el 6 % en el nivel 20); la Suerte sube 0,06 puntos por nivel, para que cinco P.E.T.s de Suerte queden bajo el tope de la Tienda de temporada. Una bonificación no depende de la calidad: un P.E.T. Legendario tiene tres bonificaciones, no tres más grandes.
+Un P.E.T. llega hasta el nivel **20**. Cada nivel sube cada una de sus bonificaciones en un paso propio (una bonificación de vida del 1 % es el 1,2 % en el nivel 1 y el 5 % en el nivel 20); la Suerte sube 0,06 puntos por nivel, para que cinco P.E.T.s de Suerte queden bajo el tope de la Tienda de temporada. Una bonificación no depende de la calidad: un P.E.T. Legendario tiene tres bonificaciones, no tres más grandes.
 
 | Bonificación | En el nivel 0 | En el nivel 20 | Cinco P.E.T.s de nivel 20 |
 | :--- | ---: | ---: | ---: |
-| Créditos | 1,5 % | 5,5 % | 27,5 % |
-| Thulium | 1 % | 5 % | 25 % |
-| Puntos de vida | 2 % | 6 % | 30 % |
-| Escudo | 2 % | 6 % | 30 % |
-| Daño | 1 % | 5 % | 25 % |
+| Créditos | 2 % | 10 % | 50 % |
+| Thulium | 1 % | 7,5 % | 37,5 % |
+| Puntos de vida | 1 % | 5 % | 25 % |
+| Escudo | 1 % | 5 % | 25 % |
+| Daño | 0,5 % | 2 % | 10 % |
 | Suerte | 0,5 puntos | 1,7 puntos | 8,5 puntos |
 
 - **Daño, puntos de vida y escudo** se suman a tus potenciadores y a las mejoras de tu clan, no las multiplican: los números del hangar, de la ventana de la nave y de tu página de piloto los cuentan, y la ventana **Potenciadores** los cuenta en los totales de las categorías que suben (una línea **Mejora de daño P.E.T.** bajo Daño, y así con las demás) y tiene una tarjeta **P.E.T.** con los P.E.T. acoplados y el estado de la Station. El escudo es la capacidad del escudo (los puntos de escudo máximos).

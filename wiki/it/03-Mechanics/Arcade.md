@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # L’Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ Nelle prime due torni dopo pochi secondi (3 per impostazione predefinita), quind
 
 ## Last Ship Flying
 
-Sedici piloti atterrano sul bordo di una grande mappa, la **Distesa**, e combattono finché ne resta uno. **Tutti pilotano la stessa nave standard**, un Protos con un debole Quantum Laser I e senza scudo, quindi la tua nave e il tuo equipaggiamento restano indietro (la progressione del tuo pilota conta comunque). I numeri qui sotto sono valori iniziali e possono cambiare.
+Sedici piloti atterrano sul bordo di una grande mappa, la **Distesa**, e combattono finché ne resta uno. **Tutti pilotano la stessa nave standard**, un Protos con un debole Quantum Laser I e senza scudo, quindi la tua nave e il tuo equipaggiamento restano indietro (la progressione del tuo pilota conta comunque, tranne il kit nave). I numeri qui sotto sono valori iniziali e possono cambiare.
 
 - **Atterraggio.** Circa 60 secondi, con le **armi bloccate** finché la prima fase dell’anello non si è chiusa.
 - **Contenitori.** Circa 120 sono sparsi sulla mappa: **Comuni**, **Rari** ed **Epici**, con oggetti migliori nei migliori. Vola vicino a uno e **prendilo** (o premi il suo tasto): ogni oggetto al suo interno viene **montato subito** in uno slot libero, o al posto di un oggetto più debole dello stesso tipo, e la scatola dice cosa è cambiato. Ciò che non entra da nessuna parte resta nella scatola.

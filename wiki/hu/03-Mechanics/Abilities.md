@@ -104,14 +104,16 @@ Egy képesség ereje a **saját hajód számának egy része** (maximális pajzs
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | a maximális pajzsod 18%-át állítja vissza | 10 mp | 120 mp | 38 | 8,3% |
 | **Shield Surge** | II | Basic Shield Core | a maximális pajzsod 36%-át állítja vissza | 10 mp | 105 mp | 38 | 9,5% |
-| **Shield Surge** | III | Heavy Shield Core | a maximális pajzsod 60%-át állítja vissza | 10 mp | 90 mp | 38 | 11,1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | a maximális pajzsod 60%-át állítja vissza | 10 mp | 90 mp | 38 | 11,1% |
 | **Afterburner** | I | Engine I | +20% sebesség | 15 mp | 120 mp | 28 | 12,5% |
 | **Afterburner** | II | Engine II | +30% sebesség | 15 mp | 105 mp | 28 | 14,3% |
 | **Afterburner** | III | Engine III | +40% sebesség | 15 mp | 90 mp | 28 | 16,7% |
+| **Afterburner** | IV | Engine IV | +50% sebesség | 15 mp | 90 mp | 28 | 16,7% |
 | **Emergency Repair** | I | Repair Drone I | a maximális hajótested 12%-át gyógyítja | 10 mp | 120 mp | 38 | 8,3% |
 | **Emergency Repair** | II | Repair Drone II | a maximális hajótested 15%-át gyógyítja | 10 mp | 105 mp | 38 | 9,5% |
 | **Emergency Repair** | III | Repair Drone III | a maximális hajótested 19,2%-át gyógyítja | 10 mp | 90 mp | 38 | 11,1% |
 | **Emergency Repair** | IV | Repair Drone IV | a maximális hajótested 24%-át gyógyítja | 10 mp | 75 mp | 38 | 13,3% |
+| **Emergency Repair** | V | Repair Drone V | a maximális hajótested 28,8%-át gyógyítja | 10 mp | 60 mp | 38 | 16,7% |
 
 Egy konfiguráción belül több azonos fajtájú modul esetén a legalacsonyabb rangú szabja meg a fenti erőt és töltődést, minden további pedig ennek 50%-át adja hozzá.
 

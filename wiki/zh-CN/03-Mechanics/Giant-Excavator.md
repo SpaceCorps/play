@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: 巨型挖掘机 -->
 # 巨型挖掘机 {#giant-excavator}
 
@@ -97,7 +97,7 @@
 
 <!-- excavator-voids:end -->
 
-- **Void 是玻璃大炮。** 它的护盾很大，但会吸收一次命中的 {{guide:vitals.absorbance@Slumbering Void}}，所以后面的船体只要受到自身数倍的伤害就会消失，有护盾穿透时则快得多。四名没有护盾穿透的飞行员，或两名装备良好的飞行员，就能在 Alpha 守住一次运转；Beta 和 Gamma 需要更大的小队，和对付任何外星人一样。
+- **Void 是玻璃大炮。** 它的护盾很大，但会吸收一次命中的 {{guide:vitals.absorbance@Slumbering Void}}，所以后面的船体只要受到自身数倍的伤害就会消失，有护盾穿透时则快得多。五名没有护盾穿透的飞行员，或两名装备良好的飞行员，就能在 Alpha 守住一次运转；Beta 和 Gamma 需要更大的小队，和对付任何外星人一样。
 - **隐形不能保卫现场。** Void 看不到隐形的飞船，所以躲起来的飞行员无法让它们远离挖掘机；躲进传送门环的飞行员无法被攻击到，也不算数。
 - **每个 Void 都会支付奖励，**按你对它造成的伤害，并掉落一个货箱（[击杀首领如何支付](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。击杀它们会像击杀虫群飞船一样增加你的 PvE 军衔积分。
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Modül bölmesi -->
 # Modül bölmesi {#module-bay}
 
@@ -64,9 +64,9 @@ Boştaki modüllerin ızgaranın yanında listelenir.
 
 Modül yalnızca başka bir modülün kaplamadığı açık hücrelere sığar. Oyun duramayacağı yeri kırmızıyla gösterir. Takılı bir modüle tıklayınca **Taşı** veya **Çıkar** seçebilirsin.
 
-Bir modül aynı anda tek bir ızgarada durur. Başka bir gemi tipinde kullanmak için önce çıkar. Elinde olan ve sığan kadar kopya takabilirsin, her biri tam değerdedir. Nakliye Deposu’ndaki bir modül takılamaz. Hangar envanterinde, bir ızgarada duran modülün üzerinde ızgara işareti olur. Orada durduğu sürece atılamaz, Demirhane’de birleştirmede harcanamaz ve Nakliye Deposu’na konamaz.
+Bir modül aynı anda tek bir ızgarada durur. Başka bir gemi tipinde kullanmak için önce çıkar. Elinde olan ve sığan kadar kopya takabilirsin, ama bir modülün kopyalarının toplamı +%20’yi aşınca her yeni kopya daha az sayılır ([Aynı modülden çok kopya](#many-copies) bölümüne bak). Nakliye Deposu’ndaki bir modül takılamaz. Hangar envanterinde, bir ızgarada duran modülün üzerinde ızgara işareti olur. Orada durduğu sürece atılamaz, Demirhane’de birleştirmede harcanamaz ve Nakliye Deposu’na konamaz.
 
-## On beş modül {#the-fifteen-modules}
+## On dört modül {#the-fourteen-modules}
 
 Dört tür modül vardır: **Gövde**, **Silah**, **İtici** ve **Röle**. Her modülün bir şekli vardır. Bonusu, hücre başına bonus çarpı hücre sayısı çarpı şeklin çarpanıdır. Zor şekilleri yerleştirmek daha güçtür ve çarpanları daha yüksektir.
 
@@ -79,16 +79,28 @@ Dört tür modül vardır: **Gövde**, **Silah**, **İtici** ve **Röle**. Her m
 | Focus Lens | Silah | L (4) | 1,35 | +%1,5 lazer hasarı |
 | Crit Coil | Silah | S (4) | 1,5 | +%1 kritik vuruş şansı |
 | Penetrator | Silah | Çizgi (3) | 1,15 | +%1,5 kalkan delme |
-| Ion Coupler | Silah | Domino (2) | 1,1 | lazer hasarının %3 kadarı iyon hasarı olarak |
 | Drive Line | İtici | Çizgi (3) | 1,15 | +%2 hız |
 | Loop Engine | İtici | T (4) | 1,4 | -%2 yetenek bekleme süresi |
 | Evasion Fin | İtici | Köşe (3) | 1,2 | +%0,8 sıyrılma |
 | Flux Cell | Röle | O (4) | 1,25 | +8 azami Flux |
 | Mender | Röle | S (4) | 1,5 | +%4 yapılan iyileştirme |
 | Regen Coil | Röle | Domino (2) | 1,1 | saniyede +0,3 Flux |
-| Aura Bar | Röle | I (4) | 1,25 | grubun saniyede %0,25 kalkan yeniler |
+| Aura Bar | Röle | I (4) | 1,25 | grubun 800 birim içindeki gemileri saniyede %0,25 kalkan yeniler |
 
 Örneğin bir Plating Bar %2 x 4 x 1,25 = %10 azami gövde verir. Izgaranın yanındaki **Etkiler** listesi takılı her şeyi toplar.
+
+**Aura Bar** bir grup modülüdür. Grubunun, geminin 800 birim içindeki her gemisi (seninki de dahil) her saniye kendi azami kalkanının bu payını yeniler, çatışmada da. Aynı gemideki Aura Bar'lar toplanır, ama farklı pilotların auraları toplanmaz: bir gemi erişim alanındaki yalnızca en güçlü aurayı alır, yani Aura Bar taşıyan on pilot bir gruba on aura değil, bir aura verir. Her ek Aura Bar yine de bir şey ekler, ama giderek daha az: saniyede ilk %2,5 tam sayılır, saniyede %2,5 ile %5 arasında kalanın %50'si sayılır, saniyede %5'in üzerinde kalanın %25'i sayılır. Dolu bir sıranın bonusu bundan önce hesaba katılır, yani dolu bir sıra hâlâ değerlidir. Aynısı Arena ve Ranked maçlarında da geçerlidir; takımında tek başına olan gemi de kendi aurasını alır.
+
+## Aynı modülden çok kopya {#many-copies}
+
+Bir modülün kopyaları **+%20**’ye kadar tam sayılır (kritik vuruş şansı ve sıyrılmada 20 puan). Bu, hücrelerden, şekil çarpanından, dolu sıralardan ve Demirhane’den sonra tüm kopyaların toplamıdır. +%20’nin üstünde her yeni kopya giderek daha az ekler ve toplam en çok **+%30** olur. Düşüşler de büyüklüklerine göre aynı şekilde sayılır: Loop Engine’in bekleme süresi düşüşü hiçbir zaman -%30’u geçmez.
+
+Örneğin dört Plating Bar toplam +%40 azami gövde yapar ve geminin +%28,6 alır. Kaç tane takarsan tak, toplam hiçbir zaman +%30’u geçmez.
+
+- Izgaranın yanındaki **Etkiler** listesi geminin gerçekten aldığı sayıyı gösterir. Bir satırın arkasındaki modülün kopyaları +%20’nin üstündeyse satır “(sınırlı)” ile biter.
+- Farklı modüller yine toplanır. Kalkan kapasitesi iki modülün verdiği tek bonustur (Shield Block ve Shield Pip), bu yüzden birlikte neredeyse +%60’a ulaşabilirler.
+- Flux Cell ve Regen Coil bir Flux miktarı verir, bu yüzden geminin kendi temeline göre sayılır: Flux Cell için 100 Flux artı gemi türünün bonusu (bir Wraith’te 125), Regen Coil için saniyede 2 Flux. Bu temelin +%20’sine kadar toplam tam sayılır ve toplam en çok temelin +%30’u olur; pilotunun özelliklerinin eklediği miktar bunun üstüne gelir. Bir Wraith’e takılan tek bir Flux Cell (+40 Flux) bile zaten +33,7 Flux olarak sayılır.
+- Aura Bar kendine ait bir hız verir ve bu kural ona dokunmaz.
 
 ## Dolu sıralar {#full-rows}
 
@@ -96,9 +108,10 @@ Bir sıra, kayalar dışındaki her hücresi bir modülle kaplandığında **dol
 
 - Dolu bir sıra içindeki her modüle **+%10** verir.
 - Dolu sıradaki bütün modüller aynı türdense bunun yerine **+%20** verir.
+- İçinde kaya olan dolu bir sıra bunun yalnızca **yarısını** verir: **+%5**, ya da sıradaki bütün modüller aynı türdense **+%10**. Bir kaya da olsa birkaç kaya da olsa yarısı aynıdır.
 - Birden çok dolu sırada duran modül bunların en iyisini bir kez alır.
 
-Yukarıdaki Plating Bar, gövde modüllerinden oluşan dolu bir sırada %12 azami gövde verir.
+Yukarıdaki Plating Bar, içinde kaya olmayan ve gövde modüllerinden oluşan dolu bir sırada %12 azami gövde verir. İçinde kaya olan dolu bir sırada %11 verir.
 
 ## Oyun tarzı {#play-style}
 

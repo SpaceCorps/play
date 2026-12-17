@@ -22,6 +22,7 @@ A new pilot is not at full strength. At level 1 a laser and a rocket do less tha
 - **Dodging**: Every pilot's ship dodges 3% of the hits that can be dodged, before any skill or formation adds to it
 - **Hull tier**: The rarity of your ship sets it, as the table below shows. The size of your hold and the XP of Heft follow it
 - **Hold**: It counts the resource units you pick up during a flight, up to the size its hull tier gives it. It is full from 90% of that, and a full hold makes Heft pay ×1.5. Nothing is ever refused
+- **Hold size**: Each pick of the Heft fork that adds hold size makes the hold bigger by the fork's share, rounded down. The bonus of a full hold still starts at the same number of units as without the pick, and once the bigger hold is full too, that bonus grows by the same share
 - **Hourly soft cap**: Most stats pay full XP only up to a cap an hour, counted in the stat's own unit over the UTC clock hour. Above it an event pays 25% of its XP
 - **Training**: The XP of a skill also pays 10% of itself to its attribute. An attribute at level 100 trains its skills 25% faster than at level 1
 - **Wipe Points**: A stat pays Wipe Points once ever, the first time it reaches level 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, so 77 for a stat that reaches level 100. Claim them on the Season page
@@ -223,7 +224,7 @@ You pick them on the **Pilot Skills** page. Open a stat and its forks stand in t
 
 | Stat | Side A | Side B |
 | :--- | :--- | :--- |
-| **Heft** | +2% max hull | +5% hold size (No effect yet) |
+| **Heft** | +2% max hull | +5% hold size |
 | **Grit** | -1% damage taken | +1% max shield |
 | **Reflex** | -2% ability cooldowns | +3% Flux regeneration |
 | **Instinct** | +0.5 pts loot chance | +2% XP from kills |
@@ -246,8 +247,6 @@ You pick them on the **Pilot Skills** page. Open a stat and its forks stand in t
 | **Commerce** | -1.5% Shop prices | -2% Auction fees |
 
 <!-- skills-forks:end -->
-
-Some sides have nothing to change yet. You can still pick them and your choice is saved, but they do nothing for now. The table and the page mark them **No effect yet**.
 
 ## The Pilot Skills page
 

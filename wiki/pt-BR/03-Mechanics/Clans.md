@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Clãs -->
 # Clãs {#clans}
 
@@ -246,7 +246,7 @@ A categoria decide quantos alienígenas as missões pedem, qual alienígena a et
 ### Quem conta {#who-counts}
 
 - **O total do clã conta.** As barras da aba Operações são as do clã inteiro.
-- **O seu mínimo.** Para dividir a recompensa do dia, você precisa fazer **5% do trabalho do dia**, uns oito minutos de caça de verdade. A aba mostra isso como «Seu trabalho de hoje: 312 de 469 unidades». Uma unidade de trabalho é um segundo de jogo: um abate conta o tempo que leva para achar e destruir aquele alienígena, e um trecho de voo o tempo que leva para voar. Para um clã Veterano, um Seeker vale cerca de 12 unidades, um Phantasm 22, um Bulwark 123 e 1.000 unidades voadas cerca de 5; o mínimo é de 454 a 486 unidades, qualquer que seja o dia e a categoria.
+- **O seu mínimo.** Para dividir a recompensa do dia, você precisa fazer **5% do trabalho do dia**, uns oito minutos de caça de verdade. A aba mostra isso como «Seu trabalho de hoje: 312 de 469 unidades». Uma unidade de trabalho é um segundo de jogo: um abate conta o tempo que leva para achar e destruir aquele alienígena, e um trecho de voo o tempo que leva para voar. Para um clã Veterano, um Seeker vale cerca de 12 unidades, um Phantasm 22, um Bulwark 123 e 1.000 unidades voadas cerca de 5; o mínimo é de 453 a 486 unidades, qualquer que seja o dia e a categoria.
 - **Pelo menos três membros** precisam ter atingido o mínimo antes que uma etapa possa terminar. Se uma etapa está cheia e menos membros chegaram lá, ela **espera** («A etapa 3 está cheia, mas só 2 membros atingiram o mínimo»), e os abates do alienígena dessa etapa continuam somando ao trabalho dos membros que os fizeram até o terceiro chegar. Um clã com menos de três pilotos não consegue concluir nenhuma etapa.
 - **Quem fica com um abate.** O piloto que recebe o pagamento pelo abate e os colegas de grupo dele a até 8.000 unidades que atiraram nos últimos 15 segundos ([Grupos](/wiki/03-Mechanics/Groups.md#sharing-kills)). Um clã conta um abate **uma só vez**, não importa quantos pilotos dele estivessem no grupo, e o trabalho do abate é dividido igualmente entre eles. Dois clãs em um grupo contam uma vez cada.
 - **Quais abates.** Só o alienígena da etapa aberta: o Seeker, Phantasm, Bulwark ou Goombah comum. Naves de enxame, outros pilotos e os ajudantes de um Guardião não contam como esses alienígenas. Um abate conta para o mundo em que é feito, e vale mais em um mundo mais forte: **1 em Alpha, 1,5 em Beta, 2 em Gamma** ([Mundos](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Uma etapa de chefes conta os chefes dos [enxames](/wiki/05-Swarms/Swarms.md), um para cada clã que tenha um piloto que causou pelo menos 5% do dano.
@@ -397,10 +397,10 @@ A tabela mostra o melhor caso; no jogo, leve o máximo de gente que puder. Desde
 | :--- | :--- | :--- |
 | 5 pilotos | perdem para todos os Guardiões | perdem |
 | 10 pilotos | perdem para todos os Guardiões | perdem |
-| 20 pilotos | só vencem os Siege Warden I e II, em 7,1 a 7,4 minutos, perdendo 4 a 6 naves, o Brood Warden III, em 3,5 minutos, perdendo 8 naves, e o Wrath Warden II, em 10,1 minutos, perdendo 14 naves | perdem |
-| 30 pilotos | vencem todos os Guardiões em 2,0 a 4,7 minutos, perdendo de 2 a 10 naves | só vencem os Siege Warden I e II, em 10,1 a 10,6 minutos, perdendo 6 a 9 naves, e o Brood Warden III, em 4,8 minutos, perdendo 11 naves |
+| 20 pilotos | só vencem os Siege Warden I e II, em 6,9 a 7,2 minutos, perdendo 4 a 6 naves, o Brood Warden III, em 3,5 minutos, perdendo 8 naves, e o Wrath Warden II, em 9,3 minutos, perdendo 13 naves | perdem |
+| 30 pilotos | vencem todos os Guardiões em 2,0 a 4,7 minutos, perdendo de 2 a 10 naves | só vencem os Siege Warden I e II, em 9,8 a 10,3 minutos, perdendo 6 a 9 naves, e o Brood Warden III, em 4,8 minutos, perdendo 11 naves |
 
-No cálculo, a menor tripulação que vence com munição x2 tem **15 a 25 pilotos** (o menor número contra o Siege Warden II) e perde **10 a 16** naves nesse processo; com munição x1 tem **24 a 37** pilotos e perde 12 a 24. Os lasers de um Guardião batem com centenas por rajada na força I e com milhares na força III, e os ajudantes se somam: a nave contra a qual ele luta cai em 18 a 70 segundos, e então ele se vira contra a próxima, então até uma tripulação que vence perde muitas naves.
+No cálculo, a menor tripulação que vence com munição x2 tem **15 a 25 pilotos** (o menor número contra o Siege Warden II) e perde **9 a 17** naves nesse processo; com munição x1 tem **24 a 37** pilotos e perde 11 a 23. Os lasers de um Guardião batem com centenas por rajada na força I e com milhares na força III, e os ajudantes se somam: a nave contra a qual ele luta cai em 18 a 70 segundos, e então ele se vira contra a próxima, então até uma tripulação que vence perde muitas naves.
 
 A tabela vale para uma tripulação com o equipamento da própria categoria do Guardião. Naves mais fracas vão pior. O Guardião do **seu** clã sempre combina com a **sua** categoria, que os cinco melhores pilotos do clã definem, então leve-os.
 

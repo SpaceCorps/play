@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 43de857ffcad0375 -->
+<!-- wiki-i18n source: 92ba34dcabd74a27 -->
 <!-- wiki-i18n title: Velocità -->
 # Calcolo della velocità {#speed-calculation}
 
@@ -18,10 +18,10 @@ Ogni motore equipaggiato genera velocità, e così ogni Nucleo adattivo che cont
 
 \[\text{Velocità del motore} = (\text{Velocità base del motore} + \text{Bonus fisso dei propulsori}) \times \text{Moltiplicatore dei propulsori}\]
 
-- **Bonus fisso dei propulsori**: la somma di tutte le aggiunte fisse di velocità dei propulsori (ad es. l’Impulse Thruster III dà `+12.75` di velocità).
-- **Moltiplicatore dei propulsori**: il prodotto dei moltiplicatori di velocità di tutti i propulsori montati in quel motore (ad es. il Momentum Thruster III è `1.0765`, ovvero `+7.65%`, l’Impulse Thruster III `1.0255`, ovvero `+2.55%`). Moltiplica tutto ciò che il motore produce: la sua velocità base e i bonus fissi dei propulsori. Un Nucleo adattivo non ha una velocità base propria, e i bonus fissi dei suoi propulsori vengono moltiplicati lo stesso.
+- **Bonus fisso dei propulsori**: la somma di tutte le aggiunte fisse di velocità dei propulsori (ad es. l’Impulse Thruster III dà `+11.688` di velocità).
+- **Moltiplicatore dei propulsori**: il prodotto dei moltiplicatori di velocità di tutti i propulsori montati in quel motore (ad es. il Momentum Thruster III è `1.06473`, ovvero `+6.47%`, l’Impulse Thruster III `1.02231`, ovvero `+2.23%`). Moltiplica tutto ciò che il motore produce: la sua velocità base e i bonus fissi dei propulsori. Un Nucleo adattivo non ha una velocità base propria, e i bonus fissi dei suoi propulsori vengono moltiplicati lo stesso.
 
-Un Engine III (velocità base 15) con tre Momentum Thruster IV (`+11.135`, `1.0935`) produce (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3, e con tre Impulse Thruster IV (`+14.025`, `1.02975`) (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3. Un bonus della Forgia sul moltiplicatore di un propulsore fa crescere la parte sopra 1: +15% su `1.0935` dà `1.1075`.
+Un Engine IV (velocità base 15) con tre Momentum Thruster V (`+11.135`, `1.0935`) produce (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3, e con tre Impulse Thruster V (`+14.025`, `1.02975`) (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3. Un bonus della Forgia sul moltiplicatore di un propulsore fa crescere la parte sopra 1: +15% su `1.0935` dà `1.1075`.
 
 ### 2. Rendimenti decrescenti (efficienza marginale) {#2-diminishing-returns-marginal-efficiency-}
 
@@ -41,7 +41,7 @@ Inoltre, la velocità del motore viene moltiplicata per l’efficienza del suo s
 
 La percentuale totale del bonus di velocità è la somma di tutti i bonus di velocità dei motori equipaggiati (e degli ibridi), meno le penalità degli scudi equipaggiati:
 
-- **Bonus di velocità dei motori**: i motori aggiungono percentuali di velocità positive (ad es. l’Engine III aggiunge `+4%`).
+- **Bonus di velocità dei motori**: i motori aggiungono percentuali di velocità positive (ad es. l’Engine III aggiunge `+3.2%`).
 - **Penalità di velocità degli scudi**: gli scudi pesanti appesantiscono la nave e aggiungono percentuali di velocità negative (ad es. un Heavy Shield Core aggiunge `-5%` di velocità).
 - **Scala degli slot**: anche questi bonus e queste penalità percentuali vengono scalati dall’efficienza dello slot in cui è montato l’oggetto. Uno scudo montato su uno dei tuoi droni ti rallenta come uno scudo in uno slot principale.
 - **Mai sotto zero**: per quanti scudi tu porti, la tua velocità non scende sotto 0.

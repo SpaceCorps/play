@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Turnuvalar -->
 # Turnuvalar {#tournaments}
 
@@ -25,7 +25,7 @@ Bir turnuva **Yakında, Kayıt açık, Check-in, Sürüyor** ve **Bitti** aşama
 
 Her turnuvanın (ve her oyununun) ne uçuracağına dair bir kuralı vardır:
 
-- **Kendi geminle kendi teçhizatın**, her maçtaki gibi bir kopya. Kural bir **Güç aralığı** (Erken, Orta ya da Geç: aralığın sınırında ya da üstünde bir gemi giremez, daha zayıf olan girebilir), **yasaklı eşyalar** ve bir **dövme seviyesi tavanı** ekleyebilir. Kontrol kayıtta, check-in'de ve her maçın başında çalışır.
+- **Kendi geminle kendi teçhizatın**, her maçtaki gibi bir kopya. Kural bir **Güç aralığı** (Erken, Orta ya da Geç: aralığın sınırında ya da üstünde bir gemi giremez, daha zayıf olan girebilir; Güç ilerlemeni de sayar, bu yüzden bir gemi, yalnızca teçhizatıyla altında kalacağı bir sınırın üstüne çıkabilir), **yasaklı eşyalar** ve bir **dövme seviyesi tavanı** ekleyebilir. Kontrol kayıtta, check-in'de ve her maçın başında çalışır.
 - **Bir ödünç build.** Sunucu **Build Kütüphanesi'ndeki bir build'in** geçici bir kopyasını yapar ([Build'ler](/wiki/01-General/Recipe-Book.md)). Sahibi yoktur, hangarına asla ulaşmaz, seninkinden hiçbir şey harcamaz ve iki taraf için aynıdır. Build **sabit** (bir build, ikisi de onu uçurur), sunucu tarafından **atanmış** ya da **pick and ban** ile seçilmiş olabilir.
 - **Karışık** etkinlikler kuralı oyundan oyuna değiştirir.
 

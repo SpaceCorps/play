@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Équipements -->
 # Équipements {#loadouts}
 
@@ -30,7 +30,7 @@ L’inventaire a des **puces** pour filtrer selon cela : **Tous**, **Verrouill�
 
 ## Puissance {#power}
 
-Chaque équipement affiche sa **Puissance** : la force de la configuration dans un combat, calculée par le serveur à partir des vrais dégâts, bouclier, coque et vitesse avec les paliers de forge et les enchantements. La **tranche** (**Début**, **Milieu** ou **Fin**) est la plage où elle tombe. Les tournois peuvent limiter la tranche de Puissance ([Tournois](/wiki/03-Mechanics/Tournaments.md#gear-rules)) ; le Compétitif n’a pas de limite d’équipement.
+Chaque équipement affiche sa **Puissance** : la force de la configuration dans un combat, calculée par le serveur à partir des vrais dégâts, bouclier, coque et vitesse avec les paliers de forge et les enchantements. **Votre progression compte aussi :** vos aptitudes de pilote, votre classe, votre copilote, vos bifurcations et les modules installés dans la grille du type de vaisseau modifient ces chiffres, si bien que le même équipement peut tomber dans une tranche plus haute pour un pilote qui a progressé. Le kit de vaisseau, le Flux et les capacités ne comptent pas dans la Puissance. La **tranche** (**Début**, **Milieu** ou **Fin**) est la plage où elle tombe. Les tournois peuvent limiter la tranche de Puissance ([Tournois](/wiki/03-Mechanics/Tournaments.md#gear-rules)) ; le Compétitif n’a pas de limite d’équipement.
 
 ## Après une réinitialisation {#after-a-wipe}
 

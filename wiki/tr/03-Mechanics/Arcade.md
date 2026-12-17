@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ Bir modu **beğenebilir** (ve beğeniyi geri alabilir) ya da **Çalışmıyor**,
 
 ## Last Ship Flying
 
-On altı pilot büyük bir haritanın, **Engin alan**'ın kenarına iner ve biri kalana kadar savaşır. **Herkes aynı standart gemiyi uçurur**: tek bir zayıf Quantum Laser I'li ve kalkansız bir Protos; yani kendi geminle donanımın geride kalır (pilotunun ilerlemesi yine de geçerlidir). Aşağıdaki sayılar başlangıç değerleridir ve değişebilir.
+On altı pilot büyük bir haritanın, **Engin alan**'ın kenarına iner ve biri kalana kadar savaşır. **Herkes aynı standart gemiyi uçurur**: tek bir zayıf Quantum Laser I'li ve kalkansız bir Protos; yani kendi geminle donanımın geride kalır (pilotunun ilerlemesi yine de geçerlidir, gemi kiti hariç). Aşağıdaki sayılar başlangıç değerleridir ve değişebilir.
 
 - **İniş.** Yaklaşık 60 saniye; halkanın ilk aşaması kapanana kadar **silahlar emniyette**dir.
 - **Konteynerler.** Haritada yaklaşık 120 tane yatar: **Sıradan**, **Nadir** ve **Efsanevi**; daha iyilerinde daha iyi eşyalar vardır. Birinin yakınına uç ve **al** (ya da tuşuna bas): içindeki her eşya boş bir yuvaya ya da aynı türden daha zayıf bir eşyanın yerine **hemen takılır** ve kutu neyin değiştiğini söyler. Hiçbir yere uymayan kutuda kalır.

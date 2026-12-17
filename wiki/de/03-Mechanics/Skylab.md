@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ce59674e3486a89b -->
+<!-- wiki-i18n source: 36c421d7b4332a9d -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -269,7 +269,7 @@ Die Technologien der drei Module verlangen 115 Dark Matter und 14 d 15 h Forschu
 
 Das Triebwerksmodul enthält die Triebwerke, die dein Skylab fliegen. Es hat die Level 1 bis 5, und jedes Level nimmt ein Triebwerk mehr auf. Die Triebwerke, die du einbaust, und das Gewicht der ganzen Station bestimmen, wie schnell es fliegt (siehe [Gewicht und Geschwindigkeit](#weight-and-speed)).
 
-- **Was passt**: [Engine](/wiki/06-Items/Propulsion.md)-Gegenstände mit ihren Schubdüsen darin, aus deinem Inventar: eine Engine I, II oder III. Ein Adaptive Core passt nicht: Sein Geschwindigkeitsbonus ist Sache eines Schiffs. Ein Triebwerk behält seine Schubdüsen und seine Schmiede-Buffs, wenn du es wieder herausnimmst.
+- **Was passt**: [Engine](/wiki/06-Items/Propulsion.md)-Gegenstände mit ihren Schubdüsen darin, aus deinem Inventar: eine Engine I, II, III oder IV. Ein Adaptive Core passt nicht: Sein Geschwindigkeitsbonus ist Sache eines Schiffs. Ein Triebwerk behält seine Schubdüsen und seine Schmiede-Buffs, wenn du es wieder herausnimmst.
 - **Wie**: Dein **Schiff muss gelandet sein**, und das Skylab darf nicht unterwegs sein. Die Triebwerkskarte des Universum-Fensters listet deine losen Triebwerke: Ziehe eines auf einen freien Slot oder klicke es an, und klicke ein eingebautes Triebwerk an, um es herauszunehmen. Die Karte zeigt auch den Schub, das Gewicht, die Geschwindigkeit und wie lange ein Sprung dauert.
 - **Eine Reise braucht**: das Modul gebaut, eingeschaltet, nicht im Ausbau und mit mindestens einem Triebwerk darin.
 - **Forschung**: Jedes Level braucht seine eigene Technologie, Triebwerksmodul I bis V (siehe die Tabelle oben).
@@ -403,9 +403,10 @@ Was Triebwerke für eine Station bewirken, in der jedes Modul auf Level 15 ist (
 
 | Eingebaute Triebwerke | Gewicht (MU) | Schub | Geschwindigkeit (Einheiten pro Sekunde) | Ein Sprung | Quer über die Karte (14 Sprünge) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 Engine I (Triebwerksmodul Level 1) | 2.289 | 5,1 | 0,13 | 1 d 7 h | 18 d 4 h |
-| 3 Engine II, jeweils mit 2 Impulse Thruster II (Level 3) | 2.321 | 92,1 | 2,38 | 1 h 45 min | 1 d |
-| 5 Engine III, jeweils mit 3 Impulse Thruster IV (Level 5) | 2.353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
+| 1 Engine I (Triebwerksmodul Level 1) | 2.289 | 3,8 | 0,10 | 1 d 18 h | 24 d 8 h |
+| 3 Engine II, jeweils mit 2 Impulse Thruster II (Level 3) | 2.321 | 77,0 | 1,99 | 2 h 6 min | 1 d 5 h |
+| 5 Engine III, jeweils mit 3 Impulse Thruster IV (Level 5) | 2.353 | 294,4 | 7,51 | 33 min | 7 h 46 min |
+| 5 Engine IV, jeweils mit 3 Impulse Thruster V (Level 5) | 2.353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
 
 Auf Kern-Level 20 wiegt die Station 16 % mehr, und die besten Triebwerke brauchen 32 Minuten für einen Sprung und 7 h 35 min quer über die Karte.
 
@@ -451,7 +452,7 @@ Du siehst nur die Zellen, die du kennst.
 Klicke auf der Karte eine bekannte Zelle an: Das Fenster der Zelle zeigt die **Vorschau** der Reise, die der Server mit deinem Skylab in seinem jetzigen Zustand plant, und **Losfliegen** schickt das Skylab dorthin. Es fliegt Sprung für Sprung mit der Geschwindigkeit seiner Triebwerke, kommt in der Zelle an und **jagt dort, bis du einen neuen Befehl gibst**. **Zurückrufen** schickt es auf dem kürzesten bekannten Weg zurück in seinen Hafen.
 
 - **Die Route** hat die wenigsten Sprünge über Zellen, die du kennst und deren Schwierigkeit das Level deines Verteidigungsmoduls erlaubt. Unter Routen gleicher Länge wird eine gewählt, immer dieselbe.
-- **Die Uhr** ist die des Servers: Die Ankunft steht fest, wenn das Skylab startet, und eine Reise geht weiter, während du abgemeldet bist. Ein neuer Befehl unterwegs gilt ab der nächsten Zelle: Der Sprung, auf dem es ist, wird zu Ende geflogen.
+- **Die Uhr** ist die des Servers: Die Ankunft steht fest, wenn das Skylab startet, und eine Reise geht weiter, während du abgemeldet bist. Ein neuer Befehl **Losfliegen** unterwegs gilt ab der nächsten Zelle: Der Sprung, auf dem es ist, wird zu Ende geflogen. **Zurückrufen** lässt das Skylab sofort wenden: Es fliegt den Weg zurück, den es gekommen ist, und ist nach genau so langer Zeit wieder zu Hause, wie es schon geflogen ist (fünf Minuten nach dem Start zurückgerufen, ist es fünf Minuten später zurück, egal wie lang ein Sprung ist). Ein Skylab, das seinen Hafen noch nicht verlassen hat, dockt sofort an, und eines, das schon auf dem Heimweg ist, behält seine Ankunft.
 - **Was einen Befehl stoppt**: kein Triebwerksmodul oder eines, das ausgeschaltet oder im Ausbau ist; kein Triebwerk eingebaut; zu wenig Energie; ein zerstörtes Skylab; die Zelle, in der es schon ist; eine Zelle, die du nicht kennst; eine Zelle, die für dein Verteidigungsmodul zu schwer ist; keine bekannte Route.
 - **Unterwegs** lassen sich die vier Module der Expedition nicht schalten, das Triebwerksmodul nicht ausbauen und nichts einbauen oder herausnehmen. Auf dem Weg trifft es die Aliens der Zellen, durch die es fliegt, mit der halben Rate, die es hätte, wenn es dort bliebe.
 - **Gemeldet**: Eine Meldung sagt dir, wenn das Skylab ankommt, wenn es zerstört oder repariert wird und wenn seine Halle voll ist, und alle vier kommen mit einem leisen eigenen Ton.

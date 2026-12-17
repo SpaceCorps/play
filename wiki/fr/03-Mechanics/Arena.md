@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Arène -->
 # L’Arène {#the-arena}
 
@@ -8,7 +8,7 @@ L’**Arène** est le lieu où les pilotes s’affrontent dans des matchs que le
 
 - L’Arène fait partie du **jeu pour ordinateur** (le téléchargement direct et la version Steam) ; la version web et les téléphones le disent en une ligne.
 - Un match se joue **au meilleur des trois manches**, une vie par manche. Le premier camp qui gagne deux manches gagne le match.
-- **La progression compte dans chaque match :** le Flux, la classe, le copilote, les bifurcations, les modules et le kit de vaisseau de votre pilote s’appliquent au vaisseau que vous pilotez, en Entraînement et à l’Arcade comme en Compétitif. La seule exception est un match avec **build prêté** dans un tournoi, où les deux camps pilotent la même copie neutre.
+- **La progression compte dans chaque match où vous pilotez votre propre vaisseau :** le Flux, la classe, le copilote, les bifurcations, les modules et le kit de vaisseau de votre pilote s’appliquent au vaisseau que vous pilotez, en Entraînement et à l’Arcade comme en Compétitif. Elle ne s’applique pas à un match avec **build prêté** dans un tournoi, où les deux camps pilotent la même copie neutre, ni aux **bots** et aux **mannequins**. Sur le **vaisseau standard** de Last Ship Flying, tout compte sauf le kit de vaisseau. Un mode Arcade peut aussi désactiver la progression : ses règles le disent ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - Vous pouvez quitter un match à tout moment, mais dans un match classé cela compte toujours comme une défaite ([Quitter](#leaving-a-match)).
 - Tout pilote peut **signaler** un autre pilote après un match, et l’équipe lit le signalement avec le replay ([Signalements et bannissements](#reports-and-bans)).
 

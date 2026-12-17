@@ -20,35 +20,38 @@
 
 | 材料 | 稀有度 | 来源 | 用于 |
 | :--- | :--- | :--- | :--- |
-| [Ship Fragment](/wiki/06-Items/Resources.md#ship-fragment) | 普通 | Crystalys, Goombah, Bulwark, Phantasm, Seeker, 小行星, 特别任务 | Master Drone, Quantum Laser III, Starfire-III, Paragon, Wraith, Laser Damage Booster II, Shield Wall Booster II, Hull Plating Booster II, Impulse Thruster IV, Ironclad, Engine III, Impulse Thruster III, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Momentum Thruster IV, Storm, Extra Slots CPU I, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU I, Base CPU II, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Hull Plating II, Hull Plating III, Engine II, Adaptive Core II, Adaptive Core III, Energetic Wall II, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Mine II, Mine III, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, Lancet II, Lancet III, Rivet II, Rivet III, Ember II, Ember III, Scatter II, Scatter III, N.U.K.E., N.I.K.E., Freeze Rocket, EMP Rocket, Shield Breaker, Toxic Rocket, Marking Rocket, Cooldown Rocket, Support Rocket, 锻造炉, Skylab 建造, 研究中心 |
-| [Reinforced Hull Plate](/wiki/06-Items/Resources.md#reinforced-hull-plate) | 普通 | Goombah, Bulwark, 小行星, 任务 | Starfire-III, Helios Beam, Paragon, Wraith, Absorption Shield Cell IV, Ironclad, Heavy Shield Core, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Capacity Shield Cell IV, Storm, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Hull Plating II, Hull Plating III, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Mine III, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Lancet III, Rivet III, Ember III, Scatter III, N.U.K.E., N.I.K.E., Shield Breaker, 锻造炉, 研究中心 |
-| [Power Core](/wiki/06-Items/Resources.md#power-core) | 优秀 | Crystalys, Goombah, 小行星, 任务 | Helios Beam, Paragon, Wraith, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Ironclad, Heavy Shield Core, Engine III, Impulse Thruster III, Absorption Shield Cell III, Capacity Shield Cell III, Capacity Shield Cell IV, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Momentum Thruster IV, Storm, Extra Slots CPU I, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU I, Base CPU II, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Damage Amp III, Crit Amp III, Penetration Amp III, Penetration Amp IV, Hull Plating II, Hull Plating III, Engine II, Adaptive Core II, Adaptive Core III, Energetic Wall II, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Mine II, Mine III, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, N.U.K.E., Freeze Rocket, EMP Rocket, Cooldown Rocket, Gravitational N.U.K.E., Support Rocket, 锻造炉, 研究中心 |
-| [Ancient Control Unit](/wiki/06-Items/Resources.md#ancient-control-unit) | 稀有 | Crystalys, 任务 | Master Drone, Helios Beam, Wraith, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Ironclad, Heavy Shield Core, Engine III, Capacity Shield Cell IV, Momentum Thruster IV, Storm, Extra Slots CPU III, Jump CPU, Base CPU II, Gemini Formation, Stiletto Formation, Rampart Formation, Penetration Amp IV, Hull Plating III, Adaptive Core III, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Laser Optics IV, Laser Optics V, Miyuki, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, Cooldown Rocket, Gravitational N.U.K.E., 研究中心 |
+| [Ship Fragment](/wiki/06-Items/Resources.md#ship-fragment) | 普通 | Crystalys, Goombah, Bulwark, Phantasm, Seeker, 小行星, 特别任务 | Master Drone, Quantum Laser III, Starfire-III, Paragon, Wraith, Laser Damage Booster II, Shield Wall Booster II, Hull Plating Booster II, Impulse Thruster IV, Ironclad, Engine III, Impulse Thruster III, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Momentum Thruster IV, Storm, Extra Slots CPU I, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU I, Base CPU II, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Hull Plating II, Hull Plating III, Engine II, Adaptive Core II, Adaptive Core III, Energetic Wall II, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Mine II, Mine III, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, Void Alloy, Abyssal Lance, Damage Amp V, Crit Amp V, Penetration Amp V, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV, Lancet II, Lancet III, Rivet II, Rivet III, Ember II, Ember III, Scatter II, Scatter III, N.U.K.E., N.I.K.E., Freeze Rocket, EMP Rocket, Shield Breaker, Toxic Rocket, Marking Rocket, Cooldown Rocket, Support Rocket, Rivet IV, Lancet IV, Ember IV, Scatter IV, 锻造炉, Skylab 建造, 研究中心 |
+| [Reinforced Hull Plate](/wiki/06-Items/Resources.md#reinforced-hull-plate) | 普通 | Goombah, Bulwark, 小行星, 任务 | Starfire-III, Helios Beam, Paragon, Wraith, Absorption Shield Cell IV, Ironclad, Heavy Shield Core, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Capacity Shield Cell IV, Storm, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Hull Plating II, Hull Plating III, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Mine III, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Void Alloy, Void Plate, Abyssal Lance, Damage Amp V, Crit Amp V, Penetration Amp V, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV, Lancet III, Rivet III, Ember III, Scatter III, N.U.K.E., N.I.K.E., Shield Breaker, Rivet IV, Lancet IV, Ember IV, Scatter IV, 锻造炉, 研究中心 |
+| [Power Core](/wiki/06-Items/Resources.md#power-core) | 优秀 | Crystalys, Goombah, 小行星, 任务 | Helios Beam, Paragon, Wraith, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Ironclad, Heavy Shield Core, Engine III, Impulse Thruster III, Absorption Shield Cell III, Capacity Shield Cell III, Capacity Shield Cell IV, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Momentum Thruster IV, Storm, Extra Slots CPU I, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU I, Base CPU II, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Damage Amp III, Crit Amp III, Penetration Amp III, Penetration Amp IV, Hull Plating II, Hull Plating III, Engine II, Adaptive Core II, Adaptive Core III, Energetic Wall II, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Mine II, Mine III, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, Void Plate, Abyssal Core, Abyssal Lance, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV, N.U.K.E., Freeze Rocket, EMP Rocket, Cooldown Rocket, Gravitational N.U.K.E., Support Rocket, 锻造炉, 研究中心 |
+| [Ancient Control Unit](/wiki/06-Items/Resources.md#ancient-control-unit) | 稀有 | Crystalys, 任务 | Master Drone, Helios Beam, Wraith, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Ironclad, Heavy Shield Core, Engine III, Capacity Shield Cell IV, Momentum Thruster IV, Storm, Extra Slots CPU III, Jump CPU, Base CPU II, Gemini Formation, Stiletto Formation, Rampart Formation, Penetration Amp IV, Hull Plating III, Adaptive Core III, P.E.T. Station III, Auto-Rocket CPU, Rocket Launcher II, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V, Laser Optics IV, Laser Optics V, Miyuki, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, Abyssal Core, Cooldown Rocket, Gravitational N.U.K.E., 研究中心 |
 | [Daraxium](/wiki/06-Items/Resources.md#daraxium) | 普通 | Phantasm, Seeker, 小行星 | Penetration Amp II, Rivet II, Rivet III, Marking Rocket, 锻造炉, 研究中心 |
 | [Nyxite](/wiki/06-Items/Resources.md#nyxite) | 普通 | Phantasm, Bulwark, 小行星 | Penetration Amp III, Lancet II, Lancet III, Toxic Rocket, Marking Rocket, Support Rocket, 锻造炉, 研究中心 |
-| [Cataclysite](/wiki/06-Items/Resources.md#cataclysite) | 普通 | Crystalys, Goombah, Bulwark, 小行星, 巨型挖掘机, 任务 | Helios Beam, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Heavy Shield Core, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Capacity Shield Cell IV, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Penetration Amp IV, Ultra Core, Experimental Fusion Core, Dark Matter Ammo I, Ember II, Ember III, N.U.K.E., N.I.K.E., Freeze Rocket, Shield Breaker, 锻造炉, 研究中心 |
-| [Quorvium](/wiki/06-Items/Resources.md#quorvium) | 普通 | Crystalys, Goombah, 小行星, 巨型挖掘机 | Penetration Amp IV, Ultra Core, Experimental Fusion Core, Dark Matter Ammo I, Scatter II, Scatter III, EMP Rocket, Toxic Rocket, Cooldown Rocket, Gravitational N.U.K.E., Support Rocket, 锻造炉, 研究中心 |
+| [Cataclysite](/wiki/06-Items/Resources.md#cataclysite) | 普通 | Crystalys, Goombah, Bulwark, 小行星, 巨型挖掘机, 任务 | Helios Beam, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Heavy Shield Core, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Capacity Shield Cell IV, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Penetration Amp IV, Ultra Core, Experimental Fusion Core, Dark Matter Ammo I, Abyssal Lance, Damage Amp V, Crit Amp V, Penetration Amp V, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Ember II, Ember III, N.U.K.E., N.I.K.E., Freeze Rocket, Shield Breaker, 锻造炉, 研究中心 |
+| [Quorvium](/wiki/06-Items/Resources.md#quorvium) | 普通 | Crystalys, Goombah, 小行星, 巨型挖掘机 | Penetration Amp IV, Ultra Core, Experimental Fusion Core, Dark Matter Ammo I, Penetration Amp V, Scatter II, Scatter III, EMP Rocket, Toxic Rocket, Cooldown Rocket, Gravitational N.U.K.E., Support Rocket, 锻造炉, 研究中心 |
 | [Velkonite](/wiki/06-Items/Resources.md#velkonite) | 优秀 | 巨型挖掘机, Skylab 采集器 | Skylab 锻造厂, 研究中心 |
 | [Orvium](/wiki/06-Items/Resources.md#orvium) | 稀有 | 巨型挖掘机, Skylab 采集器 | Skylab 锻造厂, 研究中心 |
-| [Velkonite Reinforced Plate](/wiki/06-Items/Resources.md#velkonite-reinforced-plate) | 稀有 | 任务, Skylab 锻造厂 | Master Drone, Quantum Laser III, Starfire-III, Dark Matter Plate, Impulse Thruster III, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Extra Slots CPU I, Extra Slots CPU II, Jump CPU, Base CPU I, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Engine II, Adaptive Core II, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Ultra Core, Experimental Fusion Core, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V |
-| [Orvium Reinforced Plate](/wiki/06-Items/Resources.md#orvium-reinforced-plate) | 史诗 | 任务, Skylab 锻造厂 | Master Drone, Helios Beam, Dark Matter Plate, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU II, Bodkin Formation, Gemini Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Gyre Formation, P.E.T. Station II, P.E.T. Station III, Experimental Fusion Core, Laser Optics III, Laser Optics IV, Laser Optics V, Organic Scanner I, P.E.T. 摇篮 |
-| [Dark Matter](/wiki/06-Items/Resources.md#dark-matter) | 史诗 | 任务, 黑洞（被吞噬的 N.I.K.E.） | Dark Matter Plate, Antimatter Battery II, Dark Matter Ammo I, Dark Matter Ammo II, 研究中心 |
-| [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate) | 神话 | 任务, 装配站 | Master Drone, Helios Beam, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Heavy Shield Core, Engine III, Capacity Shield Cell IV, Momentum Thruster IV, Extra Slots CPU III, Base CPU II, Penetration Amp IV, Hull Plating II, Hull Plating III, Adaptive Core III, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, 锻造炉 |
+| [Velkonite Reinforced Plate](/wiki/06-Items/Resources.md#velkonite-reinforced-plate) | 稀有 | 任务, Skylab 锻造厂 | Master Drone, Quantum Laser III, Starfire-III, Dark Matter Plate, Impulse Thruster III, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Extra Slots CPU I, Extra Slots CPU II, Jump CPU, Base CPU I, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Engine II, Adaptive Core II, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Ultra Core, Experimental Fusion Core, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Void Alloy |
+| [Orvium Reinforced Plate](/wiki/06-Items/Resources.md#orvium-reinforced-plate) | 史诗 | 任务, Skylab 锻造厂 | Master Drone, Helios Beam, Dark Matter Plate, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU II, Bodkin Formation, Gemini Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Gyre Formation, P.E.T. Station II, P.E.T. Station III, Experimental Fusion Core, Laser Optics III, Laser Optics IV, Laser Optics V, Organic Scanner I, Void Plate, Laser Optics VI, P.E.T. 摇篮 |
+| [Dark Matter](/wiki/06-Items/Resources.md#dark-matter) | 史诗 | 任务, 黑洞（被吞噬的 N.I.K.E.） | Dark Matter Plate, Antimatter Battery II, Dark Matter Ammo I, Dark Matter Ammo II, Void Alloy, Abyssal Lance, Damage Amp V, Crit Amp V, Penetration Amp V, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV, Rivet IV, Lancet IV, Ember IV, Scatter IV, 研究中心 |
+| [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate) | 神话 | 任务, 装配站 | Master Drone, Helios Beam, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Heavy Shield Core, Engine III, Capacity Shield Cell IV, Momentum Thruster IV, Extra Slots CPU III, Base CPU II, Penetration Amp IV, Hull Plating II, Hull Plating III, Adaptive Core III, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Void Plate, 锻造炉 |
 | [Regular Cluster Chunk](/wiki/06-Items/Resources.md#regular-cluster-chunk) | 史诗 | 小行星, 特别任务 | P.E.T. 摇篮 |
 | [Mythical Cluster Chunk](/wiki/06-Items/Resources.md#mythical-cluster-chunk) | 神话 | 小行星, 特别任务 | P.E.T. 摇篮 |
 | [Legendary Cluster Chunk](/wiki/06-Items/Resources.md#legendary-cluster-chunk) | 传说 | 小行星 | P.E.T. 摇篮 |
 | [Echo Shard](/wiki/06-Items/Resources.md#echo-shard) | 优秀 | Crystalys, Goombah, Bulwark, Phantasm, Seeker, 单人星门, 战队地下城 | 锻造炉插槽 |
 | [Lattice Shard](/wiki/06-Items/Resources.md#lattice-shard) | 稀有 | 单人星门, 战队地下城 | 锻造炉插槽 |
 | [Heartshard](/wiki/06-Items/Resources.md#heartshard) | 史诗 | 单人星门, 战队地下城, 稀有NPC | 锻造炉插槽 |
-| [Lurker Fang](/wiki/06-Items/Resources.md#lurker-fang) | 稀有 | Lurker | Organic Scanner II |
-| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 稀有 | Angler | Organic Scanner II |
-| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 史诗 | The Leviathan | Organic Scanner II |
-| [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) | 稀有 | Revenant | – |
-| [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) | 史诗 | Void Mite | – |
-| [Shade Mask](/wiki/06-Items/Resources.md#shade-mask) | 稀有 | Shade | – |
+| [Lurker Fang](/wiki/06-Items/Resources.md#lurker-fang) | 稀有 | Lurker | Organic Scanner II, Abyssal Core, Engine IV |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 稀有 | Angler | Organic Scanner II, Damage Amp V, Crit Amp V, Penetration Amp V |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 史诗 | The Leviathan | Organic Scanner II, Abyssal Core, Hull Plating IV |
+| [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) | 稀有 | Revenant | Void Alloy, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V |
+| [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) | 史诗 | Void Mite | Void Plate |
+| [Shade Mask](/wiki/06-Items/Resources.md#shade-mask) | 稀有 | Shade | Abyssal Core, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV |
 | [Flagship Log](/wiki/06-Items/Resources.md#flagship-log) | 史诗 | The Drowned Flagship | – |
-| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 史诗 | The Listener | – |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 史诗 | The Listener | Abyssal Lance, Laser Optics VI |
 | [Void Coordinates](/wiki/06-Items/Resources.md#void-coordinates) | 史诗 | The Listener | – |
+| [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | 神话 | 装配站 | Void Plate, Rivet IV, Lancet IV, Ember IV, Scatter IV, 锻造炉 |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 神话 | 装配站 | Abyssal Lance, Damage Amp V, Crit Amp V, Penetration Amp V, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 神话 | 装配站 | Abyssal Lance, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse Thruster V, Momentum Thruster V, Adaptive Core IV |
 
 ## 材料 {#materials}
 
@@ -149,6 +152,21 @@
 - [Miyuki IV](/wiki/02-Ships/Miyuki.md): **180** (另需 Ancient Control Unit ×2, Dark Matter Plate ×8, Miyuki III ×1, Power Core ×9, Reinforced Hull Plate ×18, 50,000 Thulium)
 - [Miyuki V](/wiki/02-Ships/Miyuki.md): **240** (另需 Ancient Control Unit ×3, Dark Matter Plate ×8, Miyuki IV ×1, Power Core ×12, Reinforced Hull Plate ×25, 75,000 Thulium)
 - Organic Scanner I: **60** (另需 Ancient Control Unit ×1, Orvium Reinforced Plate ×5, Power Core ×2, 20,000 信用点, 10,000 Thulium)
+- Void Alloy: **20** (另需 Dark Matter ×10, Reinforced Hull Plate ×7, Revenant Ash ×3, Velkonite Reinforced Plate ×2, 40,000 信用点, 400 Thulium)
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **400** (另需 Abyssal Core ×2, Cataclysite ×200, Dark Matter ×40, Helios Beam ×1, Listener Shard ×3, Power Core ×40, Reinforced Hull Plate ×112, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- [Damage Amp V](/wiki/06-Items/Lasers.md): **100** (另需 Angler Lure ×2, Cataclysite ×100, Damage Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Crit Amp V](/wiki/06-Items/Lasers.md): **100** (另需 Angler Lure ×2, Cataclysite ×100, Crit Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **100** (另需 Angler Lure ×2, Cataclysite ×60, Dark Matter ×15, Penetration Amp IV ×1, Quorvium ×100, Reinforced Hull Plate ×28, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **300** (另需 Abyssal Core ×1, Cataclysite ×100, Dark Matter ×30, Heavy Shield Core ×1, Power Core ×20, Reinforced Hull Plate ×84, Revenant Ash ×5, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **150** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **150** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- Hull Plating IV: **400** (另需 Abyssal Core ×1, Dark Matter ×20, Hull Plating III ×1, Leviathan Scale ×2, Power Core ×30, Reinforced Hull Plate ×140, Void Plate ×5, 9,000,000 信用点, 90,000 Thulium)
+- Repair Drone V: **150** (另需 Abyssal Core ×1, Dark Matter ×10, Power Core ×10, Reinforced Hull Plate ×42, Repair Drone IV ×1, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Laser Optics VI: **1,000** (另需 Abyssal Core ×3, Dark Matter ×100, Laser Optics V ×1, Listener Shard ×3, Orvium Reinforced Plate ×56, Power Core ×120, Reinforced Hull Plate ×210, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **300** (另需 Abyssal Core ×1, Dark Matter ×30, Engine III ×1, Lurker Fang ×3, Power Core ×30, Reinforced Hull Plate ×56, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **200** (另需 Abyssal Core ×1, Dark Matter ×15, Impulse Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **200** (另需 Abyssal Core ×1, Dark Matter ×15, Momentum Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **200** (另需 Abyssal Core ×1, Adaptive Core III ×1, Dark Matter ×20, Power Core ×20, Reinforced Hull Plate ×42, Shade Mask ×2, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
 - [Lancet II](/wiki/06-Items/Rockets.md) （产出 100 个）: **5** (另需 Lancet I ×100, Nyxite ×10, 50,000 信用点, 200 Thulium)
 - [Lancet III](/wiki/06-Items/Rockets.md) （产出 100 个）: **15** (另需 Lancet II ×100, Nyxite ×20, Reinforced Hull Plate ×2, 150,000 信用点, 800 Thulium)
 - [Rivet II](/wiki/06-Items/Rockets.md) （产出 100 个）: **5** (另需 Daraxium ×10, Rivet I ×100, 50,000 信用点, 200 Thulium)
@@ -166,6 +184,10 @@
 - [Marking Rocket](/wiki/06-Items/Rockets.md) （产出 5 个）: **10** (另需 Daraxium ×30, Nyxite ×10, 50,000 信用点, 800 Thulium)
 - [Cooldown Rocket](/wiki/06-Items/Rockets.md) （产出 3 个）: **20** (另需 Ancient Control Unit ×1, Power Core ×3, Quorvium ×40, 100,000 信用点, 2,500 Thulium)
 - [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个）: **20** (另需 Nyxite ×40, Power Core ×2, Quorvium ×20, 90,000 信用点, 2,000 Thulium)
+- [Rivet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **20** (另需 Dark Matter ×5, Reinforced Hull Plate ×7, Rivet III ×100, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Lancet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **20** (另需 Dark Matter ×5, Lancet III ×100, Reinforced Hull Plate ×7, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Ember IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **20** (另需 Dark Matter ×5, Ember III ×100, Reinforced Hull Plate ×7, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Scatter IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **20** (另需 Dark Matter ×5, Reinforced Hull Plate ×7, Scatter III ×100, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
 - [锻造炉](/wiki/06-Items/Forge.md), 标准 → 觉醒: **5** (另需 Daraxium ×15, 10,000 信用点)
 - [锻造炉](/wiki/06-Items/Forge.md), 觉醒 → 共鸣: **32** (另需 Nyxite ×48, 56,000 信用点)
 - [Skylab](/wiki/03-Mechanics/Skylab.md)，建造模块：弹药打印机, 锻造厂, 矿石舱, Orvium 采集器, 资源仓库, 战利品舱, Velkonite 采集器 各 **10**（取自你的物品栏，而不是运输储藏库）
@@ -245,6 +267,22 @@
 - [Miyuki III](/wiki/02-Ships/Miyuki.md): **10** (另需 Ancient Control Unit ×1, Dark Matter Plate ×8, Miyuki II ×1, Power Core ×6, Ship Fragment ×120, 35,000 Thulium)
 - [Miyuki IV](/wiki/02-Ships/Miyuki.md): **18** (另需 Ancient Control Unit ×2, Dark Matter Plate ×8, Miyuki III ×1, Power Core ×9, Ship Fragment ×180, 50,000 Thulium)
 - [Miyuki V](/wiki/02-Ships/Miyuki.md): **25** (另需 Ancient Control Unit ×3, Dark Matter Plate ×8, Miyuki IV ×1, Power Core ×12, Ship Fragment ×240, 75,000 Thulium)
+- Void Alloy: **7** (另需 Dark Matter ×10, Revenant Ash ×3, Ship Fragment ×20, Velkonite Reinforced Plate ×2, 40,000 信用点, 400 Thulium)
+- Void Plate: **14** (另需 Dark Matter Plate ×3, Mite Swarm Core ×2, Orvium Reinforced Plate ×17, Power Core ×4, Void Alloy ×4, 100,000 信用点, 1,000 Thulium)
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **112** (另需 Abyssal Core ×2, Cataclysite ×200, Dark Matter ×40, Helios Beam ×1, Listener Shard ×3, Power Core ×40, Ship Fragment ×400, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- [Damage Amp V](/wiki/06-Items/Lasers.md): **28** (另需 Angler Lure ×2, Cataclysite ×100, Damage Amp IV ×1, Dark Matter ×15, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Crit Amp V](/wiki/06-Items/Lasers.md): **28** (另需 Angler Lure ×2, Cataclysite ×100, Crit Amp IV ×1, Dark Matter ×15, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **28** (另需 Angler Lure ×2, Cataclysite ×60, Dark Matter ×15, Penetration Amp IV ×1, Quorvium ×100, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **84** (另需 Abyssal Core ×1, Cataclysite ×100, Dark Matter ×30, Heavy Shield Core ×1, Power Core ×20, Revenant Ash ×5, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **56** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **56** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- Hull Plating IV: **140** (另需 Abyssal Core ×1, Dark Matter ×20, Hull Plating III ×1, Leviathan Scale ×2, Power Core ×30, Ship Fragment ×400, Void Plate ×5, 9,000,000 信用点, 90,000 Thulium)
+- Repair Drone V: **42** (另需 Abyssal Core ×1, Dark Matter ×10, Power Core ×10, Repair Drone IV ×1, Ship Fragment ×150, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Laser Optics VI: **210** (另需 Abyssal Core ×3, Dark Matter ×100, Laser Optics V ×1, Listener Shard ×3, Orvium Reinforced Plate ×56, Power Core ×120, Ship Fragment ×1,000, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **56** (另需 Abyssal Core ×1, Dark Matter ×30, Engine III ×1, Lurker Fang ×3, Power Core ×30, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **28** (另需 Abyssal Core ×1, Dark Matter ×15, Impulse Thruster IV ×1, Power Core ×16, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **28** (另需 Abyssal Core ×1, Dark Matter ×15, Momentum Thruster IV ×1, Power Core ×16, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **42** (另需 Abyssal Core ×1, Adaptive Core III ×1, Dark Matter ×20, Power Core ×20, Shade Mask ×2, Ship Fragment ×200, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
 - [Lancet III](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Lancet II ×100, Nyxite ×20, Ship Fragment ×15, 150,000 信用点, 800 Thulium)
 - [Rivet III](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Daraxium ×20, Rivet II ×100, Ship Fragment ×15, 150,000 信用点, 800 Thulium)
 - [Ember III](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Cataclysite ×20, Ember II ×100, Ship Fragment ×15, 150,000 信用点, 800 Thulium)
@@ -252,7 +290,12 @@
 - [N.U.K.E.](/wiki/06-Items/Rockets.md): **10** (另需 Cataclysite ×80, Power Core ×4, Scatter III ×6, Ship Fragment ×40, 150,000 信用点, 3,000 Thulium)
 - [N.I.K.E.](/wiki/06-Items/Rockets.md) （产出 5 个）: **4** (另需 Cataclysite ×40, Ship Fragment ×20, 100,000 信用点, 1,500 Thulium)
 - [Shield Breaker](/wiki/06-Items/Rockets.md) （产出 5 个）: **3** (另需 Cataclysite ×40, Ship Fragment ×15, 80,000 信用点, 1,500 Thulium)
+- [Rivet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **7** (另需 Dark Matter ×5, Rivet III ×100, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Lancet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **7** (另需 Dark Matter ×5, Lancet III ×100, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Ember IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **7** (另需 Dark Matter ×5, Ember III ×100, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Scatter IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **7** (另需 Dark Matter ×5, Scatter III ×100, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
 - [锻造炉](/wiki/06-Items/Forge.md), 共鸣 → 辉耀: **23** (另需 Cataclysite ×140, Dark Matter Plate ×2, 267,000 信用点)
+- [锻造炉](/wiki/06-Items/Forge.md), 共鸣 → 辉耀, Void-Forged 装备: **23** (另需 Cataclysite ×140, Void Alloy ×2, 267,000 信用点)
 - [研究中心](/wiki/03-Mechanics/Research.md#fuel)，燃料：每个单位 **33** 科研点
 
 **刷取方法**：击杀 [Goombah](/wiki/04-Aliens/Goombah.md)（星区 3, 4）：平均每次击杀 {{guide:spoils.box.average=Reinforced Hull Plate@Goombah#1;Goombah#2;Goombah#3;Goombah#4}}。
@@ -347,6 +390,19 @@
 - [Miyuki IV](/wiki/02-Ships/Miyuki.md): **9** (另需 Ancient Control Unit ×2, Dark Matter Plate ×8, Miyuki III ×1, Reinforced Hull Plate ×18, Ship Fragment ×180, 50,000 Thulium)
 - [Miyuki V](/wiki/02-Ships/Miyuki.md): **12** (另需 Ancient Control Unit ×3, Dark Matter Plate ×8, Miyuki IV ×1, Reinforced Hull Plate ×25, Ship Fragment ×240, 75,000 Thulium)
 - Organic Scanner I: **2** (另需 Ancient Control Unit ×1, Orvium Reinforced Plate ×5, Ship Fragment ×60, 20,000 信用点, 10,000 Thulium)
+- Void Plate: **4** (另需 Dark Matter Plate ×3, Mite Swarm Core ×2, Orvium Reinforced Plate ×17, Reinforced Hull Plate ×14, Void Alloy ×4, 100,000 信用点, 1,000 Thulium)
+- Abyssal Core: **10** (另需 Ancient Control Unit ×1, Leviathan Scale ×1, Lurker Fang ×2, Shade Mask ×2, 250,000 信用点, 2,500 Thulium)
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **40** (另需 Abyssal Core ×2, Cataclysite ×200, Dark Matter ×40, Helios Beam ×1, Listener Shard ×3, Reinforced Hull Plate ×112, Ship Fragment ×400, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **20** (另需 Abyssal Core ×1, Cataclysite ×100, Dark Matter ×30, Heavy Shield Core ×1, Reinforced Hull Plate ×84, Revenant Ash ×5, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **12** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **12** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Cataclysite ×80, Dark Matter ×20, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- Hull Plating IV: **30** (另需 Abyssal Core ×1, Dark Matter ×20, Hull Plating III ×1, Leviathan Scale ×2, Reinforced Hull Plate ×140, Ship Fragment ×400, Void Plate ×5, 9,000,000 信用点, 90,000 Thulium)
+- Repair Drone V: **10** (另需 Abyssal Core ×1, Dark Matter ×10, Reinforced Hull Plate ×42, Repair Drone IV ×1, Ship Fragment ×150, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Laser Optics VI: **120** (另需 Abyssal Core ×3, Dark Matter ×100, Laser Optics V ×1, Listener Shard ×3, Orvium Reinforced Plate ×56, Reinforced Hull Plate ×210, Ship Fragment ×1,000, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **30** (另需 Abyssal Core ×1, Dark Matter ×30, Engine III ×1, Lurker Fang ×3, Reinforced Hull Plate ×56, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **16** (另需 Abyssal Core ×1, Dark Matter ×15, Impulse Thruster IV ×1, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **16** (另需 Abyssal Core ×1, Dark Matter ×15, Momentum Thruster IV ×1, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **20** (另需 Abyssal Core ×1, Adaptive Core III ×1, Dark Matter ×20, Reinforced Hull Plate ×42, Shade Mask ×2, Ship Fragment ×200, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
 - [N.U.K.E.](/wiki/06-Items/Rockets.md): **4** (另需 Cataclysite ×80, Reinforced Hull Plate ×10, Scatter III ×6, Ship Fragment ×40, 150,000 信用点, 3,000 Thulium)
 - [Freeze Rocket](/wiki/06-Items/Rockets.md) （产出 5 个）: **1** (另需 Cataclysite ×30, Ship Fragment ×10, 50,000 信用点, 1,000 Thulium)
 - [EMP Rocket](/wiki/06-Items/Rockets.md) （产出 5 个）: **2** (另需 Quorvium ×20, Ship Fragment ×10, 60,000 信用点, 1,200 Thulium)
@@ -354,6 +410,7 @@
 - [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md): **4** (另需 Ancient Control Unit ×2, N.U.K.E. ×1, Quorvium ×40, 150,000 信用点, 3,000 Thulium)
 - [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个）: **2** (另需 Nyxite ×40, Quorvium ×20, Ship Fragment ×20, 90,000 信用点, 2,000 Thulium)
 - [锻造炉](/wiki/06-Items/Forge.md), 辉耀 → 升华: **11** (另需 Quorvium ×320, Dark Matter Plate ×2, 833,000 信用点, 2,667 Thulium)
+- [锻造炉](/wiki/06-Items/Forge.md), 辉耀 → 升华, Void-Forged 装备: **11** (另需 Quorvium ×320, Void Alloy ×2, 833,000 信用点, 2,667 Thulium)
 - [研究中心](/wiki/03-Mechanics/Research.md#fuel)，燃料：每个单位 **100** 科研点
 
 **刷取方法**：击杀 [Crystalys](/wiki/04-Aliens/Crystalys.md)（星区 4）：平均每次击杀 {{guide:spoils.box.average=Power Core@Crystalys#1;Crystalys#2;Crystalys#3;Crystalys#4}}；最近的来源是 [Goombah](/wiki/04-Aliens/Goombah.md)（星区 3），每次击杀 {{guide:spoils.box.average=Power Core@Goombah#1;Goombah#2;Goombah#3;Goombah#4}}。
@@ -408,6 +465,7 @@
 - [Miyuki IV](/wiki/02-Ships/Miyuki.md): **2** (另需 Dark Matter Plate ×8, Miyuki III ×1, Power Core ×9, Reinforced Hull Plate ×18, Ship Fragment ×180, 50,000 Thulium)
 - [Miyuki V](/wiki/02-Ships/Miyuki.md): **3** (另需 Dark Matter Plate ×8, Miyuki IV ×1, Power Core ×12, Reinforced Hull Plate ×25, Ship Fragment ×240, 75,000 Thulium)
 - Organic Scanner I: **1** (另需 Orvium Reinforced Plate ×5, Power Core ×2, Ship Fragment ×60, 20,000 信用点, 10,000 Thulium)
+- Abyssal Core: **1** (另需 Leviathan Scale ×1, Lurker Fang ×2, Power Core ×10, Shade Mask ×2, 250,000 信用点, 2,500 Thulium)
 - [Cooldown Rocket](/wiki/06-Items/Rockets.md) （产出 3 个）: **1** (另需 Power Core ×3, Quorvium ×40, Ship Fragment ×20, 100,000 信用点, 2,500 Thulium)
 - [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md): **2** (另需 N.U.K.E. ×1, Power Core ×4, Quorvium ×40, 150,000 信用点, 3,000 Thulium)
 - [研究中心](/wiki/03-Mechanics/Research.md#fuel)，燃料：每个单位 **650** 科研点
@@ -505,6 +563,13 @@
 - [Ultra Core](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **120** (另需 Quorvium ×90, Velkonite Reinforced Plate ×4, 320 信用点, 687 Thulium)
 - [Experimental Fusion Core](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **140** (另需 Orvium Reinforced Plate ×1, Quorvium ×105, Velkonite Reinforced Plate ×8, 9,058 信用点, 1,315 Thulium)
 - [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **120** (另需 Dark Matter ×1, Quorvium ×90, 4,873 信用点, 987 Thulium)
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **200** (另需 Abyssal Core ×2, Dark Matter ×40, Helios Beam ×1, Listener Shard ×3, Power Core ×40, Reinforced Hull Plate ×112, Ship Fragment ×400, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- [Damage Amp V](/wiki/06-Items/Lasers.md): **100** (另需 Angler Lure ×2, Damage Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Crit Amp V](/wiki/06-Items/Lasers.md): **100** (另需 Angler Lure ×2, Crit Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **60** (另需 Angler Lure ×2, Dark Matter ×15, Penetration Amp IV ×1, Quorvium ×100, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **100** (另需 Abyssal Core ×1, Dark Matter ×30, Heavy Shield Core ×1, Power Core ×20, Reinforced Hull Plate ×84, Revenant Ash ×5, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **80** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **80** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
 - [Ember II](/wiki/06-Items/Rockets.md) （产出 100 个）: **10** (另需 Ember I ×100, Ship Fragment ×5, 50,000 信用点, 200 Thulium)
 - [Ember III](/wiki/06-Items/Rockets.md) （产出 100 个）: **20** (另需 Ember II ×100, Reinforced Hull Plate ×2, Ship Fragment ×15, 150,000 信用点, 800 Thulium)
 - [N.U.K.E.](/wiki/06-Items/Rockets.md): **80** (另需 Power Core ×4, Reinforced Hull Plate ×10, Scatter III ×6, Ship Fragment ×40, 150,000 信用点, 3,000 Thulium)
@@ -512,6 +577,7 @@
 - [Freeze Rocket](/wiki/06-Items/Rockets.md) （产出 5 个）: **30** (另需 Power Core ×1, Ship Fragment ×10, 50,000 信用点, 1,000 Thulium)
 - [Shield Breaker](/wiki/06-Items/Rockets.md) （产出 5 个）: **40** (另需 Reinforced Hull Plate ×3, Ship Fragment ×15, 80,000 信用点, 1,500 Thulium)
 - [锻造炉](/wiki/06-Items/Forge.md), 共鸣 → 辉耀: **140** (另需 Reinforced Hull Plate ×23, Dark Matter Plate ×2, 267,000 信用点)
+- [锻造炉](/wiki/06-Items/Forge.md), 共鸣 → 辉耀, Void-Forged 装备: **140** (另需 Reinforced Hull Plate ×23, Void Alloy ×2, 267,000 信用点)
 - [研究中心](/wiki/03-Mechanics/Research.md#fuel)，燃料：每个单位 **5** 科研点
 
 **刷取方法**：击杀 [Crystalys](/wiki/04-Aliens/Crystalys.md)（星区 4）：平均每次击杀 {{guide:spoils.box.average=Cataclysite@Crystalys#1;Crystalys#2;Crystalys#3;Crystalys#4}}；最近的来源是 [Goombah](/wiki/04-Aliens/Goombah.md)（星区 3），每次击杀 {{guide:spoils.box.average=Cataclysite@Goombah#1;Goombah#2;Goombah#3;Goombah#4}}。
@@ -537,6 +603,7 @@
 - [Ultra Core](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **90** (另需 Cataclysite ×120, Velkonite Reinforced Plate ×4, 320 信用点, 687 Thulium)
 - [Experimental Fusion Core](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **105** (另需 Cataclysite ×140, Orvium Reinforced Plate ×1, Velkonite Reinforced Plate ×8, 9,058 信用点, 1,315 Thulium)
 - [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **90** (另需 Cataclysite ×120, Dark Matter ×1, 4,873 信用点, 987 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **100** (另需 Angler Lure ×2, Cataclysite ×60, Dark Matter ×15, Penetration Amp IV ×1, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
 - [Scatter II](/wiki/06-Items/Rockets.md) （产出 100 个）: **10** (另需 Scatter I ×100, Ship Fragment ×5, 50,000 信用点, 200 Thulium)
 - [Scatter III](/wiki/06-Items/Rockets.md) （产出 100 个）: **20** (另需 Reinforced Hull Plate ×2, Scatter II ×100, Ship Fragment ×15, 150,000 信用点, 800 Thulium)
 - [EMP Rocket](/wiki/06-Items/Rockets.md) （产出 5 个）: **20** (另需 Power Core ×2, Ship Fragment ×10, 60,000 信用点, 1,200 Thulium)
@@ -545,6 +612,7 @@
 - [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md): **40** (另需 Ancient Control Unit ×2, N.U.K.E. ×1, Power Core ×4, 150,000 信用点, 3,000 Thulium)
 - [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个）: **20** (另需 Nyxite ×40, Power Core ×2, Ship Fragment ×20, 90,000 信用点, 2,000 Thulium)
 - [锻造炉](/wiki/06-Items/Forge.md), 辉耀 → 升华: **320** (另需 Power Core ×11, Dark Matter Plate ×2, 833,000 信用点, 2,667 Thulium)
+- [锻造炉](/wiki/06-Items/Forge.md), 辉耀 → 升华, Void-Forged 装备: **320** (另需 Power Core ×11, Void Alloy ×2, 833,000 信用点, 2,667 Thulium)
 - [研究中心](/wiki/03-Mechanics/Research.md#fuel)，燃料：每个单位 **8** 科研点
 
 **刷取方法**：击杀 [Crystalys](/wiki/04-Aliens/Crystalys.md)（星区 4）：平均每次击杀 {{guide:spoils.box.average=Quorvium@Crystalys#1;Crystalys#2;Crystalys#3;Crystalys#4}}；最近的来源是 [Goombah](/wiki/04-Aliens/Goombah.md)（星区 3），每次击杀 {{guide:spoils.box.average=Quorvium@Goombah#1;Goombah#2;Goombah#3;Goombah#4}}。
@@ -674,6 +742,7 @@
 - Laser Optics III: **12** (另需 Laser Optics II ×1, Orvium Reinforced Plate ×2, Power Core ×6, Reinforced Hull Plate ×10, Ship Fragment ×120, 30,000 Thulium)
 - Laser Optics IV: **14** (另需 Ancient Control Unit ×2, Laser Optics III ×1, Orvium Reinforced Plate ×6, Power Core ×9, Reinforced Hull Plate ×18, Ship Fragment ×180, 50,000 Thulium)
 - Laser Optics V: **15** (另需 Ancient Control Unit ×3, Laser Optics IV ×1, Orvium Reinforced Plate ×10, Power Core ×12, Reinforced Hull Plate ×25, Ship Fragment ×240, 75,000 Thulium)
+- Void Alloy: **2** (另需 Dark Matter ×10, Reinforced Hull Plate ×7, Revenant Ash ×3, Ship Fragment ×20, 40,000 信用点, 400 Thulium)
 
 **模块升级**：装配站可升级 Quantum Laser II → Quantum Laser III, Quantum Laser III → Starfire-III, Impulse Thruster II → Impulse Thruster III, Absorption Shield Cell I → Absorption Shield Cell II, Absorption Shield Cell II → Absorption Shield Cell III, Capacity Shield Cell I → Capacity Shield Cell II, Capacity Shield Cell II → Capacity Shield Cell III, Impulse Thruster I → Impulse Thruster II, Momentum Thruster I → Momentum Thruster II, Momentum Thruster II → Momentum Thruster III, Damage Amp I → Damage Amp II, Damage Amp II → Damage Amp III, Crit Amp I → Crit Amp II, Crit Amp II → Crit Amp III, Penetration Amp I → Penetration Amp II, Penetration Amp II → Penetration Amp III, Engine I → Engine II 和 Adaptive Core I → Adaptive Core II。每次升级都会消耗起点部件，并在其他材料之外再要求这些强化板。新部件会保留你放入的部件的锻造等级和加成。参见 [装配站中的模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)。
 
@@ -725,6 +794,8 @@
 - Laser Optics IV: **6** (另需 Ancient Control Unit ×2, Laser Optics III ×1, Power Core ×9, Reinforced Hull Plate ×18, Ship Fragment ×180, Velkonite Reinforced Plate ×14, 50,000 Thulium)
 - Laser Optics V: **10** (另需 Ancient Control Unit ×3, Laser Optics IV ×1, Power Core ×12, Reinforced Hull Plate ×25, Ship Fragment ×240, Velkonite Reinforced Plate ×15, 75,000 Thulium)
 - Organic Scanner I: **5** (另需 Ancient Control Unit ×1, Power Core ×2, Ship Fragment ×60, 20,000 信用点, 10,000 Thulium)
+- Void Plate: **17** (另需 Dark Matter Plate ×3, Mite Swarm Core ×2, Power Core ×4, Reinforced Hull Plate ×14, Void Alloy ×4, 100,000 信用点, 1,000 Thulium)
+- Laser Optics VI: **56** (另需 Abyssal Core ×3, Dark Matter ×100, Laser Optics V ×1, Listener Shard ×3, Power Core ×120, Reinforced Hull Plate ×210, Ship Fragment ×1,000, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
 - **P.E.T. 摇篮**（机库）：每组装一只 P.E.T. 需要 1，外加 1 个与该 P.E.T. 等级相同的 Cluster Chunk。
 
 **模块升级**：装配站可升级 Starfire-III → Helios Beam。每次升级都会消耗起点部件，并在其他材料之外再要求这些强化板。新部件会保留你放入的部件的锻造等级和加成。参见 [装配站中的模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)。
@@ -748,14 +819,33 @@
 - [Antimatter Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **3** (另需 Antimatter Battery I ×1,000, 4,740 信用点, 75 Thulium)
 - [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **1** (另需 Cataclysite ×120, Quorvium ×90, 4,873 信用点, 987 Thulium)
 - [Dark Matter Ammo II](/wiki/06-Items/Lasers.md) （产出 1,000 个）: **4** (另需 Dark Matter Ammo I ×1,000, 200 Thulium)
+- Void Alloy: **10** (另需 Reinforced Hull Plate ×7, Revenant Ash ×3, Ship Fragment ×20, Velkonite Reinforced Plate ×2, 40,000 信用点, 400 Thulium)
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **40** (另需 Abyssal Core ×2, Cataclysite ×200, Helios Beam ×1, Listener Shard ×3, Power Core ×40, Reinforced Hull Plate ×112, Ship Fragment ×400, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- [Damage Amp V](/wiki/06-Items/Lasers.md): **15** (另需 Angler Lure ×2, Cataclysite ×100, Damage Amp IV ×1, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Crit Amp V](/wiki/06-Items/Lasers.md): **15** (另需 Angler Lure ×2, Cataclysite ×100, Crit Amp IV ×1, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **15** (另需 Angler Lure ×2, Cataclysite ×60, Penetration Amp IV ×1, Quorvium ×100, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **30** (另需 Abyssal Core ×1, Cataclysite ×100, Heavy Shield Core ×1, Power Core ×20, Reinforced Hull Plate ×84, Revenant Ash ×5, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **20** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Cataclysite ×80, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **20** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Cataclysite ×80, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- Hull Plating IV: **20** (另需 Abyssal Core ×1, Hull Plating III ×1, Leviathan Scale ×2, Power Core ×30, Reinforced Hull Plate ×140, Ship Fragment ×400, Void Plate ×5, 9,000,000 信用点, 90,000 Thulium)
+- Repair Drone V: **10** (另需 Abyssal Core ×1, Power Core ×10, Reinforced Hull Plate ×42, Repair Drone IV ×1, Ship Fragment ×150, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Laser Optics VI: **100** (另需 Abyssal Core ×3, Laser Optics V ×1, Listener Shard ×3, Orvium Reinforced Plate ×56, Power Core ×120, Reinforced Hull Plate ×210, Ship Fragment ×1,000, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **30** (另需 Abyssal Core ×1, Engine III ×1, Lurker Fang ×3, Power Core ×30, Reinforced Hull Plate ×56, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **15** (另需 Abyssal Core ×1, Impulse Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **15** (另需 Abyssal Core ×1, Momentum Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **20** (另需 Abyssal Core ×1, Adaptive Core III ×1, Power Core ×20, Reinforced Hull Plate ×42, Shade Mask ×2, Ship Fragment ×200, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Rivet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **5** (另需 Reinforced Hull Plate ×7, Rivet III ×100, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Lancet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **5** (另需 Lancet III ×100, Reinforced Hull Plate ×7, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Ember IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **5** (另需 Ember III ×100, Reinforced Hull Plate ×7, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
+- [Scatter IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **5** (另需 Reinforced Hull Plate ×7, Scatter III ×100, Ship Fragment ×20, Void Alloy ×2, 900,000 信用点, 9,000 Thulium)
 - [巨型挖掘机](/wiki/03-Mechanics/Giant-Excavator.md)，燃料：1 个可烧 **10** 分钟的开采，燃料箱可放 3 个
-- [研究中心](/wiki/03-Mechanics/Research.md#dark-matter)，顶端科技：40 项中每项 **10** 个
+- [研究中心](/wiki/03-Mechanics/Research.md#dark-matter)，顶端科技：61 项中每项 **10** 个
 
 **刷取方法**：向黑洞发射 [N.I.K.E.](/wiki/06-Items/Rockets.md) 火箭（由装配站制造），并赶在别人之前拾取其区域边缘的货箱。完整流程见 [Dark Matter 与 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)。
 
 ### Dark Matter Plate
 
-*神话资源。* 在装配站中用 Dark Matter 和两块强化板压制而成。锻造炉的最高两个等级各需要两块，每条升级链的最后一阶也需要。
+*神话资源。* 在装配站用 Dark Matter 和两块强化板压制而成。锻造炉的最高两个等级各需要两块（Void-Forged 装备在这里需要 Void Alloy），大多数升级链中 Void-Forged 之前的最后一个等级也需要。
 
 **获取方式**
 
@@ -785,6 +875,7 @@
 - [Miyuki III](/wiki/02-Ships/Miyuki.md): **8** (另需 Ancient Control Unit ×1, Miyuki II ×1, Power Core ×6, Reinforced Hull Plate ×10, Ship Fragment ×120, 35,000 Thulium)
 - [Miyuki IV](/wiki/02-Ships/Miyuki.md): **8** (另需 Ancient Control Unit ×2, Miyuki III ×1, Power Core ×9, Reinforced Hull Plate ×18, Ship Fragment ×180, 50,000 Thulium)
 - [Miyuki V](/wiki/02-Ships/Miyuki.md): **8** (另需 Ancient Control Unit ×3, Miyuki IV ×1, Power Core ×12, Reinforced Hull Plate ×25, Ship Fragment ×240, 75,000 Thulium)
+- Void Plate: **3** (另需 Mite Swarm Core ×2, Orvium Reinforced Plate ×17, Power Core ×4, Reinforced Hull Plate ×14, Void Alloy ×4, 100,000 信用点, 1,000 Thulium)
 - [锻造炉](/wiki/06-Items/Forge.md), 共鸣 → 辉耀: **2** (另需 Reinforced Hull Plate ×23, Cataclysite ×140, 267,000 信用点)
 - [锻造炉](/wiki/06-Items/Forge.md), 辉耀 → 升华: **2** (另需 Power Core ×11, Quorvium ×320, 833,000 信用点, 2,667 Thulium)
 - [Skylab](/wiki/03-Mechanics/Skylab.md)，引擎模块：建造需要 **1**，之后第 2 到 5 级需要 2, 3, 5 和 8
@@ -914,6 +1005,8 @@
 **用途**
 
 - Organic Scanner II: **2** (另需 Angler Lure ×2, Leviathan Scale ×1, Organic Scanner I ×1, 50,000 信用点, 20,000 Thulium)
+- Abyssal Core: **2** (另需 Ancient Control Unit ×1, Leviathan Scale ×1, Power Core ×10, Shade Mask ×2, 250,000 信用点, 2,500 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **3** (另需 Abyssal Core ×1, Dark Matter ×30, Engine III ×1, Power Core ×30, Reinforced Hull Plate ×56, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Lurker：没有别的会掉落它。
 
@@ -929,6 +1022,9 @@
 **用途**
 
 - Organic Scanner II: **2** (另需 Leviathan Scale ×1, Lurker Fang ×2, Organic Scanner I ×1, 50,000 信用点, 20,000 Thulium)
+- [Damage Amp V](/wiki/06-Items/Lasers.md): **2** (另需 Cataclysite ×100, Damage Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Crit Amp V](/wiki/06-Items/Lasers.md): **2** (另需 Cataclysite ×100, Crit Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **2** (另需 Cataclysite ×60, Dark Matter ×15, Penetration Amp IV ×1, Quorvium ×100, Reinforced Hull Plate ×28, Ship Fragment ×100, Void Plate ×3, 7,000,000 信用点, 70,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Angler：没有别的会掉落它。
 
@@ -944,6 +1040,8 @@
 **用途**
 
 - Organic Scanner II: **1** (另需 Angler Lure ×2, Lurker Fang ×2, Organic Scanner I ×1, 50,000 信用点, 20,000 Thulium)
+- Abyssal Core: **1** (另需 Ancient Control Unit ×1, Lurker Fang ×2, Power Core ×10, Shade Mask ×2, 250,000 信用点, 2,500 Thulium)
+- Hull Plating IV: **2** (另需 Abyssal Core ×1, Dark Matter ×20, Hull Plating III ×1, Power Core ×30, Reinforced Hull Plate ×140, Ship Fragment ×400, Void Plate ×5, 9,000,000 信用点, 90,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Leviathan：没有别的会掉落它。
 
@@ -958,7 +1056,10 @@
 
 **用途**
 
-- 目前没有任何东西使用它。
+- Void Alloy: **3** (另需 Dark Matter ×10, Reinforced Hull Plate ×7, Ship Fragment ×20, Velkonite Reinforced Plate ×2, 40,000 信用点, 400 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **5** (另需 Abyssal Core ×1, Cataclysite ×100, Dark Matter ×30, Heavy Shield Core ×1, Power Core ×20, Reinforced Hull Plate ×84, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **4** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **4** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Revenant：没有别的会掉落它。
 
@@ -973,7 +1074,7 @@
 
 **用途**
 
-- 目前没有任何东西使用它。
+- Void Plate: **2** (另需 Dark Matter Plate ×3, Orvium Reinforced Plate ×17, Power Core ×4, Reinforced Hull Plate ×14, Void Alloy ×4, 100,000 信用点, 1,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Void Mite：没有别的会掉落它。
 
@@ -988,7 +1089,10 @@
 
 **用途**
 
-- 目前没有任何东西使用它。
+- Abyssal Core: **2** (另需 Ancient Control Unit ×1, Leviathan Scale ×1, Lurker Fang ×2, Power Core ×10, 250,000 信用点, 2,500 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **2** (另需 Abyssal Core ×1, Dark Matter ×15, Impulse Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **2** (另需 Abyssal Core ×1, Dark Matter ×15, Momentum Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **2** (另需 Abyssal Core ×1, Adaptive Core III ×1, Dark Matter ×20, Power Core ×20, Reinforced Hull Plate ×42, Ship Fragment ×200, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Shade：没有别的会掉落它。
 
@@ -1018,7 +1122,8 @@
 
 **用途**
 
-- 目前没有任何东西使用它。
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **3** (另需 Abyssal Core ×2, Cataclysite ×200, Dark Matter ×40, Helios Beam ×1, Power Core ×40, Reinforced Hull Plate ×112, Ship Fragment ×400, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- Laser Optics VI: **3** (另需 Abyssal Core ×3, Dark Matter ×100, Laser Optics V ×1, Orvium Reinforced Plate ×56, Power Core ×120, Reinforced Hull Plate ×210, Ship Fragment ×1,000, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Listener：没有别的会掉落它。
 
@@ -1036,6 +1141,82 @@
 - 目前没有任何东西使用它。
 
 **刷取方法**：在 DV-1、Deep Void 的黑暗中猎杀 Listener：没有别的会掉落它。
+
+### Void Alloy
+
+*神话资源。* 在装配站由 Dark Matter、Ship Fragments、板材和 Deep Void 的 Revenant Ash 精炼而成：Void-Forged 等级的大宗材料。Void Plate 和 IV 等级的火箭都用它制造，锻造炉也需要它来提升 Void-Forged 装备。
+
+**获取方式**
+
+- **装配站**：用 Dark Matter ×10, Reinforced Hull Plate ×7, Revenant Ash ×3, Ship Fragment ×20 和 Velkonite Reinforced Plate ×2 精炼而成，花费 40,000 信用点, 400 Thulium 和 300 秒。外星人不会掉落它。
+- **另外**：商店不出售。
+
+**用途**
+
+- Void Plate: **4** (另需 Dark Matter Plate ×3, Mite Swarm Core ×2, Orvium Reinforced Plate ×17, Power Core ×4, Reinforced Hull Plate ×14, 100,000 信用点, 1,000 Thulium)
+- [Rivet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Dark Matter ×5, Reinforced Hull Plate ×7, Rivet III ×100, Ship Fragment ×20, 900,000 信用点, 9,000 Thulium)
+- [Lancet IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Dark Matter ×5, Lancet III ×100, Reinforced Hull Plate ×7, Ship Fragment ×20, 900,000 信用点, 9,000 Thulium)
+- [Ember IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Dark Matter ×5, Ember III ×100, Reinforced Hull Plate ×7, Ship Fragment ×20, 900,000 信用点, 9,000 Thulium)
+- [Scatter IV](/wiki/06-Items/Rockets.md) （产出 100 个）: **2** (另需 Dark Matter ×5, Reinforced Hull Plate ×7, Scatter III ×100, Ship Fragment ×20, 900,000 信用点, 9,000 Thulium)
+- [锻造炉](/wiki/06-Items/Forge.md), 共鸣 → 辉耀, Void-Forged 装备: **2** (另需 Reinforced Hull Plate ×23, Cataclysite ×140, 267,000 信用点)
+- [锻造炉](/wiki/06-Items/Forge.md), 辉耀 → 升华, Void-Forged 装备: **2** (另需 Power Core ×11, Quorvium ×320, 833,000 信用点, 2,667 Thulium)
+
+**刷取方法**：它靠精炼而不是拾取：收集上面装配站一行所列的材料（每种材料在本页都有自己的小节），然后在装配站开始制造。请先研究配方：[Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) 的科技。
+
+### Void Plate
+
+*神话资源。* 在装配站由 Dark Matter Plate、Void Alloy 和 Deep Void 的 Mite Swarm Core 精炼而成。每件 Void-Forged 装备都需要它。
+
+**获取方式**
+
+- **装配站**：用 Dark Matter Plate ×3, Mite Swarm Core ×2, Orvium Reinforced Plate ×17, Power Core ×4, Reinforced Hull Plate ×14 和 Void Alloy ×4 精炼而成，花费 100,000 信用点, 1,000 Thulium 和 900 秒。外星人不会掉落它。
+- **另外**：商店不出售。
+
+**用途**
+
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **8** (另需 Abyssal Core ×2, Cataclysite ×200, Dark Matter ×40, Helios Beam ×1, Listener Shard ×3, Power Core ×40, Reinforced Hull Plate ×112, Ship Fragment ×400, 14,000,000 信用点, 140,000 Thulium)
+- [Damage Amp V](/wiki/06-Items/Lasers.md): **3** (另需 Angler Lure ×2, Cataclysite ×100, Damage Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Ship Fragment ×100, 7,000,000 信用点, 70,000 Thulium)
+- [Crit Amp V](/wiki/06-Items/Lasers.md): **3** (另需 Angler Lure ×2, Cataclysite ×100, Crit Amp IV ×1, Dark Matter ×15, Reinforced Hull Plate ×28, Ship Fragment ×100, 7,000,000 信用点, 70,000 Thulium)
+- [Penetration Amp V](/wiki/06-Items/Lasers.md): **3** (另需 Angler Lure ×2, Cataclysite ×60, Dark Matter ×15, Penetration Amp IV ×1, Quorvium ×100, Reinforced Hull Plate ×28, Ship Fragment ×100, 7,000,000 信用点, 70,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **6** (另需 Abyssal Core ×1, Cataclysite ×100, Dark Matter ×30, Heavy Shield Core ×1, Power Core ×20, Reinforced Hull Plate ×84, Revenant Ash ×5, Ship Fragment ×300, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **4** (另需 Abyssal Core ×1, Capacity Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **4** (另需 Absorption Shield Cell IV ×1, Abyssal Core ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, 14,000,000 信用点, 140,000 Thulium)
+- Hull Plating IV: **5** (另需 Abyssal Core ×1, Dark Matter ×20, Hull Plating III ×1, Leviathan Scale ×2, Power Core ×30, Reinforced Hull Plate ×140, Ship Fragment ×400, 9,000,000 信用点, 90,000 Thulium)
+- Repair Drone V: **3** (另需 Abyssal Core ×1, Dark Matter ×10, Power Core ×10, Reinforced Hull Plate ×42, Repair Drone IV ×1, Ship Fragment ×150, 9,000,000 信用点, 90,000 Thulium)
+- Laser Optics VI: **20** (另需 Abyssal Core ×3, Dark Matter ×100, Laser Optics V ×1, Listener Shard ×3, Orvium Reinforced Plate ×56, Power Core ×120, Reinforced Hull Plate ×210, Ship Fragment ×1,000, 350,000,000 信用点, 3,500,000 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **6** (另需 Abyssal Core ×1, Dark Matter ×30, Engine III ×1, Lurker Fang ×3, Power Core ×30, Reinforced Hull Plate ×56, Ship Fragment ×300, 18,000,000 信用点, 180,000 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **3** (另需 Abyssal Core ×1, Dark Matter ×15, Impulse Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **3** (另需 Abyssal Core ×1, Dark Matter ×15, Momentum Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **4** (另需 Abyssal Core ×1, Adaptive Core III ×1, Dark Matter ×20, Power Core ×20, Reinforced Hull Plate ×42, Shade Mask ×2, Ship Fragment ×200, 14,000,000 信用点, 140,000 Thulium)
+
+**模块升级**：装配站可升级 Helios Beam → Abyssal Lance, Damage Amp IV → Damage Amp V, Crit Amp IV → Crit Amp V, Penetration Amp IV → Penetration Amp V, Heavy Shield Core → Void Aegis Core, Capacity Shield Cell IV → Capacity Shield Cell V, Absorption Shield Cell IV → Absorption Shield Cell V, Hull Plating III → Hull Plating IV, Repair Drone IV → Repair Drone V, Engine III → Engine IV, Impulse Thruster IV → Impulse Thruster V, Momentum Thruster IV → Momentum Thruster V 和 Adaptive Core III → Adaptive Core IV。每次升级都会消耗起点部件，并在其他材料之外再要求这些强化板。新部件会保留你放入的部件的锻造等级和加成。参见 [装配站中的模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)。
+
+**刷取方法**：它靠精炼而不是拾取：收集上面装配站一行所列的材料（每种材料在本页都有自己的小节），然后在装配站开始制造。请先研究配方：[Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) 的科技。
+
+### Abyssal Core
+
+*神话资源。* 在装配站由一个 Ancient Control Unit 和 Deep Void 的掉落物（Leviathan Scale、Lurker Fang 和 Shade Mask）精炼而成。Void-Forged 等级的稀缺材料：除三种 Amp V 外，每件 Void-Forged 装备都需要它。
+
+**获取方式**
+
+- **装配站**：用 Ancient Control Unit ×1, Leviathan Scale ×1, Lurker Fang ×2, Power Core ×10 和 Shade Mask ×2 精炼而成，花费 250,000 信用点, 2,500 Thulium 和 1,800 秒。外星人不会掉落它。
+- **另外**：商店不出售。
+
+**用途**
+
+- [Abyssal Lance](/wiki/06-Items/Lasers.md): **2** (另需 Cataclysite ×200, Dark Matter ×40, Helios Beam ×1, Listener Shard ×3, Power Core ×40, Reinforced Hull Plate ×112, Ship Fragment ×400, Void Plate ×8, 14,000,000 信用点, 140,000 Thulium)
+- [Void Aegis Core](/wiki/06-Items/Shields.md): **1** (另需 Cataclysite ×100, Dark Matter ×30, Heavy Shield Core ×1, Power Core ×20, Reinforced Hull Plate ×84, Revenant Ash ×5, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Capacity Shield Cell V](/wiki/06-Items/Shields.md): **1** (另需 Capacity Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- [Absorption Shield Cell V](/wiki/06-Items/Shields.md): **1** (另需 Absorption Shield Cell IV ×1, Cataclysite ×80, Dark Matter ×20, Power Core ×12, Reinforced Hull Plate ×56, Revenant Ash ×4, Ship Fragment ×150, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+- Hull Plating IV: **1** (另需 Dark Matter ×20, Hull Plating III ×1, Leviathan Scale ×2, Power Core ×30, Reinforced Hull Plate ×140, Ship Fragment ×400, Void Plate ×5, 9,000,000 信用点, 90,000 Thulium)
+- Repair Drone V: **1** (另需 Dark Matter ×10, Power Core ×10, Reinforced Hull Plate ×42, Repair Drone IV ×1, Ship Fragment ×150, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Laser Optics VI: **3** (另需 Dark Matter ×100, Laser Optics V ×1, Listener Shard ×3, Orvium Reinforced Plate ×56, Power Core ×120, Reinforced Hull Plate ×210, Ship Fragment ×1,000, Void Plate ×20, 350,000,000 信用点, 3,500,000 Thulium)
+- [Engine IV](/wiki/06-Items/Propulsion.md): **1** (另需 Dark Matter ×30, Engine III ×1, Lurker Fang ×3, Power Core ×30, Reinforced Hull Plate ×56, Ship Fragment ×300, Void Plate ×6, 18,000,000 信用点, 180,000 Thulium)
+- [Impulse Thruster V](/wiki/06-Items/Propulsion.md): **1** (另需 Dark Matter ×15, Impulse Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- [Momentum Thruster V](/wiki/06-Items/Propulsion.md): **1** (另需 Dark Matter ×15, Momentum Thruster IV ×1, Power Core ×16, Reinforced Hull Plate ×28, Shade Mask ×2, Ship Fragment ×200, Void Plate ×3, 9,000,000 信用点, 90,000 Thulium)
+- Adaptive Core IV: **1** (另需 Adaptive Core III ×1, Dark Matter ×20, Power Core ×20, Reinforced Hull Plate ×42, Shade Mask ×2, Ship Fragment ×200, Void Plate ×4, 14,000,000 信用点, 140,000 Thulium)
+
+**刷取方法**：它靠精炼而不是拾取：收集上面装配站一行所列的材料（每种材料在本页都有自己的小节），然后在装配站开始制造。请先研究配方：[Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) 的科技。
 
 ## 货币 {#currencies}
 
@@ -1079,7 +1260,7 @@
 **用途**
 
 - **商店**：有 27 件物品以信用点标价（价格见它们的页面：[物品](/wiki/06-Items/Overview.md)和[火箭](/wiki/06-Items/Rockets.md)）。
-- **装配站**，每次制造：[Master Drone](/wiki/06-Items/Drones.md) 1,000,000, [Starfire-III](/wiki/06-Items/Lasers.md) 100,000, P.E.T. Station I 100,000, P.E.T. Station II 300,000, P.E.T. Station III 1,100,000, [Ultra Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 320, [Experimental Fusion Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 9,058, [Antimatter Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 4,740, [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个） 4,873, Organic Scanner I 20,000, Organic Scanner II 50,000, Plating Bar 125,000, Shield Block 125,000, Absorber T 140,000, Shield Pip 25,000, Focus Lens 135,000, Crit Coil 150,000, Penetrator 86,250, Ion Coupler 55,000, Drive Line 86,250, Loop Engine 140,000, Evasion Fin 90,000, Flux Cell 125,000, Mender 150,000, Regen Coil 55,000, Aura Bar 125,000, [Lancet II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Lancet III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [Rivet II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Rivet III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [Ember II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Ember III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [Scatter II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Scatter III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [N.U.K.E.](/wiki/06-Items/Rockets.md) 150,000, [N.I.K.E.](/wiki/06-Items/Rockets.md) （产出 5 个） 100,000, [Freeze Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 50,000, [EMP Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 60,000, [Shield Breaker](/wiki/06-Items/Rockets.md) （产出 5 个） 80,000, [Toxic Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 60,000, [Marking Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 50,000, [Cooldown Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 100,000, [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md) 150,000, [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 90,000。
+- **装配站**，每次制造：[Master Drone](/wiki/06-Items/Drones.md) 1,000,000, [Starfire-III](/wiki/06-Items/Lasers.md) 100,000, P.E.T. Station I 100,000, P.E.T. Station II 300,000, P.E.T. Station III 1,100,000, [Ultra Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 320, [Experimental Fusion Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 9,058, [Antimatter Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 4,740, [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个） 4,873, Organic Scanner I 20,000, Organic Scanner II 50,000, Plating Bar 125,000, Shield Block 125,000, Absorber T 140,000, Shield Pip 25,000, Focus Lens 135,000, Crit Coil 150,000, Penetrator 86,250, Drive Line 86,250, Loop Engine 140,000, Evasion Fin 90,000, Flux Cell 125,000, Mender 150,000, Regen Coil 55,000, Aura Bar 125,000, Void Alloy 40,000, Void Plate 100,000, Abyssal Core 250,000, [Abyssal Lance](/wiki/06-Items/Lasers.md) 14,000,000, [Damage Amp V](/wiki/06-Items/Lasers.md) 7,000,000, [Crit Amp V](/wiki/06-Items/Lasers.md) 7,000,000, [Penetration Amp V](/wiki/06-Items/Lasers.md) 7,000,000, [Void Aegis Core](/wiki/06-Items/Shields.md) 18,000,000, [Capacity Shield Cell V](/wiki/06-Items/Shields.md) 14,000,000, [Absorption Shield Cell V](/wiki/06-Items/Shields.md) 14,000,000, Hull Plating IV 9,000,000, Repair Drone V 9,000,000, Laser Optics VI 350,000,000, [Engine IV](/wiki/06-Items/Propulsion.md) 18,000,000, [Impulse Thruster V](/wiki/06-Items/Propulsion.md) 9,000,000, [Momentum Thruster V](/wiki/06-Items/Propulsion.md) 9,000,000, Adaptive Core IV 14,000,000, [Lancet II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Lancet III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [Rivet II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Rivet III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [Ember II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Ember III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [Scatter II](/wiki/06-Items/Rockets.md) （产出 100 个） 50,000, [Scatter III](/wiki/06-Items/Rockets.md) （产出 100 个） 150,000, [N.U.K.E.](/wiki/06-Items/Rockets.md) 150,000, [N.I.K.E.](/wiki/06-Items/Rockets.md) （产出 5 个） 100,000, [Freeze Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 50,000, [EMP Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 60,000, [Shield Breaker](/wiki/06-Items/Rockets.md) （产出 5 个） 80,000, [Toxic Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 60,000, [Marking Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 50,000, [Cooldown Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 100,000, [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md) 150,000, [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 90,000, [Rivet IV](/wiki/06-Items/Rockets.md) （产出 100 个） 900,000, [Lancet IV](/wiki/06-Items/Rockets.md) （产出 100 个） 900,000, [Ember IV](/wiki/06-Items/Rockets.md) （产出 100 个） 900,000, [Scatter IV](/wiki/06-Items/Rockets.md) （产出 100 个） 900,000。
 - **[锻造炉](/wiki/06-Items/Forge.md)**，每个等级步骤：标准 → 觉醒 10,000, 觉醒 → 共鸣 56,000, 共鸣 → 辉耀 267,000, 辉耀 → 升华 833,000。
 - **锻造炉合并**，按得到的等级：觉醒 5,000, 共鸣 25,000, 辉耀 100,000, 升华 250,000。
 - **[Skylab](/wiki/03-Mechanics/Skylab.md)** 建造与升级，每个模块的价格（1 级是建造，更高的每一级都有各自的价格）：弹药打印机 20,000（1 级），5,600,000（20 级）, 信用点农场 0（1 级），7,000,000（20 级）, 防御模块 500,000（1 级），14,000,000（5 级）, 引擎模块 375,000（1 级），8,750,000（5 级）, 锻造厂 5,000（1 级），9,000,000（20 级）, 矿石舱 5,000（1 级），4,500,000（20 级）, Orvium 采集器 20,000（1 级），5,500,000（20 级）, 雷达模块 250,000（1 级），2,250,000（3 级）, 研究中心 25,000（每级 x1.5）, 火箭工厂 20,000（1 级），1,400,000（20 级）, 太阳能 500（1 级），9,000,000（20 级）, 资源仓库 5,000（1 级），4,500,000（20 级）, Thulium 农场 5,000（1 级），8,500,000（20 级）, 战利品舱 100,000（1 级），2,325,000（20 级）, Velkonite 采集器 20,000（1 级），5,500,000（20 级）。 核心始终存在，所以你为它支付的第一个价格是 2 级的价格：1,500（此后每级 x1.5）。
@@ -1111,7 +1292,7 @@
 **用途**
 
 - **商店**：有 20 件物品以 Thulium 标价（价格见它们的页面：[物品](/wiki/06-Items/Overview.md)）。
-- **装配站**，每次制造：[Master Drone](/wiki/06-Items/Drones.md) 50,000, [Quantum Laser III](/wiki/06-Items/Lasers.md) 1,500, [Starfire-III](/wiki/06-Items/Lasers.md) 1,500, [Helios Beam](/wiki/06-Items/Lasers.md) 2,000, [Paragon](/wiki/02-Ships/Paragon.md) 1,500, [Wraith](/wiki/02-Ships/Wraith.md) 20,000, [Laser Damage Booster II](/wiki/06-Items/Boosters.md) 20,000, [Shield Wall Booster II](/wiki/06-Items/Boosters.md) 15,000, [Hull Plating Booster II](/wiki/06-Items/Boosters.md) 15,000, [Damage Amp IV](/wiki/06-Items/Lasers.md) 2,400, [Crit Amp IV](/wiki/06-Items/Lasers.md) 2,400, [Absorption Shield Cell IV](/wiki/06-Items/Shields.md) 5,000, [Impulse Thruster IV](/wiki/06-Items/Propulsion.md) 4,000, Dark Matter Plate 250, [Ironclad](/wiki/02-Ships/Ironclad.md) 10,500, [Heavy Shield Core](/wiki/06-Items/Shields.md) 4,000, [Engine III](/wiki/06-Items/Propulsion.md) 4,000, [Impulse Thruster III](/wiki/06-Items/Propulsion.md) 3,000, [Absorption Shield Cell II](/wiki/06-Items/Shields.md) 2,000, [Absorption Shield Cell III](/wiki/06-Items/Shields.md) 3,000, [Capacity Shield Cell II](/wiki/06-Items/Shields.md) 2,000, [Capacity Shield Cell III](/wiki/06-Items/Shields.md) 3,000, [Capacity Shield Cell IV](/wiki/06-Items/Shields.md) 5,000, [Impulse Thruster II](/wiki/06-Items/Propulsion.md) 2,000, [Momentum Thruster II](/wiki/06-Items/Propulsion.md) 2,000, [Momentum Thruster III](/wiki/06-Items/Propulsion.md) 3,000, [Momentum Thruster IV](/wiki/06-Items/Propulsion.md) 4,000, [Storm](/wiki/02-Ships/Storm.md) 15,000, Extra Slots CPU I 12,000, Extra Slots CPU II 30,000, Extra Slots CPU III 75,000, Jump CPU 40,000, Base CPU I 8,000, Base CPU II 20,000, Auto-Repair CPU 15,000, Testudo Formation 15,000, Bodkin Formation 42,000, Asterism Formation 14,000, Gemini Formation 76,000, Adamant Formation 18,000, Ballista Formation 48,000, Stiletto Formation 92,000, Rampart Formation 77,000, Sanctum Formation 40,000, Shrike Formation 17,000, Culler Formation 40,000, Redoubt Formation 42,000, Auger Formation 41,000, Cordon Formation 43,000, Centurion Formation 16,000, Gyre Formation 40,000, [Damage Amp II](/wiki/06-Items/Lasers.md) 500, [Damage Amp III](/wiki/06-Items/Lasers.md) 2,000, [Crit Amp II](/wiki/06-Items/Lasers.md) 500, [Crit Amp III](/wiki/06-Items/Lasers.md) 2,000, [Penetration Amp II](/wiki/06-Items/Lasers.md) 500, [Penetration Amp III](/wiki/06-Items/Lasers.md) 2,000, [Penetration Amp IV](/wiki/06-Items/Lasers.md) 2,400, Hull Plating II 2,500, Hull Plating III 4,000, [Engine II](/wiki/06-Items/Propulsion.md) 2,000, Adaptive Core II 2,000, Adaptive Core III 4,000, Energetic Wall II 600, P.E.T. Station I 2,000, P.E.T. Station II 4,000, P.E.T. Station III 12,000, Auto-Rocket CPU 20,000, [Ultra Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 687, [Experimental Fusion Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 1,315, [Siphon Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 250, [Antimatter Battery I](/wiki/06-Items/Lasers.md) （产出 1,000 个） 100, [Antimatter Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 75, [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个） 987, [Dark Matter Ammo II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 200, Rocket Launcher II 150,000, Rocket Launcher III 400,000, Rocket Launcher IV 900,000, Rocket Launcher V 2,000,000, Mine II 200, Mine III 400, Laser Optics I 8,000, Laser Optics II 15,000, Laser Optics III 30,000, Laser Optics IV 50,000, Laser Optics V 75,000, [Miyuki](/wiki/02-Ships/Miyuki.md) 6,000, [Miyuki II](/wiki/02-Ships/Miyuki.md) 20,000, [Miyuki III](/wiki/02-Ships/Miyuki.md) 35,000, [Miyuki IV](/wiki/02-Ships/Miyuki.md) 50,000, [Miyuki V](/wiki/02-Ships/Miyuki.md) 75,000, Organic Scanner I 10,000, Organic Scanner II 20,000, Plating Bar 750, Shield Block 750, Absorber T 840, Shield Pip 150, Focus Lens 810, Crit Coil 900, Penetrator 518, Ion Coupler 330, Drive Line 518, Loop Engine 840, Evasion Fin 540, Flux Cell 750, Mender 900, Regen Coil 330, Aura Bar 750, [Lancet II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Lancet III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [Rivet II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Rivet III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [Ember II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Ember III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [Scatter II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Scatter III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [N.U.K.E.](/wiki/06-Items/Rockets.md) 3,000, [N.I.K.E.](/wiki/06-Items/Rockets.md) （产出 5 个） 1,500, [Freeze Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 1,000, [EMP Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 1,200, [Shield Breaker](/wiki/06-Items/Rockets.md) （产出 5 个） 1,500, [Toxic Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 1,000, [Marking Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 800, [Cooldown Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 2,500, [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md) 3,000, [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 2,000。
+- **装配站**，每次制造：[Master Drone](/wiki/06-Items/Drones.md) 50,000, [Quantum Laser III](/wiki/06-Items/Lasers.md) 1,500, [Starfire-III](/wiki/06-Items/Lasers.md) 1,500, [Helios Beam](/wiki/06-Items/Lasers.md) 2,000, [Paragon](/wiki/02-Ships/Paragon.md) 1,500, [Wraith](/wiki/02-Ships/Wraith.md) 20,000, [Laser Damage Booster II](/wiki/06-Items/Boosters.md) 20,000, [Shield Wall Booster II](/wiki/06-Items/Boosters.md) 15,000, [Hull Plating Booster II](/wiki/06-Items/Boosters.md) 15,000, [Damage Amp IV](/wiki/06-Items/Lasers.md) 2,400, [Crit Amp IV](/wiki/06-Items/Lasers.md) 2,400, [Absorption Shield Cell IV](/wiki/06-Items/Shields.md) 5,000, [Impulse Thruster IV](/wiki/06-Items/Propulsion.md) 4,000, Dark Matter Plate 250, [Ironclad](/wiki/02-Ships/Ironclad.md) 10,500, [Heavy Shield Core](/wiki/06-Items/Shields.md) 4,000, [Engine III](/wiki/06-Items/Propulsion.md) 4,000, [Impulse Thruster III](/wiki/06-Items/Propulsion.md) 3,000, [Absorption Shield Cell II](/wiki/06-Items/Shields.md) 2,000, [Absorption Shield Cell III](/wiki/06-Items/Shields.md) 3,000, [Capacity Shield Cell II](/wiki/06-Items/Shields.md) 2,000, [Capacity Shield Cell III](/wiki/06-Items/Shields.md) 3,000, [Capacity Shield Cell IV](/wiki/06-Items/Shields.md) 5,000, [Impulse Thruster II](/wiki/06-Items/Propulsion.md) 2,000, [Momentum Thruster II](/wiki/06-Items/Propulsion.md) 2,000, [Momentum Thruster III](/wiki/06-Items/Propulsion.md) 3,000, [Momentum Thruster IV](/wiki/06-Items/Propulsion.md) 4,000, [Storm](/wiki/02-Ships/Storm.md) 15,000, Extra Slots CPU I 12,000, Extra Slots CPU II 30,000, Extra Slots CPU III 75,000, Jump CPU 40,000, Base CPU I 8,000, Base CPU II 20,000, Auto-Repair CPU 15,000, Testudo Formation 15,000, Bodkin Formation 42,000, Asterism Formation 14,000, Gemini Formation 76,000, Adamant Formation 18,000, Ballista Formation 48,000, Stiletto Formation 92,000, Rampart Formation 77,000, Sanctum Formation 40,000, Shrike Formation 17,000, Culler Formation 40,000, Redoubt Formation 42,000, Auger Formation 41,000, Cordon Formation 43,000, Centurion Formation 16,000, Gyre Formation 40,000, [Damage Amp II](/wiki/06-Items/Lasers.md) 500, [Damage Amp III](/wiki/06-Items/Lasers.md) 2,000, [Crit Amp II](/wiki/06-Items/Lasers.md) 500, [Crit Amp III](/wiki/06-Items/Lasers.md) 2,000, [Penetration Amp II](/wiki/06-Items/Lasers.md) 500, [Penetration Amp III](/wiki/06-Items/Lasers.md) 2,000, [Penetration Amp IV](/wiki/06-Items/Lasers.md) 2,400, Hull Plating II 2,500, Hull Plating III 4,000, [Engine II](/wiki/06-Items/Propulsion.md) 2,000, Adaptive Core II 2,000, Adaptive Core III 4,000, Energetic Wall II 600, P.E.T. Station I 2,000, P.E.T. Station II 4,000, P.E.T. Station III 12,000, Auto-Rocket CPU 20,000, [Ultra Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 687, [Experimental Fusion Core](/wiki/06-Items/Lasers.md) （产出 1,000 个） 1,315, [Siphon Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 250, [Antimatter Battery I](/wiki/06-Items/Lasers.md) （产出 1,000 个） 100, [Antimatter Battery II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 75, [Dark Matter Ammo I](/wiki/06-Items/Lasers.md) （产出 1,000 个） 987, [Dark Matter Ammo II](/wiki/06-Items/Lasers.md) （产出 1,000 个） 200, Rocket Launcher II 150,000, Rocket Launcher III 400,000, Rocket Launcher IV 900,000, Rocket Launcher V 2,000,000, Mine II 200, Mine III 400, Laser Optics I 8,000, Laser Optics II 15,000, Laser Optics III 30,000, Laser Optics IV 50,000, Laser Optics V 75,000, [Miyuki](/wiki/02-Ships/Miyuki.md) 6,000, [Miyuki II](/wiki/02-Ships/Miyuki.md) 20,000, [Miyuki III](/wiki/02-Ships/Miyuki.md) 35,000, [Miyuki IV](/wiki/02-Ships/Miyuki.md) 50,000, [Miyuki V](/wiki/02-Ships/Miyuki.md) 75,000, Organic Scanner I 10,000, Organic Scanner II 20,000, Plating Bar 750, Shield Block 750, Absorber T 840, Shield Pip 150, Focus Lens 810, Crit Coil 900, Penetrator 518, Drive Line 518, Loop Engine 840, Evasion Fin 540, Flux Cell 750, Mender 900, Regen Coil 330, Aura Bar 750, Void Alloy 400, Void Plate 1,000, Abyssal Core 2,500, [Abyssal Lance](/wiki/06-Items/Lasers.md) 140,000, [Damage Amp V](/wiki/06-Items/Lasers.md) 70,000, [Crit Amp V](/wiki/06-Items/Lasers.md) 70,000, [Penetration Amp V](/wiki/06-Items/Lasers.md) 70,000, [Void Aegis Core](/wiki/06-Items/Shields.md) 180,000, [Capacity Shield Cell V](/wiki/06-Items/Shields.md) 140,000, [Absorption Shield Cell V](/wiki/06-Items/Shields.md) 140,000, Hull Plating IV 90,000, Repair Drone V 90,000, Laser Optics VI 3,500,000, [Engine IV](/wiki/06-Items/Propulsion.md) 180,000, [Impulse Thruster V](/wiki/06-Items/Propulsion.md) 90,000, [Momentum Thruster V](/wiki/06-Items/Propulsion.md) 90,000, Adaptive Core IV 140,000, [Lancet II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Lancet III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [Rivet II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Rivet III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [Ember II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Ember III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [Scatter II](/wiki/06-Items/Rockets.md) （产出 100 个） 200, [Scatter III](/wiki/06-Items/Rockets.md) （产出 100 个） 800, [N.U.K.E.](/wiki/06-Items/Rockets.md) 3,000, [N.I.K.E.](/wiki/06-Items/Rockets.md) （产出 5 个） 1,500, [Freeze Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 1,000, [EMP Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 1,200, [Shield Breaker](/wiki/06-Items/Rockets.md) （产出 5 个） 1,500, [Toxic Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 1,000, [Marking Rocket](/wiki/06-Items/Rockets.md) （产出 5 个） 800, [Cooldown Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 2,500, [Gravitational N.U.K.E.](/wiki/06-Items/Rockets.md) 3,000, [Support Rocket](/wiki/06-Items/Rockets.md) （产出 3 个） 2,000, [Rivet IV](/wiki/06-Items/Rockets.md) （产出 100 个） 9,000, [Lancet IV](/wiki/06-Items/Rockets.md) （产出 100 个） 9,000, [Ember IV](/wiki/06-Items/Rockets.md) （产出 100 个） 9,000, [Scatter IV](/wiki/06-Items/Rockets.md) （产出 100 个） 9,000。
 - **[锻造炉](/wiki/06-Items/Forge.md)**，每个等级步骤：辉耀 → 升华 2,667。
 - **[Skylab](/wiki/03-Mechanics/Skylab.md)** 建造与升级，每个模块的价格（1 级是建造，更高的每一级都有各自的价格）：弹药打印机 500（1 级），11,000（20 级）, 信用点农场 0（1 级），550（20 级）, 防御模块 2,000（1 级），56,000（5 级）, 引擎模块 1,500（1 级），35,000（5 级）, 锻造厂 500（1 级），10,000（20 级）, 矿石舱 250（1 级），550（20 级）, Orvium 采集器 500（1 级），12,500（20 级）, 雷达模块 1,000（1 级），9,000（3 级）, 研究中心 500（每级 x1.5）, 火箭工厂 500（1 级），2,800（20 级）, 太阳能 50（1 级），10,000（20 级）, 资源仓库 250（1 级），550（20 级）, Thulium 农场 500（1 级），16,000（20 级）, 战利品舱 400（1 级），9,300（20 级）, Velkonite 采集器 500（1 级），12,500（20 级）。
 - **[研究](/wiki/03-Mechanics/Research.md#the-thulium-boost)**：研究中心的一次加速需要 5,000 Thulium。
@@ -1125,7 +1306,8 @@
 
 - **货箱**：外星人的掉落物会落在它爆炸处的一个货箱里，在 30 秒内专属于击杀它的飞行员和其战队。[Resource Magnet Booster](/wiki/06-Items/Boosters.md) 会让货箱的内容增加 25%。参见[货箱](/wiki/03-Mechanics/Cargo.md)。
 - **残骸**：被摧毁的[企业飞行员](/wiki/03-Mechanics/Company-Pilots.md)不会留下货箱和零件，无论是谁或什么摧毁了它，所以飞行员的舰船不是材料来源。和平协议结束后，在你的[世界](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)允许 PvP 的地方，你可以击落另一家企业的飞行员；摧毁你自己企业的飞行员会扣 100 荣誉。
-- **模块升级**：装配站通过升级低一级的部件来制造 Quantum Laser III, Starfire-III, Helios Beam, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Heavy Shield Core, Engine III, Impulse Thruster III, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Capacity Shield Cell IV, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Momentum Thruster IV, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Penetration Amp IV, Hull Plating II, Hull Plating III, Engine II, Adaptive Core II 和 Adaptive Core III，并消耗该部件。升级需要 Velkonite Reinforced Plate, Dark Matter Plate 和 Orvium Reinforced Plate，与 Master Drone, Dark Matter Plate, Extra Slots CPU I, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU I, Base CPU II, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Ultra Core, Experimental Fusion Core, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki II, Miyuki III, Miyuki IV, Miyuki V 和 Organic Scanner I 相同。新部件会保留你放入的部件的锻造等级和加成。参见 [装配站中的模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)。
+- **模块升级**：装配站通过升级低一级的部件来制造 Quantum Laser III, Starfire-III, Helios Beam, Damage Amp IV, Crit Amp IV, Absorption Shield Cell IV, Impulse Thruster IV, Heavy Shield Core, Engine III, Impulse Thruster III, Absorption Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell II, Capacity Shield Cell III, Capacity Shield Cell IV, Impulse Thruster II, Momentum Thruster II, Momentum Thruster III, Momentum Thruster IV, Damage Amp II, Damage Amp III, Crit Amp II, Crit Amp III, Penetration Amp II, Penetration Amp III, Penetration Amp IV, Hull Plating II, Hull Plating III, Engine II, Adaptive Core II 和 Adaptive Core III，并消耗该部件。升级需要 Velkonite Reinforced Plate, Dark Matter Plate 和 Orvium Reinforced Plate，与 Master Drone, Dark Matter Plate, Extra Slots CPU I, Extra Slots CPU II, Extra Slots CPU III, Jump CPU, Base CPU I, Base CPU II, Auto-Repair CPU, Testudo Formation, Bodkin Formation, Asterism Formation, Gemini Formation, Adamant Formation, Ballista Formation, Stiletto Formation, Rampart Formation, Sanctum Formation, Shrike Formation, Culler Formation, Redoubt Formation, Auger Formation, Cordon Formation, Centurion Formation, Gyre Formation, P.E.T. Station I, P.E.T. Station II, P.E.T. Station III, Auto-Rocket CPU, Ultra Core, Experimental Fusion Core, Laser Optics I, Laser Optics II, Laser Optics III, Laser Optics IV, Laser Optics V, Miyuki II, Miyuki III, Miyuki IV, Miyuki V, Organic Scanner I, Void Alloy, Void Plate 和 Laser Optics VI 相同。新部件会保留你放入的部件的锻造等级和加成。参见 [装配站中的模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)。
+- **模块升级**：装配站通过升级低一级的部件来制造 Abyssal Lance, Damage Amp V, Crit Amp V, Penetration Amp V, Void Aegis Core, Capacity Shield Cell V, Absorption Shield Cell V, Hull Plating IV, Repair Drone V, Engine IV, Impulse Thruster V, Momentum Thruster V 和 Adaptive Core IV，并消耗该部件。升级需要 Abyssal Core 和 Void Plate，与 Laser Optics VI 相同。新部件会保留你放入的部件的锻造等级和加成。参见 [装配站中的模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)。
 - **存放位置**：装配站、锻造炉和 Skylab 建造使用的是物品栏里零散的物品堆。舰船上或运输储藏库中的物品堆不算。
 - **重置**：你物品栏中的材料遵循[重置规则](/wiki/03-Mechanics/Wipe-Timeline.md)；存放在 Skylab 资源仓库里的矿石会保留。
 

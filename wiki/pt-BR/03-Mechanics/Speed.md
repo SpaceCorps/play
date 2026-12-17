@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 43de857ffcad0375 -->
+<!-- wiki-i18n source: 92ba34dcabd74a27 -->
 <!-- wiki-i18n title: Velocidade -->
 # Cálculo da velocidade {#speed-calculation}
 
@@ -18,10 +18,10 @@ Cada motor equipado gera velocidade, e o mesmo vale para cada núcleo adaptativo
 
 \[\text{Velocidade do motor} = (\text{Velocidade base do motor} + \text{Bônus fixo dos propulsores}) \times \text{Multiplicador dos propulsores}\]
 
-- **Bônus fixo dos propulsores**: a soma de todos os acréscimos fixos de velocidade dos propulsores (por exemplo, o Impulse Thruster III é `+12.75` de velocidade).
-- **Multiplicador dos propulsores**: o produto de todos os multiplicadores de velocidade dos propulsores encaixados naquele motor (por exemplo, o Momentum Thruster III é `1.0765` ou `+7.65%`, o Impulse Thruster III, `1.0255` ou `+2.55%`). Ele multiplica tudo o que o motor produz: a velocidade base dele e os bônus fixos dos propulsores. Um núcleo adaptativo não tem velocidade base própria, e os bônus fixos dos propulsores dele são multiplicados do mesmo jeito.
+- **Bônus fixo dos propulsores**: a soma de todos os acréscimos fixos de velocidade dos propulsores (por exemplo, o Impulse Thruster III é `+11.688` de velocidade).
+- **Multiplicador dos propulsores**: o produto de todos os multiplicadores de velocidade dos propulsores encaixados naquele motor (por exemplo, o Momentum Thruster III é `1.06473` ou `+6.47%`, o Impulse Thruster III, `1.02231` ou `+2.23%`). Ele multiplica tudo o que o motor produz: a velocidade base dele e os bônus fixos dos propulsores. Um núcleo adaptativo não tem velocidade base própria, e os bônus fixos dos propulsores dele são multiplicados do mesmo jeito.
 
-Um Engine III (velocidade base 15) com três Momentum Thruster IV (`+11.135`, `1.0935`) produz (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3, e com três Impulse Thruster IV (`+14.025`, `1.02975`), (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3. Um bônus da Forja no multiplicador de um propulsor faz crescer a parte acima de 1: +15% sobre `1.0935` dá `1.1075`.
+Um Engine IV (velocidade base 15) com três Momentum Thruster V (`+11.135`, `1.0935`) produz (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3, e com três Impulse Thruster V (`+14.025`, `1.02975`), (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3. Um bônus da Forja no multiplicador de um propulsor faz crescer a parte acima de 1: +15% sobre `1.0935` dá `1.1075`.
 
 ### 2. Retornos decrescentes (eficiência marginal) {#2-diminishing-returns-marginal-efficiency-}
 
@@ -41,7 +41,7 @@ Além disso, a velocidade do motor é multiplicada pela eficiência do slot (nú
 
 O percentual total de bônus de velocidade é a soma de todos os bônus de velocidade dos motores (e híbridos) equipados, menos as penalidades dos escudos equipados:
 
-- **Bônus de velocidade dos motores**: os motores somam percentuais de velocidade positivos (por exemplo, o Engine III soma `+4%`).
+- **Bônus de velocidade dos motores**: os motores somam percentuais de velocidade positivos (por exemplo, o Engine III soma `+3.2%`).
 - **Penalidade de velocidade dos escudos**: escudos pesados sobrecarregam a nave e somam percentuais de velocidade negativos (por exemplo, o Heavy Shield Core soma `-5%` de velocidade).
 - **Escala por slot**: esses bônus e penalidades percentuais também são escalados pela eficiência do slot em que o item está equipado. Um escudo em um dos seus drones deixa você mais lento, assim como um escudo em um slot de núcleo.
 - **Nunca abaixo de zero**: por mais escudos que você carregue, a sua velocidade não cai abaixo de 0.

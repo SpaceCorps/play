@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ Static 的源头：**Throat** 里一只巨大的水晶耳朵，藏在活水晶�
 - **它从不猎杀，也没有自己的激光。** 它在听。你在它听力范围内发射的每一轮激光和每一枚火箭（其范围远超你的激光射程）都会给你增加一层**噪音**；恐惧条下面的条会显示你的层数。
 - **噪音满 {{guide:behaviour.ability:noise.stacks@The Listener}} 层时，它可能选中你。** 一次只选一名飞行员：先是一个简短的预兆，然后是一道沉重的光束。你到达真正的光、安全的地方或隐形，在你与它之间隔上一堵墙，飞出它的射程，或关灯飞行时，光束就会中断；已经关灯飞行的飞行员不会被选中。一次选择之后它要等几秒才选下一个，被选中的飞行员从零重新开始。
 - **安静会清除它。** 不开火地关灯飞行 {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} 秒，会清除你的噪音。小队轮流制造噪音。
-- 它的身体很宽：激光可以从它内部打到它，因为射程是算到它中心的。
+- 它的身体很宽：你激光的射程是算到它边缘的，而不是中心。
 - 它死后 {{guide:vitals.respawn@The Listener}} 会回来。它的箱子只掷一次，在击杀所报酬的飞行员之间分配；其中有一个 **Void Coordinates**。参与击杀它是失落的远征队的第 10 步。
 
 ### Dormant 虫群的来访 {#the-dormant-swarms-visit}

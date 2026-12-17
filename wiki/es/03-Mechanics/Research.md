@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a6c8a62231de92ec -->
+<!-- wiki-i18n source: 7a4a6e85a200042e -->
 <!-- wiki-i18n title: Investigación -->
 # Investigación {#research}
 
@@ -30,7 +30,7 @@ Esta página reúne el árbol de tecnologías completo con el tiempo de cada una
 
 <!-- research-centre:end -->
 
-**Schematics.** Un [Schematics](/wiki/06-Items/Special-Items.md#schematics) quita 24 horas a la investigación que está en marcha: si quedan 24 horas o menos, se termina al instante, y una más larga pierde 24 horas y sigue (205 de las 227 tecnologías tardan 24 horas o menos, así que uno las termina desde el principio; las otras 22 necesitan de 2 a 10). Lo que costó la investigación se pagó al empezar y no se devuelve, la ciencia que habría quemado el tiempo saltado se queda en tu depósito y, cuando la investigación termina, la siguiente tecnología de tu cola empieza al instante.
+**Schematics.** Un [Schematics](/wiki/06-Items/Special-Items.md#schematics) quita 24 horas a la investigación que está en marcha: si quedan 24 horas o menos, se termina al instante, y una más larga pierde 24 horas y sigue (220 de las 247 tecnologías tardan 24 horas o menos, así que uno las termina desde el principio; las otras 27 necesitan de 2 a 10). Lo que costó la investigación se pagó al empezar y no se devuelve, la ciencia que habría quemado el tiempo saltado se queda en tu depósito y, cuando la investigación termina, la siguiente tecnología de tu cola empieza al instante.
 
 **Los amplificadores láser y el último nivel.** Los Damage, Crit y Penetration Amps de los niveles II a IV se investigan como el resto de fabricaciones. Los pilotos que tenían o habían puesto en cola amps al llegar las líneas de amps recibieron la tecnología de cada uno de ellos y la de los niveles inferiores. Trece tecnologías necesitan una tecnología de otro árbol, la de la Dark Matter Plate, del árbol Recursos, porque el último nivel de cada cadena de mejora pide cuatro plates y una Ancient Control Unit: los Damage, Crit y Penetration Amps del nivel IV, las Absorption y Capacity Shield Cells del nivel IV, los Impulse y Momentum Thrusters del nivel IV, el Heavy Shield Core, el Engine III, el Adaptive Core III, el Helios Beam, el Extra Slots CPU III y el Base CPU II. Un piloto que investigó una de ellas antes la conserva, y necesita la tecnología de la plate para fabricar sus plates. El árbol de abajo no dibuja ninguna flecha para ella, pero la tabla la lista y la tarjeta del juego la nombra ([Dark Matter y Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -112,6 +112,7 @@ Lo que hace un impulso con el tiempo de una investigación, con impulso desde su
 | 18 h | 9 h | 1 | 5.000 |
 | 1 d | 12 h | 1 | 5.000 |
 | 2 d | 1 d | 1 | 5.000 |
+| 3 d | 1 d 12 h | 2 | 10.000 |
 | 4 d | 2 d | 2 | 10.000 |
 | 7 d | 3 d 12 h | 4 | 20.000 |
 | 10 d | 5 d | 5 | 25.000 |
@@ -125,13 +126,13 @@ Las tecnologías de lo más alto del árbol necesitan además Dark Matter. Sale 
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- **10 Dark Matter** por cada una de las 22 tecnologías de la tabla de abajo, además de la ciencia: introdúcelo en el Centro de investigación (desde tu inventario, con la nave aterrizada) antes de empezar, y la investigación lo toma al empezar.
+- **10 Dark Matter** por cada una de las 43 tecnologías de la tabla de abajo, además de la ciencia: introdúcelo en el Centro de investigación (desde tu inventario, con la nave aterrizada) antes de empezar, y la investigación lo toma al empezar.
 - **La regla:** un objeto de rareza Épico o superior cuya investigación tarda 10 h o más. El N.I.K.E., con el que se obtiene el Dark Matter, nunca lo necesita.
 - **Las formaciones de drones** quedan fuera de la regla: cada investigación de formación pide Dark Matter, 5, 13 o 20 según su fuerza, como muestra la tabla.
 - **El blindaje de casco** también queda fuera de la regla: sus dos investigaciones piden más, 25 de Dark Matter por un día de investigación y 40 por dos días, como muestra la tabla.
 - **Si cancelas una investigación,** el Dark Matter que introdujiste para ella vuelve al Centro. El progreso y la ciencia ya quemada, no.
 - **Una cola entera.** Ponerla en cola no cuesta nada, y cada tecnología en cola toma su Dark Matter cuando empieza; por eso conviene meter de una vez el Dark Matter de toda la cola. El botón Añadir llena el Centro hasta lo que las tecnologías en cola toman en total (y la tecnología elegida, si aún no está en cola), por mucho que necesite la primera, y cada tecnología en cola muestra si el Dark Matter del Centro la cubre. Una cola que se detuvo por falta de Dark Matter empieza sola en cuanto añades lo que faltaba.
-- Todas juntas piden 474 Dark Matter.
+- Todas juntas piden 684 Dark Matter.
 
 | Tecnología | Rareza | Tiempo de investigación | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -175,6 +176,27 @@ Las tecnologías de lo más alto del árbol necesitan además Dark Matter. Sale 
 | [Miyuki III](/wiki/02-Ships/Miyuki.md) | Épico | 1 d | 10 |
 | [Miyuki IV](/wiki/02-Ships/Miyuki.md) | Épico | 2 d | 10 |
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | Mítico | 2 d | 10 |
+| [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | Mítico | 1 d | 10 |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | Mítico | 1 d | 10 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | Mítico | 1 d | 10 |
+| [Abyssal Lance](/wiki/06-Items/Lasers.md#lasers) | Eterno | 2 d | 10 |
+| [Damage Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | Eterno | 1 d | 10 |
+| [Crit Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | Eterno | 1 d | 10 |
+| [Penetration Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | Eterno | 1 d | 10 |
+| [Void Aegis Core](/wiki/06-Items/Shields.md#shield-cores) | Eterno | 2 d | 10 |
+| [Capacity Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | Eterno | 1 d | 10 |
+| [Absorption Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | Eterno | 1 d | 10 |
+| [Hull Plating IV](/wiki/06-Items/Hull-Plating.md#the-three-platings) | Eterno | 2 d | 10 |
+| [Repair Drone V](/wiki/06-Items/Extras.md#repair-drones) | Eterno | 1 d | 10 |
+| [Laser Optics VI](/wiki/06-Items/Extras.md#laser-optics) | Eterno | 3 d | 10 |
+| [Engine IV](/wiki/06-Items/Propulsion.md#engines) | Eterno | 2 d | 10 |
+| [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Eterno | 1 d | 10 |
+| [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Eterno | 1 d | 10 |
+| [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | Eterno | 1 d | 10 |
+| [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eterno | 10 h | 10 |
+| [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eterno | 10 h | 10 |
+| [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eterno | 10 h | 10 |
+| [Scatter IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eterno | 10 h | 10 |
 
 <!-- research-dark-matter:end -->
 
@@ -429,7 +451,6 @@ Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 
 Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
 Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
 Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
-Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
 Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
 Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
 Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
@@ -437,6 +458,64 @@ Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 
 Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
 Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
 Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
+### Void Forging {#tree-void-forging}
+
+```tree research
+Void Alloy | resource, mythical | craft 40000 Credits, 400 Thulium, 300 s | research 86400 s, 86400 science, 10 Dark Matter | 20 Ship Fragment, 7 Reinforced Hull Plate, 2 Velkonite Reinforced Plate, 10 Dark Matter, 3 Revenant Ash | /wiki/06-Items/Resources.md#void-alloy
+Void Plate | resource, mythical | craft 100000 Credits, 1000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 14 Reinforced Hull Plate, 4 Power Core, 17 Orvium Reinforced Plate, 3 Dark Matter Plate, 2 Mite Swarm Core, 4 Void Alloy | /wiki/06-Items/Resources.md#void-plate
+Abyssal Core | resource, mythical | craft 250000 Credits, 2500 Thulium, 1800 s | research 86400 s, 86400 science, 10 Dark Matter | 10 Power Core, 1 Ancient Control Unit, 2 Lurker Fang, 1 Leviathan Scale, 2 Shade Mask | /wiki/06-Items/Resources.md#abyssal-core
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Void Aegis Core | shield, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Heavy Shield Core, 300 Ship Fragment, 84 Reinforced Hull Plate, 20 Power Core, 100 Cataclysite, 30 Dark Matter, 5 Revenant Ash, 6 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#shield-cores
+Capacity Shield Cell V | shield-cell, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Capacity Shield Cell IV, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite, 20 Dark Matter, 4 Revenant Ash, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#shield-cells
+Absorption Shield Cell V | shield-cell, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Absorption Shield Cell IV, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite, 20 Dark Matter, 4 Revenant Ash, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#shield-cells
+Hull Plating IV | hull-plating, eternal | craft 9000000 Credits, 90000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Hull Plating III, 400 Ship Fragment, 140 Reinforced Hull Plate, 30 Power Core, 20 Dark Matter, 2 Leviathan Scale, 5 Void Plate, 1 Abyssal Core | /wiki/06-Items/Hull-Plating.md#the-three-platings
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
+Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Engine III, 300 Ship Fragment, 56 Reinforced Hull Plate, 30 Power Core, 30 Dark Matter, 3 Lurker Fang, 6 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#engines
+Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
+Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
+Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+
+Void Alloy => Void Plate
+Void Alloy => Abyssal Core
+Void Alloy => Rivet IV
+Void Alloy => Lancet IV
+Void Alloy => Ember IV
+Void Alloy => Scatter IV
+Void Plate => Abyssal Lance
+Void Plate => Damage Amp V
+Void Plate => Crit Amp V
+Void Plate => Penetration Amp V
+Void Plate => Void Aegis Core
+Void Plate => Capacity Shield Cell V
+Void Plate => Absorption Shield Cell V
+Void Plate => Hull Plating IV
+Void Plate => Repair Drone V
+Void Plate => Laser Optics VI
+Void Plate => Engine IV
+Void Plate => Impulse Thruster V
+Void Plate => Momentum Thruster V
+Void Plate => Adaptive Core IV
+Abyssal Core => Abyssal Lance
+Abyssal Core => Void Aegis Core
+Abyssal Core => Capacity Shield Cell V
+Abyssal Core => Absorption Shield Cell V
+Abyssal Core => Hull Plating IV
+Abyssal Core => Repair Drone V
+Abyssal Core => Laser Optics VI
+Abyssal Core => Engine IV
+Abyssal Core => Impulse Thruster V
+Abyssal Core => Momentum Thruster V
+Abyssal Core => Adaptive Core IV
 ```
 
 
@@ -620,7 +699,6 @@ La familia Piloto de la vista de investigación tiene tecnologías que no son un
 | [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 h | 21.600 | – |
 | [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 h | 24.000 | – |
 | [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 h | 13.800 | – |
-| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 h | 8.800 | – |
 | [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 h | 13.800 | – |
 | [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 h | 22.400 | – |
 | [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 h | 14.400 | – |
@@ -628,6 +706,27 @@ La familia Piloto de la vista de investigación tiene tecnologías que no son un
 | [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 h | 24.000 | – |
 | [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 h | 8.800 | – |
 | [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 h | 20.000 | – |
+| [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | – | D | 1 d | 86.400 | 10 |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | D | 1 d | 86.400 | 10 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | D | 1 d | 86.400 | 10 |
+| [Abyssal Lance](/wiki/06-Items/Lasers.md#lasers) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Helios Beam](/wiki/06-Items/Lasers.md#lasers), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 d | 172.800 | 10 |
+| [Damage Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | [Damage Amp IV](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Crit Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | [Crit Amp IV](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Penetration Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | [Penetration Amp IV](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Void Aegis Core](/wiki/06-Items/Shields.md#shield-cores) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Heavy Shield Core](/wiki/06-Items/Shields.md#shield-cores), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 d | 172.800 | 10 |
+| [Capacity Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Capacity Shield Cell IV](/wiki/06-Items/Shields.md#shield-cells), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Absorption Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | [Absorption Shield Cell IV](/wiki/06-Items/Shields.md#shield-cells), [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Hull Plating IV](/wiki/06-Items/Hull-Plating.md#the-three-platings) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Hull Plating III](/wiki/06-Items/Hull-Plating.md#the-three-platings), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 d | 172.800 | 10 |
+| [Repair Drone V](/wiki/06-Items/Extras.md#repair-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Laser Optics VI](/wiki/06-Items/Extras.md#laser-optics) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Laser Optics V](/wiki/06-Items/Extras.md#laser-optics), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3 d | 259.200 | 10 |
+| [Engine IV](/wiki/06-Items/Propulsion.md#engines) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Engine III](/wiki/06-Items/Propulsion.md#engines), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 d | 172.800 | 10 |
+| [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86.400 | 10 |
+| [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36.000 | 10 |
+| [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36.000 | 10 |
+| [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36.000 | 10 |
+| [Scatter IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Scatter III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36.000 | 10 |
 
 Las clases, por tiempo de investigación:
 
@@ -635,11 +734,11 @@ Las clases, por tiempo de investigación:
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | 30 min a 1 h | 18 | 10 h | 36.000 | 0 |
 | B | 2 h a 6 h | 39 | 6 d 1 h | 515.200 | 0 |
-| C | 7 h a 10 h | 24 | 9 d 14 h | 750.800 | 95 |
-| D | 11 h a 10 d | 45 | 67 d 5 h | 5.450.400 | 379 |
-| Todas |  | 126 | 83 d 6 h | 6.752.400 | 474 |
+| C | 7 h a 10 h | 27 | 10 d 23 h | 886.000 | 135 |
+| D | 11 h a 10 d | 62 | 90 d 5 h | 7.437.600 | 549 |
+| Todas |  | 146 | 107 d 15 h | 8.874.800 | 684 |
 
-Investigado una tecnología tras otra, el árbol entero tarda 83 d 6 h. Con el impulso activo todo el tiempo tarda 41 d 15 h, que son 42 impulsos y 210.000 Thulium; la ciencia es la misma.
+Investigado una tecnología tras otra, el árbol entero tarda 107 d 15 h. Con el impulso activo todo el tiempo tarda 53 d 19 h 30 min, que son 54 impulsos y 270.000 Thulium; la ciencia es la misma.
 
 <!-- research-technologies:end -->
 

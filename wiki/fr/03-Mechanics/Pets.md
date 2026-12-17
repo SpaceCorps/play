@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.s -->
 # P.E.T.s {#pets}
 
@@ -74,15 +74,15 @@ Huit des dix ne font qu’apporter des boosts. Le Retriever et le Mole travaille
 
 ## Boosts et niveaux {#boosts-and-levels}
 
-Un P.E.T. monte jusqu’au niveau **20**. Chaque niveau ajoute **0,2 point** à chacun de ses boosts (un boost de points de vie de 2 % vaut 2,2 % au niveau 1 et 6 % au niveau 20) ; la Chance monte de 0,06 point par niveau, pour que cinq P.E.T.s de Chance restent sous le plafond de la Boutique de saison. Un boost ne dépend pas du grade : un P.E.T. Légendaire a trois boosts, pas trois plus grands.
+Un P.E.T. monte jusqu’au niveau **20**. Chaque niveau augmente chacun de ses boosts d’un pas qui lui est propre (un boost de points de vie de 1 % vaut 1,2 % au niveau 1 et 5 % au niveau 20) ; la Chance monte de 0,06 point par niveau, pour que cinq P.E.T.s de Chance restent sous le plafond de la Boutique de saison. Un boost ne dépend pas du grade : un P.E.T. Légendaire a trois boosts, pas trois plus grands.
 
 | Boost | Au niveau 0 | Au niveau 20 | Cinq P.E.T.s de niveau 20 |
 | :--- | ---: | ---: | ---: |
-| Crédits | 1,5 % | 5,5 % | 27,5 % |
-| Thulium | 1 % | 5 % | 25 % |
-| Points de vie | 2 % | 6 % | 30 % |
-| Bouclier | 2 % | 6 % | 30 % |
-| Dégâts | 1 % | 5 % | 25 % |
+| Crédits | 2 % | 10 % | 50 % |
+| Thulium | 1 % | 7,5 % | 37,5 % |
+| Points de vie | 1 % | 5 % | 25 % |
+| Bouclier | 1 % | 5 % | 25 % |
+| Dégâts | 0,5 % | 2 % | 10 % |
 | Chance | 0,5 point | 1,7 point | 8,5 points |
 
 - **Dégâts, points de vie et bouclier** s’ajoutent à vos boosters et aux boosts de votre clan, ils ne les multiplient pas : les chiffres du Hangar, de la fenêtre du vaisseau et de votre page de pilote les comptent, et la fenêtre **Boosters** les compte dans les totaux des catégories qu’ils font monter (une ligne **Bonus de dégâts P.E.T.** sous Dégâts, et ainsi de suite) et a une carte **P.E.T.** pour les P.E.T. arrimés et l’état de la Station. Le bouclier est la capacité du bouclier (les points de bouclier maximum).

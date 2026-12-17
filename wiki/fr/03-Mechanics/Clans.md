@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -246,7 +246,7 @@ Le palier décide combien d’aliens les missions demandent, quel alien demande 
 ### Qui compte {#who-counts}
 
 - **Le total du clan compte.** Les barres de l’onglet Opérations sont celles du clan entier.
-- **Votre minimum.** Pour partager la récompense du jour, vous devez faire **5 % du travail du jour**, environ huit minutes de vraie chasse. L’onglet l’affiche ainsi : « Votre travail aujourd’hui : 312 sur 469 unités ». Une unité de travail est une seconde de jeu : une destruction compte le temps qu’il faut pour trouver et détruire cet alien, et un trajet en vol le temps qu’il prend. Pour un clan Vétéran, un Seeker vaut environ 12 unités, un Phantasm 22, un Bulwark 123 et 1 000 unités parcourues environ 5 ; le minimum est de 454 à 486 unités, quels que soient le jour et le palier.
+- **Votre minimum.** Pour partager la récompense du jour, vous devez faire **5 % du travail du jour**, environ huit minutes de vraie chasse. L’onglet l’affiche ainsi : « Votre travail aujourd’hui : 312 sur 469 unités ». Une unité de travail est une seconde de jeu : une destruction compte le temps qu’il faut pour trouver et détruire cet alien, et un trajet en vol le temps qu’il prend. Pour un clan Vétéran, un Seeker vaut environ 12 unités, un Phantasm 22, un Bulwark 123 et 1 000 unités parcourues environ 5 ; le minimum est de 453 à 486 unités, quels que soient le jour et le palier.
 - **Au moins trois membres** doivent avoir atteint leur minimum pour qu’une étape puisse être terminée. Si une étape est pleine et que moins de membres l’ont atteint, elle **attend** (« L’étape 3 est pleine, mais seuls 2 membres ont atteint leur minimum »), et les destructions de l’alien de cette étape continuent d’ajouter au travail des membres qui les ont faites jusqu’à ce que le troisième y arrive. Un clan de moins de trois pilotes ne peut terminer aucune étape.
 - **À qui va une destruction.** Au pilote qui est payé pour la destruction et à ses coéquipiers de groupe à moins de 8 000 unités qui ont tiré dans les 15 dernières secondes ([Groupes](/wiki/03-Mechanics/Groups.md#sharing-kills)). Un clan compte une destruction **une seule fois**, quel que soit le nombre de ses pilotes dans le groupe, et le travail de la destruction est partagé à parts égales entre eux. Deux clans dans un même groupe la comptent chacun une fois.
 - **Quelles destructions.** Seulement l’alien de l’étape ouverte : le Seeker, Phantasm, Bulwark ou Goombah ordinaire. Les vaisseaux d’essaim, les autres pilotes et les auxiliaires d’un Gardien ne comptent pas comme ces aliens. Une destruction compte pour le monde où elle a lieu, et plus dans un monde plus fort : **1 en Alpha, 1,5 en Beta, 2 en Gamma** ([Mondes](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Une étape de boss compte les boss des [essaims](/wiki/05-Swarms/Swarms.md), un pour chaque clan qui a un pilote ayant infligé au moins 5 % des dégâts.
@@ -397,10 +397,10 @@ Le tableau montre le meilleur cas ; en jeu, amenez autant de monde que possible
 | :--- | :--- | :--- |
 | 5 pilotes | perdent contre tous les Gardiens | perdent |
 | 10 pilotes | perdent contre tous les Gardiens | perdent |
-| 20 pilotes | ne gagnent que contre les Siege Warden I et II, en 7,1 à 7,4 minutes, en perdant 4 à 6 vaisseaux, contre le Brood Warden III, en 3,5 minutes, en perdant 8 vaisseaux, et contre le Wrath Warden II, en 10,1 minutes, en perdant 14 vaisseaux | perdent |
-| 30 pilotes | gagnent contre tous les Gardiens en 2,0 à 4,7 minutes, en perdant de 2 à 10 vaisseaux | ne gagnent que contre les Siege Warden I et II, en 10,1 à 10,6 minutes, en perdant 6 à 9 vaisseaux, et contre le Brood Warden III, en 4,8 minutes, en perdant 11 vaisseaux |
+| 20 pilotes | ne gagnent que contre les Siege Warden I et II, en 6,9 à 7,2 minutes, en perdant 4 à 6 vaisseaux, contre le Brood Warden III, en 3,5 minutes, en perdant 8 vaisseaux, et contre le Wrath Warden II, en 9,3 minutes, en perdant 13 vaisseaux | perdent |
+| 30 pilotes | gagnent contre tous les Gardiens en 2,0 à 4,7 minutes, en perdant de 2 à 10 vaisseaux | ne gagnent que contre les Siege Warden I et II, en 9,8 à 10,3 minutes, en perdant 6 à 9 vaisseaux, et contre le Brood Warden III, en 4,8 minutes, en perdant 11 vaisseaux |
 
-Dans le calcul, le plus petit équipage qui gagne avec des munitions x2 compte **15 à 25 pilotes** (le moins contre le Siege Warden II) et perd **10 à 16** vaisseaux en le faisant ; avec des munitions x1, il compte **24 à 37** pilotes et perd 12 à 24. Les lasers d’un Gardien frappent par centaines par salve en force I et par milliers en force III, et ses aides s’y ajoutent : le vaisseau qu’il combat tombe en 18 à 70 secondes, puis il se tourne vers le suivant, si bien que même un équipage qui gagne perd beaucoup de vaisseaux.
+Dans le calcul, le plus petit équipage qui gagne avec des munitions x2 compte **15 à 25 pilotes** (le moins contre le Siege Warden II) et perd **9 à 17** vaisseaux en le faisant ; avec des munitions x1, il compte **24 à 37** pilotes et perd 11 à 23. Les lasers d’un Gardien frappent par centaines par salve en force I et par milliers en force III, et ses aides s’y ajoutent : le vaisseau qu’il combat tombe en 18 à 70 secondes, puis il se tourne vers le suivant, si bien que même un équipage qui gagne perd beaucoup de vaisseaux.
 
 Le tableau vaut pour un équipage dans l’équipement du palier propre au Gardien. Des vaisseaux plus faibles font moins bien. Le Gardien de **votre** clan correspond toujours à **votre** palier, que fixent les cinq meilleurs pilotes du clan : amenez-les.
 

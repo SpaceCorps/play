@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a6c8a62231de92ec -->
+<!-- wiki-i18n source: 7a4a6e85a200042e -->
 <!-- wiki-i18n title: Araştırma -->
 # Araştırma {#research}
 
@@ -30,7 +30,7 @@ Bu sayfada teknoloji ağacının tamamı, her teknolojinin süresi, her kaynağ�
 
 <!-- research-centre:end -->
 
-**Schematics.** Bir [Schematics](/wiki/06-Items/Special-Items.md#schematics), süren araştırmadan 24 saat götürür: geriye 24 saat ya da daha azı kalmışsa araştırma hemen biter, daha uzun olan 24 saat kaybeder ve sürer (227 teknolojiden 205’ı 24 saat ya da daha kısa sürer, bu yüzden biri onları baştan bitirir; diğer 22’i 2 ila 10 tane ister). Araştırmanın maliyeti başlarken ödenmişti ve geri verilmez, atlanan sürenin yakacağı bilim puanı tankında kalır ve araştırma bitince kuyruğundaki sıradaki teknoloji hemen başlar.
+**Schematics.** Bir [Schematics](/wiki/06-Items/Special-Items.md#schematics), süren araştırmadan 24 saat götürür: geriye 24 saat ya da daha azı kalmışsa araştırma hemen biter, daha uzun olan 24 saat kaybeder ve sürer (247 teknolojiden 220’si 24 saat ya da daha kısa sürer, bu yüzden biri onları baştan bitirir; diğer 27’sı 2 ila 10 tane ister). Araştırmanın maliyeti başlarken ödenmişti ve geri verilmez, atlanan sürenin yakacağı bilim puanı tankında kalır ve araştırma bitince kuyruğundaki sıradaki teknoloji hemen başlar.
 
 **Lazer amfileri ve son kademe.** II ile IV arasındaki kademelerin Damage Amp, Crit Amp ve Penetration Amp eşyaları da diğerleri gibi araştırılan üretimlerdir. Amfi serileri oyuna geldiğinde amfilere sahip olan ya da onları kuyruğa almış olan pilotlar, bu amfilerin her birinin ve altındaki kademelerin teknolojisini aldı. On üç teknoloji başka bir ağacın teknolojisini, Kaynaklar ağacındaki Dark Matter Plate teknolojisini gerektirir, çünkü her yükseltme zincirinin son kademesi dört plaka ve bir Ancient Control Unit ister: IV. kademe Damage Amp, Crit Amp ve Penetration Amp, IV. kademe Absorption Shield Cell ve Capacity Shield Cell, IV. kademe Impulse Thruster ve Momentum Thruster, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III ve Base CPU II. Bunlardan birini daha önce araştırmış bir pilot onu korur ve plakalarını üretmek için plakanın teknolojisine ihtiyaç duyar. Aşağıdaki ağaç bunun için ok çizmez, ama tablo onu listeler ve oyundaki kart onu adıyla anar ([Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -112,6 +112,7 @@ Bir hızlandırmanın, başından itibaren hızlandırılmış bir araştırman�
 | 18 sa | 9 sa | 1 | 5.000 |
 | 1 g | 12 sa | 1 | 5.000 |
 | 2 g | 1 g | 1 | 5.000 |
+| 3 g | 1 g 12 sa | 2 | 10.000 |
 | 4 g | 2 g | 2 | 10.000 |
 | 7 g | 3 g 12 sa | 4 | 20.000 |
 | 10 g | 5 g | 5 | 25.000 |
@@ -125,13 +126,13 @@ Ağacın tepesindeki teknolojiler ayrıca Dark Matter ister. Dark Matter [kara d
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- Aşağıdaki tablodaki 22 teknolojinin her biri için, bilim puanının üstüne **10 Dark Matter**: başlamadan önce Araştırma Merkezi’ne ekle (envanterinden, gemin park halindeyken); araştırma başladığında onu alır.
+- Aşağıdaki tablodaki 43 teknolojinin her biri için, bilim puanının üstüne **10 Dark Matter**: başlamadan önce Araştırma Merkezi’ne ekle (envanterinden, gemin park halindeyken); araştırma başladığında onu alır.
 - **Kural:** nadirliği Destansı ya da daha yüksek olan ve araştırması 10 sa ya da daha uzun süren eşya. Dark Matter üretiminin yolu olan N.I.K.E. buna hiç ihtiyaç duymaz.
 - **Dron formasyonları** kuralın dışındadır: her formasyon araştırması, tablonun gösterdiği gibi güce göre 5, 13 ya da 20 Dark Matter ister.
 - **Gövde Kaplaması** da kuralın dışındadır: iki araştırması daha fazlasını ister; tablonun gösterdiği gibi bir günlük araştırma için 25, iki gün için 40 Dark Matter.
 - **Bir araştırmayı iptal edersen** onun için eklediğin Dark Matter Araştırma Merkezi’ne geri döner. İlerleme ve şimdiye kadar yakılan bilim puanı geri dönmez.
 - **Kuyruğun tamamı.** Sıraya alırken bir şey ödenmez ve kuyruktaki her teknoloji kendi Dark Matter’ını başlarken alır; bu yüzden tüm kuyruğun Dark Matter’ını tek seferde ekle. **Ekle** düğmesi Araştırma Merkezi’ni, kuyruktaki teknolojilerin toplamda alacağı miktara (ve henüz kuyrukta değilse seçtiğin teknolojiye) kadar doldurur; ilkinin ne kadar istediği önemli değildir. Kuyruktaki her teknoloji, Merkez’deki Dark Matter’ın ona yetip yetmediğini gösterir. Dark Matter yetmediği için duran bir kuyruk, eksik kalanı eklediğin anda kendiliğinden başlar.
-- Hepsi birlikte 474 Dark Matter ister.
+- Hepsi birlikte 684 Dark Matter ister.
 
 | Teknoloji | Nadirlik | Araştırma süresi | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -175,6 +176,27 @@ Ağacın tepesindeki teknolojiler ayrıca Dark Matter ister. Dark Matter [kara d
 | [Miyuki III](/wiki/02-Ships/Miyuki.md) | Destansı | 1 g | 10 |
 | [Miyuki IV](/wiki/02-Ships/Miyuki.md) | Destansı | 2 g | 10 |
 | [Miyuki V](/wiki/02-Ships/Miyuki.md) | Mitik | 2 g | 10 |
+| [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | Mitik | 1 g | 10 |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | Mitik | 1 g | 10 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | Mitik | 1 g | 10 |
+| [Abyssal Lance](/wiki/06-Items/Lasers.md#lasers) | Ebedi | 2 g | 10 |
+| [Damage Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | Ebedi | 1 g | 10 |
+| [Crit Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | Ebedi | 1 g | 10 |
+| [Penetration Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | Ebedi | 1 g | 10 |
+| [Void Aegis Core](/wiki/06-Items/Shields.md#shield-cores) | Ebedi | 2 g | 10 |
+| [Capacity Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | Ebedi | 1 g | 10 |
+| [Absorption Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | Ebedi | 1 g | 10 |
+| [Hull Plating IV](/wiki/06-Items/Hull-Plating.md#the-three-platings) | Ebedi | 2 g | 10 |
+| [Repair Drone V](/wiki/06-Items/Extras.md#repair-drones) | Ebedi | 1 g | 10 |
+| [Laser Optics VI](/wiki/06-Items/Extras.md#laser-optics) | Ebedi | 3 g | 10 |
+| [Engine IV](/wiki/06-Items/Propulsion.md#engines) | Ebedi | 2 g | 10 |
+| [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Ebedi | 1 g | 10 |
+| [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Ebedi | 1 g | 10 |
+| [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | Ebedi | 1 g | 10 |
+| [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
+| [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
+| [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
+| [Scatter IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
 
 <!-- research-dark-matter:end -->
 
@@ -429,7 +451,6 @@ Shield Pip | module, rare | craft 25000 Credits, 150 Thulium, 1200 s | research 
 Focus Lens | module, epic | craft 135000 Credits, 810 Thulium, 6480 s | research 57600 s, 21600 science | /wiki/03-Mechanics/Research.md
 Crit Coil | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
 Penetrator | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
-Ion Coupler | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
 Drive Line | module, rare | craft 86250 Credits, 518 Thulium, 4140 s | research 36000 s, 13800 science | /wiki/03-Mechanics/Research.md
 Loop Engine | module, epic | craft 140000 Credits, 840 Thulium, 6720 s | research 61200 s, 22400 science | /wiki/03-Mechanics/Research.md
 Evasion Fin | module, rare | craft 90000 Credits, 540 Thulium, 4320 s | research 39600 s, 14400 science | /wiki/03-Mechanics/Research.md
@@ -437,6 +458,64 @@ Flux Cell | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 
 Mender | module, epic | craft 150000 Credits, 900 Thulium, 7200 s | research 64800 s, 24000 science | /wiki/03-Mechanics/Research.md
 Regen Coil | module, rare | craft 55000 Credits, 330 Thulium, 2640 s | research 25200 s, 8800 science | /wiki/03-Mechanics/Research.md
 Aura Bar | module, epic | craft 125000 Credits, 750 Thulium, 6000 s | research 54000 s, 20000 science | /wiki/03-Mechanics/Research.md
+```
+
+### Void Forging {#tree-void-forging}
+
+```tree research
+Void Alloy | resource, mythical | craft 40000 Credits, 400 Thulium, 300 s | research 86400 s, 86400 science, 10 Dark Matter | 20 Ship Fragment, 7 Reinforced Hull Plate, 2 Velkonite Reinforced Plate, 10 Dark Matter, 3 Revenant Ash | /wiki/06-Items/Resources.md#void-alloy
+Void Plate | resource, mythical | craft 100000 Credits, 1000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 14 Reinforced Hull Plate, 4 Power Core, 17 Orvium Reinforced Plate, 3 Dark Matter Plate, 2 Mite Swarm Core, 4 Void Alloy | /wiki/06-Items/Resources.md#void-plate
+Abyssal Core | resource, mythical | craft 250000 Credits, 2500 Thulium, 1800 s | research 86400 s, 86400 science, 10 Dark Matter | 10 Power Core, 1 Ancient Control Unit, 2 Lurker Fang, 1 Leviathan Scale, 2 Shade Mask | /wiki/06-Items/Resources.md#abyssal-core
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Void Aegis Core | shield, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Heavy Shield Core, 300 Ship Fragment, 84 Reinforced Hull Plate, 20 Power Core, 100 Cataclysite, 30 Dark Matter, 5 Revenant Ash, 6 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#shield-cores
+Capacity Shield Cell V | shield-cell, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Capacity Shield Cell IV, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite, 20 Dark Matter, 4 Revenant Ash, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#shield-cells
+Absorption Shield Cell V | shield-cell, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Absorption Shield Cell IV, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite, 20 Dark Matter, 4 Revenant Ash, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#shield-cells
+Hull Plating IV | hull-plating, eternal | craft 9000000 Credits, 90000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Hull Plating III, 400 Ship Fragment, 140 Reinforced Hull Plate, 30 Power Core, 20 Dark Matter, 2 Leviathan Scale, 5 Void Plate, 1 Abyssal Core | /wiki/06-Items/Hull-Plating.md#the-three-platings
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
+Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Engine III, 300 Ship Fragment, 56 Reinforced Hull Plate, 30 Power Core, 30 Dark Matter, 3 Lurker Fang, 6 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#engines
+Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
+Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
+Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+
+Void Alloy => Void Plate
+Void Alloy => Abyssal Core
+Void Alloy => Rivet IV
+Void Alloy => Lancet IV
+Void Alloy => Ember IV
+Void Alloy => Scatter IV
+Void Plate => Abyssal Lance
+Void Plate => Damage Amp V
+Void Plate => Crit Amp V
+Void Plate => Penetration Amp V
+Void Plate => Void Aegis Core
+Void Plate => Capacity Shield Cell V
+Void Plate => Absorption Shield Cell V
+Void Plate => Hull Plating IV
+Void Plate => Repair Drone V
+Void Plate => Laser Optics VI
+Void Plate => Engine IV
+Void Plate => Impulse Thruster V
+Void Plate => Momentum Thruster V
+Void Plate => Adaptive Core IV
+Abyssal Core => Abyssal Lance
+Abyssal Core => Void Aegis Core
+Abyssal Core => Capacity Shield Cell V
+Abyssal Core => Absorption Shield Cell V
+Abyssal Core => Hull Plating IV
+Abyssal Core => Repair Drone V
+Abyssal Core => Laser Optics VI
+Abyssal Core => Engine IV
+Abyssal Core => Impulse Thruster V
+Abyssal Core => Momentum Thruster V
+Abyssal Core => Adaptive Core IV
 ```
 
 
@@ -620,7 +699,6 @@ Araştırma görünümünün Pilot grubunda, üretim olmayan teknolojiler vardı
 | [Focus Lens](/wiki/03-Mechanics/Research.md) | – | D | 16 sa | 21.600 | – |
 | [Crit Coil](/wiki/03-Mechanics/Research.md) | – | D | 18 sa | 24.000 | – |
 | [Penetrator](/wiki/03-Mechanics/Research.md) | – | C | 10 sa | 13.800 | – |
-| [Ion Coupler](/wiki/03-Mechanics/Research.md) | – | C | 7 sa | 8.800 | – |
 | [Drive Line](/wiki/03-Mechanics/Research.md) | – | C | 10 sa | 13.800 | – |
 | [Loop Engine](/wiki/03-Mechanics/Research.md) | – | D | 17 sa | 22.400 | – |
 | [Evasion Fin](/wiki/03-Mechanics/Research.md) | – | D | 11 sa | 14.400 | – |
@@ -628,6 +706,27 @@ Araştırma görünümünün Pilot grubunda, üretim olmayan teknolojiler vardı
 | [Mender](/wiki/03-Mechanics/Research.md) | – | D | 18 sa | 24.000 | – |
 | [Regen Coil](/wiki/03-Mechanics/Research.md) | – | C | 7 sa | 8.800 | – |
 | [Aura Bar](/wiki/03-Mechanics/Research.md) | – | D | 15 sa | 20.000 | – |
+| [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | – | D | 1 g | 86.400 | 10 |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | [Dark Matter Plate](/wiki/06-Items/Resources.md#dark-matter-plate), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | D | 1 g | 86.400 | 10 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | D | 1 g | 86.400 | 10 |
+| [Abyssal Lance](/wiki/06-Items/Lasers.md#lasers) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Helios Beam](/wiki/06-Items/Lasers.md#lasers), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 g | 172.800 | 10 |
+| [Damage Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | [Damage Amp IV](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Crit Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | [Crit Amp IV](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Penetration Amp V](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-) | [Penetration Amp IV](/wiki/06-Items/Lasers.md#laser-amplifiers-amps-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Void Aegis Core](/wiki/06-Items/Shields.md#shield-cores) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Heavy Shield Core](/wiki/06-Items/Shields.md#shield-cores), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 g | 172.800 | 10 |
+| [Capacity Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Capacity Shield Cell IV](/wiki/06-Items/Shields.md#shield-cells), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Absorption Shield Cell V](/wiki/06-Items/Shields.md#shield-cells) | [Absorption Shield Cell IV](/wiki/06-Items/Shields.md#shield-cells), [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Hull Plating IV](/wiki/06-Items/Hull-Plating.md#the-three-platings) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Hull Plating III](/wiki/06-Items/Hull-Plating.md#the-three-platings), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 g | 172.800 | 10 |
+| [Repair Drone V](/wiki/06-Items/Extras.md#repair-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Laser Optics VI](/wiki/06-Items/Extras.md#laser-optics) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Laser Optics V](/wiki/06-Items/Extras.md#laser-optics), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3 g | 259.200 | 10 |
+| [Engine IV](/wiki/06-Items/Propulsion.md#engines) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Engine III](/wiki/06-Items/Propulsion.md#engines), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 2 g | 172.800 | 10 |
+| [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
+| [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
+| [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
+| [Scatter IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Scatter III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
 
 Sınıflar, araştırma süresine göre:
 
@@ -635,11 +734,11 @@ Sınıflar, araştırma süresine göre:
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | A | 30 dk – 1 sa | 18 | 10 sa | 36.000 | 0 |
 | B | 2 sa – 6 sa | 39 | 6 g 1 sa | 515.200 | 0 |
-| C | 7 sa – 10 sa | 24 | 9 g 14 sa | 750.800 | 95 |
-| D | 11 sa – 10 g | 45 | 67 g 5 sa | 5.450.400 | 379 |
-| Tümü |  | 126 | 83 g 6 sa | 6.752.400 | 474 |
+| C | 7 sa – 10 sa | 27 | 10 g 23 sa | 886.000 | 135 |
+| D | 11 sa – 10 g | 62 | 90 g 5 sa | 7.437.600 | 549 |
+| Tümü |  | 146 | 107 g 15 sa | 8.874.800 | 684 |
 
-Art arda araştırılırsa tüm ağaç 83 g 6 sa sürer. Hızlandırma her zaman açıkken 41 g 15 sa sürer, bu da 42 hızlandırma ve 210.000 Thulium eder; bilim puanı aynıdır.
+Art arda araştırılırsa tüm ağaç 107 g 15 sa sürer. Hızlandırma her zaman açıkken 53 g 19 sa 30 dk sürer, bu da 54 hızlandırma ve 270.000 Thulium eder; bilim puanı aynıdır.
 
 <!-- research-technologies:end -->
 

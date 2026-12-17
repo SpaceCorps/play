@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Roketler -->
 # Roketler {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Mağaza dört Sıradan roketi tür tür satar, ardından Flares ve Ricochet’i;
 
 ## Uzaylılara karşı {#against-the-aliens}
 
-Bir uzaylıyı öldürmek için gereken roket sayısı, tür tür ve her roketin hasar aralığının ortasını verdiği varsayılarak hesaplanır (Alpha Dünyası; Beta ve Gamma dünyalarındaki uzaylılar 1,5 ve 2 kat güçlüdür). Bir patlama, yanında patladığı geminin aldığı kadar sayılır, yani merkezin biraz altında (merkez hasarının %93 ile %96’si). Bir uzaylının kalkanı bir vuruşun %80’ini alır, roketin kalkan delmesi düşülür. En düşük hasarda bir öldürme, tablonun söylediğinden en fazla %15 daha fazla roket ister (Goombah için Lancet I 43 değil 48 roket gerektirir), en yüksek hasarda en fazla %13 daha az (39). Rivet II, Lancet III ve Rivet III, bir Phantasm uzaylısını hangi hasar çıkarsa çıksın tek vuruşta öldürür; Rivet I, 2.600 ve üzeri çıkan hasarda iki, altında üç roket ister.
+Bir uzaylıyı öldürmek için gereken roket sayısı, tür tür ve her roketin hasar aralığının ortasını verdiği varsayılarak hesaplanır (Alpha Dünyası; Beta ve Gamma dünyalarındaki uzaylılar 1,5 ve 2 kat güçlüdür). Bir patlama, yanında patladığı geminin aldığı kadar sayılır, yani merkezin biraz altında (merkez hasarının %93 ile %96’si). Bir uzaylının kalkanı bir vuruşun %85’ini alır, roketin kalkan delmesi düşülür. En düşük hasarda bir öldürme, tablonun söylediğinden en fazla %15 daha fazla roket ister (Goombah için Lancet I 43 değil 48 roket gerektirir), en yüksek hasarda en fazla %13 daha az (39). Rivet II, Lancet III ve Rivet III, bir Phantasm uzaylısını hangi hasar çıkarsa çıksın tek vuruşta öldürür; Rivet I, 2.600 ve üzeri çıkan hasarda iki, altında üç roket ister.
 
 | Öldürmek için gereken roket | Seeker (1.600) | Phantasm (5.200) | Bulwark (26.000) | Goombah (80.000) | Crystalys (416.000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Bir uzaylıyı öldürmek için gereken roket sayısı, tür tür ve her roketin
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - **Sıradan** tek hedefli roketler, Seeker uzaylısını hangi hasar çıkarsa çıksın tek vuruşta, Phantasm uzaylısını üç vuruşta öldürür (bir Lancet I, en düşük hasarda dördüncüye ihtiyaç duyar); ilk sektörlerin gündelik roketleridir. **Nadir** olanlar Bulwark ve Goombah içindir: yedi Lancet II roketi bir Bulwark uzaylısını yaklaşık 20 saniyelik sayaçta devirir. **Destansı** tek hedefliler bir Goombah uzaylısını sekiz (Rivet III) ile on bir (Lancet III) roketle öldürür. Birkaç uzaylı birbirine yakınken patlamalar bedelini çıkarır: beş Phantasm uzaylısından oluşan bir kümenin (hepsi nişan aldığın uzaylıya 250 birim içinde) üzerinde patlayan bir Scatter III, tek atışta kümeye toplam yaklaşık 32.000 hasar verir.
-- Yalnızca roketlerle öldürmek gerçek bir harcamadır, zengin olmanın yolu değil: tek hedefli sıradan bir roketin bedeli, öldürmenin ödediği tutarın (kredi ve tanesi 200 kredi olan Thulium) %9’u (Phantasm uzaylısına karşı Rivet I) ile %47’si (Crystalys uzaylısına karşı Lancet I) arasındadır; en güçlü uzaylıya karşı nadir patlamalar ise öldürmenin ödediğinden fazlasına mal olur (Crystalys uzaylısına karşı Ember II: %135). **Crystalys** uzaylısını tek bir türle öldürmek 40 ile 169 roket ve iki ile sekiz dakikalık sayaç ister; 500 adetlik dolu bir Destansı yığını altı ile on iki Crystalys uzaylısını öldürmeye yeter. En güçlü uzaylı için bir plan gerekir: lazerlerin x2 cephaneyle, ilk saniyeden itibaren 3 saniyede bir orta kademe bir roket ve ani darbe olarak aşağıdaki büyük roketler.
+- Yalnızca roketlerle öldürmek gerçek bir harcamadır, zengin olmanın yolu değil: tek hedefli sıradan bir roketin bedeli, öldürmenin ödediği tutarın (kredi ve tanesi 200 kredi olan Thulium) %19’u (Phantasm uzaylısına karşı Rivet I) ile %47’si (Crystalys uzaylısına karşı Lancet I) arasındadır; en güçlü uzaylıya karşı nadir patlamalar ise öldürmenin ödediğinden fazlasına mal olur (Crystalys uzaylısına karşı Ember II: %135). **Crystalys** uzaylısını tek bir türle öldürmek 40 ile 169 roket ve iki ile sekiz dakikalık sayaç ister; 500 adetlik dolu bir Destansı yığını altı ile on iki Crystalys uzaylısını öldürmeye yeter. En güçlü uzaylı için bir plan gerekir: lazerlerin x2 cephaneyle, ilk saniyeden itibaren 3 saniyede bir orta kademe bir roket ve ani darbe olarak aşağıdaki büyük roketler.
 - Bir öldürmenin ödemesi, nasıl yapılmış olursa olsun aynıdır (en büyüğü için bkz. [Crystalys](/wiki/04-Aliens/Crystalys.md)); bu yüzden roketle öldürmek, sana zaman kazandırıyor ve ödediğinden az tutuyorsa değer.
 - **Uzaylılar da roket fırlatır.** [Sürülerin](/wiki/05-Swarms/Swarms.md) Pirate Boss, Dormant Force ve Dormant Pulse gemileri ile [klanların](/wiki/03-Mechanics/Clans.md#clan-wardens) Siege Warden uzaylıları, kendilerine saldıran pilota, formasyonunun değiştirmediği kendi sayaçlarıyla (sürüler için 5 saniye, Siege Warden uzaylıları için 8 ile 24) düz Rivet roketleri atar. **Bir uzaylının roketi rastgele hasar vermez ve yukarıdaki aralıkları kullanmaz**: sabit 2.500 (Rivet I), 5.000 (Rivet II) veya 7.500 (Rivet III) hasar verir; uzaylıların 1,5 ve 2 kat güçlü olduğu Beta ve Gamma dünyalarında daha fazla (bir Clan Warden roketi her dünyada aynıdır). Hareket etmeye devam eden bir gemi onlardan kaçar. Sürülerin patronları kutularında roket de bırakır.
 

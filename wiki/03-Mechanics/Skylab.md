@@ -267,7 +267,7 @@ The technologies of the three modules ask 115 Dark Matter and 14 d 15 h of resea
 
 The Engine Module holds the engines that fly your Skylab. It has levels 1 to 5, and each level takes one more engine. The engines you fit, and the weight of the whole station, decide how fast it flies (see [Weight and speed](#weight-and-speed)).
 
-- **What fits**: [Engine](/wiki/06-Items/Propulsion.md) items with their thrusters in them, from your inventory: an Engine I, II or III. An Adaptive Core does not fit: its speed bonus is a ship's affair. An engine keeps its thrusters and its Forge buffs when you take it out again.
+- **What fits**: [Engine](/wiki/06-Items/Propulsion.md) items with their thrusters in them, from your inventory: an Engine I, II, III or IV. An Adaptive Core does not fit: its speed bonus is a ship's affair. An engine keeps its thrusters and its Forge buffs when you take it out again.
 - **How**: your **ship must be landed** and the Skylab must not be under way. The Engine card of the Universe window lists your loose engines: drag one onto a free slot, or click it, and click a fitted engine to take it out. The card also shows the thrust, the weight, the speed and how long a hop takes.
 - **A trip needs**: the module built, switched on, not being upgraded and holding at least one engine.
 - **Research**: every level needs its own technology, Engine Module I to V (see the table above).
@@ -401,9 +401,10 @@ What engines do for a station with every module at level 15 (the Engine Module a
 
 | Engines fitted | Weight (MU) | Thrust | Speed (units a second) | One hop | Across the map (14 hops) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 Engine I (Engine Module level 1) | 2,289 | 5.1 | 0.13 | 1 d 7 h | 18 d 4 h |
-| 3 Engine II, each with 2 Impulse Thruster II (level 3) | 2,321 | 92.1 | 2.38 | 1 h 45 min | 1 d |
-| 5 Engine III, each with 3 Impulse Thruster IV (level 5) | 2,353 | 350.6 | 8.94 | 28 min | 6 h 32 min |
+| 1 Engine I (Engine Module level 1) | 2,289 | 3.8 | 0.10 | 1 d 18 h | 24 d 8 h |
+| 3 Engine II, each with 2 Impulse Thruster II (level 3) | 2,321 | 77.0 | 1.99 | 2 h 6 min | 1 d 5 h |
+| 5 Engine III, each with 3 Impulse Thruster IV (level 5) | 2,353 | 294.4 | 7.51 | 33 min | 7 h 46 min |
+| 5 Engine IV, each with 3 Impulse Thruster V (level 5) | 2,353 | 350.6 | 8.94 | 28 min | 6 h 32 min |
 
 At Core level 20 the station weighs 16% more, and the best engines take 32 minutes a hop and 7 h 35 min across the map.
 
@@ -449,7 +450,7 @@ You see only the cells you know.
 Click a known cell on the map: the cell's panel shows the **preview** of the trip, which the server plans with your Skylab as it stands now, and **Depart** sends the Skylab there. It flies one hop at a time at the speed of its engines, arrives in the cell and **hunts there until you give another order**. **Recall** sends it home to its port by the shortest known way.
 
 - **The route** is the fewest hops over cells you know whose difficulty your Defense Module's level allows. Among routes of the same length one is picked, always the same.
-- **The clock** is the server's: the arrival is fixed when the Skylab leaves, and a trip goes on while you are logged out. A new order given on the way takes effect at the next cell: the hop it is on is finished.
+- **The clock** is the server's: the arrival is fixed when the Skylab leaves, and a trip goes on while you are logged out. A new **Depart** given on the way takes effect at the next cell: the hop it is on is finished. **Recall** turns the Skylab about where it is: it flies back the way it came and is home again after as long as it has already flown (recalled 5 minutes after leaving, it is back 5 minutes later, however long a hop is). A Skylab that has not left its port yet docks at once, and one already on its way home keeps its arrival.
 - **What stops an order**: no Engine Module, or one that is switched off or being upgraded; no engine fitted; not enough power; a Skylab that is destroyed; the cell it is in already; a cell you do not know; a cell too hard for your Defense Module; no known route.
 - **Under way**, the four modules of the Expedition cannot be switched, the Engine Module cannot be upgraded and nothing can be fitted or taken out. On the way it meets the aliens of the cells it passes through at half the rate it would if it stayed there.
 - **Told**: a message tells you when the Skylab arrives, when it is destroyed or repaired and when its Bay is full, and all four come with a quiet sound of their own.

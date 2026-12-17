@@ -25,7 +25,7 @@ A tournament goes through **Coming up, Sign-up open, Check-in, Running** and **F
 
 Every tournament (and each game of it) has one rule for what you fly:
 
-- **Your own ship and gear**, a copy as in any match. The rule may add a **Power bracket** (Early, Mid or Late: a ship at or above the bracket's limit cannot enter, a weaker one may), **banned items** and a **Forge tier cap**. The check runs at sign-up, at check-in and at the start of every match.
+- **Your own ship and gear**, a copy as in any match. The rule may add a **Power bracket** (Early, Mid or Late: a ship at or above the bracket's limit cannot enter, a weaker one may; Power counts your progression too, so a ship can be over a limit that its gear alone is under), **banned items** and a **Forge tier cap**. The check runs at sign-up, at check-in and at the start of every match.
 - **A loaner build.** The server makes a temporary copy of a **build of the Builds Library** ([Builds](/wiki/01-General/Recipe-Book.md)). It has no owner, never reaches your hangar and uses up nothing of yours, and it is the same for both sides. The build is **fixed** (one build, flown by both), **assigned** by the server, or chosen by **pick and ban**.
 - **Mixed** events change the rule from game to game.
 

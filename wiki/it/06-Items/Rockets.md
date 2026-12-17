@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Razzi -->
 # Razzi {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Il Negozio vende i quattro razzi Comuni, un tipo alla volta, e dopo di loro Flar
 
 ## Contro gli alieni {#against-the-aliens}
 
-I razzi necessari per distruggere un alieno, un tipo di razzo dopo l’altro, con ogni razzo che fa la media del suo intervallo (Alpha; gli alieni di Beta e Gamma sono rispettivamente 1,5 e 2 volte più forti). Per un’esplosione si conta il danno come lo subisce la nave accanto a cui esplode, un po’ prima del centro (dal 93 al 96% del danno al centro). Lo scudo di un alieno prende l’80% di un colpo, meno la penetrazione dello scudo del razzo. Con il valore più basso un abbattimento richiede fino al 15% di razzi in più rispetto alla tabella (un Lancet I ne richiede 48 per un Goombah, non 43); con il valore migliore, fino al 13% in meno (39). Un Rivet II, un Lancet III e un Rivet III distruggono un Phantasm con un colpo, con qualsiasi valore; un Rivet I ne richiede due con un valore di 2.600 o più, e tre sotto.
+I razzi necessari per distruggere un alieno, un tipo di razzo dopo l’altro, con ogni razzo che fa la media del suo intervallo (Alpha; gli alieni di Beta e Gamma sono rispettivamente 1,5 e 2 volte più forti). Per un’esplosione si conta il danno come lo subisce la nave accanto a cui esplode, un po’ prima del centro (dal 93 al 96% del danno al centro). Lo scudo di un alieno prende l’85% di un colpo, meno la penetrazione dello scudo del razzo. Con il valore più basso un abbattimento richiede fino al 15% di razzi in più rispetto alla tabella (un Lancet I ne richiede 48 per un Goombah, non 43); con il valore migliore, fino al 13% in meno (39). Un Rivet II, un Lancet III e un Rivet III distruggono un Phantasm con un colpo, con qualsiasi valore; un Rivet I ne richiede due con un valore di 2.600 o più, e tre sotto.
 
 | Razzi per distruggere | Seeker (1.600) | Phantasm (5.200) | Bulwark (26.000) | Goombah (80.000) | Crystalys (416.000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ I razzi necessari per distruggere un alieno, un tipo di razzo dopo l’altro, co
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - I razzi **Comuni** a bersaglio singolo distruggono un Seeker con un colpo, con qualsiasi valore, e un Phantasm con tre (un Lancet I ne richiede un quarto con il suo valore più basso); sono i razzi di ogni giorno dei primi settori. Quelli **Rari** sono per il Bulwark e il Goombah: sette Lancet II abbattono un Bulwark in circa 20 secondi di timer. Quelli **Epici** a bersaglio singolo distruggono un Goombah con otto (Rivet III) a undici (Lancet III) colpi. Le esplosioni valgono il loro prezzo quando più alieni sono vicini: uno Scatter III che esplode su un branco di cinque Phantasm (tutti entro 250 unità dal bersaglio che hai mirato) infligge circa 32.000 danni al branco in un solo lancio.
-- Un abbattimento solo con i razzi è una vera spesa, non un modo per arricchirsi: un razzo comune a bersaglio singolo costa dal 9% (un Rivet I su un Phantasm) al 47% (un Lancet I su un Crystalys) di ciò che paga l’abbattimento (crediti, e Thulium a 200 crediti l’uno), e i razzi rari ad area sull’alieno più forte costano più di quanto paga l’abbattimento (un Ember II su un Crystalys: il 135%). Distruggere il **Crystalys** con un solo tipo richiede da 40 a 169 razzi e da due a otto minuti di timer; una scorta piena di 500 razzi Epici basta per distruggerne da sei a dodici. L’alieno più forte richiede un piano: i tuoi laser con munizioni x2, un razzo di fascia media ogni 3 secondi fin dal primo secondo, e i razzi grossi qui sotto come picco di danno.
+- Un abbattimento solo con i razzi è una vera spesa, non un modo per arricchirsi: un razzo comune a bersaglio singolo costa dal 19% (un Rivet I su un Phantasm) al 47% (un Lancet I su un Crystalys) di ciò che paga l’abbattimento (crediti, e Thulium a 200 crediti l’uno), e i razzi rari ad area sull’alieno più forte costano più di quanto paga l’abbattimento (un Ember II su un Crystalys: il 135%). Distruggere il **Crystalys** con un solo tipo richiede da 40 a 169 razzi e da due a otto minuti di timer; una scorta piena di 500 razzi Epici basta per distruggerne da sei a dodici. L’alieno più forte richiede un piano: i tuoi laser con munizioni x2, un razzo di fascia media ogni 3 secondi fin dal primo secondo, e i razzi grossi qui sotto come picco di danno.
 - Il compenso di un abbattimento è lo stesso comunque sia ottenuto (vedi [il Crystalys](/wiki/04-Aliens/Crystalys.md) per il più grosso), quindi un abbattimento con i razzi conviene quando ti fa risparmiare tempo e costa meno di quanto paga.
 - **Anche gli alieni sparano razzi.** Il Pirate Boss, la Dormant Force e le Pulse degli [sciami](/wiki/05-Swarms/Swarms.md) e i Siege Warden dei [clan](/wiki/03-Mechanics/Clans.md#clan-wardens) lanciano razzi Rivet dritti al pilota che li ha attaccati, con timer propri (5 secondi per gli sciami, da 8 a 24 per i Siege Warden) che la tua formazione non cambia. **Il razzo di un alieno non tira a caso e non usa gli intervalli qui sopra**: infligge un danno fisso di 2.500 (Rivet I), 5.000 (Rivet II) o 7.500 (Rivet III), di più in Beta e Gamma, dove gli alieni sono 1,5 e 2 volte più forti (quello di un Clan Warden è uguale in ogni mondo). Una nave che resta in movimento li schiva. I boss degli sciami lasciano anche razzi nelle loro casse.
 

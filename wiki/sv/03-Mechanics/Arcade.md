@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arkad -->
 # Arkaden {#the-arcade}
 
@@ -29,7 +29,7 @@ I de två första kommer du tillbaka efter några sekunder (3 som standard), så
 
 ## Last Ship Flying
 
-Sexton piloter landar vid kanten av en stor karta, **Vidderna**, och slåss tills en återstår. **Alla flyger samma standardskepp**, en Protos med en svag Quantum Laser I och utan sköld, så ditt eget skepp och din utrustning stannar kvar (din pilots progression räknas ändå). Talen nedan är startvärden och kan ändras.
+Sexton piloter landar vid kanten av en stor karta, **Vidderna**, och slåss tills en återstår. **Alla flyger samma standardskepp**, en Protos med en svag Quantum Laser I och utan sköld, så ditt eget skepp och din utrustning stannar kvar (din pilots progression räknas ändå, utom skeppssatsen). Talen nedan är startvärden och kan ändras.
 
 - **Landning.** Cirka 60 sekunder, med **vapnen säkrade** tills ringens första steg har stängts.
 - **Containrar.** Ungefär 120 ligger på kartan: **Vanliga**, **Sällsynta** och **Episka**, med bättre saker i de bättre. Flyg nära en och **ta** den (eller tryck på dess tangent): varje sak i den **monteras direkt** på en ledig plats, eller i stället för en svagare sak av samma slag, och lådan säger vad som ändrades. Det som inte passar någonstans stannar i lådan.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 507ead340cbae2bd -->
+<!-- wiki-i18n source: 8a34d37c0fef615c -->
 <!-- wiki-i18n title: Pilotos de corporación -->
 # Pilotos de corporación {#company-pilots}
 
@@ -11,7 +11,7 @@ Cada corporación mantiene un pequeño escuadrón de pilotos NPC en sus sectores
 
 - **Escuadrón**: 3 pilotos por sector de corporación en cada mundo (Alpha, Beta y Gamma tienen sus propios escuadrones), cada uno con la etiqueta de la corporación y un indicativo, p. ej., **[M] Vesper**. Sus etiquetas de nombre llevan una pequeña marca de robot y el color de la corporación.
 - **Nave**: una [Ostirion](/wiki/02-Ships/Ostirion.md) con tres **Quantum Laser II**, dos **Light Shield Cores**, un **Engine I** y un **Repair Drone I**:
-  - 64.000 puntos de vida, 22.000 puntos de escudo, velocidad 225
+  - 64.000 puntos de vida, 22.000 puntos de escudo, velocidad 262,7
   - absorción del 45 %: sus escudos reciben el 45 % de cada impacto y el casco, el 55 %
   - 210 de daño base por andanada (munición x1), 1 % de probabilidad de crítico, alcance 700
 - **En el minimapa**: un rombo verde para los pilotos de tu corporación y uno ámbar para los de otra corporación.

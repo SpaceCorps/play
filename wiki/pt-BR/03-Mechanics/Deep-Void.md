@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ A fonte do Static: uma enorme orelha de cristal na **Throat**, atrás do cristal
 - **Ele nunca caça e não tem laser próprio.** Ele ouve. Cada rajada de laser e cada foguete que você dispara dentro da audição dele, que vai muito além do alcance dos seus lasers, soma um **Ruído** a você; a barra sob a sua barra de Medo mostra as suas pilhas.
 - **Com {{guide:behaviour.ability:noise.stacks@The Listener}} de Ruído ele pode escolher você.** Um piloto por vez: um aviso curto, depois um raio pesado. O raio se rompe quando você chega à luz verdadeira, a um lugar seguro ou a uma camuflagem, põe uma parede entre você e ele, sai do alcance dele ou voa no escuro; um piloto que já voa no escuro não é escolhido. Depois de uma escolha ele espera alguns segundos até a próxima, e o piloto escolhido recomeça do zero.
 - **O silêncio o apaga.** Voar no escuro por {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} segundos sem atirar apaga o seu Ruído. Uma tripulação se reveza para fazer barulho.
-- O corpo dele é largo: os lasers o alcançam de dentro, porque o alcance é contado até o meio dele.
+- O corpo dele é largo: o alcance dos seus lasers é contado até a borda dele, não até o meio.
 - Ele volta {{guide:vitals.respawn@The Listener}} depois de morrer. A caixa dele é sorteada uma vez e dividida entre os pilotos que a destruição dele paga; uma **Void Coordinates** está nela. Participar da destruição dele é a etapa 10 da Expedição Perdida.
 
 ### A visita do enxame Dormant {#the-dormant-swarms-visit}

@@ -104,14 +104,16 @@ En förmågas styrka är en **andel av ditt eget skepps värde** (max. sköld, f
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | återställer 18 % av din max. sköld | 10 s | 120 s | 38 | 8,3 % |
 | **Shield Surge** | II | Basic Shield Core | återställer 36 % av din max. sköld | 10 s | 105 s | 38 | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | återställer 60 % av din max. sköld | 10 s | 90 s | 38 | 11,1 % |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | återställer 60 % av din max. sköld | 10 s | 90 s | 38 | 11,1 % |
 | **Afterburner** | I | Engine I | +20 % fart | 15 s | 120 s | 28 | 12,5 % |
 | **Afterburner** | II | Engine II | +30 % fart | 15 s | 105 s | 28 | 14,3 % |
 | **Afterburner** | III | Engine III | +40 % fart | 15 s | 90 s | 28 | 16,7 % |
+| **Afterburner** | IV | Engine IV | +50 % fart | 15 s | 90 s | 28 | 16,7 % |
 | **Emergency Repair** | I | Repair Drone I | läker 12 % av ditt max. skrov | 10 s | 120 s | 38 | 8,3 % |
 | **Emergency Repair** | II | Repair Drone II | läker 15 % av ditt max. skrov | 10 s | 105 s | 38 | 9,5 % |
 | **Emergency Repair** | III | Repair Drone III | läker 19,2 % av ditt max. skrov | 10 s | 90 s | 38 | 11,1 % |
 | **Emergency Repair** | IV | Repair Drone IV | läker 24 % av ditt max. skrov | 10 s | 75 s | 38 | 13,3 % |
+| **Emergency Repair** | V | Repair Drone V | läker 28,8 % av ditt max. skrov | 10 s | 60 s | 38 | 16,7 % |
 
 Flera moduler av ett slag i en konfiguration: den lägst rankade sätter styrkan och återhämtningen ovan, och varje övrig lägger till 50 % av den.
 

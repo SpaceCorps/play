@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: Устройства -->
 # Устройства {#extras}
 
@@ -7,12 +7,14 @@
 | Устройство | Что делает | Использования | Цена |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I–IV** | Чинит корпус: 2%, 3%, 4% и 5% от максимума в секунду | бесконечно | 5 000 / 15 000 / 35 000 кредитов, 2 000 Thulium |
+| **Repair Drone V** | Чинит корпус: 6% от максимума в секунду | бесконечно | Сборочный цех, из Repair Drone IV (Void-Forged) |
 | **Cloaking CPU S** | Скрывает ваш корабль | 10 | 5 000 Thulium |
 | **Cloaking CPU M** | Скрывает ваш корабль | 25 | 11 250 Thulium |
 | **Cloaking CPU L** | Скрывает ваш корабль | 50 | 20 000 Thulium |
 | **P.E.T. Station I–III** | Включённая, она позволяет 2, 3 или 5 пристыкованным [P.E.T.](/wiki/03-Mechanics/Pets.md#the-station) давать бонусы кораблю, получать опыт и работать; выключенная — они ничего этого не делают | ВКЛ / ВЫКЛ | Сборочный цех после исследования (дерево предметов ниже) |
 | **Auto-Rocket CPU** | Когда включена, сама выпускает вашу активную ракету по цели боя | ВКЛ / ВЫКЛ | Сборочный цех после исследования (дерево предметов ниже) |
 | **Laser Optics I–V** | Установленные, они добавляют 2, 4, 6, 8 или 10 пунктов к шансу попадания лазерных залпов (учитывается только лучшая) | установлены, переключать нечего | Сборочный цех после исследования (дерево предметов ниже) |
+| **Laser Optics VI** | Установленная, она добавляет 12 пунктов к шансу попадания лазерных залпов (учитывается только лучшая) | установлена, переключать нечего | Сборочный цех, из Laser Optics V, после исследования (Void-Forged) |
 
 Cloaking CPU продаются только в магазине. Их нельзя объединять, и бесплатно их нигде не выдают. **EMP Charge** больше не устройство: с 0.4.21 это расходник, который носят стопкой, как ракеты, и не устанавливают ни в какой слот, поэтому он не занимает ваши слоты устройств (см. [Ракеты](/wiki/06-Items/Rockets.md#emp-charge)). Две **Energetic Wall** тоже больше не устройства: с 0.4.22 это тоже расходники, их носят стопкой, и в слот они не устанавливаются (см. [Energetic Wall](#energetic-wall)).
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ S, M и L работают одинаково: большие наборы ли�
 | Laser Optics III | +6 пунктов | 10 ч | 30 000 | 10 мин |
 | Laser Optics IV | +8 пунктов | 16 ч | 50 000 | 12,5 мин |
 | Laser Optics V | +10 пунктов | 24 ч | 75 000 | 15 мин |
+| Laser Optics VI | +12 пунктов | 72 ч | 3 500 000 | 4 ч |
+
+**Laser Optics VI** относится к уровню Void-Forged: она добавляет 12 пунктов и создаётся в сборочном цехе из Laser Optics V с Void Plate, Abyssal Core и Listener Shard после исследования технологии семейства [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging).
 
 ## CPU Исследовательского центра {#research-cpus}
 

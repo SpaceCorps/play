@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Baia moduli -->
 # Baia moduli {#module-bay}
 
@@ -64,9 +64,9 @@ I tuoi moduli liberi sono elencati accanto alla griglia.
 
 Un modulo entra solo in celle aperte non coperte da altri moduli. Il gioco mostra in rosso dove non può stare. Clicca un modulo installato per usare **Sposta** o **Togli**.
 
-Un modulo sta in una sola griglia alla volta. Per usarlo su un altro tipo di nave, toglilo prima. Puoi installare tutte le copie di un modulo che possiedi e che ci stanno, ognuna a pieno valore. Un modulo nel Deposito di trasporto non si può installare. Nell’inventario dell’Hangar, un modulo che sta in una griglia porta il segno della griglia. Finché resta lì non si può buttare via, consumare in un’unione alla Forgia né mettere nel Deposito di trasporto.
+Un modulo sta in una sola griglia alla volta. Per usarlo su un altro tipo di nave, toglilo prima. Puoi installare tutte le copie di un modulo che possiedi e che ci stanno, ma quando le copie di un modulo sommano più di +20%, ogni copia in più conta meno (vedi [Molte copie di un modulo](#many-copies)). Un modulo nel Deposito di trasporto non si può installare. Nell’inventario dell’Hangar, un modulo che sta in una griglia porta il segno della griglia. Finché resta lì non si può buttare via, consumare in un’unione alla Forgia né mettere nel Deposito di trasporto.
 
-## I quindici moduli {#the-fifteen-modules}
+## I quattordici moduli {#the-fourteen-modules}
 
 Ci sono quattro tipi di modulo: **Scafo**, **Arma**, **Propulsore** e **Relè**. Ogni modulo ha una forma. Il suo bonus è il bonus per cella, per il numero di celle, per il fattore della forma. Le forme scomode sono più difficili da sistemare e hanno un fattore più alto.
 
@@ -79,16 +79,28 @@ Ci sono quattro tipi di modulo: **Scafo**, **Arma**, **Propulsore** e **Relè**.
 | Focus Lens | Arma | L (4) | 1,35 | +1,5% danno laser |
 | Crit Coil | Arma | S (4) | 1,5 | +1% probabilità di critico |
 | Penetrator | Arma | Linea (3) | 1,15 | +1,5% penetrazione degli scudi |
-| Ion Coupler | Arma | Domino (2) | 1,1 | 3% del danno laser come danno ionico |
 | Drive Line | Propulsore | Linea (3) | 1,15 | +2% velocità |
 | Loop Engine | Propulsore | T (4) | 1,4 | -2% ricarica delle abilità |
 | Evasion Fin | Propulsore | Angolo (3) | 1,2 | +0,8% schivata |
 | Flux Cell | Relè | O (4) | 1,25 | +8 Flux massimo |
 | Mender | Relè | S (4) | 1,5 | +4% cure effettuate |
 | Regen Coil | Relè | Domino (2) | 1,1 | +0,3 Flux al secondo |
-| Aura Bar | Relè | I (4) | 1,25 | il tuo gruppo rigenera 0,25% di scudo al secondo |
+| Aura Bar | Relè | I (4) | 1,25 | le navi del tuo gruppo entro 800 unità rigenerano 0,25% di scudo al secondo |
 
 Un Plating Bar, per esempio, dà 2% x 4 x 1,25 = 10% di scafo massimo. L’elenco **Effetti** accanto alla griglia somma tutto ciò che è installato.
+
+L’**Aura Bar** è un modulo di gruppo. Ogni nave del tuo gruppo entro 800 unità dalla tua nave, compresa la tua, rigenera ogni secondo quella quota del proprio scudo massimo, anche in combattimento. Gli Aura Bar di una stessa nave si sommano, le aure di piloti diversi no: una nave riceve solo l’aura più forte a portata, quindi dieci piloti con Aura Bar danno a un gruppo un’aura, non dieci. Ogni Aura Bar in più aggiunge comunque qualcosa, ma sempre meno: i primi 2,5% al secondo contano per intero, di ciò che sta tra il 2,5% e il 5% al secondo conta il 50%, di ciò che sta oltre il 5% al secondo conta il 25%. Il bonus di una riga piena conta prima di questo, quindi una riga piena vale ancora la pena. Lo stesso vale nelle partite di Arena e Ranked, dove una nave da sola nella sua squadra riceve la propria aura.
+
+## Molte copie di un modulo {#many-copies}
+
+Le copie di un modulo contano per intero fino a **+20%** (20 punti per probabilità di critico e schivata). È la somma di tutte le copie, dopo celle, fattore forma, righe piene e Forgia. Oltre +20% ogni copia in più aggiunge sempre meno, e la somma è al massimo **+30%**. Una riduzione conta allo stesso modo per la sua entità: la riduzione di ricarica del Loop Engine non supera mai -30%.
+
+Per esempio, quattro Plating Bar sommano +40% di scafo massimo e la tua nave ottiene +28,6%. Per quante ne installi, la somma non supera mai +30%.
+
+- L’elenco **Effetti** accanto alla griglia mostra il valore che la nave ottiene davvero. Una riga finisce con «(limitato)» quando le copie di un modulo dietro di essa superano +20%.
+- Moduli diversi si sommano ancora. La capacità degli scudi è l’unico bonus che danno due moduli (Shield Block e Shield Pip), quindi insieme possono arrivare a quasi +60%.
+- Flux Cell e Regen Coil danno una quantità di Flux, quindi si contano rispetto alla base della nave: 100 Flux più un bonus del tipo di nave (un Wraith ha 125) per il Flux Cell, 2 Flux al secondo per il Regen Coil. Fino a +20% di quella base la somma conta per intero e al massimo vale +30% di essa; ciò che aggiungono gli attributi del tuo pilota va oltre. Un solo Flux Cell su un Wraith (+40 Flux) conta già come +33,7 Flux.
+- L’Aura Bar dà un ritmo suo, e questa regola non lo riguarda.
 
 ## Righe piene {#full-rows}
 
@@ -96,9 +108,10 @@ Una riga è **piena** quando ogni sua cella, rocce escluse, è coperta da un mod
 
 - Una riga piena dà **+10%** a ogni modulo che contiene.
 - Se tutti i moduli della riga piena sono dello stesso tipo, dà invece **+20%**.
+- Una riga piena che contiene una roccia dà solo la **metà**: **+5%**, o **+10%** se tutti i suoi moduli sono dello stesso tipo. Una roccia o più, è sempre la stessa metà.
 - Un modulo che sta in più righe piene riceve la migliore, una volta sola.
 
-Il Plating Bar di prima, in una riga piena di moduli scafo, dà 12% di scafo massimo.
+Il Plating Bar di prima, in una riga piena di moduli scafo senza rocce, dà 12% di scafo massimo. In una riga piena con una roccia ne dà 11%.
 
 ## Stile di gioco {#play-style}
 

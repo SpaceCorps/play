@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Roquettes -->
 # Roquettes {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ La boutique vend les quatre roquettes communes, un type à la fois, puis Flares 
 
 ## Contre les aliens {#against-the-aliens}
 
-Le nombre de roquettes nécessaires pour détruire un alien, chaque type de roquette utilisé seul, chaque roquette faisant la moyenne de sa fourchette (Alpha ; les aliens de Beta et de Gamma sont 1,5 et 2 fois plus forts). Une explosion compte comme le vaisseau près duquel elle éclate la reçoit, un peu avant le centre (93 à 96 % des dégâts du centre). Le bouclier d’un alien encaisse 80 % d’un tir, moins la pénétration de bouclier de la roquette. Au jet le plus bas, une élimination demande jusqu’à 15 % de roquettes de plus que le tableau (une Lancet I en demande 48 pour un Goombah, et non 43) ; au meilleur jet, jusqu’à 13 % de moins (39). Une Rivet II, une Lancet III et une Rivet III détruisent un Phantasm en un coup quel que soit le jet ; une Rivet I en demande deux à partir d’un jet de 2 600, et trois en dessous.
+Le nombre de roquettes nécessaires pour détruire un alien, chaque type de roquette utilisé seul, chaque roquette faisant la moyenne de sa fourchette (Alpha ; les aliens de Beta et de Gamma sont 1,5 et 2 fois plus forts). Une explosion compte comme le vaisseau près duquel elle éclate la reçoit, un peu avant le centre (93 à 96 % des dégâts du centre). Le bouclier d’un alien encaisse 85 % d’un tir, moins la pénétration de bouclier de la roquette. Au jet le plus bas, une élimination demande jusqu’à 15 % de roquettes de plus que le tableau (une Lancet I en demande 48 pour un Goombah, et non 43) ; au meilleur jet, jusqu’à 13 % de moins (39). Une Rivet II, une Lancet III et une Rivet III détruisent un Phantasm en un coup quel que soit le jet ; une Rivet I en demande deux à partir d’un jet de 2 600, et trois en dessous.
 
 | Roquettes nécessaires | Seeker (1 600) | Phantasm (5 200) | Bulwark (26 000) | Goombah (80 000) | Crystalys (416 000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Le nombre de roquettes nécessaires pour détruire un alien, chaque type de roqu
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - Les roquettes **communes** à cible unique détruisent un Seeker en un coup quel que soit le jet et un Phantasm en trois (une Lancet I en demande une quatrième à son jet le plus bas) ; ce sont les roquettes de tous les jours des premiers secteurs. Les **rares** sont pour le Bulwark et le Goombah : sept roquettes Lancet II viennent à bout d’un Bulwark en environ 20 secondes de minuteur. Les **épiques** à cible unique détruisent un Goombah en huit (Rivet III) à onze (Lancet III). Les explosions valent leur prix quand plusieurs aliens sont proches les uns des autres : une Scatter III qui éclate sur une meute de cinq Phantasms (tous à moins de 250 unités de la cible que vous avez visée) inflige environ 32 000 dégâts à la meute en un seul tir.
-- Une élimination aux seules roquettes est une vraie dépense, pas un moyen de s’enrichir : une roquette commune à cible unique coûte de 9 % (une Rivet I sur un Phantasm) à 47 % (une Lancet I sur un Crystalys) de ce que rapporte l’élimination (en crédits, et en Thulium à 200 crédits l’unité), et les roquettes rares à explosion sur l’alien le plus fort coûtent plus que ce que l’élimination rapporte (une Ember II sur un Crystalys : 135 %). Détruire le **Crystalys** avec un seul type exige de 40 à 169 roquettes et de deux à huit minutes de minuteur ; un stock plein de 500 roquettes épiques suffit pour en détruire de six à douze. L’alien le plus fort demande un plan : vos lasers avec des munitions x2, une roquette de gamme moyenne toutes les 3 secondes dès la première seconde, et les grosses roquettes décrites plus bas comme pic de puissance.
+- Une élimination aux seules roquettes est une vraie dépense, pas un moyen de s’enrichir : une roquette commune à cible unique coûte de 19 % (une Rivet I sur un Phantasm) à 47 % (une Lancet I sur un Crystalys) de ce que rapporte l’élimination (en crédits, et en Thulium à 200 crédits l’unité), et les roquettes rares à explosion sur l’alien le plus fort coûtent plus que ce que l’élimination rapporte (une Ember II sur un Crystalys : 135 %). Détruire le **Crystalys** avec un seul type exige de 40 à 169 roquettes et de deux à huit minutes de minuteur ; un stock plein de 500 roquettes épiques suffit pour en détruire de six à douze. L’alien le plus fort demande un plan : vos lasers avec des munitions x2, une roquette de gamme moyenne toutes les 3 secondes dès la première seconde, et les grosses roquettes décrites plus bas comme pic de puissance.
 - Le gain d’une élimination est le même quelle que soit la manière de l’obtenir (voir [le Crystalys](/wiki/04-Aliens/Crystalys.md) pour le plus gros), si bien qu’une élimination à la roquette vaut le coup quand elle vous fait gagner du temps et coûte moins qu’elle ne rapporte.
 - **Les aliens tirent aussi des roquettes.** Le Pirate Boss, la Dormant Force et les Pulses des [essaims](/wiki/05-Swarms/Swarms.md) et les Siege Wardens des [clans](/wiki/03-Mechanics/Clans.md#clan-wardens) lancent des roquettes Rivet droites sur le pilote qui les a attaqués, avec des minuteurs à eux (5 secondes pour les essaims, de 8 à 24 pour les Siege Wardens) que votre formation ne change pas. **La roquette d’un alien ne fait pas de jet et n’utilise pas les fourchettes ci-dessus** : elle inflige un nombre fixe, 2 500 (Rivet I), 5 000 (Rivet II) ou 7 500 (Rivet III), davantage en Beta et en Gamma, où les aliens sont 1,5 et 2 fois plus forts (celle d’un Clan Warden est la même dans tous les mondes). Un vaisseau qui reste en mouvement les esquive. Les boss des essaims laissent aussi des roquettes dans leurs caisses.
 

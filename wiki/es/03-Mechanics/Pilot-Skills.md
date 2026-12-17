@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de81cbf0f49d08d2 -->
+<!-- wiki-i18n source: 7c81a1e9d078c186 -->
 <!-- wiki-i18n title: Destrezas de piloto -->
 # Destrezas de piloto {#pilot-skills}
 
@@ -24,6 +24,7 @@ Un piloto nuevo no tiene toda su fuerza. En el nivel 1 un láser y un cohete hac
 - **Esquiva**: La nave de todo piloto esquiva el 3 % de los impactos que se pueden esquivar, antes de que ninguna destreza o formación sume
 - **Nivel de casco**: La rareza de tu nave lo fija, como muestra la tabla de abajo. El tamaño de tu bodega y la XP de la Masa lo siguen
 - **Bodega**: Cuenta las unidades de recursos que recoges durante un vuelo, hasta el tamaño que le da su nivel de casco. Está llena desde el 90 % de eso, y una bodega llena hace que la Masa pague ×1,5. Nunca se rechaza nada
+- **Tamaño de la bodega**: Cada elección de la bifurcación de la Masa que añade tamaño de la bodega agranda la bodega en la proporción de la bifurcación, redondeada hacia abajo. La bonificación por bodega llena sigue empezando con el mismo número de unidades que sin la elección y, cuando la bodega más grande también está llena, esa bonificación crece en la misma proporción
 - **Límite blando por hora**: La mayoría de las estadísticas pagan la XP completa solo hasta un límite por hora, contado en la unidad propia de la estadística durante la hora del reloj UTC. Por encima, un evento paga el 25 % de su XP
 - **Entrenamiento**: La XP de una destreza también paga el 10 % de sí misma a su atributo. Un atributo en el nivel 100 entrena sus destrezas un 25 % más rápido que en el nivel 1
 - **Puntos de reinicio**: Una estadística paga puntos de reinicio una sola vez, la primera vez que alcanza el nivel 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, es decir, 77 por una estadística que llega al nivel 100. Reclámalos en la página de Temporada
@@ -225,7 +226,7 @@ Se eligen en la página **Destrezas de piloto**. Abre una estadística y sus bif
 
 | Estadística | Lado A | Lado B |
 | :--- | :--- | :--- |
-| **Masa** | +2 % de casco máximo | +5 % de tamaño de la bodega (Sin efecto todavía) |
+| **Masa** | +2 % de casco máximo | +5 % de tamaño de la bodega |
 | **Temple** | -1 % de daño recibido | +1 % de escudo máximo |
 | **Reflejos** | -2 % de enfriamiento de habilidades | +3 % de regeneración de Flux |
 | **Instinto** | +0,5 pts de probabilidad de botín | +2 % de XP por bajas |
@@ -248,8 +249,6 @@ Se eligen en la página **Destrezas de piloto**. Abre una estadística y sus bif
 | **Comercio** | -1,5 % en precios de la Tienda | -2 % en tarifas de la Subasta |
 
 <!-- skills-forks:end -->
-
-Algunos lados todavía no tienen nada que cambiar. Puedes elegirlos igualmente y tu elección se guarda, pero por ahora no hacen nada. La tabla y la página los marcan como **Sin efecto todavía**.
 
 ## La página Destrezas de piloto {#the-pilot-skills-page}
 

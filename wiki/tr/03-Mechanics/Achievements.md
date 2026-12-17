@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 11a80c161754fa62 -->
+<!-- wiki-i18n source: aeaf5f25b4b77fbd -->
 <!-- wiki-i18n title: Başarımlar -->
 # Başarımlar {#achievements}
 
@@ -83,7 +83,7 @@ Gizli olmayan 66 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm 
 | İstasyon Kurucu | 5 farklı Skylab modülü inşa et. | Sıradan |
 | Tam Donanımlı | 16 Skylab modülünün hepsini inşa et. | Destansı |
 | Bilgin | 50 teknoloji araştır. | Seyrek |
-| Arşivci | 227 teknolojinin hepsini araştır. | Efsanevi |
+| Arşivci | 247 teknolojinin hepsini araştır. | Efsanevi |
 
 ### Filo {#group-fleet}
 

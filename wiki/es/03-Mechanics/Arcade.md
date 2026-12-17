@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # El Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ En los dos primeros vuelves tras unos segundos (3 por defecto), así que el comb
 
 ## Last Ship Flying
 
-Dieciséis pilotos aterrizan en el borde de un mapa grande, **Gran extensión**, y luchan hasta que queda uno. **Todos vuelan la misma nave estándar**, una Protos con un Quantum Laser I débil y sin escudo, así que tu propia nave y tu equipo se quedan atrás (la progresión de tu piloto sigue contando). Las cifras de abajo son valores iniciales y pueden cambiar.
+Dieciséis pilotos aterrizan en el borde de un mapa grande, **Gran extensión**, y luchan hasta que queda uno. **Todos vuelan la misma nave estándar**, una Protos con un Quantum Laser I débil y sin escudo, así que tu propia nave y tu equipo se quedan atrás (la progresión de tu piloto sigue contando, salvo el kit de nave). Las cifras de abajo son valores iniciales y pueden cambiar.
 
 - **Aterrizaje.** Unos 60 segundos, con las **armas seguras** hasta que se haya cerrado la primera fase del anillo.
 - **Contenedores.** Unos 120 están repartidos por el mapa: **Comunes**, **Raros** y **Épicos**, con mejores objetos en los mejores. Vuela cerca de uno y **recógelo** (o pulsa su tecla): cada objeto que contiene se **instala al instante** en un hueco libre, o en lugar de un objeto más débil del mismo tipo, y la caja dice qué cambió. Lo que no cabe en ningún sitio se queda en la caja.

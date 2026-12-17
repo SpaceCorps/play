@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de81cbf0f49d08d2 -->
+<!-- wiki-i18n source: 7c81a1e9d078c186 -->
 <!-- wiki-i18n title: Pilot Becerileri -->
 # Pilot Becerileri {#pilot-skills}
 
@@ -24,6 +24,7 @@ Yeni bir pilot tam güçte değildir. 1. seviyede bir lazer ve bir roket, eşya 
 - **Kaçınma**: Her pilotun gemisi, kaçınılabilir darbelerin %3 kadarını, herhangi bir beceri ya da diziliş eklemeden önce savuşturur
 - **Gövde kademesi**: Geminin nadirliği belirler, aşağıdaki tablonun gösterdiği gibi. Kargo bölmesinin boyutu ve Kütle’nin XP’si buna uyar
 - **Kargo bölmesi**: Bir uçuş sırasında topladığın kaynak birimlerini, gövde kademesinin verdiği boyuta kadar sayar. Bunun %90 kadarından itibaren doludur ve dolu bir kargo bölmesi Kütle’nin ×1,5 ödemesini sağlar. Hiçbir şey asla reddedilmez
+- **Kargo bölmesi boyutu**: Kütle’nin kargo bölmesi boyutunu artıran dallanmasının her seçimi, kargo bölmesini dallanmanın payı kadar büyütür, aşağı yuvarlanarak. Dolu kargo bölmesi bonusu yine seçim yapılmamış haldeki birim sayısında başlar ve büyüyen kargo bölmesi de dolduğunda bu bonus aynı pay kadar artar
 - **Saatlik yumuşak sınır**: Çoğu değer tam XP’yi yalnızca saatte bir sınıra kadar öder; değerin kendi biriminde, UTC saatine göre bir saat boyunca sayılır. Üstünde bir olay XP’sinin %25 kadarını öder
 - **Eğitim**: Bir becerinin XP’si, kendisinin %10 kadarını niteliğine de öder. 100. seviyedeki bir nitelik becerilerini 1. seviyedekinden %25 kadar daha hızlı eğitir
 - **Sıfırlama puanı**: Bir değer, 10 / 25 / 50 / 75 / 100. seviyeye ilk kez ulaştığında bir kez sıfırlama puanı verir: 2 / 5 / 10 / 20 / 40; yani 100. seviyeye ulaşan bir değer için toplam 77. Bunları Sezon sayfasından al
@@ -225,7 +226,7 @@ Onları **Pilot Becerileri** sayfasında seçersin. Bir değeri açınca dallanm
 
 | Değer | A tarafı | B tarafı |
 | :--- | :--- | :--- |
-| **Kütle** | +%2 azami gövde | +%5 ambar boyutu (Henüz etkisi yok) |
+| **Kütle** | +%2 azami gövde | +%5 ambar boyutu |
 | **Dayanıklılık** | -%1 alınan hasar | +%1 azami kalkan |
 | **Refleks** | -%2 yetenek bekleme süresi | +%3 Flux yenilenmesi |
 | **İçgüdü** | +0,5 puan ganimet şansı | +%2 öldürmelerden XP |
@@ -248,8 +249,6 @@ Onları **Pilot Becerileri** sayfasında seçersin. Bir değeri açınca dallanm
 | **Ticaret** | -%1,5 Mağaza fiyatları | -%2 Açık Artırma ücretleri |
 
 <!-- skills-forks:end -->
-
-Bazı tarafların henüz değiştirebileceği bir şey yok. Yine de seçebilirsin ve seçimin kaydedilir, ama şimdilik bir etkileri olmaz. Tablo ve sayfa bunları **Henüz etkisi yok** diye gösterir.
 
 ## Pilot Becerileri sayfası {#the-pilot-skills-page}
 

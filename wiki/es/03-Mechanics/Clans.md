@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Clanes -->
 # Clanes {#clans}
 
@@ -246,7 +246,7 @@ La categoría decide cuántos alienígenas piden las misiones, qué alienígena 
 ### Quién cuenta {#who-counts}
 
 - **Cuenta el total del clan.** Las barras de la pestaña Operaciones son las de todo el clan.
-- **Tu mínimo.** Para compartir la recompensa del día debes hacer el **5 % del trabajo del día**, unos ocho minutos de caza real. La pestaña lo muestra como «Tu trabajo de hoy: 312 de 469 unidades». Una unidad de trabajo es un segundo de juego: un derribo cuenta lo que se tarda en encontrar y destruir a ese alienígena, y un tramo de vuelo lo que se tarda en volarlo. Para un clan Veterano un Seeker vale unas 12 unidades, un Phantasm 22, un Bulwark 123 y 1.000 unidades voladas unas 5; el mínimo es de 454 a 486 unidades, sea cual sea el día y la categoría.
+- **Tu mínimo.** Para compartir la recompensa del día debes hacer el **5 % del trabajo del día**, unos ocho minutos de caza real. La pestaña lo muestra como «Tu trabajo de hoy: 312 de 469 unidades». Una unidad de trabajo es un segundo de juego: un derribo cuenta lo que se tarda en encontrar y destruir a ese alienígena, y un tramo de vuelo lo que se tarda en volarlo. Para un clan Veterano un Seeker vale unas 12 unidades, un Phantasm 22, un Bulwark 123 y 1.000 unidades voladas unas 5; el mínimo es de 453 a 486 unidades, sea cual sea el día y la categoría.
 - **Al menos tres miembros** deben haber alcanzado su mínimo para que un paso pueda terminar. Si un paso está lleno y han llegado menos, **espera** («El paso 3 está lleno, pero solo 2 miembros han alcanzado su mínimo»), y los derribos del alienígena de ese paso siguen sumando al trabajo de los miembros que los hicieron hasta que llegue el tercero. Un clan de menos de tres pilotos no puede terminar ningún paso.
 - **Quién se lleva un derribo.** El piloto al que se le paga el derribo y sus compañeros de grupo a menos de 8.000 unidades que dispararon en los últimos 15 segundos ([Grupos](/wiki/03-Mechanics/Groups.md#sharing-kills)). Un clan cuenta un derribo **una sola vez**, por muchos pilotos suyos que hubiera en el grupo, y el trabajo del derribo se reparte a partes iguales entre ellos. Dos clanes en un grupo lo cuentan una vez cada uno.
 - **Qué derribos.** Solo el alienígena del paso abierto: el Seeker, Phantasm, Bulwark o Goombah normales. Las naves de enjambre, otros pilotos y los ayudantes de un guardián no cuentan como esos alienígenas. Un derribo cuenta para el mundo en el que se hace, y más en un mundo más fuerte: **1 en Alpha, 1,5 en Beta, 2 en Gamma** ([Mundos](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Un paso de jefes cuenta los jefes de los [enjambres](/wiki/05-Swarms/Swarms.md), uno por cada clan que tenga un piloto que haya causado al menos el 5 % del daño.
@@ -397,10 +397,10 @@ La tabla es el mejor caso; en la práctica, lleva a todos los que puedas. Desde 
 | :--- | :--- | :--- |
 | 5 pilotos | pierden contra todos los guardianes | pierden |
 | 10 pilotos | pierden contra todos los guardianes | pierden |
-| 20 pilotos | solo ganan a los Siege Warden I y II, en 7,1 a 7,4 minutos y perdiendo 4 a 6 naves, al Brood Warden III, en 3,5 minutos y perdiendo 8 naves, y al Wrath Warden II, en 10,1 minutos y perdiendo 14 naves | pierden |
-| 30 pilotos | ganan a todos los guardianes en 2,0 a 4,7 minutos y pierden de 2 a 10 naves | solo ganan a los Siege Warden I y II, en 10,1 a 10,6 minutos y perdiendo 6 a 9 naves, y al Brood Warden III, en 4,8 minutos y perdiendo 11 naves |
+| 20 pilotos | solo ganan a los Siege Warden I y II, en 6,9 a 7,2 minutos y perdiendo 4 a 6 naves, al Brood Warden III, en 3,5 minutos y perdiendo 8 naves, y al Wrath Warden II, en 9,3 minutos y perdiendo 13 naves | pierden |
+| 30 pilotos | ganan a todos los guardianes en 2,0 a 4,7 minutos y pierden de 2 a 10 naves | solo ganan a los Siege Warden I y II, en 9,8 a 10,3 minutos y perdiendo 6 a 9 naves, y al Brood Warden III, en 4,8 minutos y perdiendo 11 naves |
 
-En el cálculo, la tripulación más pequeña que gana con munición x2 tiene **de 15 a 25 pilotos** (los menos, contra el Siege Warden II) y pierde **de 10 a 16** naves al hacerlo; con munición x1 tiene **de 24 a 37** pilotos y pierde de 12 a 24. Los láseres de un guardián pegan con cientos por descarga en la fuerza I y con miles en la fuerza III, y sus ayudantes se suman: la nave contra la que combate cae en 18 a 70 segundos, y entonces se vuelve contra la siguiente, así que incluso una tripulación que gana pierde muchas naves.
+En el cálculo, la tripulación más pequeña que gana con munición x2 tiene **de 15 a 25 pilotos** (los menos, contra el Siege Warden II) y pierde **de 9 a 17** naves al hacerlo; con munición x1 tiene **de 24 a 37** pilotos y pierde de 11 a 23. Los láseres de un guardián pegan con cientos por descarga en la fuerza I y con miles en la fuerza III, y sus ayudantes se suman: la nave contra la que combate cae en 18 a 70 segundos, y entonces se vuelve contra la siguiente, así que incluso una tripulación que gana pierde muchas naves.
 
 La tabla es para una tripulación con el equipo de la categoría propia del guardián. Las naves más débiles lo hacen peor. El guardián de **tu** clan siempre corresponde a **tu** categoría, que fijan los cinco mejores pilotos del clan, así que llévalos.
 

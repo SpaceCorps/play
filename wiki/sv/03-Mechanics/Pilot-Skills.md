@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de81cbf0f49d08d2 -->
+<!-- wiki-i18n source: 7c81a1e9d078c186 -->
 <!-- wiki-i18n title: Pilotfärdigheter -->
 # Pilotfärdigheter {#pilot-skills}
 
@@ -24,6 +24,7 @@ En ny pilot är inte på full styrka. På nivå 1 gör en laser och en raket min
 - **Undanmanöver**: Varje pilots skepp viker undan för 3 % av de träffar som går att väja för, innan någon färdighet eller formation lägger till
 - **Skrovnivå**: Skeppets sällsynthet avgör den, som tabellen nedan visar. Lastrummets storlek och Tyngds XP följer den
 - **Lastrum**: Det räknar de resursenheter du plockar upp under en flygning, upp till den storlek som dess skrovnivå ger det. Det är fullt från 90 % av det, och ett fullt lastrum gör att Tyngd betalar ×1,5. Inget nekas någonsin
+- **Lastrummets storlek**: Varje val av Tyngds förgrening som ökar lastrummets storlek gör lastrummet större med förgreningens andel, avrundat nedåt. Bonusen för fullt lastrum börjar fortfarande vid samma antal enheter som utan valet, och när även det större lastrummet är fullt växer den bonusen med samma andel
 - **Mjuk timgräns**: De flesta värden betalar full XP bara upp till en gräns per timme, räknad i värdets egen enhet över UTC-klockans timme. Över den betalar en händelse 25 % av sin XP
 - **Träning**: En färdighets XP betalar också 10 % av sig själv till sitt attribut. Ett attribut på nivå 100 tränar sina färdigheter 25 % snabbare än på nivå 1
 - **Wipepoäng**: Ett värde betalar wipepoäng en enda gång, första gången det når nivå 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, alltså 77 för ett värde som når nivå 100. Hämta dem på sidan Säsong
@@ -225,7 +226,7 @@ Du väljer dem på sidan **Pilotfärdigheter**. Öppna ett värde så står dess
 
 | Värde | Sida A | Sida B |
 | :--- | :--- | :--- |
-| **Tyngd** | +2 % maximalt skrov | +5 % lastrummets storlek (Ingen effekt än) |
+| **Tyngd** | +2 % maximalt skrov | +5 % lastrummets storlek |
 | **Seghet** | −1 % skada du tar | +1 % maximal sköld |
 | **Reflexer** | −2 % förmågornas nedkylningstid | +3 % Flux-återhämtning |
 | **Instinkt** | +0,5 p bytessannolikhet | +2 % XP från nedskjutningar |
@@ -248,8 +249,6 @@ Du väljer dem på sidan **Pilotfärdigheter**. Öppna ett värde så står dess
 | **Handel** | −1,5 % priser i Butiken | −2 % avgifter på Auktionen |
 
 <!-- skills-forks:end -->
-
-Vissa sidor har inget att ändra än. Du kan ändå välja dem och ditt val sparas, men tills vidare gör de ingenting. Tabellen och sidan märker dem **Ingen effekt än**.
 
 ## Sidan Pilotfärdigheter {#the-pilot-skills-page}
 

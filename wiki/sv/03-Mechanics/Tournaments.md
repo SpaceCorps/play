@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Turneringar -->
 # Turneringar {#tournaments}
 
@@ -25,7 +25,7 @@ En turnering går igenom **Kommande, Anmälan öppen, Incheckning, Pågår** och
 
 Varje turnering (och varje spel i den) har en regel för vad du flyger:
 
-- **Ditt eget skepp med din egen utrustning**, en kopia som i varje match. Regeln kan lägga till ett **Styrkeintervall** (Tidig, Mellan eller Sen: ett skepp vid eller över intervallets gräns kan inte vara med, ett svagare får), **förbjudna saker** och ett **tak för smidesnivå**. Kontrollen körs vid anmälan, vid incheckning och i början av varje match.
+- **Ditt eget skepp med din egen utrustning**, en kopia som i varje match. Regeln kan lägga till ett **Styrkeintervall** (Tidig, Mellan eller Sen: ett skepp vid eller över intervallets gräns kan inte vara med, ett svagare får; Styrkan räknar in din progression också, så ett skepp kan ligga över en gräns som dess utrustning ensam ligger under), **förbjudna saker** och ett **tak för smidesnivå**. Kontrollen körs vid anmälan, vid incheckning och i början av varje match.
 - **En lånad build.** Servern gör en tillfällig kopia av en **build ur Build-biblioteket** ([Builds](/wiki/01-General/Recipe-Book.md)). Den har ingen ägare, når aldrig din hangar, förbrukar inget av ditt och är densamma för båda sidor. Buildet är **fast** (en build, flugen av båda), **tilldelad** av servern eller vald genom **pick and ban**.
 - **Blandade** event byter regel från spel till spel.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: 附加装置 -->
 # 附加装置 {#extras}
 
@@ -7,12 +7,14 @@
 | 附加装置 | 效果 | 次数 | 价格 |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I 至 IV** | 修复你的船体，每秒分别为最大值的 2%、3%、4% 和 5% | 无限 | 5,000 / 15,000 / 35,000 信用点，2,000 Thulium |
+| **Repair Drone V** | 修复你的船体，每秒为最大值的 6% | 无限 | 装配站，由 Repair Drone IV 制造（Void-Forged） |
 | **Cloaking CPU S** | 隐藏你的舰船 | 10 | 5,000 Thulium |
 | **Cloaking CPU M** | 隐藏你的舰船 | 25 | 11,250 Thulium |
 | **Cloaking CPU L** | 隐藏你的舰船 | 50 | 20,000 Thulium |
 | **P.E.T. Station I 至 III** | 开启时，2、3 或 5 只已对接的 [P.E.T.](/wiki/03-Mechanics/Pets.md#the-station) 为你的飞船提供加成、获得经验并工作；关闭时，它们什么都不做 | 开 / 关 | 装配站，研究后（见下面的物品树） |
 | **Auto-Rocket CPU** | 开启时，自动向战斗目标发射你的当前火箭 | 开 / 关 | 装配站，研究后（见下面的物品树） |
 | **Laser Optics I 至 V** | 装备后，激光齐射的命中几率增加 2、4、6、8 或 10 个百分点（只有装备中最好的一个生效） | 装备即可，无需切换 | 装配站，研究后（见下面的物品树） |
+| **Laser Optics VI** | 装备后，激光齐射的命中几率增加 12 个百分点（只有装备中最好的一个生效） | 装备即可，无需切换 | 装配站，研究后由 Laser Optics V 制造（Void-Forged） |
 
 Cloaking CPU 只在商店出售。它们无法融合，也没有任何渠道会免费赠送。**EMP Charge** 不再是附加装置：从 0.4.21 起它是消耗品，像火箭一样以堆叠方式携带，不装在任何槽位里，所以不占用你的附加槽位（见[火箭](/wiki/06-Items/Rockets.md#emp-charge)）。两道 **Energetic Wall** 也不再是附加装置：从 0.4.22 起它们同样是消耗品，以堆叠方式携带，不装在任何槽位里（见 [Energetic Wall](#energetic-wall)）。
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ S、M、L 型号的行为完全相同：更大的型号只是每次使用更便�
 | Laser Optics III | +6 个百分点 | 10 小时 | 30,000 | 10 分钟 |
 | Laser Optics IV | +8 个百分点 | 16 小时 | 50,000 | 12.5 分钟 |
 | Laser Optics V | +10 个百分点 | 24 小时 | 75,000 | 15 分钟 |
+| Laser Optics VI | +12 个百分点 | 72 小时 | 3,500,000 | 4 小时 |
+
+**Laser Optics VI** 属于 Void-Forged 等级：增加 12 个百分点，在装配站由 Laser Optics V 加上 Void Plate、Abyssal Core 和 Listener Shard 制造，需先研究 [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) 家族的科技。
 
 ## 研究中心的 CPU {#research-cpus}
 

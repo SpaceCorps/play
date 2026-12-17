@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Aréna -->
 # Az Aréna {#the-arena}
 
@@ -8,7 +8,7 @@ Az **Aréna** az a hely, ahol a pilóták olyan meccseken küzdenek egymás elle
 
 - Az Aréna az **asztali játék** része (a közvetlen letöltés és a Steam-változat); a webes változat és a telefonok ezt egy sorban közlik.
 - A meccs **háromból a legjobb** forduló, fordulónként egy élet. Aki előbb nyer két fordulót, megnyeri a meccset.
-- **A fejlődés minden meccsen számít:** a pilótád Fluxa, osztálya, másodpilótája, elágazásai, moduljai és hajókészlete érvényesül a hajón, amellyel repülsz, a Gyakorláson és az Arcade-ban úgy, mint a Versenymódban. Az egyetlen kivétel a **kölcsönbuildes** meccs egy tornán, ahol mindkét oldal ugyanazt a semleges másolatot repüli.
+- **A fejlődés minden olyan meccsen számít, amelyen a saját hajóddal repülsz:** a pilótád Fluxa, osztálya, másodpilótája, elágazásai, moduljai és hajókészlete érvényesül a hajón, amellyel repülsz, a Gyakorláson és az Arcade-ban úgy, mint a Versenymódban. Nem érvényesül a tornán játszott **kölcsönbuildes** meccsen, ahol mindkét oldal ugyanazt a semleges másolatot repüli, és a **botokon** meg a **bábukon** sem. A Last Ship Flying **standard hajóján** minden számít, a hajókészlet kivételével. Egy Arcade-mód ki is kapcsolhatja a fejlődést: a szabályai ezt mondják ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - Bármikor kiléphetsz egy meccsből, de rangsorolt meccsen ez mindig vereségnek számít ([Kilépés](#leaving-a-match)).
 - Bármely pilóta **jelenthet** egy másikat egy meccs után, és a csapat a jelentést a visszajátszással együtt olvassa ([Jelentések és tiltások](#reports-and-bans)).
 

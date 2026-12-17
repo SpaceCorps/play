@@ -104,14 +104,16 @@
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | 최대 실드의 18% 회복 | 10초 | 120초 | 38 | 8.3% |
 | **Shield Surge** | II | Basic Shield Core | 최대 실드의 36% 회복 | 10초 | 105초 | 38 | 9.5% |
-| **Shield Surge** | III | Heavy Shield Core | 최대 실드의 60% 회복 | 10초 | 90초 | 38 | 11.1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | 최대 실드의 60% 회복 | 10초 | 90초 | 38 | 11.1% |
 | **Afterburner** | I | Engine I | 속도 +20% | 15초 | 120초 | 28 | 12.5% |
 | **Afterburner** | II | Engine II | 속도 +30% | 15초 | 105초 | 28 | 14.3% |
 | **Afterburner** | III | Engine III | 속도 +40% | 15초 | 90초 | 28 | 16.7% |
+| **Afterburner** | IV | Engine IV | 속도 +50% | 15초 | 90초 | 28 | 16.7% |
 | **Emergency Repair** | I | Repair Drone I | 최대 선체의 12% 회복 | 10초 | 120초 | 38 | 8.3% |
 | **Emergency Repair** | II | Repair Drone II | 최대 선체의 15% 회복 | 10초 | 105초 | 38 | 9.5% |
 | **Emergency Repair** | III | Repair Drone III | 최대 선체의 19.2% 회복 | 10초 | 90초 | 38 | 11.1% |
 | **Emergency Repair** | IV | Repair Drone IV | 최대 선체의 24% 회복 | 10초 | 75초 | 38 | 13.3% |
+| **Emergency Repair** | V | Repair Drone V | 최대 선체의 28.8% 회복 | 10초 | 60초 | 38 | 16.7% |
 
 한 구성에 같은 종류의 모듈이 여러 개이면, 가장 낮은 등급이 위의 효과와 재사용 대기시간을 정하고 나머지는 하나마다 그 50%를 더합니다.
 

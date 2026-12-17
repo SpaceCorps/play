@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ Källan till Static: ett enormt kristallöra i **Throat**, bakom den levande kri
 - **Den jagar aldrig och har ingen egen laser.** Den lyssnar. Varje lasersalva och varje raket du avfyrar inom dess hörsel, som når långt bortom dina lasrars räckvidd, ger dig ett **Oväsen**; stapeln under din Rädsla-stapel visar dina staplar.
 - **Vid {{guide:behaviour.ability:noise.stacks@The Listener}} Oväsen kan den välja dig.** En pilot åt gången: en kort förvarning, sedan en tung stråle. Strålen bryts när du når äkta ljus, en säker plats eller ett kamouflage, sätter en vägg mellan dig och den, flyger utom dess räckvidd eller flyger mörkt; en pilot som redan flyger mörkt väljs inte. Efter ett val väntar den några sekunder till nästa, och den valda piloten börjar om från noll.
 - **Tystnad rensar det.** Att flyga mörkt i {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} sekunder utan att skjuta rensar ditt Oväsen. En besättning turas om att vara högljudd.
-- Dess kropp är bred: lasrar når den inifrån, eftersom räckvidden räknas till dess mitt.
+- Dess kropp är bred: räckvidden för dina lasrar räknas till dess kant, inte till dess mitt.
 - Den kommer tillbaka {{guide:vitals.respawn@The Listener}} efter sin död. Dess låda slås en gång och delas mellan de piloter dess nedkämpning betalar; en **Void Coordinates** ligger i den. Att delta i dess nedkämpning är steg 10 i den försvunna expeditionen.
 
 ### Dormant-svärmens besök {#the-dormant-swarms-visit}

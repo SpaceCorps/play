@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Raketer -->
 # Raketer {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Butiken säljer de fyra vanliga raketerna, en typ i taget, och efter dem Flares 
 
 ## Mot utomjordingarna {#against-the-aliens}
 
-Så många raketer krävs för att skjuta ner en utomjording, en raketsort i taget, där varje raket slumpar fram medelvärdet av sitt intervall (Alpha; utomjordingar i Beta och Gamma är 1,5 respektive 2 gånger så starka). En explosion räknas som det skepp den briserar bredvid tar emot den, en bit från mitten (93 till 96 % av skadan i mitten). En utomjordings sköld tar 80 % av en träff, minus raketens sköldgenomträngning. Vid det lägsta slumptalet krävs upp till 15 % fler raketer än tabellen anger (en Lancet I behöver 48 för en Goombah, inte 43), vid det bästa upp till 13 % färre (39). En Rivet II, en Lancet III och en Rivet III skjuter ner en Phantasm med en träff vid varje slumptal; en Rivet I behöver två vid ett slumptal på 2 600 eller mer, och tre under det.
+Så många raketer krävs för att skjuta ner en utomjording, en raketsort i taget, där varje raket slumpar fram medelvärdet av sitt intervall (Alpha; utomjordingar i Beta och Gamma är 1,5 respektive 2 gånger så starka). En explosion räknas som det skepp den briserar bredvid tar emot den, en bit från mitten (93 till 96 % av skadan i mitten). En utomjordings sköld tar 85 % av en träff, minus raketens sköldgenomträngning. Vid det lägsta slumptalet krävs upp till 15 % fler raketer än tabellen anger (en Lancet I behöver 48 för en Goombah, inte 43), vid det bästa upp till 13 % färre (39). En Rivet II, en Lancet III och en Rivet III skjuter ner en Phantasm med en träff vid varje slumptal; en Rivet I behöver två vid ett slumptal på 2 600 eller mer, och tre under det.
 
 | Raketer som krävs | Seeker (1 600) | Phantasm (5 200) | Bulwark (26 000) | Goombah (80 000) | Crystalys (416 000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Så många raketer krävs för att skjuta ner en utomjording, en raketsort i tag
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - De **vanliga** raketerna med enkelmål skjuter ner en Seeker med en träff vid varje slumptal och en Phantasm med tre (en Lancet I behöver en fjärde vid sitt lägsta); de är vardagsraketerna i de första sektorerna. De **sällsynta** är till för Bulwark och Goombah: sju Lancet II-raketer tar en Bulwark på ungefär 20 sekunders timer. De **episka** raketerna med enkelmål skjuter ner en Goombah med åtta (Rivet III) till elva (Lancet III). Explosionerna är värda sitt pris när flera utomjordingar står tätt: en Scatter III som briserar över en flock på fem Phantasm (alla inom 250 enheter från målet du siktade på) gör ungefär 32 000 skada över flocken i ett enda skott.
-- En nedskjutning enbart med raketer är en rejäl utgift, inget sätt att bli rik: en vanlig raket med enkelmål kostar mellan 9 % (en Rivet I mot en Phantasm) och 47 % (en Lancet I mot en Crystalys) av vad nedskjutningen ger (krediter, och Thulium till 200 krediter styck), och de sällsynta explosionsraketerna mot den starkaste utomjordingen kostar mer än nedskjutningen ger (en Ember II mot en Crystalys: 135 %). Att skjuta ner **Crystalys** med bara en sort kräver 40 till 169 raketer och två till åtta minuters timer; en full hög på 500 episka raketer räcker till sex till tolv av dem. Den starkaste utomjordingen kräver en plan: dina lasrar på x2-ammunition, en raket i mellannivån var 3:e sekund från första sekunden, och de stora raketerna längre ner som extra kraftslag.
+- En nedskjutning enbart med raketer är en rejäl utgift, inget sätt att bli rik: en vanlig raket med enkelmål kostar mellan 19 % (en Rivet I mot en Phantasm) och 47 % (en Lancet I mot en Crystalys) av vad nedskjutningen ger (krediter, och Thulium till 200 krediter styck), och de sällsynta explosionsraketerna mot den starkaste utomjordingen kostar mer än nedskjutningen ger (en Ember II mot en Crystalys: 135 %). Att skjuta ner **Crystalys** med bara en sort kräver 40 till 169 raketer och två till åtta minuters timer; en full hög på 500 episka raketer räcker till sex till tolv av dem. Den starkaste utomjordingen kräver en plan: dina lasrar på x2-ammunition, en raket i mellannivån var 3:e sekund från första sekunden, och de stora raketerna längre ner som extra kraftslag.
 - Betalningen för en nedskjutning är densamma hur den än gjordes (se [Crystalys](/wiki/04-Aliens/Crystalys.md) för den största), så en nedskjutning med raket lönar sig när den sparar tid och kostar mindre än den ger.
 - **Även utomjordingar skjuter raketer.** Pirate Boss samt Dormant Force och Pulses i [svärmarna](/wiki/05-Swarms/Swarms.md) och Siege Wardens i [klanerna](/wiki/03-Mechanics/Clans.md#clan-wardens) skjuter raka Rivet-raketer på piloten som attackerade dem, med egna timers (5 sekunder hos svärmarna, 8 till 24 hos Siege Wardens) som din formation inte ändrar. **En utomjordings raket slumpar inte och använder inte intervallen ovan**: den gör en fast skada på 2 500 (Rivet I), 5 000 (Rivet II) eller 7 500 (Rivet III), mer i Beta och Gamma, där utomjordingar är 1,5 respektive 2 gånger så starka (en Clan Wardens raket är densamma i alla världar). Ett skepp som håller sig i rörelse undviker dem. Svärmarnas bossar tappar också raketer i sina lådor.
 

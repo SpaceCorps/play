@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ La fuente del Static: una enorme oreja de cristal en la **Throat**, tras el cris
 - **Nunca caza y no tiene láser propio.** Oye. Cada salva láser y cada cohete que disparas dentro de su oído, que llega mucho más lejos que el alcance de tus láseres, te suma un **Ruido**; la barra bajo tu barra de Miedo muestra tus acumulaciones.
 - **Con {{guide:behaviour.ability:noise.stacks@The Listener}} de Ruido puede elegirte.** A un piloto cada vez: un aviso breve y luego un rayo pesado. El rayo se rompe cuando llegas a la luz verdadera, a un lugar seguro o a un camuflaje, pones un muro entre tú y él, sales de su alcance o vuelas a oscuras; un piloto que ya vuela a oscuras no es elegido. Tras una elección espera unos segundos hasta la siguiente, y el piloto elegido vuelve a cero.
 - **El silencio lo borra.** Volar a oscuras {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} segundos sin disparar borra tu Ruido. Una tripulación se turna para hacer ruido.
-- Su cuerpo es ancho: los láseres lo alcanzan desde dentro, porque el alcance se cuenta hasta su centro.
+- Su cuerpo es ancho: el alcance de tus láseres se cuenta hasta su borde, no hasta su centro.
 - Vuelve {{guide:vitals.respawn@The Listener}} después de su muerte. Su caja se tira una vez y se reparte entre los pilotos a quienes paga su destrucción; en ella va una **Void Coordinates**. Participar en su destrucción es el paso 10 de la Expedición Perdida.
 
 ### La visita del Enjambre Dormant {#the-dormant-swarms-visit}

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ce59674e3486a89b -->
+<!-- wiki-i18n source: 36c421d7b4332a9d -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -269,7 +269,7 @@ Cevher Bölmesi taşıdığın cevheri Kaynak Deposu’na aktarır. [Dev ekskava
 
 Motor Modülü, Skylab’ını uçuran motorları taşır. 1’den 5’e kadar seviyeleri vardır ve her seviye bir motor daha alır. Taktığın motorlar ve tüm istasyonun ağırlığı ne kadar hızlı uçacağını belirler (bkz. [Ağırlık ve hız](#weight-and-speed)).
 
-- **Ne takılır**: envanterinden, iticileri içinde olan [Motor](/wiki/06-Items/Propulsion.md) eşyaları: Engine I, II veya III. Uyarlanabilir Çekirdek takılmaz: hız bonusu geminin işidir. Bir motor, onu tekrar çıkardığında iticilerini ve Demirhane bonuslarını korur.
+- **Ne takılır**: envanterinden, iticileri içinde olan [Motor](/wiki/06-Items/Propulsion.md) eşyaları: Engine I, II, III veya IV. Uyarlanabilir Çekirdek takılmaz: hız bonusu geminin işidir. Bir motor, onu tekrar çıkardığında iticilerini ve Demirhane bonuslarını korur.
 - **Nasıl**: **geminin park halinde olması** ve Skylab’ın yolda olmaması gerekir. Evren penceresinin Motor kartı boşta duran motorlarını listeler: birini boş bir yuvaya sürükle ya da tıkla; takılı bir motoru çıkarmak için ona tıkla. Kart ayrıca itkiyi, ağırlığı, hızı ve bir sıçramanın ne kadar sürdüğünü gösterir.
 - **Sefer için gerekenler**: modülün inşa edilmiş, açık, yükseltilmiyor olması ve en az bir motor taşıması.
 - **Araştırma**: her seviye kendi teknolojisini ister: Engine Module I ile V arası (bkz. yukarıdaki tablo).
@@ -403,9 +403,10 @@ Her modülü 15. seviyede olan bir istasyon için motorların yaptığı (Motor 
 
 | Takılı motorlar | Ağırlık (MU) | İtki | Hız (saniyede birim) | Bir sıçrama | Haritayı geçmek (14 sıçrama) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 Engine I (Motor Modülü 1. seviye) | 2.289 | 5,1 | 0,13 | 1 g 7 sa | 18 g 4 sa |
-| 3 Engine II, her biri 2 Impulse Thruster II ile (3. seviye) | 2.321 | 92,1 | 2,38 | 1 sa 45 dk | 1 g |
-| 5 Engine III, her biri 3 Impulse Thruster IV ile (5. seviye) | 2.353 | 350,6 | 8,94 | 28 dk | 6 sa 32 dk |
+| 1 Engine I (Motor Modülü 1. seviye) | 2.289 | 3,8 | 0,10 | 1 g 18 sa | 24 g 8 sa |
+| 3 Engine II, her biri 2 Impulse Thruster II ile (3. seviye) | 2.321 | 77,0 | 1,99 | 2 sa 6 dk | 1 g 5 sa |
+| 5 Engine III, her biri 3 Impulse Thruster IV ile (5. seviye) | 2.353 | 294,4 | 7,51 | 33 dk | 7 sa 46 dk |
+| 5 Engine IV, her biri 3 Impulse Thruster V ile (5. seviye) | 2.353 | 350,6 | 8,94 | 28 dk | 6 sa 32 dk |
 
 Çekirdek 20. seviyede istasyon %16 daha ağırdır ve en iyi motorlarla bir sıçrama 32 dakika, haritayı geçmek 7 sa 35 dk sürer.
 
@@ -451,7 +452,7 @@ Yalnızca bildiğin hücreleri görürsün.
 Haritada bilinen bir hücreye tıkla: hücrenin paneli, sunucunun Skylab’ının şu anki haliyle planladığı seferin **önizlemesini** gösterir ve **Yola çık** Skylab’ı oraya gönderir. Motorlarının hızıyla her defasında bir sıçrama uçar, hücreye varır ve **sen başka bir emir verene kadar orada avlanır**. **Geri çağır** onu bilinen en kısa yoldan eve, limanına gönderir.
 
 - **Rota**, Savunma Modülü’nün seviyesinin izin verdiği zorlukta, bildiğin hücreler üzerinden en az sıçramalı yoldur. Aynı uzunluktaki rotalar arasından hep aynısı seçilir.
-- **Saat** sunucununkidir: varış, Skylab yola çıkarken sabitlenir ve sefer sen çıkış yapmışken de sürer. Yolda verilen yeni bir emir bir sonraki hücrede geçerli olur: içinde bulunduğu sıçrama tamamlanır.
+- **Saat** sunucununkidir: varış, Skylab yola çıkarken sabitlenir ve sefer sen çıkış yapmışken de sürer. Yolda verilen yeni bir **Yola çık** emri bir sonraki hücrede geçerli olur: içinde bulunduğu sıçrama tamamlanır. **Geri çağır**, Skylab’ı bulunduğu yerde geri döndürür: geldiği yoldan geri uçar ve şimdiye kadar uçtuğu kadar süre sonra evdedir (yola çıkışından 5 dakika sonra geri çağırırsan, bir sıçrama ne kadar uzun olursa olsun 5 dakika sonra döner). Limanından henüz ayrılmamış bir Skylab hemen yanaşır, zaten eve dönmekte olanın varışı değişmez.
 - **Bir emri ne engeller**: Motor Modülü’nün olmaması ya da kapalı veya yükseltiliyor olması; takılı motor olmaması; yetersiz güç; yok edilmiş bir Skylab; zaten içinde bulunduğu hücre; bilmediğin bir hücre; Savunma Modülü için fazla zor bir hücre; bilinen bir rota olmaması.
 - **Yoldayken** Sefer’in dört modülü açılıp kapatılamaz, Motor Modülü yükseltilemez ve hiçbir şey takılamaz veya çıkarılamaz. Yolda, geçtiği hücrelerin uzaylılarıyla, orada kalsa karşılaşacağı oranın yarısında karşılaşır.
 - **Haber verilir**: Skylab vardığında, yok edildiğinde veya onarıldığında ve Bölmesi dolduğunda bir mesaj seni bilgilendirir; dördüne de kendi hafif sesleri eşlik eder.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Donanımlar -->
 # Donanımlar {#loadouts}
 
@@ -30,7 +30,7 @@ Envanterde buna göre süzmek için **çipler** vardır: **Hepsi**, **Kilitli**,
 
 ## Güç {#power}
 
-Her donanım **Gücünü** gösterir: kurulumun bir çatışmada ne kadar güçlü olduğu; sunucu bunu gerçek hasar, kalkan, gövde ve hızdan, dövme seviyeleri ve büyülerle birlikte hesaplar. **Aralık** (**Erken**, **Orta** ya da **Geç**) düştüğü banttır. Turnuvalar Güç aralığını sınırlayabilir ([Turnuvalar](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Rekabetçi'de donanım sınırı yoktur.
+Her donanım **Gücünü** gösterir: kurulumun bir çatışmada ne kadar güçlü olduğu; sunucu bunu gerçek hasar, kalkan, gövde ve hızdan, dövme seviyeleri ve büyülerle birlikte hesaplar. **İlerlemen de hesaba girer:** pilot becerilerin, sınıfın, yardımcı pilotun, dalların ve gemi tipinin ızgarasına yerleştirdiğin modüller bu sayıları değiştirir; bu yüzden aynı eşyalar ilerlemiş bir pilotta daha yüksek bir aralığa düşebilir. Gemi kiti, Flux ve yetenekler Güç'e dahil değildir. **Aralık** (**Erken**, **Orta** ya da **Geç**) düştüğü banttır. Turnuvalar Güç aralığını sınırlayabilir ([Turnuvalar](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Rekabetçi'de donanım sınırı yoktur.
 
 ## Bir sıfırlamadan sonra {#after-a-wipe}
 

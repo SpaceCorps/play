@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: 로켓 -->
 # 로켓 {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Energetic Wall I -> Energetic Wall II
 
 ## 외계인을 상대로 {#against-the-aliens}
 
-외계인 1기를 처치하는 데 필요한 로켓 수이며, 로켓 한 종류만 계속 쏘는 경우이고 각 로켓이 자기 범위의 평균값을 낸다고 가정합니다(Alpha 월드 기준이며, Beta와 Gamma의 외계인은 각각 1.5배, 2배 강합니다). 폭발은 터진 지점 옆의 함선이 받는 피해, 즉 중심에서 조금 못 미치는 피해로 계산합니다(중심 피해의 93~96%). 외계인의 실드는 공격의 80%에서 로켓의 실드 관통을 뺀 만큼을 받습니다. 가장 낮은 값이 나오면 처치에 표보다 로켓이 최대 15% 더 들고(Goombah에는 Lancet I이 43발이 아니라 48발), 가장 높은 값이 나오면 최대 13% 덜 듭니다(39발). Rivet II, Lancet III, Rivet III는 어떤 값이 나와도 Phantasm을 1발에 처치합니다. Rivet I은 값이 2,600 이상일 때 2발, 그보다 낮으면 3발이 필요합니다.
+외계인 1기를 처치하는 데 필요한 로켓 수이며, 로켓 한 종류만 계속 쏘는 경우이고 각 로켓이 자기 범위의 평균값을 낸다고 가정합니다(Alpha 월드 기준이며, Beta와 Gamma의 외계인은 각각 1.5배, 2배 강합니다). 폭발은 터진 지점 옆의 함선이 받는 피해, 즉 중심에서 조금 못 미치는 피해로 계산합니다(중심 피해의 93~96%). 외계인의 실드는 공격의 85%에서 로켓의 실드 관통을 뺀 만큼을 받습니다. 가장 낮은 값이 나오면 처치에 표보다 로켓이 최대 15% 더 들고(Goombah에는 Lancet I이 43발이 아니라 48발), 가장 높은 값이 나오면 최대 13% 덜 듭니다(39발). Rivet II, Lancet III, Rivet III는 어떤 값이 나와도 Phantasm을 1발에 처치합니다. Rivet I은 값이 2,600 이상일 때 2발, 그보다 낮으면 3발이 필요합니다.
 
 | 처치에 필요한 로켓 수 | Seeker (1,600) | Phantasm (5,200) | Bulwark (26,000) | Goombah (80,000) | Crystalys (416,000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Energetic Wall I -> Energetic Wall II
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - **일반** 단일 대상 로켓은 어떤 값이 나와도 Seeker를 1발에, Phantasm을 3발에 처치합니다(Lancet I은 가장 낮은 값이 나오면 4발째가 필요합니다). 첫 섹터들의 일상적인 로켓입니다. **희귀** 로켓은 Bulwark와 Goombah용입니다. Lancet II 7발이면 타이머 기준 약 20초 만에 Bulwark를 쓰러뜨립니다. **영웅** 단일 대상 로켓은 Goombah를 8발(Rivet III)에서 11발(Lancet III)에 처치합니다. 폭발 로켓은 외계인 여러 기가 가까이 모여 있을 때 값어치를 합니다. Phantasm 5기로 이루어진 무리(모두 조준한 대상에서 250유닛 이내) 위에서 터진 Scatter III는 한 번에 무리 전체에 약 32,000의 피해를 줍니다.
-- 로켓만으로 처치하는 것은 실제로 돈이 드는 일이지 부자가 되는 방법이 아닙니다. 일반 단일 대상 로켓은 처치 보상(크레딧, 그리고 Thulium은 개당 200 크레딧으로 환산)의 9%(Phantasm에 Rivet I)에서 47%(Crystalys에 Lancet I)가 들고, 희귀 폭발 로켓을 가장 강한 외계인에게 쓰면 처치 보상보다 더 많이 듭니다(Crystalys에 Ember II는 135%). **Crystalys**를 한 종류만으로 처치하려면 로켓이 40~169발 필요하고 타이머 기준 2~8분이 걸립니다. 영웅 로켓 500발 한 묶음이면 Crystalys 6~12기를 처치하기에 충분합니다. 가장 강한 외계인에게는 계획이 필요합니다. 레이저는 x2 탄약으로, 중간 등급 로켓을 첫 순간부터 3초마다 쏘고, 아래의 큰 로켓을 순간 화력으로 씁니다.
+- 로켓만으로 처치하는 것은 실제로 돈이 드는 일이지 부자가 되는 방법이 아닙니다. 일반 단일 대상 로켓은 처치 보상(크레딧, 그리고 Thulium은 개당 200 크레딧으로 환산)의 19%(Phantasm에 Rivet I)에서 47%(Crystalys에 Lancet I)가 들고, 희귀 폭발 로켓을 가장 강한 외계인에게 쓰면 처치 보상보다 더 많이 듭니다(Crystalys에 Ember II는 135%). **Crystalys**를 한 종류만으로 처치하려면 로켓이 40~169발 필요하고 타이머 기준 2~8분이 걸립니다. 영웅 로켓 500발 한 묶음이면 Crystalys 6~12기를 처치하기에 충분합니다. 가장 강한 외계인에게는 계획이 필요합니다. 레이저는 x2 탄약으로, 중간 등급 로켓을 첫 순간부터 3초마다 쏘고, 아래의 큰 로켓을 순간 화력으로 씁니다.
 - 처치 보상은 어떤 방법으로 처치했든 같으므로(가장 큰 보상은 [Crystalys](/wiki/04-Aliens/Crystalys.md) 참고), 로켓 처치는 시간을 아껴 주고 비용이 보상보다 적을 때 값어치가 있습니다.
 - **외계인도 로켓을 발사합니다.** [무리](/wiki/05-Swarms/Swarms.md)의 Pirate Boss와 Dormant Force, Pulse, 그리고 [클랜](/wiki/03-Mechanics/Clans.md#clan-wardens)의 Siege Warden은 자신을 공격한 파일럿에게 각자의 타이머(무리는 5초, Siege Warden은 8~24초이며 편대로는 바뀌지 않습니다)로 직선 Rivet 로켓을 발사합니다. **외계인의 로켓은 값이 정해지지 않으며 위의 범위를 쓰지 않습니다.** 고정으로 2,500(Rivet I), 5,000(Rivet II), 7,500(Rivet III)의 피해를 주며, 외계인이 1.5배, 2배 강한 Beta와 Gamma에서는 더 큽니다(Clan Warden의 로켓은 어느 월드에서나 같습니다). 계속 움직이는 함선은 피합니다. 무리의 보스는 상자에 로켓도 떨어뜨립니다.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Rakéták -->
 # Rakéták {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ A bolt a négy Gyakori rakétát árulja, fajtánként, utánuk a Flares-t és a
 
 ## Az idegenek ellen {#against-the-aliens}
 
-Hány rakéta kell egy idegen megsemmisítéséhez, egyszerre egyféle rakétával, minden rakéta a sávja átlagát sorsolva (Alphában; a Beta és a Gamma idegenei 1,5-szer, illetve 2-szer olyan erősek). A robbanás úgy számít, ahogyan az a hajó kapja, amely mellett felrobban, a középponttól egy kicsit távolabb (a középponti sebzés 93–96%-a). Egy idegen pajzsa a találat 80%-át fogja fel, mínusz a rakéta pajzsáthatolása. A legalacsonyabb sorsolásnál egy kilövéshez legfeljebb 15%-kal több rakéta kell, mint a táblázatban (egy Lancet I-ből 48 kell egy Goombah-hoz, nem 43), a legjobbnál legfeljebb 13%-kal kevesebb (39). Egy Rivet II, egy Lancet III és egy Rivet III bármely sorsolásnál egy találattal megsemmisít egy Phantasmot; egy Rivet I-nek 2 600-as vagy magasabb sorsolásnál kettő kell, alatta három.
+Hány rakéta kell egy idegen megsemmisítéséhez, egyszerre egyféle rakétával, minden rakéta a sávja átlagát sorsolva (Alphában; a Beta és a Gamma idegenei 1,5-szer, illetve 2-szer olyan erősek). A robbanás úgy számít, ahogyan az a hajó kapja, amely mellett felrobban, a középponttól egy kicsit távolabb (a középponti sebzés 93–96%-a). Egy idegen pajzsa a találat 85%-át fogja fel, mínusz a rakéta pajzsáthatolása. A legalacsonyabb sorsolásnál egy kilövéshez legfeljebb 15%-kal több rakéta kell, mint a táblázatban (egy Lancet I-ből 48 kell egy Goombah-hoz, nem 43), a legjobbnál legfeljebb 13%-kal kevesebb (39). Egy Rivet II, egy Lancet III és egy Rivet III bármely sorsolásnál egy találattal megsemmisít egy Phantasmot; egy Rivet I-nek 2 600-as vagy magasabb sorsolásnál kettő kell, alatta három.
 
 | Szükséges rakéták | Seeker (1 600) | Phantasm (5 200) | Bulwark (26 000) | Goombah (80 000) | Crystalys (416 000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Hány rakéta kell egy idegen megsemmisítéséhez, egyszerre egyféle rakétáv
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - A **Gyakori** egy célpontú rakéták bármely sorsolásnál egy találattal megsemmisítenek egy Seekert, három találattal egy Phantasmot (egy Lancet I-nek a legalacsonyabb sorsolásánál negyedik is kell); ezek az első szektorok mindennapi rakétái. A **Ritkák** a Bulwarkhoz és a Goombah-hoz valók: hét Lancet II körülbelül 20 másodpercnyi időzítő alatt elintéz egy Bulwarkot. Az **Epikus** egy célpontú rakéták nyolc (Rivet III) és tizenegy (Lancet III) találattal semmisítenek meg egy Goombah-ot. A robbanások akkor érik meg az áruk, ha több idegen van közel egymáshoz: egy öt Phantasmból álló raj fölött felrobbanó Scatter III (mind 250 egységen belül attól a célponttól, amelyre céloztál) egyetlen lövéssel körülbelül 32 000 sebzést okoz a rajban.
-- A kizárólag rakétákkal végzett kilövés valódi kiadás, nem a meggazdagodás útja: egy gyakori, egy célpontú rakéta a kilövés jutalmának 9%-ától (egy Rivet I egy Phantasmon) 47%-áig (egy Lancet I egy Crystalyson) terjedő összegbe kerül (kreditben, a Thuliumot 200 kreditnek számolva darabonként), a ritka robbanórakéták a legerősebb idegenen pedig többe kerülnek, mint amennyit a kilövés fizet (egy Ember II egy Crystalyson: 135%). A **Crystalyst** egyetlen rakétafajtával megsemmisíteni 40–169 rakétát és két–nyolc percnyi időzítőt igényel; egy 500 darabos teli köteg Epikus rakéta hat–tizenkét ilyen megsemmisítéséhez elég. A legerősebb idegenhez terv kell: a lézereid x2 lőszerrel, az első másodperctől minden 3 másodpercben egy közepes fokozatú rakéta, és az alább leírt nagy rakéták löketként.
+- A kizárólag rakétákkal végzett kilövés valódi kiadás, nem a meggazdagodás útja: egy gyakori, egy célpontú rakéta a kilövés jutalmának 19%-ától (egy Rivet I egy Phantasmon) 47%-áig (egy Lancet I egy Crystalyson) terjedő összegbe kerül (kreditben, a Thuliumot 200 kreditnek számolva darabonként), a ritka robbanórakéták a legerősebb idegenen pedig többe kerülnek, mint amennyit a kilövés fizet (egy Ember II egy Crystalyson: 135%). A **Crystalyst** egyetlen rakétafajtával megsemmisíteni 40–169 rakétát és két–nyolc percnyi időzítőt igényel; egy 500 darabos teli köteg Epikus rakéta hat–tizenkét ilyen megsemmisítéséhez elég. A legerősebb idegenhez terv kell: a lézereid x2 lőszerrel, az első másodperctől minden 3 másodpercben egy közepes fokozatú rakéta, és az alább leírt nagy rakéták löketként.
 - A kilövés jutalma ugyanannyi, bárhogyan hajtották végre (a legnagyobbat lásd a [Crystalys](/wiki/04-Aliens/Crystalys.md) oldalon), így egy rakétás kilövés akkor éri meg, ha időt takarít meg, és kevesebbe kerül, mint amennyit fizet.
 - **Az idegenek is lőnek rakétákat.** A [rajok](/wiki/05-Swarms/Swarms.md) Pirate Bossa, Dormant Force-a és Pulse-ai, valamint a [klánok](/wiki/03-Mechanics/Clans.md#clan-wardens) Siege Wardenjei egyenes Rivet-rakétákat lőnek arra a pilótára, aki megtámadta őket, saját időzítővel (a rajoknál 5 másodperc, a Siege Wardeneknél 8–24), amelyet a formációd nem változtat. **Egy idegen rakétája nem sorsol, és nem a fenti sávokat használja**: rögzített 2 500-at (Rivet I), 5 000-et (Rivet II) vagy 7 500-at (Rivet III) okoz, a Betában és a Gammában többet, ahol az idegenek 1,5-szer, illetve 2-szer olyan erősek (egy Clan Warden rakétája minden világban ugyanaz). A folyamatosan mozgó hajó kitér előlük. A rajok bossai a ládáikban rakétákat is ejtenek.
 

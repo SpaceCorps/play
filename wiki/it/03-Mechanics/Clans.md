@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Clan -->
 # Clan {#clans}
 
@@ -246,7 +246,7 @@ La difficoltà decide quanti alieni chiedono le missioni, quale alieno chiede la
 ### Chi conta {#who-counts}
 
 - **Conta il totale del clan.** Le barre della scheda Operazioni sono quelle dell’intero clan.
-- **Il tuo minimo.** Per condividere la ricompensa del giorno devi fare il **5% del lavoro del giorno**, circa otto minuti di vera caccia. La scheda lo mostra come «Il tuo lavoro di oggi: 312 su 469 unità». Un’unità di lavoro è un secondo di gioco: un abbattimento conta quanto ci vuole per trovare e distruggere quell’alieno, e un tratto di volo quanto ci vuole per percorrerlo. Per un clan Veterano un Seeker vale circa 12 unità, un Phantasm 22, un Bulwark 123 e 1.000 unità percorse circa 5; il minimo è da 454 a 486 unità, qualunque sia il giorno e la difficoltà.
+- **Il tuo minimo.** Per condividere la ricompensa del giorno devi fare il **5% del lavoro del giorno**, circa otto minuti di vera caccia. La scheda lo mostra come «Il tuo lavoro di oggi: 312 su 469 unità». Un’unità di lavoro è un secondo di gioco: un abbattimento conta quanto ci vuole per trovare e distruggere quell’alieno, e un tratto di volo quanto ci vuole per percorrerlo. Per un clan Veterano un Seeker vale circa 12 unità, un Phantasm 22, un Bulwark 123 e 1.000 unità percorse circa 5; il minimo è da 453 a 486 unità, qualunque sia il giorno e la difficoltà.
 - **Almeno tre membri** devono aver raggiunto il proprio minimo prima che una fase possa essere completata. Se una fase è piena e meno membri ci sono arrivati, **aspetta** («La fase 3 è piena, ma solo 2 membri hanno raggiunto il minimo»), e gli abbattimenti dell’alieno di quella fase continuano ad aggiungersi al lavoro dei membri che li hanno fatti finché non ci arriva il terzo. Un clan con meno di tre piloti non può completare nessuna fase.
 - **A chi va un abbattimento.** Al pilota che viene pagato per l’abbattimento e ai suoi compagni di gruppo entro 8.000 unità che hanno sparato negli ultimi 15 secondi ([Gruppi](/wiki/03-Mechanics/Groups.md#sharing-kills)). Un clan conta un abbattimento **una sola volta**, quanti che siano i suoi piloti nel gruppo, e il lavoro dell’abbattimento viene diviso in parti uguali tra loro. Due clan in un gruppo lo contano una volta ciascuno.
 - **Quali abbattimenti.** Solo l’alieno della fase aperta: il Seeker, Phantasm, Bulwark o Goombah normale. Le navi degli sciami, gli altri piloti e gli aiutanti di un Custode non contano come quegli alieni. Un abbattimento conta per il mondo in cui avviene, e di più in un mondo più forte: **1 in Alpha, 1,5 in Beta, 2 in Gamma** ([Mondi](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Una fase di boss conta i boss degli [sciami](/wiki/05-Swarms/Swarms.md), uno per ogni clan che ha un pilota che ha inflitto almeno il 5% dei danni.
@@ -397,10 +397,10 @@ La tabella è il caso migliore; in gioco, porta più gente che puoi. Dalla 0.5.1
 | :--- | :--- | :--- |
 | 5 piloti | perdono contro ogni Custode | perdono |
 | 10 piloti | perdono contro ogni Custode | perdono |
-| 20 piloti | vincono solo contro i Siege Warden I e II, in 7,1–7,4 minuti, perdendo 4 a 6 navi, contro il Brood Warden III, in 3,5 minuti, perdendo 8 navi, e contro il Wrath Warden II, in 10,1 minuti, perdendo 14 navi | perdono |
-| 30 piloti | vincono contro ogni Custode in 2,0–4,7 minuti, perdendo da 2 a 10 navi | vincono solo contro i Siege Warden I e II, in 10,1–10,6 minuti, perdendo 6 a 9 navi, e contro il Brood Warden III, in 4,8 minuti, perdendo 11 navi |
+| 20 piloti | vincono solo contro i Siege Warden I e II, in 6,9–7,2 minuti, perdendo 4 a 6 navi, contro il Brood Warden III, in 3,5 minuti, perdendo 8 navi, e contro il Wrath Warden II, in 9,3 minuti, perdendo 13 navi | perdono |
+| 30 piloti | vincono contro ogni Custode in 2,0–4,7 minuti, perdendo da 2 a 10 navi | vincono solo contro i Siege Warden I e II, in 9,8–10,3 minuti, perdendo 6 a 9 navi, e contro il Brood Warden III, in 4,8 minuti, perdendo 11 navi |
 
-Nel calcolo il più piccolo equipaggio che vince con munizioni x2 ha **15–25 piloti** (il minimo contro il Siege Warden II) e perde **10–16** navi nel farlo; con munizioni x1 ha **24–37** piloti e ne perde 12–24. I laser di un Custode colpiscono con centinaia a raffica alla potenza I e con migliaia alla potenza III, e i suoi aiutanti si sommano: la nave contro cui combatte cade in 18–70 secondi, poi si volta contro la successiva, quindi anche un equipaggio che vince perde molte navi.
+Nel calcolo il più piccolo equipaggio che vince con munizioni x2 ha **15–25 piloti** (il minimo contro il Siege Warden II) e perde **9–17** navi nel farlo; con munizioni x1 ha **24–37** piloti e ne perde 11–23. I laser di un Custode colpiscono con centinaia a raffica alla potenza I e con migliaia alla potenza III, e i suoi aiutanti si sommano: la nave contro cui combatte cade in 18–70 secondi, poi si volta contro la successiva, quindi anche un equipaggio che vince perde molte navi.
 
 La tabella vale per un equipaggio con l’equipaggiamento della difficoltà propria del Custode. Navi più deboli fanno peggio. Il Custode del **tuo** clan corrisponde sempre alla **tua** difficoltà, che fissano i cinque migliori piloti del clan, quindi portali.
 

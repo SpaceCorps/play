@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.’ler -->
 # P.E.T.’ler {#pets}
 
@@ -74,15 +74,15 @@ On türün sekizi yalnızca bonus verir. Retriever ve Mole ayrıca çalışır: 
 
 ## Bonuslar ve seviyeler {#boosts-and-levels}
 
-Bir P.E.T. en çok **20. seviyeye** ulaşır. Her seviye bonuslarının her birine **0,2 puan** ekler (%2’lik bir gövde bonusu 1. seviyede %2,2, 20. seviyede %6’dır); Şans seviye başına 0,06 puan yükselir, böylece beş Şans P.E.T.’i Sezon Mağazası’nın üst sınırının altında kalır. Bir bonus dereceye bağlı değildir: Efsanevi bir P.E.T.’in üç bonusu vardır, üç daha büyük bonusu değil.
+Bir P.E.T. en çok **20. seviyeye** ulaşır. Her seviye bonuslarının her birini kendine özgü bir adımla yükseltir (%1’lik bir gövde bonusu 1. seviyede %1,2, 20. seviyede %5’tir); Şans seviye başına 0,06 puan yükselir, böylece beş Şans P.E.T.’i Sezon Mağazası’nın üst sınırının altında kalır. Bir bonus dereceye bağlı değildir: Efsanevi bir P.E.T.’in üç bonusu vardır, üç daha büyük bonusu değil.
 
 | Bonus | 0. seviyede | 20. seviyede | 20. seviye beş P.E.T. |
 | :--- | ---: | ---: | ---: |
-| Kredi | %1,5 | %5,5 | %27,5 |
-| Thulium | %1 | %5 | %25 |
-| Gövde | %2 | %6 | %30 |
-| Kalkan | %2 | %6 | %30 |
-| Hasar | %1 | %5 | %25 |
+| Kredi | %2 | %10 | %50 |
+| Thulium | %1 | %7,5 | %37,5 |
+| Gövde | %1 | %5 | %25 |
+| Kalkan | %1 | %5 | %25 |
+| Hasar | %0,5 | %2 | %10 |
 | Şans | 0,5 puan | 1,7 puan | 8,5 puan |
 
 - **Hasar, gövde ve kalkan**, boosterlarına ve klanının güçlendirmelerine eklenir, onları çarpmaz: hangardaki, Gemi penceresindeki ve pilot sayfandaki sayılar bunları hesaba katar ve **Boosterlar** penceresi bunları yükselttikleri kategorilerin toplamlarına katar (Hasar altında bir **P.E.T. hasar güçlendirmesi** satırı gibi) ve yanaştırılmış P.E.T.’ler ile Station’ın durumu için bir **P.E.T.** kartı vardır. Kalkan, kalkan kapasitesidir (azami kalkan puanı).

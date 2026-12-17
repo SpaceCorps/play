@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # O Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ Nos dois primeiros você volta depois de alguns segundos (3 por padrão), então
 
 ## Last Ship Flying
 
-Dezesseis pilotos pousam na borda de um mapa grande, a **Vastidão**, e lutam até sobrar um. **Todos pilotam a mesma nave padrão**, uma Protos com um fraco Quantum Laser I e sem escudo, então a sua nave e o seu equipamento ficam para trás (a progressão do seu piloto continua valendo). Os números abaixo são valores iniciais e podem mudar.
+Dezesseis pilotos pousam na borda de um mapa grande, a **Vastidão**, e lutam até sobrar um. **Todos pilotam a mesma nave padrão**, uma Protos com um fraco Quantum Laser I e sem escudo, então a sua nave e o seu equipamento ficam para trás (a progressão do seu piloto continua valendo, menos o kit de nave). Os números abaixo são valores iniciais e podem mudar.
 
 - **Pouso.** Cerca de 60 segundos, com as **armas travadas** até a primeira etapa do anel se fechar.
 - **Contêineres.** Cerca de 120 estão espalhados pelo mapa: **Comuns**, **Raros** e **Épicos**, com itens melhores nos melhores. Voe para perto de um e **pegue-o** (ou aperte a tecla dele): cada item dentro é **equipado na hora** em uma vaga livre, ou no lugar de um item mais fraco do mesmo tipo, e a caixa diz o que mudou. O que não cabe em lugar nenhum fica na caixa.

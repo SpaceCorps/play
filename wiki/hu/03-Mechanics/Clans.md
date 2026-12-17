@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Klánok -->
 # Klánok {#clans}
 
@@ -246,7 +246,7 @@ A fokozat dönti el, hány idegent kér a küldetés, melyik idegent kéri a „
 ### Ki számít {#who-counts}
 
 - **A klán összege számít.** A Műveletek fül sávjai az egész klánéi.
-- **A te minimumod.** Hogy részt kapj a nap jutalmából, a **nap munkájának 5%-át** kell elvégezned, nagyjából nyolc perc valódi vadászatot. A fül így mutatja: „A mai munkád: 312 / 469 egység”. Egy munkaegység egy másodpercnyi játék: egy lelövés annyit számít, amennyi idő alatt megtalálod és elpusztítod azt az idegent, egy repült szakasz annyit, amennyi idő alatt megteszed. Egy Veterán klánnál egy Seeker nagyjából 12 egységet ér, egy Phantasm 22-t, egy Bulwark 123-at, 1 000 megtett egység nagyjából 5-öt; a minimum 454–486 egység, bármelyik napon és bármelyik fokozatban.
+- **A te minimumod.** Hogy részt kapj a nap jutalmából, a **nap munkájának 5%-át** kell elvégezned, nagyjából nyolc perc valódi vadászatot. A fül így mutatja: „A mai munkád: 312 / 469 egység”. Egy munkaegység egy másodpercnyi játék: egy lelövés annyit számít, amennyi idő alatt megtalálod és elpusztítod azt az idegent, egy repült szakasz annyit, amennyi idő alatt megteszed. Egy Veterán klánnál egy Seeker nagyjából 12 egységet ér, egy Phantasm 22-t, egy Bulwark 123-at, 1 000 megtett egység nagyjából 5-öt; a minimum 453–486 egység, bármelyik napon és bármelyik fokozatban.
 - **Legalább három tagnak** el kell érnie a minimumát, mielőtt egy lépés befejeződhet. Ha egy lépés tele van, de kevesebben érték el, **vár** („a 3. lépés tele van, de még csak 2 tag érte el a minimumát”), és az adott lépés idegenének lelövései továbbra is hozzáadnak azoknak a tagoknak a munkájához, akik lőtték, amíg a harmadik is el nem éri. Három pilótánál kisebb klán nem tud lépést befejezni.
 - **Kinek számít egy lelövés.** Annak a pilótának, akinek kifizetik, és a csoporttársainak 8 000 egységen belül, akik az utolsó 15 másodpercben lőttek ([Csoportok](/wiki/03-Mechanics/Groups.md#sharing-kills)). A klán egy lelövést **egyszer** számol, akárhány pilótája volt a csoportban, és a lelövés munkáját egyenlően elosztják köztük. Két klán egy csoportban egyszer-egyszer számolja.
 - **Melyik lelövések.** Csak a nyitott lépés idegene: a hétköznapi Seeker, Phantasm, Bulwark vagy Goombah. A rajhajók, a más pilóták és az őrzők segítői nem számítanak ilyen idegennek. A lelövés annak a világnak számít, amelyben történik, és erősebb világban többet ér: **1 Alphában, 1,5 Betában, 2 Gammában** ([Világok](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). A boss-lépés a [rajok](/wiki/05-Swarms/Swarms.md) bossait számolja, egyet minden klánnak, amelynek van pilótája, aki a sebzés legalább 5%-át okozta.
@@ -397,10 +397,10 @@ A táblázat a legjobb eset; játék közben vidd, akit csak tudsz. A 0.5.12 ót
 | :--- | :--- | :--- |
 | 5 pilóta | minden őrző ellen veszítenek | veszítenek |
 | 10 pilóta | minden őrző ellen veszítenek | veszítenek |
-| 20 pilóta | csak a Siege Warden I és II ellen nyernek, 7,1–7,4 perc alatt, 4–6 hajót elvesztve, a Brood Warden III ellen, 3,5 perc alatt, 8 hajót elvesztve, és a Wrath Warden II ellen, 10,1 perc alatt, 14 hajót elvesztve | veszítenek |
-| 30 pilóta | minden őrző ellen nyernek 2,0–4,7 perc alatt, 2–10 hajót elvesztve | csak a Siege Warden I és II ellen nyernek, 10,1–10,6 perc alatt, 6–9 hajót elvesztve, és a Brood Warden III ellen, 4,8 perc alatt, 11 hajót elvesztve |
+| 20 pilóta | csak a Siege Warden I és II ellen nyernek, 6,9–7,2 perc alatt, 4–6 hajót elvesztve, a Brood Warden III ellen, 3,5 perc alatt, 8 hajót elvesztve, és a Wrath Warden II ellen, 9,3 perc alatt, 13 hajót elvesztve | veszítenek |
+| 30 pilóta | minden őrző ellen nyernek 2,0–4,7 perc alatt, 2–10 hajót elvesztve | csak a Siege Warden I és II ellen nyernek, 9,8–10,3 perc alatt, 6–9 hajót elvesztve, és a Brood Warden III ellen, 4,8 perc alatt, 11 hajót elvesztve |
 
-A számításban a legkisebb legénység, amely x2 lőszerrel nyer, **15–25 pilótából** áll (a legkevesebből a Siege Warden II ellen), és közben **10–16** hajót veszít; x1 lőszerrel **24–37** pilótából áll, és 12–24 hajót veszít. Az őrző lézerei az I erősségnél százas nagyságrendet ütnek sorozatonként, a III erősségnél ezreset, és a segítői ehhez hozzáadódnak: a hajó, amellyel harcol, 18–70 másodperc alatt elesik, aztán a következőre fordul, így még egy nyerő legénység is sok hajót veszít.
+A számításban a legkisebb legénység, amely x2 lőszerrel nyer, **15–25 pilótából** áll (a legkevesebből a Siege Warden II ellen), és közben **9–17** hajót veszít; x1 lőszerrel **24–37** pilótából áll, és 11–23 hajót veszít. Az őrző lézerei az I erősségnél százas nagyságrendet ütnek sorozatonként, a III erősségnél ezreset, és a segítői ehhez hozzáadódnak: a hajó, amellyel harcol, 18–70 másodperc alatt elesik, aztán a következőre fordul, így még egy nyerő legénység is sok hajót veszít.
 
 A táblázat egy olyan legénységre vonatkozik, amely az őrző saját fokozatának felszerelésében van. A gyengébb hajók rosszabbul szerepelnek. A **te** klánod őrzője mindig a **te** fokozatodhoz igazodik, amelyet a klán öt legjobb pilótája határoz meg, ezért vidd őket.
 

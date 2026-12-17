@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Modulraum -->
 # Modulraum {#module-bay}
 
@@ -64,9 +64,9 @@ Deine freien Module stehen neben dem Raster.
 
 Ein Modul passt nur auf offene Zellen, die kein anderes Modul bedeckt. Das Spiel zeigt in Rot, wo es nicht stehen kann. Klicke ein eingebautes Modul an, um **Versetzen** oder **Ausbauen** zu wählen.
 
-Ein Modul steht immer nur in einem Raster. Um es in einem anderen Schiffstyp zu nutzen, baue es zuerst aus. Du kannst so viele Exemplare eines Moduls einbauen, wie du besitzt und Platz hast, jedes mit vollem Wert. Ein Modul im Transport-Cache kann nicht eingebaut werden. Im Inventar des Hangars trägt ein Modul, das in einem Raster steht, ein Rasterzeichen. Solange es dort steht, kann es nicht weggeworfen, beim Zusammenführen in der Schmiede verbraucht oder in den Transport-Cache gelegt werden.
+Ein Modul steht immer nur in einem Raster. Um es in einem anderen Schiffstyp zu nutzen, baue es zuerst aus. Du kannst so viele Exemplare eines Moduls einbauen, wie du besitzt und Platz hast, doch sobald die Exemplare eines Moduls zusammen mehr als +20 % ergeben, zählt jedes weitere weniger (siehe [Viele Exemplare eines Moduls](#many-copies)). Ein Modul im Transport-Cache kann nicht eingebaut werden. Im Inventar des Hangars trägt ein Modul, das in einem Raster steht, ein Rasterzeichen. Solange es dort steht, kann es nicht weggeworfen, beim Zusammenführen in der Schmiede verbraucht oder in den Transport-Cache gelegt werden.
 
-## Die fünfzehn Module {#the-fifteen-modules}
+## Die vierzehn Module {#the-fourteen-modules}
 
 Es gibt vier Arten von Modulen: **Hülle**, **Waffe**, **Antrieb** und **Relais**. Jedes Modul hat eine Form. Sein Bonus ist der Bonus je Zelle mal die Zahl seiner Zellen mal der Faktor seiner Form. Sperrige Formen sind schwerer unterzubringen und haben einen höheren Faktor.
 
@@ -79,16 +79,28 @@ Es gibt vier Arten von Modulen: **Hülle**, **Waffe**, **Antrieb** und **Relais*
 | Focus Lens | Waffe | L (4) | 1,35 | +1,5 % Laserschaden |
 | Crit Coil | Waffe | S (4) | 1,5 | +1 % kritische Trefferchance |
 | Penetrator | Waffe | Linie (3) | 1,15 | +1,5 % Schilddurchdringung |
-| Ion Coupler | Waffe | Domino (2) | 1,1 | 3 % des Laserschadens als Ionenschaden |
 | Drive Line | Antrieb | Linie (3) | 1,15 | +2 % Geschwindigkeit |
 | Loop Engine | Antrieb | T (4) | 1,4 | -2 % Abklingzeit der Fähigkeiten |
 | Evasion Fin | Antrieb | Ecke (3) | 1,2 | +0,8 % Ausweichen |
 | Flux Cell | Relais | O (4) | 1,25 | +8 maximales Flux |
 | Mender | Relais | S (4) | 1,5 | +4 % geleistete Heilung |
 | Regen Coil | Relais | Domino (2) | 1,1 | +0,3 Flux pro Sekunde |
-| Aura Bar | Relais | I (4) | 1,25 | deine Gruppe regeneriert 0,25 % Schild pro Sekunde |
+| Aura Bar | Relais | I (4) | 1,25 | die Schiffe deiner Gruppe im Umkreis von 800 Einheiten regenerieren 0,25 % Schild pro Sekunde |
 
 Ein Plating Bar gibt zum Beispiel 2 % x 4 x 1,25 = 10 % maximale Hülle. Die Liste **Wirkungen** neben dem Raster zählt alles Eingebaute zusammen.
+
+Der **Aura Bar** ist ein Gruppenmodul. Jedes Schiff deiner Gruppe im Umkreis von 800 Einheiten um dein Schiff, auch deins, regeneriert pro Sekunde diesen Anteil seines eigenen maximalen Schilds, auch im Kampf. Die Aura Bars eines Schiffs addieren sich, die Auren verschiedener Piloten aber nicht: Ein Schiff erhält nur die stärkste Aura in Reichweite, zehn Piloten mit Aura Bars geben einer Gruppe also eine Aura, nicht zehn. Jeder weitere Aura Bar bringt trotzdem etwas, aber immer weniger: Die ersten 2,5 % pro Sekunde zählen voll, von dem, was zwischen 2,5 % und 5 % pro Sekunde liegt, zählen 50 %, und von dem, was über 5 % pro Sekunde liegt, zählen 25 %. Der Bonus einer vollen Reihe wird vorher eingerechnet, eine volle Reihe lohnt sich also weiterhin. Dasselbe gilt in Arena- und Ranked-Matches; ein Schiff, das allein in seinem Team ist, bekommt dort seine eigene Aura.
+
+## Viele Exemplare eines Moduls {#many-copies}
+
+Die Exemplare eines Moduls zählen bis **+20 %** voll (bei kritischer Trefferchance und Ausweichen: 20 Punkte). Gemeint ist die Summe aller Exemplare, nach Zellen, Formfaktor, vollen Reihen und Schmiede. Über +20 % bringt jedes weitere Exemplar immer weniger, und die Summe beträgt höchstens **+30 %**. Eine Senkung zählt nach ihrer Größe genauso: Die Senkung der Abklingzeit durch die Loop Engine geht nie über -30 % hinaus.
+
+Zum Beispiel ergeben vier Plating Bars zusammen +40 % maximale Hülle, und dein Schiff bekommt +28,6 %. Egal wie viele du einbaust, die Summe geht nie über +30 % hinaus.
+
+- Die Liste **Wirkungen** neben dem Raster zeigt die Zahl, die dein Schiff wirklich bekommt. Eine Zeile endet auf „(gedeckelt)“, wenn die Exemplare eines Moduls dahinter über +20 % liegen.
+- Verschiedene Module addieren sich weiterhin. Schildkapazität ist der einzige Bonus, den zwei Module geben (Shield Block und Shield Pip); zusammen erreichen sie fast +60 %.
+- Flux Cell und Regen Coil geben eine Menge Flux und werden deshalb an der Basis des Schiffs gemessen: 100 Flux plus ein Bonus des Schiffstyps (ein Wraith hat 125) bei der Flux Cell, 2 Flux pro Sekunde bei der Regen Coil. Bis +20 % dieser Basis zählt voll, die Summe beträgt höchstens +30 % davon; was die Attribute deines Piloten dazugeben, kommt obendrauf. Eine einzelne Flux Cell auf einem Wraith (+40 Flux) zählt schon nur als +33,7 Flux.
+- Die Aura Bar gibt eine eigene Rate; diese Regel betrifft sie nicht.
 
 ## Volle Reihen {#full-rows}
 
@@ -96,9 +108,10 @@ Eine Reihe ist **voll**, wenn jede ihrer Zellen, Felsen ausgenommen, von einem M
 
 - Eine volle Reihe gibt jedem Modul darin **+10 %**.
 - Sind alle Module der vollen Reihe von einer Art, gibt sie stattdessen **+20 %**.
+- Eine volle Reihe, in der ein Fels liegt, gibt nur die **Hälfte** davon: **+5 %**, oder **+10 %**, wenn alle ihre Module von einer Art sind. Ein Fels oder mehrere: es ist dieselbe Hälfte.
 - Ein Modul, das in mehreren vollen Reihen liegt, bekommt den besten Bonus davon, einmal.
 
-Der Plating Bar von oben gibt in einer vollen Reihe aus Hüllenmodulen 12 % maximale Hülle.
+Der Plating Bar von oben gibt in einer vollen Reihe aus Hüllenmodulen ohne Fels 12 % maximale Hülle. In einer vollen Reihe mit Fels sind es 11 %.
 
 ## Spielstil {#play-style}
 

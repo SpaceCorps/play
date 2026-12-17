@@ -104,14 +104,16 @@ Bir yeteneğin gücü, **kendi geminin bir değerinin payıdır** (maksimum kalk
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | maksimum kalkanının %18 kadarını yeniler | 10 sn | 120 sn | 38 | %8,3 |
 | **Shield Surge** | II | Basic Shield Core | maksimum kalkanının %36 kadarını yeniler | 10 sn | 105 sn | 38 | %9,5 |
-| **Shield Surge** | III | Heavy Shield Core | maksimum kalkanının %60 kadarını yeniler | 10 sn | 90 sn | 38 | %11,1 |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | maksimum kalkanının %60 kadarını yeniler | 10 sn | 90 sn | 38 | %11,1 |
 | **Afterburner** | I | Engine I | +%20 hız | 15 sn | 120 sn | 28 | %12,5 |
 | **Afterburner** | II | Engine II | +%30 hız | 15 sn | 105 sn | 28 | %14,3 |
 | **Afterburner** | III | Engine III | +%40 hız | 15 sn | 90 sn | 28 | %16,7 |
+| **Afterburner** | IV | Engine IV | +%50 hız | 15 sn | 90 sn | 28 | %16,7 |
 | **Emergency Repair** | I | Repair Drone I | maksimum gövde puanının %12 kadarını onarır | 10 sn | 120 sn | 38 | %8,3 |
 | **Emergency Repair** | II | Repair Drone II | maksimum gövde puanının %15 kadarını onarır | 10 sn | 105 sn | 38 | %9,5 |
 | **Emergency Repair** | III | Repair Drone III | maksimum gövde puanının %19,2 kadarını onarır | 10 sn | 90 sn | 38 | %11,1 |
 | **Emergency Repair** | IV | Repair Drone IV | maksimum gövde puanının %24 kadarını onarır | 10 sn | 75 sn | 38 | %13,3 |
+| **Emergency Repair** | V | Repair Drone V | maksimum gövde puanının %28,8 kadarını onarır | 10 sn | 60 sn | 38 | %16,7 |
 
 Bir konfigürasyondaki aynı türden birden fazla modül: en düşük kademeli olan yukarıdaki gücü ve bekleme süresini belirler, diğer her biri bunun %50 kadarını ekler.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Escavadeira gigante -->
 # Escavadeira gigante {#giant-excavator}
 
@@ -97,7 +97,7 @@ Uma rodada atrai **Slumbering Voids**, caçadores da civilização perdida que v
 
 <!-- excavator-voids:end -->
 
-- **Um Void é um canhão de vidro.** O escudo dele é grande, mas absorve {{guide:vitals.absorbance@Slumbering Void}} de um acerto, então o casco atrás dele acaba depois de poucas vezes o seu tamanho em dano, e bem antes com penetração de escudo. Quatro pilotos sem penetração de escudo, ou dois com uma boa configuração, seguram uma rodada em Alpha; Beta e Gamma pedem grupos maiores, como para qualquer alienígena.
+- **Um Void é um canhão de vidro.** O escudo dele é grande, mas absorve {{guide:vitals.absorbance@Slumbering Void}} de um acerto, então o casco atrás dele acaba depois de poucas vezes o seu tamanho em dano, e bem antes com penetração de escudo. Cinco pilotos sem penetração de escudo, ou dois com uma boa configuração, seguram uma rodada em Alpha; Beta e Gamma pedem grupos maiores, como para qualquer alienígena.
 - **Um camuflado não defende o local.** Os Voids não veem naves camufladas, então um piloto que se esconde não os afasta da escavadeira; e um piloto que se abriga num anel de portão não pode ser alcançado e também não conta.
 - **Cada Void paga,** conforme o dano que você causou, e solta uma caixa ([como paga o abate de um chefe](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Os abates deles somam aos seus pontos PvE de patente como os de uma nave de enxame.
 

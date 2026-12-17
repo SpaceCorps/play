@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Óriás kotrógép -->
 # Óriás kotrógép {#giant-excavator}
 
@@ -97,7 +97,7 @@ Egy menet **Slumbering Voidokat** vonz, az elveszett civilizáció vadászait, a
 
 <!-- excavator-voids:end -->
 
-- **A Void üvegágyú.** A pajzsa nagy, de egy találat {{guide:vitals.absorbance@Slumbering Void}}-át elnyeli, így a mögötte lévő hajótest a saját méretének néhányszorosa sebzés után elfogy, pajzsáthatolással pedig sokkal előbb. Négy pilóta pajzsáthatolás nélkül, vagy kettő jó felszereléssel kitart egy menetet Alphában; a Beta és a Gamma nagyobb csoportot kíván, mint bármely idegen esetében.
+- **A Void üvegágyú.** A pajzsa nagy, de egy találat {{guide:vitals.absorbance@Slumbering Void}}-át elnyeli, így a mögötte lévő hajótest a saját méretének néhányszorosa sebzés után elfogy, pajzsáthatolással pedig sokkal előbb. Öt pilóta pajzsáthatolás nélkül, vagy kettő jó felszereléssel kitart egy menetet Alphában; a Beta és a Gamma nagyobb csoportot kíván, mint bármely idegen esetében.
 - **Az álca nem védi a helyet.** A Voidok nem látják az álcázott hajókat, így az elrejtőző pilóta nem tartja távol őket a kotrógéptől; a kapugyűrűben menedéket kereső pilóta pedig nem érhető el, és az sem számít.
 - **Minden Void fizet** az általad okozott sebzés szerint, és ládát ejt ([így fizet egy főellenség kilövése](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A kilövéseik a PvE rangpontjaidat gyarapítják, mint egy rajhajóé.
 

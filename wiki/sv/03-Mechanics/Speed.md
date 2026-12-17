@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 43de857ffcad0375 -->
+<!-- wiki-i18n source: 92ba34dcabd74a27 -->
 <!-- wiki-i18n title: Hastighet -->
 # Hastighetsberäkning {#speed-calculation}
 
@@ -18,10 +18,10 @@ Varje utrustad motor ger hastighet, och det gör varje adaptiv kärna som har st
 
 \[\text{Motorhastighet} = (\text{Motorns grundhastighet} + \text{Fast styrraketbonus}) \times \text{Styrraketmultiplikator}\]
 
-- **Fast styrraketbonus**: Summan av alla fasta hastighetstillägg från styrraketer (t.ex. är Impulse Thruster III `+12.75` hastighet).
-- **Styrraketmultiplikator**: Produkten av alla hastighetsmultiplikatorer hos de styrraketer som sitter i den motorn (t.ex. är Momentum Thruster III `1.0765` eller `+7.65%`, Impulse Thruster III `1.0255` eller `+2.55%`). Den multiplicerar allt motorn ger: dess egen grundhastighet och styrraketernas fasta bonusar. En adaptiv kärna har ingen egen grundhastighet, och dess styrraketers fasta bonusar multipliceras ändå.
+- **Fast styrraketbonus**: Summan av alla fasta hastighetstillägg från styrraketer (t.ex. är Impulse Thruster III `+11.688` hastighet).
+- **Styrraketmultiplikator**: Produkten av alla hastighetsmultiplikatorer hos de styrraketer som sitter i den motorn (t.ex. är Momentum Thruster III `1.06473` eller `+6.47%`, Impulse Thruster III `1.02231` eller `+2.23%`). Den multiplicerar allt motorn ger: dess egen grundhastighet och styrraketernas fasta bonusar. En adaptiv kärna har ingen egen grundhastighet, och dess styrraketers fasta bonusar multipliceras ändå.
 
-En Engine III (grundhastighet 15) med tre Momentum Thruster IV (`+11.135`, `1.0935`) ger (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3, och med tre Impulse Thruster IV (`+14.025`, `1.02975`) (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3. En bonus från Smedjan på en styrrakets multiplikator ökar delen över 1: +15 % på `1.0935` ger `1.1075`.
+En Engine IV (grundhastighet 15) med tre Momentum Thruster V (`+11.135`, `1.0935`) ger (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3, och med tre Impulse Thruster V (`+14.025`, `1.02975`) (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3. En bonus från Smedjan på en styrrakets multiplikator ökar delen över 1: +15 % på `1.0935` ger `1.1075`.
 
 ### 2. Avtagande avkastning (marginaleffektivitet) {#2-diminishing-returns-marginal-efficiency-}
 
@@ -41,7 +41,7 @@ Dessutom multipliceras motorns hastighet med platsens effektivitet (kärnplats: 
 
 Den totala fartbonusen i procent är summan av alla fartbonusar från utrustade motorer (och hybrider) minus avdragen från utrustade sköldar:
 
-- **Motorernas fartbonus**: Motorer ger positiva fartprocent (t.ex. ger Engine III `+4%`).
+- **Motorernas fartbonus**: Motorer ger positiva fartprocent (t.ex. ger Engine III `+3.2%`).
 - **Sköldarnas fartavdrag**: Tunga sköldar tynger ner ditt skepp och ger negativa fartprocent (t.ex. ger Heavy Shield Core `-5%` fart).
 - **Skalning efter plats**: De här procentbonusarna och avdragen skalas också med effektiviteten hos platsen där föremålet sitter. En sköld på en av dina drönare bromsar dig lika mycket som en sköld på en kärnplats.
 - **Aldrig under noll**: hur många sköldar du än bär går din hastighet inte under 0.

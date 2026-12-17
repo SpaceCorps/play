@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Equipamientos -->
 # Equipamientos {#loadouts}
 
@@ -30,7 +30,7 @@ El inventario tiene **chips** para filtrar por ello: **Todos**, **Bloqueados**, 
 
 ## Poder {#power}
 
-Cada equipamiento muestra su **Poder**: lo fuerte que es el equipo en un combate, calculado por el servidor a partir del daño, escudo, casco y velocidad reales con los niveles de forja y los encantamientos. La **categoría** (**Inicial**, **Medio** o **Avanzado**) es el intervalo en que cae. Los torneos pueden limitar la categoría de Poder ([Torneos](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Competitivo no tiene límite de equipo.
+Cada equipamiento muestra su **Poder**: lo fuerte que es el equipo en un combate, calculado por el servidor a partir del daño, escudo, casco y velocidad reales con los niveles de forja y los encantamientos. **Tu progresión también cuenta:** tus destrezas de piloto, tu clase, tu copiloto, tus bifurcaciones y los módulos instalados en la cuadrícula del tipo de nave cambian esas cifras, así que el mismo equipo puede caer en una categoría más alta si el piloto ha progresado. El kit de nave, el Flux y las habilidades no cuentan en el Poder. La **categoría** (**Inicial**, **Medio** o **Avanzado**) es el intervalo en que cae. Los torneos pueden limitar la categoría de Poder ([Torneos](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Competitivo no tiene límite de equipo.
 
 ## Después de un reinicio {#after-a-wipe}
 

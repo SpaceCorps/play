@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Arena -->
 # L’Arena {#the-arena}
 
@@ -8,7 +8,7 @@ L’**Arena** è il luogo dove i piloti si affrontano in partite che il server g
 
 - L’Arena fa parte del **gioco per desktop** (il download diretto e la versione Steam); la versione web e i telefoni lo dicono in una riga.
 - Una partita è **al meglio di tre round**, una vita per round. Il primo schieramento che vince due round vince la partita.
-- **La progressione conta in ogni partita:** il Flux, la classe, il copilota, le biforcazioni, i moduli e il kit nave del tuo pilota si applicano alla nave che piloti, in Addestramento e nell’Arcade come nel Competitivo. L’unica eccezione è una partita con **build in prestito** in un torneo, dove entrambi gli schieramenti pilotano la stessa copia neutra.
+- **La progressione conta in ogni partita in cui piloti la tua nave:** il Flux, la classe, il copilota, le biforcazioni, i moduli e il kit nave del tuo pilota si applicano alla nave che piloti, in Addestramento e nell’Arcade come nel Competitivo. Non si applica a una partita con **build in prestito** in un torneo, dove entrambi gli schieramenti pilotano la stessa copia neutra, né ai **bot** e ai **bersagli**. Sulla **nave standard** di Last Ship Flying conta tutto tranne il kit nave. Anche una modalità Arcade può disattivare la progressione: le sue regole lo dicono ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - Puoi lasciare una partita in qualsiasi momento, ma in una partita classificata conta sempre come una sconfitta ([Lasciare una partita](#leaving-a-match)).
 - Ogni pilota può **segnalare** un altro pilota dopo una partita, e lo staff legge la segnalazione insieme al replay ([Segnalazioni e ban](#reports-and-bans)).
 

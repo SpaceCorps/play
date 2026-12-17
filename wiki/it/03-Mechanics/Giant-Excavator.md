@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Escavatore gigante -->
 # Escavatore gigante {#giant-excavator}
 
@@ -97,7 +97,7 @@ Un ciclo attira gli **Slumbering Void**, cacciatori della civiltà perduta che a
 
 <!-- excavator-voids:end -->
 
-- **Un Void è un cannone di vetro.** Il suo scudo è grande ma assorbe l’{{guide:vitals.absorbance@Slumbering Void}} di un colpo, quindi lo scafo dietro è finito dopo poche volte la sua dimensione in danni, e molto prima con la penetrazione dello scudo. Quattro piloti senza penetrazione dello scudo, o due con un buon equipaggiamento, reggono un ciclo in Alpha; Beta e Gamma richiedono gruppi più grandi, come per ogni alieno.
+- **Un Void è un cannone di vetro.** Il suo scudo è grande ma assorbe l’{{guide:vitals.absorbance@Slumbering Void}} di un colpo, quindi lo scafo dietro è finito dopo poche volte la sua dimensione in danni, e molto prima con la penetrazione dello scudo. Cinque piloti senza penetrazione dello scudo, o due con un buon equipaggiamento, reggono un ciclo in Alpha; Beta e Gamma richiedono gruppi più grandi, come per ogni alieno.
 - **Un occultamento non difende il sito.** I Void non vedono le navi occultate, quindi un pilota che si nasconde non li tiene lontani dall’escavatore; e un pilota che si ripara in un anello di portale non può essere raggiunto e non conta nemmeno.
 - **Ogni Void paga,** in base al danno che gli hai inflitto, e lascia una cassa ([come paga l’abbattimento di un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). I loro abbattimenti si sommano ai tuoi punti PvE di grado come quelli di una nave di sciame.
 

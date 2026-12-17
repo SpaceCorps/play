@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 115842cfacf12619 -->
+<!-- wiki-i18n source: 1f37c402bccfda87 -->
 <!-- wiki-i18n title: Översikt -->
 # Översikt över föremål {#items-overview}
 
@@ -23,38 +23,49 @@ Föremål finns i olika sällsynthetsgrader, som avgör deras kvalitet och grund
 
 Ett låst kort har en knapp **Öppna Forskning**, som öppnar vyn Forskning i din Skylab med den teknologin vald. Kortet visar fortfarande material och pris, så du kan planera, och låsta recept kommer sist i sin kategori. En Extra Slots CPU väntar också på den under: kortet för Extra Slots CPU II säger att du först ska installera Extra Slots CPU I, och kortet för III vill ha II.
 
-De översta laserförstärkarna, nivå II till IV av sköldcellerna och styrraketerna, nivå II och III av motorerna och de adaptiva kärnorna samt Heavy Shield Core säljs inte. Du tillverkar var och en i Monteringen av delen under den (en Heavy Shield Core av en Basic Shield Core, en Engine III av en Engine II, en Adaptive Core II av en Adaptive Core I, en Impulse Thruster III av en Impulse Thruster II), lite Thulium, det utomjordingarna släpper och plåtar (Velkonite-plåtar från din Skylabs smedja och 4 Dark Matter Plates för sista nivån). Delen måste ligga löst i ditt inventarie: ta först av den från ditt skepp, ta ut den ur sin laser, sköld, motor eller adaptiv kärna (en sköld, en motor eller en adaptiv kärna får inte ha egna celler eller styrraketer i sig) och ta ut den ur transportförrådet. **Det nya föremålet behåller [förtrollningsnivån](/wiki/06-Items/Overview.md#item-enchants) och bonusarna hos delen det förbrukar** (en Resonant Damage Amp III med två bonusar ger en Resonant Damage Amp IV med samma två bonusar). Vilket exemplar som går åt är ditt val: receptkortet i Monteringen visar dina exemplar när de skiljer sig åt, och frågar först innan det använder ett över Standard. Väljer du inget används de med lägst förtrollningsnivå först, så dina exemplar med högst nivå blir kvar (bland exemplar på samma nivå går det äldsta först, oavsett deras bonusar). Hela regeln finns på sidan [Smedjan](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly).
+De översta laserförstärkarna, nivå II till V av sköldcellerna och styrraketerna, nivå II till IV av motorerna och de adaptiva kärnorna samt Heavy Shield Core säljs inte. Du tillverkar var och en i Monteringen av delen under den (en Heavy Shield Core av en Basic Shield Core, en Engine III av en Engine II, en Adaptive Core II av en Adaptive Core I, en Impulse Thruster III av en Impulse Thruster II), lite Thulium, det utomjordingarna släpper och plåtar (Velkonite-plåtar från din Skylabs smedja och 4 Dark Matter Plates för sista nivån). Delen måste ligga löst i ditt inventarie: ta först av den från ditt skepp, ta ut den ur sin laser, sköld, motor eller adaptiv kärna (en sköld, en motor eller en adaptiv kärna får inte ha egna celler eller styrraketer i sig) och ta ut den ur transportförrådet. **Det nya föremålet behåller [förtrollningsnivån](/wiki/06-Items/Overview.md#item-enchants) och bonusarna hos delen det förbrukar** (en Resonant Damage Amp III med två bonusar ger en Resonant Damage Amp IV med samma två bonusar). Vilket exemplar som går åt är ditt val: receptkortet i Monteringen visar dina exemplar när de skiljer sig åt, och frågar först innan det använder ett över Standard. Väljer du inget används de med lägst förtrollningsnivå först, så dina exemplar med högst nivå blir kvar (bland exemplar på samma nivå går det äldsta först, oavsett deras bonusar). Hela regeln finns på sidan [Smedjan](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly).
 
 | Uppgradering | Kräver | Thulium | Material | Tid |
 | :--- | :--- | :---: | :--- | :---: |
 | **Damage Amp II** | 1 Damage Amp I | 500 | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 s |
 | **Damage Amp III** | 1 Damage Amp II | 2 000 | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 s |
 | **Damage Amp IV** | 1 Damage Amp III | 2 400 | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 60 s |
+| **Damage Amp V** | 1 Damage Amp IV | 70 000 | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite | 3600 s |
 | **Crit Amp II** | 1 Crit Amp I | 500 | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 s |
 | **Crit Amp III** | 1 Crit Amp II | 2 000 | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 s |
 | **Crit Amp IV** | 1 Crit Amp III | 2 400 | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 60 s |
+| **Crit Amp V** | 1 Crit Amp IV | 70 000 | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite | 3600 s |
 | **Penetration Amp II** | 1 Penetration Amp I | 500 | 20 Daraxium, 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 s |
 | **Penetration Amp III** | 1 Penetration Amp II | 2 000 | 30 Nyxite, 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 s |
 | **Penetration Amp IV** | 1 Penetration Amp III | 2 400 | 40 Quorvium, 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Penetration Amp V** | 1 Penetration Amp IV | 70 000 | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium | 3600 s |
 | **Capacity Shield Cell II** | 1 Capacity Shield Cell I | 2 000 | 20 Cataclysite, 8 Reinforced Hull Plate, 50 Ship Fragment, 4 Velkonite Reinforced Plate | 60 s |
 | **Capacity Shield Cell III** | 1 Capacity Shield Cell II | 3 000 | 25 Cataclysite, 10 Reinforced Hull Plate, 50 Ship Fragment, 2 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Capacity Shield Cell IV** | 1 Capacity Shield Cell III | 5 000 | 30 Cataclysite, 12 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Capacity Shield Cell V** | 1 Capacity Shield Cell IV | 140 000 | 4 Void Plate, 1 Abyssal Core, 4 Revenant Ash, 20 Dark Matter, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite | 3600 s |
 | **Absorption Shield Cell II** | 1 Absorption Shield Cell I | 2 000 | 20 Cataclysite, 8 Reinforced Hull Plate, 50 Ship Fragment, 4 Velkonite Reinforced Plate | 60 s |
 | **Absorption Shield Cell III** | 1 Absorption Shield Cell II | 3 000 | 25 Cataclysite, 10 Reinforced Hull Plate, 50 Ship Fragment, 2 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Absorption Shield Cell IV** | 1 Absorption Shield Cell III | 5 000 | 30 Cataclysite, 12 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Absorption Shield Cell V** | 1 Absorption Shield Cell IV | 140 000 | 4 Void Plate, 1 Abyssal Core, 4 Revenant Ash, 20 Dark Matter, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite | 3600 s |
 | **Impulse Thruster II** | 1 Impulse Thruster I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Impulse Thruster III** | 1 Impulse Thruster II | 3 000 | 80 Ship Fragment, 4 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Impulse Thruster IV** | 1 Impulse Thruster III | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Impulse Thruster V** | 1 Impulse Thruster IV | 90 000 | 3 Void Plate, 1 Abyssal Core, 2 Shade Mask, 15 Dark Matter, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core | 3600 s |
 | **Momentum Thruster II** | 1 Momentum Thruster I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Momentum Thruster III** | 1 Momentum Thruster II | 3 000 | 80 Ship Fragment, 4 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Momentum Thruster IV** | 1 Momentum Thruster III | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Momentum Thruster V** | 1 Momentum Thruster IV | 90 000 | 3 Void Plate, 1 Abyssal Core, 2 Shade Mask, 15 Dark Matter, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core | 3600 s |
 | **Heavy Shield Core** | 1 Basic Shield Core | 4 000 | 30 Cataclysite, 12 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Void Aegis Core** | 1 Heavy Shield Core | 180 000 | 6 Void Plate, 1 Abyssal Core, 5 Revenant Ash, 30 Dark Matter, 300 Ship Fragment, 84 Reinforced Hull Plate, 20 Power Core, 100 Cataclysite | 7200 s |
 | **Engine II** | 1 Engine I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Engine III** | 1 Engine II | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Engine IV** | 1 Engine III | 180 000 | 6 Void Plate, 1 Abyssal Core, 3 Lurker Fang, 30 Dark Matter, 300 Ship Fragment, 56 Reinforced Hull Plate, 30 Power Core | 7200 s |
 | **Adaptive Core II** | 1 Adaptive Core I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 s |
 | **Adaptive Core III** | 1 Adaptive Core II | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 s |
+| **Adaptive Core IV** | 1 Adaptive Core III | 140 000 | 4 Void Plate, 1 Abyssal Core, 2 Shade Mask, 20 Dark Matter, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core | 3600 s |
 | **Hull Plating II** | 1 Hull Plating I | 2 500 | 150 Ship Fragment, 20 Reinforced Hull Plate, 6 Power Core, 5 Dark Matter Plate | 300 s |
 | **Hull Plating III** | 1 Hull Plating II | 4 000 | 300 Ship Fragment, 40 Reinforced Hull Plate, 12 Power Core, 1 Ancient Control Unit, 8 Dark Matter Plate | 600 s |
+| **Hull Plating IV** | 1 Hull Plating III | 90 000 | 5 Void Plate, 1 Abyssal Core, 2 Leviathan Scale, 20 Dark Matter, 400 Ship Fragment, 140 Reinforced Hull Plate, 30 Power Core | 7200 s |
 
 I genomsnitt släpper en Goombah 4 Cataclysite, 3,25 Ship Fragments, 0,6 Reinforced Hull Plates och 0,25 Power Cores, så bytet till en Damage Amp IV eller en Crit Amp IV kräver ungefär 8 Goombah, bytet till en cell ungefär 16 (nivå II), 17 (III) eller 20 (IV) och till en Heavy Shield Core ungefär 20; bytet till en styrraket ungefär 19 (nivå II), 25 (III) eller 34 (IV) till en Engine II eller en Adaptive Core II ungefär 19 och till en Engine III eller en Adaptive Core III ungefär 34. En Bulwark släpper 2 Cataclysite, 2 Ship Fragments och 0,3 Reinforced Hull Plates, men ingen Power Core. En Damage Amp eller en Crit Amp på nivå II eller III kräver ungefär 16 Goombah, och en Penetration Amp lika många utom sina 40 Quorvium, ungefär 14 (Daraxium och Nyxite släpps av Seeker, Phantasm och Bulwark).
 
@@ -96,7 +107,7 @@ Utrustning har en **förtrollning**: en nivå som låter den rymma upp till någ
 | 5. **Uppstigen** | 4 | +9 % till +15 % | 0,01 % |
 
 - Butiksföremål är alltid Standard. Utrustning du bygger i Monteringen slumpar en nivå när du hämtar den (kolumnen Chans). Över det höjs nivån i [Smedjan](/wiki/06-Items/Forge.md), ett steg i taget; det enda andra sättet är en modulupgradering i Monteringen (en Damage Amp IV, en Crit Amp IV, en sköldcell eller styrraket på nivå II till IV, en Heavy Shield Core, en Engine II eller III, en Adaptive Core II eller III, en Quantum Laser III, en Starfire-III, Helios Beam), som behåller nivån hos delen den görs av.
-- Ett föremål rymmer aldrig fler bonusar än det har värden: en sköldkärna har fyra, en laser tre, en motor, en Momentum Thruster eller en Adaptive Core två, en Impulse Thruster, en Crit Amp I, en Repair Drone eller ett skrovpansar bara en (en Impulse Thruster har bara sin fasta fart att förstärka: Smedjan slumpar ingen bonus på dess multiplikator på x1,017 till x1,03, som vore värd nästan ingenting), de högre kritförstärkarna två, skadeförstärkarna och sköldcellerna tre. Nivåns gräns är det mindre av de två talen. En Penetration Amp har bara ett värde och rymmer därför en bonus.
+- Ett föremål rymmer aldrig fler bonusar än det har värden: en sköldkärna har fyra, en laser tre, en motor, en Momentum Thruster eller en Adaptive Core två, en Impulse Thruster, en Crit Amp I, en Repair Drone eller ett skrovpansar bara en (en Impulse Thruster har bara sin fasta fart att förstärka: Smedjan slumpar ingen bonus på dess multiplikator på x1,015 till x1,03, som vore värd nästan ingenting), de högre kritförstärkarna två, skadeförstärkarna och sköldcellerna tre. Nivåns gräns är det mindre av de två talen. En Penetration Amp har bara ett värde och rymmer därför en bonus.
 - Varje steg i [Smedjan](/wiki/06-Items/Forge.md#buffs-by-tier) lyckas alltid och väcker ytterligare en sockel i föremålet, så en nivå rymmer högst så många bonusar (ett föremål på nivån Resonant har två socklar); en bonus hamnar i en sockel när du stämmer den med en Echo Shard eller, med 25 % chans vid varje steg, gratis.
 - En bonus på **Räckvidd** går aldrig över +5 %, på någon nivå.
 - Bonusar förblir små jämfört med nästa föremål uppåt: en maxad Quantum Laser I gör fortfarande mindre skada än en Quantum Laser II utan bonusar.

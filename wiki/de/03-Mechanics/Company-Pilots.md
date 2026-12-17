@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 507ead340cbae2bd -->
+<!-- wiki-i18n source: 8a34d37c0fef615c -->
 <!-- wiki-i18n title: Konzernpiloten -->
 # Konzernpiloten {#company-pilots}
 
@@ -11,7 +11,7 @@ Jeder Konzern hält in seinen Heimatsektoren (`M-1` bis `M-4`, `T-1` bis `T-4`, 
 
 - **Staffel**: 3 Piloten pro Konzernsektor in jeder Welt (Alpha, Beta und Gamma haben jeweils eigene Staffeln), jeder benannt mit dem Kürzel des Konzerns und einem Rufzeichen, z. B. **[M] Vesper**. Ihre Namensschilder tragen ein kleines Robotersymbol und die Farbe des Konzerns.
 - **Schiff**: eine [Ostirion](/wiki/02-Ships/Ostirion.md) mit drei **Quantum Laser II**, zwei **Light Shield Cores**, einem **Engine I** und einer **Repair Drone I**:
-  - 64.000 Trefferpunkte, 22.000 Schildpunkte, Tempo 225
+  - 64.000 Trefferpunkte, 22.000 Schildpunkte, Tempo 262,7
   - Absorption 45 %: Ihre Schilde nehmen 45 % jedes Treffers, die Hülle 55 %
   - 210 Grundschaden pro Salve (x1-Munition), 1 % Krit-Chance, Reichweite 700
 - **Auf der Minikarte**: eine grüne Raute für die Piloten deines Konzerns, eine bernsteinfarbene für die eines anderen Konzerns.

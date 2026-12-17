@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Equipaggiamenti -->
 # Equipaggiamenti {#loadouts}
 
@@ -30,7 +30,7 @@ L’inventario ha dei **chip** per filtrare in base a questo: **Tutti**, **Blocc
 
 ## Potenza {#power}
 
-Ogni equipaggiamento mostra la sua **Potenza**: quanto è forte l’assetto in combattimento, calcolata dal server dai danni, scudo, scafo e velocità reali con i livelli di forgia e gli incantamenti. La **fascia** (**Iniziale**, **Intermedio** o **Avanzato**) è l’intervallo in cui cade. I tornei possono limitare la fascia di Potenza ([Tornei](/wiki/03-Mechanics/Tournaments.md#gear-rules)); il Competitivo non ha limite di equipaggiamento.
+Ogni equipaggiamento mostra la sua **Potenza**: quanto è forte l’assetto in combattimento, calcolata dal server dai danni, scudo, scafo e velocità reali con i livelli di forgia e gli incantamenti. **Conta anche la tua progressione:** le competenze del pilota, la classe, il copilota, le biforcazioni e i moduli installati nella griglia del tipo di nave cambiano questi valori, quindi gli stessi oggetti possono finire in una fascia più alta per un pilota che è progredito. Il kit nave, il Flux e le abilità non contano nella Potenza. La **fascia** (**Iniziale**, **Intermedio** o **Avanzato**) è l’intervallo in cui cade. I tornei possono limitare la fascia di Potenza ([Tornei](/wiki/03-Mechanics/Tournaments.md#gear-rules)); il Competitivo non ha limite di equipaggiamento.
 
 ## Dopo un wipe {#after-a-wipe}
 

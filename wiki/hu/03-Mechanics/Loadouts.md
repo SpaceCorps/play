@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Felszerelések -->
 # Felszerelések {#loadouts}
 
@@ -30,7 +30,7 @@ A leltárban **szűrőgombok** vannak ehhez: **Mind**, **Zárolt**, **Felszerel�
 
 ## Erő {#power}
 
-Minden felszerelés mutatja az **Erejét**: mennyire erős a felszerelés egy harcban, a szerver számolja a tényleges sebzésből, pajzsból, törzsből és sebességből a kovácsolási szintekkel és varázslatokkal. A **sáv** (**Kezdő**, **Középső** vagy **Késői**) az a tartomány, amelybe esik. A tornák korlátozhatják az Erő-sávot ([Tornák](/wiki/03-Mechanics/Tournaments.md#gear-rules)); a Versenymódnak nincs felszerelési korlátja.
+Minden felszerelés mutatja az **Erejét**: mennyire erős a felszerelés egy harcban, a szerver számolja a tényleges sebzésből, pajzsból, törzsből és sebességből a kovácsolási szintekkel és varázslatokkal. **A fejlődésed is beleszámít:** a pilótakészségeid, az osztályod, a másodpilótád, az elágazásaid és a hajótípus rácsában lévő modulok megváltoztatják ezeket az értékeket, így ugyanazok a tárgyak magasabb sávba kerülhetnek egy fejlődött pilótánál. A hajókészlet, a Flux és a képességek nem számítanak bele az Erőbe. A **sáv** (**Kezdő**, **Középső** vagy **Késői**) az a tartomány, amelybe esik. A tornák korlátozhatják az Erő-sávot ([Tornák](/wiki/03-Mechanics/Tournaments.md#gear-rules)); a Versenymódnak nincs felszerelési korlátja.
 
 ## Wipe után {#after-a-wipe}
 

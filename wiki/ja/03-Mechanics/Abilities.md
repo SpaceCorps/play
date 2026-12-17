@@ -104,14 +104,16 @@
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | 最大シールドの18%を回復 | 10秒 | 120秒 | 38 | 8.3% |
 | **Shield Surge** | II | Basic Shield Core | 最大シールドの36%を回復 | 10秒 | 105秒 | 38 | 9.5% |
-| **Shield Surge** | III | Heavy Shield Core | 最大シールドの60%を回復 | 10秒 | 90秒 | 38 | 11.1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | 最大シールドの60%を回復 | 10秒 | 90秒 | 38 | 11.1% |
 | **Afterburner** | I | Engine I | 速度 +20% | 15秒 | 120秒 | 28 | 12.5% |
 | **Afterburner** | II | Engine II | 速度 +30% | 15秒 | 105秒 | 28 | 14.3% |
 | **Afterburner** | III | Engine III | 速度 +40% | 15秒 | 90秒 | 28 | 16.7% |
+| **Afterburner** | IV | Engine IV | 速度 +50% | 15秒 | 90秒 | 28 | 16.7% |
 | **Emergency Repair** | I | Repair Drone I | 最大船体の12%を回復 | 10秒 | 120秒 | 38 | 8.3% |
 | **Emergency Repair** | II | Repair Drone II | 最大船体の15%を回復 | 10秒 | 105秒 | 38 | 9.5% |
 | **Emergency Repair** | III | Repair Drone III | 最大船体の19.2%を回復 | 10秒 | 90秒 | 38 | 11.1% |
 | **Emergency Repair** | IV | Repair Drone IV | 最大船体の24%を回復 | 10秒 | 75秒 | 38 | 13.3% |
+| **Emergency Repair** | V | Repair Drone V | 最大船体の28.8%を回復 | 10秒 | 60秒 | 38 | 16.7% |
 
 1つの構成に同じ種類のモジュールを複数装備した場合：最も低いランクのモジュールが上の効果とクールダウンを決め、ほかのモジュールは1つにつき、その50%を加算します。
 

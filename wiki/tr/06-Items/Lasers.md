@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
+<!-- wiki-i18n source: b54ac749ba42209f -->
 <!-- wiki-i18n title: Lazerler -->
 # Lazerler ve cephane {#lasers-ammo}
 
@@ -19,6 +19,7 @@ Quantum Laser II | laser, common | buy 80000 Credits | /wiki/06-Items/Lasers.md#
 Quantum Laser III | laser, rare | craft 1500 Thulium, 60 s | research 10800 s, 10800 science | 1 Quantum Laser II, 10 Ship Fragment, 3 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Starfire-III | laser, mythical | craft 100000 Credits, 1500 Thulium, 60 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Quantum Laser III, 15 Ship Fragment, 1 Reinforced Hull Plate, 8 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Helios Beam | laser, mythical | craft 2000 Thulium, 180 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Starfire-III, 4 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 50 Cataclysite, 18 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#lasers
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
 Damage Amp I | laser-amp, shoddy | buy 10000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
@@ -31,6 +32,9 @@ Penetration Amp III | laser-amp, rare | craft 2000 Thulium, 60 s | research 1080
 Damage Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Damage Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Crit Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp IV | laser-amp, epic | craft 2400 Thulium, 90 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Penetration Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 40 Quorvium, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Standard Battery | ammo, common | buy 5 Credits | /wiki/06-Items/Lasers.md#laser-ammunition
 Siphon Battery II | ammo, rare | craft 250 Thulium, 300 s, x1000 | research 3600 s, 3600 science | 1000 Siphon Battery | /wiki/06-Items/Lasers.md#siphon-battery
 Antimatter Battery I | ammo, rare | craft 100 Thulium, 600 s, x1000 | research 10800 s, 10800 science | 1000 Siphon Battery II | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
@@ -42,10 +46,10 @@ Experimental Fusion Core | ammo, epic | craft 9058 Credits, 1315 Thulium, 900 s,
 Antimatter Battery II | ammo, epic | craft 4740 Credits, 75 Thulium, 900 s, x1000 | research 28800 s, 28800 science | 1000 Antimatter Battery I, 3 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 Dark Matter Ammo II | ammo, epic | craft 200 Thulium, 900 s, x1000 | research 21600 s, 21600 science | 1000 Dark Matter Ammo I, 4 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 
-Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam
-Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV
-Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV
-Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV
+Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam => Abyssal Lance
+Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV => Damage Amp V
+Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV => Crit Amp V
+Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV => Penetration Amp V
 Standard Battery -> Advanced Plasma -> Ultra Core -> Experimental Fusion Core
 Dark Matter Ammo I => Dark Matter Ammo II
 Siphon Battery => Siphon Battery II => Antimatter Battery I => Antimatter Battery II
@@ -110,10 +114,12 @@ Bunları doğrudan bir lazerin yuvasına takarak özelliklerini güçlendirirsin
 | **Damage Amp II** | Seyrek | +20 | +%5 | +8 | Yalnızca üretilebilir |
 | **Damage Amp III** | Nadir | +30 | +%6 | +13 | Yalnızca üretilebilir |
 | **Damage Amp IV** | Destansı | +45 | +%7 | +20 | Yalnızca üretilebilir |
-| **Crit Amp I** | Kalitesiz | +5 | +%15 | +0 | 15.000 kredi |
-| **Crit Amp II** | Seyrek | +10 | +%20 | +14 | Yalnızca üretilebilir |
-| **Crit Amp III** | Nadir | +15 | +%25 | +24 | Yalnızca üretilebilir |
-| **Crit Amp IV** | Destansı | +20 | +%30 | +44 | Yalnızca üretilebilir |
+| **Damage Amp V** | Ebedi | +60 | +%8 | +27 | Yalnızca üretilebilir |
+| **Crit Amp I** | Kalitesiz | +5 | +%10 | +0 | 15.000 kredi |
+| **Crit Amp II** | Seyrek | +10 | +%14 | +14 | Yalnızca üretilebilir |
+| **Crit Amp III** | Nadir | +15 | +%17 | +24 | Yalnızca üretilebilir |
+| **Crit Amp IV** | Destansı | +20 | +%20 | +44 | Yalnızca üretilebilir |
+| **Crit Amp V** | Ebedi | +25 | +%23 | +64 | Yalnızca üretilebilir |
 
 | Ad | Nadirlik | Kalkan delme | Maliyet |
 | :--- | :--- | :---: | :--- |
@@ -121,6 +127,7 @@ Bunları doğrudan bir lazerin yuvasına takarak özelliklerini güçlendirirsin
 | **Penetration Amp II** | Seyrek | +%15 | Yalnızca üretilebilir |
 | **Penetration Amp III** | Nadir | +%20 | Yalnızca üretilebilir |
 | **Penetration Amp IV** | Destansı | +%25 | Yalnızca üretilebilir |
+| **Penetration Amp V** | Ebedi | +%30 | Yalnızca üretilebilir |
 
 **Her ailenin yalnızca ilk kademesi satılır**, Mağaza’da. Diğer üçü, teknolojilerini Skylab’da ([Araştırma](/wiki/03-Mechanics/Research.md)) araştırdıktan sonra [Montaj](/wiki/06-Items/Overview.md#upgrading-modules)’da bir alt kademedeki amfiden yapılır. Her adım Thulium, uzaylıların düşürdükleri ve plakalar ister (II. ve III. kademe için Skylab’ındaki Velkonite Reinforced Plate, IV. kademe için 4 Dark Matter Plate ve bir Ancient Control Unit); yeni amfi, harcadığı amfinin büyüleme kademesini ve bonuslarını korur ([Modül yükseltmeleri](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)). Penetration adımları bir kristal mercek ekler. Her IV. kademe amfi 4 [Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md) ister (diğer yükseltme zincirlerinin son kademesi gibi); bu yüzden IV. kademe bir amfinin teknolojisi önce plakanın teknolojisini ister.
 
@@ -129,15 +136,17 @@ Bunları doğrudan bir lazerin yuvasına takarak özelliklerini güçlendirirsin
 | Damage Amp II / Crit Amp II | 500 | 60 sn | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Damage Amp III / Crit Amp III | 2.000 | 60 sn | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Damage Amp IV / Crit Amp IV | 2.400 | 60 sn | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate |
+| Damage Amp V / Crit Amp V | 70.000 | 3600 sn | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite |
 | Penetration Amp II | 500 | 60 sn | 20 Daraxium, 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Penetration Amp III | 2.000 | 60 sn | 30 Nyxite, 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Penetration Amp IV | 2.400 | 90 sn | 40 Quorvium, 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate |
+| Penetration Amp V | 70.000 | 3600 sn | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium |
 
 4 adet IV. kademe amfisi takılı bir Helios Beam lazeri 5 son kademe parça içerir: 20 Dark Matter Plate, 100 Dark Matter, ortalama 50 N.I.K.E. roketi. Son kademe amfilerle tamamen donatılmış bir Wraith gemisi 1.540 Dark Matter içerir ([Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
 
 ### Hangi amfi nereye {#which-amp-goes-where}
 
-Bir hasar amfisi her lazere aynı sabit hasarı ekler. Bir kritik amfisi biraz kendi sabit hasarını ekler (5 ile 20 arası) ve lazerin zaten yaptığını kritik şansıyla çarpar; bu yüzden her yuvada aynı kademeyle II. kademeden itibaren **Quantum Laser I** dışındaki her lazerde hasar amfisini geçer: **Starfire-III** ve **Helios Beam** üzerinde II. kademede yaklaşık %12, III. kademede %19, IV. kademede %22 ile %25; Quantum Laser III üzerinde %9 ile %28; Quantum Laser II üzerinde %2 ile %11. **Quantum Laser I** üzerinde hasar amfisi %3 ile %5 önde kalır ve I. kademede her lazerde daha iyi olan odur: **Damage Amp I** her yerde **Crit Amp I**’i geçer. Bir lazerin kritik şansı %100’de durur: üç Crit Amp III, kendi %20’sine sahip bir Helios Beam lazerini %95’e, üç Crit Amp IV ise %110’a çıkarır; yani kullanabileceğinden on puan fazla. Penetration Amp ne hasar ne de kritik şans ekler: kalkanları aksi halde vuruşunun çoğunu alacak gemiler içindir ([aşağıda](#when-is-a-penetration-amp-worth-a-slot)).
+Bir hasar amfisi her lazere aynı sabit hasarı ekler. Bir kritik amfisi biraz kendi sabit hasarını ekler (5 ile 20 arası) ve lazerin zaten yaptığını kritik şansıyla çarpar; bu yüzden her yuvada aynı kademeyle hasar amfisini yalnızca üzerine kritik şans inşa edilebilecek lazerlerde geçer: II. kademeden itibaren **Starfire-III** ve **Helios Beam** üzerinde, II. kademede yaklaşık %2 ile %3, III. kademede %5, IV. kademede %8 ile %9; III. kademeden itibaren de **Quantum Laser III** üzerinde, III. kademede yaklaşık %1, IV. kademede %6. Quantum Laser III üzerinde II. kademede hasar amfisi yaklaşık %1 önde, **Quantum Laser II** üzerinde II. kademeden itibaren yaklaşık %6 önde kalır, **Quantum Laser I** üzerinde ise %7 ile %13 önde; I. kademede her lazerde daha iyi olan odur: **Damage Amp I** her yerde **Crit Amp I**’i geçer. Bir lazerin kritik şansı %100’de durur: üç Crit Amp III, kendi %20’sine sahip bir Helios Beam lazerini %71’e, üç Crit Amp IV %80’e, dört yuvasının her birinde bir Crit Amp IV ise tam %100’e çıkarır. Penetration Amp ne hasar ne de kritik şans ekler: kalkanları aksi halde vuruşunun çoğunu alacak gemiler içindir ([aşağıda](#when-is-a-penetration-amp-worth-a-slot)).
 
 Aynı amfiyle doldurulduğunda bir lazer her zaman bir altındakinden güçlüdür, bu yüzden daha iyi bir amfi daha iyi bir lazerin yalnızca bir kısmını telafi eder: üç Damage Amp IV taşıyan bir Quantum Laser III, üç Damage Amp I taşıyan bir Helios Beam lazerinden daha fazla, ama üç Damage Amp III taşıyan bir Helios Beam lazerinden daha az hasar verir, ve dövme bu farkı yalnızca en tepede kapatır: Yücelmiş kademeye dövülmüş, en iyi bonusları almış bir Quantum Laser III ile Damage Amp IV, Damage Amp III taşıyan sade bir Helios Beam lazerinden biraz daha fazla hasar verir (daha düşük her dövme kademesi hâlâ onun altında kalır).
 
@@ -162,7 +171,7 @@ Lazer salvolarının hasarını katlayan, harcanan bataryalar:
 
 **Yeni cephane nereden geliyor.** 0.5.0’dan beri Experimental Fusion Core artık satılmıyor: onu Skylab’ın Araştırma Merkezi’nde **Military Grade Ammo II**’yi araştırdıktan sonra, [Montaj](/wiki/06-Items/Overview.md#the-production-queue)’ta 1.000’er adet üretirsin. Ultra Core hâlâ satın alınabilir ve üretilebilir de (**Military Grade Ammo I**, 30 dakikalık araştırma). Beş yeni cephane yalnızca üretimle elde edilir; her biri **Laser Ammo** ailesinden bir teknolojinin arkasındadır ve her biri bir alttaki cephaneden yapılır: **Siphon Battery II** (Siphon Battery’den), **Antimatter Battery I** (Siphon Battery II’den) ve **II** (Antimatter Battery I’den ve biraz [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)’dan), **Dark Matter Ammo I** (ham maddelerden ve bir Dark Matter’dan) ve **II** (Dark Matter Ammo I’den ve Dark Matter’dan). Bir üretim 1.000 adettir, 5 ile 15 dakika sürer ve bir adet yaklaşık değeri kadar tutar. [Cephane Yazıcısı](/wiki/03-Mechanics/Skylab.md) araştırdıktan sonra Ultra Core’u ve Experimental Fusion Core’u da üretir.
 
-**Kalkan delme**, salvolarının her vuruşu için hedefinin soğurmasından düşülür: kalkanlar, hedefin soğurması eksi delme kadarını alır (bkz. [Kalkan mekaniği](/wiki/03-Mechanics/Shields.md#shield-penetration)). Penetration Amp eşyaların ve bir dron formasyonu cephanenin delmesine eklenir, toplamın tamamı [bu sayfanın aşağısında](#shield-penetration-of-a-laser-hit) yer alır. %91 soğurmalı bir gemiye karşı (en iyi hücrelerle en iyi kalkan) x4 cephanenin %10’u, kalkanlara vuruşun %81’ini, gövdeye %19’unu bırakır; %20’lik Antimatter cephane ise kalkanlara %71’ını, gövdeye %29’ını bırakır. En çok, gövdesi kalkanına göre küçük olan gemilere karşı önem taşır; %91 soğurmalı çok büyük bir gemi ise ikisinde de aynı süre dayanır. Uzaylıların söz edilecek bir soğurma değeri yoktur (kalkanları bir vuruşun %80’ini alır, Deep Void’de %90’ını) ve delme bundan da düşülür.
+**Kalkan delme**, salvolarının her vuruşu için hedefinin soğurmasından düşülür: kalkanlar, hedefin soğurması eksi delme kadarını alır (bkz. [Kalkan mekaniği](/wiki/03-Mechanics/Shields.md#shield-penetration)). Penetration Amp eşyaların ve bir dron formasyonu cephanenin delmesine eklenir, toplamın tamamı [bu sayfanın aşağısında](#shield-penetration-of-a-laser-hit) yer alır. %91 soğurmalı bir gemiye karşı (en iyi hücrelerle en iyi kalkan) x4 cephanenin %10’u, kalkanlara vuruşun %81’ini, gövdeye %19’unu bırakır; %20’lik Antimatter cephane ise kalkanlara %71’ını, gövdeye %29’ını bırakır. En çok, gövdesi kalkanına göre küçük olan gemilere karşı önem taşır; %91 soğurmalı çok büyük bir gemi ise ikisinde de aynı süre dayanır. Uzaylıların söz edilecek bir soğurma değeri yoktur (kalkanları bir vuruşun %85’ini alır, Deep Void’de %90’ını) ve delme bundan da düşülür.
 
 ### Siphon Battery
 
@@ -220,14 +229,14 @@ Bunun hedefin kalkanlarına etkisi: her hücre, bir vuruşun **kalkanların ald�
 | Hiçbir bonus olmadan en iyi kalkan (%91) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
 | En iyi kalkan, Yücelmiş Demirhane bonusları (en yüksek değer) ve 44 Sezon Mağazası seviyesi (%109) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
 | En iyi kalkan, Yücelmiş Demirhane bonusları (en yüksek değer) ve sınırındaki Sezon Mağazası (%114,7) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| Herhangi bir uzaylı (%80) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
+| Herhangi bir uzaylı (%85) | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
 
 En iyi lazer her kalkan çekirdeğini, en iyi hücresiyle ya da hücresiz, boşaltır; üç Capacity hücreli bir Heavy Shield Core’u da (vuruşun tamamını gövde alır); en iyi kalkan her vuruşun %0’sını tutar (bonuslarla %12). Tek başına bir roket bir kalkanı asla boşaltmaz (en fazla %35), ama Stiletto ile (%60) bir Lancet III ya da Rivet III boşaltır.
 
 ### Bir Penetration Amp bir yuvaya değer mi? {#when-is-a-penetration-amp-worth-a-slot}
 
-**Penetration Amp soğurmaya karşı koyar ve soğurma ne kadar yüksekse o kadar işe yarar: yaklaşık %108 soğurmalı (Sezon Mağazası, Demirhane ve Rampart donanım düzenleri) küçük gövdeli bir gemiye karşı Penetration donanımı, en iyi sade donanımdan yaklaşık 12 kat hızlı öldürür; hiçbir bonus olmadan en iyi kalkana (%91) karşı ise üç Penetration Amp ile öldürme süresi, aynı kademeden üç Crit Amp ile olandan yaklaşık %47 kısadır. Uzaylılara karşı Gemini ile Phantasm ya da Goombah üzerinde yaklaşık %21 kazandırır, Seeker, Bulwark ya da Crystalys üzerinde hiçbir şey kazandırmaz.**
+**Penetration Amp soğurmaya karşı koyar ve soğurma ne kadar yüksekse o kadar işe yarar: yaklaşık %108 soğurmalı (Sezon Mağazası, Demirhane ve Rampart donanım düzenleri) küçük gövdeli bir gemiye karşı Penetration donanımı, en iyi sade donanımdan yaklaşık 14 kat hızlı öldürür; hiçbir bonus olmadan en iyi kalkana (%91) karşı ise üç Penetration Amp ile öldürme süresi, aynı kademeden üç Crit Amp ile olandan yaklaşık %53 kısadır. Uzaylılara karşı Gemini ile Phantasm ya da Goombah üzerinde yaklaşık %25–30 (Gemini olmadan %8–12) kazandırır, Seeker, Bulwark ya da Crystalys üzerinde hiçbir şey kazandırmaz.**
 
-- **Hasar eklemez.** Bir Helios Beam üzerinde üç Penetration Amp IV salvo başına 158 hasar eder (x1 cephane, hasar aralığının ve kritiklerin ortalaması), üç Damage Amp IV 342, üç Crit Amp IV 416 eder: birincinin yarısı, ikincinin üçte birinden pek fazla değil. Geri kazandırdığı şey kalkanın payıdır, bu yüzden en çok gövdenin kalkanına göre küçük ve soğurmanın yüksek olduğu yerde karşılığını verir; hiçbir bonus olmadan en iyi kalkana sahip, büyük gövdesi daha uzun dayanan bir Wraith ya da Ironclad gemisine karşı %32’ye kadar kazandırır, kalkanları bonuslarla %100’ü aşmış bir Ironclad ise yine en iyi sade bir Crit setiyle karşılanır.
-- **Uzaylılar.** Kalkanları bir vuruşun %80’ini alır (Deep Void yaratıklarında %90’ını), senin delmen düşülür; en iyi lazer (%97) onları bütünüyle deler, bu yüzden onlarda da işe yarar: Penetration Amp, Gemini taktığında Phantasm ya da Goombah karşısında en iyi donanımda yer alır (yaklaşık %21 kazandırır). Seeker, Bulwark ya da Crystalys karşısında aynı kademeden Crit Amp seti aynı hızda ya da daha hızlı öldürür.
+- **Hasar eklemez.** Bir Helios Beam üzerinde üç Penetration Amp IV salvo başına 158 hasar eder (x1 cephane, hasar aralığının ve kritiklerin ortalaması), üç Damage Amp IV 342, üç Crit Amp IV 372 eder: birincinin yarısından az, ikincinin beşte ikisinden pek fazla değil. Geri kazandırdığı şey kalkanın payıdır, bu yüzden en çok gövdenin kalkanına göre küçük ve soğurmanın yüksek olduğu yerde karşılığını verir; hiçbir bonus olmadan en iyi kalkana sahip, büyük gövdesi daha uzun dayanan bir Wraith ya da Ironclad gemisine karşı %50’ye kadar kazandırır, kalkanları bonuslarla %100’ü aşmış bir Ironclad ise yine en iyi sade bir Crit setiyle karşılanır.
+- **Uzaylılar.** Kalkanları bir vuruşun %85’ini alır (Deep Void yaratıklarında %90’ını), senin delmen düşülür; en iyi lazer (%97) onları bütünüyle deler, bu yüzden onlarda da işe yarar: Penetration Amp, Phantasm ya da Goombah karşısında en iyi donanımda yer alır (yaklaşık %8–12, Gemini taktığında yaklaşık %25–30 kazandırır). Seeker, Bulwark ya da Crystalys karşısında aynı kademeden Crit Amp seti aynı hızda ya da daha hızlı öldürür.
 - **Maliyeti.** Her Penetration Amp IV, her IV. kademe amfi gibi, 4 Dark Matter Plate (20 Dark Matter) ister; bu yüzden 52 amfinin hepsini takan bir Wraith gemisi 208 plaka, 1.040 Dark Matter gerektirir.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # Az Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ Az első kettőben néhány másodperc múlva visszatérsz (alapból 3), így a 
 
 ## Last Ship Flying
 
-Tizenhat pilóta száll le egy nagy térkép, a **Tágas térség** szélén, és addig harcolnak, amíg egy marad. **Mindenki ugyanazt a standard hajót repüli**, egy Protost egy gyenge Quantum Laser I-gyel és pajzs nélkül, így a saját hajód és felszerelésed hátramarad (a pilótád fejlődése azért számít). Az alábbi számok kezdőértékek, és változhatnak.
+Tizenhat pilóta száll le egy nagy térkép, a **Tágas térség** szélén, és addig harcolnak, amíg egy marad. **Mindenki ugyanazt a standard hajót repüli**, egy Protost egy gyenge Quantum Laser I-gyel és pajzs nélkül, így a saját hajód és felszerelésed hátramarad (a pilótád fejlődése azért számít, a hajókészletet kivéve). Az alábbi számok kezdőértékek, és változhatnak.
 
 - **Leszállás.** Körülbelül 60 másodperc, a **fegyverek biztosítva** vannak, amíg a gyűrű első szakasza be nem zárult.
 - **Tárolók.** Körülbelül 120 fekszik a térképen: **Közönséges**, **Ritka** és **Epikus**, a jobbakban jobb tárgyakkal. Repülj egy közelébe, és **vedd fel** (vagy nyomd meg a billentyűjét): minden benne lévő tárgy **azonnal felkerül** egy szabad helyre, vagy egy ugyanolyan fajtájú gyengébb tárgy helyére, és a doboz megmondja, mi változott. Ami sehová sem illik, a dobozban marad.

@@ -44,6 +44,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -51,10 +55,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -103,16 +109,16 @@ The Shop sells the four Common rockets, one kind at a time, and after them Flare
 
 ## Against the aliens
 
-The rockets it takes to kill one alien, one kind of rocket after the other, every rocket rolling the average of its range (Alpha; Beta and Gamma aliens are 1.5 and 2 times as strong). A blast counts as the ship it bursts beside takes it, a little short of the centre (93 to 96% of the centre damage). An alien's shield takes 80% of a hit, less the rocket's shield penetration. At the lowest roll a kill takes up to 15% more rockets than the table says (a Lancet I needs 48 for a Goombah, not 43), at the best roll up to 13% fewer (39). A Rivet II, a Lancet III and a Rivet III kill a Phantasm in one hit at any roll; a Rivet I needs two on a roll of 2,600 or more, and three below that.
+The rockets it takes to kill one alien, one kind of rocket after the other, every rocket rolling the average of its range (Alpha; Beta and Gamma aliens are 1.5 and 2 times as strong). A blast counts as the ship it bursts beside takes it, a little short of the centre (93 to 96% of the centre damage). An alien's shield takes 85% of a hit, less the rocket's shield penetration. At the lowest roll a kill takes up to 15% more rockets than the table says (a Lancet I needs 48 for a Goombah, not 43), at the best roll up to 13% fewer (39). A Rivet II, a Lancet III and a Rivet III kill a Phantasm in one hit at any roll; a Rivet I needs two on a roll of 2,600 or more, and three below that.
 
 | Rockets to kill | Seeker (1,600) | Phantasm (5,200) | Bulwark (26,000) | Goombah (80,000) | Crystalys (416,000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -121,7 +127,7 @@ The rockets it takes to kill one alien, one kind of rocket after the other, ever
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - The **Common** single-target rockets kill a Seeker in one hit at any roll and a Phantasm in three (a Lancet I needs a fourth on its lowest roll); they are the everyday rockets of the first sectors. The **Rare** ones are for the Bulwark and the Goombah: seven Lancet II rockets take a Bulwark in about 20 seconds of timer. The **Epic** single-target ones kill a Goombah in eight (Rivet III) to eleven (Lancet III). The blasts are worth their price when several aliens are close together: a Scatter III bursting over a pack of five Phantasms (all within 250 units of the one you aimed at) deals about 32,000 damage across the pack in one cast.
-- A kill by rockets alone is a real spend, not a way to get rich: a Common single-target rocket costs between 9% (a Rivet I on a Phantasm) and 47% (a Lancet I on a Crystalys) of what the kill pays (Credits, and Thulium at 200 Credits each), and the Rare blasts on the strongest alien cost more than the kill pays (an Ember II on a Crystalys: 135%). Killing the **Crystalys** with one kind alone takes 40 to 169 rockets and two to eight minutes of timer; a full stack of 500 Epic rockets is enough for six to twelve of them. The strongest alien needs a plan: your lasers on x2 ammo, a mid-tier rocket every 3 seconds from the first second, and the big rockets below as the burst.
+- A kill by rockets alone is a real spend, not a way to get rich: a Common single-target rocket costs between 19% (a Rivet I on a Phantasm) and 47% (a Lancet I on a Crystalys) of what the kill pays (Credits, and Thulium at 200 Credits each), and the Rare blasts on the strongest alien cost more than the kill pays (an Ember II on a Crystalys: 135%). Killing the **Crystalys** with one kind alone takes 40 to 169 rockets and two to eight minutes of timer; a full stack of 500 Epic rockets is enough for six to twelve of them. The strongest alien needs a plan: your lasers on x2 ammo, a mid-tier rocket every 3 seconds from the first second, and the big rockets below as the burst.
 - The pay of a kill is the same however it was made (see [the Crystalys](/wiki/04-Aliens/Crystalys.md) for the biggest), so a rocket kill is worth it when it saves you time and costs less than it pays.
 - **Aliens fire rockets too.** The Pirate Boss and the Dormant Force and Pulses of the [swarms](/wiki/05-Swarms/Swarms.md) and the Siege Wardens of the [clans](/wiki/03-Mechanics/Clans.md#clan-wardens) launch straight Rivet rockets at the pilot who attacked them, on timers of their own (5 seconds for the swarms, 8 to 24 for the Siege Wardens) that your formation does not change. **An alien's rocket does not roll and does not use the ranges above**: it deals a fixed 2,500 (Rivet I), 5,000 (Rivet II) or 7,500 (Rivet III), more in Beta and Gamma, where aliens are 1.5 and 2 times as strong (a Clan Warden's rocket is the same in every world). A ship that keeps moving sidesteps them. The swarms' bosses also drop rockets in their boxes.
 

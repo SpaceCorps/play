@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Excavatrice géante -->
 # Excavatrice géante {#giant-excavator}
 
@@ -97,7 +97,7 @@ Une série attire des **Slumbering Voids**, des chasseurs de la civilisation per
 
 <!-- excavator-voids:end -->
 
-- **Un Void est un canon de verre.** Son bouclier est grand mais absorbe {{guide:vitals.absorbance@Slumbering Void}} d’un coup, si bien que la coque derrière lui est partie après quelques fois sa taille en dégâts, et bien plus tôt avec de la pénétration de bouclier. Quatre pilotes sans pénétration de bouclier, ou deux avec un bon équipement, tiennent une série en Alpha ; Bêta et Gamma demandent de plus grands groupes, comme pour tout alien.
+- **Un Void est un canon de verre.** Son bouclier est grand mais absorbe {{guide:vitals.absorbance@Slumbering Void}} d’un coup, si bien que la coque derrière lui est partie après quelques fois sa taille en dégâts, et bien plus tôt avec de la pénétration de bouclier. Cinq pilotes sans pénétration de bouclier, ou deux avec un bon équipement, tiennent une série en Alpha ; Bêta et Gamma demandent de plus grands groupes, comme pour tout alien.
 - **Une occultation ne défend pas le site.** Les Voids ne voient pas les vaisseaux occultés, donc un pilote qui se cache ne les éloigne pas de l’excavatrice ; et un pilote qui s’abrite dans un anneau de porte ne peut pas être atteint et ne compte pas non plus.
 - **Chaque Void paie,** selon les dégâts que vous lui avez infligés, et lâche une caisse ([comment paie l’élimination d’un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Leurs éliminations s’ajoutent à vos points PvE de grade comme celles d’un vaisseau d’essaim.
 

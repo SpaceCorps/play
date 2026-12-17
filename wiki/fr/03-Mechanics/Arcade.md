@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # L’Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ Dans les deux premiers, vous revenez après quelques secondes (3 par défaut), d
 
 ## Last Ship Flying
 
-Seize pilotes atterrissent au bord d’une grande carte, **Grande étendue**, et se battent jusqu’à ce qu’il n’en reste qu’un. **Tout le monde pilote le même vaisseau standard**, un Protos avec un faible Quantum Laser I et sans bouclier, donc votre propre vaisseau et votre équipement restent à l’arrière (la progression de votre pilote compte quand même). Les chiffres ci-dessous sont des valeurs de départ et peuvent changer.
+Seize pilotes atterrissent au bord d’une grande carte, **Grande étendue**, et se battent jusqu’à ce qu’il n’en reste qu’un. **Tout le monde pilote le même vaisseau standard**, un Protos avec un faible Quantum Laser I et sans bouclier, donc votre propre vaisseau et votre équipement restent à l’arrière (la progression de votre pilote compte quand même, sauf le kit de vaisseau). Les chiffres ci-dessous sont des valeurs de départ et peuvent changer.
 
 - **Atterrissage.** Environ 60 secondes, avec les **armes verrouillées** jusqu’à ce que la première étape de l’anneau se soit refermée.
 - **Conteneurs.** Environ 120 sont répartis sur la carte : **Communs**, **Rares** et **Épiques**, avec de meilleurs objets dans les meilleurs. Volez près de l’un d’eux et **prenez-le** (ou appuyez sur sa touche) : chaque objet qu’il contient est **monté tout de suite** dans un emplacement libre, ou à la place d’un objet plus faible du même genre, et la boîte dit ce qui a changé. Ce qui ne va nulle part reste dans la boîte.

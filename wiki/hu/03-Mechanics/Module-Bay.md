@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Modultér -->
 # Modultér {#module-bay}
 
@@ -64,9 +64,9 @@ A szabad moduljaid a rács mellett sorakoznak.
 
 A modul csak olyan nyitott cellákra fér, amelyeket más modul nem fed le. A játék pirossal mutatja, hol nem állhat. Egy beszerelt modulra kattintva a **Áthelyezés** vagy a **Kivétel** gombot használhatod.
 
-Egy modul egyszerre csak egy rácsban állhat. Ha másik hajótípuson használnád, előbb vedd ki. Egy modulból annyi példányt szerelhetsz be, amennyi van és amennyi elfér, mindegyik teljes értékkel. A tranzittárolóban lévő modul nem szerelhető be. A Hangár leltárában a rácsban álló modul rácsjelet visel. Amíg ott áll, nem dobható el, nem használható fel a Kovácsműhelyben végzett összevonáshoz, és nem tehető a tranzittárolóba.
+Egy modul egyszerre csak egy rácsban állhat. Ha másik hajótípuson használnád, előbb vedd ki. Egy modulból annyi példányt szerelhetsz be, amennyi van és amennyi elfér, de ha egy modul példányai együtt +20 % fölé mennek, minden további kevesebbet számít (lásd: [Egy modul sok példánya](#many-copies)). A tranzittárolóban lévő modul nem szerelhető be. A Hangár leltárában a rácsban álló modul rácsjelet visel. Amíg ott áll, nem dobható el, nem használható fel a Kovácsműhelyben végzett összevonáshoz, és nem tehető a tranzittárolóba.
 
-## A tizenöt modul {#the-fifteen-modules}
+## A tizennégy modul {#the-fourteen-modules}
 
 Négyféle modul van: **Hajótest**, **Fegyver**, **Hajtómű** és **Relé**. Minden modulnak alakja van. A bónusza a cellánkénti bónusz, szorozva a cellák számával és az alak szorzójával. A nehezen illeszthető alakokat nehezebb elhelyezni, és nagyobb a szorzójuk.
 
@@ -79,16 +79,28 @@ Négyféle modul van: **Hajótest**, **Fegyver**, **Hajtómű** és **Relé**. M
 | Focus Lens | Fegyver | L (4) | 1,35 | +1,5 % lézersebzés |
 | Crit Coil | Fegyver | S (4) | 1,5 | +1 % kritikus esély |
 | Penetrator | Fegyver | Vonal (3) | 1,15 | +1,5 % pajzsáthatolás |
-| Ion Coupler | Fegyver | Dominó (2) | 1,1 | a lézersebzés 3 %-a ionsebzésként |
 | Drive Line | Hajtómű | Vonal (3) | 1,15 | +2 % sebesség |
 | Loop Engine | Hajtómű | T (4) | 1,4 | -2 % képességek újratöltési ideje |
 | Evasion Fin | Hajtómű | Sarok (3) | 1,2 | +0,8 % kitérés |
 | Flux Cell | Relé | O (4) | 1,25 | +8 legnagyobb Flux |
 | Mender | Relé | S (4) | 1,5 | +4 % nyújtott gyógyítás |
 | Regen Coil | Relé | Dominó (2) | 1,1 | +0,3 Flux másodpercenként |
-| Aura Bar | Relé | I (4) | 1,25 | a csoportod másodpercenként 0,25 % pajzsot tölt vissza |
+| Aura Bar | Relé | I (4) | 1,25 | a csoportod 800 egységen belüli hajói másodpercenként 0,25 % pajzsot töltenek vissza |
 
 Egy Plating Bar például 2 % x 4 x 1,25 = 10 % legnagyobb hajótestet ad. A rács melletti **Hatások** lista mindent összead, ami be van szerelve.
+
+Az **Aura Bar** csoportmodul. A csoportod minden hajója, amely 800 egységen belül van a te hajódtól (a tiéd is), másodpercenként visszatölti saját legnagyobb pajzsának ennyi részét, harc közben is. Egy hajó Aura Barjai összeadódnak, a különböző pilóták aurái viszont nem: egy hajó csak a hatósugarában lévő legerősebb aurát kapja, így tíz Aura Barral rendelkező pilóta egy csoportnak egy aurát ad, nem tízet. Minden további Aura Bar is ad még hozzá, de egyre kevesebbet: az első másodpercenkénti 2,5 % teljes egészében számít, abból, ami másodpercenként 2,5 % és 5 % között van, 50 % számít, abból pedig, ami másodpercenként 5 % felett van, 25 %. A teli sor bónusza ez előtt számít bele, így a teli sor továbbra is megéri. Ugyanez igaz az Arena- és Ranked-meccsekben, ahol a csapatában egyedül álló hajó is megkapja a saját auráját.
+
+## Egy modul sok példánya {#many-copies}
+
+Egy modul példányai **+20 %**-ig teljes értékkel számítanak (kritikus esélynél és kitérésnél 20 pont). Ez az összes példány összege a cellák, az alakszorzó, a teli sorok és a Kovácsműhely után. +20 % fölött minden további példány egyre kevesebbet ad, és az összeg legfeljebb **+30 %**. A csökkentés ugyanígy, a nagysága szerint számít: a Loop Engine újratöltési idő csökkentése soha nem megy -30 % alá.
+
+Például négy Plating Bar összesen +40 % legnagyobb hajótestet ad, a hajód viszont +28,6 %-ot kap. Akárhányat szerelsz be, az összeg soha nem lépi túl a +30 %-ot.
+
+- A rács melletti **Hatások** lista azt a számot mutatja, amit a hajód valóban kap. Egy sor végén „(korlátozott)” áll, ha mögötte egy modul példányai +20 % fölött vannak.
+- A különböző modulok továbbra is összeadódnak. A pajzskapacitás az egyetlen bónusz, amelyet két modul ad (Shield Block és Shield Pip), így együtt majdnem +60 %-ot érhetnek el.
+- A Flux Cell és a Regen Coil Flux-mennyiséget ad, ezért a hajó saját alapjához mérjük: a Flux Cellnél 100 Flux plusz a hajótípus bónusza (egy Wraith-nél 125), a Regen Coilnál másodpercenként 2 Flux. Az alap +20 %-áig az összeg teljes értékkel számít, és legfeljebb az alap +30 %-át éri el; amit a pilótád attribútumai adnak, az ezen felül jön. Egyetlen Flux Cell egy Wraithen (+40 Flux) is már csak +33,7 Fluxnak számít.
+- Az Aura Bar saját sebességet ad, és erre a szabályra nem vonatkozik.
 
 ## Teli sorok {#full-rows}
 
@@ -96,9 +108,10 @@ Egy sor akkor **teli**, ha a sziklákat leszámítva minden celláját modul fed
 
 - A teli sor minden benne lévő modulnak **+10 %** bónuszt ad.
 - Ha a teli sor minden modulja egyfajta, helyette **+20 %** bónuszt ad.
+- A sziklát tartalmazó teli sor ennek csak a **felét** adja: **+5 %** bónuszt, vagy **+10 %** bónuszt, ha minden modulja egyfajta. Egy szikla vagy több, ugyanaz a fele.
 - A több teli sorban fekvő modul ezek közül a legjobbat kapja, egyszer.
 
-A fenti Plating Bar egy hajótestmodulokból álló teli sorban 12 % legnagyobb hajótestet ad.
+A fenti Plating Bar egy hajótestmodulokból álló, sziklamentes teli sorban 12 % legnagyobb hajótestet ad. Sziklát tartalmazó teli sorban 11 %-ot.
 
 ## Játékstílus {#play-style}
 

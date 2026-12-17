@@ -95,7 +95,7 @@ A run draws **Slumbering Voids**, hunters of the lost civilisation that fly in f
 
 <!-- excavator-voids:end -->
 
-- **A Void is a glass cannon.** Its shield is large but takes {{guide:vitals.absorbance@Slumbering Void}} of a hit, so the hull behind it is gone after a few times its size in damage, and much sooner with shield penetration. Four pilots with no shield penetration, or two with a good build, hold a run in Alpha; Beta and Gamma need larger groups, as for every alien.
+- **A Void is a glass cannon.** Its shield is large but takes {{guide:vitals.absorbance@Slumbering Void}} of a hit, so the hull behind it is gone after a few times its size in damage, and much sooner with shield penetration. Five pilots with no shield penetration, or two with a good build, hold a run in Alpha; Beta and Gamma need larger groups, as for every alien.
 - **A cloak is no defence of the site.** The Voids do not see cloaked ships, so a pilot who hides does not keep them from the excavator; and a pilot who shelters in a gate ring cannot be reached and does not count either.
 - **Every Void pays,** by the damage you did to it, and drops a box ([how a boss kill pays](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Their kills add to your PvE ranking points like a swarm ship's.
 

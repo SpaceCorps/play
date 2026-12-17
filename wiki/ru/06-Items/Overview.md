@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 115842cfacf12619 -->
+<!-- wiki-i18n source: 1f37c402bccfda87 -->
 <!-- wiki-i18n title: Обзор -->
 # Обзор предметов {#items-overview}
 
@@ -23,38 +23,49 @@
 
 На закрытой карточке есть кнопка **Открыть исследования**, которая открывает вид «Исследования» вашей Skylab с выбранной технологией. Материалы и цена на карточке по-прежнему видны, так что можно планировать, а закрытые рецепты стоят в своей категории последними. Extra Slots CPU ждут и предыдущую ступень: на карточке Extra Slots CPU II сказано сначала установить Extra Slots CPU I, а карточка III требует II.
 
-Лучшие лазерные усилители, ступени II–IV ячеек щита и ускорителей, ступени II и III двигателей и адаптивных ядер, а также Heavy Shield Core не продаются. Каждый из них создаётся в Сборочном цехе из детали ступенью ниже (Heavy Shield Core из Basic Shield Core, Engine III из Engine II, Adaptive Core II из Adaptive Core I, Impulse Thruster III из Impulse Thruster II), плюс немного Thulium, добыча с пришельцев и пластины (пластины Velkonite из Кузницы вашего Skylab, а для последней ступени — 4 Dark Matter Plate). Деталь должна быть свободной в вашем инвентаре: сначала снимите её с корабля и извлеките из лазера, щита, двигателя или адаптивного ядра (если деталь — щит, двигатель или адаптивное ядро, в ней не должно быть собственных ячеек или ускорителей), а также из транспортного тайника. **Новый предмет сохраняет [уровень зачарования](/wiki/06-Items/Overview.md#item-enchants) и бонусы детали, которую расходует** (Резонирующий Damage Amp III с двумя бонусами даёт Резонирующий Damage Amp IV с теми же двумя бонусами). Какая копия пойдёт в дело, решаете вы: карточка рецепта в Сборочном цехе показывает ваши копии, когда они различаются, и сначала спрашивает подтверждение, прежде чем использовать копию выше Стандартного. Если вы не выберете, первыми расходуются копии с самым низким уровнем зачарования, так что копии высшего уровня остаются (среди копий одного уровня первой уходит самая старая, независимо от их бонусов). Всё правило описано на странице [Кузница](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly).
+Лучшие лазерные усилители, ступени II–V ячеек щита и ускорителей, ступени II–IV двигателей и адаптивных ядер, а также Heavy Shield Core не продаются. Каждый из них создаётся в Сборочном цехе из детали ступенью ниже (Heavy Shield Core из Basic Shield Core, Engine III из Engine II, Adaptive Core II из Adaptive Core I, Impulse Thruster III из Impulse Thruster II), плюс немного Thulium, добыча с пришельцев и пластины (пластины Velkonite из Кузницы вашего Skylab, а для последней ступени — 4 Dark Matter Plate). Деталь должна быть свободной в вашем инвентаре: сначала снимите её с корабля и извлеките из лазера, щита, двигателя или адаптивного ядра (если деталь — щит, двигатель или адаптивное ядро, в ней не должно быть собственных ячеек или ускорителей), а также из транспортного тайника. **Новый предмет сохраняет [уровень зачарования](/wiki/06-Items/Overview.md#item-enchants) и бонусы детали, которую расходует** (Резонирующий Damage Amp III с двумя бонусами даёт Резонирующий Damage Amp IV с теми же двумя бонусами). Какая копия пойдёт в дело, решаете вы: карточка рецепта в Сборочном цехе показывает ваши копии, когда они различаются, и сначала спрашивает подтверждение, прежде чем использовать копию выше Стандартного. Если вы не выберете, первыми расходуются копии с самым низким уровнем зачарования, так что копии высшего уровня остаются (среди копий одного уровня первой уходит самая старая, независимо от их бонусов). Всё правило описано на странице [Кузница](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly).
 
 | Улучшение | Расходует | Thulium | Материалы | Время |
 | :--- | :--- | :---: | :--- | :---: |
 | **Damage Amp II** | 1 Damage Amp I | 500 | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 с |
 | **Damage Amp III** | 1 Damage Amp II | 2 000 | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 с |
 | **Damage Amp IV** | 1 Damage Amp III | 2 400 | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 60 с |
+| **Damage Amp V** | 1 Damage Amp IV | 70 000 | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite | 3600 с |
 | **Crit Amp II** | 1 Crit Amp I | 500 | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 с |
 | **Crit Amp III** | 1 Crit Amp II | 2 000 | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 с |
 | **Crit Amp IV** | 1 Crit Amp III | 2 400 | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 60 с |
+| **Crit Amp V** | 1 Crit Amp IV | 70 000 | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite | 3600 с |
 | **Penetration Amp II** | 1 Penetration Amp I | 500 | 20 Daraxium, 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 с |
 | **Penetration Amp III** | 1 Penetration Amp II | 2 000 | 30 Nyxite, 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate | 60 с |
 | **Penetration Amp IV** | 1 Penetration Amp III | 2 400 | 40 Quorvium, 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Penetration Amp V** | 1 Penetration Amp IV | 70 000 | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium | 3600 с |
 | **Capacity Shield Cell II** | 1 Capacity Shield Cell I | 2 000 | 20 Cataclysite, 8 Reinforced Hull Plate, 50 Ship Fragment, 4 Velkonite Reinforced Plate | 60 с |
 | **Capacity Shield Cell III** | 1 Capacity Shield Cell II | 3 000 | 25 Cataclysite, 10 Reinforced Hull Plate, 50 Ship Fragment, 2 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Capacity Shield Cell IV** | 1 Capacity Shield Cell III | 5 000 | 30 Cataclysite, 12 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Capacity Shield Cell V** | 1 Capacity Shield Cell IV | 140 000 | 4 Void Plate, 1 Abyssal Core, 4 Revenant Ash, 20 Dark Matter, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite | 3600 с |
 | **Absorption Shield Cell II** | 1 Absorption Shield Cell I | 2 000 | 20 Cataclysite, 8 Reinforced Hull Plate, 50 Ship Fragment, 4 Velkonite Reinforced Plate | 60 с |
 | **Absorption Shield Cell III** | 1 Absorption Shield Cell II | 3 000 | 25 Cataclysite, 10 Reinforced Hull Plate, 50 Ship Fragment, 2 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Absorption Shield Cell IV** | 1 Absorption Shield Cell III | 5 000 | 30 Cataclysite, 12 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Absorption Shield Cell V** | 1 Absorption Shield Cell IV | 140 000 | 4 Void Plate, 1 Abyssal Core, 4 Revenant Ash, 20 Dark Matter, 150 Ship Fragment, 56 Reinforced Hull Plate, 12 Power Core, 80 Cataclysite | 3600 с |
 | **Impulse Thruster II** | 1 Impulse Thruster I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Impulse Thruster III** | 1 Impulse Thruster II | 3 000 | 80 Ship Fragment, 4 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Impulse Thruster IV** | 1 Impulse Thruster III | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Impulse Thruster V** | 1 Impulse Thruster IV | 90 000 | 3 Void Plate, 1 Abyssal Core, 2 Shade Mask, 15 Dark Matter, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core | 3600 с |
 | **Momentum Thruster II** | 1 Momentum Thruster I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Momentum Thruster III** | 1 Momentum Thruster II | 3 000 | 80 Ship Fragment, 4 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Momentum Thruster IV** | 1 Momentum Thruster III | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Momentum Thruster V** | 1 Momentum Thruster IV | 90 000 | 3 Void Plate, 1 Abyssal Core, 2 Shade Mask, 15 Dark Matter, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core | 3600 с |
 | **Heavy Shield Core** | 1 Basic Shield Core | 4 000 | 30 Cataclysite, 12 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Void Aegis Core** | 1 Heavy Shield Core | 180 000 | 6 Void Plate, 1 Abyssal Core, 5 Revenant Ash, 30 Dark Matter, 300 Ship Fragment, 84 Reinforced Hull Plate, 20 Power Core, 100 Cataclysite | 7200 с |
 | **Engine II** | 1 Engine I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Engine III** | 1 Engine II | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Engine IV** | 1 Engine III | 180 000 | 6 Void Plate, 1 Abyssal Core, 3 Lurker Fang, 30 Dark Matter, 300 Ship Fragment, 56 Reinforced Hull Plate, 30 Power Core | 7200 с |
 | **Adaptive Core II** | 1 Adaptive Core I | 2 000 | 60 Ship Fragment, 1 Power Core, 4 Velkonite Reinforced Plate | 60 с |
 | **Adaptive Core III** | 1 Adaptive Core II | 4 000 | 110 Ship Fragment, 5 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate | 90 с |
+| **Adaptive Core IV** | 1 Adaptive Core III | 140 000 | 4 Void Plate, 1 Abyssal Core, 2 Shade Mask, 20 Dark Matter, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core | 3600 с |
 | **Hull Plating II** | 1 Hull Plating I | 2 500 | 150 Ship Fragment, 20 Reinforced Hull Plate, 6 Power Core, 5 Dark Matter Plate | 300 с |
 | **Hull Plating III** | 1 Hull Plating II | 4 000 | 300 Ship Fragment, 40 Reinforced Hull Plate, 12 Power Core, 1 Ancient Control Unit, 8 Dark Matter Plate | 600 с |
+| **Hull Plating IV** | 1 Hull Plating III | 90 000 | 5 Void Plate, 1 Abyssal Core, 2 Leviathan Scale, 20 Dark Matter, 400 Ship Fragment, 140 Reinforced Hull Plate, 30 Power Core | 7200 с |
 
 В среднем с Goombah выпадает 4 Cataclysite, 3,25 Ship Fragment, 0,6 Reinforced Hull Plate и 0,25 Power Core, так что на добычу для Damage Amp IV или Crit Amp IV нужно около 8 Goombah, для ячейки — около 16 (ступень II), 17 (III) или 20 (IV), для Heavy Shield Core — около 20; для ускорителя — около 19 (ступень II), 25 (III) или 34 (IV), для Engine II или Adaptive Core II — около 19, для Engine III или Adaptive Core III — около 34. С Bulwark выпадает 2 Cataclysite, 2 Ship Fragment и 0,3 Reinforced Hull Plate, но Power Core не выпадает. Для Damage Amp или Crit Amp ступени II или III нужно около 16 Goombah, а для Penetration Amp столько же, кроме 40 Quorvium, около 14 (Daraxium и Nyxite выпадают с Seeker, Phantasm и Bulwark).
 
@@ -96,7 +107,7 @@
 | 5. **Вознесённый** | 4 | +9–15% | 0,01% |
 
 - Товары магазина всегда стандартные. Снаряжение, которое вы создаёте в Сборочном цехе, получает уровень, когда вы его забираете (колонка с шансами). Выше уровень повышается в [Кузнице](/wiki/06-Items/Forge.md), шаг за шагом; единственный другой путь — улучшение модуля в Сборочном цехе (Damage Amp IV, Crit Amp IV, ячейка щита или ускоритель ступени II–IV, Heavy Shield Core, Engine II и III, Adaptive Core II и III, Quantum Laser III, Starfire-III, Helios Beam), которое сохраняет уровень той детали, из которой сделано.
-- Предмет никогда не несёт больше бонусов, чем у него характеристик: у щита их четыре, у лазера три, у двигателя, Momentum Thruster или адаптивного ядра два, у Impulse Thruster, Crit Amp I, Repair Drone или брони корпуса один (у Impulse Thruster усиливать можно только фиксированную скорость: на его множитель x1,017–x1,03 Кузница бонус не выдаёт, он почти ничего бы не стоил), у более высоких усилителей крита два, у усилителей урона и ячеек щита три. Предел уровня — меньшее из этих двух чисел. У Penetration Amp одна характеристика, поэтому он несёт один бонус.
+- Предмет никогда не несёт больше бонусов, чем у него характеристик: у щита их четыре, у лазера три, у двигателя, Momentum Thruster или адаптивного ядра два, у Impulse Thruster, Crit Amp I, Repair Drone или брони корпуса один (у Impulse Thruster усиливать можно только фиксированную скорость: на его множитель x1,015–x1,03 Кузница бонус не выдаёт, он почти ничего бы не стоил), у более высоких усилителей крита два, у усилителей урона и ячеек щита три. Предел уровня — меньшее из этих двух чисел. У Penetration Amp одна характеристика, поэтому он несёт один бонус.
 - Каждый шаг [Кузницы](/wiki/06-Items/Forge.md#buffs-by-tier) всегда удаётся и пробуждает ещё одно гнездо в предмете, поэтому уровень вмещает не больше стольких бонусов (у предмета уровня «Резонирующий» два гнезда); бонус попадает в гнездо, когда вы настраиваете его с помощью Echo Shard или, с шансом 25% при каждом шаге, бесплатно.
 - Бонус **дальности** никогда не превышает +5% на любом уровне.
 - Бонусы остаются небольшими по сравнению со следующим предметом в линейке: Quantum Laser I с максимальными бонусами всё равно наносит меньше урона, чем Quantum Laser II без зачарования.

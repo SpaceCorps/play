@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: ロケット -->
 # ロケット {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Energetic Wall I -> Energetic Wall II
 
 ## エイリアンに対して {#against-the-aliens}
 
-エイリアン1体を倒すのに必要なロケットの数です。ロケットは種類ごとに、そのロケットだけを使った場合の数を示します。各ロケットは、範囲の平均を出すものとして数えています（Alpha の場合。Beta と Gamma のエイリアンは、それぞれ1.5倍と2倍の強さです）。爆発は、炸裂したそばの艦が受けるダメージで数えており、中心より少し手前の値です（中心のダメージの93～96%）。エイリアンのシールドは攻撃の80%を受け、そこからロケットのシールド貫通が差し引かれます。最小値のときは、撃破に必要なロケットが表より最大15%多く（Goombah には Lancet I が43発でなく48発）、最大値のときは最大13%少なく（39発）なります。Rivet II、Lancet III、Rivet III は、どの出目でも Phantasm を1発で倒せます。Rivet I は、出目が2,600以上なら2発、それ未満なら3発必要です。
+エイリアン1体を倒すのに必要なロケットの数です。ロケットは種類ごとに、そのロケットだけを使った場合の数を示します。各ロケットは、範囲の平均を出すものとして数えています（Alpha の場合。Beta と Gamma のエイリアンは、それぞれ1.5倍と2倍の強さです）。爆発は、炸裂したそばの艦が受けるダメージで数えており、中心より少し手前の値です（中心のダメージの93～96%）。エイリアンのシールドは攻撃の85%を受け、そこからロケットのシールド貫通が差し引かれます。最小値のときは、撃破に必要なロケットが表より最大15%多く（Goombah には Lancet I が43発でなく48発）、最大値のときは最大13%少なく（39発）なります。Rivet II、Lancet III、Rivet III は、どの出目でも Phantasm を1発で倒せます。Rivet I は、出目が2,600以上なら2発、それ未満なら3発必要です。
 
 | 撃破に必要なロケット数 | Seeker（1,600） | Phantasm（5,200） | Bulwark（26,000） | Goombah（80,000） | Crystalys（416,000） |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Energetic Wall I -> Energetic Wall II
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - **コモン**の単体ロケットは、どの出目でも Seeker を1発、Phantasm を3発で倒します（Lancet I は最小値の出目だと4発目が要ります）。最初のセクターで日常的に使うロケットです。**レア**は Bulwark と Goombah 向けで、Lancet II 7発（タイマーで約20秒）で Bulwark を倒せます。**エピック**の単体ロケットは、Goombah を8発（Rivet III）から11発（Lancet III）で倒します。爆発ロケットは、複数のエイリアンが近くに固まっているときに、価格に見合います。Scatter III が Phantasm 5体の群れ（すべて、狙ったターゲットから250ユニット以内）の上で炸裂すると、1回の発射で群れ全体に約32,000のダメージを与えます。
-- ロケットだけで倒すのは、本物の出費であって、稼ぐ手段ではありません。コモンの単体ロケットのコストは撃破報酬の9%（Phantasm に Rivet I）から47%（Crystalys に Lancet I）にのぼり（クレジットと、Thulium を1個200クレジットとして換算）、最強のエイリアンにレアの爆発ロケットを使うと、報酬より高くつきます（Crystalys に Ember II で135%）。**Crystalys** を1種類のロケットだけで倒すには40～169発が必要で、タイマーだけで2～8分かかります。エピックのロケット500発の1スタックがあれば、Crystalys 6～12体分になります。最強のエイリアンには作戦が必要です。x2 弾薬のレーザー、最初の1秒から3秒おきに撃つ中位のロケット、そして一撃として、下にある大型ロケットを組み合わせましょう。
+- ロケットだけで倒すのは、本物の出費であって、稼ぐ手段ではありません。コモンの単体ロケットのコストは撃破報酬の19%（Phantasm に Rivet I）から47%（Crystalys に Lancet I）にのぼり（クレジットと、Thulium を1個200クレジットとして換算）、最強のエイリアンにレアの爆発ロケットを使うと、報酬より高くつきます（Crystalys に Ember II で135%）。**Crystalys** を1種類のロケットだけで倒すには40～169発が必要で、タイマーだけで2～8分かかります。エピックのロケット500発の1スタックがあれば、Crystalys 6～12体分になります。最強のエイリアンには作戦が必要です。x2 弾薬のレーザー、最初の1秒から3秒おきに撃つ中位のロケット、そして一撃として、下にある大型ロケットを組み合わせましょう。
 - 撃破の報酬は、どの方法で倒しても同じです（最大のものは [Crystalys](/wiki/04-Aliens/Crystalys.md) を参照）。そのため、ロケットでの撃破が割に合うのは、時間を節約でき、かつコストが報酬より低いときです。
 - **エイリアンもロケットを撃ちます。** [群れ](/wiki/05-Swarms/Swarms.md)の Pirate Boss と Dormant Force、Pulse、そして[クラン](/wiki/03-Mechanics/Clans.md#clan-wardens)の Siege Warden は、自分を攻撃したパイロットに向けて、それぞれ独自のタイマー（群れは5秒、Siege Warden は8～24秒で、編成では変わりません）で直進の Rivet ロケットを撃ちます。**エイリアンのロケットは出目で変わらず、上の範囲も使いません**。固定で2,500（Rivet I）、5,000（Rivet II）、7,500（Rivet III）のダメージを与え、エイリアンが1.5倍、2倍の強さになる Beta と Gamma ではそれ以上になります（Clan Warden のロケットはどのワールドでも同じです）。動き続ける艦はかわせます。群れのボスは、コンテナにロケットもドロップします。
 

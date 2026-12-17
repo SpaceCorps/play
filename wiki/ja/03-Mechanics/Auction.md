@@ -16,7 +16,7 @@
 - オークションを使う（出品、購入、入札する）には**レベル5**が必要です。
 - 出品の価格は1ロットあたり、整数のクレジットか整数のThuliumで付けます（両方は不可）。そのアイテムの最低価格を下回ることはできません。**上限価格はありません。**
 - Thuliumでの価格は、クレジットでの最低価格を1,000で割って切り上げた額以上で、最低価格が1Thulium以上になるアイテムに限られます。レートの役割はそれだけです。**1 Thulium = 1,000クレジットは最低価格のための決まりで、為替レートではありません。**何も交換されず、価値も表示されず、クレジットとThuliumが合算されることもありません。
-- 出品できるのは107種類で、そのうち106種類はThuliumでも価格を付けられます。
+- 出品できるのは121種類で、そのうち120種類はThuliumでも価格を付けられます。
 - 出品期間は168 / 336 / 504時間から選べます。選択肢はどのレベルでも同じです。
 - **出品料**は、出品が続く24時間ごとに価格の0.25%で、最低でも50クレジットまたは1 Thuliumです。出品時に支払い、取り消しても返金されません。
 - レベル10からは、出品料は0.4%になります。
@@ -47,19 +47,19 @@
 
 | 種類 | 売れるアイテム | 数 |
 | :--- | :--- | ---: |
-| **レーザー** | Quantum Laser I, Quantum Laser II, Quantum Laser III, Starfire-III, Helios Beam | 5 |
-| **レーザーアンプ** | Damage Amp I, Crit Amp I, Penetration Amp I, Damage Amp II, Crit Amp II, Penetration Amp II, Damage Amp III, Crit Amp III, Penetration Amp III, Damage Amp IV, Crit Amp IV, Penetration Amp IV | 12 |
-| **シールドコア** | Light Shield Core, Basic Shield Core, Heavy Shield Core | 3 |
-| **エンジン** | Engine I, Engine II, Engine III | 3 |
-| **Adaptive Core** | Adaptive Core I, Adaptive Core II, Adaptive Core III | 3 |
-| **シールドセル** | Absorption Shield Cell I, Capacity Shield Cell I, Absorption Shield Cell II, Capacity Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell III, Absorption Shield Cell IV, Capacity Shield Cell IV | 8 |
-| **スラスター** | Impulse Thruster I, Momentum Thruster I, Impulse Thruster II, Momentum Thruster II, Impulse Thruster III, Momentum Thruster III, Impulse Thruster IV, Momentum Thruster IV | 8 |
+| **レーザー** | Quantum Laser I, Quantum Laser II, Quantum Laser III, Starfire-III, Helios Beam, Abyssal Lance | 6 |
+| **レーザーアンプ** | Damage Amp I, Crit Amp I, Penetration Amp I, Damage Amp II, Crit Amp II, Penetration Amp II, Damage Amp III, Crit Amp III, Penetration Amp III, Damage Amp IV, Crit Amp IV, Penetration Amp IV, Damage Amp V, Crit Amp V, Penetration Amp V | 15 |
+| **シールドコア** | Light Shield Core, Basic Shield Core, Heavy Shield Core, Void Aegis Core | 4 |
+| **エンジン** | Engine I, Engine II, Engine III, Engine IV | 4 |
+| **Adaptive Core** | Adaptive Core I, Adaptive Core II, Adaptive Core III, Adaptive Core IV | 4 |
+| **シールドセル** | Absorption Shield Cell I, Capacity Shield Cell I, Absorption Shield Cell II, Capacity Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell III, Absorption Shield Cell IV, Capacity Shield Cell IV, Absorption Shield Cell V, Capacity Shield Cell V | 10 |
+| **スラスター** | Impulse Thruster I, Momentum Thruster I, Impulse Thruster II, Momentum Thruster II, Impulse Thruster III, Momentum Thruster III, Impulse Thruster IV, Momentum Thruster IV, Impulse Thruster V, Momentum Thruster V | 10 |
 | **レーザー弾薬** | Standard Battery（100個単位）, Siphon Battery（10個単位）, Advanced Plasma（10個単位）, Siphon Battery II（10個単位）, Antimatter Battery I（10個単位）, Ultra Core（10個単位）, Dark Matter Ammo I（10個単位）, Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **ロケット** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **消耗品** | EMP Charge, Energetic Wall II | 2 |
-| **エクストラ** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 20 |
-| **船体装甲** | Hull Plating II, Hull Plating III | 2 |
-| **資源** | Cataclysite（100個単位）, Ship Fragment（100個単位）, Daraxium（100個単位）, Nyxite（100個単位）, Quorvium（10個単位）, Reinforced Hull Plate（10個単位）, Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate | 10 |
+| **エクストラ** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **船体装甲** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
+| **資源** | Cataclysite（100個単位）, Ship Fragment（100個単位）, Daraxium（100個単位）, Nyxite（100個単位）, Quorvium（10個単位）, Reinforced Hull Plate（10個単位）, Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
 <!-- market-kinds:end -->
 

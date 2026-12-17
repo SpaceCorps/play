@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
+<!-- wiki-i18n source: b54ac749ba42209f -->
 <!-- wiki-i18n title: Lasrar -->
 # Lasrar och ammunition {#lasers-ammo}
 
@@ -19,6 +19,7 @@ Quantum Laser II | laser, common | buy 80000 Credits | /wiki/06-Items/Lasers.md#
 Quantum Laser III | laser, rare | craft 1500 Thulium, 60 s | research 10800 s, 10800 science | 1 Quantum Laser II, 10 Ship Fragment, 3 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Starfire-III | laser, mythical | craft 100000 Credits, 1500 Thulium, 60 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Quantum Laser III, 15 Ship Fragment, 1 Reinforced Hull Plate, 8 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Helios Beam | laser, mythical | craft 2000 Thulium, 180 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Starfire-III, 4 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 50 Cataclysite, 18 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#lasers
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
 Damage Amp I | laser-amp, shoddy | buy 10000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
@@ -31,6 +32,9 @@ Penetration Amp III | laser-amp, rare | craft 2000 Thulium, 60 s | research 1080
 Damage Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Damage Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Crit Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp IV | laser-amp, epic | craft 2400 Thulium, 90 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Penetration Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 40 Quorvium, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Standard Battery | ammo, common | buy 5 Credits | /wiki/06-Items/Lasers.md#laser-ammunition
 Siphon Battery II | ammo, rare | craft 250 Thulium, 300 s, x1000 | research 3600 s, 3600 science | 1000 Siphon Battery | /wiki/06-Items/Lasers.md#siphon-battery
 Antimatter Battery I | ammo, rare | craft 100 Thulium, 600 s, x1000 | research 10800 s, 10800 science | 1000 Siphon Battery II | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
@@ -42,10 +46,10 @@ Experimental Fusion Core | ammo, epic | craft 9058 Credits, 1315 Thulium, 900 s,
 Antimatter Battery II | ammo, epic | craft 4740 Credits, 75 Thulium, 900 s, x1000 | research 28800 s, 28800 science | 1000 Antimatter Battery I, 3 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 Dark Matter Ammo II | ammo, epic | craft 200 Thulium, 900 s, x1000 | research 21600 s, 21600 science | 1000 Dark Matter Ammo I, 4 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 
-Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam
-Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV
-Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV
-Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV
+Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam => Abyssal Lance
+Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV => Damage Amp V
+Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV => Crit Amp V
+Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV => Penetration Amp V
 Standard Battery -> Advanced Plasma -> Ultra Core -> Experimental Fusion Core
 Dark Matter Ammo I => Dark Matter Ammo II
 Siphon Battery => Siphon Battery II => Antimatter Battery I => Antimatter Battery II
@@ -110,10 +114,12 @@ Montera dem direkt i en lasers plats för att förstärka dess egenskaper. Det f
 | **Damage Amp II** | Ovanlig | +20 | +5 % | +8 | Kan bara tillverkas |
 | **Damage Amp III** | Sällsynt | +30 | +6 % | +13 | Kan bara tillverkas |
 | **Damage Amp IV** | Episk | +45 | +7 % | +20 | Kan bara tillverkas |
-| **Crit Amp I** | Skral | +5 | +15 % | +0 | 15 000 krediter |
-| **Crit Amp II** | Ovanlig | +10 | +20 % | +14 | Kan bara tillverkas |
-| **Crit Amp III** | Sällsynt | +15 | +25 % | +24 | Kan bara tillverkas |
-| **Crit Amp IV** | Episk | +20 | +30 % | +44 | Kan bara tillverkas |
+| **Damage Amp V** | Evig | +60 | +8 % | +27 | Kan bara tillverkas |
+| **Crit Amp I** | Skral | +5 | +10 % | +0 | 15 000 krediter |
+| **Crit Amp II** | Ovanlig | +10 | +14 % | +14 | Kan bara tillverkas |
+| **Crit Amp III** | Sällsynt | +15 | +17 % | +24 | Kan bara tillverkas |
+| **Crit Amp IV** | Episk | +20 | +20 % | +44 | Kan bara tillverkas |
+| **Crit Amp V** | Evig | +25 | +23 % | +64 | Kan bara tillverkas |
 
 | Namn | Sällsynthet | Sköldgenomträngning | Kostnad |
 | :--- | :--- | :---: | :--- |
@@ -121,6 +127,7 @@ Montera dem direkt i en lasers plats för att förstärka dess egenskaper. Det f
 | **Penetration Amp II** | Ovanlig | +15 % | Kan bara tillverkas |
 | **Penetration Amp III** | Sällsynt | +20 % | Kan bara tillverkas |
 | **Penetration Amp IV** | Episk | +25 % | Kan bara tillverkas |
+| **Penetration Amp V** | Evig | +30 % | Kan bara tillverkas |
 
 **Bara den första nivån i varje serie säljs**, i butiken. De andra tre tillverkas i [Monteringen](/wiki/06-Items/Overview.md#upgrading-modules) av förstärkaren på nivån under, när du har forskat fram deras teknologi i Skylab ([Forskning](/wiki/03-Mechanics/Research.md)). Varje steg kräver Thulium, utomjordingarnas byte och plåtar (Velkonite Reinforced Plates från din Skylab för nivå II och III, 4 Dark Matter Plates och en Ancient Control Unit för nivå IV), och den nya förstärkaren behåller förtrollningsnivån och bonusarna hos den förstärkare den förbrukar ([Modulupgraderingar i Monteringen](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)). Penetration-stegen lägger till en kristalllins. Varje förstärkare av nivå IV kräver 4 [Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) (liksom sista nivån i de andra uppgraderingskedjorna), så teknologin för en förstärkare av nivå IV kräver först plattans.
 
@@ -129,15 +136,17 @@ Montera dem direkt i en lasers plats för att förstärka dess egenskaper. Det f
 | Damage Amp II / Crit Amp II | 500 | 60 s | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Damage Amp III / Crit Amp III | 2 000 | 60 s | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Damage Amp IV / Crit Amp IV | 2 400 | 60 s | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate |
+| Damage Amp V / Crit Amp V | 70 000 | 3600 s | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite |
 | Penetration Amp II | 500 | 60 s | 20 Daraxium, 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Penetration Amp III | 2 000 | 60 s | 30 Nyxite, 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Penetration Amp IV | 2 400 | 90 s | 40 Quorvium, 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate |
+| Penetration Amp V | 70 000 | 3600 s | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium |
 
 En Helios Beam med sina 4 Amp av nivå IV rymmer 5 delar av sista nivån: 20 Dark Matter Plates, 100 Dark Matter, i genomsnitt 50 N.I.K.E.-raketer. En Wraith med sista nivån på alla platser rymmer 1 540 Dark Matter ([Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
 
 ### Vilken förstärkare som passar var {#which-amp-goes-where}
 
-En skadeförstärkare ger samma fasta skada åt vilken laser som helst. En kritförstärkare ger lite fast skada själv (5 till 20) och multiplicerar det lasern gör med sin kritiska chans, så med samma nivå i varje plats slår den skadeförstärkaren från nivå II och uppåt, på varje laser utom **Quantum Laser I**: med ungefär 12 % på nivå II, 19 % på nivå III och 22 till 25 % på nivå IV på **Starfire-III** och **Helios Beam**, med 9 till 28 % på Quantum Laser III och 2 till 11 % på Quantum Laser II. På **Quantum Laser I** ligger skadeförstärkaren kvar i täten, med 3 till 5 %, och på nivå I är den bättre på varje laser: **Damage Amp I** slår **Crit Amp I** överallt. En lasers kritiska chans stannar på 100 %: tre Crit Amp III tar en Helios Beam (som har 20 % själv) till 95 % och tre Crit Amp IV till 110 %, tio punkter mer än den kan använda. En Penetration Amp ger varken skada eller kritisk chans: den är till för skepp vars sköldar annars skulle ta största delen av din träff ([nedan](#when-is-a-penetration-amp-worth-a-slot)).
+En skadeförstärkare ger samma fasta skada åt vilken laser som helst. En kritförstärkare ger lite fast skada själv (5 till 20) och multiplicerar det lasern gör med sin kritiska chans, så med samma nivå i varje plats slår den skadeförstärkaren bara på de lasrar som har en kritisk chans att bygga på: från nivå II och uppåt på **Starfire-III** och **Helios Beam**, med ungefär 2 till 3 % på nivå II, 5 % på nivå III och 8 till 9 % på nivå IV, och från nivå III och uppåt på **Quantum Laser III**, med ungefär 1 % på nivå III och 6 % på nivå IV. På Quantum Laser III ligger skadeförstärkaren före med ungefär 1 % på nivå II, på **Quantum Laser II** ligger den kvar före med ungefär 6 % från nivå II och uppåt och på **Quantum Laser I** med 7 till 13 %; på nivå I är den bättre på varje laser: **Damage Amp I** slår **Crit Amp I** överallt. En lasers kritiska chans stannar på 100 %: tre Crit Amp III tar en Helios Beam (som har 20 % själv) till 71 %, tre Crit Amp IV till 80 % och fyra Crit Amp IV, en i var och en av dess fyra platser, till exakt 100 %. En Penetration Amp ger varken skada eller kritisk chans: den är till för skepp vars sköldar annars skulle ta största delen av din träff ([nedan](#when-is-a-penetration-amp-worth-a-slot)).
 
 Fylld med samma förstärkare är en laser alltid starkare än den under sig, så en bättre förstärkare väger bara upp en del av en bättre laser: en Quantum Laser III med tre Damage Amp IV gör mer skada än en Helios Beam med tre Damage Amp I, men mindre än en med tre Damage Amp III, och smide stänger glappet först allra överst: en Quantum Laser III och Damage Amp IV som smitts till Uppstigen gör, med de bästa slumpvärdena, lite mer än en osmidd Helios Beam i Damage Amp III (varje lägre smidesnivå hamnar fortfarande under den).
 
@@ -163,7 +172,7 @@ Förbrukningsbara batterier som multiplicerar skadan i dina lasersalvor:
 
 **Varifrån den nya ammunitionen kommer.** Sedan 0.5.0 säljs Experimental Fusion Core inte längre: du tillverkar den, 1 000 åt gången, i [Monteringen](/wiki/06-Items/Overview.md#the-production-queue), efter att du har forskat fram **Military Grade Ammo II** i Skylabs forskningscentrum. Ultra Core går fortfarande att köpa och kan också tillverkas (**Military Grade Ammo I**, 30 minuters forskning). Fem nya ammunitionstyper kan bara tillverkas, var och en bakom en teknik i familjen **Laser Ammo** och var och en gjord av ammunitionen under den: **Siphon Battery II** (av Siphon Battery), **Antimatter Battery I** (av Siphon Battery II) och **II** (av Antimatter Battery I och lite [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md)), **Dark Matter Ammo I** (av råvaror och en Dark Matter) och **II** (av Dark Matter Ammo I och Dark Matter). En tillverkning är 1 000 enheter, 5 till 15 minuter, och en enhet kostar ungefär vad den är värd. [Ammunitionsskrivaren](/wiki/03-Mechanics/Skylab.md) gör också Ultra Core och Experimental Fusion Core, när du väl har forskat fram dem.
 
-**Sköldgenomträngning** dras av från målets absorption för varje träff i dina salvor: sköldarna tar målets absorption minus genomträngningen (se [Sköldmekanik](/wiki/03-Mechanics/Shields.md#shield-penetration)). Dina Penetration Amps och en drönarformation läggs till ammunitionens, och hela summan står [längre ned på sidan](#shield-penetration-of-a-laser-hit). Mot ett skepp på 91 % (den bästa skölden med de bästa cellerna) lämnar x4-ammunitionens 10 % sköldarna 81 % av träffen och skrovet 19 %, och Antimatter-ammunitionens 20 % lämnar dem 71 % och skrovet 29 %. Det spelar störst roll mot skepp vars skrov är litet jämfört med deras sköld; ett mycket stort skepp på 91 % klarar sig lika bra med eller utan genomträngning. Utomjordingar har knappast något absorptionsvärde att tala om (deras sköldar tar 80 % av en träff, och 90 % i Deep Void), och genomträngningen dras av från det också.
+**Sköldgenomträngning** dras av från målets absorption för varje träff i dina salvor: sköldarna tar målets absorption minus genomträngningen (se [Sköldmekanik](/wiki/03-Mechanics/Shields.md#shield-penetration)). Dina Penetration Amps och en drönarformation läggs till ammunitionens, och hela summan står [längre ned på sidan](#shield-penetration-of-a-laser-hit). Mot ett skepp på 91 % (den bästa skölden med de bästa cellerna) lämnar x4-ammunitionens 10 % sköldarna 81 % av träffen och skrovet 19 %, och Antimatter-ammunitionens 20 % lämnar dem 71 % och skrovet 29 %. Det spelar störst roll mot skepp vars skrov är litet jämfört med deras sköld; ett mycket stort skepp på 91 % klarar sig lika bra med eller utan genomträngning. Utomjordingar har knappast något absorptionsvärde att tala om (deras sköldar tar 85 % av en träff, och 90 % i Deep Void), och genomträngningen dras av från det också.
 
 ### Siphon Battery
 
@@ -221,14 +230,14 @@ Vad det gör med målets sköldar: varje ruta är den andel av en träff som **s
 | Den bästa skölden rakt ur lådan (91 %) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
 | Den bästa skölden, Uppstigen smedja (bästa slumpen) och 44 nivåer i säsongsbutiken (109 %) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
 | Den bästa skölden, Uppstigen smedja (bästa slumpen) och säsongsbutiken på sin gräns (114,7 %) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| Vilken utomjording som helst (80 %) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
+| Vilken utomjording som helst (85 %) | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
 
 Den bästa lasern tömmer varje sköldkärna, med sin bästa cell eller utan, och en Heavy Shield Core med tre Capacity-celler också (skrovet tar hela träffen); den bästa skölden behåller 0 % av varje träff (12 % med förstärkningarna). En raket ensam tömmer aldrig en sköld (högst 35 %), men en Lancet III eller en Rivet III med en Stiletto (60 %) gör det.
 
 ### När är en Penetration Amp värd en plats? {#when-is-a-penetration-amp-worth-a-slot}
 
-**En Penetration Amp motverkar absorption, och ju högre den är, desto mer: mot ett skepp med litet skrov vid ungefär 108 % (uppsättningar med säsongsbutik, smedja och Rampart) dödar en Penetration-uppsättning ungefär 12 gånger snabbare än den bästa vanliga, och mot den bästa skölden rakt ur lådan (91 %) tar en trio Penetration Amps ungefär 47 % kortare tid än en trio Crit Amps på samma nivå. Mot utomjordingar vinner den ungefär 21 % mot en Phantasm eller en Goombah med en Gemini och ingenting mot en Seeker, en Bulwark eller en Crystalys.**
+**En Penetration Amp motverkar absorption, och ju högre den är, desto mer: mot ett skepp med litet skrov vid ungefär 108 % (uppsättningar med säsongsbutik, smedja och Rampart) dödar en Penetration-uppsättning ungefär 14 gånger snabbare än den bästa vanliga, och mot den bästa skölden rakt ur lådan (91 %) tar en trio Penetration Amps ungefär 53 % kortare tid än en trio Crit Amps på samma nivå. Mot utomjordingar vinner den ungefär 25–30 % mot en Phantasm eller en Goombah med en Gemini (8–12 % utan) och ingenting mot en Seeker, en Bulwark eller en Crystalys.**
 
-- **Den ger ingen skada.** På en Helios Beam ger tre Penetration Amp IV 158 skada per salva (ammunition x1, medelvärdet av slumpen och kritiska träffar), där tre Damage Amp IV ger 342 och tre Crit Amp IV 416: hälften av den förra och inte mycket mer än en tredjedel av den senare. Det den vinner tillbaka är sköldens andel, så den lönar sig mest där skrovet är litet jämfört med skölden och absorptionen hög; mot en Wraith eller en Ironclad på den bästa skölden rakt ur lådan, vars stora skrov håller längre, vinner den upp till 32 %, och en Ironclad vars sköldar är förstärkta över 100 % möter man fortfarande bäst med en enkel Crit-uppsättning.
-- **Utomjordingar.** Deras sköldar tar 80 % av en träff minus din genomträngning (90 % för varelserna i Deep Void), och den bästa lasern (97 %) tränger igenom dem helt, så den fungerar på dem också: en Penetration Amp ingår i den bästa uppsättningen mot en Phantasm eller en Goombah när du bär en Gemini (den vinner ungefär 21 %). Mot en Seeker, en Bulwark eller en Crystalys dödar en uppsättning Crit Amps på nivån lika snabbt eller snabbare.
+- **Den ger ingen skada.** På en Helios Beam ger tre Penetration Amp IV 158 skada per salva (ammunition x1, medelvärdet av slumpen och kritiska träffar), där tre Damage Amp IV ger 342 och tre Crit Amp IV 372: mindre än hälften av den förra och inte mycket mer än två femtedelar av den senare. Det den vinner tillbaka är sköldens andel, så den lönar sig mest där skrovet är litet jämfört med skölden och absorptionen hög; mot en Wraith eller en Ironclad på den bästa skölden rakt ur lådan, vars stora skrov håller längre, vinner den upp till 50 %, och en Ironclad vars sköldar är förstärkta över 100 % möter man fortfarande bäst med en enkel Crit-uppsättning.
+- **Utomjordingar.** Deras sköldar tar 85 % av en träff minus din genomträngning (90 % för varelserna i Deep Void), och den bästa lasern (97 %) tränger igenom dem helt, så den fungerar på dem också: en Penetration Amp ingår i den bästa uppsättningen mot en Phantasm eller en Goombah (den vinner ungefär 8–12 %, och ungefär 25–30 % när du bär en Gemini). Mot en Seeker, en Bulwark eller en Crystalys dödar en uppsättning Crit Amps på nivån lika snabbt eller snabbare.
 - **Vad den kostar.** Varje Penetration Amp IV kräver 4 Dark Matter Plates (20 Dark Matter), liksom varje förstärkare av nivå IV, så en Wraith som fyller sina 52 platser behöver 208 plattor, 1 040 Dark Matter.

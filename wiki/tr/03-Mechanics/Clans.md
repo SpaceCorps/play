@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Klanlar -->
 # Klanlar {#clans}
 
@@ -246,7 +246,7 @@ Kademe; görevlerin kaç uzaylı istediğini, “ağır” adımın hangi uzayl�
 ### Kimler sayılır {#who-counts}
 
 - **Klanın toplamı sayılır.** Operasyonlar sekmesindeki çubuklar tüm klanındır.
-- **Asgari katkın.** Günün ödülünü paylaşmak için **günün işinin %5’ini** yapmalısın, yaklaşık sekiz dakikalık gerçek av. Sekme bunu “Bugünkü katkın: 312 / 469 birim” olarak gösterir. Bir iş birimi bir saniyelik oyundur: bir öldürme, o uzaylıyı bulup yok etmenin süresi kadar, bir uçuş etabı da sürdüğü süre kadar sayılır. Tecrübeli bir klan için bir Seeker yaklaşık 12 birim, bir Phantasm 22, bir Bulwark 123 eder; uçulan 1.000 birim de yaklaşık 5 eder. Asgari katkı, gün ve kademe ne olursa olsun 454 ile 486 birim arasındadır.
+- **Asgari katkın.** Günün ödülünü paylaşmak için **günün işinin %5’ini** yapmalısın, yaklaşık sekiz dakikalık gerçek av. Sekme bunu “Bugünkü katkın: 312 / 469 birim” olarak gösterir. Bir iş birimi bir saniyelik oyundur: bir öldürme, o uzaylıyı bulup yok etmenin süresi kadar, bir uçuş etabı da sürdüğü süre kadar sayılır. Tecrübeli bir klan için bir Seeker yaklaşık 12 birim, bir Phantasm 22, bir Bulwark 123 eder; uçulan 1.000 birim de yaklaşık 5 eder. Asgari katkı, gün ve kademe ne olursa olsun 453 ile 486 birim arasındadır.
 - **En az üç üye** asgari katkısına ulaşmış olmalı ki bir adım bitebilsin. Bir adım doluysa ve ulaşan üye daha azsa **bekler** (“3. adım dolu ama yalnızca 2 üye asgari katkısını yaptı”); üçüncüsü gelene kadar o adımın uzaylısı için yapılan öldürmeler, onları yapan üyelerin işine yine eklenir. Üç pilottan az bir klan bir adımı bitiremez.
 - **Bir öldürmeyi kim alır.** Öldürme için ödeme alan pilot ve son 15 saniyede ateş etmiş, 8.000 birim içindeki grup arkadaşları ([Gruplar](/wiki/03-Mechanics/Groups.md#sharing-kills)). Bir klan, grupta kaç pilotu olursa olsun bir öldürmeyi **bir kez** sayar ve öldürmenin işi aralarında eşit bölüşülür. Bir grupta iki klan varsa ikisi de bir kez sayar.
 - **Hangi öldürmeler.** Yalnızca açık adımın uzaylısı: sıradan Seeker, Phantasm, Bulwark veya Goombah. Sürü gemileri, diğer pilotlar ve Warden yardımcıları bu uzaylılar olarak sayılmaz. Bir öldürme yapıldığı dünya için sayılır ve daha güçlü bir dünyada daha çok: **Alpha’da 1, Beta’da 1,5, Gamma’da 2** ([Dünyalar](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Bir patron adımı [sürülerin](/wiki/05-Swarms/Swarms.md) patronlarını sayar; hasarın en az %5’ini vermiş bir pilotu olan her klan için bir.
@@ -397,10 +397,10 @@ Tablo en iyi durumdur; oyunda getirebildiğin herkesi getir. 0.5.12’den beri h
 | :--- | :--- | :--- |
 | 5 pilot | her Warden karşısında kaybeder | kaybeder |
 | 10 pilot | her Warden karşısında kaybeder | kaybeder |
-| 20 pilot | yalnızca Siege Warden I ve II karşısında 7,1 ile 7,4 dakikada 4 ile 6 gemi kaybederek, Brood Warden III karşısında 3,5 dakikada 8 gemi kaybederek, Wrath Warden II karşısında ise 10,1 dakikada 14 gemi kaybederek kazanır | kaybeder |
-| 30 pilot | her Warden karşısında 2,0 ile 4,7 dakikada, 2 ile 10 gemi kaybederek kazanır | yalnızca Siege Warden I ve II karşısında 10,1 ile 10,6 dakikada 6 ile 9 gemi kaybederek, Brood Warden III karşısında ise 4,8 dakikada 11 gemi kaybederek kazanır |
+| 20 pilot | yalnızca Siege Warden I ve II karşısında 6,9 ile 7,2 dakikada 4 ile 6 gemi kaybederek, Brood Warden III karşısında 3,5 dakikada 8 gemi kaybederek, Wrath Warden II karşısında ise 9,3 dakikada 13 gemi kaybederek kazanır | kaybeder |
+| 30 pilot | her Warden karşısında 2,0 ile 4,7 dakikada, 2 ile 10 gemi kaybederek kazanır | yalnızca Siege Warden I ve II karşısında 9,8 ile 10,3 dakikada 6 ile 9 gemi kaybederek, Brood Warden III karşısında ise 4,8 dakikada 11 gemi kaybederek kazanır |
 
-Hesapta x2 cephaneyle kazanan en küçük ekip **15 ile 25 pilottur** (en azı Siege Warden II karşısında) ve bunu yaparken **10 ile 16** gemi kaybeder; x1 cephaneyle **24 ile 37** pilottur ve 12 ile 24 gemi kaybeder. Warden lazerleri I. güçte salvo başına yüzlerce, III. güçte binlerce vurur ve yardımcıları buna ekler: savaştığı gemi 18 ile 70 saniyede düşer, sonra bir sonrakine döner; bu yüzden kazanan bir ekip bile çok gemi kaybeder.
+Hesapta x2 cephaneyle kazanan en küçük ekip **15 ile 25 pilottur** (en azı Siege Warden II karşısında) ve bunu yaparken **9 ile 17** gemi kaybeder; x1 cephaneyle **24 ile 37** pilottur ve 11 ile 23 gemi kaybeder. Warden lazerleri I. güçte salvo başına yüzlerce, III. güçte binlerce vurur ve yardımcıları buna ekler: savaştığı gemi 18 ile 70 saniyede düşer, sonra bir sonrakine döner; bu yüzden kazanan bir ekip bile çok gemi kaybeder.
 
 Tablo, Warden kademesinin kendi donanımındaki bir ekip içindir. Daha zayıf gemiler daha kötü sonuç verir. **Senin** klanının çağırdığı Warden her zaman **senin** kademene uyar; kademeyi klanın en iyi beş pilotu belirler, o yüzden onları getir.
 

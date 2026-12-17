@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Cohetes -->
 # Cohetes {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ La tienda vende los cuatro cohetes comunes, un tipo cada vez, y después Flares 
 
 ## Contra los alienígenas {#against-the-aliens}
 
-Los cohetes que hacen falta para matar a un alienígena, con un solo tipo de cohete cada vez, sacando cada cohete la media de su intervalo (Alpha; los alienígenas de Beta y de Gamma son 1,5 y 2 veces más fuertes). Una explosión cuenta como la recibe la nave junto a la que estalla, algo por debajo del centro (del 93 al 96 % del daño del centro). El escudo de un alienígena se lleva el 80 % de un impacto, menos la penetración de escudo del cohete. Con la tirada más baja un derribo requiere hasta un 15 % más de cohetes de los que dice la tabla (un Lancet I necesita 48 para un Goombah, no 43); con la mejor, hasta un 13 % menos (39). Un Rivet II, un Lancet III y un Rivet III matan a un Phantasm de un impacto con cualquier tirada; un Rivet I necesita dos con una tirada de 2.600 o más, y tres con menos.
+Los cohetes que hacen falta para matar a un alienígena, con un solo tipo de cohete cada vez, sacando cada cohete la media de su intervalo (Alpha; los alienígenas de Beta y de Gamma son 1,5 y 2 veces más fuertes). Una explosión cuenta como la recibe la nave junto a la que estalla, algo por debajo del centro (del 93 al 96 % del daño del centro). El escudo de un alienígena se lleva el 85 % de un impacto, menos la penetración de escudo del cohete. Con la tirada más baja un derribo requiere hasta un 15 % más de cohetes de los que dice la tabla (un Lancet I necesita 48 para un Goombah, no 43); con la mejor, hasta un 13 % menos (39). Un Rivet II, un Lancet III y un Rivet III matan a un Phantasm de un impacto con cualquier tirada; un Rivet I necesita dos con una tirada de 2.600 o más, y tres con menos.
 
 | Cohetes para matar | Seeker (1.600) | Phantasm (5.200) | Bulwark (26.000) | Goombah (80.000) | Crystalys (416.000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Los cohetes que hacen falta para matar a un alienígena, con un solo tipo de coh
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - Los cohetes de un objetivo **comunes** matan a un Seeker de un impacto con cualquier tirada y a un Phantasm de tres (un Lancet I necesita un cuarto con su tirada más baja); son los cohetes de todos los días de los primeros sectores. Los **raros** son para el Bulwark y el Goombah: siete cohetes Lancet II se llevan un Bulwark en unos 20 segundos de temporizador. Los **épicos** de un objetivo matan a un Goombah con ocho (Rivet III) a once (Lancet III). Las explosiones valen su precio cuando hay varios alienígenas juntos: un Scatter III que estalla sobre una manada de cinco Phantasms (todos a menos de 250 unidades del objetivo al que apuntaste) causa unos 32.000 de daño repartidos entre la manada de un solo lanzamiento.
-- Un derribo solo con cohetes es un gasto de verdad, no una forma de hacerse rico: un cohete común de un objetivo cuesta entre el 9 % (un Rivet I contra un Phantasm) y el 47 % (un Lancet I contra un Crystalys) de lo que paga el derribo (créditos, y Thulium a 200 créditos cada uno), y los cohetes raros de explosión contra el alienígena más fuerte cuestan más de lo que paga el derribo (un Ember II contra un Crystalys: el 135 %). Derribar al **Crystalys** con un solo tipo requiere de 40 a 169 cohetes y de dos a ocho minutos de temporizador; una reserva llena de 500 cohetes épicos alcanza para entre seis y doce de estos derribos. El alienígena más fuerte necesita un plan: tus láseres con munición x2, un cohete de gama media cada 3 segundos desde el primer segundo, y los cohetes grandes de más abajo como ráfaga.
+- Un derribo solo con cohetes es un gasto de verdad, no una forma de hacerse rico: un cohete común de un objetivo cuesta entre el 19 % (un Rivet I contra un Phantasm) y el 47 % (un Lancet I contra un Crystalys) de lo que paga el derribo (créditos, y Thulium a 200 créditos cada uno), y los cohetes raros de explosión contra el alienígena más fuerte cuestan más de lo que paga el derribo (un Ember II contra un Crystalys: el 135 %). Derribar al **Crystalys** con un solo tipo requiere de 40 a 169 cohetes y de dos a ocho minutos de temporizador; una reserva llena de 500 cohetes épicos alcanza para entre seis y doce de estos derribos. El alienígena más fuerte necesita un plan: tus láseres con munición x2, un cohete de gama media cada 3 segundos desde el primer segundo, y los cohetes grandes de más abajo como ráfaga.
 - La paga de un derribo es la misma sea como sea que se haya hecho (consulta [el Crystalys](/wiki/04-Aliens/Crystalys.md) para el mayor), así que un derribo con cohetes compensa cuando te ahorra tiempo y cuesta menos de lo que paga.
 - **Los alienígenas también disparan cohetes.** El Pirate Boss, la Dormant Force y las Pulses de los [enjambres](/wiki/05-Swarms/Swarms.md) y los Siege Wardens de los [clanes](/wiki/03-Mechanics/Clans.md#clan-wardens) lanzan cohetes Rivet rectos contra el piloto que los atacó, con temporizadores propios (5 segundos los enjambres, de 8 a 24 los Siege Wardens) que tu formación no cambia. **El cohete de un alienígena no se sortea ni usa los intervalos de arriba**: causa un daño fijo de 2.500 (Rivet I), 5.000 (Rivet II) o 7.500 (Rivet III), más en Beta y Gamma, donde los alienígenas son 1,5 y 2 veces más fuertes (el cohete de un Clan Warden es el mismo en todos los mundos). Una nave que no deja de moverse los esquiva. Los jefes de los enjambres también sueltan cohetes en sus cajas.
 

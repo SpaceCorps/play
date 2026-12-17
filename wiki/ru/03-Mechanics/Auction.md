@@ -16,7 +16,7 @@
 - Чтобы пользоваться аукционом (выставлять, покупать и делать ставки), нужен **уровень 5**.
 - Объявление оценивается за партию, в целых кредитах или в целых Thulium (не в обоих сразу), и никогда не ниже минимальной цены предмета. **Максимальной цены нет.**
 - Цена в Thulium не меньше минимальной цены в кредитах, делённой на курс (1 000), с округлением вверх, и только для предметов, у которых минимальная цена достигает 1 Thulium или больше. Это всё, что делает курс: **1 Thulium = 1 000 кредитов — правило для минимальной цены, а не обменный курс.** Ничего не обменивается, никакая стоимость не показывается, а кредиты и Thulium никогда не складываются.
-- Выставить можно 107 видов предметов, и 106 из них можно оценить ещё и в Thulium.
+- Выставить можно 121 видов предметов, и 120 из них можно оценить ещё и в Thulium.
 - Объявление идёт 168 / 336 / 504 ч — на ваш выбор; варианты одинаковы на любом уровне.
 - **Взнос** — 0,25% цены за каждые 24 часа объявления, но не меньше 50 кредитов или 1 Thulium. Его платят при выставлении; он никогда не возвращается, даже если вы снимете объявление.
 - С уровня 10 взнос составляет 0,4%.
@@ -47,19 +47,19 @@
 
 | Тип | Что можно продать | Число |
 | :--- | :--- | ---: |
-| **Лазеры** | Quantum Laser I, Quantum Laser II, Quantum Laser III, Starfire-III, Helios Beam | 5 |
-| **Лазерные усилители** | Damage Amp I, Crit Amp I, Penetration Amp I, Damage Amp II, Crit Amp II, Penetration Amp II, Damage Amp III, Crit Amp III, Penetration Amp III, Damage Amp IV, Crit Amp IV, Penetration Amp IV | 12 |
-| **Щиты** | Light Shield Core, Basic Shield Core, Heavy Shield Core | 3 |
-| **Двигатели** | Engine I, Engine II, Engine III | 3 |
-| **Adaptive Core** | Adaptive Core I, Adaptive Core II, Adaptive Core III | 3 |
-| **Ячейки щита** | Absorption Shield Cell I, Capacity Shield Cell I, Absorption Shield Cell II, Capacity Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell III, Absorption Shield Cell IV, Capacity Shield Cell IV | 8 |
-| **Ускорители** | Impulse Thruster I, Momentum Thruster I, Impulse Thruster II, Momentum Thruster II, Impulse Thruster III, Momentum Thruster III, Impulse Thruster IV, Momentum Thruster IV | 8 |
+| **Лазеры** | Quantum Laser I, Quantum Laser II, Quantum Laser III, Starfire-III, Helios Beam, Abyssal Lance | 6 |
+| **Лазерные усилители** | Damage Amp I, Crit Amp I, Penetration Amp I, Damage Amp II, Crit Amp II, Penetration Amp II, Damage Amp III, Crit Amp III, Penetration Amp III, Damage Amp IV, Crit Amp IV, Penetration Amp IV, Damage Amp V, Crit Amp V, Penetration Amp V | 15 |
+| **Щиты** | Light Shield Core, Basic Shield Core, Heavy Shield Core, Void Aegis Core | 4 |
+| **Двигатели** | Engine I, Engine II, Engine III, Engine IV | 4 |
+| **Adaptive Core** | Adaptive Core I, Adaptive Core II, Adaptive Core III, Adaptive Core IV | 4 |
+| **Ячейки щита** | Absorption Shield Cell I, Capacity Shield Cell I, Absorption Shield Cell II, Capacity Shield Cell II, Absorption Shield Cell III, Capacity Shield Cell III, Absorption Shield Cell IV, Capacity Shield Cell IV, Absorption Shield Cell V, Capacity Shield Cell V | 10 |
+| **Ускорители** | Impulse Thruster I, Momentum Thruster I, Impulse Thruster II, Momentum Thruster II, Impulse Thruster III, Momentum Thruster III, Impulse Thruster IV, Momentum Thruster IV, Impulse Thruster V, Momentum Thruster V | 10 |
 | **Лазерные боеприпасы** | Standard Battery (партиями по 100), Siphon Battery (партиями по 10), Advanced Plasma (партиями по 10), Siphon Battery II (партиями по 10), Antimatter Battery I (партиями по 10), Ultra Core (партиями по 10), Dark Matter Ammo I (партиями по 10), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **Ракеты** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **Расходники** | EMP Charge, Energetic Wall II | 2 |
-| **Устройства** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 20 |
-| **Броня корпуса** | Hull Plating II, Hull Plating III | 2 |
-| **Ресурсы** | Cataclysite (партиями по 100), Ship Fragment (партиями по 100), Daraxium (партиями по 100), Nyxite (партиями по 100), Quorvium (партиями по 10), Reinforced Hull Plate (партиями по 10), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate | 10 |
+| **Устройства** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **Броня корпуса** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
+| **Ресурсы** | Cataclysite (партиями по 100), Ship Fragment (партиями по 100), Daraxium (партиями по 100), Nyxite (партиями по 100), Quorvium (партиями по 10), Reinforced Hull Plate (партиями по 10), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
 <!-- market-kinds:end -->
 

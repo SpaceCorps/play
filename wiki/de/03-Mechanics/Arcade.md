@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f5561f8fdd6a812 -->
+<!-- wiki-i18n source: 25fb5a83c21182df -->
 <!-- wiki-i18n title: Arcade -->
 # Die Arcade {#the-arcade}
 
@@ -29,7 +29,7 @@ In den ersten beiden kehrst du nach wenigen Sekunden zurück (standardmäßig 3)
 
 ## Last Ship Flying
 
-Sechzehn Piloten landen am Rand einer großen Karte, **Weite**, und kämpfen, bis einer übrig ist. **Alle fliegen dasselbe Standardschiff**, eine Protos mit einem schwachen Quantum Laser I und ohne Schild; dein eigenes Schiff und deine Ausrüstung bleiben also zurück (dein Piloten-Fortschritt zählt trotzdem). Die Zahlen unten sind Startwerte und können sich ändern.
+Sechzehn Piloten landen am Rand einer großen Karte, **Weite**, und kämpfen, bis einer übrig ist. **Alle fliegen dasselbe Standardschiff**, eine Protos mit einem schwachen Quantum Laser I und ohne Schild; dein eigenes Schiff und deine Ausrüstung bleiben also zurück (dein Piloten-Fortschritt zählt trotzdem, nur die Schiffsausstattung nicht). Die Zahlen unten sind Startwerte und können sich ändern.
 
 - **Landung.** Etwa 60 Sekunden, mit **sicheren Waffen**, bis die erste Stufe des Rings sich geschlossen hat.
 - **Behälter.** Etwa 120 liegen auf der Karte: **Gewöhnlich**, **Selten** und **Episch**, in den besseren mit besseren Gegenständen. Fliege nahe heran und **nimm** einen (oder drücke seine Taste): Jeder Gegenstand darin wird **sofort angelegt**, in einen freien Platz oder anstelle eines schwächeren Gegenstands derselben Art, und die Box sagt, was sich geändert hat. Was nirgends passt, bleibt in der Box.

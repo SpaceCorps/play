@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.s -->
 # P.E.T.s {#pets}
 
@@ -74,15 +74,15 @@ Oito dos dez só dão bônus. O Retriever e o Mole também trabalham: [os tipos 
 
 ## Bônus e níveis {#boosts-and-levels}
 
-Um P.E.T. vai até o nível **20**. Cada nível soma **0,2 ponto** a cada um dos seus bônus (um bônus de pontos de vida de 2% é 2,2% no nível 1 e 6% no nível 20); a Sorte sobe 0,06 ponto por nível, para que cinco P.E.T.s de Sorte fiquem abaixo do teto da Loja de PR. Um bônus não depende do grau: um P.E.T. Lendário tem três bônus, não três maiores.
+Um P.E.T. vai até o nível **20**. Cada nível aumenta cada um dos seus bônus em um passo próprio (um bônus de pontos de vida de 1% é 1,2% no nível 1 e 5% no nível 20); a Sorte sobe 0,06 ponto por nível, para que cinco P.E.T.s de Sorte fiquem abaixo do teto da Loja de PR. Um bônus não depende do grau: um P.E.T. Lendário tem três bônus, não três maiores.
 
 | Bônus | No nível 0 | No nível 20 | Cinco P.E.T.s de nível 20 |
 | :--- | ---: | ---: | ---: |
-| Créditos | 1,5% | 5,5% | 27,5% |
-| Thulium | 1% | 5% | 25% |
-| Pontos de vida | 2% | 6% | 30% |
-| Escudo | 2% | 6% | 30% |
-| Dano | 1% | 5% | 25% |
+| Créditos | 2% | 10% | 50% |
+| Thulium | 1% | 7,5% | 37,5% |
+| Pontos de vida | 1% | 5% | 25% |
+| Escudo | 1% | 5% | 25% |
+| Dano | 0,5% | 2% | 10% |
 | Sorte | 0,5 ponto | 1,7 ponto | 8,5 pontos |
 
 - **Dano, pontos de vida e escudo** se somam aos seus boosters e aos reforços do seu clã, não os multiplicam: os números do Hangar, da janela da nave e da sua página de piloto os contam, e a janela **Boosters** os conta nos totais das categorias que eles elevam (uma linha **Bônus de dano P.E.T.** sob Dano, e assim por diante) e tem um card **P.E.T.** com os P.E.T.s acoplados e o estado da Station. O escudo é a capacidade do escudo (os pontos de escudo máximos).

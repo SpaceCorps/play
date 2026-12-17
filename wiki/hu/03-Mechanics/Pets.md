@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.-ek -->
 # P.E.T.-ek {#pets}
 
@@ -74,15 +74,15 @@ A tízből nyolc csak bónuszt ad. A Retriever és a Mole dolgozik is: [a dolgoz
 
 ## Bónuszok és szintek {#boosts-and-levels}
 
-Egy P.E.T. a **20.** szintig jut. Minden szint **0,2 pontot** ad a bónuszai mindegyikéhez (egy 2%-os életerő-bónusz az 1. szinten 2,2%, a 20. szinten 6%); a Szerencse szintenként 0,06 ponttal nő, hogy öt Szerencse P.E.T. a Szezonbolt csúcsa alatt maradjon. Egy bónusz nem függ a fokozattól: egy Legendás P.E.T.-nek három bónusza van, nem három nagyobb.
+Egy P.E.T. a **20.** szintig jut. Minden szint a bónuszai mindegyikét a saját lépésével emeli (egy 1%-os életerő-bónusz az 1. szinten 1,2%, a 20. szinten 5%); a Szerencse szintenként 0,06 ponttal nő, hogy öt Szerencse P.E.T. a Szezonbolt csúcsa alatt maradjon. Egy bónusz nem függ a fokozattól: egy Legendás P.E.T.-nek három bónusza van, nem három nagyobb.
 
 | Bónusz | A 0. szinten | A 20. szinten | Öt 20. szintű P.E.T. |
 | :--- | ---: | ---: | ---: |
-| Kreditek | 1,5% | 5,5% | 27,5% |
-| Thulium | 1% | 5% | 25% |
-| Életerő | 2% | 6% | 30% |
-| Pajzs | 2% | 6% | 30% |
-| Sebzés | 1% | 5% | 25% |
+| Kreditek | 2% | 10% | 50% |
+| Thulium | 1% | 7,5% | 37,5% |
+| Életerő | 1% | 5% | 25% |
+| Pajzs | 1% | 5% | 25% |
+| Sebzés | 0,5% | 2% | 10% |
 | Szerencse | 0,5 pont | 1,7 pont | 8,5 pont |
 
 - **A sebzés, az életerő és a pajzs** a boostereid és a klánod boostjai mellé adódik, nem szorozza őket: a Hangár, a hajóablak és a pilótaoldalad számai beleszámítják, és a **Boosterek** ablak beleszámítja őket a növelt kategóriák összegeibe (egy **P.E.T.-sebzésbónusz** sor a Sebzés alatt, és így tovább), és van egy **P.E.T.** kártyája a dokkolt P.E.T.-ekről és a Station állapotáról. A pajzs a pajzskapacitás (a maximális pajzspontok).

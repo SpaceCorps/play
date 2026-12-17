@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b637c119d6a58446 -->
+<!-- wiki-i18n source: cabd19a22e88e584 -->
 <!-- wiki-i18n title: Feketelyuk -->
 # A feketelyuk {#the-black-hole}
 
@@ -101,20 +101,20 @@ A **nincs visszaút pontja** a hajód számára az a távolság, ahol a vonzás 
 
 | Hajó (alap felszerelés) | Sebesség | A nincs visszaút pontja |
 | :--- | ---: | ---: |
-| Ironclad | 119 | 1 808 |
-| Protos | 204 | 1 380 |
-| Wraith | 235 | 1 189 |
-| Kitefin | 242 | 1 143 |
-| Nomad | 260 | 1 014 |
-| Ostirion | 281 | 912 |
-| Paragon | 293 | 894 |
-| Storm | 380 | 793 |
+| Ironclad | 113 | 1 861 |
+| Protos | 200 | 1 401 |
+| Wraith | 227 | 1 247 |
+| Kitefin | 236 | 1 187 |
+| Nomad | 254 | 1 058 |
+| Ostirion | 274 | 922 |
+| Paragon | 286 | 904 |
+| Storm | 371 | 803 |
 
 A hajódizájn megváltoztatja a hajója sebességét, és vele a nincs visszaút pontját is: a DUMA lassabb az Ironcladnél, a NOTSUM gyorsabb a Stormnál.
 
 A 272 egység/mp-nél gyorsabb hajónál (futó összeállítás, vagy működő Afterburnerrel repülő alap Wraith) a nincs visszaút pontja ott van, ahol mindig is volt: 300-as sebességnél ez 885, 432-nél 747.
 
-Építs a sebességre, és mélyebbről is kijuthatsz; pakold tele nehéz pajzsokkal, és nem (egy Ironclad, a leglassabb hajó, amelynek mind a 14 foglalatában Heavy Shield Core van, 42,5-es sebességgel repül, és a nincs visszaút pontja nagyjából 2 550 egységnél van). Csak egy sebességlöket fordíthat vissza egy hajót közvetlenül a nincs visszaút pontján belülről: a működő [Afterburner](/wiki/03-Mechanics/Abilities.md) számít, és amíg fut, mélyebbre tolja a nincs visszaút pontját (egy hajtóművel tizenöt, kettővel 22,5, hárommal harminc másodpercig; az Afterburner III egy alap Protosét 1 431-ről 928-re, egy alap Wraithét 1 189-ről 847-ra viszi). Nagyjából 410 egységen belülről semmi sem jut ki, még egy sebességre épített hajó sem, amelynek minden sebességértéke a csúcsig van bűvölve, és a legerősebb löket fut (a korlátig bűvölt Afterburner III, ×1,46); egy bűvöletlen, sebességre épített hajó (Engine III-ak három-három Momentum Thruster IV-gyel és Adaptive Core III-ak három-három Impulse Thruster IV-gyel) Afterburner III-mal a legjobb esetben is csak 453 egységen kívülről jut ki.
+Építs a sebességre, és mélyebbről is kijuthatsz; pakold tele nehéz pajzsokkal, és nem (egy Ironclad, a leglassabb hajó, amelynek mind a 14 foglalatában Heavy Shield Core van, 42,5-es sebességgel repül, és a nincs visszaút pontja nagyjából 2 550 egységnél van). Csak egy sebességlöket fordíthat vissza egy hajót közvetlenül a nincs visszaút pontján belülről: a működő [Afterburner](/wiki/03-Mechanics/Abilities.md) számít, és amíg fut, mélyebbre tolja a nincs visszaút pontját (egy hajtóművel tizenöt, kettővel 22,5, hárommal harminc másodpercig; az Afterburner III egy alap Protosét 1 401-ről 913-ra, egy alap Wraithét 1 247-ről 861-re viszi). Nagyjából 380 egységen belülről semmi sem jut ki, még egy sebességre épített hajó sem, amelynek minden sebességértéke a csúcsig van bűvölve, és a legerősebb löket fut (a korlátig bűvölt Afterburner IV, ×1,575); egy bűvöletlen, sebességre épített hajó (Engine IV-ak három-három Momentum Thruster V-gyel és Adaptive Core IV-ak három-három Impulse Thruster V-gyel) Afterburner IV-mal a legjobb esetben is csak 411 egységen kívülről jut ki.
 
 A zuhanás a nincs visszaút pontjától lassan indul: egy hajó, amely néhány egységgel belülre került, teljes tolóerővel is húsz másodperc vagy több alatt húzódik be, aztán egyre gyorsabban. A vonzás nem repülés: egy megtett távolságba sem számít bele.
 
@@ -165,4 +165,4 @@ A lyuk **Dark Mattert** ad vissza minden **N.I.K.E.** rakétáért, amely eléri
 - **Hány.** Egy térképen legfeljebb 52 Dark Matter-láda lehet; egy új kiszorítja közülük a legrégebbit, más fajta ládát sosem. A [Resource Magnet Booster](/wiki/03-Mechanics/Cargo.md) nem ad hozzá semmit a Dark Matterhez.
 - **Amit látsz.** Amikor egy N.I.K.E. átlépi a horizontot, a lyukba nyúlik, a tér hullámozva tágul onnan, ahol belépett, a korong és a fotongyűrű pedig körülbelül másfél másodpercre fellángol (**Kevesebb mozgás** mellett ennek harmadáig, fele fénnyel). Egy pillanattal később a ládák kijönnek a lyukból, és a peremen lévő helyükre sodródnak: mindegyik egy ibolyafekete gömb fényes peremmel és szikrákkal, messziről jól látható, és ha föléje viszed az egeret, a felirata **Dark Matter**. A tieid megmutatják a rajtuk hátralévő másodperceket, és kis ibolyaszínű jelként látszanak a minitérképen, a klánod számára is ugyanígy; más pilóták ládái csak a saját percük lejárta után látszanak a minitérképen.
 - **Amit hallasz.** A lyuk halk, mély hangot ad, amikor Dark Mattert hoz létre: először egy beszívott lélegzet, majd két hideg harangszó, amikor kijön az első láda. A saját N.I.K.E.-id esetén a térkép bármely pontján hallod, más pilóta N.I.K.E.-jénél pedig akkor, ha a ládái a hajódtól legfeljebb 3 200 egységre jönnek ki, annál halkabban, minél messzebb vannak. Akárhány N.I.K.E. repül, legfeljebb három másodpercenként egyszer szólal meg, és a **Hangeffektek** hangerejét követi.
-- **Mire jó.** A Gyártás 5 Dark Matterből, egy Velkonite Reinforced Plate-ből és egy Orvium Reinforced Plate-ből egy **Dark Matter Plate**-et készít, a [Kovácsműhely](/wiki/06-Items/Forge.md) pedig kettőt kér belőle ahhoz, hogy egy tárgy a Rezonáns fokozatról a Sugárzóra, majd a Sugárzóról a Felemelkedettre lépjen: fokozatonként tíz Dark Matter. Minden fejlesztési lánc utolsó szintje 4 plate-et kér, darabonként 20 Dark Mattert, és legalább egy Ancient Control Unitot: a IV. szintű amp-okat, pajzscellákat és fúvókákat, a Heavy Shield Core-t, az Engine III-at, az Adaptive Core III-at, a Helios Beamet, az Extra Slots CPU III-at és a Base CPU II-t. A Skylab [Kutatóközpontja](/wiki/03-Mechanics/Research.md#dark-matter) is kér Dark Mattert: 10-et a fája csúcsán lévő 22 technológia mindegyikéhez, összesen 220-at, a kutatás indulása előtt a Kutatóközponthoz hozzáadva. A drónformációk is kérnek Dark Mattert, erősségtől függően 5, 13 vagy 20 darabot: további 189-et, összesen 409-et. A Hull Plating két kutatása további 65-öt kér, a hajódizájnok és a páncélzatfoglalatok pedig 490-et ([Kutatás](/wiki/03-Mechanics/Research.md#ship-technologies)). A Skylab hajtómű-, védelmi és radarmoduljának szintjei további 115-öt kérnek ([Kutatás](/wiki/03-Mechanics/Research.md#module-technologies)). Egy Helios Beam a négy IV. szintű ampjával 100 Dark Mattert tartalmaz, egy Wraith pedig, amely csak utolsó szintű darabokat hordoz, 1 540-at ([Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
+- **Mire jó.** A Gyártás 5 Dark Matterből, egy Velkonite Reinforced Plate-ből és egy Orvium Reinforced Plate-ből egy **Dark Matter Plate**-et készít, a [Kovácsműhely](/wiki/06-Items/Forge.md) pedig kettőt kér belőle ahhoz, hogy egy tárgy a Rezonáns fokozatról a Sugárzóra, majd a Sugárzóról a Felemelkedettre lépjen: fokozatonként tíz Dark Matter. Minden fejlesztési lánc utolsó szintje 4 plate-et kér, darabonként 20 Dark Mattert, és legalább egy Ancient Control Unitot: a IV. szintű amp-okat, pajzscellákat és fúvókákat, a Heavy Shield Core-t, az Engine III-at, az Adaptive Core III-at, a Helios Beamet, az Extra Slots CPU III-at és a Base CPU II-t. A Skylab [Kutatóközpontja](/wiki/03-Mechanics/Research.md#dark-matter) is kér Dark Mattert: 10-et a fája csúcsán lévő 43 technológia mindegyikéhez, összesen 430-at, a kutatás indulása előtt a Kutatóközponthoz hozzáadva. A drónformációk is kérnek Dark Mattert, erősségtől függően 5, 13 vagy 20 darabot: további 189-et, összesen 619-et. A Hull Plating két kutatása további 65-öt kér, a hajódizájnok és a páncélzatfoglalatok pedig 490-et ([Kutatás](/wiki/03-Mechanics/Research.md#ship-technologies)). A Skylab hajtómű-, védelmi és radarmoduljának szintjei további 115-öt kérnek ([Kutatás](/wiki/03-Mechanics/Research.md#module-technologies)). Egy Helios Beam a négy IV. szintű ampjával 100 Dark Mattert tartalmaz, egy Wraith pedig, amely csak utolsó szintű darabokat hordoz, 1 540-at ([Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).

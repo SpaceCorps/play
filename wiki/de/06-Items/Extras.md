@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
@@ -7,12 +7,14 @@ Extras sind die Gadgets in den **Extra-Slots** eines Schiffs (zwei auf Protos, K
 | Extra | Wirkung | Nutzungen | Preis |
 | :---- | :------ | :-------- | :---- |
 | **Repair Drone I bis IV** | Repariert deine Hülle, 2 %, 3 %, 4 % und 5 % des Maximums pro Sekunde | unbegrenzt | 5.000 / 15.000 / 35.000 Credits, 2.000 Thulium |
+| **Repair Drone V** | Repariert deine Hülle, 6 % des Maximums pro Sekunde | unbegrenzt | Montage, aus einer Repair Drone IV (Void-Forged) |
 | **Cloaking CPU S** | Verbirgt dein Schiff | 10 | 5.000 Thulium |
 | **Cloaking CPU M** | Verbirgt dein Schiff | 25 | 11.250 Thulium |
 | **Cloaking CPU L** | Verbirgt dein Schiff | 50 | 20.000 Thulium |
 | **P.E.T. Station I bis III** | Ist sie AN, geben 2, 3 oder 5 angedockte [P.E.T.s](/wiki/03-Mechanics/Pets.md#the-station) deinem Schiff Boosts, sammeln Erfahrung und arbeiten; ist sie AUS, tun sie nichts davon | AN / AUS | Montage, nach ihrer Erforschung (der Gegenstandsbaum unten) |
 | **Auto-Rocket CPU** | Ist sie AN, feuert sie deine aktive Rakete selbst auf das Ziel eines Kampfes | AN / AUS | Montage, nach ihrer Erforschung (der Gegenstandsbaum unten) |
 | **Laser Optics I bis V** | Eingesetzt erhöhen sie die Chance deiner Laserschüsse um 2, 4, 6, 8 oder 10 Punkte (nur die beste eingesetzte zählt) | eingesetzt, nichts zu schalten | Montage, nach ihrer Erforschung (der Gegenstandsbaum unten) |
+| **Laser Optics VI** | Eingesetzt erhöht sie die Chance deiner Laserschüsse um 12 Punkte (nur die beste eingesetzte zählt) | eingesetzt, nichts zu schalten | Montage, aus einer Laser Optics V, nach ihrer Erforschung (Void-Forged) |
 
 Die Cloaking CPUs gibt es nur im Shop. Sie lassen sich nicht zusammenführen, und nichts verschenkt sie. Die **EMP Charge** ist kein Extra mehr: Seit 0.4.21 ist sie ein Verbrauchsgut, das wie eine Rakete als Stapel getragen wird und in keinem Slot sitzt, sie belegt also keinen deiner Extra-Slots (siehe [Raketen](/wiki/06-Items/Rockets.md#emp-charge)). Die beiden **Energetic Walls** sind ebenfalls keine Extras mehr: Seit 0.4.22 sind auch sie Verbrauchsgüter, werden als Stapel getragen und sitzen in keinem Slot (siehe [Energetic Wall](#energetic-wall)).
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ Fünf Gegenstände, mit denen deine Laser öfter treffen. Sie werden nicht verka
 | Laser Optics III | +6 Punkte | 10 h | 30.000 | 10 min |
 | Laser Optics IV | +8 Punkte | 16 h | 50.000 | 12,5 min |
 | Laser Optics V | +10 Punkte | 24 h | 75.000 | 15 min |
+| Laser Optics VI | +12 Punkte | 72 h | 3.500.000 | 4 h |
+
+**Laser Optics VI** ist die Void-Forged-Stufe: Sie erhöht um 12 Punkte und wird in der Montage aus einer Laser Optics V hergestellt, mit Void Plates, Abyssal Cores und Listener Shards, sobald die Technologie der Familie [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) erforscht ist.
 
 ## CPUs des Forschungszentrums {#research-cpus}
 

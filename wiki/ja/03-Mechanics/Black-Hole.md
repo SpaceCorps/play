@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b637c119d6a58446 -->
+<!-- wiki-i18n source: cabd19a22e88e584 -->
 <!-- wiki-i18n title: ブラックホール -->
 # ブラックホール {#the-black-hole}
 
@@ -101,20 +101,20 @@
 
 | 艦（標準構成） | 速度 | 帰還不能点 |
 | :--- | ---: | ---: |
-| Ironclad | 119 | 1,808 |
-| Protos | 204 | 1,380 |
-| Wraith | 235 | 1,189 |
-| Kitefin | 242 | 1,143 |
-| Nomad | 260 | 1,014 |
-| Ostirion | 281 | 912 |
-| Paragon | 293 | 894 |
-| Storm | 380 | 793 |
+| Ironclad | 113 | 1,861 |
+| Protos | 200 | 1,401 |
+| Wraith | 227 | 1,247 |
+| Kitefin | 236 | 1,187 |
+| Nomad | 254 | 1,058 |
+| Ostirion | 274 | 922 |
+| Paragon | 286 | 904 |
+| Storm | 371 | 803 |
 
 艦のデザインは元の艦の速度を変え、帰還不能点も変わります。DUMA は Ironclad より遅く、NOTSUM は Storm より速くなります。
 
 毎秒272ユニットを超える速さの艦（高速特化の構成、または Afterburner を作動中の標準の Wraith）では、帰還不能点は、もともとあった位置のままです。速度300なら885、432なら747です。
 
-速度に特化すれば、より深い位置からでも脱出できます。重いシールドを積み込むと、できなくなります（最も遅い艦である Ironclad が、14スロットすべてに Heavy Shield Core を入れると、速度42.5で飛び、帰還不能点は約2,550になります）。帰還不能点のすぐ内側から艦を引き返させられるのは、急加速だけです。作動中の [Afterburner](/wiki/03-Mechanics/Abilities.md) がそれに当たり、作動している間は帰還不能点をより内側へ移します（エンジン1つで15秒、2つで22.5秒、3つで30秒。Afterburner III は、標準の Protos の帰還不能点を1,431から928に、標準の Wraith のものを1,189から847にします）。約410ユニットより内側からは、何をしても脱出できません。速度ステータスをすべて最大までエンチャントした高速特化の艦に、最強の加速（上限までエンチャントした Afterburner III、x1.46）を作動させても同じです。エンチャントしていない高速特化の艦（Engine III には Momentum Thruster IV を3基ずつ、Adaptive Core III には Impulse Thruster IV を3基ずつ組み合わせたもの）が Afterburner III を使った場合、脱出できるのは、せいぜい453の外側からです。
+速度に特化すれば、より深い位置からでも脱出できます。重いシールドを積み込むと、できなくなります（最も遅い艦である Ironclad が、14スロットすべてに Heavy Shield Core を入れると、速度42.5で飛び、帰還不能点は約2,550になります）。帰還不能点のすぐ内側から艦を引き返させられるのは、急加速だけです。作動中の [Afterburner](/wiki/03-Mechanics/Abilities.md) がそれに当たり、作動している間は帰還不能点をより内側へ移します（エンジン1つで15秒、2つで22.5秒、3つで30秒。Afterburner III は、標準の Protos の帰還不能点を1,401から913に、標準の Wraith のものを1,247から861にします）。約380ユニットより内側からは、何をしても脱出できません。速度ステータスをすべて最大までエンチャントした高速特化の艦に、最強の加速（上限までエンチャントした Afterburner IV、x1.575）を作動させても同じです。エンチャントしていない高速特化の艦（Engine IV には Momentum Thruster V を3基ずつ、Adaptive Core IV には Impulse Thruster V を3基ずつ組み合わせたもの）が Afterburner IV を使った場合、脱出できるのは、せいぜい411の外側からです。
 
 帰還不能点からの落下は、ゆっくり始まります。帰還不能点の数ユニット内側にいる艦は、全速力でも、20秒以上かけて引き込まれ、そのあとは加速度的に速くなります。引力による移動は飛行ではないため、飛行距離には数えられません。
 
@@ -165,4 +165,4 @@ Dark Matter は初めてですか？ 研究からプレートまでの全体の�
 - **何個まで。**1つのマップに置ける Dark Matter のコンテナは最大52個で、新しいコンテナは、そのうち最も古いものを押し出し、ほかの種類のコンテナを押し出すことはありません。[Resource Magnet Booster](/wiki/03-Mechanics/Cargo.md) は、Dark Matter を増やしません。
 - **見えるもの。** N.I.K.E. が地平線を越えると、ブラックホールに引き伸ばされて吸い込まれ、入った場所から空間に波紋が広がり、円盤と光子リングが約1.5秒間、強く輝きます（**動きを減らす**では、その3分の1の長さで、光の強さは半分です）。少しして、コンテナがブラックホールから出てきて、縁の所定の位置へ漂っていきます。それぞれ、明るい縁と煌めきを持つ、紫がかった黒い球体で、遠くからでも見つけやすく、カーソルを合わせると **Dark Matter** と表示されます。自分のコンテナには残り秒数が表示され、ミニマップには小さな紫の印が出ます。クランのコンテナも同様です。ほかのパイロットのコンテナがミニマップに表示されるのは、その1分が過ぎてからです。
 - **聞こえるもの。** ブラックホールは Dark Matter を作るとき、やわらかく低い音を立てます。息を吸い込むような音のあと、最初のコンテナが出てくるところで冷たい鐘の音が2つ鳴ります。自分の N.I.K.E. の分は、マップのどこにいても聞こえます。ほかのパイロットの分は、そのコンテナが自分の船から3,200ユニット以内に出てきたときに聞こえ、遠いほど小さくなります。N.I.K.E. が何発飛んでも、鳴るのは3秒に1回までで、音量は**効果音**に従います。
-- **使い道。**アセンブリは、Dark Matter 5個を、Velkonite Reinforced Plate と Orvium Reinforced Plate とともに **Dark Matter Plate** に加工します。[鍛冶場](/wiki/06-Items/Forge.md)は、アイテムを「共鳴」から「光輝」へ、そして「光輝」から「昇華」へ上げるのに、それを2枚要求します。1段階につき Dark Matter 10個です。各強化系統の最終ティアはプレートを4枚と Ancient Control Unit 1個以上を要求し、部品1つにつき Dark Matter 20個です。対象は、ティアIVのAmp、シールドセル、スラスター、Heavy Shield Core、Engine III、Adaptive Core III、Helios Beam、Extra Slots CPU III、Base CPU II です。Skylab の[研究センター](/wiki/03-Mechanics/Research.md#dark-matter)も Dark Matter を必要とします。技術ツリーの頂点にある22の技術それぞれに10個、合計220個を、研究が始まる前にセンターへ追加します。ドローン編成の研究も Dark Matter を必要とし、強さに応じて 5、13、20 のいずれかです。そのぶん 189 個が加わり、合計 409 個になります。Hull Plating の2つの研究でさらに 65 個、艦のデザインと装甲スロットで 490 個が加わります（[研究](/wiki/03-Mechanics/Research.md#ship-technologies)）。Skylab のエンジンモジュール・防衛モジュール・レーダーモジュールのレベルでさらに 115 個が加わります（[研究](/wiki/03-Mechanics/Research.md#module-technologies)）。Helios Beam とティアIVの Amp 4つを合わせると Dark Matter 100個、最終ティアの部品だけを積んだ Wraith なら 1,540個です（[Dark Matter と Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)）。
+- **使い道。**アセンブリは、Dark Matter 5個を、Velkonite Reinforced Plate と Orvium Reinforced Plate とともに **Dark Matter Plate** に加工します。[鍛冶場](/wiki/06-Items/Forge.md)は、アイテムを「共鳴」から「光輝」へ、そして「光輝」から「昇華」へ上げるのに、それを2枚要求します。1段階につき Dark Matter 10個です。各強化系統の最終ティアはプレートを4枚と Ancient Control Unit 1個以上を要求し、部品1つにつき Dark Matter 20個です。対象は、ティアIVのAmp、シールドセル、スラスター、Heavy Shield Core、Engine III、Adaptive Core III、Helios Beam、Extra Slots CPU III、Base CPU II です。Skylab の[研究センター](/wiki/03-Mechanics/Research.md#dark-matter)も Dark Matter を必要とします。技術ツリーの頂点にある43の技術それぞれに10個、合計430個を、研究が始まる前にセンターへ追加します。ドローン編成の研究も Dark Matter を必要とし、強さに応じて 5、13、20 のいずれかです。そのぶん 189 個が加わり、合計 619 個になります。Hull Plating の2つの研究でさらに 65 個、艦のデザインと装甲スロットで 490 個が加わります（[研究](/wiki/03-Mechanics/Research.md#ship-technologies)）。Skylab のエンジンモジュール・防衛モジュール・レーダーモジュールのレベルでさらに 115 個が加わります（[研究](/wiki/03-Mechanics/Research.md#module-technologies)）。Helios Beam とティアIVの Amp 4つを合わせると Dark Matter 100個、最終ティアの部品だけを積んだ Wraith なら 1,540個です（[Dark Matter と Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)）。

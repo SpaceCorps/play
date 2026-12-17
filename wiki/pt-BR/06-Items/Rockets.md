@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Foguetes -->
 # Foguetes {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ A loja vende os quatro foguetes Comuns, um tipo por vez, e depois deles Flares e
 
 ## Contra os alienígenas {#against-the-aliens}
 
-Os foguetes necessários para matar um alienígena, um tipo de foguete de cada vez, com cada foguete sorteando a média do seu intervalo (Alpha; os alienígenas do Beta e do Gamma têm 1,5 e 2 vezes a força). Uma explosão conta como a nave ao lado da qual ela explode a recebe, um pouco aquém do centro (de 93 a 96% do dano do centro). O escudo de um alienígena recebe 80% de um impacto, menos a penetração de escudo do foguete. Com o sorteio mais baixo, um abate leva até 15% mais foguetes do que a tabela diz (um Lancet I precisa de 48 para um Goombah, não de 43); com o melhor, até 13% menos (39). Um Rivet II, um Lancet III e um Rivet III matam um Phantasm com um acerto em qualquer sorteio; um Rivet I precisa de dois num sorteio de 2.600 ou mais, e de três abaixo disso.
+Os foguetes necessários para matar um alienígena, um tipo de foguete de cada vez, com cada foguete sorteando a média do seu intervalo (Alpha; os alienígenas do Beta e do Gamma têm 1,5 e 2 vezes a força). Uma explosão conta como a nave ao lado da qual ela explode a recebe, um pouco aquém do centro (de 93 a 96% do dano do centro). O escudo de um alienígena recebe 85% de um impacto, menos a penetração de escudo do foguete. Com o sorteio mais baixo, um abate leva até 15% mais foguetes do que a tabela diz (um Lancet I precisa de 48 para um Goombah, não de 43); com o melhor, até 13% menos (39). Um Rivet II, um Lancet III e um Rivet III matam um Phantasm com um acerto em qualquer sorteio; um Rivet I precisa de dois num sorteio de 2.600 ou mais, e de três abaixo disso.
 
 | Foguetes para matar | Seeker (1.600) | Phantasm (5.200) | Bulwark (26.000) | Goombah (80.000) | Crystalys (416.000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Os foguetes necessários para matar um alienígena, um tipo de foguete de cada v
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - Os foguetes de alvo único **Comuns** matam um Seeker com um acerto em qualquer sorteio e um Phantasm com três (um Lancet I precisa de um quarto no sorteio mais baixo); são os foguetes do dia a dia dos primeiros setores. Os **Raros** são para o Bulwark e o Goombah: sete foguetes Lancet II derrubam um Bulwark em cerca de 20 segundos de temporizador. Os **Épicos** de alvo único matam um Goombah com oito (Rivet III) a onze (Lancet III). As explosões valem o preço quando vários alienígenas estão juntos: um Scatter III explodindo sobre um bando de cinco Phantasms (todos a até 250 unidades do alvo para o qual você mirou) causa cerca de 32.000 de dano ao bando em um único disparo.
-- Um abate só com foguetes é um gasto de verdade, não um jeito de ficar rico: um foguete comum de alvo único custa de 9% (um Rivet I num Phantasm) a 47% (um Lancet I num Crystalys) do que o abate paga (créditos, e Thulium a 200 créditos cada), e as explosões raras contra o alienígena mais forte custam mais do que o abate paga (um Ember II num Crystalys: 135%). Matar o **Crystalys** com um único tipo exige de 40 a 169 foguetes e de dois a oito minutos de temporizador; uma pilha cheia de 500 foguetes Épicos basta para seis a doze deles. O alienígena mais forte pede um plano: seus lasers com munição x2, um foguete intermediário a cada 3 segundos desde o primeiro segundo, e os foguetes grandes abaixo como o golpe extra.
+- Um abate só com foguetes é um gasto de verdade, não um jeito de ficar rico: um foguete comum de alvo único custa de 19% (um Rivet I num Phantasm) a 47% (um Lancet I num Crystalys) do que o abate paga (créditos, e Thulium a 200 créditos cada), e as explosões raras contra o alienígena mais forte custam mais do que o abate paga (um Ember II num Crystalys: 135%). Matar o **Crystalys** com um único tipo exige de 40 a 169 foguetes e de dois a oito minutos de temporizador; uma pilha cheia de 500 foguetes Épicos basta para seis a doze deles. O alienígena mais forte pede um plano: seus lasers com munição x2, um foguete intermediário a cada 3 segundos desde o primeiro segundo, e os foguetes grandes abaixo como o golpe extra.
 - O pagamento de um abate é o mesmo, seja como for que ele foi feito (veja [o Crystalys](/wiki/04-Aliens/Crystalys.md) para o maior), então um abate com foguetes compensa quando poupa tempo e custa menos do que paga.
 - **Alienígenas também disparam foguetes.** O Pirate Boss, a Dormant Force e as Pulses dos [enxames](/wiki/05-Swarms/Swarms.md) e os Siege Wardens dos [clãs](/wiki/03-Mechanics/Clans.md#clan-wardens) lançam foguetes Rivet retos no piloto que os atacou, com temporizadores próprios (5 segundos nos enxames, de 8 a 24 nos Siege Wardens) que a sua formação não muda. **O foguete de um alienígena não sorteia e não usa os intervalos acima**: causa um dano fixo de 2.500 (Rivet I), 5.000 (Rivet II) ou 7.500 (Rivet III), mais no Beta e no Gamma, onde os alienígenas têm 1,5 e 2 vezes a força (o foguete de um Clan Warden é o mesmo em todos os mundos). Uma nave que não para de se mover os esquiva. Os chefes dos enxames também largam foguetes nas suas caixas.
 

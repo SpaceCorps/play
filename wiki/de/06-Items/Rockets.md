@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Raketen -->
 # Raketen {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Der Shop verkauft die vier gewöhnlichen Raketen, Art für Art, und danach Flare
 
 ## Gegen die Aliens {#against-the-aliens}
 
-Die Raketen, die man braucht, um ein Alien abzuschießen, eine Raketenart nach der anderen, jede Rakete würfelt den Durchschnitt ihres Bereichs (Alpha; Aliens in Beta und Gamma sind 1,5- und 2-mal so stark). Eine Explosion zählt so, wie das Schiff sie abbekommt, neben dem sie platzt, knapp vor dem Zentrum (93 bis 96 % des Schadens im Zentrum). Der Schild eines Aliens nimmt 80 % eines Treffers, abzüglich der Schilddurchdringung der Rakete. Beim niedrigsten Wurf braucht ein Abschuss bis zu 15 % mehr Raketen, als die Tabelle sagt (eine Lancet I braucht 48 für einen Goombah, nicht 43), beim besten bis zu 13 % weniger (39). Eine Rivet II, eine Lancet III und eine Rivet III zerstören einen Phantasm bei jedem Wurf mit einem Treffer; eine Rivet I braucht bei einem Wurf ab 2.600 zwei und darunter drei.
+Die Raketen, die man braucht, um ein Alien abzuschießen, eine Raketenart nach der anderen, jede Rakete würfelt den Durchschnitt ihres Bereichs (Alpha; Aliens in Beta und Gamma sind 1,5- und 2-mal so stark). Eine Explosion zählt so, wie das Schiff sie abbekommt, neben dem sie platzt, knapp vor dem Zentrum (93 bis 96 % des Schadens im Zentrum). Der Schild eines Aliens nimmt 85 % eines Treffers, abzüglich der Schilddurchdringung der Rakete. Beim niedrigsten Wurf braucht ein Abschuss bis zu 15 % mehr Raketen, als die Tabelle sagt (eine Lancet I braucht 48 für einen Goombah, nicht 43), beim besten bis zu 13 % weniger (39). Eine Rivet II, eine Lancet III und eine Rivet III zerstören einen Phantasm bei jedem Wurf mit einem Treffer; eine Rivet I braucht bei einem Wurf ab 2.600 zwei und darunter drei.
 
 | Raketen bis zum Abschuss | Seeker (1.600) | Phantasm (5.200) | Bulwark (26.000) | Goombah (80.000) | Crystalys (416.000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Die Raketen, die man braucht, um ein Alien abzuschießen, eine Raketenart nach d
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - Die **gewöhnlichen** Einzelziel-Raketen schießen einen Seeker bei jedem Wurf mit einem Treffer und einen Phantasm mit dreien ab (eine Lancet I braucht bei ihrem niedrigsten Wurf einen vierten); sie sind die Alltagsraketen der ersten Sektoren. Die **seltenen** sind für den Bulwark und den Goombah: Sieben Lancet-II-Raketen brauchen für einen Bulwark etwa 20 Sekunden Timer. Die **epischen** Einzelziel-Raketen schießen einen Goombah mit acht (Rivet III) bis elf (Lancet III) ab. Die Flächenschaden-Raketen sind ihren Preis wert, wenn mehrere Aliens dicht beieinander stehen: Eine Scatter III, die über einem Rudel aus fünf Phantasms platzt (alle innerhalb von 250 Einheiten um das Ziel, auf das du gezielt hast), richtet auf einen Schlag etwa 32.000 Schaden im Rudel an.
-- Ein Abschuss allein mit Raketen ist eine echte Ausgabe, kein Weg zum Reichtum: Eine gewöhnliche Einzelziel-Rakete kostet zwischen 9 % (eine Rivet I bei einem Phantasm) und 47 % (eine Lancet I bei einem Crystalys) dessen, was der Abschuss zahlt (Credits, und Thulium zu je 200 Credits), und die seltenen Flächenschaden-Raketen kosten beim stärksten Alien mehr, als der Abschuss zahlt (eine Ember II bei einem Crystalys: 135 %). Den **Crystalys** allein mit einer Raketenart abzuschießen, braucht 40 bis 169 Raketen und zwei bis acht Minuten Timer; ein voller Vorrat von 500 epischen Raketen reicht für sechs bis zwölf davon. Das stärkste Alien braucht einen Plan: deine Laser mit x2-Munition, eine Rakete mittlerer Stufe alle 3 Sekunden ab der ersten Sekunde und die großen Raketen unten als Burst.
+- Ein Abschuss allein mit Raketen ist eine echte Ausgabe, kein Weg zum Reichtum: Eine gewöhnliche Einzelziel-Rakete kostet zwischen 19 % (eine Rivet I bei einem Phantasm) und 47 % (eine Lancet I bei einem Crystalys) dessen, was der Abschuss zahlt (Credits, und Thulium zu je 200 Credits), und die seltenen Flächenschaden-Raketen kosten beim stärksten Alien mehr, als der Abschuss zahlt (eine Ember II bei einem Crystalys: 135 %). Den **Crystalys** allein mit einer Raketenart abzuschießen, braucht 40 bis 169 Raketen und zwei bis acht Minuten Timer; ein voller Vorrat von 500 epischen Raketen reicht für sechs bis zwölf davon. Das stärkste Alien braucht einen Plan: deine Laser mit x2-Munition, eine Rakete mittlerer Stufe alle 3 Sekunden ab der ersten Sekunde und die großen Raketen unten als Burst.
 - Der Lohn eines Abschusses ist derselbe, egal wie er erzielt wurde (den größten findest du auf der Seite des [Crystalys](/wiki/04-Aliens/Crystalys.md)), ein Raketenabschuss lohnt sich also, wenn er dir Zeit spart und weniger kostet, als er zahlt.
 - **Auch Aliens feuern Raketen.** Der Pirate Boss sowie die Dormant Force und die Pulses der [Schwärme](/wiki/05-Swarms/Swarms.md) und die Siege Wardens der [Clans](/wiki/03-Mechanics/Clans.md#clan-wardens) schießen gerade Rivet-Raketen auf den Piloten, der sie angegriffen hat, mit eigenen Timern (5 Sekunden bei den Schwärmen, 8 bis 24 bei den Siege Wardens), die deine Formation nicht ändert. **Die Rakete eines Aliens würfelt nicht und nutzt nicht die Bereiche oben**: Sie richtet feste 2.500 (Rivet I), 5.000 (Rivet II) oder 7.500 (Rivet III) an, in Beta und Gamma mehr, wo Aliens 1,5- und 2-mal so stark sind (die Rakete eines Clan Wardens ist in jeder Welt dieselbe). Ein Schiff, das in Bewegung bleibt, weicht ihnen aus. Die Bosse der Schwärme lassen in ihren Kisten außerdem Raketen fallen.
 

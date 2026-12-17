@@ -29,7 +29,7 @@ In the first two you come back after a few seconds (3 by default), so the fight 
 
 ## Last Ship Flying
 
-Sixteen pilots land round the edge of a large map, **Expanse**, and fight until one is left. **Everybody flies the same standard ship**, a Protos with one weak Quantum Laser I and no shield, so your own ship and gear stay behind (your pilot progression still counts). The numbers below are the starting values and can change.
+Sixteen pilots land round the edge of a large map, **Expanse**, and fight until one is left. **Everybody flies the same standard ship**, a Protos with one weak Quantum Laser I and no shield, so your own ship and gear stay behind (your pilot progression still counts, except the ship kit). The numbers below are the starting values and can change.
 
 - **Landing.** About 60 seconds, with **weapons safe** until the first stage of the ring has closed.
 - **Containers.** About 120 lie on the map: **Common**, **Rare** and **Epic**, with better items in the better ones. Fly near one and **Take** it (or press its key): each item in it is **fitted at once** to a free slot, or in place of a weaker item of its kind, and the box says what changed. What fits nowhere stays in the box.

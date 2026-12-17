@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: Extrautrustning -->
 # Extrautrustning {#extras}
 
@@ -7,12 +7,14 @@ Extrautrustning är de prylar som sitter i ett skepps **extraplatser** (två på
 | Extra | Vad den gör | Användningar | Pris |
 | :---- | :---------- | :----------- | :--- |
 | **Repair Drone I till IV** | Reparerar ditt skrov, 2 %, 3 %, 4 % och 5 % av maxvärdet per sekund | obegränsat | 5 000 / 15 000 / 35 000 krediter, 2 000 Thulium |
+| **Repair Drone V** | Reparerar ditt skrov, 6 % av maxvärdet per sekund | obegränsat | Monteringen, av en Repair Drone IV (Void-Forged) |
 | **Cloaking CPU S** | Döljer ditt skepp | 10 | 5 000 Thulium |
 | **Cloaking CPU M** | Döljer ditt skepp | 25 | 11 250 Thulium |
 | **Cloaking CPU L** | Döljer ditt skepp | 50 | 20 000 Thulium |
 | **P.E.T. Station I till III** | När den är PÅ ger 2, 3 eller 5 dockade [P.E.T.s](/wiki/03-Mechanics/Pets.md#the-station) boosts åt ditt skepp, samlar erfarenhet och arbetar; när den är AV gör de inget av det | PÅ / AV | Monteringen, efter sin forskning (föremålsträdet nedan) |
 | **Auto-Rocket CPU** | När den är PÅ avfyrar den din aktiva raket av sig själv mot målet i en strid | PÅ / AV | Monteringen, efter sin forskning (föremålsträdet nedan) |
 | **Laser Optics I till V** | Monterade lägger de till 2, 4, 6, 8 eller 10 poäng till chansen att dina laservolleyer träffar (bara den bästa monterade räknas) | monterade, inget att slå om | Monteringen, efter sin forskning (föremålsträdet nedan) |
+| **Laser Optics VI** | Monterad lägger den till 12 poäng till chansen att dina laservolleyer träffar (bara den bästa monterade räknas) | monterad, inget att slå om | Monteringen, av en Laser Optics V, efter sin forskning (Void-Forged) |
 
 Cloaking CPU säljs bara i butiken. De kan inte slås ihop, och ingenting ger dig dem gratis. **EMP Charge** är inte längre extrautrustning: sedan 0.4.21 är den en förbrukningsvara som bärs i en hög, som en raket, och inte sätts i någon plats, så den tar ingen av dina extraplatser (se [Raketer](/wiki/06-Items/Rockets.md#emp-charge)). De två **Energetic Wall** är inte heller extrautrustning längre: sedan 0.4.22 är de förbrukningsvaror också, bärs i en hög och sätts inte i någon plats (se [Energetic Wall](#energetic-wall)).
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ Fem föremål som gör att dina lasrar träffar oftare. De säljs inte: Monterin
 | Laser Optics III | +6 poäng | 10 h | 30 000 | 10 min |
 | Laser Optics IV | +8 poäng | 16 h | 50 000 | 12,5 min |
 | Laser Optics V | +10 poäng | 24 h | 75 000 | 15 min |
+| Laser Optics VI | +12 poäng | 72 h | 3 500 000 | 4 h |
+
+**Laser Optics VI** är den i Void-Forged-nivån: den lägger till 12 poäng och tillverkas i Monteringen av en Laser Optics V, med Void Plates, Abyssal Cores och Listener Shards, när teknologin i familjen [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) är forskad fram.
 
 ## Forskningscentrumets CPU:er {#research-cpus}
 

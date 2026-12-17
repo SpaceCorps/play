@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de81cbf0f49d08d2 -->
+<!-- wiki-i18n source: 7c81a1e9d078c186 -->
 <!-- wiki-i18n title: Perícias do piloto -->
 # Perícias do piloto {#pilot-skills}
 
@@ -24,6 +24,7 @@ Um piloto novo não está com força total. No nível 1, um laser e um foguete c
 - **Esquiva**: A nave de todo piloto esquiva 3% dos golpes que podem ser esquivados, antes de qualquer perícia ou formação somar
 - **Nível de casco**: A raridade da sua nave o define, como mostra a tabela abaixo. O tamanho do seu porão e o XP da Massa o acompanham
 - **Porão**: Conta as unidades de recursos que você coleta durante um voo, até o tamanho que o seu nível de casco lhe dá. Está cheio a partir de 90% disso, e um porão cheio faz a Massa pagar ×1,5. Nada é recusado
+- **Tamanho do porão**: Cada escolha da bifurcação da Massa que aumenta o tamanho do porão amplia o porão na proporção da bifurcação, arredondada para baixo. O bônus de porão cheio continua começando no mesmo número de unidades que sem a escolha e, quando o porão maior também está cheio, esse bônus cresce na mesma proporção
 - **Limite suave por hora**: A maioria das estatísticas paga o XP completo só até um limite por hora, contado na unidade própria da estatística ao longo da hora do relógio UTC. Acima dele, um evento paga 25% do XP dele
 - **Treino**: O XP de uma perícia também paga 10% de si ao atributo dela. Um atributo no nível 100 treina as perícias dele 25% mais rápido que no nível 1
 - **Pontos de reset**: Uma estatística paga pontos de reset uma única vez, na primeira vez que alcança o nível 10 / 25 / 50 / 75 / 100: 2 / 5 / 10 / 20 / 40, ou seja, 77 por uma estatística que chega ao nível 100. Resgate-os na página Temporada
@@ -225,7 +226,7 @@ Você as escolhe na página **Perícias do piloto**. Abra uma estatística e as 
 
 | Estatística | Lado A | Lado B |
 | :--- | :--- | :--- |
-| **Massa** | +2% de casco máximo | +5% de tamanho do porão (Ainda sem efeito) |
+| **Massa** | +2% de casco máximo | +5% de tamanho do porão |
 | **Tenacidade** | -1% de dano sofrido | +1% de escudo máximo |
 | **Reflexos** | -2% de tempo de recarga das habilidades | +3% de regeneração de Flux |
 | **Instinto** | +0,5 pts de chance de saque | +2% de XP por abates |
@@ -248,8 +249,6 @@ Você as escolhe na página **Perícias do piloto**. Abra uma estatística e as 
 | **Comércio** | -1,5% nos preços da Loja | -2% nas taxas do Leilão |
 
 <!-- skills-forks:end -->
-
-Alguns lados ainda não têm nada para mudar. Você pode escolhê-los mesmo assim e a escolha fica salva, mas por enquanto eles não fazem nada. A tabela e a página os marcam com **Ainda sem efeito**.
 
 ## A página Perícias do piloto {#the-pilot-skills-page}
 

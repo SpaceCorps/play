@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de81cbf0f49d08d2 -->
+<!-- wiki-i18n source: 7c81a1e9d078c186 -->
 <!-- wiki-i18n title: Aptitudes de pilote -->
 # Aptitudes de pilote {#pilot-skills}
 
@@ -24,6 +24,7 @@ Un nouveau pilote n’est pas à pleine puissance. Au niveau 1, un laser et une 
 - **Esquive** : Le vaisseau de chaque pilote esquive 3 % des coups qui peuvent être esquivés, avant qu’aucune aptitude ou formation n’y ajoute
 - **Niveau de coque** : La rareté de votre vaisseau le fixe, comme le montre le tableau ci-dessous. La taille de votre soute et l’XP de la Masse le suivent
 - **Soute** : Elle compte les unités de ressources que vous ramassez pendant un vol, jusqu’à la taille que lui donne son niveau de coque. Elle est pleine à partir de 90 % de cela, et une soute pleine fait payer la Masse ×1,5. Rien n’est jamais refusé
+- **Taille de la soute** : Chaque choix de l’embranchement de la Masse qui ajoute de la taille à la soute agrandit la soute de la part de l’embranchement, arrondie à l’inférieur. Le bonus de soute pleine commence toujours au même nombre d’unités que sans ce choix, et dès que la soute agrandie est pleine elle aussi, ce bonus augmente de la même part
 - **Plafond horaire souple** : La plupart des statistiques ne paient l’XP entière que jusqu’à un plafond par heure, compté dans l’unité propre de la statistique sur l’heure d’horloge UTC. Au-delà, un événement paie 25 % de son XP
 - **Entraînement** : L’XP d’une aptitude verse aussi 10 % d’elle-même à son attribut. Un attribut au niveau 100 entraîne ses aptitudes 25 % plus vite qu’au niveau 1
 - **Points de réinitialisation** : Une statistique rapporte des points de réinitialisation une seule fois, la première fois qu’elle atteint le niveau 10 / 25 / 50 / 75 / 100 : 2 / 5 / 10 / 20 / 40, soit 77 pour une statistique qui atteint le niveau 100. Réclamez-les sur la page Saison
@@ -225,7 +226,7 @@ Vous les choisissez sur la page **Aptitudes de pilote**. Ouvrez une statistique�
 
 | Statistique | Côté A | Côté B |
 | :--- | :--- | :--- |
-| **Masse** | +2 % de coque max | +5 % de taille de la soute (Pas encore d’effet) |
+| **Masse** | +2 % de coque max | +5 % de taille de la soute |
 | **Ténacité** | -1 % de dégâts subis | +1 % de bouclier max |
 | **Réflexes** | -2 % de temps de recharge des compétences | +3 % de régénération de Flux |
 | **Instinct** | +0,5 pts de chance de butin | +2 % d’XP par élimination |
@@ -248,8 +249,6 @@ Vous les choisissez sur la page **Aptitudes de pilote**. Ouvrez une statistique�
 | **Commerce** | -1,5 % sur les prix de la Boutique | -2 % sur les frais d’Enchères |
 
 <!-- skills-forks:end -->
-
-Certains côtés n’ont encore rien à modifier. Vous pouvez tout de même les choisir et votre choix est enregistré, mais ils ne font rien pour le moment. Le tableau et la page les signalent par **Pas encore d’effet**.
 
 ## La page Aptitudes de pilote {#the-pilot-skills-page}
 

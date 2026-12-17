@@ -104,14 +104,16 @@ La forza di un’abilità è una **quota di un valore della tua nave** (scudo ma
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | ripristina 18% del tuo scudo massimo | 10 s | 120 s | 38 | 8,3% |
 | **Shield Surge** | II | Basic Shield Core | ripristina 36% del tuo scudo massimo | 10 s | 105 s | 38 | 9,5% |
-| **Shield Surge** | III | Heavy Shield Core | ripristina 60% del tuo scudo massimo | 10 s | 90 s | 38 | 11,1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | ripristina 60% del tuo scudo massimo | 10 s | 90 s | 38 | 11,1% |
 | **Afterburner** | I | Engine I | +20% di velocità | 15 s | 120 s | 28 | 12,5% |
 | **Afterburner** | II | Engine II | +30% di velocità | 15 s | 105 s | 28 | 14,3% |
 | **Afterburner** | III | Engine III | +40% di velocità | 15 s | 90 s | 28 | 16,7% |
+| **Afterburner** | IV | Engine IV | +50% di velocità | 15 s | 90 s | 28 | 16,7% |
 | **Emergency Repair** | I | Repair Drone I | cura 12% del tuo scafo massimo | 10 s | 120 s | 38 | 8,3% |
 | **Emergency Repair** | II | Repair Drone II | cura 15% del tuo scafo massimo | 10 s | 105 s | 38 | 9,5% |
 | **Emergency Repair** | III | Repair Drone III | cura 19,2% del tuo scafo massimo | 10 s | 90 s | 38 | 11,1% |
 | **Emergency Repair** | IV | Repair Drone IV | cura 24% del tuo scafo massimo | 10 s | 75 s | 38 | 13,3% |
+| **Emergency Repair** | V | Repair Drone V | cura 28,8% del tuo scafo massimo | 10 s | 60 s | 38 | 16,7% |
 
 Più moduli dello stesso tipo in una configurazione: quello di grado più basso stabilisce la forza e la ricarica indicate sopra, e ogni altro ne aggiunge 50%.
 

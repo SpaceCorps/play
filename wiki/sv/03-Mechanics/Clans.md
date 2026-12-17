@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Klaner -->
 # Klaner {#clans}
 
@@ -246,7 +246,7 @@ Nivån avgör hur många utomjordingar uppdragen kräver, vilken utomjording det
 ### Vem som räknas {#who-counts}
 
 - **Klanens totalsumma räknas.** Staplarna på fliken Operationer är hela klanens.
-- **Ditt minimum.** För att få del av dagens belöning måste du göra **5 % av dagens arbete**, ungefär åtta minuters riktig jakt. Fliken visar det som »Ditt arbete i dag: 312 av 469 enheter«. En arbetsenhet är en sekund av spelande: en nedskjutning räknas som den tid det tar att hitta och förgöra den utomjordingen, och en flygsträcka som den tid det tar att flyga den. För en Veteran-klan är en Seeker värd ungefär 12 enheter, en Phantasm 22, en Bulwark 123 och 1 000 flugna enheter ungefär 5; minimum är 454 till 486 enheter, oavsett dag och nivå.
+- **Ditt minimum.** För att få del av dagens belöning måste du göra **5 % av dagens arbete**, ungefär åtta minuters riktig jakt. Fliken visar det som »Ditt arbete i dag: 312 av 469 enheter«. En arbetsenhet är en sekund av spelande: en nedskjutning räknas som den tid det tar att hitta och förgöra den utomjordingen, och en flygsträcka som den tid det tar att flyga den. För en Veteran-klan är en Seeker värd ungefär 12 enheter, en Phantasm 22, en Bulwark 123 och 1 000 flugna enheter ungefär 5; minimum är 453 till 486 enheter, oavsett dag och nivå.
 - **Minst tre medlemmar** måste ha nått sitt minimum innan ett steg kan bli klart. Är ett steg fullt och färre har nått det **väntar** det (»Steg 3 är fullt, men bara 2 medlemmar har nått sitt minimum«), och nedskjutningar av det stegets utomjording läggs fortfarande till arbetet för de medlemmar som gjorde dem tills den tredje kommer upp. En klan med färre än tre piloter kan inte göra klart något steg.
 - **Vem som får en nedskjutning.** Piloten som får betalt för nedskjutningen och hens gruppkamrater inom 8 000 enheter som sköt de senaste 15 sekunderna ([Grupper](/wiki/03-Mechanics/Groups.md#sharing-kills)). En klan räknar en nedskjutning **en gång**, hur många av dess piloter som än var med i gruppen, och nedskjutningens arbete delas lika mellan dem. Två klaner i en grupp räknar den en gång var.
 - **Vilka nedskjutningar.** Bara det öppna stegets utomjording: den vanliga Seeker, Phantasm, Bulwark eller Goombah. Svärmskepp, andra piloter och en väktares hjälpare räknas inte som dessa utomjordingar. En nedskjutning räknas för den värld där den sker, och mer i en starkare värld: **1 i Alpha, 1,5 i Beta, 2 i Gamma** ([Världar](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Ett bossteg räknar [svärmarnas](/wiki/05-Swarms/Swarms.md) bossar, en för varje klan som har en pilot som gjorde minst 5 % av skadan.
@@ -397,10 +397,10 @@ Tabellen visar bästa fallet; i spelet, ta med så många du kan. Sedan 0.5.12 r
 | :--- | :--- | :--- |
 | 5 piloter | förlorar mot varje väktare | förlorar |
 | 10 piloter | förlorar mot varje väktare | förlorar |
-| 20 piloter | vinner bara mot Siege Warden I och II, på 7,1 till 7,4 minuter, och förlorar 4 till 6 skepp, mot Brood Warden III, på 3,5 minuter, och förlorar 8 skepp, samt mot Wrath Warden II, på 10,1 minuter, och förlorar 14 skepp | förlorar |
-| 30 piloter | vinner mot alla väktare på 2,0 till 4,7 minuter och förlorar 2 till 10 skepp | vinner bara mot Siege Warden I och II, på 10,1 till 10,6 minuter, och förlorar 6 till 9 skepp, samt mot Brood Warden III, på 4,8 minuter, och förlorar 11 skepp |
+| 20 piloter | vinner bara mot Siege Warden I och II, på 6,9 till 7,2 minuter, och förlorar 4 till 6 skepp, mot Brood Warden III, på 3,5 minuter, och förlorar 8 skepp, samt mot Wrath Warden II, på 9,3 minuter, och förlorar 13 skepp | förlorar |
+| 30 piloter | vinner mot alla väktare på 2,0 till 4,7 minuter och förlorar 2 till 10 skepp | vinner bara mot Siege Warden I och II, på 9,8 till 10,3 minuter, och förlorar 6 till 9 skepp, samt mot Brood Warden III, på 4,8 minuter, och förlorar 11 skepp |
 
-I beräkningen har den minsta besättning som vinner med x2-ammunition **15 till 25 piloter** (som minst mot Siege Warden II) och förlorar **10 till 16** skepp på köpet; med x1-ammunition har den **24 till 37** piloter och förlorar 12 till 24. En väktares lasrar slår med hundratals per salva i styrka I och tusentals i styrka III, och dess hjälpare läggs till: skeppet den slåss mot faller på 18 till 70 sekunder, och sedan vänder den sig mot nästa, så även en besättning som vinner förlorar många skepp.
+I beräkningen har den minsta besättning som vinner med x2-ammunition **15 till 25 piloter** (som minst mot Siege Warden II) och förlorar **9 till 17** skepp på köpet; med x1-ammunition har den **24 till 37** piloter och förlorar 11 till 23. En väktares lasrar slår med hundratals per salva i styrka I och tusentals i styrka III, och dess hjälpare läggs till: skeppet den slåss mot faller på 18 till 70 sekunder, och sedan vänder den sig mot nästa, så även en besättning som vinner förlorar många skepp.
 
 Tabellen gäller en besättning med utrustning för väktarens egen nivå. Svagare skepp klarar sig sämre. **Din** klans väktare matchar alltid **din** nivå, som klanens fem bästa piloter bestämmer, så ta med dem.
 

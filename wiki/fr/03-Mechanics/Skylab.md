@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ce59674e3486a89b -->
+<!-- wiki-i18n source: 36c421d7b4332a9d -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -269,7 +269,7 @@ Les technologies des trois modules demandent 115 Dark Matter et 14 j 15 h de rec
 
 Le Module Moteurs abrite les moteurs qui font voler votre Skylab. Il a les niveaux 1 à 5, et chaque niveau accueille un moteur de plus. Les moteurs que vous montez et le poids de toute la station décident de sa vitesse (voir [Poids et vitesse](#weight-and-speed)).
 
-- **Ce qui se monte** : des objets [Engine](/wiki/06-Items/Propulsion.md) avec leurs propulseurs dedans, pris dans votre inventaire : un Engine I, II ou III. Un Adaptive Core ne convient pas : son bonus de vitesse est l’affaire d’un vaisseau. Un moteur garde ses propulseurs et ses bonus de la Forge quand vous le retirez.
+- **Ce qui se monte** : des objets [Engine](/wiki/06-Items/Propulsion.md) avec leurs propulseurs dedans, pris dans votre inventaire : un Engine I, II, III ou IV. Un Adaptive Core ne convient pas : son bonus de vitesse est l’affaire d’un vaisseau. Un moteur garde ses propulseurs et ses bonus de la Forge quand vous le retirez.
 - **Comment** : votre **vaisseau doit être amarré** et le Skylab ne doit pas être en route. La carte Moteurs de la fenêtre Univers liste vos moteurs libres : glissez-en un sur un emplacement libre ou cliquez dessus, et cliquez sur un moteur monté pour le retirer. La carte montre aussi la poussée, le poids, la vitesse et la durée d’un saut.
 - **Un voyage exige** : le module construit, allumé, pas en amélioration et contenant au moins un moteur.
 - **Recherche** : chaque niveau demande sa propre technologie, Module Moteurs I à V (voir le tableau plus haut).
@@ -403,9 +403,10 @@ Ce que font les moteurs pour une station dont tous les modules sont au niveau 15
 
 | Moteurs montés | Poids (MU) | Poussée | Vitesse (unités par seconde) | Un saut | À travers la carte (14 sauts) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 Engine I (Module Moteurs niveau 1) | 2 289 | 5,1 | 0,13 | 1 j 7 h | 18 j 4 h |
-| 3 Engine II, chacun avec 2 Impulse Thruster II (niveau 3) | 2 321 | 92,1 | 2,38 | 1 h 45 min | 1 j |
-| 5 Engine III, chacun avec 3 Impulse Thruster IV (niveau 5) | 2 353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
+| 1 Engine I (Module Moteurs niveau 1) | 2 289 | 3,8 | 0,10 | 1 j 18 h | 24 j 8 h |
+| 3 Engine II, chacun avec 2 Impulse Thruster II (niveau 3) | 2 321 | 77,0 | 1,99 | 2 h 6 min | 1 j 5 h |
+| 5 Engine III, chacun avec 3 Impulse Thruster IV (niveau 5) | 2 353 | 294,4 | 7,51 | 33 min | 7 h 46 min |
+| 5 Engine IV, chacun avec 3 Impulse Thruster V (niveau 5) | 2 353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
 
 Au niveau 20 du Noyau, la station pèse 16 % de plus, et les meilleurs moteurs mettent 32 minutes par saut et 7 h 35 min pour traverser la carte.
 
@@ -451,7 +452,7 @@ Vous ne voyez que les cellules que vous connaissez.
 Cliquez sur une cellule connue de la carte : le panneau de la cellule montre l’**aperçu** du voyage, que le serveur planifie avec votre Skylab tel qu’il est maintenant, et **Partir** y envoie le Skylab. Il vole un saut à la fois à la vitesse de ses moteurs, arrive dans la cellule et **y chasse jusqu’à ce que vous donniez un autre ordre**. **Rappeler** le renvoie à son port par le plus court chemin connu.
 
 - **L’itinéraire** compte le moins de sauts possible sur des cellules que vous connaissez et dont la difficulté est permise par le niveau de votre Module Défense. Parmi les itinéraires de même longueur, on en choisit un, toujours le même.
-- **L’horloge** est celle du serveur : l’arrivée est fixée quand le Skylab part, et un voyage continue quand vous êtes déconnecté. Un nouvel ordre donné en route prend effet à la cellule suivante : le saut en cours est terminé.
+- **L’horloge** est celle du serveur : l’arrivée est fixée quand le Skylab part, et un voyage continue quand vous êtes déconnecté. Un nouvel ordre **Partir** donné en route prend effet à la cellule suivante : le saut en cours est terminé. **Rappeler** fait faire demi-tour au Skylab là où il est : il revient par le chemin qu’il a pris et est de retour au port après le temps qu’il a déjà volé (rappelé 5 minutes après son départ, il est de retour 5 minutes plus tard, quelle que soit la durée d’un saut). Un Skylab qui n’a pas encore quitté son port s’amarre aussitôt, et celui qui est déjà sur le chemin du retour garde son arrivée.
 - **Ce qui bloque un ordre** : pas de Module Moteurs, ou un module éteint ou en amélioration ; pas de moteur monté ; pas assez d’énergie ; un Skylab détruit ; la cellule où il se trouve déjà ; une cellule que vous ne connaissez pas ; une cellule trop difficile pour votre Module Défense ; aucun itinéraire connu.
 - **En route**, les quatre modules de l’Expédition ne peuvent pas être allumés ni éteints, le Module Moteurs ne peut pas être amélioré et rien ne peut être monté ni retiré. En chemin, il rencontre les aliens des cellules qu’il traverse à la moitié du rythme qu’il aurait s’il y restait.
 - **Messages** : un message vous dit quand le Skylab arrive, quand il est détruit ou réparé et quand sa baie est pleine, et les quatre s’accompagnent d’un son discret qui leur est propre.

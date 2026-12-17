@@ -62,9 +62,9 @@ Your loose modules are listed beside the grid.
 
 A module fits only on open cells that no other module covers. The game shows in red where it cannot stand. Click a fitted module, then press **Move** or **Take out**.
 
-A module stands in one grid at a time. To use it on another hull, take it out first. You can fit as many copies of a module as you own and have room for, each at full value. A module in the Transport Cache cannot be fitted. In the Hangar's inventory, a module that stands in a grid carries a grid mark. While it stands there it cannot be thrown away, used up in a Forge merge or put in the Transport Cache.
+A module stands in one grid at a time. To use it on another hull, take it out first. You can fit as many copies of a module as you own and have room for, but once the copies of one module add up to more than +20 %, each further copy counts for less (see [Many copies of one module](#many-copies)). A module in the Transport Cache cannot be fitted. In the Hangar's inventory, a module that stands in a grid carries a grid mark. While it stands there it cannot be thrown away, used up in a Forge merge or put in the Transport Cache.
 
-## The fifteen modules
+## The fourteen modules
 
 There are four kinds of module: **Hull**, **Weapon**, **Thruster** and **Relay**. Each module has a shape. Its bonus is the bonus per cell, times its number of cells, times the factor of its shape. Awkward shapes are harder to place and have a higher factor.
 
@@ -77,16 +77,28 @@ There are four kinds of module: **Hull**, **Weapon**, **Thruster** and **Relay**
 | Focus Lens | Weapon | L (4) | 1.35 | +1.5 % laser damage |
 | Crit Coil | Weapon | S (4) | 1.5 | +1 % critical chance |
 | Penetrator | Weapon | Line (3) | 1.15 | +1.5 % shield penetration |
-| Ion Coupler | Weapon | Domino (2) | 1.1 | 3 % of laser damage as Ion damage |
 | Drive Line | Thruster | Line (3) | 1.15 | +2 % speed |
 | Loop Engine | Thruster | T (4) | 1.4 | -2 % ability cooldowns |
 | Evasion Fin | Thruster | Corner (3) | 1.2 | +0.8 % dodge |
 | Flux Cell | Relay | O (4) | 1.25 | +8 max Flux |
 | Mender | Relay | S (4) | 1.5 | +4 % healing done |
 | Regen Coil | Relay | Domino (2) | 1.1 | +0.3 Flux per second |
-| Aura Bar | Relay | I (4) | 1.25 | your group regenerates 0.25 % shield per second |
+| Aura Bar | Relay | I (4) | 1.25 | your group's ships within 800 units regenerate 0.25 % shield per second |
 
 A Plating Bar, for example, gives 2 % x 4 x 1.25 = 10 % max hull. The **Effects** list beside the grid adds up everything that is fitted.
+
+The **Aura Bar** is a group module. Every ship of your group within 800 units of your ship, yours too, regenerates that share of its own maximum shield each second, in combat as well. The Aura Bars of one ship add up, but the auras of different pilots do not: a ship takes only the strongest aura in reach, so ten pilots with Aura Bars give a group one aura, not ten. Every extra Aura Bar still adds something, but less and less: the first 2.5 % per second count in full, of what lies between 2.5 % and 5 % per second 50 % counts, and of what lies above 5 % per second 25 % counts. The bonus of a full row counts before this, so a full row is still worth having. The same holds in Arena and Ranked matches, where a ship alone in its team gets its own aura.
+
+## Many copies of one module {#many-copies}
+
+The copies of one module count in full up to **+20 %** (20 points for critical chance and dodge). That is the total of all the copies, after the cells, the shape factor, full rows and the Forge. Above +20 % each further copy adds less and less, and the total is at most **+30 %**. A cut counts the same by its size: the Loop Engine's cooldown cut never passes -30 %.
+
+For example, four Plating Bars add up to +40 % max hull, and your ship gets +28.6 %. However many you fit, the total never goes above +30 %.
+
+- The **Effects** list beside the grid shows the number your ship really gets. A line ends in "(capped)" when the copies of one module behind it are above +20 %.
+- Different modules still add up. Shield capacity is the only bonus that two modules give (Shield Block and Shield Pip), so together they can reach almost +60 %.
+- The Flux Cell and the Regen Coil give an amount of Flux, so they count against the ship's own base: 100 Flux plus a bonus of the hull type (a Wraith has 125) for the Flux Cell, 2 Flux per second for the Regen Coil. Up to +20 % of that base counts in full, and the total is at most +30 % of it; what your pilot's attributes add comes on top. One Flux Cell on a Wraith (+40 Flux) already counts as +33.7 Flux.
+- The Aura Bar gives a rate of its own, and this rule does not touch it.
 
 ## Full rows
 
@@ -94,9 +106,10 @@ A row is **full** when every cell of it, rocks aside, is covered by a module. A 
 
 - A full row gives every module in it **+10 %**.
 - If all the modules in the full row are of one kind, it gives **+20 %** instead.
+- A full row that has a rock in it gives only **half** of that: **+5 %**, or **+10 %** when all its modules are of one kind. One rock or several, it is the same half.
 - A module that lies in several full rows gets the best of them, once.
 
-The Plating Bar above, in a full row of Hull modules, gives 12 % max hull.
+The Plating Bar above, in a full row of Hull modules with no rock in it, gives 12 % max hull. In a full row with a rock it gives 11 %.
 
 ## Play style
 

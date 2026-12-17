@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Baía de módulos -->
 # Baía de módulos {#module-bay}
 
@@ -64,9 +64,9 @@ Seus módulos livres ficam listados ao lado da grade.
 
 Um módulo só cabe em células abertas que nenhum outro módulo cubra. O jogo mostra em vermelho onde ele não pode ficar. Clique em um módulo instalado para usar **Mover** ou **Retirar**.
 
-Um módulo fica em uma grade por vez. Para usá-lo em outro tipo de nave, retire-o antes. Você pode instalar quantas cópias de um módulo tiver e couberem, cada uma com o valor inteiro. Um módulo no Cache de Transporte não pode ser instalado. No inventário do Hangar, um módulo que está em uma grade tem uma marca de grade. Enquanto estiver ali, ele não pode ser descartado, consumido numa combinação na Forja nem colocado no Cache de Transporte.
+Um módulo fica em uma grade por vez. Para usá-lo em outro tipo de nave, retire-o antes. Você pode instalar quantas cópias de um módulo tiver e couberem, mas quando as cópias de um módulo somam mais de +20 %, cada cópia a mais conta menos (veja [Muitas cópias de um módulo](#many-copies)). Um módulo no Cache de Transporte não pode ser instalado. No inventário do Hangar, um módulo que está em uma grade tem uma marca de grade. Enquanto estiver ali, ele não pode ser descartado, consumido numa combinação na Forja nem colocado no Cache de Transporte.
 
-## Os quinze módulos {#the-fifteen-modules}
+## Os quatorze módulos {#the-fourteen-modules}
 
 Há quatro tipos de módulo: **Casco**, **Arma**, **Propulsor** e **Relé**. Cada módulo tem um formato. O bônus dele é o bônus por célula, vezes o número de células, vezes o fator do formato. Formatos incômodos são mais difíceis de encaixar e têm um fator maior.
 
@@ -79,16 +79,28 @@ Há quatro tipos de módulo: **Casco**, **Arma**, **Propulsor** e **Relé**. Cad
 | Focus Lens | Arma | L (4) | 1,35 | +1,5 % de dano de laser |
 | Crit Coil | Arma | S (4) | 1,5 | +1 % de chance de crítico |
 | Penetrator | Arma | Linha (3) | 1,15 | +1,5 % de penetração de escudo |
-| Ion Coupler | Arma | Dominó (2) | 1,1 | 3 % do dano de laser como dano iônico |
 | Drive Line | Propulsor | Linha (3) | 1,15 | +2 % de velocidade |
 | Loop Engine | Propulsor | T (4) | 1,4 | -2 % de recarga das habilidades |
 | Evasion Fin | Propulsor | Canto (3) | 1,2 | +0,8 % de esquiva |
 | Flux Cell | Relé | O (4) | 1,25 | +8 de Flux máximo |
 | Mender | Relé | S (4) | 1,5 | +4 % de cura realizada |
 | Regen Coil | Relé | Dominó (2) | 1,1 | +0,3 Flux por segundo |
-| Aura Bar | Relé | I (4) | 1,25 | seu grupo regenera 0,25 % de escudo por segundo |
+| Aura Bar | Relé | I (4) | 1,25 | as naves do seu grupo a até 800 unidades regeneram 0,25 % de escudo por segundo |
 
 Um Plating Bar, por exemplo, dá 2 % x 4 x 1,25 = 10 % de casco máximo. A lista **Efeitos** ao lado da grade soma tudo o que está instalado.
+
+O **Aura Bar** é um módulo de grupo. Cada nave do seu grupo a até 800 unidades da sua nave, inclusive a sua, regenera por segundo essa parte do próprio escudo máximo, também em combate. Os Aura Bars de uma mesma nave se somam, mas as auras de pilotos diferentes não: uma nave recebe só a aura mais forte ao alcance, então dez pilotos com Aura Bars dão ao grupo uma aura, não dez. Cada Aura Bar a mais continua somando, mas cada vez menos: os primeiros 2,5 % por segundo contam por inteiro, do que fica entre 2,5 % e 5 % por segundo conta 50 %, e do que fica acima de 5 % por segundo conta 25 %. O bônus de uma fileira completa conta antes disso, então uma fileira completa continua valendo a pena. O mesmo vale nas partidas de Arena e Ranked, onde uma nave sozinha na sua equipe recebe a própria aura.
+
+## Muitas cópias de um módulo {#many-copies}
+
+As cópias de um módulo contam por inteiro até **+20 %** (20 pontos para chance de crítico e esquiva). É o total de todas as cópias, depois das células, do fator de formato, das fileiras completas e da Forja. Acima de +20 %, cada cópia a mais rende cada vez menos, e o total é de no máximo **+30 %**. Uma redução conta do mesmo jeito pelo seu tamanho: a redução de recarga do Loop Engine nunca passa de -30 %.
+
+Por exemplo, quatro Plating Bar somam +40 % de casco máximo, e sua nave recebe +28,6 %. Não importa quantas você instale, o total nunca passa de +30 %.
+
+- A lista **Efeitos** ao lado da grade mostra o número que sua nave realmente recebe. Uma linha termina com “(limitado)” quando as cópias de um módulo por trás dela passam de +20 %.
+- Módulos diferentes continuam somando. A capacidade de escudo é o único bônus que dois módulos dão (Shield Block e Shield Pip), então juntos podem chegar a quase +60 %.
+- O Flux Cell e o Regen Coil dão uma quantidade de Flux, então contam em relação à base da nave: 100 de Flux mais um bônus do tipo de nave (um Wraith tem 125) para o Flux Cell, e 2 de Flux por segundo para o Regen Coil. Até +20 % dessa base conta por inteiro, e o total é de no máximo +30 % dela; o que os atributos do seu piloto somam vem por cima. Um único Flux Cell em um Wraith (+40 de Flux) já conta como +33,7 de Flux.
+- O Aura Bar dá uma taxa própria, e esta regra não o atinge.
 
 ## Fileiras completas {#full-rows}
 
@@ -96,9 +108,10 @@ Uma fileira está **completa** quando todas as suas células, fora as rochas, es
 
 - Uma fileira completa dá **+10 %** a cada módulo nela.
 - Se todos os módulos da fileira completa são de um mesmo tipo, ela dá **+20 %** no lugar.
+- Uma fileira completa que tem uma rocha dá apenas **metade** disso: **+5 %**, ou **+10 %** se todos os seus módulos são de um mesmo tipo. Com uma rocha ou com várias, é a mesma metade.
 - Um módulo que está em várias fileiras completas recebe a melhor delas, uma vez.
 
-O Plating Bar acima, em uma fileira completa de módulos de casco, dá 12 % de casco máximo.
+O Plating Bar acima, em uma fileira completa de módulos de casco sem nenhuma rocha, dá 12 % de casco máximo. Em uma fileira completa com uma rocha, dá 11 %.
 
 ## Estilo de jogo {#play-style}
 

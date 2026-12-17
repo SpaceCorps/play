@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ce59674e3486a89b -->
+<!-- wiki-i18n source: 36c421d7b4332a9d -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -269,7 +269,7 @@ De tre modulernas teknologier kräver 115 Dark Matter och 14 d 15 h forskning i 
 
 Motormodulen rymmer motorerna som flyger ditt Skylab. Den har nivå 1 till 5, och varje nivå tar en motor till. Motorerna du monterar och hela stationens vikt avgör hur fort den flyger (se [Vikt och fart](#weight-and-speed)).
 
-- **Vad som passar**: [Engine](/wiki/06-Items/Propulsion.md)-föremål med sina thrusters i, från ditt inventarie: en Engine I, II eller III. En Adaptive Core passar inte: dess fartbonus är ett skepps sak. En motor behåller sina thrusters och sina Smedje-buffar när du tar ut den igen.
+- **Vad som passar**: [Engine](/wiki/06-Items/Propulsion.md)-föremål med sina thrusters i, från ditt inventarie: en Engine I, II, III eller IV. En Adaptive Core passar inte: dess fartbonus är ett skepps sak. En motor behåller sina thrusters och sina Smedje-buffar när du tar ut den igen.
 - **Hur**: ditt **skepp måste vara landat** och Skylab får inte vara på väg. Motorkortet i fönstret Universum listar dina lösa motorer: dra en till en ledig plats eller klicka på den, och klicka på en monterad motor för att ta ut den. Kortet visar också dragkraften, vikten, farten och hur länge ett hopp tar.
 - **En resa kräver**: modulen byggd, påslagen, inte under uppgradering och med minst en motor i.
 - **Forskning**: varje nivå kräver sin egen teknologi, Motormodul I till V (se tabellen ovan).
@@ -403,9 +403,10 @@ Vad motorerna gör för en station med varje modul på nivå 15 (Motormodulen p�
 
 | Monterade motorer | Vikt (MU) | Dragkraft | Fart (enheter per sekund) | Ett hopp | Över kartan (14 hopp) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 Engine I (Motormodul nivå 1) | 2 289 | 5,1 | 0,13 | 1 d 7 h | 18 d 4 h |
-| 3 Engine II, var och en med 2 Impulse Thruster II (nivå 3) | 2 321 | 92,1 | 2,38 | 1 h 45 min | 1 d |
-| 5 Engine III, var och en med 3 Impulse Thruster IV (nivå 5) | 2 353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
+| 1 Engine I (Motormodul nivå 1) | 2 289 | 3,8 | 0,10 | 1 d 18 h | 24 d 8 h |
+| 3 Engine II, var och en med 2 Impulse Thruster II (nivå 3) | 2 321 | 77,0 | 1,99 | 2 h 6 min | 1 d 5 h |
+| 5 Engine III, var och en med 3 Impulse Thruster IV (nivå 5) | 2 353 | 294,4 | 7,51 | 33 min | 7 h 46 min |
+| 5 Engine IV, var och en med 3 Impulse Thruster V (nivå 5) | 2 353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
 
 På kärnnivå 20 väger stationen 16 % mer, och de bästa motorerna tar 32 minuter per hopp och 7 h 35 min över kartan.
 
@@ -451,7 +452,7 @@ Du ser bara de celler du känner till.
 Klicka på en känd cell på kartan: cellens panel visar resans **förhandsvisning**, som servern planerar med ditt Skylab som det är nu, och **Avgå** skickar Skylab dit. Det flyger ett hopp i taget med sina motorers fart, kommer fram till cellen och **jagar där tills du ger en ny order**. **Kalla tillbaka** skickar hem det till hamnen längs den kortaste kända vägen.
 
 - **Rutten** har så få hopp som möjligt över celler du känner till och vars svårighet din Försvarsmoduls nivå tillåter. Bland rutter av samma längd väljs en, alltid samma.
-- **Klockan** är serverns: ankomsten är bestämd när Skylab startar, och en resa fortsätter medan du är utloggad. En ny order som ges på vägen gäller från nästa cell: hoppet som pågår flygs färdigt.
+- **Klockan** är serverns: ankomsten är bestämd när Skylab startar, och en resa fortsätter medan du är utloggad. En ny **Avgå**-order som ges på vägen gäller från nästa cell: hoppet som pågår flygs färdigt. **Kalla tillbaka** vänder Skylab där det är: det flyger tillbaka samma väg det kom och är hemma igen efter lika lång tid som det redan har flugit (kallas det tillbaka 5 minuter efter avgången är det tillbaka 5 minuter senare, hur långt ett hopp än är). Ett Skylab som inte har lämnat hamnen än dockar direkt, och ett som redan är på väg hem behåller sin ankomst.
 - **Vad som stoppar en order**: ingen Motormodul, eller en som är avstängd eller under uppgradering; ingen motor monterad; för lite energi; ett förstört Skylab; cellen det redan är i; en cell du inte känner till; en cell som är för svår för din Försvarsmodul; ingen känd rutt.
 - **På väg** går de fyra expeditionsmodulerna inte att slå på eller av, Motormodulen går inte att uppgradera och ingenting går att montera eller ta ut. På vägen möter det utomjordingarna i cellerna det passerar i halva den takt det skulle ha om det stannade där.
 - **Meddelanden**: ett meddelande säger till när Skylab kommer fram, när det förstörs eller repareras och när lagret är fullt, och alla fyra får dessutom ett eget lågmält ljud.

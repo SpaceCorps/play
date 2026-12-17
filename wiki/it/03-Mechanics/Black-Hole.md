@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b637c119d6a58446 -->
+<!-- wiki-i18n source: cabd19a22e88e584 -->
 <!-- wiki-i18n title: Buco nero -->
 # Il buco nero {#the-black-hole}
 
@@ -101,20 +101,20 @@ Il tuo **punto di non ritorno** è la distanza in cui l’attrazione eguaglia la
 
 | Nave (allestimento di serie) | Velocità | Punto di non ritorno |
 | :--- | ---: | ---: |
-| Ironclad | 119 | 1.808 |
-| Protos | 204 | 1.380 |
-| Wraith | 235 | 1.189 |
-| Kitefin | 242 | 1.143 |
-| Nomad | 260 | 1.014 |
-| Ostirion | 281 | 912 |
-| Paragon | 293 | 894 |
-| Storm | 380 | 793 |
+| Ironclad | 113 | 1.861 |
+| Protos | 200 | 1.401 |
+| Wraith | 227 | 1.247 |
+| Kitefin | 236 | 1.187 |
+| Nomad | 254 | 1.058 |
+| Ostirion | 274 | 922 |
+| Paragon | 286 | 904 |
+| Storm | 371 | 803 |
 
 Un design di nave cambia la velocità della sua nave, e con essa il suo punto di non ritorno: un DUMA è più lento di una Ironclad, un NOTSUM più veloce di una Storm.
 
 Una nave più veloce di 272 unità al secondo (un allestimento da fuga, o una Wraith di serie con un Afterburner attivo) ha il suo punto di non ritorno dove è sempre stato: a velocità 300 è a 885, a 432 è a 747.
 
-Punta sulla velocità e potrai uscire da più in profondità; caricati di scudi pesanti e non potrai (un’Ironclad, la nave più lenta, con un Heavy Shield Core in tutti i suoi 14 slot vola a 42,5, con il punto di non ritorno a circa 2.550). Solo uno scatto di velocità può far tornare indietro una nave appena all’interno del suo punto di non ritorno: un [Afterburner](/wiki/03-Mechanics/Abilities.md) attivo vale, e sposta il punto di non ritorno più in profondità finché resta attivo (quindici secondi con un motore, 22,5 con due, trenta con tre; l’Afterburner III porta quello di una Protos di serie da 1.431 a 928 e quello di una Wraith di serie da 1.189 a 847). Niente può uscire da meno di circa 410 unità, nemmeno una nave costruita per la velocità con ogni statistica di velocità incantata al massimo e lo scatto più forte attivo (un Afterburner III incantato fino al limite, x1,46); una nave non incantata costruita per la velocità (Engine III con tre Momentum Thruster IV ciascuno e Adaptive Core III con tre Impulse Thruster IV ciascuno), con un Afterburner III, esce, nel migliore dei casi, solo da oltre 453.
+Punta sulla velocità e potrai uscire da più in profondità; caricati di scudi pesanti e non potrai (un’Ironclad, la nave più lenta, con un Heavy Shield Core in tutti i suoi 14 slot vola a 42,5, con il punto di non ritorno a circa 2.550). Solo uno scatto di velocità può far tornare indietro una nave appena all’interno del suo punto di non ritorno: un [Afterburner](/wiki/03-Mechanics/Abilities.md) attivo vale, e sposta il punto di non ritorno più in profondità finché resta attivo (quindici secondi con un motore, 22,5 con due, trenta con tre; l’Afterburner III porta quello di una Protos di serie da 1.401 a 913 e quello di una Wraith di serie da 1.247 a 861). Niente può uscire da meno di circa 380 unità, nemmeno una nave costruita per la velocità con ogni statistica di velocità incantata al massimo e lo scatto più forte attivo (un Afterburner IV incantato fino al limite, x1,575); una nave non incantata costruita per la velocità (Engine IV con tre Momentum Thruster V ciascuno e Adaptive Core IV con tre Impulse Thruster V ciascuno), con un Afterburner IV, esce, nel migliore dei casi, solo da oltre 411.
 
 La caduta dal punto di non ritorno comincia lentamente: una nave poche unità al suo interno, a piena potenza, viene risucchiata in venti secondi o più, poi sempre più in fretta. L’attrazione non è volo: non conta come distanza percorsa.
 
@@ -165,4 +165,4 @@ Il buco restituisce **Dark Matter** per ogni razzo **N.I.K.E.** che lo raggiunge
 - **Quante.** Una mappa contiene al massimo 52 casse di Dark Matter; una nuova prende il posto della più vecchia tra queste, mai di un altro tipo di cassa. Il [Resource Magnet Booster](/wiki/03-Mechanics/Cargo.md) non aggiunge nulla alla Dark Matter.
 - **Cosa vedi.** Quando un N.I.K.E. attraversa l’orizzonte viene stirato dentro il buco, lo spazio si increspa a partire dal punto in cui è entrato, e il disco e l’anello di fotoni divampano per circa un secondo e mezzo (un terzo di quel tempo, a metà luminosità, con **Riduci movimento**). Un attimo dopo le casse escono dal buco e scivolano verso i loro posti sul bordo: ognuna è una sfera viola e nera con un bordo luminoso e scintille, facile da vedere da lontano, con il titolo **Dark Matter** quando ci passi sopra il puntatore. Sopra le tue compaiono i secondi che ti restano, e appaiono sulla minimappa come un piccolo segno viola, come per il tuo clan; le casse degli altri piloti compaiono sulla minimappa solo quando il loro minuto è finito.
 - **Cosa senti.** Il buco emette un suono morbido e grave quando crea Dark Matter: prima un respiro che viene aspirato, poi due note di campana fredde quando esce la prima cassa. Lo senti per i tuoi N.I.K.E. ovunque tu sia sulla mappa, e per quelli di un altro pilota quando le sue casse escono a 3.200 unità o meno dalla tua nave, più debole quanto più sono lontane. Per quanti N.I.K.E. volino, suona al massimo una volta ogni tre secondi e segue il volume degli **Effetti sonori**.
-- **A cosa serve.** L’Assemblaggio pressa 5 Dark Matter con una Velkonite Reinforced Plate e una Orvium Reinforced Plate in una **Dark Matter Plate**, e [la Forgia](/wiki/06-Items/Forge.md) ne chiede due per portare un oggetto da Risonante a Radioso e poi da Radioso a Ascendente: dieci Dark Matter per passaggio. L’ultimo tier di ogni catena di potenziamento richiede 4 plate, 20 Dark Matter a pezzo, e almeno una Ancient Control Unit: gli Amp, le celle di scudo e i propulsori del tier IV, l’Heavy Shield Core, l’Engine III, l’Adaptive Core III, l’Helios Beam, l’Extra Slots CPU III e il Base CPU II. Anche il [Centro ricerche](/wiki/03-Mechanics/Research.md#dark-matter) dello Skylab richiede Dark Matter: 10 per ciascuna delle 22 tecnologie in cima al suo albero, 220 in tutto, aggiunte al Centro prima che la ricerca inizi. Anche le formazioni di droni ne richiedono, 5, 13 o 20 in base alla potenza: 189 in più, 409 in tutto. Le due ricerche dell’Hull Plating ne richiedono 65 in più, e i design delle navi e gli slot corazza 490 ([Ricerca](/wiki/03-Mechanics/Research.md#ship-technologies)). I livelli dei moduli Motori, Difesa e Radar dello Skylab ne richiedono 115 in più ([Ricerca](/wiki/03-Mechanics/Research.md#module-technologies)). Un Helios Beam con i suoi quattro Amp del tier IV contiene 100 Dark Matter, e un Wraith che porta solo pezzi dell’ultimo tier, 1.540 ([Dark Matter e Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
+- **A cosa serve.** L’Assemblaggio pressa 5 Dark Matter con una Velkonite Reinforced Plate e una Orvium Reinforced Plate in una **Dark Matter Plate**, e [la Forgia](/wiki/06-Items/Forge.md) ne chiede due per portare un oggetto da Risonante a Radioso e poi da Radioso a Ascendente: dieci Dark Matter per passaggio. L’ultimo tier di ogni catena di potenziamento richiede 4 plate, 20 Dark Matter a pezzo, e almeno una Ancient Control Unit: gli Amp, le celle di scudo e i propulsori del tier IV, l’Heavy Shield Core, l’Engine III, l’Adaptive Core III, l’Helios Beam, l’Extra Slots CPU III e il Base CPU II. Anche il [Centro ricerche](/wiki/03-Mechanics/Research.md#dark-matter) dello Skylab richiede Dark Matter: 10 per ciascuna delle 43 tecnologie in cima al suo albero, 430 in tutto, aggiunte al Centro prima che la ricerca inizi. Anche le formazioni di droni ne richiedono, 5, 13 o 20 in base alla potenza: 189 in più, 619 in tutto. Le due ricerche dell’Hull Plating ne richiedono 65 in più, e i design delle navi e gli slot corazza 490 ([Ricerca](/wiki/03-Mechanics/Research.md#ship-technologies)). I livelli dei moduli Motori, Difesa e Radar dello Skylab ne richiedono 115 in più ([Ricerca](/wiki/03-Mechanics/Research.md#module-technologies)). Un Helios Beam con i suoi quattro Amp del tier IV contiene 100 Dark Matter, e un Wraith che porta solo pezzi dell’ultimo tier, 1.540 ([Dark Matter e Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).

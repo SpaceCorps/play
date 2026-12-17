@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 12324559ec5c9b0d -->
+<!-- wiki-i18n source: 41193c7f1cab7755 -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -246,7 +246,7 @@ Die Stufe bestimmt, wie viele Aliens die Missionen verlangen, welches Alien der 
 ### Wer zählt {#who-counts}
 
 - **Die Summe des Clans zählt.** Die Balken im Reiter Einsätze sind die des ganzen Clans.
-- **Dein Minimum.** Um an der Belohnung des Tages teilzuhaben, musst du **5 % der Tagesarbeit** leisten, etwa acht Minuten echte Jagd. Der Reiter zeigt es als „Deine Arbeit heute: 312 von 469 Einheiten“. Eine Arbeitseinheit ist eine Sekunde Spielzeit: Ein Abschuss zählt so viel, wie es dauert, dieses Alien zu finden und zu zerstören, und eine Flugstrecke so viel, wie der Flug dauert. Für einen Veteranen-Clan ist ein Seeker etwa 12 Einheiten wert, ein Phantasm 22, ein Bulwark 123 und 1.000 geflogene Einheiten etwa 5; das Minimum liegt bei 454 bis 486 Einheiten, an jedem Tag und in jeder Stufe.
+- **Dein Minimum.** Um an der Belohnung des Tages teilzuhaben, musst du **5 % der Tagesarbeit** leisten, etwa acht Minuten echte Jagd. Der Reiter zeigt es als „Deine Arbeit heute: 312 von 469 Einheiten“. Eine Arbeitseinheit ist eine Sekunde Spielzeit: Ein Abschuss zählt so viel, wie es dauert, dieses Alien zu finden und zu zerstören, und eine Flugstrecke so viel, wie der Flug dauert. Für einen Veteranen-Clan ist ein Seeker etwa 12 Einheiten wert, ein Phantasm 22, ein Bulwark 123 und 1.000 geflogene Einheiten etwa 5; das Minimum liegt bei 453 bis 486 Einheiten, an jedem Tag und in jeder Stufe.
 - **Mindestens drei Mitglieder** müssen ihr Minimum erreicht haben, bevor ein Schritt erledigt sein kann. Ist ein Schritt voll und haben es weniger geschafft, **wartet** er („Schritt 3 ist voll, aber erst 2 Mitglieder haben ihr Minimum erreicht“), und Abschüsse des Aliens dieses Schritts erhöhen weiter die Arbeit der Mitglieder, die sie gemacht haben, bis das dritte es geschafft hat. Ein Clan mit weniger als drei Piloten kann keinen Schritt abschließen.
 - **Wer einen Abschuss bekommt.** Der Pilot, der für den Abschuss bezahlt wird, und seine Gruppenmitglieder im Umkreis von 8.000 Einheiten, die in den letzten 15 Sekunden gefeuert haben ([Gruppen](/wiki/03-Mechanics/Groups.md#sharing-kills)). Ein Clan zählt einen Abschuss **einmal**, egal wie viele seiner Piloten in der Gruppe waren, und die Arbeit des Abschusses wird gleichmäßig auf sie verteilt. Zwei Clans in einer Gruppe zählen ihn je einmal.
 - **Welche Abschüsse.** Nur das Alien des offenen Schritts: der gewöhnliche Seeker, Phantasm, Bulwark oder Goombah. Schwarmschiffe, andere Piloten und die Helfer eines Wächters zählen nicht als diese Aliens. Ein Abschuss zählt für die Welt, in der er gelingt, und in einer stärkeren Welt mehr: **1 in Alpha, 1,5 in Beta, 2 in Gamma** ([Welten](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma)). Ein Boss-Schritt zählt die Bosse der [Schwärme](/wiki/05-Swarms/Swarms.md), einen für jeden Clan, der einen Piloten hat, der mindestens 5 % des Schadens verursacht hat.
@@ -397,10 +397,10 @@ Die Tabelle zeigt den besten Fall; im Spiel bring so viele mit, wie du kannst. S
 | :--- | :--- | :--- |
 | 5 Piloten | verlieren gegen jeden Wächter | verlieren |
 | 10 Piloten | verlieren gegen jeden Wächter | verlieren |
-| 20 Piloten | gewinnen nur gegen die Siege Warden I und II, in 7,1 bis 7,4 Minuten, und verlieren 4 bis 6 Schiffe, gegen den Brood Warden III, in 3,5 Minuten, und verlieren 8 Schiffe, und gegen den Wrath Warden II, in 10,1 Minuten, und verlieren 14 Schiffe | verlieren |
-| 30 Piloten | gewinnen gegen jeden Wächter in 2,0 bis 4,7 Minuten und verlieren 2 bis 10 Schiffe | gewinnen nur gegen die Siege Warden I und II, in 10,1 bis 10,6 Minuten, und verlieren 6 bis 9 Schiffe, und gegen den Brood Warden III, in 4,8 Minuten, und verlieren 11 Schiffe |
+| 20 Piloten | gewinnen nur gegen die Siege Warden I und II, in 6,9 bis 7,2 Minuten, und verlieren 4 bis 6 Schiffe, gegen den Brood Warden III, in 3,5 Minuten, und verlieren 8 Schiffe, und gegen den Wrath Warden II, in 9,3 Minuten, und verlieren 13 Schiffe | verlieren |
+| 30 Piloten | gewinnen gegen jeden Wächter in 2,0 bis 4,7 Minuten und verlieren 2 bis 10 Schiffe | gewinnen nur gegen die Siege Warden I und II, in 9,8 bis 10,3 Minuten, und verlieren 6 bis 9 Schiffe, und gegen den Brood Warden III, in 4,8 Minuten, und verlieren 11 Schiffe |
 
-In der Berechnung hat die kleinste Besatzung, die mit x2-Munition gewinnt, **15 bis 25 Piloten** (die wenigsten gegen den Siege Warden II) und verliert dabei **10 bis 16** Schiffe; mit x1-Munition hat sie **24 bis 37** Piloten und verliert 12 bis 24. Die Laser eines Wächters treffen in Stärke I mit Hunderten pro Salve und in Stärke III mit Tausenden, und seine Helfer kommen dazu: Das Schiff, gegen das er kämpft, fällt in 18 bis 70 Sekunden, dann wendet er sich dem nächsten zu, und so verliert selbst eine Besatzung, die gewinnt, viele Schiffe.
+In der Berechnung hat die kleinste Besatzung, die mit x2-Munition gewinnt, **15 bis 25 Piloten** (die wenigsten gegen den Siege Warden II) und verliert dabei **9 bis 17** Schiffe; mit x1-Munition hat sie **24 bis 37** Piloten und verliert 11 bis 23. Die Laser eines Wächters treffen in Stärke I mit Hunderten pro Salve und in Stärke III mit Tausenden, und seine Helfer kommen dazu: Das Schiff, gegen das er kämpft, fällt in 18 bis 70 Sekunden, dann wendet er sich dem nächsten zu, und so verliert selbst eine Besatzung, die gewinnt, viele Schiffe.
 
 Die Tabelle gilt für eine Besatzung in der Ausrüstung der eigenen Stufe des Wächters. Schwächere Schiffe schneiden schlechter ab. Der Wächter **deines** Clans passt immer zu **deiner** Stufe, die die fünf besten Piloten des Clans bestimmen, bring sie also mit.
 

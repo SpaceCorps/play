@@ -72,15 +72,15 @@ Eight of the ten only boost. The Retriever and the Mole work as well: [the worki
 
 ## Boosts and levels
 
-A P.E.T. has up to level **20**. Every level adds **0.2 points** to each of its boosts (a 2% HP boost is 2.2% at level 1 and 6% at level 20); Luck rises 0.06 points a level, so that five Luck P.E.T.s stay under the Season Store's top. A boost does not depend on the grade: a Legendary P.E.T. has three boosts, not three bigger ones.
+A P.E.T. has up to level **20**. Every level raises each of its boosts by a step of its own (a 1% HP boost is 1.2% at level 1 and 5% at level 20); Luck rises 0.06 points a level, so that five Luck P.E.T.s stay under the Season Store's top. A boost does not depend on the grade: a Legendary P.E.T. has three boosts, not three bigger ones.
 
 | Boost | At level 0 | At level 20 | Five P.E.T.s of level 20 |
 | :--- | ---: | ---: | ---: |
-| Credits | 1.5% | 5.5% | 27.5% |
-| Thulium | 1% | 5% | 25% |
-| HP | 2% | 6% | 30% |
-| Shield | 2% | 6% | 30% |
-| Damage | 1% | 5% | 25% |
+| Credits | 2% | 10% | 50% |
+| Thulium | 1% | 7.5% | 37.5% |
+| HP | 1% | 5% | 25% |
+| Shield | 1% | 5% | 25% |
+| Damage | 0.5% | 2% | 10% |
 | Luck | 0.5 points | 1.7 points | 8.5 points |
 
 - **Damage, HP and Shield** add to your boosters and your clan's boosts, they do not multiply them: the numbers in the Hangar, the Ship window and your pilot page count them, and the **Boosters** window counts them in the totals of the categories they raise (a line **P.E.T. Damage Boost** under Damage, and so on) and has a **P.E.T.** card for the pets docked and the Station's state. Shield is shield capacity (the maximum shield points).

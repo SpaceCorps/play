@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: Ekstralar -->
 # Ekstralar {#extras}
 
@@ -7,12 +7,14 @@ Ekstralar, geminin **ekstra yuvalarındaki** aletlerdir (başladığın ya da sa
 | Ekstra | Ne yapar | Kullanım | Fiyat |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I–IV** | Gövdeni onarır: saniyede maksimum gövdenin %2, %3, %4 ve %5 kadarı | sınırsız | 5.000 / 15.000 / 35.000 kredi, 2.000 Thulium |
+| **Repair Drone V** | Gövdeni onarır: saniyede maksimum gövdenin %6 kadarı | sınırsız | Montaj, bir Repair Drone IV’ten (Void-Forged) |
 | **Cloaking CPU S** | Gemini gizler | 10 | 5.000 Thulium |
 | **Cloaking CPU M** | Gemini gizler | 25 | 11.250 Thulium |
 | **Cloaking CPU L** | Gemini gizler | 50 | 20.000 Thulium |
 | **P.E.T. Station I–III** | **AÇIK** iken yanaştırılmış 2, 3 ya da 5 [P.E.T.](/wiki/03-Mechanics/Pets.md#the-station) gemiye bonus verir, deneyim kazanır ve çalışır; **KAPALI** iken hiçbiri yapmaz | AÇIK / KAPALI | Montaj, araştırmasından sonra (aşağıdaki eşya ağacı) |
 | **Auto-Rocket CPU** | AÇIK iken aktif roketini bir çatışmanın hedefine kendisi fırlatır | AÇIK / KAPALI | Montaj, araştırmasından sonra (aşağıdaki eşya ağacı) |
 | **Laser Optics I–V** | Takılınca lazer salvolarının isabet şansına 2, 4, 6, 8 veya 10 puan ekler (yalnızca takılı olan en iyisi sayılır) | takılı, açılıp kapanmaz | Montaj, araştırmasından sonra (aşağıdaki eşya ağacı) |
+| **Laser Optics VI** | Takılınca lazer salvolarının isabet şansına 12 puan ekler (yalnızca takılı olan en iyisi sayılır) | takılı, açılıp kapanmaz | Montaj, bir Laser Optics V’ten, araştırmasından sonra (Void-Forged) |
 
 Cloaking CPU paketleri yalnızca Mağaza’da satılır. Birleştirilemezler ve hiçbir şey onları ödül olarak vermez. **EMP Charge** artık bir ekstra değildir: 0.4.21 sürümünden beri bir sarf malzemesidir; roket gibi bir yığın olarak taşınır ve hiçbir yuvaya takılmaz, bu yüzden ekstra yuvalarından hiçbirini kaplamaz (bkz. [Roketler](/wiki/06-Items/Rockets.md#emp-charge)). İki **Energetic Wall** da artık ekstra değildir: 0.4.22 sürümünden beri onlar da sarf malzemesidir; bir yığın olarak taşınır ve hiçbir yuvaya takılmaz (bkz. [Energetic Wall](#energetic-wall)).
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ Liderlerinin daha sık isabet etmesini sağlayan beş eşya. Satılmazlar: Skyla
 | Laser Optics III | +6 puan | 10 sa | 30.000 | 10 dk |
 | Laser Optics IV | +8 puan | 16 sa | 50.000 | 12,5 dk |
 | Laser Optics V | +10 puan | 24 sa | 75.000 | 15 dk |
+| Laser Optics VI | +12 puan | 72 sa | 3.500.000 | 4 sa |
+
+**Laser Optics VI** Void-Forged kademesindedir: 12 puan ekler ve Montaj’da bir Laser Optics V’ten, Void Plate, Abyssal Core ve Listener Shard ile yapılır; önce [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) ailesinin teknolojisi araştırılmalıdır.
 
 ## Araştırma Merkezi CPU’ları {#research-cpus}
 

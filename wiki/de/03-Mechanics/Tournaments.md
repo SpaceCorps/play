@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Turniere -->
 # Turniere {#tournaments}
 
@@ -25,7 +25,7 @@ Ein Turnier durchläuft **Geplant, Anmeldung offen, Check-in, Läuft** und **Bee
 
 Jedes Turnier (und jedes seiner Spiele) hat eine Regel dafür, was du fliegst:
 
-- **Dein eigenes Schiff mit deiner Ausrüstung**, eine Kopie wie in jedem Kampf. Die Regel kann eine **Power-Klasse** hinzufügen (Früh, Mittel oder Spät: Ein Schiff auf oder über der Grenze der Klasse kann nicht teilnehmen, ein schwächeres schon), **gesperrte Gegenstände** und eine **Schmiedestufen-Obergrenze**. Die Prüfung läuft bei der Anmeldung, beim Einchecken und am Anfang jedes Kampfs.
+- **Dein eigenes Schiff mit deiner Ausrüstung**, eine Kopie wie in jedem Kampf. Die Regel kann eine **Power-Klasse** hinzufügen (Früh, Mittel oder Spät: Ein Schiff auf oder über der Grenze der Klasse kann nicht teilnehmen, ein schwächeres schon; die Power zählt deinen Fortschritt mit, ein Schiff kann also über einer Grenze liegen, unter der seine Ausrüstung allein bleibt), **gesperrte Gegenstände** und eine **Schmiedestufen-Obergrenze**. Die Prüfung läuft bei der Anmeldung, beim Einchecken und am Anfang jedes Kampfs.
 - **Ein Leihbuild.** Der Server legt eine vorübergehende Kopie eines **Builds der Build-Bibliothek** an ([Builds](/wiki/01-General/Recipe-Book.md)). Sie hat keinen Besitzer, gelangt nie in deinen Hangar, verbraucht nichts von dir und ist für beide Seiten gleich. Der Build ist **fest** (ein Build, von beiden geflogen), vom Server **zugewiesen** oder durch **Pick and Ban** gewählt.
 - **Gemischte** Events wechseln die Regel von Spiel zu Spiel.
 

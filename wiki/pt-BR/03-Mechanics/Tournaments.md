@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Torneios -->
 # Torneios {#tournaments}
 
@@ -25,7 +25,7 @@ Um torneio passa por **Em breve, Inscrições abertas, Check-in, Em andamento** 
 
 Todo torneio (e cada jogo dele) tem uma regra sobre o que você pilota:
 
-- **Sua própria nave com o seu equipamento**, uma cópia como em qualquer partida. A regra pode acrescentar uma **faixa de Poder** (Inicial, Intermediário ou Avançado: uma nave no limite da faixa ou acima dele não pode entrar, uma mais fraca pode), **itens proibidos** e um **teto de nível de forja**. A verificação roda na inscrição, no check-in e no início de cada partida.
+- **Sua própria nave com o seu equipamento**, uma cópia como em qualquer partida. A regra pode acrescentar uma **faixa de Poder** (Inicial, Intermediário ou Avançado: uma nave no limite da faixa ou acima dele não pode entrar, uma mais fraca pode; o Poder também conta a sua progressão, então uma nave pode passar de um limite que o equipamento sozinho respeita), **itens proibidos** e um **teto de nível de forja**. A verificação roda na inscrição, no check-in e no início de cada partida.
 - **Um build emprestado.** O servidor faz uma cópia temporária de um **build da Biblioteca de builds** ([Builds](/wiki/01-General/Recipe-Book.md)). Ele não tem dono, nunca chega ao seu hangar, não gasta nada seu e é igual para os dois lados. O build é **fixo** (um build, pilotado pelos dois), **atribuído** pelo servidor ou escolhido por **pick and ban**.
 - Eventos **mistos** mudam a regra de jogo para jogo.
 

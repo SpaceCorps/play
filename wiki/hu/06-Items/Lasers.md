@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
+<!-- wiki-i18n source: b54ac749ba42209f -->
 <!-- wiki-i18n title: Lézerek -->
 # Lézerek és lőszer {#lasers-ammo}
 
@@ -19,6 +19,7 @@ Quantum Laser II | laser, common | buy 80000 Credits | /wiki/06-Items/Lasers.md#
 Quantum Laser III | laser, rare | craft 1500 Thulium, 60 s | research 10800 s, 10800 science | 1 Quantum Laser II, 10 Ship Fragment, 3 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Starfire-III | laser, mythical | craft 100000 Credits, 1500 Thulium, 60 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Quantum Laser III, 15 Ship Fragment, 1 Reinforced Hull Plate, 8 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Helios Beam | laser, mythical | craft 2000 Thulium, 180 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Starfire-III, 4 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 50 Cataclysite, 18 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#lasers
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
 Damage Amp I | laser-amp, shoddy | buy 10000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
@@ -31,6 +32,9 @@ Penetration Amp III | laser-amp, rare | craft 2000 Thulium, 60 s | research 1080
 Damage Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Damage Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Crit Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp IV | laser-amp, epic | craft 2400 Thulium, 90 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Penetration Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 40 Quorvium, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Standard Battery | ammo, common | buy 5 Credits | /wiki/06-Items/Lasers.md#laser-ammunition
 Siphon Battery II | ammo, rare | craft 250 Thulium, 300 s, x1000 | research 3600 s, 3600 science | 1000 Siphon Battery | /wiki/06-Items/Lasers.md#siphon-battery
 Antimatter Battery I | ammo, rare | craft 100 Thulium, 600 s, x1000 | research 10800 s, 10800 science | 1000 Siphon Battery II | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
@@ -42,10 +46,10 @@ Experimental Fusion Core | ammo, epic | craft 9058 Credits, 1315 Thulium, 900 s,
 Antimatter Battery II | ammo, epic | craft 4740 Credits, 75 Thulium, 900 s, x1000 | research 28800 s, 28800 science | 1000 Antimatter Battery I, 3 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 Dark Matter Ammo II | ammo, epic | craft 200 Thulium, 900 s, x1000 | research 21600 s, 21600 science | 1000 Dark Matter Ammo I, 4 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 
-Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam
-Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV
-Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV
-Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV
+Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam => Abyssal Lance
+Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV => Damage Amp V
+Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV => Crit Amp V
+Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV => Penetration Amp V
 Standard Battery -> Advanced Plasma -> Ultra Core -> Experimental Fusion Core
 Dark Matter Ammo I => Dark Matter Ammo II
 Siphon Battery => Siphon Battery II => Antimatter Battery I => Antimatter Battery II
@@ -110,10 +114,12 @@ Ezeket közvetlenül a lézer foglalatába szereld, hogy növeld a jellemzőit. 
 | **Damage Amp II** | Szokatlan | +20 | +5% | +8 | Csak gyártható |
 | **Damage Amp III** | Ritka | +30 | +6% | +13 | Csak gyártható |
 | **Damage Amp IV** | Epikus | +45 | +7% | +20 | Csak gyártható |
-| **Crit Amp I** | Silány | +5 | +15% | +0 | 15 000 kredit |
-| **Crit Amp II** | Szokatlan | +10 | +20% | +14 | Csak gyártható |
-| **Crit Amp III** | Ritka | +15 | +25% | +24 | Csak gyártható |
-| **Crit Amp IV** | Epikus | +20 | +30% | +44 | Csak gyártható |
+| **Damage Amp V** | Örök | +60 | +8% | +27 | Csak gyártható |
+| **Crit Amp I** | Silány | +5 | +10% | +0 | 15 000 kredit |
+| **Crit Amp II** | Szokatlan | +10 | +14% | +14 | Csak gyártható |
+| **Crit Amp III** | Ritka | +15 | +17% | +24 | Csak gyártható |
+| **Crit Amp IV** | Epikus | +20 | +20% | +44 | Csak gyártható |
+| **Crit Amp V** | Örök | +25 | +23% | +64 | Csak gyártható |
 
 | Név | Ritkaság | Pajzsáthatolás | Ár |
 | :--- | :--- | :---: | :--- |
@@ -121,6 +127,7 @@ Ezeket közvetlenül a lézer foglalatába szereld, hogy növeld a jellemzőit. 
 | **Penetration Amp II** | Szokatlan | +15% | Csak gyártható |
 | **Penetration Amp III** | Ritka | +20% | Csak gyártható |
 | **Penetration Amp IV** | Epikus | +25% | Csak gyártható |
+| **Penetration Amp V** | Örök | +30% | Csak gyártható |
 
 **Csak az egyes vonalak első szintjét árulják**, a Boltban. A másik hármat a [Gyártásban](/wiki/06-Items/Overview.md#upgrading-modules) készíted az eggyel alacsonyabb szintű erősítőből, miután a Skylabban kikutattad a technológiájukat ([Kutatás](/wiki/03-Mechanics/Research.md)). Minden lépés Thuliumot, az idegenek zsákmányát és lemezeket kér (a II. és a III. szinthez a Skylabod Velkonite Reinforced Plate-jeit, a IV. szinthez 4 Dark Matter Plate-et és egy Ancient Control Unitot), az új erősítő pedig megtartja az elhasznált erősítő bűvölési fokozatát és bónuszait ([Modulfejlesztések a Gyártásban](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)). A Penetration lépések kristálylencsét tesznek hozzá. Minden IV. szintű erősítő 4 [Dark Matter Plate-et](/wiki/03-Mechanics/Dark-Matter.md) kér (ahogy a többi fejlesztési lánc utolsó szintje is), ezért a IV. szintű erősítők technológiája előbb a plate-ét kéri.
 
@@ -129,15 +136,17 @@ Ezeket közvetlenül a lézer foglalatába szereld, hogy növeld a jellemzőit. 
 | Damage Amp II / Crit Amp II | 500 | 60 mp | 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Damage Amp III / Crit Amp III | 2 000 | 60 mp | 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Damage Amp IV / Crit Amp IV | 2 400 | 60 mp | 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate |
+| Damage Amp V / Crit Amp V | 70 000 | 3600 mp | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite |
 | Penetration Amp II | 500 | 60 mp | 20 Daraxium, 20 Cataclysite, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Penetration Amp III | 2 000 | 60 mp | 30 Nyxite, 20 Cataclysite, 2 Power Core, 50 Ship Fragment, 2 Velkonite Reinforced Plate |
 | Penetration Amp IV | 2 400 | 90 mp | 40 Quorvium, 30 Cataclysite, 1 Power Core, 1 Ancient Control Unit, 4 Dark Matter Plate |
+| Penetration Amp V | 70 000 | 3600 mp | 3 Void Plate, 2 Angler Lure, 15 Dark Matter, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium |
 
 Egy Helios Beam a 4 IV. szintű ampjával 5 utolsó szintű darabot tartalmaz: 20 Dark Matter Plate-et, 100 Dark Mattert, átlagosan 50 N.I.K.E. rakétányit. Egy Wraith, amelyben minden foglalatban az utolsó szint van, 1 540 Dark Mattert tartalmaz ([Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
 
 ### Melyik erősítő hova való {#which-amp-goes-where}
 
-A sebzéserősítő bármelyik lézerhez ugyanannyi fix sebzést ad. A kritikus erősítő egy kevés saját fix sebzést ad (5-től 20-ig), és megsokszorozza azt, amit a lézer a kritikus esélyével tud, ezért azonos szinttel minden foglalatban a II. szinttől a **Quantum Laser I** kivételével minden lézeren megelőzi a sebzéserősítőt: nagyjából 12%-kal a II. szinten, 19%-kal a III. szinten és 22–25%-kal a IV. szinten a **Starfire-III**-on és a **Helios Beamen**, 9–28%-kal a Quantum Laser III-on és 2–11%-kal a Quantum Laser II-n. A **Quantum Laser I**-en a sebzéserősítő marad elöl, 3–5%-kal, és az I. szinten minden lézeren ő a jobb: a **Damage Amp I** mindenhol megelőzi a **Crit Amp I**-et. A lézer kritikus esélye 100%-nál megáll: három Crit Amp III a Helios Beamet (amelynek saját 20%-a van) 95%-ra viszi, három Crit Amp IV pedig 110%-ra, tíz ponttal többre, mint amennyit felhasználhat. A Penetration Amp nem ad sem sebzést, sem kritikus esélyt: azoknak a hajóknak való, amelyeknek a pajzsa különben a találatod nagy részét felfogná ([lejjebb](#when-is-a-penetration-amp-worth-a-slot)).
+A sebzéserősítő bármelyik lézerhez ugyanannyi fix sebzést ad. A kritikus erősítő egy kevés saját fix sebzést ad (5-től 20-ig), és megsokszorozza azt, amit a lézer a kritikus esélyével tud, ezért azonos szinttel minden foglalatban csak azokon a lézereken előzi meg a sebzéserősítőt, amelyeknek van kritikus esélyük, amire építhet: a II. szinttől a **Starfire-III**-on és a **Helios Beamen**, nagyjából 2–3%-kal a II. szinten, 5%-kal a III. szinten és 8–9%-kal a IV. szinten, a III. szinttől pedig a **Quantum Laser III**-on, nagyjából 1%-kal a III. szinten és 6%-kal a IV. szinten. A Quantum Laser III-on a II. szinten a sebzéserősítő jár elöl nagyjából 1%-kal, a **Quantum Laser II**-n a II. szinttől kezdve nagyjából 6%-kal marad elöl, a **Quantum Laser I**-en pedig 7–13%-kal; az I. szinten minden lézeren ő a jobb: a **Damage Amp I** mindenhol megelőzi a **Crit Amp I**-et. A lézer kritikus esélye 100%-nál megáll: három Crit Amp III a Helios Beamet (amelynek saját 20%-a van) 71%-ra viszi, három Crit Amp IV 80%-ra, négy Crit Amp IV pedig, egy-egy mind a négy foglalatban, pontosan 100%-ra. A Penetration Amp nem ad sem sebzést, sem kritikus esélyt: azoknak a hajóknak való, amelyeknek a pajzsa különben a találatod nagy részét felfogná ([lejjebb](#when-is-a-penetration-amp-worth-a-slot)).
 
 Ugyanazzal az erősítővel feltöltve egy lézer mindig erősebb, mint az alatta lévő, így egy jobb erősítő a jobb lézernek csak egy részét pótolja: egy Quantum Laser III három Damage Amp IV-gyel többet sebez, mint egy Helios Beam három Damage Amp I-gyel, de kevesebbet, mint egy három Damage Amp III-mal, és a kovácsolás csak a csúcson zárja be a rést: egy Felemelkedett fokozatra kovácsolt Quantum Laser III és Damage Amp IV a legjobb kisorsolt bónuszokkal egy kicsit többet tud egy sima, Damage Amp III-as Helios Beamnél (minden alacsonyabb kovácsolási fokozat még elmarad tőle).
 
@@ -163,7 +172,7 @@ Elhasználódó elemek, amelyek megsokszorozzák a lézersortüzeid sebzését:
 
 **Honnan jön az új lőszer.** A 0.5.0 óta az Experimental Fusion Core már nem kapható: te gyártod, ezresével, a [Gyártásban](/wiki/06-Items/Overview.md#the-production-queue), miután a Skylab Kutatóközpontjában kikutattad a **Military Grade Ammo II**-t. Az Ultra Core továbbra is megvehető, és gyártható is (**Military Grade Ammo I**, 30 perc kutatás). Öt új lőszer csak gyártható, mindegyik a **Laser Ammo** család egy technológiája mögött áll, és mindegyik az alatta lévő lőszerből készül: **Siphon Battery II** (Siphon Battery-ből), **Antimatter Battery I** (Siphon Battery II-ből) és **II** (Antimatter Battery I-ből és egy kevés [Dark Matterből](/wiki/03-Mechanics/Dark-Matter.md)), **Dark Matter Ammo I** (nyersanyagokból és egy Dark Matterből) és **II** (Dark Matter Ammo I-ből és Dark Matterből). Egy gyártás 1 000 darab, 5–15 perc, és egy darab nagyjából annyiba kerül, amennyit ér. A [Lőszernyomtató](/wiki/03-Mechanics/Skylab.md) az Ultra Core-t és az Experimental Fusion Core-t is gyártja, ha már kikutattad őket.
 
-A **pajzsáthatolást** a sortüzeid minden találatánál levonják a célpont elnyeléséből: a pajzsok a célpont elnyelésének és az áthatolásnak a különbségét fogják fel (lásd: [Pajzsmechanika](/wiki/03-Mechanics/Shields.md#shield-penetration)). A Penetration Amp-jeid és egy drónformáció hozzáadódnak a lőszeréhez, és a teljes összeg [lejjebb ezen az oldalon](#shield-penetration-of-a-laser-hit) olvasható. Egy 91%-os hajóval szemben (a legjobb pajzs a legjobb cellákkal) az x4 lőszer 10%-os áthatolása mellett a pajzsok a találat 81%-át fogják fel, a hajótest 19%-át kapja, az Antimatter lőszer 20%-os áthatolásánál pedig 71% jut a pajzsoknak és 29% a hajótestnek. A legtöbbet azoknál a hajóknál számít, amelyeknek kicsi a hajótestük a pajzsukhoz képest; egy nagyon nagy, 91%-os hajó így is, úgy is ugyanannyit bír ki. Az idegeneknek nincs említésre méltó elnyelés-értékük (a pajzsuk a találat 80%-át fogja fel, a Deep Voidban 90%-át), és az áthatolás ebből is levonódik.
+A **pajzsáthatolást** a sortüzeid minden találatánál levonják a célpont elnyeléséből: a pajzsok a célpont elnyelésének és az áthatolásnak a különbségét fogják fel (lásd: [Pajzsmechanika](/wiki/03-Mechanics/Shields.md#shield-penetration)). A Penetration Amp-jeid és egy drónformáció hozzáadódnak a lőszeréhez, és a teljes összeg [lejjebb ezen az oldalon](#shield-penetration-of-a-laser-hit) olvasható. Egy 91%-os hajóval szemben (a legjobb pajzs a legjobb cellákkal) az x4 lőszer 10%-os áthatolása mellett a pajzsok a találat 81%-át fogják fel, a hajótest 19%-át kapja, az Antimatter lőszer 20%-os áthatolásánál pedig 71% jut a pajzsoknak és 29% a hajótestnek. A legtöbbet azoknál a hajóknál számít, amelyeknek kicsi a hajótestük a pajzsukhoz képest; egy nagyon nagy, 91%-os hajó így is, úgy is ugyanannyit bír ki. Az idegeneknek nincs említésre méltó elnyelés-értékük (a pajzsuk a találat 85%-át fogja fel, a Deep Voidban 90%-át), és az áthatolás ebből is levonódik.
 
 ### Siphon Battery
 
@@ -221,14 +230,14 @@ Mit tesz ez a célpont pajzsaival: minden cella a találatnak az a része, amely
 | A gyárilag legjobb pajzs (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
 | A legjobb pajzs, Felemelkedett kovácsolás (legjobb dobás) és 44 szezonbolti szint (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
 | A legjobb pajzs, Felemelkedett kovácsolás (legjobb dobás) és a Szezonbolt a határán (114,7%) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| Bármelyik idegen (80%) | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
+| Bármelyik idegen (85%) | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
 
 A legjobb lézer minden pajzsmagot kiürít, a legjobb cellájával vagy anélkül, és egy három Capacity cellás Heavy Shield Core-t is (a hajótest kapja az egész találatot); a legjobb pajzs a találat 0%-át tartja meg (12%-át a buffokkal). Egy rakéta önmagában sosem ürít ki pajzsot (legfeljebb 35%), de egy Lancet III vagy Rivet III Stiletto mellett (60%) igen.
 
 ### Mikor ér meg egy Penetration Amp egy foglalatot? {#when-is-a-penetration-amp-worth-a-slot}
 
-**A Penetration Amp az elnyelést ellensúlyozza, és minél magasabb az, annál többet ér: egy kis hajótestű hajó ellen nagyjából 108%-nál (Szezonbolt-, Kovácsműhely- és Rampart-felállások) egy Penetration-készlet nagyjából 12-szer gyorsabban öl, mint a legjobb sima készlet, a gyárilag legjobb pajzs (91%) ellen pedig három Penetration Amp nagyjából 47%-kal kevesebb időt vesz igénybe, mint három azonos szintű Crit Amp. Idegenek közül egy Phantasm vagy egy Goombah ellen Gemini-vel nagyjából 21%-ot nyer, egy Seeker, Bulwark vagy Crystalys ellen semmit.**
+**A Penetration Amp az elnyelést ellensúlyozza, és minél magasabb az, annál többet ér: egy kis hajótestű hajó ellen nagyjából 108%-nál (Szezonbolt-, Kovácsműhely- és Rampart-felállások) egy Penetration-készlet nagyjából 14-szer gyorsabban öl, mint a legjobb sima készlet, a gyárilag legjobb pajzs (91%) ellen pedig három Penetration Amp nagyjából 53%-kal kevesebb időt vesz igénybe, mint három azonos szintű Crit Amp. Idegenek közül egy Phantasm vagy egy Goombah ellen Gemini-vel nagyjából 25–30%-ot nyer (nélküle 8–12%-ot), egy Seeker, Bulwark vagy Crystalys ellen semmit.**
 
-- **Nem ad sebzést.** Egy Helios Beamen három Penetration Amp IV 158 sebzést ad sortűzenként (x1 lőszerrel, a dobás és a kritikusok átlaga), ahol három Damage Amp IV 342-et, három Crit Amp IV 416-ot: az elsőnek a felét, a másodiknak alig valamivel több mint a harmadát. Amit visszahoz, az a pajzs része, ezért ott éri meg a legjobban, ahol a hajótest kicsi a pajzshoz képest és magas az elnyelés; egy Wraith vagy Ironclad ellen a gyárilag legjobb pajzson, amelyek nagy hajótestje tovább kitart, legfeljebb 32%-ot nyer, egy olyan Ironclad ellen pedig, amelynek a pajzsait a buffok 100% fölé emelték, továbbra is egy sima Crit készlet a legjobb.
-- **Idegenek.** A pajzsuk a találat 80%-át fogja fel (a Deep Void lényeié 90%-át), levonva az áthatolásodat, a legjobb lézer (97%) pedig teljesen átüti őket, tehát rajtuk is működik: egy Penetration Amp ott van a legjobb felállásban egy Phantasm vagy egy Goombah ellen, ha Gemini-t viselsz (nagyjából 21%-ot nyer). Egy Seeker, egy Bulwark vagy egy Crystalys ellen az adott szint Crit Ampjainak készlete ugyanolyan gyorsan vagy gyorsabban öl.
+- **Nem ad sebzést.** Egy Helios Beamen három Penetration Amp IV 158 sebzést ad sortűzenként (x1 lőszerrel, a dobás és a kritikusok átlaga), ahol három Damage Amp IV 342-et, három Crit Amp IV 372-t: az elsőnek kevesebb mint a felét, a másodiknak alig valamivel több mint a kétötödét. Amit visszahoz, az a pajzs része, ezért ott éri meg a legjobban, ahol a hajótest kicsi a pajzshoz képest és magas az elnyelés; egy Wraith vagy Ironclad ellen a gyárilag legjobb pajzson, amelyek nagy hajótestje tovább kitart, legfeljebb 50%-ot nyer, egy olyan Ironclad ellen pedig, amelynek a pajzsait a buffok 100% fölé emelték, továbbra is egy sima Crit készlet a legjobb.
+- **Idegenek.** A pajzsuk a találat 85%-át fogja fel (a Deep Void lényeié 90%-át), levonva az áthatolásodat, a legjobb lézer (97%) pedig teljesen átüti őket, tehát rajtuk is működik: egy Penetration Amp ott van a legjobb felállásban egy Phantasm vagy egy Goombah ellen (nagyjából 8–12%-ot nyer, Gemini-vel nagyjából 25–30%-ot). Egy Seeker, egy Bulwark vagy egy Crystalys ellen az adott szint Crit Ampjainak készlete ugyanolyan gyorsan vagy gyorsabban öl.
 - **Amibe kerül.** Minden Penetration Amp IV 4 Dark Matter Plate-et kér (20 Dark Matter), mint minden IV. szintű erősítő, ezért egy Wraithnek, amely mind az 52 foglalatát megtölti, 208 plate kell, 1 040 Dark Matter.

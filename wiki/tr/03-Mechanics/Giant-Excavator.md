@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Dev ekskavatör -->
 # Dev ekskavatör {#giant-excavator}
 
@@ -97,7 +97,7 @@ Bir çalışma, kayıp uygarlığın avcıları **Slumbering Void** uzaylıları
 
 <!-- excavator-voids:end -->
 
-- **Bir Void bir “cam top”tur.** Kalkanı büyüktür ama vuruşun {{guide:vitals.absorbance@Slumbering Void}}’ini alır; bu yüzden arkasındaki gövde, kendi büyüklüğünün birkaç katı kadar hasardan sonra düşer, kalkan delmeyle çok daha çabuk. Alpha’da kalkan delmesi olmayan dört pilot ya da iyi bir donanımla iki pilot bir çalışmayı tutar; Beta ve Gamma, her uzaylıda olduğu gibi, daha büyük gruplar ister.
+- **Bir Void bir “cam top”tur.** Kalkanı büyüktür ama vuruşun {{guide:vitals.absorbance@Slumbering Void}}’ini alır; bu yüzden arkasındaki gövde, kendi büyüklüğünün birkaç katı kadar hasardan sonra düşer, kalkan delmeyle çok daha çabuk. Alpha’da kalkan delmesi olmayan beş pilot ya da iyi bir donanımla iki pilot bir çalışmayı tutar; Beta ve Gamma, her uzaylıda olduğu gibi, daha büyük gruplar ister.
 - **Gizlenme alanı savunmaz.** Void uzaylıları gizlenmiş gemileri görmez; bu yüzden saklanan bir pilot onları ekskavatörden uzak tutmaz; bir geçit halkasına sığınan pilota da ulaşılamaz ve o da sayılmaz.
 - **Her Void ödeme yapar**, ona verdiğin hasara göre, ve bir kutu düşürür ([bir patron öldürmenin nasıl ödediği](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Öldürmeleri, bir sürü gemisininki gibi, PvE sıralama puanına eklenir.
 

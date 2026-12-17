@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ La source du Static : une immense oreille de cristal dans la **Throat**, derri�
 - **Il ne chasse jamais et n’a pas de laser propre.** Il écoute. Chaque salve laser et chaque roquette que vous tirez à portée de son ouïe, qui porte bien au-delà de la portée de vos lasers, vous ajoute un **Bruit** ; la barre sous votre barre de Peur montre vos cumuls.
 - **À {{guide:behaviour.ability:noise.stacks@The Listener}} de Bruit, il peut vous choisir.** Un pilote à la fois : un bref avertissement, puis un lourd rayon. Le rayon se rompt quand vous atteignez la vraie lumière, un lieu sûr ou un camouflage, mettez un mur entre vous et lui, sortez de sa portée ou volez dans le noir ; un pilote déjà dans le noir n’est pas choisi. Après un choix, il attend quelques secondes avant le suivant, et le pilote choisi repart de zéro.
 - **Le silence l’efface.** Voler dans le noir {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} secondes sans tirer efface votre Bruit. Un équipage fait du bruit chacun son tour.
-- Son corps est large : les lasers l’atteignent depuis l’intérieur, car la portée se compte jusqu’à son centre.
+- Son corps est large : la portée de vos lasers se compte jusqu’à son bord, pas jusqu’à son centre.
 - Il revient {{guide:vitals.respawn@The Listener}} après sa mort. Son coffre est tiré une fois et partagé entre les pilotes que sa destruction paie ; une **Void Coordinates** s’y trouve. Participer à sa destruction est l’étape 10 de l’Expédition perdue.
 
 ### La visite de l’essaim Dormant {#the-dormant-swarms-visit}

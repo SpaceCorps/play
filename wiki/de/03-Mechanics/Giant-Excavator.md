@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Riesenbagger -->
 # Riesenbagger {#giant-excavator}
 
@@ -97,7 +97,7 @@ Ein Durchlauf zieht **Slumbering Voids** an, Jäger der verlorenen Zivilisation,
 
 <!-- excavator-voids:end -->
 
-- **Ein Void ist eine Glaskanone.** Sein Schild ist groß, nimmt aber {{guide:vitals.absorbance@Slumbering Void}} eines Treffers auf, sodass die Hülle dahinter nach wenigen Malen ihrer Größe an Schaden weg ist, und mit Schildpenetration viel früher. Vier Piloten ohne Schildpenetration oder zwei mit einem guten Aufbau halten einen Durchlauf in Alpha; Beta und Gamma brauchen größere Gruppen, wie bei jedem Alien.
+- **Ein Void ist eine Glaskanone.** Sein Schild ist groß, nimmt aber {{guide:vitals.absorbance@Slumbering Void}} eines Treffers auf, sodass die Hülle dahinter nach wenigen Malen ihrer Größe an Schaden weg ist, und mit Schildpenetration viel früher. Fünf Piloten ohne Schildpenetration oder zwei mit einem guten Aufbau halten einen Durchlauf in Alpha; Beta und Gamma brauchen größere Gruppen, wie bei jedem Alien.
 - **Eine Tarnung schützt den Ort nicht.** Die Voids sehen getarnte Schiffe nicht, ein Pilot, der sich versteckt, hält sie also nicht vom Bagger fern; und ein Pilot, der sich in einem Torring versteckt, ist nicht erreichbar und zählt ebenfalls nicht.
 - **Jeder Void zahlt** nach dem Schaden, den du ihm zugefügt hast, und lässt eine Kiste fallen ([so zahlt ein Boss-Abschuss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Ihre Abschüsse zählen für deine PvE-Rangpunkte wie die eines Schwarmschiffs.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Loadouts -->
 # Loadouts
 
@@ -30,7 +30,7 @@ Das Inventar hat **Chips**, um danach zu filtern: **Alle**, **Gesperrt**, **In e
 
 ## Stärke {#power}
 
-Jedes Loadout zeigt seine **Stärke** (Power): wie stark das Setup im Kampf ist, vom Server aus dem tatsächlichen Schaden, Schild, Rumpf und Tempo berechnet, mit Schmiedestufen und Verzauberungen. Die **Klasse** (**Früh**, **Mittel** oder **Spät**) ist der Bereich, in den es fällt. Turniere dürfen die Power-Klasse begrenzen ([Turniere](/wiki/03-Mechanics/Tournaments.md#gear-rules)); der Wettkampf hat keine Ausrüstungsgrenze.
+Jedes Loadout zeigt seine **Stärke** (Power): wie stark das Setup im Kampf ist, vom Server aus dem tatsächlichen Schaden, Schild, Rumpf und Tempo berechnet, mit Schmiedestufen und Verzauberungen. **Dein Fortschritt zählt mit:** Deine Pilotenfertigkeiten, deine Klasse, dein Co-Pilot, deine Gabelungen und die Module im Raster des Schiffstyps verändern diese Werte; dieselben Gegenstände können für einen Piloten mit Fortschritt also in einer höheren Power-Klasse landen. Schiffsausstattung, Flux und Fähigkeiten zählen bei der Power nicht. Die **Klasse** (**Früh**, **Mittel** oder **Spät**) ist der Bereich, in den es fällt. Turniere dürfen die Power-Klasse begrenzen ([Turniere](/wiki/03-Mechanics/Tournaments.md#gear-rules)); der Wettkampf hat keine Ausrüstungsgrenze.
 
 ## Nach einem Wipe {#after-a-wipe}
 

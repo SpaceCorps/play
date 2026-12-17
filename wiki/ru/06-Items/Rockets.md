@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: Ракеты -->
 # Ракеты {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Energetic Wall I -> Energetic Wall II
 
 ## Против пришельцев {#against-the-aliens}
 
-Сколько ракет нужно, чтобы убить одного пришельца, для каждой ракеты по отдельности, причём каждая ракета выдаёт среднее значение своего диапазона (Alpha; пришельцы в Beta и Gamma в 1,5 и 2 раза сильнее). Урон взрыва считается так, как его получает корабль, рядом с которым он детонирует: чуть меньше, чем в центре (93–96% урона в центре). Щит пришельца принимает 80% попадания за вычетом пробития щита ракеты. При самом низком значении убийство требует до 15% больше ракет, чем в таблице (Lancet I на Goombah нужно 48, а не 43), при самом высоком — до 13% меньше (39). Rivet II, Lancet III и Rivet III убивают Phantasm за одно попадание при любом значении; Rivet I нужно две при значении от 2 600 и выше и три при меньшем.
+Сколько ракет нужно, чтобы убить одного пришельца, для каждой ракеты по отдельности, причём каждая ракета выдаёт среднее значение своего диапазона (Alpha; пришельцы в Beta и Gamma в 1,5 и 2 раза сильнее). Урон взрыва считается так, как его получает корабль, рядом с которым он детонирует: чуть меньше, чем в центре (93–96% урона в центре). Щит пришельца принимает 85% попадания за вычетом пробития щита ракеты. При самом низком значении убийство требует до 15% больше ракет, чем в таблице (Lancet I на Goombah нужно 48, а не 43), при самом высоком — до 13% меньше (39). Rivet II, Lancet III и Rivet III убивают Phantasm за одно попадание при любом значении; Rivet I нужно две при значении от 2 600 и выше и три при меньшем.
 
 | Ракет для убийства | Seeker (1 600) | Phantasm (5 200) | Bulwark (26 000) | Goombah (80 000) | Crystalys (416 000) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Energetic Wall I -> Energetic Wall II
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - **Обычные** ракеты по одной цели убивают Seeker за одно попадание при любом значении, а Phantasm — за три (Lancet I при самом низком значении нужна четвёртая); это повседневные ракеты первых секторов. **Редкие** предназначены для Bulwark и Goombah: семь Lancet II убивают Bulwark примерно за 20 секунд таймера. **Эпические** ракеты по одной цели убивают Goombah за восемь (Rivet III) — одиннадцать (Lancet III) попаданий. Взрывы окупают свою цену, когда рядом несколько пришельцев: Scatter III, взорвавшийся над стаей из пяти Phantasm (все в пределах 250 единиц от цели, в которую вы целились), наносит стае около 32 000 урона за один пуск.
-- Убийство одними ракетами — это настоящие траты, а не способ разбогатеть: обычная ракета по одной цели стоит от 9% (Rivet I на Phantasm) до 47% (Lancet I на Crystalys) того, что платят за убийство (кредитами и Thulium из расчёта 200 кредитов за единицу), а редкие взрывные ракеты против сильнейшего пришельца стоят больше, чем платят за убийство (Ember II на Crystalys: 135%). Чтобы убить **Crystalys** ракетами одного вида, нужно от 40 до 169 ракет и от двух до восьми минут таймера; полного запаса из 500 эпических ракет хватает, чтобы убить от шести до двенадцати Crystalys. Самому сильному пришельцу нужен план: лазеры с боеприпасами x2, ракета среднего уровня каждые 3 секунды с первой секунды и большие ракеты из раздела ниже — как мощный разовый удар.
+- Убийство одними ракетами — это настоящие траты, а не способ разбогатеть: обычная ракета по одной цели стоит от 19% (Rivet I на Phantasm) до 47% (Lancet I на Crystalys) того, что платят за убийство (кредитами и Thulium из расчёта 200 кредитов за единицу), а редкие взрывные ракеты против сильнейшего пришельца стоят больше, чем платят за убийство (Ember II на Crystalys: 135%). Чтобы убить **Crystalys** ракетами одного вида, нужно от 40 до 169 ракет и от двух до восьми минут таймера; полного запаса из 500 эпических ракет хватает, чтобы убить от шести до двенадцати Crystalys. Самому сильному пришельцу нужен план: лазеры с боеприпасами x2, ракета среднего уровня каждые 3 секунды с первой секунды и большие ракеты из раздела ниже — как мощный разовый удар.
 - Награда за убийство одинакова, как бы оно ни было совершено (самая большая — на странице [Crystalys](/wiki/04-Aliens/Crystalys.md)), поэтому убийство ракетами выгодно, когда оно экономит вам время и стоит меньше, чем приносит.
 - **Пришельцы тоже стреляют ракетами.** Pirate Boss, Dormant Force и Pulse из [роёв](/wiki/05-Swarms/Swarms.md), а также Siege Warden из [кланов](/wiki/03-Mechanics/Clans.md#clan-wardens) запускают прямые ракеты Rivet по пилоту, который на них напал, с собственными таймерами (5 секунд у роёв, от 8 до 24 у Siege Warden), которые построение не меняет. **У ракеты пришельца нет разброса, и диапазоны выше к ней не относятся**: она наносит фиксированный урон — 2 500 (Rivet I), 5 000 (Rivet II) или 7 500 (Rivet III), а в Beta и Gamma, где пришельцы в 1,5 и 2 раза сильнее, больше (ракета Clan Warden во всех мирах одинакова). Корабль, который не прекращает двигаться, уворачивается от них. Боссы роёв также роняют ракеты в своих контейнерах.
 

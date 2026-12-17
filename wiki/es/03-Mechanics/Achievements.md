@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 11a80c161754fa62 -->
+<!-- wiki-i18n source: aeaf5f25b4b77fbd -->
 <!-- wiki-i18n title: Logros -->
 # Logros {#achievements}
 
@@ -83,7 +83,7 @@ Los 66 logros que no están ocultos, por grupo. Donde una meta cuenta algo, lo c
 | Constructor de estaciones | Construye 5 módulos distintos del Skylab. | Común |
 | Equipo completo | Construye los 16 módulos del Skylab. | Épico |
 | Erudito | Investiga 50 tecnologías. | Poco común |
-| Archivista | Investiga las 227 tecnologías. | Legendario |
+| Archivista | Investiga las 247 tecnologías. | Legendario |
 
 ### Flota {#group-fleet}
 

@@ -5,12 +5,14 @@ Extras are the gadgets in a ship's **extra slots** (two on the Protos, Kitefin, 
 | Extra | What it does | Uses | Price |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I to IV** | Repairs your hull, 2%, 3%, 4% and 5% of the maximum a second | endless | 5,000 / 15,000 / 35,000 credits, 2,000 Thulium |
+| **Repair Drone V** | Repairs your hull, 6% of the maximum a second | endless | Assembly, from a Repair Drone IV (Void-Forged) |
 | **Cloaking CPU S** | Hides your ship | 10 | 5,000 Thulium |
 | **Cloaking CPU M** | Hides your ship | 25 | 11,250 Thulium |
 | **Cloaking CPU L** | Hides your ship | 50 | 20,000 Thulium |
 | **P.E.T. Station I to III** | Switched ON, it lets 2, 3 or 5 docked [P.E.T.s](/wiki/03-Mechanics/Pets.md#the-station) boost your ship, earn experience and work; OFF, they do none of it | ON / OFF | Assembly, after its research (the item tree below) |
 | **Auto-Rocket CPU** | Switched ON, it fires your armed rocket by itself at the target of a fight | ON / OFF | Assembly, after its research (the item tree below) |
 | **Laser Optics I to V** | Fitted, they add 2, 4, 6, 8 or 10 points to the chance that your laser volleys hit (only the best one fitted counts) | fitted, nothing to switch | Assembly, after its research (the item tree below) |
+| **Laser Optics VI** | Fitted, it adds 12 points to the chance that your laser volleys hit (only the best one fitted counts) | fitted, nothing to switch | Assembly, from a Laser Optics V, after its research (Void-Forged) |
 
 The Cloaking CPUs are sold in the Shop only. They cannot be fused, and nothing gives them away. The **EMP Charge** is not an extra any more: since 0.4.21 it is a consumable, carried as a stack like a rocket and fitted in no slot, so it takes none of your extra slots (see [Rockets](/wiki/06-Items/Rockets.md#emp-charge)). The two **Energetic Walls** are not extras any more either: since 0.4.22 they are consumables too, carried as a stack and fitted in no slot (see [Energetic Wall](#energetic-wall)).
 
@@ -65,13 +67,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -142,6 +146,9 @@ Five items that make your lasers hit more often. They are not sold: Assembly mak
 | Laser Optics III | +6 points | 10 h | 30,000 | 10 min |
 | Laser Optics IV | +8 points | 16 h | 50,000 | 12.5 min |
 | Laser Optics V | +10 points | 24 h | 75,000 | 15 min |
+| Laser Optics VI | +12 points | 72 h | 3,500,000 | 4 h |
+
+**Laser Optics VI** is the Void-Forged one: it adds 12 points and is made in Assembly out of a Laser Optics V, with Void Plates, Abyssal Cores and Listener Shards, once the technology of the [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) family has been researched.
 
 ## CPUs of the Research Centre {#research-cpus}
 

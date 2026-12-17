@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
+<!-- wiki-i18n source: b54ac749ba42209f -->
 <!-- wiki-i18n title: 激光 -->
 # 激光与弹药 {#lasers-ammo}
 
@@ -19,6 +19,7 @@ Quantum Laser II | laser, common | buy 80000 Credits | /wiki/06-Items/Lasers.md#
 Quantum Laser III | laser, rare | craft 1500 Thulium, 60 s | research 10800 s, 10800 science | 1 Quantum Laser II, 10 Ship Fragment, 3 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Starfire-III | laser, mythical | craft 100000 Credits, 1500 Thulium, 60 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Quantum Laser III, 15 Ship Fragment, 1 Reinforced Hull Plate, 8 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Helios Beam | laser, mythical | craft 2000 Thulium, 180 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Starfire-III, 4 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 50 Cataclysite, 18 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#lasers
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
 Damage Amp I | laser-amp, shoddy | buy 10000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
@@ -31,6 +32,9 @@ Penetration Amp III | laser-amp, rare | craft 2000 Thulium, 60 s | research 1080
 Damage Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Damage Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Crit Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp IV | laser-amp, epic | craft 2400 Thulium, 90 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Penetration Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 40 Quorvium, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Standard Battery | ammo, common | buy 5 Credits | /wiki/06-Items/Lasers.md#laser-ammunition
 Siphon Battery II | ammo, rare | craft 250 Thulium, 300 s, x1000 | research 3600 s, 3600 science | 1000 Siphon Battery | /wiki/06-Items/Lasers.md#siphon-battery
 Antimatter Battery I | ammo, rare | craft 100 Thulium, 600 s, x1000 | research 10800 s, 10800 science | 1000 Siphon Battery II | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
@@ -42,10 +46,10 @@ Experimental Fusion Core | ammo, epic | craft 9058 Credits, 1315 Thulium, 900 s,
 Antimatter Battery II | ammo, epic | craft 4740 Credits, 75 Thulium, 900 s, x1000 | research 28800 s, 28800 science | 1000 Antimatter Battery I, 3 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 Dark Matter Ammo II | ammo, epic | craft 200 Thulium, 900 s, x1000 | research 21600 s, 21600 science | 1000 Dark Matter Ammo I, 4 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 
-Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam
-Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV
-Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV
-Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV
+Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam => Abyssal Lance
+Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV => Damage Amp V
+Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV => Crit Amp V
+Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV => Penetration Amp V
 Standard Battery -> Advanced Plasma -> Ultra Core -> Experimental Fusion Core
 Dark Matter Ammo I => Dark Matter Ammo II
 Siphon Battery => Siphon Battery II => Antimatter Battery I => Antimatter Battery II
@@ -110,10 +114,12 @@ Ship Fragment、Cataclysite、Power Core 和 Reinforced Hull Plate 由外星人�
 | **Damage Amp II** | 优秀 | +20 | +5% | +8 | 仅可制造 |
 | **Damage Amp III** | 稀有 | +30 | +6% | +13 | 仅可制造 |
 | **Damage Amp IV** | 史诗 | +45 | +7% | +20 | 仅可制造 |
-| **Crit Amp I** | 劣质 | +5 | +15% | +0 | 15,000 信用点 |
-| **Crit Amp II** | 优秀 | +10 | +20% | +14 | 仅可制造 |
-| **Crit Amp III** | 稀有 | +15 | +25% | +24 | 仅可制造 |
-| **Crit Amp IV** | 史诗 | +20 | +30% | +44 | 仅可制造 |
+| **Damage Amp V** | 永恒 | +60 | +8% | +27 | 仅可制造 |
+| **Crit Amp I** | 劣质 | +5 | +10% | +0 | 15,000 信用点 |
+| **Crit Amp II** | 优秀 | +10 | +14% | +14 | 仅可制造 |
+| **Crit Amp III** | 稀有 | +15 | +17% | +24 | 仅可制造 |
+| **Crit Amp IV** | 史诗 | +20 | +20% | +44 | 仅可制造 |
+| **Crit Amp V** | 永恒 | +25 | +23% | +64 | 仅可制造 |
 
 | 名称 | 稀有度 | 护盾穿透 | 费用 |
 | :--- | :--- | :---: | :--- |
@@ -121,6 +127,7 @@ Ship Fragment、Cataclysite、Power Core 和 Reinforced Hull Plate 由外星人�
 | **Penetration Amp II** | 优秀 | +15% | 仅可制造 |
 | **Penetration Amp III** | 稀有 | +20% | 仅可制造 |
 | **Penetration Amp IV** | 史诗 | +25% | 仅可制造 |
+| **Penetration Amp V** | 永恒 | +30% | 仅可制造 |
 
 **每个系列只出售第一阶**，在商店购买。其余三阶在[装配站](/wiki/06-Items/Overview.md#upgrading-modules)中用低一阶的增幅器制作，前提是你已在 Skylab 研究了它们的科技（[研究](/wiki/03-Mechanics/Research.md)）。每一步需要 Thulium、外星人的掉落物和板（II、III 阶用来自你 Skylab 的 Velkonite Reinforced Plate，IV 阶用 4 块 Dark Matter Plate 和 1 个 Ancient Control Unit），新增幅器沿用被消耗增幅器的附魔等级和加成（[模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)）。Penetration 的几步会加入晶体透镜。每个 IV 阶增幅器都需要 4 块 [Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)（其他升级链的最后一阶也一样），所以 IV 阶增幅器的科技要先研究那块板的科技。
 
@@ -129,15 +136,17 @@ Ship Fragment、Cataclysite、Power Core 和 Reinforced Hull Plate 由外星人�
 | Damage Amp II / Crit Amp II | 500 | 60 秒 | 20 个 Cataclysite、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate |
 | Damage Amp III / Crit Amp III | 2,000 | 60 秒 | 20 个 Cataclysite、2 个 Power Core、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate |
 | Damage Amp IV / Crit Amp IV | 2,400 | 60 秒 | 30 个 Cataclysite、1 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate |
+| Damage Amp V / Crit Amp V | 70,000 | 3600 秒 | 3 块 Void Plate、2 个 Angler Lure、15 个 Dark Matter、100 个 Ship Fragment、28 块 Reinforced Hull Plate、100 个 Cataclysite |
 | Penetration Amp II | 500 | 60 秒 | 20 个 Daraxium、20 个 Cataclysite、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate |
 | Penetration Amp III | 2,000 | 60 秒 | 30 个 Nyxite、20 个 Cataclysite、2 个 Power Core、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate |
 | Penetration Amp IV | 2,400 | 90 秒 | 40 个 Quorvium、30 个 Cataclysite、1 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate |
+| Penetration Amp V | 70,000 | 3600 秒 | 3 块 Void Plate、2 个 Angler Lure、15 个 Dark Matter、100 个 Ship Fragment、28 块 Reinforced Hull Plate、60 个 Cataclysite、100 个 Quorvium |
 
 一把带有 4 个 IV 阶增幅器的 Helios Beam 含有 5 件最后一阶的部件：20 块 Dark Matter Plate、100 个 Dark Matter，平均相当于 50 枚 N.I.K.E. 火箭。每个槽位都是最后一阶的 Wraith 含有 1,540 个 Dark Matter（[Dark Matter 与 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)）。
 
 ### 哪种增幅器装在哪里 {#which-amp-goes-where}
 
-伤害增幅器给任何激光增加的固定伤害都一样。暴击增幅器自带少量固定伤害（5 到 20），还会用暴击率放大激光本来的输出，所以每个槽位阶数相同时，从 II 阶起它在除 **Quantum Laser I** 之外的每把激光上都胜过伤害增幅器：在 **Starfire-III** 和 **Helios Beam** 上，II 阶约领先 12%，III 阶 19%，IV 阶 22% 到 25%；在 Quantum Laser III 上领先 9% 到 28%，在 Quantum Laser II 上领先 2% 到 11%。在 **Quantum Laser I** 上伤害增幅器始终领先 3% 到 5%，而 I 阶时它在每把激光上都更好：**Damage Amp I** 处处胜过 **Crit Amp I**。激光的暴击率上限是 100%：三个 Crit Amp III 能把本身有 20% 的 Helios Beam 推到 95%，三个 Crit Amp IV 则是 110%，多出的 10 个百分点用不上。Penetration Amp 既不增加伤害也不增加暴击率：它是给那些护盾本会承受你大部分命中的舰船用的（[见下文](#when-is-a-penetration-amp-worth-a-slot)）。
+伤害增幅器给任何激光增加的固定伤害都一样。暴击增幅器自带少量固定伤害（5 到 20），还会用暴击率放大激光本来的输出，所以每个槽位阶数相同时，它只在有暴击率可乘的激光上胜过伤害增幅器：从 II 阶起在 **Starfire-III** 和 **Helios Beam** 上，II 阶约领先 2% 到 3%，III 阶 5%，IV 阶 8% 到 9%；从 III 阶起在 **Quantum Laser III** 上，III 阶约领先 1%，IV 阶 6%。在 Quantum Laser III 上，II 阶时伤害增幅器领先约 1%；在 **Quantum Laser II** 上，从 II 阶起伤害增幅器始终领先约 6%；在 **Quantum Laser I** 上领先 7% 到 13%；而 I 阶时它在每把激光上都更好：**Damage Amp I** 处处胜过 **Crit Amp I**。激光的暴击率上限是 100%：三个 Crit Amp III 能把本身有 20% 的 Helios Beam 推到 71%，三个 Crit Amp IV 推到 80%，四个槽位各装一个 Crit Amp IV 则正好是 100%。Penetration Amp 既不增加伤害也不增加暴击率：它是给那些护盾本会承受你大部分命中的舰船用的（[见下文](#when-is-a-penetration-amp-worth-a-slot)）。
 
 装上同样的增幅器时，一把激光总是比低一级的那把更强，所以更好的增幅器只能弥补更好激光的一部分：装了三个 Damage Amp IV 的 Quantum Laser III，输出高于装了三个 Damage Amp I 的 Helios Beam，但低于装了三个 Damage Amp III 的 Helios Beam，而且锻造只在最高阶才能弥补这个差距（锻造到升华的 Quantum Laser III 和 Damage Amp IV，随机到最佳数值时，会略高于装着 Damage Amp III 的普通 Helios Beam；更低的锻造阶数仍然不及它）。
 
@@ -163,7 +172,7 @@ Ship Fragment、Cataclysite、Power Core 和 Reinforced Hull Plate 由外星人�
 
 **新弹药从哪里来。** 自 0.5.0 起，Experimental Fusion Core 不再出售：你需要在 Skylab 的研究中心研究 **Military Grade Ammo II** 之后，在[装配站](/wiki/06-Items/Overview.md#the-production-queue)自行制造，每次 1,000 个。Ultra Core 仍然可以购买，也可以制造（**Military Grade Ammo I**，研究 30 分钟）。五种新弹药只能制造，每一种都位于 **Laser Ammo** 系列的一项科技之后，并且都由下一级的弹药制成：**Siphon Battery II**（由 Siphon Battery 制成）、**Antimatter Battery I**（由 Siphon Battery II 制成）和 **II**（由 Antimatter Battery I 和少量 [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md) 制成）、**Dark Matter Ammo I**（由原材料和一个 Dark Matter 制成）和 **II**（由 Dark Matter Ammo I 和 Dark Matter 制成）。一次制造是 1,000 个，耗时 5 到 15 分钟，每个的成本大致等于它的价值。[弹药打印机](/wiki/03-Mechanics/Skylab.md)在你研究之后，也能制造 Ultra Core 和 Experimental Fusion Core。
 
-**护盾穿透**会在你齐射的每一次命中中，从目标的吸收率里扣除：护盾承受的是目标的吸收率减去穿透后的份额（见[护盾机制](/wiki/03-Mechanics/Shields.md#shield-penetration)）。你的 Penetration Amp 和无人机编队会加到弹药的穿透上，完整的总和在[本页下方](#shield-penetration-of-a-laser-hit)。对付吸收率为 91% 的舰船（最强的护盾配最强的电池），x4 弹药的 10% 会让护盾只承受 81% 的伤害，船体承受 19%，而 Antimatter 弹药的 20% 会让护盾承受 71%，船体承受 29%。它对付船体相对护盾较小的舰船时最有价值；而一艘吸收率 91% 的超大型舰船，无论有没有穿透，撑住的程度都没有区别。外星人没有值得一提的吸收率属性（它们的护盾承受一次命中的 80%，在 Deep Void 中是 90%），穿透同样会从中扣除。
+**护盾穿透**会在你齐射的每一次命中中，从目标的吸收率里扣除：护盾承受的是目标的吸收率减去穿透后的份额（见[护盾机制](/wiki/03-Mechanics/Shields.md#shield-penetration)）。你的 Penetration Amp 和无人机编队会加到弹药的穿透上，完整的总和在[本页下方](#shield-penetration-of-a-laser-hit)。对付吸收率为 91% 的舰船（最强的护盾配最强的电池），x4 弹药的 10% 会让护盾只承受 81% 的伤害，船体承受 19%，而 Antimatter 弹药的 20% 会让护盾承受 71%，船体承受 29%。它对付船体相对护盾较小的舰船时最有价值；而一艘吸收率 91% 的超大型舰船，无论有没有穿透，撑住的程度都没有区别。外星人没有值得一提的吸收率属性（它们的护盾承受一次命中的 85%，在 Deep Void 中是 90%），穿透同样会从中扣除。
 
 ### Siphon Battery
 
@@ -221,14 +230,14 @@ Siphon Battery 是用来偷取护盾而不是打穿船体的弹药。它对**目
 | 出厂最好的护盾（91%） | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
 | 最好的护盾，升华锻造（最高掷值）加 44 级赛季商店（109%） | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
 | 最好的护盾，升华锻造（最高掷值）加赛季商店上限（114.7%） | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| 任何外星人（80%） | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
+| 任何外星人（85%） | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
 
 最强的激光会打空每一种护盾核心，不管配最好的电池还是不配，带三个 Capacity 电池的 Heavy Shield Core 也一样（船体承受整次命中）；最好的护盾保留每次命中的 0%（有加成时是 12%）。单独的火箭永远打不空护盾（最高 35%），但 Lancet III 或 Rivet III 配上 Stiletto（60%）就能打空。
 
 ### 什么时候值得为 Penetration Amp 腾一个槽位？ {#when-is-a-penetration-amp-worth-a-slot}
 
-**Penetration Amp 能克制吸收率，吸收率越高越有用：面对船体较小的舰船，在约 108%（赛季商店、锻造炉和 Rampart 的配置）时，Penetration 配置击杀速度约为最好的普通配置的 12 倍；面对出厂最好的护盾（91%），三个 Penetration Amp 比三个同阶的 Crit Amp 约少用 47% 的时间。面对外星人，装备 Gemini 时对 Phantasm 或 Goombah 约多出 21%，对 Seeker、Bulwark 或 Crystalys 则毫无收益。**
+**Penetration Amp 能克制吸收率，吸收率越高越有用：面对船体较小的舰船，在约 108%（赛季商店、锻造炉和 Rampart 的配置）时，Penetration 配置击杀速度约为最好的普通配置的 14 倍；面对出厂最好的护盾（91%），三个 Penetration Amp 比三个同阶的 Crit Amp 约少用 53% 的时间。面对外星人，装备 Gemini 时对 Phantasm 或 Goombah 约多出 25–30%（不装则为 8–12%），对 Seeker、Bulwark 或 Crystalys 则毫无收益。**
 
-- **它不提供伤害。** 在 Helios Beam 上，三个 Penetration Amp IV 每次齐射只有 158 点伤害（弹药 x1，随机波动和暴击的平均值），而三个 Damage Amp IV 是 342，三个 Crit Amp IV 是 416：前者的一半，后者的三分之一多一点。它夺回的是护盾的份额，所以在船体相对护盾较小、吸收率较高的时候最划算；面对出厂最好护盾的 Wraith 或 Ironclad，它们庞大的船体撑得更久，最多多出 32%，而护盾被加成提到 100% 以上的 Ironclad，仍然最适合用普通的 Crit 组合来对付。
-- **外星人。** 它们的护盾承受命中的 80%（Deep Void 的生物为 90%）减去你的穿透，而最好的激光（97%）能把它们整个穿透，所以对它们也有效：面对 Phantasm 或 Goombah，装备 Gemini 时 Penetration Amp 在最佳配置里（收益约 21%）。面对 Seeker、Bulwark 或 Crystalys，同阶的 Crit Amp 组合杀起来一样快或更快。
+- **它不提供伤害。** 在 Helios Beam 上，三个 Penetration Amp IV 每次齐射只有 158 点伤害（弹药 x1，随机波动和暴击的平均值），而三个 Damage Amp IV 是 342，三个 Crit Amp IV 是 372：不到前者的一半，后者的五分之二多一点。它夺回的是护盾的份额，所以在船体相对护盾较小、吸收率较高的时候最划算；面对出厂最好护盾的 Wraith 或 Ironclad，它们庞大的船体撑得更久，最多多出 50%，而护盾被加成提到 100% 以上的 Ironclad，仍然最适合用普通的 Crit 组合来对付。
+- **外星人。** 它们的护盾承受命中的 85%（Deep Void 的生物为 90%）减去你的穿透，而最好的激光（97%）能把它们整个穿透，所以对它们也有效：面对 Phantasm 或 Goombah，Penetration Amp 在最佳配置里（收益约 8–12%，装备 Gemini 时约 25–30%）。面对 Seeker、Bulwark 或 Crystalys，同阶的 Crit Amp 组合杀起来一样快或更快。
 - **代价。** 每个 Penetration Amp IV 需要 4 块 Dark Matter Plate（20 个 Dark Matter），每个 IV 阶增幅器都一样，所以装满 52 个槽位的 Wraith 需要 208 块板，共 1,040 个 Dark Matter。

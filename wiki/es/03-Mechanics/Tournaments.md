@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Torneos -->
 # Torneos {#tournaments}
 
@@ -25,7 +25,7 @@ Un torneo pasa por **Próximamente, Inscripción abierta, Confirmación, En curs
 
 Cada torneo (y cada partida de él) tiene una regla sobre lo que vuelas:
 
-- **Tu propia nave con tu equipo**, una copia como en cualquier partida. La regla puede añadir una **categoría de Poder** (Inicial, Medio o Avanzado: una nave en el límite de la categoría o por encima no puede entrar, una más débil sí), **objetos prohibidos** y un **tope de nivel de forja**. La comprobación se hace en la inscripción, en la confirmación y al inicio de cada partida.
+- **Tu propia nave con tu equipo**, una copia como en cualquier partida. La regla puede añadir una **categoría de Poder** (Inicial, Medio o Avanzado: una nave en el límite de la categoría o por encima no puede entrar, una más débil sí; el Poder también cuenta tu progresión, así que una nave puede superar un límite que su equipo por sí solo no supera), **objetos prohibidos** y un **tope de nivel de forja**. La comprobación se hace en la inscripción, en la confirmación y al inicio de cada partida.
 - **Una build prestada.** El servidor hace una copia temporal de una **build de la Biblioteca de builds** ([Builds](/wiki/01-General/Recipe-Book.md)). No tiene dueño, nunca llega a tu hangar, no gasta nada tuyo y es igual para los dos bandos. La build es **fija** (una build, volada por ambos), **asignada** por el servidor o elegida por **pick and ban**.
 - Los eventos **mixtos** cambian la regla de una partida a otra.
 

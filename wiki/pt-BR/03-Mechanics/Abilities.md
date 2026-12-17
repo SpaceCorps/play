@@ -104,14 +104,16 @@ A força de uma habilidade é uma **parte do número da sua própria nave** (esc
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | restaura 18% do seu escudo máximo | 10 s | 120 s | 38 | 8,3% |
 | **Shield Surge** | II | Basic Shield Core | restaura 36% do seu escudo máximo | 10 s | 105 s | 38 | 9,5% |
-| **Shield Surge** | III | Heavy Shield Core | restaura 60% do seu escudo máximo | 10 s | 90 s | 38 | 11,1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | restaura 60% do seu escudo máximo | 10 s | 90 s | 38 | 11,1% |
 | **Afterburner** | I | Engine I | +20% de velocidade | 15 s | 120 s | 28 | 12,5% |
 | **Afterburner** | II | Engine II | +30% de velocidade | 15 s | 105 s | 28 | 14,3% |
 | **Afterburner** | III | Engine III | +40% de velocidade | 15 s | 90 s | 28 | 16,7% |
+| **Afterburner** | IV | Engine IV | +50% de velocidade | 15 s | 90 s | 28 | 16,7% |
 | **Emergency Repair** | I | Repair Drone I | cura 12% do seu casco máximo | 10 s | 120 s | 38 | 8,3% |
 | **Emergency Repair** | II | Repair Drone II | cura 15% do seu casco máximo | 10 s | 105 s | 38 | 9,5% |
 | **Emergency Repair** | III | Repair Drone III | cura 19,2% do seu casco máximo | 10 s | 90 s | 38 | 11,1% |
 | **Emergency Repair** | IV | Repair Drone IV | cura 24% do seu casco máximo | 10 s | 75 s | 38 | 13,3% |
+| **Emergency Repair** | V | Repair Drone V | cura 28,8% do seu casco máximo | 10 s | 60 s | 38 | 16,7% |
 
 Vários módulos do mesmo tipo em uma configuração: o de menor nível define a força e a recarga acima, e cada um dos outros acrescenta 50% dela.
 

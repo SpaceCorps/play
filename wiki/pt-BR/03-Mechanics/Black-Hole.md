@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b637c119d6a58446 -->
+<!-- wiki-i18n source: cabd19a22e88e584 -->
 <!-- wiki-i18n title: Buraco negro -->
 # O buraco negro {#the-black-hole}
 
@@ -101,20 +101,20 @@ O seu **ponto sem retorno** é a distância em que a atração se iguala à sua 
 
 | Nave (configuração original) | Velocidade | Ponto sem retorno |
 | :--- | ---: | ---: |
-| Ironclad | 119 | 1.808 |
-| Protos | 204 | 1.380 |
-| Wraith | 235 | 1.189 |
-| Kitefin | 242 | 1.143 |
-| Nomad | 260 | 1.014 |
-| Ostirion | 281 | 912 |
-| Paragon | 293 | 894 |
-| Storm | 380 | 793 |
+| Ironclad | 113 | 1.861 |
+| Protos | 200 | 1.401 |
+| Wraith | 227 | 1.247 |
+| Kitefin | 236 | 1.187 |
+| Nomad | 254 | 1.058 |
+| Ostirion | 274 | 922 |
+| Paragon | 286 | 904 |
+| Storm | 371 | 803 |
 
 Um design de nave muda a velocidade da sua nave, e com ela o seu ponto sem retorno: um DUMA é mais lento que uma Ironclad, um NOTSUM mais rápido que uma Storm.
 
 Uma nave mais rápida que 272 unidades por segundo (uma configuração de corredor, ou uma Wraith original com um Afterburner em andamento) tem o seu ponto sem retorno onde sempre esteve: com velocidade 300 ele fica em 885, com 432 em 747.
 
-Monte para a velocidade e você consegue sair de mais fundo; carregue escudos pesados e não consegue (uma Ironclad, a nave mais lenta, com um Heavy Shield Core em todos os seus 14 slots voa a 42,5, com o ponto sem retorno em cerca de 2.550). Só uma explosão de velocidade faz uma nave voltar de logo depois do seu ponto sem retorno: um [Afterburner](/wiki/03-Mechanics/Abilities.md) em andamento conta, e leva o ponto sem retorno para mais fundo enquanto dura (quinze segundos com um motor, 22,5 com dois, trinta com três; o Afterburner III leva o de uma Protos original de 1.431 para 928 e o de uma Wraith original de 1.189 para 847). Nada consegue sair de dentro de cerca de 410 unidades, nem mesmo uma nave montada para a velocidade, com todos os atributos de velocidade encantados ao máximo e a explosão mais forte em andamento (um Afterburner III encantado até o limite, x1,46); uma nave sem encantamentos, montada para a velocidade (Engine III com três Momentum Thruster IV cada um e Adaptive Core III com três Impulse Thruster IV cada um) e com um Afterburner III, sai de fora dos 453 no melhor dos casos.
+Monte para a velocidade e você consegue sair de mais fundo; carregue escudos pesados e não consegue (uma Ironclad, a nave mais lenta, com um Heavy Shield Core em todos os seus 14 slots voa a 42,5, com o ponto sem retorno em cerca de 2.550). Só uma explosão de velocidade faz uma nave voltar de logo depois do seu ponto sem retorno: um [Afterburner](/wiki/03-Mechanics/Abilities.md) em andamento conta, e leva o ponto sem retorno para mais fundo enquanto dura (quinze segundos com um motor, 22,5 com dois, trinta com três; o Afterburner III leva o de uma Protos original de 1.401 para 913 e o de uma Wraith original de 1.247 para 861). Nada consegue sair de dentro de cerca de 380 unidades, nem mesmo uma nave montada para a velocidade, com todos os atributos de velocidade encantados ao máximo e a explosão mais forte em andamento (um Afterburner IV encantado até o limite, x1,575); uma nave sem encantamentos, montada para a velocidade (Engine IV com três Momentum Thruster V cada um e Adaptive Core IV com três Impulse Thruster V cada um) e com um Afterburner IV, sai de fora dos 411 no melhor dos casos.
 
 A queda a partir do ponto sem retorno começa devagar: uma nave poucas unidades dentro dele, a toda potência, é puxada para dentro ao longo de vinte segundos ou mais, e depois cada vez mais rápido. A atração não é voo: ela não conta como distância voada.
 
@@ -165,4 +165,4 @@ O buraco devolve **Dark Matter** por um foguete **N.I.K.E.** que o alcance. Uma 
 - **Quantas.** Um mapa comporta no máximo 52 caixas de Dark Matter; uma nova empurra para fora a mais antiga delas, e nunca outro tipo de caixa. O [Resource Magnet Booster](/wiki/03-Mechanics/Cargo.md) não soma nada ao Dark Matter.
 - **O que você vê.** Quando uma N.I.K.E. cruza o horizonte, ela é esticada para dentro do buraco, o espaço ondula a partir de onde ela entrou, e o disco e o anel de fótons lampejam por cerca de um segundo e meio (um terço disso, com metade da luz, com **Reduzir movimento**). Um instante depois as caixas saem do buraco e derivam até os seus lugares na borda: cada uma é uma esfera preto-violeta com a borda brilhante e cintilações, fácil de ver de longe, e com o título **Dark Matter** quando você passa o mouse sobre ela. As suas mostram, acima delas, os segundos que ainda restam e aparecem no minimapa como uma pequena marca violeta, como também aparecem para o seu clã; as caixas dos outros pilotos só aparecem no minimapa depois que o minuto delas termina.
 - **O que você ouve.** O buraco faz um som suave e grave quando cria Dark Matter: primeiro uma respiração sendo puxada, depois duas notas frias de sino quando a primeira caixa sai. Você o ouve pelas suas próprias N.I.K.E. onde quer que esteja no mapa, e pelas de outro piloto quando as caixas dele saem a até 3.200 unidades da sua nave, mais fraco quanto mais longe. Por mais N.I.K.E. que voem, ele soa no máximo uma vez a cada três segundos e segue o volume de **Efeitos sonoros**.
-- **Para que serve.** A Montagem prensa 5 Dark Matter com uma Velkonite Reinforced Plate e uma Orvium Reinforced Plate em uma **Dark Matter Plate**, e a [Forja](/wiki/06-Items/Forge.md) pede duas delas para elevar um item de Ressonante a Radiante e de novo de Radiante a Ascendente: dez Dark Matter por etapa. O último nível de cada cadeia de melhoria pede 4 plates, 20 Dark Matter por peça, e pelo menos uma Ancient Control Unit: os amps, as células de escudo e os propulsores do nível IV, o Heavy Shield Core, o Engine III, o Adaptive Core III, o Helios Beam, o Extra Slots CPU III e o Base CPU II. O [Centro de Pesquisa](/wiki/03-Mechanics/Research.md#dark-matter) do Skylab também precisa de Dark Matter: 10 para cada uma das 22 tecnologias do topo da árvore, 220 no total, adicionadas ao Centro antes de a pesquisa começar. As formações de drones também pedem, 5, 13 ou 20 conforme a força: mais 189, 409 no total. As duas pesquisas da Hull Plating pedem mais 65, e os designs de naves e os slots de blindagem mais 490 ([Pesquisa](/wiki/03-Mechanics/Research.md#ship-technologies)). Os níveis dos módulos de motores, de defesa e de radar do Skylab pedem mais 115 ([Pesquisa](/wiki/03-Mechanics/Research.md#module-technologies)). Um Helios Beam com seus quatro amps do nível IV guarda 100 Dark Matter, e um Wraith que leva só peças do último nível, 1.540 ([Dark Matter e Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
+- **Para que serve.** A Montagem prensa 5 Dark Matter com uma Velkonite Reinforced Plate e uma Orvium Reinforced Plate em uma **Dark Matter Plate**, e a [Forja](/wiki/06-Items/Forge.md) pede duas delas para elevar um item de Ressonante a Radiante e de novo de Radiante a Ascendente: dez Dark Matter por etapa. O último nível de cada cadeia de melhoria pede 4 plates, 20 Dark Matter por peça, e pelo menos uma Ancient Control Unit: os amps, as células de escudo e os propulsores do nível IV, o Heavy Shield Core, o Engine III, o Adaptive Core III, o Helios Beam, o Extra Slots CPU III e o Base CPU II. O [Centro de Pesquisa](/wiki/03-Mechanics/Research.md#dark-matter) do Skylab também precisa de Dark Matter: 10 para cada uma das 43 tecnologias do topo da árvore, 430 no total, adicionadas ao Centro antes de a pesquisa começar. As formações de drones também pedem, 5, 13 ou 20 conforme a força: mais 189, 619 no total. As duas pesquisas da Hull Plating pedem mais 65, e os designs de naves e os slots de blindagem mais 490 ([Pesquisa](/wiki/03-Mechanics/Research.md#ship-technologies)). Os níveis dos módulos de motores, de defesa e de radar do Skylab pedem mais 115 ([Pesquisa](/wiki/03-Mechanics/Research.md#module-technologies)). Um Helios Beam com seus quatro amps do nível IV guarda 100 Dark Matter, e um Wraith que leva só peças do último nível, 1.540 ([Dark Matter e Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).

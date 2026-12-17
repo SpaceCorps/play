@@ -30,7 +30,7 @@ The inventory has **chips** to filter by it: **All**, **Locked**, **In a Loadout
 
 ## Power
 
-Each Loadout shows its **Power**: how strong the setup is in a fight, worked out by the server from the real damage, shield, hull and speed with Forge tiers and enchants. The **bracket** (**Early**, **Mid** or **Late**) is the range it falls in. Tournaments may limit the Power bracket ([Tournaments](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Competitive has no gear limit.
+Each Loadout shows its **Power**: how strong the setup is in a fight, worked out by the server from the real damage, shield, hull and speed with Forge tiers and enchants. **Your progression counts in it too:** your Pilot Skills, class, co-pilot, forks and the modules fitted in the hull's grid change those numbers, so the same items can land in a higher bracket for a pilot who has progressed. The ship kit, Flux and abilities do not count in Power. The **bracket** (**Early**, **Mid** or **Late**) is the range it falls in. Tournaments may limit the Power bracket ([Tournaments](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Competitive has no gear limit.
 
 ## After a wipe
 

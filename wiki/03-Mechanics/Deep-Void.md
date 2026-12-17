@@ -253,7 +253,7 @@ The source of the Static: a huge crystal ear in the **Throat**, behind the livin
 - **It never hunts and has no laser of its own.** It hears. Every laser volley and rocket you fire within its hearing, which carries far beyond your lasers' reach, adds one **Noise** to you; the bar under your Fear bar shows your stacks.
 - **At {{guide:behaviour.ability:noise.stacks@The Listener}} Noise it may pick you.** One pilot at a time: a short tell, then a heavy beam. The beam breaks when you reach true light, a safe place or a cloak, put a wall between you and it, fly out of its reach or go dark; a pilot already dark is not picked. After a pick it waits a few seconds before the next, and the pilot it picked starts again at zero.
 - **Quiet clears it.** Running dark for {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} seconds without a shot clears your Noise. A crew takes turns to be loud.
-- Its body is wide: lasers reach it from inside it, because the range is counted to its middle.
+- Its body is wide: your lasers' range is counted to its edge, not to its middle.
 - It comes back {{guide:vitals.respawn@The Listener}} after its death. Its box is rolled once and shared among the pilots its kill pays; one **Void Coordinates** is in it. Taking part in its kill is step 10 of the Lost Expedition.
 
 ### The Dormant Swarm's visit {#the-dormant-swarms-visit}

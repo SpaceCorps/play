@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 2bab865d1c7fcd24 -->
+<!-- wiki-i18n source: b54ac749ba42209f -->
 <!-- wiki-i18n title: レーザー -->
 # レーザーと弾薬 {#lasers-ammo}
 
@@ -19,6 +19,7 @@ Quantum Laser II | laser, common | buy 80000 Credits | /wiki/06-Items/Lasers.md#
 Quantum Laser III | laser, rare | craft 1500 Thulium, 60 s | research 10800 s, 10800 science | 1 Quantum Laser II, 10 Ship Fragment, 3 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Starfire-III | laser, mythical | craft 100000 Credits, 1500 Thulium, 60 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Quantum Laser III, 15 Ship Fragment, 1 Reinforced Hull Plate, 8 Velkonite Reinforced Plate | /wiki/06-Items/Lasers.md#lasers
 Helios Beam | laser, mythical | craft 2000 Thulium, 180 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Starfire-III, 4 Reinforced Hull Plate, 2 Power Core, 1 Ancient Control Unit, 50 Cataclysite, 18 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#lasers
+Abyssal Lance | laser, eternal | craft 14000000 Credits, 140000 Thulium, 7200 s | research 172800 s, 172800 science, 10 Dark Matter | 1 Helios Beam, 400 Ship Fragment, 112 Reinforced Hull Plate, 40 Power Core, 200 Cataclysite, 40 Dark Matter, 3 Listener Shard, 8 Void Plate, 2 Abyssal Core | /wiki/06-Items/Lasers.md#lasers
 Damage Amp I | laser-amp, shoddy | buy 10000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp I | laser-amp, shoddy | buy 15000 Credits | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
@@ -31,6 +32,9 @@ Penetration Amp III | laser-amp, rare | craft 2000 Thulium, 60 s | research 1080
 Damage Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Damage Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Crit Amp IV | laser-amp, epic | craft 2400 Thulium, 60 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Crit Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Penetration Amp IV | laser-amp, epic | craft 2400 Thulium, 90 s | research 36000 s, 36000 science, 10 Dark Matter | 1 Penetration Amp III, 1 Power Core, 1 Ancient Control Unit, 30 Cataclysite, 40 Quorvium, 4 Dark Matter Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Damage Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Damage Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Crit Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Crit Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 100 Cataclysite, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
+Penetration Amp V | laser-amp, eternal | craft 7000000 Credits, 70000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Penetration Amp IV, 100 Ship Fragment, 28 Reinforced Hull Plate, 60 Cataclysite, 100 Quorvium, 15 Dark Matter, 2 Angler Lure, 3 Void Plate | /wiki/06-Items/Lasers.md#laser-amplifiers-amps-
 Standard Battery | ammo, common | buy 5 Credits | /wiki/06-Items/Lasers.md#laser-ammunition
 Siphon Battery II | ammo, rare | craft 250 Thulium, 300 s, x1000 | research 3600 s, 3600 science | 1000 Siphon Battery | /wiki/06-Items/Lasers.md#siphon-battery
 Antimatter Battery I | ammo, rare | craft 100 Thulium, 600 s, x1000 | research 10800 s, 10800 science | 1000 Siphon Battery II | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
@@ -42,10 +46,10 @@ Experimental Fusion Core | ammo, epic | craft 9058 Credits, 1315 Thulium, 900 s,
 Antimatter Battery II | ammo, epic | craft 4740 Credits, 75 Thulium, 900 s, x1000 | research 28800 s, 28800 science | 1000 Antimatter Battery I, 3 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 Dark Matter Ammo II | ammo, epic | craft 200 Thulium, 900 s, x1000 | research 21600 s, 21600 science | 1000 Dark Matter Ammo I, 4 Dark Matter | /wiki/06-Items/Lasers.md#antimatter-and-dark-matter-ammo
 
-Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam
-Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV
-Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV
-Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV
+Quantum Laser I -> Quantum Laser II => Quantum Laser III => Starfire-III => Helios Beam => Abyssal Lance
+Damage Amp I => Damage Amp II => Damage Amp III => Damage Amp IV => Damage Amp V
+Crit Amp I => Crit Amp II => Crit Amp III => Crit Amp IV => Crit Amp V
+Penetration Amp I => Penetration Amp II => Penetration Amp III => Penetration Amp IV => Penetration Amp V
 Standard Battery -> Advanced Plasma -> Ultra Core -> Experimental Fusion Core
 Dark Matter Ammo I => Dark Matter Ammo II
 Siphon Battery => Siphon Battery II => Antimatter Battery I => Antimatter Battery II
@@ -110,10 +114,12 @@ Ship Fragment、Cataclysite、Power Core、Reinforced Hull Plate はエイリア
 | **Damage Amp II** | アンコモン | +20 | +5% | +8 | 製作専用 |
 | **Damage Amp III** | レア | +30 | +6% | +13 | 製作専用 |
 | **Damage Amp IV** | エピック | +45 | +7% | +20 | 製作専用 |
-| **Crit Amp I** | 粗悪 | +5 | +15% | +0 | 15,000クレジット |
-| **Crit Amp II** | アンコモン | +10 | +20% | +14 | 製作専用 |
-| **Crit Amp III** | レア | +15 | +25% | +24 | 製作専用 |
-| **Crit Amp IV** | エピック | +20 | +30% | +44 | 製作専用 |
+| **Damage Amp V** | エターナル | +60 | +8% | +27 | 製作専用 |
+| **Crit Amp I** | 粗悪 | +5 | +10% | +0 | 15,000クレジット |
+| **Crit Amp II** | アンコモン | +10 | +14% | +14 | 製作専用 |
+| **Crit Amp III** | レア | +15 | +17% | +24 | 製作専用 |
+| **Crit Amp IV** | エピック | +20 | +20% | +44 | 製作専用 |
+| **Crit Amp V** | エターナル | +25 | +23% | +64 | 製作専用 |
 
 | 名前 | レアリティ | シールド貫通 | コスト |
 | :--- | :--- | :---: | :--- |
@@ -121,6 +127,7 @@ Ship Fragment、Cataclysite、Power Core、Reinforced Hull Plate はエイリア
 | **Penetration Amp II** | アンコモン | +15% | 製作専用 |
 | **Penetration Amp III** | レア | +20% | 製作専用 |
 | **Penetration Amp IV** | エピック | +25% | 製作専用 |
+| **Penetration Amp V** | エターナル | +30% | 製作専用 |
 
 **売られているのは各系統の最初のティアだけ**で、ショップで買えます。残りの3つは、[アセンブリ](/wiki/06-Items/Overview.md#upgrading-modules)で1つ下のティアのアンプから作ります。先に Skylab でその技術を研究しておく必要があります（[研究](/wiki/03-Mechanics/Research.md)）。各ステップには、Thulium、エイリアンのドロップ品、そしてプレート（ティアIIとIIIは Skylab で作る Velkonite Reinforced Plate、ティアIVは Dark Matter Plate 4枚と Ancient Control Unit 1個）が必要で、新しいアンプは消費したアンプのエンチャント段階とボーナスを引き継ぎます（[アセンブリでのモジュールの強化](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)）。Penetration のステップには結晶のレンズが加わります。ティアIVのアンプはどれも [Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md) を4枚要求する（ほかの強化系統の最終ティアも同じ）ため、ティアIVのアンプの技術は、先にそのプレートの技術を必要とします。
 
@@ -129,15 +136,17 @@ Ship Fragment、Cataclysite、Power Core、Reinforced Hull Plate はエイリア
 | Damage Amp II / Crit Amp II | 500 | 60秒 | Cataclysite 20個、Ship Fragment 50個、Velkonite Reinforced Plate 2枚 |
 | Damage Amp III / Crit Amp III | 2,000 | 60秒 | Cataclysite 20個、Power Core 2個、Ship Fragment 50個、Velkonite Reinforced Plate 2枚 |
 | Damage Amp IV / Crit Amp IV | 2,400 | 60秒 | Cataclysite 30個、Power Core 1個、Ancient Control Unit 1個、Dark Matter Plate 4枚 |
+| Damage Amp V / Crit Amp V | 70,000 | 3600秒 | Void Plate 3枚、Angler Lure 2個、Dark Matter 15個、Ship Fragment 100個、Reinforced Hull Plate 28枚、Cataclysite 100個 |
 | Penetration Amp II | 500 | 60秒 | Daraxium 20個、Cataclysite 20個、Ship Fragment 50個、Velkonite Reinforced Plate 2枚 |
 | Penetration Amp III | 2,000 | 60秒 | Nyxite 30個、Cataclysite 20個、Power Core 2個、Ship Fragment 50個、Velkonite Reinforced Plate 2枚 |
 | Penetration Amp IV | 2,400 | 90秒 | Quorvium 40個、Cataclysite 30個、Power Core 1個、Ancient Control Unit 1個、Dark Matter Plate 4枚 |
+| Penetration Amp V | 70,000 | 3600秒 | Void Plate 3枚、Angler Lure 2個、Dark Matter 15個、Ship Fragment 100個、Reinforced Hull Plate 28枚、Cataclysite 60個、Quorvium 100個 |
 
 Helios Beam とティアIVのアンプ4つの組は、最終ティアの部品5つで、Dark Matter Plate 20枚、Dark Matter 100個、N.I.K.E. ロケット平均50発分です。すべてのスロットを最終ティアにした Wraith には Dark Matter 1,540個が入っています（[Dark Matter と Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)）。
 
 ### どのアンプをどこに載せるか {#which-amp-goes-where}
 
-ダメージアンプは、どのレーザーにも同じ固定ダメージを加えます。クリティカルアンプは、固有の少しの固定ダメージ（5～20）を加え、さらにレーザーが出すダメージをクリティカル率で増幅するので、全スロットが同じティアなら、ティアII以上では **Quantum Laser I** を除くどのレーザーでもダメージアンプを上回ります。**Starfire-III** と **Helios Beam** ではティアIIで約12%、ティアIIIで19%、ティアIVで22～25%、Quantum Laser III では9～28%、Quantum Laser II では2～11%です。**Quantum Laser I** ではダメージアンプが3～5%上回り続け、ティアIではどのレーザーでもダメージアンプが優れます。**Damage Amp I** はどこでも **Crit Amp I** に勝ちます。レーザーのクリティカル率は100%で頭打ちです。Crit Amp III を3個載せた Helios Beam は（自前の20%に加えて）95%、Crit Amp IV を3個なら110%となり、使い切れない10ポイントが余ります。Penetration Amp はダメージもクリティカル率も加えません。シールドが命中の大半を受け止めてしまう艦に対するものです（[下記](#when-is-a-penetration-amp-worth-a-slot)）。
+ダメージアンプは、どのレーザーにも同じ固定ダメージを加えます。クリティカルアンプは、固有の少しの固定ダメージ（5～20）を加え、さらにレーザーが出すダメージをクリティカル率で増幅するので、全スロットが同じティアなら、クリティカル率の土台があるレーザーでしかダメージアンプを上回りません。**Starfire-III** と **Helios Beam** ではティアII以上で、ティアIIで約2～3%、ティアIIIで5%、ティアIVで8～9%上回り、**Quantum Laser III** ではティアIII以上で、ティアIIIで約1%、ティアIVで6%上回ります。Quantum Laser III のティアIIではダメージアンプが約1%上回り、**Quantum Laser II** ではティアII以上でダメージアンプが約6%上回り続け、**Quantum Laser I** では7～13%上回ります。ティアIではどのレーザーでもダメージアンプが優れます。**Damage Amp I** はどこでも **Crit Amp I** に勝ちます。レーザーのクリティカル率は100%で頭打ちです。Crit Amp III を3個載せた Helios Beam は（自前の20%に加えて）71%、Crit Amp IV を3個なら80%、スロット4つすべてに Crit Amp IV を載せるとちょうど100%になります。Penetration Amp はダメージもクリティカル率も加えません。シールドが命中の大半を受け止めてしまう艦に対するものです（[下記](#when-is-a-penetration-amp-worth-a-slot)）。
 
 同じアンプを載せた場合、レーザーは常に1つ下のレーザーより強くなります。そのため、良いアンプは良いレーザーの一部しか埋め合わせられません。Damage Amp IV を3個載せた Quantum Laser III のダメージは、Damage Amp I を3個載せた Helios Beam を上回りますが、Damage Amp III を3個載せた Helios Beam には及びません。鍛造でこの差が埋まるのは最上位だけです（昇華まで鍛えた Quantum Laser III と Damage Amp IV が最高の値を引くと、Damage Amp III を載せた標準の Helios Beam をわずかに上回ります。それより低い鍛造ティアでは届きません）。
 
@@ -163,7 +172,7 @@ Helios Beam とティアIVのアンプ4つの組は、最終ティアの部品5�
 
 **新しい弾薬の入手元。** 0.5.0 から Experimental Fusion Core は販売されなくなりました。Skylab の研究センターで **Military Grade Ammo II** を研究したあと、[アセンブリ](/wiki/06-Items/Overview.md#the-production-queue)で 1,000 個ずつ製作します。Ultra Core は引き続き購入でき、製作もできます（**Military Grade Ammo I**、研究時間30分）。新しい弾薬5種は製作専用で、それぞれ **Laser Ammo** ファミリーの技術の先にあり、1つ下の弾薬から作ります。**Siphon Battery II**（Siphon Battery から）、**Antimatter Battery I**（Siphon Battery II から）と **II**（Antimatter Battery I と少量の [Dark Matter](/wiki/03-Mechanics/Dark-Matter.md) から）、**Dark Matter Ammo I**（素材と Dark Matter 1個から）と **II**（Dark Matter Ammo I と Dark Matter から）です。1回の製作は1,000個、5～15分で、1個あたりのコストはおおよそその価値と同じです。[弾薬プリンター](/wiki/03-Mechanics/Skylab.md)も、研究を済ませれば Ultra Core と Experimental Fusion Core を作れます。
 
-**シールド貫通**は、斉射の各命中で、ターゲットの吸収率から差し引かれます。シールドが受けるのは、ターゲットの吸収率から貫通を引いた割合です（[シールドの仕組み](/wiki/03-Mechanics/Shields.md#shield-penetration)を参照）。Penetration Amp とドローン編成は弾薬の貫通に加わり、その合計の全体は[このページの下](#shield-penetration-of-a-laser-hit)にあります。吸収率91%（最高のシールドに最高のセル）の艦に対して、貫通10%の x4 弾薬を使うと、シールドが受ける割合は攻撃の81%、船体が受ける割合は19%になります。貫通20%の Antimatter 弾薬なら、シールドが71%、船体が29%になります。シールドに比べて船体が小さい艦に対して最も効果があり、吸収率91%の非常に大きな艦は、どちらの弾薬でも持ちこたえる程度は変わりません。エイリアンには語るほどの吸収率のステータスはなく（シールドが攻撃の80%を受け、Deep Void では90%です）、貫通はそこからも差し引かれます。
+**シールド貫通**は、斉射の各命中で、ターゲットの吸収率から差し引かれます。シールドが受けるのは、ターゲットの吸収率から貫通を引いた割合です（[シールドの仕組み](/wiki/03-Mechanics/Shields.md#shield-penetration)を参照）。Penetration Amp とドローン編成は弾薬の貫通に加わり、その合計の全体は[このページの下](#shield-penetration-of-a-laser-hit)にあります。吸収率91%（最高のシールドに最高のセル）の艦に対して、貫通10%の x4 弾薬を使うと、シールドが受ける割合は攻撃の81%、船体が受ける割合は19%になります。貫通20%の Antimatter 弾薬なら、シールドが71%、船体が29%になります。シールドに比べて船体が小さい艦に対して最も効果があり、吸収率91%の非常に大きな艦は、どちらの弾薬でも持ちこたえる程度は変わりません。エイリアンには語るほどの吸収率のステータスはなく（シールドが攻撃の85%を受け、Deep Void では90%です）、貫通はそこからも差し引かれます。
 
 ### Siphon Battery
 
@@ -221,14 +230,14 @@ Siphon Battery は、船体を壊す代わりにシールドを奪うための�
 | 標準で最高のシールド（91%） | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
 | 最高のシールド、「昇華」の鍛冶場（最高の引き）とシーズンストア44レベル（109%） | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
 | 最高のシールド、「昇華」の鍛冶場（最高の引き）とシーズンストアの上限（114.7%） | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| どのエイリアンでも（80%） | 80 / 20 | 70 / 30 | 58 / 42 | 0 / 100 | 0 / 100 |
+| どのエイリアンでも（85%） | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
 
 最強のレーザーは、最良のセルを入れてもセルがなくても、どのシールドコアも空にします。Capacity セル3つの Heavy Shield Core も同様です（船体が命中を丸ごと受けます）。最高のシールドが保つのは命中の0%です（バフがあれば12%）。ロケット単体がシールドを空にすることはありません（最大35%）が、Lancet III か Rivet III に Stiletto を合わせた場合（60%）は空になります。
 
 ### Penetration Amp は、スロットを使う価値がいつあるのか？ {#when-is-a-penetration-amp-worth-a-slot}
 
-**Penetration Amp は吸収率に対抗し、吸収率が高いほど効きます。船体の小さい船に対して約108%（シーズンストア、鍛冶場、Rampart の構成）では、Penetration 構成が最良の通常構成より約12倍速く倒し、標準で最高のシールド（91%）に対しては、Penetration Amp 3つが同じティアの Crit Amp 3つより約47%短い時間で済みます。エイリアンに対しては、Gemini を使えば Phantasm や Goombah で約21%得られ、Seeker、Bulwark、Crystalys では何も得られません。**
+**Penetration Amp は吸収率に対抗し、吸収率が高いほど効きます。船体の小さい船に対して約108%（シーズンストア、鍛冶場、Rampart の構成）では、Penetration 構成が最良の通常構成より約14倍速く倒し、標準で最高のシールド（91%）に対しては、Penetration Amp 3つが同じティアの Crit Amp 3つより約53%短い時間で済みます。エイリアンに対しては、Gemini を使えば Phantasm や Goombah で約25–30%（Gemini なしでは約8–12%）得られ、Seeker、Bulwark、Crystalys では何も得られません。**
 
-- **ダメージは与えません。** Helios Beam では、Penetration Amp IV を3つ載せると1回の斉射で158ダメージ（弾薬x1、ダメージの振れ幅とクリティカルの平均）です。Damage Amp IV を3つなら342、Crit Amp IV を3つなら416で、前者の半分、後者の3分の1を少し上回る程度です。取り戻すのはシールドの割合なので、シールドに比べて船体が小さく、吸収率が高い場合に最も見合います。標準で最高のシールドを積んだ、大きな船体が長く持ちこたえる Wraith や Ironclad に対しては、得られるのは最大32%です。シールドがバフで100%を超えた Ironclad には、素朴な Crit の組み合わせで当たるのが今でも最善です。
-- **エイリアン。** そのシールドは命中の80%（Deep Void の生物は90%）からあなたの貫通を引いた分を受けますが、最強のレーザー（97%）はそれを丸ごと貫くので、エイリアンにも効きます。Gemini を装備していれば、Phantasm や Goombah には Penetration Amp が最良の構成に入ります（約21%得られます）。Seeker、Bulwark、Crystalys に対しては、同じティアの Crit Amp の組み合わせのほうが同じ速さかそれ以上に速く倒せます。
+- **ダメージは与えません。** Helios Beam では、Penetration Amp IV を3つ載せると1回の斉射で158ダメージ（弾薬x1、ダメージの振れ幅とクリティカルの平均）です。Damage Amp IV を3つなら342、Crit Amp IV を3つなら372で、前者の半分に届かず、後者の5分の2を少し上回る程度です。取り戻すのはシールドの割合なので、シールドに比べて船体が小さく、吸収率が高い場合に最も見合います。標準で最高のシールドを積んだ、大きな船体が長く持ちこたえる Wraith や Ironclad に対しては、得られるのは最大50%です。シールドがバフで100%を超えた Ironclad には、素朴な Crit の組み合わせで当たるのが今でも最善です。
+- **エイリアン。** そのシールドは命中の85%（Deep Void の生物は90%）からあなたの貫通を引いた分を受けますが、最強のレーザー（97%）はそれを丸ごと貫くので、エイリアンにも効きます。Phantasm や Goombah には Penetration Amp が最良の構成に入り（約8–12%、Gemini を装備していれば約25–30%得られます）。Seeker、Bulwark、Crystalys に対しては、同じティアの Crit Amp の組み合わせのほうが同じ速さかそれ以上に速く倒せます。
 - **コスト。** Penetration Amp IV 1つにつき Dark Matter Plate が4枚（Dark Matter 20個）必要です。ティアIVのアンプはどれも同じなので、52スロットすべてを埋める Wraith には、プレート208枚、Dark Matter 1,040個が必要です。

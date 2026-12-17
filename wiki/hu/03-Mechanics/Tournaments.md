@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Tornák -->
 # Tornák {#tournaments}
 
@@ -25,7 +25,7 @@ A torna végigmegy a **Hamarosan, Nevezés nyitva, Bejelentkezés, Folyamatban**
 
 Minden tornának (és minden játszmájának) van egy szabálya arra, mivel repülsz:
 
-- **A saját hajód a saját felszerelésedel**, másolat, mint bármely meccsen. A szabály hozzátehet egy **Erő-sávot** (Kezdő, Középső vagy Késői: a sáv határán vagy fölötte lévő hajó nem léphet be, egy gyengébb igen), **tiltott tárgyakat** és egy **kovácsolásiszint-plafont**. Az ellenőrzés a nevezéskor, a bejelentkezéskor és minden meccs elején lefut.
+- **A saját hajód a saját felszerelésedel**, másolat, mint bármely meccsen. A szabály hozzátehet egy **Erő-sávot** (Kezdő, Középső vagy Késői: a sáv határán vagy fölötte lévő hajó nem léphet be, egy gyengébb igen; az Erő a fejlődésedet is beszámítja, így egy hajó átléphet olyan határt, amely alatt a felszerelése önmagában maradna), **tiltott tárgyakat** és egy **kovácsolásiszint-plafont**. Az ellenőrzés a nevezéskor, a bejelentkezéskor és minden meccs elején lefut.
 - **Egy kölcsönbuild.** A szerver ideiglenes másolatot készít a **Build-könyvtár egy buildjéből** ([Buildek](/wiki/01-General/Recipe-Book.md)). Nincs gazdája, soha nem kerül a hangárodba, semmit sem használ el a tiédből, és mindkét oldalnak ugyanaz. A build **rögzített** (egy build, mindketten azt repülik), a szerver által **kijelölt**, vagy **pick and ban** útján választott.
 - A **vegyes** események játszmáról játszmára váltanak szabályt.
 

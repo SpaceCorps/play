@@ -104,14 +104,16 @@ La puissance d’une compétence est une **part d’une valeur de votre propre v
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | restaure 18 % de votre bouclier max | 10 s | 120 s | 38 | 8,3 % |
 | **Shield Surge** | II | Basic Shield Core | restaure 36 % de votre bouclier max | 10 s | 105 s | 38 | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | restaure 60 % de votre bouclier max | 10 s | 90 s | 38 | 11,1 % |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | restaure 60 % de votre bouclier max | 10 s | 90 s | 38 | 11,1 % |
 | **Afterburner** | I | Engine I | +20 % de vitesse | 15 s | 120 s | 28 | 12,5 % |
 | **Afterburner** | II | Engine II | +30 % de vitesse | 15 s | 105 s | 28 | 14,3 % |
 | **Afterburner** | III | Engine III | +40 % de vitesse | 15 s | 90 s | 28 | 16,7 % |
+| **Afterburner** | IV | Engine IV | +50 % de vitesse | 15 s | 90 s | 28 | 16,7 % |
 | **Emergency Repair** | I | Repair Drone I | répare 12 % de votre coque max | 10 s | 120 s | 38 | 8,3 % |
 | **Emergency Repair** | II | Repair Drone II | répare 15 % de votre coque max | 10 s | 105 s | 38 | 9,5 % |
 | **Emergency Repair** | III | Repair Drone III | répare 19,2 % de votre coque max | 10 s | 90 s | 38 | 11,1 % |
 | **Emergency Repair** | IV | Repair Drone IV | répare 24 % de votre coque max | 10 s | 75 s | 38 | 13,3 % |
+| **Emergency Repair** | V | Repair Drone V | répare 28,8 % de votre coque max | 10 s | 60 s | 38 | 16,7 % |
 
 Plusieurs modules d’un même type dans une même configuration : celui de plus bas rang fixe la puissance et le temps de recharge ci-dessus, et chacun des autres en ajoute 50 %.
 

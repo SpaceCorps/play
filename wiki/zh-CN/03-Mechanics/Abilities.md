@@ -104,14 +104,16 @@
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | 恢复你最大护盾的 18% | 10 秒 | 120 秒 | 38 | 8.3% |
 | **Shield Surge** | II | Basic Shield Core | 恢复你最大护盾的 36% | 10 秒 | 105 秒 | 38 | 9.5% |
-| **Shield Surge** | III | Heavy Shield Core | 恢复你最大护盾的 60% | 10 秒 | 90 秒 | 38 | 11.1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | 恢复你最大护盾的 60% | 10 秒 | 90 秒 | 38 | 11.1% |
 | **Afterburner** | I | Engine I | 速度 +20% | 15 秒 | 120 秒 | 28 | 12.5% |
 | **Afterburner** | II | Engine II | 速度 +30% | 15 秒 | 105 秒 | 28 | 14.3% |
 | **Afterburner** | III | Engine III | 速度 +40% | 15 秒 | 90 秒 | 28 | 16.7% |
+| **Afterburner** | IV | Engine IV | 速度 +50% | 15 秒 | 90 秒 | 28 | 16.7% |
 | **Emergency Repair** | I | Repair Drone I | 修复你最大船体的 12% | 10 秒 | 120 秒 | 38 | 8.3% |
 | **Emergency Repair** | II | Repair Drone II | 修复你最大船体的 15% | 10 秒 | 105 秒 | 38 | 9.5% |
 | **Emergency Repair** | III | Repair Drone III | 修复你最大船体的 19.2% | 10 秒 | 90 秒 | 38 | 11.1% |
 | **Emergency Repair** | IV | Repair Drone IV | 修复你最大船体的 24% | 10 秒 | 75 秒 | 38 | 13.3% |
+| **Emergency Repair** | V | Repair Drone V | 修复你最大船体的 28.8% | 10 秒 | 60 秒 | 38 | 16.7% |
 
 同一套配置中的多个同类模块：等级最低的模块决定上面的强度和冷却，其余每个模块再增加其 50%。
 

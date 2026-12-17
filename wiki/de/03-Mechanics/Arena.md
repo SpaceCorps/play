@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Arena -->
 # Die Arena {#the-arena}
 
@@ -8,7 +8,7 @@ Die **Arena** ist der Ort, an dem Piloten in Kämpfen gegeneinander antreten, di
 
 - Die Arena gehört zum **Desktop-Spiel** (Direkt-Download und Steam-Version); die Web-Version und die Handys sagen das in einer Zeile.
 - Ein Kampf geht über **drei Runden**, pro Runde ein Leben. Wer zuerst zwei Runden gewinnt, gewinnt den Kampf.
-- **Der Fortschritt zählt in jedem Kampf:** Flux, Klasse, Co-Pilot, Gabelungen, Module und Schiffsausstattung deines Piloten wirken auf das Schiff, das du fliegst, im Training und in der Arcade wie im Wettkampf. Die einzige Ausnahme ist ein Kampf mit **Leihbuild** in einem Turnier, in dem beide Seiten dieselbe neutrale Kopie fliegen.
+- **Der Fortschritt zählt in jedem Kampf, in dem du dein eigenes Schiff fliegst:** Flux, Klasse, Co-Pilot, Gabelungen, Module und Schiffsausstattung deines Piloten wirken auf das Schiff, das du fliegst, im Training und in der Arcade wie im Wettkampf. Das gilt nicht für einen Kampf mit **Leihbuild** in einem Turnier, in dem beide Seiten dieselbe neutrale Kopie fliegen, und nicht für **Bots** und **Attrappen**. Auf dem **Standardschiff** von Last Ship Flying zählt alles außer der Schiffsausstattung. Ein Arcade-Modus kann den Fortschritt auch abschalten: Seine Regeln sagen es ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - Du kannst einen Kampf jederzeit verlassen, aber im gewerteten Kampf zählt das immer als Niederlage ([Einen Kampf verlassen](#leaving-a-match)).
 - Jeder Pilot kann nach einem Kampf einen anderen Piloten **melden**; das Team liest die Meldung zusammen mit der Wiederholung ([Meldungen und Sperren](#reports-and-bans)).
 

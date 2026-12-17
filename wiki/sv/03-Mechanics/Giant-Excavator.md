@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Jättegrävmaskin -->
 # Jättegrävmaskin {#giant-excavator}
 
@@ -97,7 +97,7 @@ En körning lockar **Slumbering Voids**, jägare från den försvunna civilisati
 
 <!-- excavator-voids:end -->
 
-- **En Void är en glaskanon.** Dess sköld är stor men tar upp {{guide:vitals.absorbance@Slumbering Void}} av en träff, så skrovet bakom är borta efter några gånger sin storlek i skada, och mycket tidigare med sköldpenetration. Fyra piloter utan sköldpenetration, eller två med en bra utrustning, klarar en körning i Alfa; Beta och Gamma kräver större grupper, som för varje utomjording.
+- **En Void är en glaskanon.** Dess sköld är stor men tar upp {{guide:vitals.absorbance@Slumbering Void}} av en träff, så skrovet bakom är borta efter några gånger sin storlek i skada, och mycket tidigare med sköldpenetration. Fem piloter utan sköldpenetration, eller två med en bra utrustning, klarar en körning i Alfa; Beta och Gamma kräver större grupper, som för varje utomjording.
 - **Kamouflage försvarar inte platsen.** Voids ser inte kamouflerade skepp, så en pilot som gömmer sig håller dem inte borta från grävmaskinen; och en pilot som tar skydd i en portring kan inte nås och räknas inte heller.
 - **Varje Void betalar** efter skadan du gjorde på den och tappar en låda ([så betalar en bossnedskjutning](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Deras nedskjutningar räknas till dina PvE-poäng för grad som en svärmskepps.
 

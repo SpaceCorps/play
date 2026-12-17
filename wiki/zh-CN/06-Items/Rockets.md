@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ab78ec65ecff7e57 -->
+<!-- wiki-i18n source: dc8b88ec33fc6eab -->
 <!-- wiki-i18n title: 火箭 -->
 # 火箭 {#rockets}
 
@@ -46,6 +46,10 @@ N.I.K.E. | rocket, mythical | craft 100000 Credits, 1500 Thulium, 300 s, x5 | re
 Gravitational N.U.K.E. | rocket, mythical | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 1 N.U.K.E., 4 Power Core, 2 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 N.U.K.E. | rocket, legendary | craft 150000 Credits, 3000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 6 Scatter III, 40 Ship Fragment, 10 Reinforced Hull Plate, 4 Power Core, 80 Cataclysite | /wiki/06-Items/Rockets.md#the-craft-only-rockets
 Cooldown Rocket | rocket, legendary | craft 100000 Credits, 2500 Thulium, 600 s, x3 | research 28800 s, 28800 science | 20 Ship Fragment, 3 Power Core, 1 Ancient Control Unit, 40 Quorvium | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
+Scatter IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Scatter III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Mine I | consumable, uncommon | buy 100 Thulium | /wiki/06-Items/Extras.md#mine
 EMP Charge | consumable, uncommon | buy 500 Thulium | /wiki/06-Items/Rockets.md#emp-charge
 Energetic Wall I | consumable, uncommon | buy 10000 Credits | /wiki/06-Items/Extras.md#energetic-wall
@@ -53,10 +57,12 @@ Energetic Wall II | consumable, rare | craft 600 Thulium, 120 s | research 21600
 Mine II | consumable, rare | craft 200 Thulium, 120 s | research 10800 s, 10800 science | 2 Mine I, 3 Ship Fragment, 1 Power Core | /wiki/06-Items/Extras.md#mine
 Mine III | consumable, epic | craft 400 Thulium, 300 s | research 21600 s, 21600 science | 2 Mine II, 8 Ship Fragment, 1 Reinforced Hull Plate, 2 Power Core | /wiki/06-Items/Extras.md#mine
 
-Lancet I => Lancet II => Lancet III
-Rivet I => Rivet II => Rivet III
-Ember I => Ember II => Ember III
-Scatter I => Scatter II => Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Lancet I => Lancet II => Lancet III => Lancet IV
+Rivet I => Rivet II => Rivet III => Rivet IV
+Ember I => Ember II => Ember III => Ember IV
+Scatter I => Scatter II => Scatter III
+Scatter III => N.U.K.E. => Gravitational N.U.K.E.
+Scatter III => Scatter IV
 Mine I => Mine II => Mine III
 Energetic Wall I -> Energetic Wall II
 ```
@@ -105,16 +111,16 @@ Energetic Wall I -> Energetic Wall II
 
 ## 对付外星人 {#against-the-aliens}
 
-击杀一个外星人所需的火箭数量，每次只用一种火箭，每枚火箭都按其范围的平均值计算（Alpha 世界的数值；Beta 和 Gamma 的外星人分别强 1.5 倍和 2 倍）。爆炸按它在其旁边爆裂的那艘舰船所承受的伤害计算，比中心处略少一点（中心伤害的 93% 到 96%）。外星人的护盾承受一次命中的 80%，再减去火箭的护盾穿透。掷出最低值时，击杀所需的火箭最多比表中多 15%（对 Goombah，Lancet I 需要 48 枚而不是 43 枚），掷出最高值时最多少 13%（39 枚）。Rivet II、Lancet III 和 Rivet III 无论怎么掷都能一击杀死一架 Phantasm；Rivet I 在掷出 2,600 或更高时需要两击，低于这个值需要三击。
+击杀一个外星人所需的火箭数量，每次只用一种火箭，每枚火箭都按其范围的平均值计算（Alpha 世界的数值；Beta 和 Gamma 的外星人分别强 1.5 倍和 2 倍）。爆炸按它在其旁边爆裂的那艘舰船所承受的伤害计算，比中心处略少一点（中心伤害的 93% 到 96%）。外星人的护盾承受一次命中的 85%，再减去火箭的护盾穿透。掷出最低值时，击杀所需的火箭最多比表中多 15%（对 Goombah，Lancet I 需要 48 枚而不是 43 枚），掷出最高值时最多少 13%（39 枚）。Rivet II、Lancet III 和 Rivet III 无论怎么掷都能一击杀死一架 Phantasm；Rivet I 在掷出 2,600 或更高时需要两击，低于这个值需要三击。
 
 | 击杀所需火箭数 | Seeker（1,600） | Phantasm（5,200） | Bulwark（26,000） | Goombah（80,000） | Crystalys（416,000） |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Lancet I** | 1 | 2 | 7 | 19 | 109 |
-| **Lancet II** | 1 | 1 | 5 | 11 | 73 |
+| **Lancet I** | 1 | 2 | 7 | 21 | 109 |
+| **Lancet II** | 1 | 1 | 5 | 12 | 73 |
 | **Lancet III** | 1 | 1 | 4 | 8 | 52 |
-| **Rivet I** | 1 | 1 | 6 | 15 | 86 |
-| **Rivet II** | 1 | 1 | 4 | 8 | 56 |
-| **Rivet III** | 1 | 1 | 3 | 6 | 40 |
+| **Rivet I** | 1 | 2 | 6 | 17 | 86 |
+| **Rivet II** | 1 | 1 | 4 | 9 | 56 |
+| **Rivet III** | 1 | 1 | 3 | 7 | 40 |
 | **Ember I** | 1 | 3 | 11 | 33 | 169 |
 | **Ember II** | 1 | 2 | 7 | 22 | 111 |
 | **Ember III** | 1 | 1 | 5 | 16 | 79 |
@@ -123,7 +129,7 @@ Energetic Wall I -> Energetic Wall II
 | **Scatter III** | 1 | 1 | 4 | 12 | 62 |
 
 - **普通**单体火箭无论怎么掷都是一击杀死一架 Seeker，三击杀死一架 Phantasm（Lancet I 掷出最低值时需要第四击）；它们是最初几个星区里的日常火箭。**稀有**火箭用来对付 Bulwark 和 Goombah：七枚 Lancet II 就能在大约 20 秒的计时内击杀一架 Bulwark。**史诗**单体火箭用八枚（Rivet III）到十一枚（Lancet III）杀死一架 Goombah。当多个外星人聚在一起时，范围爆炸火箭物有所值：一枚 Scatter III 在一群五架 Phantasm（都在你所瞄准目标的 250 单位内）上空爆裂，一次发射就能对整群共造成约 32,000 点伤害。
-- 只靠火箭击杀是一笔实打实的开销，不是发财之道：普通单体火箭的花费是该击杀所得的 9%（Rivet I 打 Phantasm）到 47%（Lancet I 打 Crystalys）（信用点，以及按每个 Thulium 折合 200 信用点计的 Thulium），而用稀有范围爆炸火箭打最强的外星人，花费比击杀所得还多（Ember II 打 Crystalys：135%）。只用一种火箭击杀 **Crystalys** 需要 40 到 169 枚火箭，要两到八分钟的计时；一整堆 500 枚史诗火箭足够击杀其中的六到十二架。最强的外星人需要一个计划：你的激光用 x2 弹药，从第一秒起每 3 秒一枚中档火箭，再用下文的大型火箭作为爆发。
+- 只靠火箭击杀是一笔实打实的开销，不是发财之道：普通单体火箭的花费是该击杀所得的 19%（Rivet I 打 Phantasm）到 47%（Lancet I 打 Crystalys）（信用点，以及按每个 Thulium 折合 200 信用点计的 Thulium），而用稀有范围爆炸火箭打最强的外星人，花费比击杀所得还多（Ember II 打 Crystalys：135%）。只用一种火箭击杀 **Crystalys** 需要 40 到 169 枚火箭，要两到八分钟的计时；一整堆 500 枚史诗火箭足够击杀其中的六到十二架。最强的外星人需要一个计划：你的激光用 x2 弹药，从第一秒起每 3 秒一枚中档火箭，再用下文的大型火箭作为爆发。
 - 无论用什么方式击杀，奖励都是一样的（最大的奖励见 [Crystalys](/wiki/04-Aliens/Crystalys.md)），所以火箭击杀只有在节省时间、且花费低于奖励时才值得。
 - **外星人也会发射火箭。** [虫群](/wiki/05-Swarms/Swarms.md)的 Pirate Boss、Dormant Force 和 Pulse，以及[战队](/wiki/03-Mechanics/Clans.md#clan-wardens)的 Siege Warden，会以各自的计时（虫群 5 秒，Siege Warden 8 到 24 秒，不受你的编队影响）向攻击它们的飞行员发射直线 Rivet 火箭。**外星人的火箭不会随机，也不使用上面的范围**：它造成固定的 2,500（Rivet I）、5,000（Rivet II）或 7,500（Rivet III）伤害，在外星人分别强 1.5 倍和 2 倍的 Beta 和 Gamma 里更高（Clan Warden 的火箭在每个世界都一样）。保持移动的舰船可以躲开。虫群的 Boss 也会在货箱中掉落火箭。
 

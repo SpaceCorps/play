@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: Extrák -->
 # Extrák {#extras}
 
@@ -7,12 +7,14 @@ Az extrák a hajó **extrafoglalataiban** lévő kütyük (a Protoson, a Kitefin
 | Extra | Mit csinál | Használatok | Ár |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I–IV** | Javítja a hajótestedet: másodpercenként a maximum 2%-át, 3%-át, 4%-át, illetve 5%-át | korlátlan | 5 000 / 15 000 / 35 000 kredit, 2 000 Thulium |
+| **Repair Drone V** | Javítja a hajótestedet: másodpercenként a maximum 6%-át | korlátlan | Gyártás, egy Repair Drone IV-ből (Void-Forged) |
 | **Cloaking CPU S** | Elrejti a hajódat | 10 | 5 000 Thulium |
 | **Cloaking CPU M** | Elrejti a hajódat | 25 | 11 250 Thulium |
 | **Cloaking CPU L** | Elrejti a hajódat | 50 | 20 000 Thulium |
 | **P.E.T. Station I–III** | BE kapcsolva 2, 3 vagy 5 dokkolt [P.E.T.](/wiki/03-Mechanics/Pets.md#the-station) ad bónuszt a hajódnak, szerez tapasztalatot és dolgozik; KI kapcsolva ezek közül egyiket sem teszik | BE / KI | Gyártás, a kutatása után (az alábbi tárgyfa) |
 | **Auto-Rocket CPU** | BE kapcsolva magától kilövi az aktív rakétádat a harc célpontjára | BE / KI | Gyártás, a kutatása után (az alábbi tárgyfa) |
 | **Laser Optics I–V** | Felszerelve 2, 4, 6, 8 vagy 10 ponttal növelik annak az esélyét, hogy a lézersorozataid eltalálnak (csak a legjobb felszerelt számít) | felszerelve, nincs mit kapcsolni | Gyártás, a kutatásuk után (az alábbi tárgyfa) |
+| **Laser Optics VI** | Felszerelve 12 ponttal növeli annak az esélyét, hogy a lézersorozataid eltalálnak (csak a legjobb felszerelt számít) | felszerelve, nincs mit kapcsolni | Gyártás, egy Laser Optics V-ből, a kutatása után (Void-Forged) |
 
 A Cloaking CPU-kat csak a Boltban árulják. Nem vonhatók össze, és semmi sem adja őket ingyen. Az **EMP Charge** már nem extra: a 0.4.21 óta fogyóeszköz, amelyet a rakétákhoz hasonlóan kötegben viszel magaddal, és egyetlen foglalatba sem kerül, így egyik extrafoglalatodat sem foglalja (lásd [Rakéták](/wiki/06-Items/Rockets.md#emp-charge)). A két **Energetic Wall** sem extra már: a 0.4.22 óta ők is fogyóeszközök, kötegben viszed őket, és egyetlen foglalatba sem kerülnek (lásd [Energetic Wall](#energetic-wall)).
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ A **Mine** eldobható csapda. Nyomd meg a helyét a kurzorral egy ponton, és a 
 | Laser Optics III | +6 pont | 10 óra | 30 000 | 10 perc |
 | Laser Optics IV | +8 pont | 16 óra | 50 000 | 12,5 perc |
 | Laser Optics V | +10 pont | 24 óra | 75 000 | 15 perc |
+| Laser Optics VI | +12 pont | 72 óra | 3 500 000 | 4 óra |
+
+A **Laser Optics VI** a Void-Forged fokozaté: 12 pontot ad, és a Gyártásban készül egy Laser Optics V-ből, Void Plate-ekkel, Abyssal Core-okkal és Listener Shardokkal, miután kikutattad a [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) család technológiáját.
 
 ## A Kutatóközpont CPU-i {#research-cpus}
 

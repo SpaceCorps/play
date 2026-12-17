@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.s -->
 # P.E.T.s {#pets}
 
@@ -74,15 +74,15 @@ Acht der zehn geben nur Boosts. Der Retriever und der Mole arbeiten außerdem: [
 
 ## Boosts und Level {#boosts-and-levels}
 
-Ein P.E.T. hat bis zu Level **20**. Jedes Level fügt jedem seiner Boosts **0,2 Punkte** hinzu (ein Trefferpunkte-Boost von 2 % ist auf Level 1 2,2 % und auf Level 20 6 %); Glück steigt um 0,06 Punkte pro Level, damit fünf Glücks-P.E.T.s unter dem Höchstwert des Saison-Shops bleiben. Ein Boost hängt nicht von der Stufe ab: Ein Legendäres P.E.T. hat drei Boosts, nicht drei größere.
+Ein P.E.T. hat bis zu Level **20**. Jedes Level steigert jeden seiner Boosts um einen eigenen Schritt (ein Trefferpunkte-Boost von 1 % ist auf Level 1 1,2 % und auf Level 20 5 %); Glück steigt um 0,06 Punkte pro Level, damit fünf Glücks-P.E.T.s unter dem Höchstwert des Saison-Shops bleiben. Ein Boost hängt nicht von der Stufe ab: Ein Legendäres P.E.T. hat drei Boosts, nicht drei größere.
 
 | Boost | Auf Level 0 | Auf Level 20 | Fünf P.E.T.s auf Level 20 |
 | :--- | ---: | ---: | ---: |
-| Credits | 1,5 % | 5,5 % | 27,5 % |
-| Thulium | 1 % | 5 % | 25 % |
-| Trefferpunkte | 2 % | 6 % | 30 % |
-| Schild | 2 % | 6 % | 30 % |
-| Schaden | 1 % | 5 % | 25 % |
+| Credits | 2 % | 10 % | 50 % |
+| Thulium | 1 % | 7,5 % | 37,5 % |
+| Trefferpunkte | 1 % | 5 % | 25 % |
+| Schild | 1 % | 5 % | 25 % |
+| Schaden | 0,5 % | 2 % | 10 % |
 | Glück | 0,5 Punkte | 1,7 Punkte | 8,5 Punkte |
 
 - **Schaden, Trefferpunkte und Schild** kommen zu deinen Boostern und den Boosts deines Clans hinzu, sie vervielfachen sie nicht: Die Werte im Hangar, im Schiffsfenster und auf deiner Pilotenseite zählen sie, und das Fenster **Booster** zählt sie in den Summen der Kategorien, die sie erhöhen (eine Zeile **P.E.T.-Schadensbonus** unter Schaden und so weiter), und hat eine **P.E.T.**-Karte für die angedockten P.E.T.s und den Zustand der Station. Schild ist die Schildkapazität (die maximalen Schildpunkte).

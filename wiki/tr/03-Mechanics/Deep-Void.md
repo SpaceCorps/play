@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ Static'in kaynağı: **Throat**'ta, yaşayan kristalin arkasında devasa bir kri
 - **Asla avlamaz ve kendi lazeri yoktur.** Dinler. İşitme alanı içinde ateşlediğin her lazer salvosu ve her roket, ki bu menzil lazerlerinin menzilinin çok ötesine uzanır, sana bir **Gürültü** ekler; Korku çubuğunun altındaki çubuk yığınlarını gösterir.
 - **{{guide:behaviour.ability:noise.stacks@The Listener}} Gürültüde seni seçebilir.** Aynı anda tek bir pilotu: kısa bir uyarı, sonra ağır bir ışın. Işın, gerçek ışığa, güvenli bir yere ya da gizlenmeye ulaştığında, seninle onun arasına bir duvar koyduğunda, menzilinden çıktığında ya da karanlıkta uçtuğunda kesilir; zaten karanlıkta uçan bir pilot seçilmez. Bir seçimden sonra bir sonrakine kadar birkaç saniye bekler ve seçilen pilot sıfırdan başlar.
 - **Sessizlik onu siler.** Ateş etmeden {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} saniye karanlıkta uçmak Gürültünü siler. Bir mürettebat sırayla gürültü yapar.
-- Gövdesi geniştir: menzil orta noktasına kadar sayıldığı için lazerler ona içeriden de ulaşır.
+- Gövdesi geniştir: lazerlerinin menzili orta noktasına değil, kenarına kadar sayılır.
 - Ölümünden {{guide:vitals.respawn@The Listener}} sonra geri döner. Kutusu bir kez atılır ve yok edilişinin ödediği pilotlar arasında paylaştırılır; içinde bir **Void Coordinates** vardır. Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 10. adımıdır.
 
 ### Dormant sürüsünün ziyareti {#the-dormant-swarms-visit}

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b637c119d6a58446 -->
+<!-- wiki-i18n source: cabd19a22e88e584 -->
 <!-- wiki-i18n title: Kara delik -->
 # Kara delik {#the-black-hole}
 
@@ -101,20 +101,20 @@ Hasar, her saniye **geminin azami gövdesinin yüzdesidir** ve **doğrudan gövd
 
 | Gemi (standart donanım) | Hız | Dönüşü olmayan nokta |
 | :--- | ---: | ---: |
-| Ironclad | 119 | 1.808 |
-| Protos | 204 | 1.380 |
-| Wraith | 235 | 1.189 |
-| Kitefin | 242 | 1.143 |
-| Nomad | 260 | 1.014 |
-| Ostirion | 281 | 912 |
-| Paragon | 293 | 894 |
-| Storm | 380 | 793 |
+| Ironclad | 113 | 1.861 |
+| Protos | 200 | 1.401 |
+| Wraith | 227 | 1.247 |
+| Kitefin | 236 | 1.187 |
+| Nomad | 254 | 1.058 |
+| Ostirion | 274 | 922 |
+| Paragon | 286 | 904 |
+| Storm | 371 | 803 |
 
 Bir gemi tasarımı geminin hızını, onunla birlikte dönüşü olmayan noktasını da değiştirir: DUMA tasarımı Ironclad gemisinden yavaştır, NOTSUM tasarımı Storm gemisinden hızlıdır.
 
 Saniyede 272 birimden hızlı bir geminin (koşucu bir donanım ya da çalışan bir Afterburner yeteneği olan standart bir Wraith) dönüşü olmayan noktası her zamanki yerindedir: 300 hızda 885, 432 hızda 747.
 
-Hız için donanım kurarsan daha derinden çıkabilirsin; ağır kalkanlar yüklersen çıkamazsın (en yavaş gemi olan Ironclad, 14 yuvasının hepsinde birer Heavy Shield Core taşırsa 42,5 hızla uçar ve dönüşü olmayan noktası yaklaşık 2.550’dedir). Dönüşü olmayan noktanın hemen içindeki bir gemiyi yalnızca ani bir hız patlaması geri döndürür: çalışan bir [Afterburner](/wiki/03-Mechanics/Abilities.md) sayılır ve çalıştığı sürece dönüşü olmayan noktayı daha derine iter (bir motorla on beş, iki motorla 22,5, üç motorla otuz saniye; Afterburner III, standart bir Protos gemisinde noktayı 1.431’den 928’a, standart bir Wraith gemisinde 1.189’den 847’e çeker). Hız için kurulmuş, her hız değeri sonuna kadar büyülenmiş ve en güçlü hız patlaması çalışan bir gemi bile yaklaşık 410 birimin içinden çıkamaz (üst sınıra kadar büyülenmiş bir Afterburner III, x1,46); büyülenmemiş, hız için kurulmuş bir gemi (her birinde üç Momentum Thruster IV bulunan Engine III ve her birinde üç Impulse Thruster IV bulunan Adaptive Core III eşyalarıyla) bir Afterburner III ile en iyi durumda 453’un dışından çıkar.
+Hız için donanım kurarsan daha derinden çıkabilirsin; ağır kalkanlar yüklersen çıkamazsın (en yavaş gemi olan Ironclad, 14 yuvasının hepsinde birer Heavy Shield Core taşırsa 42,5 hızla uçar ve dönüşü olmayan noktası yaklaşık 2.550’dedir). Dönüşü olmayan noktanın hemen içindeki bir gemiyi yalnızca ani bir hız patlaması geri döndürür: çalışan bir [Afterburner](/wiki/03-Mechanics/Abilities.md) sayılır ve çalıştığı sürece dönüşü olmayan noktayı daha derine iter (bir motorla on beş, iki motorla 22,5, üç motorla otuz saniye; Afterburner III, standart bir Protos gemisinde noktayı 1.401’den 913’e, standart bir Wraith gemisinde 1.247’den 861’e çeker). Hız için kurulmuş, her hız değeri sonuna kadar büyülenmiş ve en güçlü hız patlaması çalışan bir gemi bile yaklaşık 380 birimin içinden çıkamaz (üst sınıra kadar büyülenmiş bir Afterburner IV, x1,575); büyülenmemiş, hız için kurulmuş bir gemi (her birinde üç Momentum Thruster V bulunan Engine IV ve her birinde üç Impulse Thruster V bulunan Adaptive Core IV eşyalarıyla) bir Afterburner IV ile en iyi durumda 411’nin dışından çıkar.
 
 Dönüşü olmayan noktadan düşüş yavaş başlar: noktanın birkaç birim içindeki bir gemi, tam güçte, yirmi saniye ya da daha uzun sürede içeri çekilir, sonra gitgide hızlanır. Çekim uçmak değildir: uçulan mesafeye hiçbir şey katmaz.
 
@@ -165,4 +165,4 @@ Delik, ona ulaşan bir **N.I.K.E.** roketi karşılığında **Dark Matter** ver
 - **Kaç tane.** Bir harita en fazla 52 Dark Matter kutusu taşır; yeni bir kutu bunların en eskisini iter, başka türden bir kutuyu asla. [Resource Magnet Booster](/wiki/03-Mechanics/Cargo.md) Dark Matter miktarına hiçbir şey eklemez.
 - **Ne görürsün.** Bir N.I.K.E. ufku geçtiğinde deliğin içine doğru gerilir, uzay girdiği yerden dalgalanarak yayılır; disk ve foton halkası yaklaşık bir buçuk saniye parlar (**Hareketi azalt** açıkken bunun üçte biri, yarı ışıkta). Bir an sonra kutular delikten çıkar ve kenardaki yerlerine süzülür: her biri parlak kenarlı ve kıvılcımlı mor-siyah bir küredir, uzaktan kolay görülür ve üzerine gelince **Dark Matter** yazar. Seninkilerin üzerinde kalan saniyeler yazar ve mini haritada küçük bir mor işaret olarak belirir, klanın için de öyle; diğer pilotların kutuları mini haritada yalnızca dakikaları dolduktan sonra görünür.
 - **Ne duyarsın.** Delik Dark Matter ürettiğinde yumuşak, alçak bir ses çıkarır: içe çekilen bir nefes, ardından ilk kutu çıkarken iki soğuk çan notası. Kendi N.I.K.E. atışların için haritanın neresinde olursan ol duyarsın; başka bir pilotunki için kutuları geminin 3.200 birim yakınında çıkıyorsa duyarsın, uzaklaştıkça daha hafif. Kaç N.I.K.E. uçarsa uçsun üç saniyede en fazla bir kez çalar ve **Ses efektleri** ses düzeyini izler.
-- **Ne işe yarar.** Montaj’da 5 Dark Matter, bir Velkonite Reinforced Plate ve bir Orvium Reinforced Plate birleştirilip bir **Dark Matter Plate** üretilir; [Demirhane](/wiki/06-Items/Forge.md) bir eşyayı Rezonanslı kademeden Parlak kademeye, sonra Parlak kademeden Yücelmiş kademeye yükseltmek için bunlardan ikisini ister: adım başına on Dark Matter. Her yükseltme zincirinin son kademesi, tanesi 20 Dark Matter olan 4 plaka ve en az bir Ancient Control Unit ister: IV. kademe amfiler, kalkan hücreleri ve iticiler, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III ve Base CPU II. Skylab’ın [Araştırma Merkezi](/wiki/03-Mechanics/Research.md#dark-matter) de Dark Matter ister: ağacının tepesindeki 22 teknolojinin her biri için 10, toplam 220; araştırma başlamadan önce Araştırma Merkezi’ne eklenir. Dron formasyonları da ister: gücüne göre her biri 5, 13 veya 20; 189 daha, toplam 409. İki Gövde Kaplaması araştırması 65 daha, gemi tasarımları ve gövde plakası yuvaları 490 ister ([Araştırma](/wiki/03-Mechanics/Research.md#ship-technologies)). Skylab’ın Motor Modülü, Savunma Modülü ve Radar Modülü seviyeleri 115 daha ister ([Araştırma](/wiki/03-Mechanics/Research.md#module-technologies)). Dört IV. kademe amfisi olan bir Helios Beam 100 Dark Matter taşır, yalnızca son kademe parçalar taşıyan bir Wraith ise 1.540 ([Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
+- **Ne işe yarar.** Montaj’da 5 Dark Matter, bir Velkonite Reinforced Plate ve bir Orvium Reinforced Plate birleştirilip bir **Dark Matter Plate** üretilir; [Demirhane](/wiki/06-Items/Forge.md) bir eşyayı Rezonanslı kademeden Parlak kademeye, sonra Parlak kademeden Yücelmiş kademeye yükseltmek için bunlardan ikisini ister: adım başına on Dark Matter. Her yükseltme zincirinin son kademesi, tanesi 20 Dark Matter olan 4 plaka ve en az bir Ancient Control Unit ister: IV. kademe amfiler, kalkan hücreleri ve iticiler, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III ve Base CPU II. Skylab’ın [Araştırma Merkezi](/wiki/03-Mechanics/Research.md#dark-matter) de Dark Matter ister: ağacının tepesindeki 43 teknolojinin her biri için 10, toplam 430; araştırma başlamadan önce Araştırma Merkezi’ne eklenir. Dron formasyonları da ister: gücüne göre her biri 5, 13 veya 20; 189 daha, toplam 619. İki Gövde Kaplaması araştırması 65 daha, gemi tasarımları ve gövde plakası yuvaları 490 ister ([Araştırma](/wiki/03-Mechanics/Research.md#ship-technologies)). Skylab’ın Motor Modülü, Savunma Modülü ve Radar Modülü seviyeleri 115 daha ister ([Araştırma](/wiki/03-Mechanics/Research.md#module-technologies)). Dört IV. kademe amfisi olan bir Helios Beam 100 Dark Matter taşır, yalnızca son kademe parçalar taşıyan bir Wraith ise 1.540 ([Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).

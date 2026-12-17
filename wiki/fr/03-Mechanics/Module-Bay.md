@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Baie de modules -->
 # Baie de modules {#module-bay}
 
@@ -64,9 +64,9 @@ Vos modules libres sont listés à côté de la grille.
 
 Un module ne tient que sur des cellules ouvertes qu’aucun autre module ne couvre. Le jeu montre en rouge où il ne peut pas aller. Cliquez sur un module installé pour **Déplacer** ou **Retirer**.
 
-Un module n’est que dans une grille à la fois. Pour l’utiliser sur un autre type de vaisseau, retirez-le d’abord. Vous pouvez installer autant d’exemplaires d’un module que vous en avez et que la place le permet, chacun à pleine valeur. Un module dans la cache de transport ne peut pas être installé. Dans l’inventaire du Hangar, un module placé dans une grille porte une marque de grille. Tant qu’il y reste, il ne peut être ni jeté, ni consommé par une fusion à la Forge, ni mis dans la cache de transport.
+Un module n’est que dans une grille à la fois. Pour l’utiliser sur un autre type de vaisseau, retirez-le d’abord. Vous pouvez installer autant d’exemplaires d’un module que vous en avez et que la place le permet, mais quand les exemplaires d’un module dépassent +20 % au total, chaque exemplaire de plus compte moins (voir [Beaucoup d’exemplaires d’un module](#many-copies)). Un module dans la cache de transport ne peut pas être installé. Dans l’inventaire du Hangar, un module placé dans une grille porte une marque de grille. Tant qu’il y reste, il ne peut être ni jeté, ni consommé par une fusion à la Forge, ni mis dans la cache de transport.
 
-## Les quinze modules {#the-fifteen-modules}
+## Les quatorze modules {#the-fourteen-modules}
 
 Il y a quatre sortes de modules : **Coque**, **Arme**, **Propulseur** et **Relais**. Chaque module a une forme. Son bonus est le bonus par cellule, multiplié par son nombre de cellules, multiplié par le facteur de sa forme. Les formes malcommodes sont plus difficiles à placer et ont un facteur plus élevé.
 
@@ -79,16 +79,28 @@ Il y a quatre sortes de modules : **Coque**, **Arme**, **Propulseur** et **Rela
 | Focus Lens | Arme | L (4) | 1,35 | +1,5 % de dégâts laser |
 | Crit Coil | Arme | S (4) | 1,5 | +1 % de chance de critique |
 | Penetrator | Arme | Ligne (3) | 1,15 | +1,5 % de pénétration de bouclier |
-| Ion Coupler | Arme | Domino (2) | 1,1 | 3 % des dégâts laser en dégâts ioniques |
 | Drive Line | Propulseur | Ligne (3) | 1,15 | +2 % de vitesse |
 | Loop Engine | Propulseur | T (4) | 1,4 | -2 % de recharge des compétences |
 | Evasion Fin | Propulseur | Coin (3) | 1,2 | +0,8 % d’esquive |
 | Flux Cell | Relais | O (4) | 1,25 | +8 de Flux max. |
 | Mender | Relais | S (4) | 1,5 | +4 % de soins prodigués |
 | Regen Coil | Relais | Domino (2) | 1,1 | +0,3 Flux par seconde |
-| Aura Bar | Relais | I (4) | 1,25 | votre groupe régénère 0,25 % de bouclier par seconde |
+| Aura Bar | Relais | I (4) | 1,25 | les vaisseaux de votre groupe à moins de 800 unités régénèrent 0,25 % de bouclier par seconde |
 
 Un Plating Bar, par exemple, donne 2 % x 4 x 1,25 = 10 % de coque maximale. La liste **Effets** à côté de la grille additionne tout ce qui est installé.
+
+L'**Aura Bar** est un module de groupe. Chaque vaisseau de votre groupe à moins de 800 unités de votre vaisseau, le vôtre compris, régénère chaque seconde cette part de son propre bouclier maximal, en combat aussi. Les Aura Bars d'un même vaisseau s'additionnent, mais les auras de pilotes différents ne s'additionnent pas : un vaisseau ne reçoit que l'aura la plus forte à sa portée, donc dix pilotes avec des Aura Bars donnent à un groupe une aura, pas dix. Chaque Aura Bar supplémentaire apporte encore quelque chose, mais de moins en moins : les premiers 2,5 % par seconde comptent en entier, de ce qui se trouve entre 2,5 % et 5 % par seconde 50 % comptent, et de ce qui dépasse 5 % par seconde 25 % comptent. Le bonus d'une rangée complète est pris en compte avant, donc une rangée complète vaut toujours la peine. Il en va de même dans les parties d'Arena et de Ranked, où un vaisseau seul dans son équipe reçoit sa propre aura.
+
+## Beaucoup d’exemplaires d’un module {#many-copies}
+
+Les exemplaires d’un module comptent en entier jusqu’à **+20 %** (20 points pour la chance de critique et l’esquive). C’est le total de tous les exemplaires, après les cellules, le facteur de forme, les rangées complètes et la Forge. Au-delà de +20 %, chaque exemplaire de plus apporte de moins en moins, et le total est au plus de **+30 %**. Une réduction compte de la même façon selon sa taille : la réduction de recharge du Loop Engine ne dépasse jamais -30 %.
+
+Par exemple, quatre Plating Bar font +40 % de coque maximale, et votre vaisseau reçoit +28,6 %. Quel que soit leur nombre, le total ne dépasse jamais +30 %.
+
+- La liste **Effets** à côté de la grille montre le nombre que votre vaisseau reçoit vraiment. Une ligne se termine par « (plafonné) » quand les exemplaires d’un module derrière elle dépassent +20 %.
+- Les modules différents s’additionnent toujours. La capacité de bouclier est le seul bonus que donnent deux modules (Shield Block et Shield Pip) ; ensemble, ils peuvent atteindre presque +60 %.
+- Le Flux Cell et le Regen Coil donnent une quantité de Flux ; ils se comptent donc par rapport à la base du vaisseau : 100 de Flux plus un bonus du type de vaisseau (un Wraith a 125) pour le Flux Cell, 2 de Flux par seconde pour le Regen Coil. Jusqu’à +20 % de cette base, le total compte en entier, et il vaut au plus +30 % de cette base ; ce qu’ajoutent les attributs de votre pilote vient en plus. Un seul Flux Cell sur un Wraith (+40 de Flux) compte déjà pour +33,7 de Flux.
+- L’Aura Bar donne un débit qui lui est propre, et cette règle ne le touche pas.
 
 ## Rangées complètes {#full-rows}
 
@@ -96,9 +108,10 @@ Une rangée est **complète** quand chacune de ses cellules, roches exceptées, 
 
 - Une rangée complète donne **+10 %** à chaque module qu’elle contient.
 - Si tous les modules de la rangée complète sont d’une même sorte, elle donne **+20 %** à la place.
+- Une rangée complète qui contient une roche ne donne que la **moitié** : **+5 %**, ou **+10 %** si tous ses modules sont d’une même sorte. Une roche ou plusieurs, c’est la même moitié.
 - Un module placé dans plusieurs rangées complètes reçoit la meilleure d’entre elles, une seule fois.
 
-Le Plating Bar ci-dessus, dans une rangée complète de modules de coque, donne 12 % de coque maximale.
+Le Plating Bar ci-dessus, dans une rangée complète de modules de coque sans roche, donne 12 % de coque maximale. Dans une rangée complète qui contient une roche, il en donne 11 %.
 
 ## Style de jeu {#play-style}
 

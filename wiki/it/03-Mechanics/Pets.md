@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T. -->
 # P.E.T. {#pets}
 
@@ -74,15 +74,15 @@ Otto dei dieci danno solo boost. Il Retriever e il Mole lavorano anche: [i tipi 
 
 ## Boost e livelli {#boosts-and-levels}
 
-Un P.E.T. arriva fino al livello **20**. Ogni livello aggiunge **0,2 punti** a ciascuno dei suoi boost (un boost di punti scafo del 2% è il 2,2% al livello 1 e il 6% al livello 20); la Fortuna sale di 0,06 punti a livello, perché cinque P.E.T. di Fortuna restino sotto il tetto dell’Emporio. Un boost non dipende dal grado: un P.E.T. Leggendario ha tre boost, non tre più grandi.
+Un P.E.T. arriva fino al livello **20**. Ogni livello aumenta ciascuno dei suoi boost di un passo proprio (un boost di punti scafo dell’1% è l’1,2% al livello 1 e il 5% al livello 20); la Fortuna sale di 0,06 punti a livello, perché cinque P.E.T. di Fortuna restino sotto il tetto dell’Emporio. Un boost non dipende dal grado: un P.E.T. Leggendario ha tre boost, non tre più grandi.
 
 | Boost | Al livello 0 | Al livello 20 | Cinque P.E.T. di livello 20 |
 | :--- | ---: | ---: | ---: |
-| Crediti | 1,5% | 5,5% | 27,5% |
-| Thulium | 1% | 5% | 25% |
-| Punti scafo | 2% | 6% | 30% |
-| Scudo | 2% | 6% | 30% |
-| Danno | 1% | 5% | 25% |
+| Crediti | 2% | 10% | 50% |
+| Thulium | 1% | 7,5% | 37,5% |
+| Punti scafo | 1% | 5% | 25% |
+| Scudo | 1% | 5% | 25% |
+| Danno | 0,5% | 2% | 10% |
 | Fortuna | 0,5 punti | 1,7 punti | 8,5 punti |
 
 - **Danno, punti scafo e scudo** si sommano ai tuoi booster e ai boost del tuo clan, non li moltiplicano: i numeri dell’Hangar, della finestra della nave e della tua pagina del pilota li contano, e la finestra **Booster** li conta nei totali delle categorie che alzano (una riga **Bonus danno P.E.T.** sotto Danno, e così via) e ha una scheda **P.E.T.** per i P.E.T. agganciati e lo stato della Station. Lo scudo è la capacità dello scudo (i punti scudo massimi).

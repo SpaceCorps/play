@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c58a0d1607c9b5e7 -->
+<!-- wiki-i18n source: fb13dd0a1d304d11 -->
 <!-- wiki-i18n title: Modulutrymmet -->
 # Modulutrymmet {#module-bay}
 
@@ -64,9 +64,9 @@ Dina lediga moduler listas bredvid rutnätet.
 
 En modul får bara plats på öppna celler som ingen annan modul täcker. Spelet visar i rött var den inte kan stå. Klicka på en monterad modul för att välja **Flytta** eller **Ta ur**.
 
-En modul står i ett rutnät åt gången. Vill du använda den på en annan skeppstyp, ta först ur den. Du kan montera så många exemplar av en modul som du äger och får plats med, vart och ett med fullt värde. En modul i transportförrådet kan inte monteras. I Hangarens förråd bär en modul som står i ett rutnät ett rutnätsmärke. Så länge den står där kan den inte kastas bort, förbrukas vid en sammanslagning i Smedjan eller läggas i transportförrådet.
+En modul står i ett rutnät åt gången. Vill du använda den på en annan skeppstyp, ta först ur den. Du kan montera så många exemplar av en modul som du äger och får plats med, men när exemplaren av en modul tillsammans ger mer än +20 % räknas varje extra exemplar för mindre (se [Många exemplar av en modul](#many-copies)). En modul i transportförrådet kan inte monteras. I Hangarens förråd bär en modul som står i ett rutnät ett rutnätsmärke. Så länge den står där kan den inte kastas bort, förbrukas vid en sammanslagning i Smedjan eller läggas i transportförrådet.
 
-## De femton modulerna {#the-fifteen-modules}
+## De fjorton modulerna {#the-fourteen-modules}
 
 Det finns fyra slags moduler: **Skrov**, **Vapen**, **Drivkraft** och **Relä**. Varje modul har en form. Dess bonus är bonusen per cell, gånger antalet celler, gånger formens faktor. Besvärliga former är svårare att få in och har en högre faktor.
 
@@ -79,16 +79,28 @@ Det finns fyra slags moduler: **Skrov**, **Vapen**, **Drivkraft** och **Relä**.
 | Focus Lens | Vapen | L (4) | 1,35 | +1,5 % laserskada |
 | Crit Coil | Vapen | S (4) | 1,5 | +1 % chans till kritisk träff |
 | Penetrator | Vapen | Linje (3) | 1,15 | +1,5 % sköldpenetration |
-| Ion Coupler | Vapen | Domino (2) | 1,1 | 3 % av laserskadan som jonskada |
 | Drive Line | Drivkraft | Linje (3) | 1,15 | +2 % hastighet |
 | Loop Engine | Drivkraft | T (4) | 1,4 | −2 % nedkylning för förmågor |
 | Evasion Fin | Drivkraft | Hörn (3) | 1,2 | +0,8 % undvikande |
 | Flux Cell | Relä | O (4) | 1,25 | +8 max Flux |
 | Mender | Relä | S (4) | 1,5 | +4 % utförd läkning |
 | Regen Coil | Relä | Domino (2) | 1,1 | +0,3 Flux per sekund |
-| Aura Bar | Relä | I (4) | 1,25 | din grupp återfår 0,25 % sköld per sekund |
+| Aura Bar | Relä | I (4) | 1,25 | skeppen i din grupp inom 800 enheter återfår 0,25 % sköld per sekund |
 
 En Plating Bar ger till exempel 2 % x 4 x 1,25 = 10 % maximalt skrov. Listan **Effekter** bredvid rutnätet summerar allt som är monterat.
+
+**Aura Bar** är en gruppmodul. Varje skepp i din grupp inom 800 enheter från ditt skepp, ditt eget också, återfår varje sekund den delen av sin egen maximala sköld, även i strid. Aura Bars på ett och samma skepp läggs ihop, men olika piloters auror gör det inte: ett skepp får bara den starkaste auran inom räckvidd, så tio piloter med Aura Bars ger en grupp en aura, inte tio. Varje extra Aura Bar ger fortfarande något, men mindre och mindre: de första 2,5 % per sekund räknas fullt ut, av det som ligger mellan 2,5 % och 5 % per sekund räknas 50 %, och av det som ligger över 5 % per sekund räknas 25 %. Bonusen för en full rad räknas in före detta, så en full rad är fortfarande värd att ha. Detsamma gäller i matcher i Arena och Ranked, där ett skepp som är ensamt i sitt lag får sin egen aura.
+
+## Många exemplar av en modul {#many-copies}
+
+Exemplaren av en modul räknas fullt upp till **+20 %** (20 poäng för chans till kritisk träff och undvikande). Det är summan av alla exemplar, efter celler, formfaktor, fulla rader och Smedjan. Över +20 % ger varje extra exemplar allt mindre, och summan blir högst **+30 %**. En sänkning räknas på samma sätt efter sin storlek: Loop Engines sänkning av nedkylningen går aldrig över −30 %.
+
+Till exempel blir fyra Plating Bar tillsammans +40 % maximalt skrov, och ditt skepp får +28,6 %. Hur många du än monterar går summan aldrig över +30 %.
+
+- Listan **Effekter** bredvid rutnätet visar det värde som ditt skepp verkligen får. En rad slutar med ”(begränsat)” när exemplaren av en modul bakom den ligger över +20 %.
+- Olika moduler räknas fortfarande ihop. Sköldkapacitet är den enda bonus som två moduler ger (Shield Block och Shield Pip), så tillsammans kan de nå nästan +60 %.
+- Flux Cell och Regen Coil ger en mängd Flux och räknas därför mot skeppets egen bas: 100 Flux plus en bonus för skeppstypen (en Wraith har 125) för Flux Cell, 2 Flux per sekund för Regen Coil. Upp till +20 % av basen räknas fullt, och summan blir högst +30 % av den; det som pilotens attribut ger kommer ovanpå. En enda Flux Cell på en Wraith (+40 Flux) räknas redan som +33,7 Flux.
+- Aura Bar ger en egen takt, och den här regeln rör den inte.
 
 ## Fulla rader {#full-rows}
 
@@ -96,9 +108,10 @@ En rad är **full** när varje cell i den, stenar undantagna, täcks av en modul
 
 - En full rad ger varje modul i den **+10 %**.
 - Om alla moduler i den fulla raden är av samma slag ger den **+20 %** i stället.
+- En full rad med en sten i ger bara **hälften** av det: **+5 %**, eller **+10 %** när alla dess moduler är av samma slag. En sten eller flera, det är samma hälft.
 - En modul som ligger i flera fulla rader får den bästa av dem, en gång.
 
-Plating Bar ovan ger i en full rad med skrovmoduler 12 % maximalt skrov.
+Plating Bar ovan ger i en full rad med skrovmoduler utan sten 12 % maximalt skrov. I en full rad med en sten ger den 11 %.
 
 ## Spelstil {#play-style}
 

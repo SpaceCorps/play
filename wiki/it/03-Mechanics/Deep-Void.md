@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ La fonte dello Static: un enorme orecchio di cristallo nella **Throat**, dietro 
 - **Non dà mai la caccia e non ha un laser proprio.** Ascolta. Ogni raffica laser e ogni razzo che spari entro il suo udito, che arriva molto oltre la portata dei tuoi laser, ti aggiunge un **Rumore**; la barra sotto la tua barra della Paura mostra i tuoi accumuli.
 - **A {{guide:behaviour.ability:noise.stacks@The Listener}} di Rumore può sceglierti.** Un pilota per volta: un breve avviso, poi un raggio pesante. Il raggio si interrompe quando raggiungi la luce vera, un luogo sicuro o un occultamento, metti un muro tra te e lui, esci dalla sua portata o voli al buio; un pilota già al buio non viene scelto. Dopo una scelta aspetta qualche secondo prima della successiva, e il pilota scelto riparte da zero.
 - **Il silenzio lo azzera.** Volare al buio per {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} secondi senza sparare azzera il tuo Rumore. Un equipaggio si alterna a fare rumore.
-- Il suo corpo è ampio: i laser lo raggiungono dall'interno, perché la portata si conta fino al suo centro.
+- Il suo corpo è ampio: la portata dei tuoi laser si conta fino al suo bordo, non fino al suo centro.
 - Torna {{guide:vitals.respawn@The Listener}} dopo la sua morte. La sua cassa viene tirata una volta sola e divisa tra i piloti che la sua distruzione paga; una **Void Coordinates** è dentro. Partecipare alla sua distruzione è il passo 10 della Spedizione Perduta.
 
 ### La visita dello sciame Dormant {#the-dormant-swarms-visit}

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de81cbf0f49d08d2 -->
+<!-- wiki-i18n source: 7c81a1e9d078c186 -->
 <!-- wiki-i18n title: Pilótakészségek -->
 # Pilótakészségek {#pilot-skills}
 
@@ -24,6 +24,7 @@ Az új pilóta nem teljes erejű. Az 1. szinten a lézer és a rakéta kevesebb 
 - **Kitérés**: Minden pilóta hajója kikerüli a kitérhető találatok 3%-át, mielőtt bármely készség vagy formáció hozzátenne
 - **Hajótestszint**: A hajód ritkasága határozza meg, ahogy az alábbi táblázat mutatja. A raktéred mérete és a Tömeg XP-je ezt követi
 - **Raktér**: Az egy repülés során felvett erőforrás-egységeket számolja, a hajótestszintje által adott méretig. Ennek 90%-ától tele van, és teli raktérnél a Tömeg fizetése ×1,5. Soha semmit nem utasít el
+- **Raktér mérete**: A Tömeg raktérméretet növelő elágazásának minden választása az elágazás arányában nagyobbá teszi a raktért, lefelé kerekítve. A teli raktér bónusza továbbra is ugyanannyi egységnél indul, mint a választás nélkül, és amint a nagyobb raktér is megtelik, ez a bónusz ugyanilyen arányban nő
 - **Óránkénti puha plafon**: A legtöbb érték csak óránként egy plafonig fizet teljes XP-t, az érték saját egységében számolva az UTC óra szerinti órára. Fölötte egy esemény az XP-jének 25%-át fizeti
 - **Edzés**: Egy készség XP-jének 10%-át a készség az attribútumának is kifizeti. A 100. szintű attribútum 25%-kal gyorsabban edzi a készségeit, mint az 1. szinten
 - **Wipe-pont**: Egy érték egyszer fizet wipe-pontot, amikor először eléri a(z) 10 / 25 / 50 / 75 / 100 szintet: 2 / 5 / 10 / 20 / 40, vagyis 77 egy olyan értékért, amely eléri a(z) 100 szintet. Vedd át a Szezon oldalon
@@ -225,7 +226,7 @@ A **Pilótakészségek** oldalon választhatod ki őket. Nyiss meg egy értéket
 
 | Érték | A oldal | B oldal |
 | :--- | :--- | :--- |
-| **Tömeg** | +2% maximális hajótest | +5% raktér mérete (Még nincs hatása) |
+| **Tömeg** | +2% maximális hajótest | +5% raktér mérete |
 | **Szívósság** | -1% kapott sebzés | +1% maximális pajzs |
 | **Reflexek** | -2% képességek újratöltési ideje | +3% Flux-visszatöltés |
 | **Ösztön** | +0,5 pont zsákmányesély | +2% XP kilövésekből |
@@ -248,8 +249,6 @@ A **Pilótakészségek** oldalon választhatod ki őket. Nyiss meg egy értéket
 | **Kereskedelem** | -1,5% bolti árak | -2% aukciós díjak |
 
 <!-- skills-forks:end -->
-
-Néhány oldalnak még nincs mit megváltoztatnia. Ettől még kiválaszthatod, és a választásod mentődik, de egyelőre nem csinál semmit. A táblázat és az oldal **Még nincs hatása** jelzéssel jelöli őket.
 
 ## A Pilótakészségek oldal {#the-pilot-skills-page}
 

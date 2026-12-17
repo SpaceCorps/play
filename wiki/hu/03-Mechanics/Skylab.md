@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: ce59674e3486a89b -->
+<!-- wiki-i18n source: 36c421d7b4332a9d -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -269,7 +269,7 @@ A három modul technológiái 115 Dark Mattert és 14 d 15 h kutatást kérnek a
 
 A Hajtóműmodul a Skylabodat repítő hajtóműveket tartalmazza. Az 1–5. szintje van, és minden szint eggyel több hajtóművet fogad. A hajtóművek, amelyeket beszerelsz, és az egész állomás tömege dönti el, milyen gyorsan repül (lásd: [Tömeg és sebesség](#weight-and-speed)).
 
-- **Mi illik bele**: [Engine](/wiki/06-Items/Propulsion.md) tárgyak a bennük lévő tolóegységekkel, a készletedből: egy Engine I, II vagy III. Egy Adaptive Core nem illik bele: a sebességbónusza egy hajó dolga. A hajtómű megtartja a tolóegységeit és a Kovácsműhely-bónuszait, ha újra kiveszed.
+- **Mi illik bele**: [Engine](/wiki/06-Items/Propulsion.md) tárgyak a bennük lévő tolóegységekkel, a készletedből: egy Engine I, II, III vagy IV. Egy Adaptive Core nem illik bele: a sebességbónusza egy hajó dolga. A hajtómű megtartja a tolóegységeit és a Kovácsműhely-bónuszait, ha újra kiveszed.
 - **Hogyan**: a **hajód leszállt** állapotban kell legyen, a Skylab pedig nem lehet úton. Az Univerzum ablak Hajtómű-kártyája felsorolja a szabad hajtóműveidet: húzz egyet egy szabad foglalatra, vagy kattints rá, a beszerelt hajtóműre kattintva pedig kiveheted. A kártya a tolóerőt, a tömeget, a sebességet és egy ugrás idejét is mutatja.
 - **Az úthoz kell**: az épített, bekapcsolt modul, amely nincs fejlesztés alatt, és legalább egy hajtómű van benne.
 - **Kutatás**: minden szinthez saját technológia kell, Hajtóműmodul I–V (lásd a fenti táblázatot).
@@ -403,9 +403,10 @@ Mit tesznek a hajtóművek egy olyan állomásnak, amelyen minden modul a 15. sz
 
 | Beszerelt hajtóművek | Tömeg (MU) | Tolóerő | Sebesség (egység másodpercenként) | Egy ugrás | A térképen át (14 ugrás) |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 1 Engine I (Hajtóműmodul 1. szint) | 2 289 | 5,1 | 0,13 | 1 d 7 h | 18 d 4 h |
-| 3 Engine II, mindegyikben 2 Impulse Thruster II (3. szint) | 2 321 | 92,1 | 2,38 | 1 h 45 min | 1 d |
-| 5 Engine III, mindegyikben 3 Impulse Thruster IV (5. szint) | 2 353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
+| 1 Engine I (Hajtóműmodul 1. szint) | 2 289 | 3,8 | 0,10 | 1 d 18 h | 24 d 8 h |
+| 3 Engine II, mindegyikben 2 Impulse Thruster II (3. szint) | 2 321 | 77,0 | 1,99 | 2 h 6 min | 1 d 5 h |
+| 5 Engine III, mindegyikben 3 Impulse Thruster IV (5. szint) | 2 353 | 294,4 | 7,51 | 33 min | 7 h 46 min |
+| 5 Engine IV, mindegyikben 3 Impulse Thruster V (5. szint) | 2 353 | 350,6 | 8,94 | 28 min | 6 h 32 min |
 
 A Mag 20. szintjén az állomás 16%-kal nehezebb, és a legjobb hajtóművek 32 percet vesznek igénybe egy ugráshoz és 7 h 35 percet a térképen át.
 
@@ -451,7 +452,7 @@ Csak azokat a cellákat látod, amelyeket ismersz.
 Kattints egy ismert cellára a térképen: a cella panelje megmutatja az út **előnézetét**, amelyet a szerver a Skylabod jelenlegi állapotával tervez, az **Indulás** pedig odaküldi a Skylabot. Ugrásról ugrásra repül a hajtóművei sebességével, megérkezik a cellába, és **ott vadászik, amíg másik parancsot nem adsz**. A **Visszahívás** a legrövidebb ismert úton hazaküldi a kikötőjébe.
 
 - **Az útvonal** a legkevesebb ugrásból áll olyan ismert cellákon át, amelyek nehézségét a Védelmi modulod szintje megengedi. Az azonos hosszúságú útvonalak közül egyet választ, mindig ugyanazt.
-- **Az óra** a szerveré: az érkezés indulásakor rögzül, és az út megy tovább, amikor ki vagy jelentkezve. Az útközben adott új parancs a következő cellánál lép érvénybe: az éppen tartó ugrás befejeződik.
+- **Az óra** a szerveré: az érkezés indulásakor rögzül, és az út megy tovább, amikor ki vagy jelentkezve. Az útközben adott új **Indulás** parancs a következő cellánál lép érvénybe: az éppen tartó ugrás befejeződik. A **Visszahívás** azonnal megfordítja a Skylabot: ugyanazon az úton repül vissza, amelyen jött, és pontosan annyi idő múlva ér haza, amennyit már repült (az indulás után 5 perccel visszahívva 5 perc múlva ér vissza, bármilyen hosszú is egy ugrás). Az a Skylab, amely még nem hagyta el a kikötőjét, azonnal dokkol, a már hazafelé tartó pedig megtartja az érkezését.
 - **Mi állít meg egy parancsot**: nincs Hajtóműmodul, vagy kikapcsolt, illetve fejlesztés alatt álló; nincs beszerelt hajtómű; nincs elég energia; megsemmisült Skylab; az a cella, amelyben már van; egy ismeretlen cella; a Védelmi modulod számára túl nehéz cella; nincs ismert útvonal.
 - **Úton** az Expedíció négy modulja nem kapcsolható, a Hajtóműmodul nem fejleszthető, és semmi sem szerelhető be vagy vehető ki. Útközben a cellák idegenjeivel, amelyeken áthalad, fele akkora ütemben találkozik, mint ha ott maradna.
 - **Üzenetek**: egy üzenet szól, amikor a Skylab megérkezik, amikor megsemmisül vagy megjavul, és amikor a terme megtelik, mind a négyhez pedig saját halk hang is tartozik.

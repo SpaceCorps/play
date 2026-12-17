@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d4304df92668c836 -->
+<!-- wiki-i18n source: ac6b03d9563baec7 -->
 <!-- wiki-i18n title: 부가 장비 -->
 # 부가 장비 {#extras}
 
@@ -7,12 +7,14 @@
 | 부가 장비 | 효과 | 사용 횟수 | 가격 |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I~IV** | 선체를 수리합니다. 초당 최대치의 2%, 3%, 4%, 5% | 무제한 | 5,000 / 15,000 / 35,000 크레딧, 2,000 Thulium |
+| **Repair Drone V** | 선체를 수리합니다. 초당 최대치의 6% | 무제한 | 어셈블리: Repair Drone IV로 제작 (Void-Forged) |
 | **Cloaking CPU S** | 함선을 숨깁니다 | 10 | 5,000 Thulium |
 | **Cloaking CPU M** | 함선을 숨깁니다 | 25 | 11,250 Thulium |
 | **Cloaking CPU L** | 함선을 숨깁니다 | 50 | 20,000 Thulium |
 | **P.E.T. Station I~III** | ON이면 도킹한 [P.E.T.](/wiki/03-Mechanics/Pets.md#the-station) 2, 3, 5마리가 함선에 부스트를 주고, 경험치를 얻고, 일합니다. OFF이면 그중 아무것도 하지 않습니다 | ON / OFF | 어셈블리: 연구 후 (아래 아이템 트리) |
 | **Auto-Rocket CPU** | ON이면 전투 대상에게 활성 로켓을 자동으로 발사 | ON / OFF | 어셈블리: 연구 후 (아래 아이템 트리) |
 | **Laser Optics I~V** | 장착하면 레이저 일제 사격의 명중 확률이 2, 4, 6, 8, 10포인트 올라감(장착한 것 중 가장 좋은 것만 적용) | 장착만, 전환 없음 | 어셈블리: 연구 후 (아래 아이템 트리) |
+| **Laser Optics VI** | 장착하면 레이저 일제 사격의 명중 확률이 12포인트 올라감(장착한 것 중 가장 좋은 것만 적용) | 장착만, 전환 없음 | 어셈블리: 연구 후 Laser Optics V로 제작 (Void-Forged) |
 
 Cloaking CPU는 상점에서만 판매합니다. 병합할 수 없고, 무상으로 지급되지도 않습니다. **EMP Charge**는 더 이상 부가 장비가 아닙니다. 0.4.21부터 소모품이라 로켓처럼 묶음으로 가지고 다니며 어떤 슬롯에도 장착하지 않으므로 부가 슬롯을 차지하지 않습니다([로켓](/wiki/06-Items/Rockets.md#emp-charge) 참고). 두 **Energetic Wall**도 더 이상 부가 장비가 아닙니다. 0.4.22부터 소모품이라 묶음으로 가지고 다니며 어떤 슬롯에도 장착하지 않습니다([Energetic Wall](#energetic-wall) 참고).
 
@@ -67,13 +69,15 @@ Cloaking CPU L | extra, rare | buy 20000 Thulium | /wiki/06-Items/Extras.md#cloa
 Extra Slots CPU III | extra, epic | craft 75000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 240 Ship Fragment, 25 Reinforced Hull Plate, 12 Power Core, 2 Ancient Control Unit, 6 Orvium Reinforced Plate, 4 Dark Matter Plate | /wiki/06-Items/Extras.md#extra-slots-cpus
 Jump CPU | extra, epic | craft 40000 Thulium, 900 s | research 86400 s, 86400 science, 10 Dark Matter | 200 Ship Fragment, 20 Reinforced Hull Plate, 10 Power Core, 3 Ancient Control Unit, 15 Velkonite Reinforced Plate, 10 Orvium Reinforced Plate | /wiki/06-Items/Extras.md#jump-cpu
 Organic Scanner II | extra, epic | craft 50000 Credits, 20000 Thulium, 900 s | research 7200 s, 7200 science | 1 Organic Scanner I, 2 Lurker Fang, 2 Angler Lure, 1 Leviathan Scale | /wiki/06-Items/Extras.md
+Repair Drone V | extra, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Repair Drone IV, 150 Ship Fragment, 42 Reinforced Hull Plate, 10 Power Core, 10 Dark Matter, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Extras.md#repair-drones
+Laser Optics VI | extra, eternal | craft 350000000 Credits, 3500000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Laser Optics V, 1000 Ship Fragment, 210 Reinforced Hull Plate, 120 Power Core, 56 Orvium Reinforced Plate, 100 Dark Matter, 3 Listener Shard, 20 Void Plate, 3 Abyssal Core | /wiki/06-Items/Extras.md#laser-optics
 
 P.E.T. Station I => P.E.T. Station II => P.E.T. Station III
 Cloaking CPU S -> Cloaking CPU M -> Cloaking CPU L
-Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV
+Repair Drone I -> Repair Drone II -> Repair Drone III -> Repair Drone IV => Repair Drone V
 Extra Slots CPU I -> Extra Slots CPU II -> Extra Slots CPU III
 Base CPU I -> Base CPU II
-Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V
+Laser Optics I => Laser Optics II => Laser Optics III => Laser Optics IV => Laser Optics V => Laser Optics VI
 Rocket Launcher II => Rocket Launcher III => Rocket Launcher IV => Rocket Launcher V
 Organic Scanner I => Organic Scanner II
 ```
@@ -144,6 +148,9 @@ WAL 슬롯을 누르면 **커서 위치**에, 함선에서 커서로 그은 선�
 | Laser Optics III | +6포인트 | 10시간 | 30,000 | 10분 |
 | Laser Optics IV | +8포인트 | 16시간 | 50,000 | 12.5분 |
 | Laser Optics V | +10포인트 | 24시간 | 75,000 | 15분 |
+| Laser Optics VI | +12포인트 | 72시간 | 3,500,000 | 4시간 |
+
+**Laser Optics VI**는 Void-Forged 등급입니다. 12포인트를 더하며, [Void Forging](/wiki/03-Mechanics/Research.md#tree-void-forging) 계열의 기술을 연구하면 어셈블리에서 Laser Optics V로 만들 수 있습니다. Void Plate, Abyssal Core, Listener Shard가 필요합니다.
 
 ## 연구 센터의 CPU {#research-cpus}
 

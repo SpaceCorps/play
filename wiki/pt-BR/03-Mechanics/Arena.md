@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Arena -->
 # A Arena {#the-arena}
 
@@ -8,7 +8,7 @@ A **Arena** é onde os pilotos lutam entre si em partidas que o servidor conduz 
 
 - A Arena faz parte do **jogo para computador** (o download direto e a versão da Steam); a versão web e os celulares dizem isso em uma linha.
 - Uma partida é **melhor de três rodadas**, uma vida por rodada. O primeiro lado a vencer duas rodadas vence a partida.
-- **A progressão conta em toda partida:** o Flux, a classe, o copiloto, as bifurcações, os módulos e o kit de nave do seu piloto valem para a nave que você pilota, no Treino e no Arcade como no Competitivo. A única exceção é uma partida com **build emprestado** em um torneio, em que os dois lados pilotam a mesma cópia neutra.
+- **A progressão conta em toda partida em que você pilota a sua própria nave:** o Flux, a classe, o copiloto, as bifurcações, os módulos e o kit de nave do seu piloto valem para a nave que você pilota, no Treino e no Arcade como no Competitivo. Ela não vale em uma partida com **build emprestado** em um torneio, em que os dois lados pilotam a mesma cópia neutra, nem para **bots** e **bonecos**. Na **nave padrão** de Last Ship Flying, tudo conta, menos o kit de nave. Um modo do Arcade também pode desligar a progressão: as regras dele dizem isso ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - Você pode sair de uma partida a qualquer momento, mas em uma partida classificatória isso sempre conta como derrota ([Sair](#leaving-a-match)).
 - Qualquer piloto pode **denunciar** outro piloto depois de uma partida, e a equipe lê a denúncia junto com o replay ([Denúncias e banimentos](#reports-and-bans)).
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 43de857ffcad0375 -->
+<!-- wiki-i18n source: 92ba34dcabd74a27 -->
 <!-- wiki-i18n title: Hız -->
 # Hız hesabı {#speed-calculation}
 
@@ -18,10 +18,10 @@ Takılı her motor hız üretir ve itici taşıyan her Uyarlanabilir Çekirdek d
 
 \[\text{Motor hızı} = (\text{Motorun temel hızı} + \text{İtici sabit bonusu}) \times \text{İtici çarpanı}\]
 
-- **İtici sabit bonusu**: iticilerden gelen tüm sabit hız eklemelerinin toplamı (örneğin Impulse Thruster III `+12.75` hız verir).
-- **İtici çarpanı**: o motora takılı tüm itici hız çarpanlarının çarpımı (örneğin Momentum Thruster III `1.0765` yani `+7.65%`, Impulse Thruster III `1.0255` yani `+2.55%` değerindedir). Motorun ürettiği her şeyi çarpar: kendi temel hızını ve iticilerin sabit bonuslarını. Bir Uyarlanabilir Çekirdeğin kendi temel hızı yoktur; iticilerinin sabit bonusları yine de aynı şekilde çarpılır.
+- **İtici sabit bonusu**: iticilerden gelen tüm sabit hız eklemelerinin toplamı (örneğin Impulse Thruster III `+11.688` hız verir).
+- **İtici çarpanı**: o motora takılı tüm itici hız çarpanlarının çarpımı (örneğin Momentum Thruster III `1.06473` yani `+6.47%`, Impulse Thruster III `1.02231` yani `+2.23%` değerindedir). Motorun ürettiği her şeyi çarpar: kendi temel hızını ve iticilerin sabit bonuslarını. Bir Uyarlanabilir Çekirdeğin kendi temel hızı yoktur; iticilerinin sabit bonusları yine de aynı şekilde çarpılır.
 
-Üç Momentum Thruster IV (`+11.135`, `1.0935`) takılı bir Engine III (temel hız 15) (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3 üretir; üç Impulse Thruster IV (`+14.025`, `1.02975`) ile (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3 üretir. Bir iticinin çarpanındaki Demirhane bonusu, 1’in üstündeki kısmı büyütür: `1.0935` üzerinde +%15, `1.1075` yapar.
+Üç Momentum Thruster V (`+11.135`, `1.0935`) takılı bir Engine IV (temel hız 15) (15 + 3 x 11,135) x 1,0935 x 1,0935 x 1,0935 = 63,3 üretir; üç Impulse Thruster V (`+14.025`, `1.02975`) ile (15 + 3 x 14,025) x 1,02975 x 1,02975 x 1,02975 = 62,3 üretir. Bir iticinin çarpanındaki Demirhane bonusu, 1’in üstündeki kısmı büyütür: `1.0935` üzerinde +%15, `1.1075` yapar.
 
 ### 2. Azalan getiri (marjinal verimlilik) {#2-diminishing-returns-marginal-efficiency-}
 
@@ -41,7 +41,7 @@ Ayrıca motor hızı, yuvasının verimliliğiyle çarpılır (Çekirdek: %100, 
 
 Toplam hız bonusu yüzdesi, takılı motorlardan (ve hibritlerden) gelen tüm hız bonuslarının toplamından, takılı kalkanların cezalarının çıkarılmasıyla bulunur:
 
-- **Motor hız bonusu**: motorlar olumlu hız yüzdeleri ekler (örneğin Engine III `+4%` ekler).
+- **Motor hız bonusu**: motorlar olumlu hız yüzdeleri ekler (örneğin Engine III `+3.2%` ekler).
 - **Kalkan hız cezası**: ağır kalkanlar geminin ağırlığını artırır ve olumsuz hız yüzdeleri ekler (örneğin Heavy Shield Core `-5%` hız ekler).
 - **Yuva ölçeklemesi**: bu yüzde bonusları ve cezaları da eşyanın takıldığı yuvanın verimliliğiyle ölçeklenir. Dronlarından birindeki bir kalkan, seni bir çekirdek yuvasındaki kalkan gibi yavaşlatır.
 - **Sıfırın altına inmez**: kaç kalkan taşırsan taşı, hızın 0’ın altına düşmez.

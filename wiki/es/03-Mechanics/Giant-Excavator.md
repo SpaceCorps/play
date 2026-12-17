@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d7154b35dd9c47fc -->
+<!-- wiki-i18n source: 77f405e02d51a789 -->
 <!-- wiki-i18n title: Excavadora gigante -->
 # Excavadora gigante {#giant-excavator}
 
@@ -97,7 +97,7 @@ Una tanda atrae a los **Slumbering Voids**, cazadores de la civilización perdid
 
 <!-- excavator-voids:end -->
 
-- **Un Void es un cañón de cristal.** Su escudo es grande, pero absorbe el {{guide:vitals.absorbance@Slumbering Void}} de un impacto, así que el casco que hay detrás cae tras unas pocas veces su tamaño en daño, y mucho antes con penetración de escudo. Cuatro pilotos sin penetración de escudo, o dos con una buena configuración, aguantan una tanda en Alpha; Beta y Gamma necesitan grupos mayores, como con cualquier alienígena.
+- **Un Void es un cañón de cristal.** Su escudo es grande, pero absorbe el {{guide:vitals.absorbance@Slumbering Void}} de un impacto, así que el casco que hay detrás cae tras unas pocas veces su tamaño en daño, y mucho antes con penetración de escudo. Cinco pilotos sin penetración de escudo, o dos con una buena configuración, aguantan una tanda en Alpha; Beta y Gamma necesitan grupos mayores, como con cualquier alienígena.
 - **Un camuflaje no defiende el lugar.** Los Voids no ven las naves camufladas, así que un piloto que se esconde no los aparta de la excavadora; y un piloto que se refugia en un anillo de puerta no puede ser alcanzado y tampoco cuenta.
 - **Cada Void paga,** según el daño que le causaste, y suelta una caja ([cómo paga el derribo de un jefe](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Sus derribos suman a tus puntos PvE de rango como los de una nave de enjambre.
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Arena -->
 # Arena {#the-arena}
 
@@ -8,7 +8,7 @@
 
 - Arena, **masaüstü oyunun** (doğrudan indirme ve Steam sürümü) bir parçasıdır; web sürümü ve telefonlar bunu tek satırda söyler.
 - Bir maç **üç turun en iyisidir**, tur başına bir can. İlk iki turu kazanan taraf maçı kazanır.
-- **İlerleme her maçta geçerlidir:** pilotunun Flux'ı, sınıfı, yardımcı pilotu, dalları, modülleri ve gemi kiti uçurduğun gemiye işler; Antrenmanda ve Arcade'de de Rekabetçi'de olduğu gibi. Tek istisna, bir turnuvadaki **ödünç build** maçıdır: iki taraf da aynı tarafsız kopyayı uçurur.
+- **İlerleme, kendi geminle uçtuğun her maçta geçerlidir:** pilotunun Flux'ı, sınıfı, yardımcı pilotu, dalları, modülleri ve gemi kiti uçurduğun gemiye işler; Antrenmanda ve Arcade'de de Rekabetçi'de olduğu gibi. Bir turnuvadaki **ödünç build** maçında (iki taraf da aynı tarafsız kopyayı uçurur) ve **botlar** ile **kuklalar** için geçerli değildir. Last Ship Flying'in **standart gemisinde** gemi kiti dışındaki her şey sayılır. Bir Arcade modu ilerlemeyi kapatabilir de: kuralları bunu söyler ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - Bir maçtan istediğin zaman çıkabilirsin, ama dereceli maçta bu her zaman yenilgi sayılır ([Ayrılmak](#leaving-a-match)).
 - Her pilot bir maçtan sonra başka bir pilotu **bildirebilir** ve ekip bildirimi tekrarla birlikte okur ([Bildirimler ve yasaklar](#reports-and-bans)).
 

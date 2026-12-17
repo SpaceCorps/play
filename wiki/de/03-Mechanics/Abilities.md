@@ -104,14 +104,16 @@ Die Stärke einer Fähigkeit ist ein **Anteil an einem Wert deines eigenen Schif
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | stellt 18 % deines maximalen Schilds wieder her | 10 s | 120 s | 38 | 8,3 % |
 | **Shield Surge** | II | Basic Shield Core | stellt 36 % deines maximalen Schilds wieder her | 10 s | 105 s | 38 | 9,5 % |
-| **Shield Surge** | III | Heavy Shield Core | stellt 60 % deines maximalen Schilds wieder her | 10 s | 90 s | 38 | 11,1 % |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | stellt 60 % deines maximalen Schilds wieder her | 10 s | 90 s | 38 | 11,1 % |
 | **Afterburner** | I | Engine I | +20 % Tempo | 15 s | 120 s | 28 | 12,5 % |
 | **Afterburner** | II | Engine II | +30 % Tempo | 15 s | 105 s | 28 | 14,3 % |
 | **Afterburner** | III | Engine III | +40 % Tempo | 15 s | 90 s | 28 | 16,7 % |
+| **Afterburner** | IV | Engine IV | +50 % Tempo | 15 s | 90 s | 28 | 16,7 % |
 | **Emergency Repair** | I | Repair Drone I | heilt 12 % deiner maximalen Hülle | 10 s | 120 s | 38 | 8,3 % |
 | **Emergency Repair** | II | Repair Drone II | heilt 15 % deiner maximalen Hülle | 10 s | 105 s | 38 | 9,5 % |
 | **Emergency Repair** | III | Repair Drone III | heilt 19,2 % deiner maximalen Hülle | 10 s | 90 s | 38 | 11,1 % |
 | **Emergency Repair** | IV | Repair Drone IV | heilt 24 % deiner maximalen Hülle | 10 s | 75 s | 38 | 13,3 % |
+| **Emergency Repair** | V | Repair Drone V | heilt 28,8 % deiner maximalen Hülle | 10 s | 60 s | 38 | 16,7 % |
 
 Mehrere Module einer Art in einer Konfiguration: Das mit dem niedrigsten Rang bestimmt Stärke und Abklingzeit wie oben, jedes weitere fügt 50 % davon hinzu.
 

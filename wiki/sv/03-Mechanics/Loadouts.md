@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 65d903e18d0a88d4 -->
+<!-- wiki-i18n source: 7584df9f01f45c56 -->
 <!-- wiki-i18n title: Utrustningar -->
 # Utrustningar {#loadouts}
 
@@ -30,7 +30,7 @@ Inventariet har **brickor** för att filtrera efter det: **Alla**, **Låsta**, *
 
 ## Styrka {#power}
 
-Varje utrustning visar sin **Styrka**: hur stark uppsättningen är i en strid, beräknad av servern utifrån verklig skada, sköld, skrov och fart med smidesnivåer och förtrollningar. **Intervallet** (**Tidig**, **Mellan** eller **Sen**) är spannet den hamnar i. Turneringar kan begränsa Styrkeintervallet ([Turneringar](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Tävling har ingen utrustningsgräns.
+Varje utrustning visar sin **Styrka**: hur stark uppsättningen är i en strid, beräknad av servern utifrån verklig skada, sköld, skrov och fart med smidesnivåer och förtrollningar. **Din progression räknas också:** pilotfärdigheter, klass, andrepilot, grenar och modulerna i skeppstypens rutnät ändrar de här talen, så samma föremål kan hamna i ett högre intervall hos en pilot som har kommit längre. Skeppssatsen, Flux och förmågor räknas inte med i Styrkan. **Intervallet** (**Tidig**, **Mellan** eller **Sen**) är spannet den hamnar i. Turneringar kan begränsa Styrkeintervallet ([Turneringar](/wiki/03-Mechanics/Tournaments.md#gear-rules)); Tävling har ingen utrustningsgräns.
 
 ## Efter en wipe {#after-a-wipe}
 

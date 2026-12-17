@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 115842cfacf12619 -->
+<!-- wiki-i18n source: 1f37c402bccfda87 -->
 <!-- wiki-i18n title: 总览 -->
 # 物品总览 {#items-overview}
 
@@ -23,38 +23,49 @@
 
 锁定的卡片上有一个**打开研究**按钮，点击后会打开你 Skylab 的研究视图，并选中那项科技。卡片仍会显示材料和价格，所以你可以提前规划，锁定的配方在各自分类里排在最后。Extra Slots CPU 还要等它的前一级：Extra Slots CPU II 的卡片会让你先安装 Extra Slots CPU I，III 的卡片则要求 II。
 
-顶级的激光增幅器、II 至 IV 阶的护盾电池和推进器、II 至 III 阶的引擎和自适应核心，以及 Heavy Shield Core，都不在商店出售。你要在装配站中，用低一级的部件（Heavy Shield Core 用 Basic Shield Core，Engine III 用 Engine II，Adaptive Core II 用 Adaptive Core I，Impulse Thruster III 用 Impulse Thruster II）、一些 Thulium、外星人的掉落物和板（来自你 Skylab 锻造厂的 Velkonite 强化板，最后一阶还要 4 块 Dark Matter Plate）来制作每一件。该部件必须是物品栏中未使用的：请先把它从你的舰船上取下，并从所在的激光、护盾、引擎或自适应核心中取出（护盾、引擎或自适应核心自身不能带有电池或推进器），再从运输储藏库中取出。**新物品沿用被消耗部件的[附魔](/wiki/06-Items/Overview.md#item-enchants)等级和加成**（有两项加成的共鸣·Damage Amp III 制成带有相同两项加成的共鸣·Damage Amp IV）。使用哪一件副本由你决定：当你的副本各不相同时，装配站的配方卡片会把它们列出来，使用高于标准等级的副本前会先询问。如果你没有选择，附魔等级最低的会先被使用，所以你等级最高的副本会留下（同一等级的副本中最旧的先用，无论它们的加成如何）。完整规则见[锻造炉](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)页面。
+顶级的激光增幅器、II 至 V 阶的护盾电池和推进器、II 至 IV 阶的引擎和自适应核心，以及 Heavy Shield Core，都不在商店出售。你要在装配站中，用低一级的部件（Heavy Shield Core 用 Basic Shield Core，Engine III 用 Engine II，Adaptive Core II 用 Adaptive Core I，Impulse Thruster III 用 Impulse Thruster II）、一些 Thulium、外星人的掉落物和板（来自你 Skylab 锻造厂的 Velkonite 强化板，最后一阶还要 4 块 Dark Matter Plate）来制作每一件。该部件必须是物品栏中未使用的：请先把它从你的舰船上取下，并从所在的激光、护盾、引擎或自适应核心中取出（护盾、引擎或自适应核心自身不能带有电池或推进器），再从运输储藏库中取出。**新物品沿用被消耗部件的[附魔](/wiki/06-Items/Overview.md#item-enchants)等级和加成**（有两项加成的共鸣·Damage Amp III 制成带有相同两项加成的共鸣·Damage Amp IV）。使用哪一件副本由你决定：当你的副本各不相同时，装配站的配方卡片会把它们列出来，使用高于标准等级的副本前会先询问。如果你没有选择，附魔等级最低的会先被使用，所以你等级最高的副本会留下（同一等级的副本中最旧的先用，无论它们的加成如何）。完整规则见[锻造炉](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)页面。
 
 | 升级 | 消耗 | Thulium | 材料 | 用时 |
 | :--- | :--- | :---: | :--- | :---: |
 | **Damage Amp II** | 1 个 Damage Amp I | 500 | 20 个 Cataclysite、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate | 60 秒 |
 | **Damage Amp III** | 1 个 Damage Amp II | 2,000 | 20 个 Cataclysite、2 个 Power Core、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate | 60 秒 |
 | **Damage Amp IV** | 1 个 Damage Amp III | 2,400 | 30 个 Cataclysite、1 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 60 秒 |
+| **Damage Amp V** | 1 个 Damage Amp IV | 70,000 | 3 块 Void Plate、2 个 Angler Lure、15 个 Dark Matter、100 个 Ship Fragment、28 块 Reinforced Hull Plate、100 个 Cataclysite | 3600 秒 |
 | **Crit Amp II** | 1 个 Crit Amp I | 500 | 20 个 Cataclysite、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate | 60 秒 |
 | **Crit Amp III** | 1 个 Crit Amp II | 2,000 | 20 个 Cataclysite、2 个 Power Core、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate | 60 秒 |
 | **Crit Amp IV** | 1 个 Crit Amp III | 2,400 | 30 个 Cataclysite、1 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 60 秒 |
+| **Crit Amp V** | 1 个 Crit Amp IV | 70,000 | 3 块 Void Plate、2 个 Angler Lure、15 个 Dark Matter、100 个 Ship Fragment、28 块 Reinforced Hull Plate、100 个 Cataclysite | 3600 秒 |
 | **Penetration Amp II** | 1 个 Penetration Amp I | 500 | 20 个 Daraxium、20 个 Cataclysite、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate | 60 秒 |
 | **Penetration Amp III** | 1 个 Penetration Amp II | 2,000 | 30 个 Nyxite、20 个 Cataclysite、2 个 Power Core、50 个 Ship Fragment、2 块 Velkonite Reinforced Plate | 60 秒 |
 | **Penetration Amp IV** | 1 个 Penetration Amp III | 2,400 | 40 个 Quorvium、30 个 Cataclysite、1 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Penetration Amp V** | 1 个 Penetration Amp IV | 70,000 | 3 块 Void Plate、2 个 Angler Lure、15 个 Dark Matter、100 个 Ship Fragment、28 块 Reinforced Hull Plate、60 个 Cataclysite、100 个 Quorvium | 3600 秒 |
 | **Capacity Shield Cell II** | 1 个 Capacity Shield Cell I | 2,000 | 20 个 Cataclysite、8 块 Reinforced Hull Plate、50 个 Ship Fragment、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Capacity Shield Cell III** | 1 个 Capacity Shield Cell II | 3,000 | 25 个 Cataclysite、10 块 Reinforced Hull Plate、50 个 Ship Fragment、2 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Capacity Shield Cell IV** | 1 个 Capacity Shield Cell III | 5,000 | 30 个 Cataclysite、12 块 Reinforced Hull Plate、2 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Capacity Shield Cell V** | 1 个 Capacity Shield Cell IV | 140,000 | 4 块 Void Plate、1 个 Abyssal Core、4 个 Revenant Ash、20 个 Dark Matter、150 个 Ship Fragment、56 块 Reinforced Hull Plate、12 个 Power Core、80 个 Cataclysite | 3600 秒 |
 | **Absorption Shield Cell II** | 1 个 Absorption Shield Cell I | 2,000 | 20 个 Cataclysite、8 块 Reinforced Hull Plate、50 个 Ship Fragment、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Absorption Shield Cell III** | 1 个 Absorption Shield Cell II | 3,000 | 25 个 Cataclysite、10 块 Reinforced Hull Plate、50 个 Ship Fragment、2 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Absorption Shield Cell IV** | 1 个 Absorption Shield Cell III | 5,000 | 30 个 Cataclysite、12 块 Reinforced Hull Plate、2 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Absorption Shield Cell V** | 1 个 Absorption Shield Cell IV | 140,000 | 4 块 Void Plate、1 个 Abyssal Core、4 个 Revenant Ash、20 个 Dark Matter、150 个 Ship Fragment、56 块 Reinforced Hull Plate、12 个 Power Core、80 个 Cataclysite | 3600 秒 |
 | **Impulse Thruster II** | 1 个 Impulse Thruster I | 2,000 | 60 个 Ship Fragment、1 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Impulse Thruster III** | 1 个 Impulse Thruster II | 3,000 | 80 个 Ship Fragment、4 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Impulse Thruster IV** | 1 个 Impulse Thruster III | 4,000 | 110 个 Ship Fragment、5 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Impulse Thruster V** | 1 个 Impulse Thruster IV | 90,000 | 3 块 Void Plate、1 个 Abyssal Core、2 个 Shade Mask、15 个 Dark Matter、200 个 Ship Fragment、28 块 Reinforced Hull Plate、16 个 Power Core | 3600 秒 |
 | **Momentum Thruster II** | 1 个 Momentum Thruster I | 2,000 | 60 个 Ship Fragment、1 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Momentum Thruster III** | 1 个 Momentum Thruster II | 3,000 | 80 个 Ship Fragment、4 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Momentum Thruster IV** | 1 个 Momentum Thruster III | 4,000 | 110 个 Ship Fragment、5 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Momentum Thruster V** | 1 个 Momentum Thruster IV | 90,000 | 3 块 Void Plate、1 个 Abyssal Core、2 个 Shade Mask、15 个 Dark Matter、200 个 Ship Fragment、28 块 Reinforced Hull Plate、16 个 Power Core | 3600 秒 |
 | **Heavy Shield Core** | 1 个 Basic Shield Core | 4,000 | 30 个 Cataclysite、12 块 Reinforced Hull Plate、2 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Void Aegis Core** | 1 个 Heavy Shield Core | 180,000 | 6 块 Void Plate、1 个 Abyssal Core、5 个 Revenant Ash、30 个 Dark Matter、300 个 Ship Fragment、84 块 Reinforced Hull Plate、20 个 Power Core、100 个 Cataclysite | 7200 秒 |
 | **Engine II** | 1 个 Engine I | 2,000 | 60 个 Ship Fragment、1 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Engine III** | 1 个 Engine II | 4,000 | 110 个 Ship Fragment、5 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Engine IV** | 1 个 Engine III | 180,000 | 6 块 Void Plate、1 个 Abyssal Core、3 个 Lurker Fang、30 个 Dark Matter、300 个 Ship Fragment、56 块 Reinforced Hull Plate、30 个 Power Core | 7200 秒 |
 | **Adaptive Core II** | 1 个 Adaptive Core I | 2,000 | 60 个 Ship Fragment、1 个 Power Core、4 块 Velkonite Reinforced Plate | 60 秒 |
 | **Adaptive Core III** | 1 个 Adaptive Core II | 4,000 | 110 个 Ship Fragment、5 个 Power Core、1 个 Ancient Control Unit、4 块 Dark Matter Plate | 90 秒 |
+| **Adaptive Core IV** | 1 个 Adaptive Core III | 140,000 | 4 块 Void Plate、1 个 Abyssal Core、2 个 Shade Mask、20 个 Dark Matter、200 个 Ship Fragment、42 块 Reinforced Hull Plate、20 个 Power Core | 3600 秒 |
 | **Hull Plating II** | 1 个 Hull Plating I | 2,500 | 150 个 Ship Fragment、20 个 Reinforced Hull Plate、6 个 Power Core、5 块 Dark Matter Plate | 300 秒 |
 | **Hull Plating III** | 1 个 Hull Plating II | 4,000 | 300 个 Ship Fragment、40 个 Reinforced Hull Plate、12 个 Power Core、1 个 Ancient Control Unit、8 块 Dark Matter Plate | 600 秒 |
+| **Hull Plating IV** | 1 个 Hull Plating III | 90,000 | 5 块 Void Plate、1 个 Abyssal Core、2 个 Leviathan Scale、20 个 Dark Matter、400 个 Ship Fragment、140 块 Reinforced Hull Plate、30 个 Power Core | 7200 秒 |
 
 平均每架 Goombah 掉落 4 个 Cataclysite、3.25 个 Ship Fragment、0.6 块 Reinforced Hull Plate 和 0.25 个 Power Core，所以制作一个 Damage Amp IV 或 Crit Amp IV 所需的掉落物大约要击毁 8 架 Goombah，电池 II 阶约 16 架、III 阶约 17 架、IV 阶约 20 架，Heavy Shield Core 约 20 架，推进器 II 阶约 19 架、III 阶约 25 架、IV 阶约 34 架，Engine II 或 Adaptive Core II 约 19 架，Engine III 或 Adaptive Core III 约 34 架。每架 Bulwark 掉落 2 个 Cataclysite、2 个 Ship Fragment 和 0.3 块 Reinforced Hull Plate，但不掉落 Power Core。II 阶或 III 阶的 Damage Amp 或 Crit Amp 大约要击毁 16 架 Goombah，Penetration Amp 也一样，只是它的 40 个 Quorvium 约需 14 架（Daraxium 和 Nyxite 由 Seeker、Phantasm 和 Bulwark 掉落）。
 
@@ -96,7 +107,7 @@
 | 5. **升华** | 4 | +9% 至 +15% | 0.01% |
 
 - 商店物品始终是标准等级。你在装配站制造的装备会在你领取时随机得到一个等级（见几率一列）。在此之上，等级可以在[锻造炉](/wiki/06-Items/Forge.md)中逐级提升；另一种途径是装配站的模块升级（Damage Amp IV、Crit Amp IV、II 至 IV 阶的护盾电池和推进器、Heavy Shield Core、Engine II 和 III、Adaptive Core II 和 III、Quantum Laser III、Starfire-III、Helios Beam），它们沿用制作它们所用部件的等级。
-- 一件物品承载的加成数量永远不会超过它拥有的属性数：护盾核心有四项，激光有三项，引擎、Momentum Thruster 或自适应核心有两项，Impulse Thruster、Crit Amp I、Repair Drone 或船体装甲有一项（Impulse Thruster 只有固定速度可以强化：锻造炉不会给它 x1.017 到 x1.03 的倍率附加加成，那几乎不值什么），更高级的暴击增幅器有两项，伤害增幅器和护盾电池有三项。该等级的实际上限是这两个数字中较小的一个。Penetration Amp 只有一项属性，所以只带一条加成。
+- 一件物品承载的加成数量永远不会超过它拥有的属性数：护盾核心有四项，激光有三项，引擎、Momentum Thruster 或自适应核心有两项，Impulse Thruster、Crit Amp I、Repair Drone 或船体装甲有一项（Impulse Thruster 只有固定速度可以强化：锻造炉不会给它 x1.015 到 x1.03 的倍率附加加成，那几乎不值什么），更高级的暴击增幅器有两项，伤害增幅器和护盾电池有三项。该等级的实际上限是这两个数字中较小的一个。Penetration Amp 只有一项属性，所以只带一条加成。
 - [锻造炉](/wiki/06-Items/Forge.md#buffs-by-tier)的每一步都一定成功，并会唤醒物品上的一个插槽，所以一个等级最多容纳这么多项加成（共鸣等级的物品有两个插槽）；用 Echo Shard 调谐插槽后，或者在每一步以 25% 的几率免费得到后，加成才会放进去。
 - **射程**加成在任何等级都不会超过 +5%。
 - 与更高一级的物品相比，加成始终很小：加满的 Quantum Laser I 造成的伤害，仍然低于一把普通的 Quantum Laser II。

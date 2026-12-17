@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 06046aa711751ee3 -->
+<!-- wiki-i18n source: 003f6eff816ed0da -->
 <!-- wiki-i18n title: Tournois -->
 # Tournois {#tournaments}
 
@@ -25,7 +25,7 @@ Un tournoi passe par **À venir, Inscriptions ouvertes, Check-in, En cours** et 
 
 Chaque tournoi (et chacune de ses parties) a une règle sur ce que vous pilotez :
 
-- **Votre propre vaisseau et votre équipement**, une copie comme dans tout match. La règle peut ajouter une **tranche de Puissance** (Début, Milieu ou Fin : un vaisseau à la limite de la tranche ou au-dessus ne peut pas entrer, un plus faible le peut), des **objets interdits** et un **plafond de palier de forge**. La vérification se fait à l’inscription, au check-in et au début de chaque match.
+- **Votre propre vaisseau et votre équipement**, une copie comme dans tout match. La règle peut ajouter une **tranche de Puissance** (Début, Milieu ou Fin : un vaisseau à la limite de la tranche ou au-dessus ne peut pas entrer, un plus faible le peut ; la Puissance compte aussi votre progression, donc un vaisseau peut dépasser une limite que son équipement seul respecte), des **objets interdits** et un **plafond de palier de forge**. La vérification se fait à l’inscription, au check-in et au début de chaque match.
 - **Un build prêté.** Le serveur fait une copie temporaire d’un **build de la Bibliothèque de builds** ([Builds](/wiki/01-General/Recipe-Book.md)). Il n’a pas de propriétaire, n’arrive jamais dans votre hangar, ne consomme rien de ce qui est à vous et il est le même pour les deux camps. Le build est **fixe** (un build, piloté par les deux), **attribué** par le serveur ou choisi par **pick and ban**.
 - Les événements **mixtes** changent la règle d’une partie à l’autre.
 

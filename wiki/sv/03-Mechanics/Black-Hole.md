@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b637c119d6a58446 -->
+<!-- wiki-i18n source: cabd19a22e88e584 -->
 <!-- wiki-i18n title: Svart hål -->
 # Det svarta hålet {#the-black-hole}
 
@@ -101,20 +101,20 @@ Din **punkt utan återvändo** är avståndet där dragningen är lika stark som
 
 | Skepp (grundutrustning) | Fart | Punkt utan återvändo |
 | :--- | ---: | ---: |
-| Ironclad | 119 | 1 808 |
-| Protos | 204 | 1 380 |
-| Wraith | 235 | 1 189 |
-| Kitefin | 242 | 1 143 |
-| Nomad | 260 | 1 014 |
-| Ostirion | 281 | 912 |
-| Paragon | 293 | 894 |
-| Storm | 380 | 793 |
+| Ironclad | 113 | 1 861 |
+| Protos | 200 | 1 401 |
+| Wraith | 227 | 1 247 |
+| Kitefin | 236 | 1 187 |
+| Nomad | 254 | 1 058 |
+| Ostirion | 274 | 922 |
+| Paragon | 286 | 904 |
+| Storm | 371 | 803 |
 
 En skeppsdesign ändrar farten hos sitt skepp, och därmed dess punkt utan återvändo: en DUMA är långsammare än en Ironclad, en NOTSUM snabbare än en Storm.
 
 Ett skepp som är snabbare än 272 enheter i sekunden (en utrustning byggd för fart, eller en Wraith med grundutrustning och en pågående Afterburner) har sin punkt utan återvändo kvar där den alltid låg: vid fart 300 är den 885, vid 432 är den 747.
 
-Bygg för fart så kan du ta dig ut från djupare; lasta på tunga sköldar så kan du inte (en Ironclad, det långsammaste skeppet, med en Heavy Shield Core i alla sina 14 platser flyger med fart 42,5, med punkten utan återvändo vid ungefär 2 550). Bara ett fartutbrott kan vända ett skepp som just kommit innanför sin punkt utan återvändo: en pågående [Afterburner](/wiki/03-Mechanics/Abilities.md) räknas, och flyttar punkten utan återvändo djupare så länge den varar (femton sekunder med en motor, 22,5 med två, trettio med tre; Afterburner III flyttar punkten för en Protos med grundutrustning från 1 431 till 928 och för en Wraith med grundutrustning från 1 189 till 847). Ingenting tar sig ut inifrån ungefär 410 enheter, inte ens ett skepp byggt för fart med varje fartvärde förtrollat till max och det starkaste fartutbrottet igång (en Afterburner III förtrollad till taket, x1,46); ett oförtrollat skepp byggt för fart (Engine III med tre Momentum Thruster IV vardera och Adaptive Core III med tre Impulse Thruster IV vardera), med en Afterburner III, tar sig i bästa fall ut från utanför 453.
+Bygg för fart så kan du ta dig ut från djupare; lasta på tunga sköldar så kan du inte (en Ironclad, det långsammaste skeppet, med en Heavy Shield Core i alla sina 14 platser flyger med fart 42,5, med punkten utan återvändo vid ungefär 2 550). Bara ett fartutbrott kan vända ett skepp som just kommit innanför sin punkt utan återvändo: en pågående [Afterburner](/wiki/03-Mechanics/Abilities.md) räknas, och flyttar punkten utan återvändo djupare så länge den varar (femton sekunder med en motor, 22,5 med två, trettio med tre; Afterburner III flyttar punkten för en Protos med grundutrustning från 1 401 till 913 och för en Wraith med grundutrustning från 1 247 till 861). Ingenting tar sig ut inifrån ungefär 380 enheter, inte ens ett skepp byggt för fart med varje fartvärde förtrollat till max och det starkaste fartutbrottet igång (en Afterburner IV förtrollad till taket, x1,575); ett oförtrollat skepp byggt för fart (Engine IV med tre Momentum Thruster V vardera och Adaptive Core IV med tre Impulse Thruster V vardera), med en Afterburner IV, tar sig i bästa fall ut från utanför 411.
 
 Fallet från punkten utan återvändo börjar långsamt: ett skepp som ligger några enheter innanför den dras in på tjugo sekunder eller mer, även med full kraft, och sedan allt snabbare. Dragningen är ingen flygning: den räknas inte som flugen sträcka.
 
@@ -165,4 +165,4 @@ Hålet ger tillbaka **Dark Matter** för en **N.I.K.E.**-raket som når det. En 
 - **Hur många.** En karta rymmer högst 52 lådor med Dark Matter; en ny knuffar ut den äldsta av dem, och aldrig någon annan sorts låda. [Resource Magnet Booster](/wiki/03-Mechanics/Cargo.md) lägger inget till Dark Matter.
 - **Vad du ser.** När en N.I.K.E. korsar horisonten sträcks den ut in i hålet, rymden krusar sig ut från där den gick in, och skivan och fotonringen blossar upp i ungefär en och en halv sekund (en tredjedel av det, med hälften av ljuset, under **Minska rörelser**). Ett ögonblick senare kommer lådorna ut ur hålet och driver till sina platser vid randen: var och en är ett violettsvart klot med en ljus kant och gnistor, lätt att se på långt håll, och med titeln **Dark Matter** när du håller pekaren över den. Dina visar sekunderna du har kvar över dem, och syns på minikartan som ett litet violett märke, liksom för din klan; andra piloters lådor syns på minikartan först när deras minut är slut.
 - **Vad du hör.** Hålet ger ifrån sig ett mjukt, lågt ljud när det gör Dark Matter: först ett andetag som dras in, sedan två kalla klockton när den första lådan kommer ut. Du hör det för dina egna N.I.K.E.-raketer var du än är på kartan, och för en annan pilots när dess lådor kommer ut inom 3 200 enheter från ditt skepp, svagare ju längre bort de är. Hur många N.I.K.E.-raketer som än flyger låter det högst en gång på tre sekunder, och det följer volymen för **Ljudeffekter**.
-- **Vad den är till för.** Monteringen pressar 5 Dark Matter med en Velkonite Reinforced Plate och en Orvium Reinforced Plate till en **Dark Matter Plate**, och [Smedjan](/wiki/06-Items/Forge.md) kräver två av dem för att höja ett föremål från Resonant till Strålande och igen från Strålande till Uppstigen: tio Dark Matter per steg. Sista nivån i varje uppgraderingskedja kräver 4 plattor, 20 Dark Matter per del, och minst en Ancient Control Unit: Amp, sköldceller och styrraketer av nivå IV, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III och Base CPU II. Skylabs [forskningscentrum](/wiki/03-Mechanics/Research.md#dark-matter) behöver också Dark Matter: 10 för var och en av de 22 teknologierna högst upp i trädet, 220 sammanlagt, tillagda i cenfyrat innan forskningen börjar. Drönarformationerna kräver också Dark Matter, 5, 13 eller 20 efter styrka: 189 till, 409 sammanlagt. De två forskningarna för Hull Plating kräver 65 till, och skeppsdesignerna och pansarplatserna 490 ([Forskning](/wiki/03-Mechanics/Research.md#ship-technologies)). Nivåerna i Skylabs motor-, försvars- och radarmodul kräver 115 till ([Forskning](/wiki/03-Mechanics/Research.md#module-technologies)). En Helios Beam med sina tre Amp av nivå IV rymmer 100 Dark Matter, och en Wraith som bara bär delar av sista nivån 1 540 ([Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).
+- **Vad den är till för.** Monteringen pressar 5 Dark Matter med en Velkonite Reinforced Plate och en Orvium Reinforced Plate till en **Dark Matter Plate**, och [Smedjan](/wiki/06-Items/Forge.md) kräver två av dem för att höja ett föremål från Resonant till Strålande och igen från Strålande till Uppstigen: tio Dark Matter per steg. Sista nivån i varje uppgraderingskedja kräver 4 plattor, 20 Dark Matter per del, och minst en Ancient Control Unit: Amp, sköldceller och styrraketer av nivå IV, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III och Base CPU II. Skylabs [forskningscentrum](/wiki/03-Mechanics/Research.md#dark-matter) behöver också Dark Matter: 10 för var och en av de 43 teknologierna högst upp i trädet, 430 sammanlagt, tillagda i cenfyrat innan forskningen börjar. Drönarformationerna kräver också Dark Matter, 5, 13 eller 20 efter styrka: 189 till, 619 sammanlagt. De två forskningarna för Hull Plating kräver 65 till, och skeppsdesignerna och pansarplatserna 490 ([Forskning](/wiki/03-Mechanics/Research.md#ship-technologies)). Nivåerna i Skylabs motor-, försvars- och radarmodul kräver 115 till ([Forskning](/wiki/03-Mechanics/Research.md#module-technologies)). En Helios Beam med sina tre Amp av nivå IV rymmer 100 Dark Matter, och en Wraith som bara bär delar av sista nivån 1 540 ([Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md#what-the-last-tier-asks-for)).

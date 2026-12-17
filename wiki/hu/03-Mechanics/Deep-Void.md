@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ A Static forrása: egy hatalmas kristályfül a **Throat**-ban, az élő kristá
 - **Soha nem vadászik, és nincs saját lézere.** Hallgat. Minden lézersorozat és rakéta, amelyet a hallótávolságán belül lősz ki, ami messze túlér a lézereid hatótávján, egy **Lármát** ad hozzád; a Félelem-sáv alatti sáv mutatja a halmaid számát.
 - **{{guide:behaviour.ability:noise.stacks@The Listener}} Lármánál kiválaszthat.** Egyszerre egy pilótát: egy rövid jelzés, aztán egy nehéz sugár. A sugár megszakad, ha igazi fényt, biztonságos helyet vagy álcát érsz el, fal kerül közéd és közé, kirepülsz a hatótávjából, vagy sötéten repülsz; az már sötéten repülő pilótát nem választja ki. Egy választás után néhány másodpercet vár a következőig, a kiválasztott pilóta pedig nulláról kezdi újra.
 - **A csend törli.** {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} másodpercig sötéten repülni lövés nélkül törli a Lármádat. A legénység felváltva lármázik.
-- A teste széles: a lézerek belülről is elérik, mert a hatótávot a közepéig számítják.
+- A teste széles: a lézereid hatótávját a széléig számítják, nem a közepéig.
 - {{guide:vitals.respawn@The Listener}} múlva tér vissza a halála után. A ládáját egyszer dobják, és elosztják azok közt a pilóták közt, akiknek a lelövése fizet; egy **Void Coordinates** van benne. A lelövésében való részvétel az Elveszett Expedíció 10. lépése.
 
 ### A Dormant-raj látogatása {#the-dormant-swarms-visit}

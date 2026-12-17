@@ -102,14 +102,16 @@ The strength of an ability is a **share of your own ship's number** (max shield,
 | :--- | :---: | :--- | :--- | --: | --: | --: | --: |
 | **Shield Surge** | I | Light Shield Core | restores 18% of your max shield | 10 s | 120 s | 38 | 8.3% |
 | **Shield Surge** | II | Basic Shield Core | restores 36% of your max shield | 10 s | 105 s | 38 | 9.5% |
-| **Shield Surge** | III | Heavy Shield Core | restores 60% of your max shield | 10 s | 90 s | 38 | 11.1% |
+| **Shield Surge** | III | Heavy Shield Core, Void Aegis Core | restores 60% of your max shield | 10 s | 90 s | 38 | 11.1% |
 | **Afterburner** | I | Engine I | +20% speed | 15 s | 120 s | 28 | 12.5% |
 | **Afterburner** | II | Engine II | +30% speed | 15 s | 105 s | 28 | 14.3% |
 | **Afterburner** | III | Engine III | +40% speed | 15 s | 90 s | 28 | 16.7% |
+| **Afterburner** | IV | Engine IV | +50% speed | 15 s | 90 s | 28 | 16.7% |
 | **Emergency Repair** | I | Repair Drone I | heals 12% of your max hull | 10 s | 120 s | 38 | 8.3% |
 | **Emergency Repair** | II | Repair Drone II | heals 15% of your max hull | 10 s | 105 s | 38 | 9.5% |
 | **Emergency Repair** | III | Repair Drone III | heals 19.2% of your max hull | 10 s | 90 s | 38 | 11.1% |
 | **Emergency Repair** | IV | Repair Drone IV | heals 24% of your max hull | 10 s | 75 s | 38 | 13.3% |
+| **Emergency Repair** | V | Repair Drone V | heals 28.8% of your max hull | 10 s | 60 s | 38 | 16.7% |
 
 Several modules of a kind in one configuration: the worst-ranked sets the strength and the cooldown above, and every other one adds 50% of it.
 

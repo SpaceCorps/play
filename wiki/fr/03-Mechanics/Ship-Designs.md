@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: b40e4bea60303f48 -->
+<!-- wiki-i18n source: 3f38290e67391f79 -->
 <!-- wiki-i18n title: Designs de vaisseaux -->
 # Designs de vaisseaux {#ship-designs}
 
@@ -68,7 +68,7 @@ Le vaisseau transformé est celui que vous possédez de ce type (un Paragon pour
 | **Protos** | 0 | 0 h | 0 | 1 | 10 h | 10 |
 | **Les cinq** | 38 | 38 h | 380 | 14 | 140 h | 140 |
 
-Ensemble, elles demandent 520 Dark Matter, en plus des 979 que demandent toutes les autres technologies, et les niveaux de module du Skylab en demandent 115 de plus : 1 614 pour toutes les technologies du jeu.
+Ensemble, elles demandent 520 Dark Matter, en plus des 1 189 que demandent toutes les autres technologies, et les niveaux de module du Skylab en demandent 115 de plus : 1 824 pour toutes les technologies du jeu.
 
 ## Ce qui arrive à votre vaisseau {#what-happens-to-your-ship}
 

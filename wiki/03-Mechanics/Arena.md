@@ -8,7 +8,7 @@ The **Arena** is where pilots fight each other in matches that the server runs a
 
 - The Arena is part of the **desktop game** (the direct download and the Steam version); the web version and the phones say so in one line.
 - A match is **best of three rounds**, one life a round. The first side to win two rounds wins the match.
-- **Progression counts in every match:** your pilot's Flux, class, co-pilot, forks, modules and ship kit apply to the ship you fly, in Training and the Arcade as in Competitive. The one exception is a **loaner build** match in a tournament, where both sides fly the same neutral copy.
+- **Progression counts in every match you fly your own ship in:** your pilot's Flux, class, co-pilot, forks, modules and ship kit apply to the ship you fly, in Training and the Arcade as in Competitive. It does not apply to a **loaner build** match in a tournament, where both sides fly the same neutral copy, nor to **bots** and **dummies**. On the **standard ship** of Last Ship Flying everything counts but the ship kit. An Arcade mode can also switch progression off: its rules say so ([Arcade](/wiki/03-Mechanics/Arcade.md)).
 - You can leave a match at any time, but in a ranked match leaving always counts as a loss ([Leaving](#leaving-a-match)).
 - Any pilot can **report** another pilot after a match, and the staff read the report together with the replay ([Reports and bans](#reports-and-bans)).
 

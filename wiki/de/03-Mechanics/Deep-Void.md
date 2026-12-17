@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 4f67ca874e9a52aa -->
+<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -255,7 +255,7 @@ Die Quelle des Static: ein riesiges Kristallohr in der **Throat**, hinter dem le
 - **Er jagt nie und hat keinen eigenen Laser.** Er hört. Jede Lasersalve und jede Rakete, die du in seiner Hörweite abfeuerst, die weit über die Reichweite deiner Laser hinausreicht, gibt dir einen **Lärm**; die Leiste unter deiner Angstleiste zeigt deine Stapel.
 - **Bei {{guide:behaviour.ability:noise.stacks@The Listener}} Lärm kann er dich wählen.** Immer nur einen Piloten: ein kurzer Hinweis, dann ein schwerer Strahl. Der Strahl bricht ab, wenn du echtes Licht, eine sichere Zone oder eine Tarnung erreichst, eine Wand zwischen dich und ihn bringst, aus seiner Reichweite fliegst oder dunkel fliegst; ein Pilot, der schon dunkel ist, wird nicht gewählt. Nach einer Wahl wartet er einige Sekunden bis zur nächsten, und der gewählte Pilot fängt wieder bei null an.
 - **Ruhe löscht ihn.** {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} Sekunden dunkel fliegen ohne Schuss löscht deinen Lärm. Eine Crew ist abwechselnd laut.
-- Sein Körper ist breit: Laser erreichen ihn aus seinem Inneren, denn die Reichweite wird bis zu seiner Mitte gezählt.
+- Sein Körper ist breit: Die Reichweite deiner Laser wird bis zu seinem Rand gezählt, nicht bis zu seiner Mitte.
 - Er kommt {{guide:vitals.respawn@The Listener}} nach seinem Tod zurück. Seine Kiste wird einmal gewürfelt und unter den Piloten aufgeteilt, die sein Abschuss bezahlt; eine **Void Coordinates** ist darin. An seinem Abschuss teilzunehmen ist Schritt 10 der verschollenen Expedition.
 
 ### Der Besuch des Dormant-Schwarms {#the-dormant-swarms-visit}

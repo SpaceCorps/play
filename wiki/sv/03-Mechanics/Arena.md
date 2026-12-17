@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: c91619c6444e01e1 -->
+<!-- wiki-i18n source: 8c4e4f347b545334 -->
 <!-- wiki-i18n title: Arenan -->
 # Arenan {#the-arena}
 
@@ -8,7 +8,7 @@
 
 - Arenan är en del av **skrivbordsspelet** (direktnedladdningen och Steam-versionen); webbversionen och telefonerna säger det på en rad.
 - En match är **bäst av tre ronder**, ett liv per rond. Den första sidan som vinner två ronder vinner matchen.
-- **Progressionen räknas i varje match:** din pilots Flux, klass, andrepilot, grenar, moduler och skeppssats gäller på skeppet du flyger, i Träning och Arkad lika väl som i Tävling. Det enda undantaget är en match med **lånad build** i en turnering, där båda sidor flyger samma neutrala kopia.
+- **Progressionen räknas i varje match där du flyger ditt eget skepp:** din pilots Flux, klass, andrepilot, grenar, moduler och skeppssats gäller på skeppet du flyger, i Träning och Arkad lika väl som i Tävling. Den gäller inte i en match med **lånad build** i en turnering, där båda sidor flyger samma neutrala kopia, och inte för **bottar** och **måldockor**. På Last Ship Flyings **standardskepp** räknas allt utom skeppssatsen. Ett Arkad-läge kan också stänga av progressionen: dess regler säger det ([Arkad](/wiki/03-Mechanics/Arcade.md)).
 - Du kan lämna en match när som helst, men i en rankad match räknas det alltid som en förlust ([Att lämna](#leaving-a-match)).
 - Vilken pilot som helst kan **rapportera** en annan pilot efter en match, och personalen läser rapporten tillsammans med repriset ([Rapporter och avstängningar](#reports-and-bans)).
 

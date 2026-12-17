@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf5d0795535e17e1 -->
+<!-- wiki-i18n source: bb9239c9efb59739 -->
 <!-- wiki-i18n title: P.E.T.s -->
 # P.E.T.s {#pets}
 
@@ -74,15 +74,15 @@ En typ är en ordnad lista med tre boosts. En **Normal** P.E.T. av typen har den
 
 ## Boosts och nivåer {#boosts-and-levels}
 
-En P.E.T. går upp till nivå **20**. Varje nivå lägger till **0,2 punkter** till var och en av dess boosts (en träffpoängsboost på 2 % är 2,2 % på nivå 1 och 6 % på nivå 20); Tur stiger 0,06 punkter per nivå, så att fem Tur-P.E.T.s stannar under Säsongsbutikens tak. En boost beror inte på graden: en Legendarisk P.E.T. har tre boosts, inte tre större.
+En P.E.T. går upp till nivå **20**. Varje nivå höjer var och en av dess boosts med ett eget steg (en träffpoängsboost på 1 % är 1,2 % på nivå 1 och 5 % på nivå 20); Tur stiger 0,06 punkter per nivå, så att fem Tur-P.E.T.s stannar under Säsongsbutikens tak. En boost beror inte på graden: en Legendarisk P.E.T. har tre boosts, inte tre större.
 
 | Boost | På nivå 0 | På nivå 20 | Fem P.E.T.s på nivå 20 |
 | :--- | ---: | ---: | ---: |
-| Krediter | 1,5 % | 5,5 % | 27,5 % |
-| Thulium | 1 % | 5 % | 25 % |
-| Träffpoäng | 2 % | 6 % | 30 % |
-| Sköld | 2 % | 6 % | 30 % |
-| Skada | 1 % | 5 % | 25 % |
+| Krediter | 2 % | 10 % | 50 % |
+| Thulium | 1 % | 7,5 % | 37,5 % |
+| Träffpoäng | 1 % | 5 % | 25 % |
+| Sköld | 1 % | 5 % | 25 % |
+| Skada | 0,5 % | 2 % | 10 % |
 | Tur | 0,5 poäng | 1,7 poäng | 8,5 poäng |
 
 - **Skada, träffpoäng och sköld** läggs till dina boosters och din klans boosts, de multiplicerar dem inte: siffrorna i Hangaren, i skeppsfönstret och på din pilotsida räknar med dem, och fönstret **Boosters** räknar in dem i summorna för de kategorier de höjer (en rad **P.E.T.-skadeförstärkning** under Skada, och så vidare) och har ett **P.E.T.**-kort för dockade P.E.T. och Stationens tillstånd. Sköld är sköldkapaciteten (de maximala sköldpoängen).
