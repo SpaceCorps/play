@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-17: [SpaceCorps Season Store: permanent buffs](https://play.spacecorps.tech/blog/2026-12-17-season-store/index.md): The SpaceCorps Season Store sells nine permanent buffs for Wipe Points: what each costs, how far it goes, and why they survive every season wipe.
 - 2026-12-16: [SpaceCorps Wipe Points: every source](https://play.spacecorps.tech/blog/2026-12-16-wipe-points/index.md): Where SpaceCorps Wipe Points come from: alien kill milestones, missions and Dormant Knowledge, the 1,105 a wipe they pay, and what the points buy.
 - 2026-12-16: [SpaceCorps ship builds: plan a loadout](https://play.spacecorps.tech/blog/2026-12-16-builds/index.md): How SpaceCorps ship builds work: 15 presets, the editor, the full cost with what you own taken off, import, export and sharing a loadout as text.
 - 2026-12-15: [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/index.md): How SpaceCorps solo gates work: spin the Energy Materializer for gate parts, the pity guarantee, the five arenas, bosses, lives and what a clear pays.

@@ -90,9 +90,9 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 ## More from the blog
 
 - [Research Centre: How SpaceCorps Tech Research Works](https://play.spacecorps.tech/blog/2026-12-05-research-centre/)
+- [SpaceCorps Season Store: permanent buffs](https://play.spacecorps.tech/blog/2026-12-17-season-store/)
 - [SpaceCorps Wipe Points: every source](https://play.spacecorps.tech/blog/2026-12-16-wipe-points/)
 - [SpaceCorps ship builds: plan a loadout](https://play.spacecorps.tech/blog/2026-12-16-builds/)
 - [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/)
-- [Company pilots: your allies and the Company page](https://play.spacecorps.tech/blog/2026-12-15-company-pilots/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
