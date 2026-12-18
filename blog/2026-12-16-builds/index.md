@@ -103,10 +103,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [SpaceCorps ship speed: how engines add up](https://play.spacecorps.tech/blog/2026-12-18-speed/)
 - [Company pilots: your allies and the Company page](https://play.spacecorps.tech/blog/2026-12-15-company-pilots/)
 - [Your pilot record: the Stats page](https://play.spacecorps.tech/blog/2026-12-14-statistics/)
 - [Invite Friends: codes and rewards](https://play.spacecorps.tech/blog/2026-12-14-invite-friends/)
 - [Ship Designs in SpaceCorps 2027: 13 Conversions](https://play.spacecorps.tech/blog/2026-12-11-ship-designs/)
-- [Pilot Skills Guide: The 19-Stat Skill Tree Explained](https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
