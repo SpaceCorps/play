@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps Hangar inventory and equipment slots | SpaceCorps 2027</title>
+<meta name="description" content="How the SpaceCorps Hangar inventory works: core, support and auxiliary slots, sub-sockets, category chips and selecting many items to equip at once."><meta name="keywords" content="SpaceCorps Hangar inventory, equipment slots, ship fitting, core slots, sub-sockets, SpaceCorps 2027, space MMORPG, Early Access">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/blog/2026-12-18-inventory/">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/blog/2026-12-18-inventory/index.md">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 · Blog" href="https://play.spacecorps.tech/blog/feed.xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
+<meta property="og:site_name" content="SpaceCorps 2027"><meta property="og:title" content="SpaceCorps Hangar inventory and equipment slots | SpaceCorps 2027"><meta property="og:description" content="How the SpaceCorps Hangar inventory works: core, support and auxiliary slots, sub-sockets, category chips and selecting many items to equip at once.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://play.spacecorps.tech/blog/2026-12-18-inventory/"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2026-12-18">
+<meta property="og:image" content="https://play.spacecorps.tech/img/blog/2026-12-18-inventory-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Hangar page of SpaceCorps 2027 showing a Wraith ship with its combat stats, six fitted lasers in fourteen slots, the generator slot bands, and an inventory panel holding two items"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://play.spacecorps.tech/img/blog/2026-12-18-inventory-og.jpg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SpaceCorps Hangar inventory and equipment slots", "description": "How the SpaceCorps Hangar inventory works: core, support and auxiliary slots, sub-sockets, category chips and selecting many items to equip at once.", "image": ["https://play.spacecorps.tech/img/blog/2026-12-18-inventory.webp"], "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "publisher": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "mainEntityOfPage": "https://play.spacecorps.tech/blog/2026-12-18-inventory/", "wordCount": 1568, "inLanguage": "en", "keywords": "SpaceCorps Hangar inventory, equipment slots, ship fitting, core slots, sub-sockets, SpaceCorps 2027, space MMORPG, Early Access", "about": {"@type": "VideoGame", "name": "SpaceCorps 2027", "url": "https://play.spacecorps.tech/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SpaceCorps 2027", "item": "https://play.spacecorps.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://play.spacecorps.tech/blog/"}, {"@type": "ListItem", "position": 3, "name": "SpaceCorps Hangar inventory and equipment slots", "item": "https://play.spacecorps.tech/blog/2026-12-18-inventory/"}]}</script>
+<style>
+  :root { --bg:#141312; --fg:#e8e4de; --muted:#9c9689; --card:#1d1b19; --border:#332f2b; --accent:#e5a93c; --accent-hover:#f3be5d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:24px; line-height:1.7; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1000px; margin:0 auto; }
+  article { max-width:760px; margin:0 auto; }
+  .back { display:inline-block; margin-bottom:20px; font-size:.95rem; }
+  h1 { font-size:2rem; line-height:1.25; font-weight:700; margin:20px 0 12px; }
+  h2 { font-size:1.4rem; line-height:1.3; margin:40px 0 12px; color:var(--accent); }
+  h3 { font-size:1.12rem; margin:28px 0 8px; }
+  p, li, blockquote { color:#c9c4bb; margin-bottom:14px; }
+  ul, ol { padding-left:24px; margin-bottom:14px; } strong { color:var(--fg); }
+  blockquote { border-left:3px solid var(--accent); padding-left:14px; }
+  code { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:1px 5px; font-size:.92em; }
+  a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-hover); text-decoration:underline; }
+  figure { margin:0 0 32px; } figcaption { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  .hero { width:100%; border-radius:12px; border:1px solid var(--border); background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+  .toc { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin:0 0 32px; }
+  .toc strong { display:block; margin-bottom:6px; } .toc ol { margin:0; } .toc li { margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-top:20px; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; color:var(--fg); }
+  .card:hover { border-color:var(--accent); text-decoration:none; } .card img { width:100%; }
+  .card div { padding:12px 14px; } .card small { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
+  .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
+  .related ul { padding-left:20px; }
+  .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
+  .btn { background:var(--accent); color:#1a1306; padding:9px 18px; border-radius:8px; font-weight:600; } .btn:hover { background:var(--accent-hover); text-decoration:none; color:#1a1306; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  footer p { font-size:.85rem; margin-top:32px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="container">
+  <a class="back" href="https://play.spacecorps.tech/">&larr; SpaceCorps 2027</a>
+<article itemscope itemtype="https://schema.org/Article"><h1 itemprop="headline">SpaceCorps Hangar inventory and equipment slots</h1><div class="meta"><time datetime="2026-12-18">2026-12-18</time> · 7 min read</div><div class="tags"><span>hangar</span><span>items</span></div><figure><img class="hero" src="https://play.spacecorps.tech/img/blog/2026-12-18-inventory.webp" width="1600" height="900" alt="The Hangar page of SpaceCorps 2027 showing a Wraith ship with its combat stats, six fitted lasers in fourteen slots, the generator slot bands, and an inventory panel holding two items" fetchpriority="high"><figcaption>The Hangar page of SpaceCorps 2027 showing a Wraith ship with its combat stats, six fitted lasers in fourteen slots, the generator slot bands, and an inventory panel holding two items</figcaption></figure><nav class="toc" aria-label="Contents"><strong>In this post</strong><ol><li><a href="#what-is-the-hangar-in-spacecorps">What is the Hangar in SpaceCorps?</a></li><li><a href="#how-do-equipment-slots-work">How do equipment slots work?</a></li><li><a href="#what-are-core-support-and-auxiliary-slots">What are core, support and auxiliary slots?</a></li><li><a href="#how-do-i-read-the-combat-stats">How do I read the combat stats?</a></li><li><a href="#what-are-sub-sockets">What are sub-sockets?</a></li><li><a href="#how-do-i-keep-a-big-inventory-under-control">How do I keep a big inventory under control?</a></li><li><a href="#can-i-equip-many-items-at-once">Can I equip many items at once?</a></li><li><a href="#watch-it">Watch it</a></li><li><a href="#questions-pilots-ask">Questions pilots ask</a></li><li><a href="#see-it-yourself">See it yourself</a></li></ol></nav><p>The SpaceCorps Hangar inventory is where you decide what your ship is made of: which lasers, shields and engines you fit, and in which slot. The screenshot shows the Hangar page for a fresh test pilot with a Wraith selected, its combat stats in the middle, the laser row and the generator slot bands below, and the inventory panel on the right with two items in it.</p>
+<p>Everything here comes from the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Inventory.md">Inventory and Equipment wiki article</a> and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Hangar.md">Hangar in Flight article</a>. SpaceCorps 2027 is in Early Access, so details can change; the newest notes are on the <a href="https://play.spacecorps.tech/patchnotes-v0.5.6.html">patch notes page of version 0.5.6</a>.</p>
+<h2 id="what-is-the-hangar-in-spacecorps">What is the Hangar in SpaceCorps?</h2>
+<p>The Hangar is the station page where you manage your ships and your equipment. At the top it has three views: Spaceship, Drones and P.E.T., plus two configurations, Config 1 and Config 2. The label beside them says which configuration is in flight. The <a href="https://play.spacecorps.tech/blog/2026-12-08-drones/">drones post</a> covers the Drones view, and the <a href="https://play.spacecorps.tech/blog/2026-12-09-pets/">pets post</a> covers the P.E.T. view.</p>
+<p>In the screenshot the Ships row lists two owned ships, a Protos and a Wraith, and the Wraith has the green Active tag. Click a ship to view and configure it. The Hangar shows the stats the fitted ship really has, so you see the result before you launch.</p>
+<h2 id="how-do-equipment-slots-work">How do equipment slots work?</h2>
+<p>A ship has several kinds of slot, and they do not all count the same. The wiki describes them like this:</p>
+<ul><li><strong>Laser slots</strong> are for weapons and always work at 100% damage and range.</li><li><strong>Generator slots</strong> are shared by shields, engines and Adaptive Cores, and come in three bands.</li><li><strong>Extra slots</strong> are for utility items such as Repair Drones.</li><li><strong>Hull plate slots</strong> are for <a href="https://play.spacecorps.tech/wiki/06-Items/Hull-Plating.md">Hull Plating</a>, which adds hull. Only the four ships you craft have them.</li></ul>
+<p>The screenshot shows the laser row as 6 of 14 slots used, and the generator row as 3 of 15. The empty numbered tiles are free slots waiting for an item.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-18-inventory-3.webp" alt="The Hangar window with the stats panel, the empty laser slots 8 to 14 and the generator slot bands" loading="lazy"><figcaption>The Hangar window with the stats panel, the empty laser slots 8 to 14 and the generator slot bands</figcaption></figure>
+<h2 id="what-are-core-support-and-auxiliary-slots">What are core, support and auxiliary slots?</h2>
+<p>This is the part new pilots miss. A generator slot sits in one of three bands, and the band decides how much of an item&#x27;s base stats count:</p>
+<ul><li><strong>Core slots</strong> give 100% of the stats. Every ship has them.</li><li><strong>Support slots</strong> give 75%. Every ship has them.</li><li><strong>Auxiliary slots</strong> give 50%. Every ship has at least one; the Wraith has 4.</li></ul>
+<p>The practical advice from the wiki is to put your strongest shields and engines in the core slots and use the auxiliary slots for extra, weaker ones. Under the laser and generator rows of the screenshot you can read the three headers: Core Slots 100% stats, Support Slots 75% stats and Auxiliary Slots 50% stats.</p>
+<p>Stacking fades as well. Shields and engines are ranked strongest first, and the first to fourth count in full while the later ones count less. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Shields.md">Shields</a> and <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Speed.md">Speed</a> articles give the exact steps, so a pile of identical cheap shields is not the answer.</p>
+<h2 id="how-do-i-read-the-combat-stats">How do I read the combat stats?</h2>
+<p>The middle panel is a summary of the fitted ship. For the Wraith in the screenshot it reads 256,000 of 256,000 hitpoints, damage 611 to 1,146, average range 833, shields 32,000 and speed 230. It also shows crit chance, recharge, absorbance, penetration and hull plates, and one line under them: &quot;Each hit: shields 55% / hull 45%&quot;. That line is the damage split between shield and hull.</p>
+<p>Every figure has an (i) button that explains it. If you want the reason a ship is slow, look at the Speed card before you buy anything.</p>
+<h2 id="what-are-sub-sockets">What are sub-sockets?</h2>
+<p>Some items can carry a second item that boosts them. You drag the support item onto the primary item in the inventory. The wiki&#x27;s compatibility table lists these pairs:</p>
+<ul><li>A <strong>laser</strong> takes a Laser Amplifier, which raises damage and critical stats, or takes points off the target&#x27;s absorbance if it is a Penetration Amp.</li><li>A <strong>shield core</strong> takes a Shield Cell for more capacity and recharge.</li><li>An <strong>engine</strong> takes a Thruster for more speed.</li><li>A <strong>hybrid generator</strong> takes a Shield Cell or a Thruster.</li><li>A <strong>drone</strong> can carry a laser or a shield in each of its slots.</li></ul>
+<p>The <a href="https://play.spacecorps.tech/wiki/06-Items/Lasers.md">Lasers wiki article</a> lists the lasers and amps themselves, and the <a href="https://play.spacecorps.tech/wiki/06-Items/Extras.md">Extras article</a> lists the Extras slot items.</p>
+<h2 id="how-do-i-keep-a-big-inventory-under-control">How do I keep a big inventory under control?</h2>
+<p>The inventory panel on the right has a search box and a row of category chips, one glyph each, with the number of items you hold in that kind. Click a chip to show or hide the kind, Shift-click or double-click to leave only that kind on, and use <strong>All</strong> and <strong>None</strong> to switch every chip at once. Your choice is remembered with your pilot. The order is the same as the Shop&#x27;s, so lasers sit with amps and ammo, shields with cells, and so on.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-18-inventory-2.webp" alt="The Hangar in full, a Wraith over its combat stats and slot rows, with the inventory panel on the right" loading="lazy"><figcaption>The Hangar in full, a Wraith over its combat stats and slot rows, with the inventory panel on the right</figcaption></figure>
+<p>Items you earned, such as drops, mission rewards and what the Assembly and the <a href="https://play.spacecorps.tech/blog/2026-12-05-forge/">Forge</a> make, carry a small Marketable tag. The Marketable only chip shows just those, and the gavel on a tagged item opens the sell sheet of the <a href="https://play.spacecorps.tech/blog/2026-12-06-auction/">Auction</a>. What you bought, won or were given has no tag and cannot be sold again.</p>
+<h2 id="can-i-equip-many-items-at-once">Can I equip many items at once?</h2>
+<p>Yes. Press on an empty part of the inventory and drag: a translucent rectangle selects every tile it touches, and the title row counts them. Hold Shift, Ctrl or Cmd to add to the selection. Then drag one of the selected tiles, or press the arrow button beside the trash, and each item goes to its best slot. The wiki&#x27;s order of preference is lasers first, then shields, engines and Adaptive Cores, then the extras, the hull plates and last the amps, cells and thrusters. One message says how many went in, for example &quot;Equipped 7 of 9&quot;, and why the rest did not.</p>
+<p>The trash button in the same row deletes the selected items after a question that lists them. If the Hangar window in flight is locked, neither the trash nor the arrow is offered. The idea of dragging and dropping items is a long-standing user-interface pattern, described on <a href="https://en.wikipedia.org/wiki/Drag_and_drop">Wikipedia</a>, and the game&#x27;s <a href="https://space3d.dev/">Space3d engine</a> is what draws the screen.</p>
+<h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
+<p>The <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 story page</a> on the main site tells more about the game. The <a href="https://play.spacecorps.tech/blog/2026-12-06-wraith/">Wraith post</a> and the <a href="https://play.spacecorps.tech/blog/2026-12-05-ironclad/">Ironclad post</a> show two of the ships you will be fitting.</p>
+<h2 id="questions-pilots-ask">Questions pilots ask</h2>
+<h3 id="can-i-change-my-fit-during-a-flight">Can I change my fit during a flight?</h3>
+<p>Yes, with conditions. From inside a safe zone you can open the Hangar window, change what is fitted, swap configuration or fly another ship you own. You must be protected by the safe zone and out of combat for a few seconds: 10 by default, according to the wiki. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Hangar.md">Hangar in Flight article</a> lists every condition.</p>
+<h3 id="why-does-an-item-give-less-than-its-listed-stats">Why does an item give less than its listed stats?</h3>
+<p>Most likely it is in a support or auxiliary slot, which count 75% and 50%, or it is a later one in the stack of shields or engines. Move your strongest item to a core slot and read the combat stats again.</p>
+<h3 id="are-config-1-and-config-2-separate-fits">Are Config 1 and Config 2 separate fits?</h3>
+<p>They are two configurations, and the label in the Hangar says which one is in flight. You can swap between them in the safe zone. The hull plate slots are the same in both configurations, as the wiki notes.</p>
+<h2 id="see-it-yourself">See it yourself</h2>
+<p>SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. Download the game from the <a href="https://play.spacecorps.tech/">play site</a>, open the Hangar and try your ship&#x27;s core slots with your best shield, then tell us on <a href="https://discord.gg/VjW67tkrTb">Discord</a> what your fit looks like. The <a href="https://play.spacecorps.tech/blog/">blog index</a> lists more features.</p><aside class="related"><h2>More from the blog</h2><ul><li><a href="https://play.spacecorps.tech/blog/2026-12-07-protos/">Protos Starter Ship Guide: Stats, Slots, Upgrades</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-07-ostirion/">Ostirion Interceptor Guide: Stats, Price, Pirate Fights</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-06-wraith/">The Wraith: 14-Laser Battleship Guide, SpaceCorps 2027</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-06-paragon/">The Paragon: Balanced Heavy Cruiser, SpaceCorps 2027</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-06-nomad/">The Nomad: Hammerhead Cruiser Guide, SpaceCorps 2027</a></li></ul></aside><div class="cta"><a class="btn" href="https://play.spacecorps.tech/">Play SpaceCorps 2027 free</a><a class="btn alt" href="https://discord.gg/VjW67tkrTb">Join the Discord</a></div><p><a href="https://play.spacecorps.tech/blog/2026-12-17-season-store/">&larr; Older</a> &nbsp; <a href="https://play.spacecorps.tech/blog/">All posts</a></p></article>
+  <footer><p>Every picture is a real frame from the game, rendered headless by the game's own client. SpaceCorps 2027 is in Early Access.</p></footer>
+</main>
+</body>
+</html>

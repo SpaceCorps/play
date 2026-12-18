@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-18: [SpaceCorps Hangar inventory and equipment slots](https://play.spacecorps.tech/blog/2026-12-18-inventory/index.md): How the SpaceCorps Hangar inventory works: core, support and auxiliary slots, sub-sockets, category chips and selecting many items to equip at once.
 - 2026-12-17: [SpaceCorps Season Store: permanent buffs](https://play.spacecorps.tech/blog/2026-12-17-season-store/index.md): The SpaceCorps Season Store sells nine permanent buffs for Wipe Points: what each costs, how far it goes, and why they survive every season wipe.
 - 2026-12-17: [SpaceCorps Danger Sectors: the PvP core](https://play.spacecorps.tech/blog/2026-12-17-danger-sectors/index.md): The SpaceCorps Danger Sectors DS-1 to DS-4 are the central PvP sectors: pulsars, giant excavators, the Dormant Swamp, and how to stay alive in them.
 - 2026-12-16: [SpaceCorps Wipe Points: every source](https://play.spacecorps.tech/blog/2026-12-16-wipe-points/index.md): Where SpaceCorps Wipe Points come from: alien kill milestones, missions and Dormant Knowledge, the 1,105 a wipe they pay, and what the points buy.
