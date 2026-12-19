@@ -93,10 +93,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [SpaceCorps shields: absorbance, recharge, limits](https://play.spacecorps.tech/blog/2026-12-19-shields/)
 - [SpaceCorps ship builds: plan a loadout](https://play.spacecorps.tech/blog/2026-12-16-builds/)
 - [Ship Designs in SpaceCorps 2027: 13 Conversions](https://play.spacecorps.tech/blog/2026-12-11-ship-designs/)
 - [Drones in SpaceCorps 2027: Levels, Slots, Master Drone](https://play.spacecorps.tech/blog/2026-12-08-drones/)
 - [Protos Starter Ship Guide: Stats, Slots, Upgrades](https://play.spacecorps.tech/blog/2026-12-07-protos/)
-- [Ostirion Interceptor Guide: Stats, Price, Pirate Fights](https://play.spacecorps.tech/blog/2026-12-07-ostirion/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
