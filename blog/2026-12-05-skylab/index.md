@@ -91,8 +91,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [Research Centre: How SpaceCorps Tech Research Works](https://play.spacecorps.tech/blog/2026-12-05-research-centre/)
 - [SpaceCorps shields: absorbance, recharge, limits](https://play.spacecorps.tech/blog/2026-12-19-shields/)
+- [SpaceCorps lasers and ammo: how a shot is built](https://play.spacecorps.tech/blog/2026-12-19-lasers/)
 - [SpaceCorps ship speed: how engines add up](https://play.spacecorps.tech/blog/2026-12-18-speed/)
 - [SpaceCorps Hangar inventory and equipment slots](https://play.spacecorps.tech/blog/2026-12-18-inventory/)
-- [SpaceCorps Season Store: permanent buffs](https://play.spacecorps.tech/blog/2026-12-17-season-store/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

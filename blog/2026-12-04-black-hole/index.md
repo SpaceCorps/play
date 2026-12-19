@@ -109,7 +109,7 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 - [SpaceCorps Danger Sectors: the PvP core](https://play.spacecorps.tech/blog/2026-12-17-danger-sectors/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
 - [SpaceCorps shields: absorbance, recharge, limits](https://play.spacecorps.tech/blog/2026-12-19-shields/)
+- [SpaceCorps lasers and ammo: how a shot is built](https://play.spacecorps.tech/blog/2026-12-19-lasers/)
 - [SpaceCorps ship speed: how engines add up](https://play.spacecorps.tech/blog/2026-12-18-speed/)
-- [SpaceCorps Hangar inventory and equipment slots](https://play.spacecorps.tech/blog/2026-12-18-inventory/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

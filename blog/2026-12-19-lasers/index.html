@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps lasers and ammo: how a shot is built | SpaceCorps 2027</title>
+<meta name="description" content="SpaceCorps lasers explained: the five lasers, amp families, ammo multipliers, range and shield penetration, and how a Quantum Laser becomes a Helios Beam."><meta name="keywords" content="SpaceCorps lasers, laser ammo, laser amps, Helios Beam, Starfire-III, shield penetration, SpaceCorps 2027, Early Access">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/blog/2026-12-19-lasers/">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/blog/2026-12-19-lasers/index.md">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 · Blog" href="https://play.spacecorps.tech/blog/feed.xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
+<meta property="og:site_name" content="SpaceCorps 2027"><meta property="og:title" content="SpaceCorps lasers and ammo: how a shot is built | SpaceCorps 2027"><meta property="og:description" content="SpaceCorps lasers explained: the five lasers, amp families, ammo multipliers, range and shield penetration, and how a Quantum Laser becomes a Helios Beam.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://play.spacecorps.tech/blog/2026-12-19-lasers/"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2026-12-19">
+<meta property="og:image" content="https://play.spacecorps.tech/img/blog/2026-12-19-lasers-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A grey Paragon ship seen from above firing blue and green laser beams at a blue alien ship with an orange explosion, with a red alien ship in the foreground"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://play.spacecorps.tech/img/blog/2026-12-19-lasers-og.jpg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SpaceCorps lasers and ammo: how a shot is built", "description": "SpaceCorps lasers explained: the five lasers, amp families, ammo multipliers, range and shield penetration, and how a Quantum Laser becomes a Helios Beam.", "image": ["https://play.spacecorps.tech/img/blog/2026-12-19-lasers.webp"], "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "publisher": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "mainEntityOfPage": "https://play.spacecorps.tech/blog/2026-12-19-lasers/", "wordCount": 1568, "inLanguage": "en", "keywords": "SpaceCorps lasers, laser ammo, laser amps, Helios Beam, Starfire-III, shield penetration, SpaceCorps 2027, Early Access", "about": {"@type": "VideoGame", "name": "SpaceCorps 2027", "url": "https://play.spacecorps.tech/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SpaceCorps 2027", "item": "https://play.spacecorps.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://play.spacecorps.tech/blog/"}, {"@type": "ListItem", "position": 3, "name": "SpaceCorps lasers and ammo: how a shot is built", "item": "https://play.spacecorps.tech/blog/2026-12-19-lasers/"}]}</script>
+<style>
+  :root { --bg:#141312; --fg:#e8e4de; --muted:#9c9689; --card:#1d1b19; --border:#332f2b; --accent:#e5a93c; --accent-hover:#f3be5d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:24px; line-height:1.7; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1000px; margin:0 auto; }
+  article { max-width:760px; margin:0 auto; }
+  .back { display:inline-block; margin-bottom:20px; font-size:.95rem; }
+  h1 { font-size:2rem; line-height:1.25; font-weight:700; margin:20px 0 12px; }
+  h2 { font-size:1.4rem; line-height:1.3; margin:40px 0 12px; color:var(--accent); }
+  h3 { font-size:1.12rem; margin:28px 0 8px; }
+  p, li, blockquote { color:#c9c4bb; margin-bottom:14px; }
+  ul, ol { padding-left:24px; margin-bottom:14px; } strong { color:var(--fg); }
+  blockquote { border-left:3px solid var(--accent); padding-left:14px; }
+  code { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:1px 5px; font-size:.92em; }
+  a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-hover); text-decoration:underline; }
+  figure { margin:0 0 32px; } figcaption { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  .hero { width:100%; border-radius:12px; border:1px solid var(--border); background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+  .toc { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin:0 0 32px; }
+  .toc strong { display:block; margin-bottom:6px; } .toc ol { margin:0; } .toc li { margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-top:20px; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; color:var(--fg); }
+  .card:hover { border-color:var(--accent); text-decoration:none; } .card img { width:100%; }
+  .card div { padding:12px 14px; } .card small { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
+  .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
+  .related ul { padding-left:20px; }
+  .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
+  .btn { background:var(--accent); color:#1a1306; padding:9px 18px; border-radius:8px; font-weight:600; } .btn:hover { background:var(--accent-hover); text-decoration:none; color:#1a1306; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  footer p { font-size:.85rem; margin-top:32px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="container">
+  <a class="back" href="https://play.spacecorps.tech/">&larr; SpaceCorps 2027</a>
+<article itemscope itemtype="https://schema.org/Article"><h1 itemprop="headline">SpaceCorps lasers and ammo: how a shot is built</h1><div class="meta"><time datetime="2026-12-19">2026-12-19</time> · 7 min read</div><div class="tags"><span>combat</span><span>items</span></div><figure><img class="hero" src="https://play.spacecorps.tech/img/blog/2026-12-19-lasers.webp" width="1600" height="900" alt="A grey Paragon ship seen from above firing blue and green laser beams at a blue alien ship with an orange explosion, with a red alien ship in the foreground" fetchpriority="high"><figcaption>A grey Paragon ship seen from above firing blue and green laser beams at a blue alien ship with an orange explosion, with a red alien ship in the foreground</figcaption></figure><nav class="toc" aria-label="Contents"><strong>In this post</strong><ol><li><a href="#which-lasers-are-there">Which lasers are there?</a></li><li><a href="#what-range-does-my-ship-fire-at">What range does my ship fire at?</a></li><li><a href="#how-do-i-get-the-top-three-lasers">How do I get the top three lasers?</a></li><li><a href="#what-do-amps-do">What do amps do?</a></li><li><a href="#what-does-ammo-change">What does ammo change?</a></li><li><a href="#how-do-lasers-meet-shields">How do lasers meet shields?</a></li><li><a href="#what-else-raises-my-damage">What else raises my damage?</a></li><li><a href="#watch-it">Watch it</a></li><li><a href="#questions-pilots-ask">Questions pilots ask</a></li><li><a href="#see-it-yourself">See it yourself</a></li></ol></nav><p>SpaceCorps lasers are the main way to deal damage, and a single shot is built from four choices: the laser, the amps in its slots, the ammo and your pilot skill. The screenshot is a live frame in flight: a Paragon firing blue and green laser beams at a blue alien ship that is bursting into flames, while a red alien ship passes close in the foreground.</p>
+<p>The numbers below come from the <a href="https://play.spacecorps.tech/wiki/06-Items/Lasers.md">Lasers and Ammo wiki article</a> and the <a href="https://play.spacecorps.tech/patchnotes-v0.5.6.html">patch notes of version 0.5.6</a>. SpaceCorps 2027 is in Early Access, so balance can still move.</p>
+<h2 id="which-lasers-are-there">Which lasers are there?</h2>
+<p>Five, in a chain. Equip them on the ship&#x27;s weapon slots or inside drones. The wiki lists base damage, critical chance, range and amp slots:</p>
+<ul><li>Quantum Laser I: 60 damage, 1% critical, range 600, 1 amp slot, 8,000 Credits.</li><li>Quantum Laser II: 70 damage, 1% critical, range 700, 2 amp slots, 80,000 Credits.</li><li>Quantum Laser III: 85 damage, 10% critical, range 800, 3 amp slots, craftable only.</li><li>Starfire-III: 140 damage, 15% critical, range 850, 3 amp slots, craftable only.</li><li>Helios Beam: 160 damage, 20% critical, range 900, 4 amp slots, craftable only.</li></ul>
+<p>These are the laser&#x27;s own figures, before your skills. The <a href="https://play.spacecorps.tech/blog/2026-12-12-combat/">combat post</a> shows how a volley is rolled against a target, and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Combat.md">Combat wiki article</a> has the rest.</p>
+<h2 id="what-range-does-my-ship-fire-at">What range does my ship fire at?</h2>
+<p>The average of its lasers. The wiki&#x27;s example: a Starfire-III beside two Quantum Laser IIs gives a ship range of 750, not 850. Lasers in your drones count in the average, and every laser fires once the target is inside that distance. Fit lasers that are alike and nothing changes. With no laser, the Hangar shows no range and the lasers cannot fire, but <a href="https://play.spacecorps.tech/wiki/06-Items/Rockets.md">rockets</a> still can, each with its own range.</p>
+<p>Lasers also hurt asteroids, but only at 5% of what a volley does to a ship. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Asteroid-Mining.md">Asteroid Mining article</a> says rockets are the tool for breaking them.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-19-lasers-2.webp" alt="A Paragon firing a green laser at a blue alien ship wrapped in a blue ring" loading="lazy"><figcaption>A Paragon firing a green laser at a blue alien ship wrapped in a blue ring</figcaption></figure>
+<h2 id="how-do-i-get-the-top-three-lasers">How do I get the top three lasers?</h2>
+<p>You make them in Assembly, each out of the laser below it. A Quantum Laser II from the Shop becomes a Quantum Laser III, which becomes a Starfire-III, which becomes a Helios Beam. The Quantum Laser III is no longer sold, though a pilot who already owns one keeps it.</p>
+<ul><li>Quantum Laser III: 1 minute, 1 Quantum Laser II, 10 Ship Fragments, 3 Velkonite Reinforced Plates and 1,500 Thulium.</li><li>Starfire-III: 1 minute, 1 Quantum Laser III, 15 Ship Fragments, 8 Velkonite Reinforced Plates, 1 Reinforced Hull Plate, 1,500 Thulium and 100,000 Credits.</li><li>Helios Beam: 3 minutes, a Starfire-III, 50 Cataclysite, 2 Power Cores, 18 Orvium Reinforced Plates, 4 Dark Matter Plates, 1 Ancient Control Unit, 4 Reinforced Hull Plates and 2,000 Thulium.</li></ul>
+<p>The plates come from your <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Skylab.md">Skylab</a> Forgery and the ore from its collectors, and the Dark Matter Plates are explained in the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md">Dark Matter article</a>. The Helios Beam is the long one: the wiki puts its 18 Orvium plates at about 4 days of mining from a level 5 Orvium Collector. Each upgrade keeps the enchant tier and the buffs of the laser it uses up, so a Godly Quantum Laser II makes a Godly Quantum Laser III. See the <a href="https://play.spacecorps.tech/blog/2026-12-05-skylab/">Skylab post</a> for the station itself.</p>
+<h2 id="what-do-amps-do">What do amps do?</h2>
+<p>Amps fit into a laser&#x27;s slots and come in three families of four tiers:</p>
+<ul><li><strong>Damage Amp</strong>: adds flat damage. Tier I gives +10, tier IV +38.</li><li><strong>Crit Amp</strong>: adds critical chance and flat critical damage, plus a little flat damage. Tier I gives +15% critical chance, tier IV +30%.</li><li><strong>Penetration Amp</strong>: adds no damage but takes points off your target&#x27;s absorbance. +5% at tier I up to +20% at tier IV.</li></ul>
+<p>Only the first tier of each family is sold in the Shop. The others are made in Assembly out of the tier below, once you have researched them in the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Research.md">Research Centre</a>. A laser&#x27;s critical chance stops at 100%, so three Crit Amp IV on a Helios Beam waste ten points. From tier II up, the wiki says a Crit Amp beats a Damage Amp in every slot.</p>
+<h2 id="what-does-ammo-change">What does ammo change?</h2>
+<p>Ammo multiplies the damage of each volley. The wiki&#x27;s table:</p>
+<ul><li>Standard Battery: x1.0, 5 Credits a unit.</li><li>Advanced Plasma: x2.0, 0.5 Thulium.</li><li>Ultra Core: x3.0, 5% shield penetration.</li><li>Experimental Fusion Core: x4.0, 10% shield penetration, craftable only.</li><li>Antimatter Battery I and II: x2.0 and x3.0, both with 20% penetration.</li></ul>
+<p>There are also special kinds. The Siphon Battery does x1 damage to the target&#x27;s shield alone and adds the same amount to yours, and it can never destroy anything. Dark Matter Ammo I draws a random multiplier of 1.5x to 5x for every volley, 3.25x on average, and Dark Matter Ammo II is x6.0 with a volley every 1.5 seconds. Choose ammo on the hotbar&#x27;s ammo picker.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-19-lasers-3.webp" alt="An explosion on a blue alien ship as green plasma bolts fly between it and the Paragon" loading="lazy"><figcaption>An explosion on a blue alien ship as green plasma bolts fly between it and the Paragon</figcaption></figure>
+<h2 id="how-do-lasers-meet-shields">How do lasers meet shields?</h2>
+<p>Penetration is what decides it. The share your target&#x27;s shields take is its absorbance less your penetration, and the hull takes the rest. The <a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">shields post</a> explains the defender&#x27;s side, and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Shields.md">Shield Mechanics article</a> has the formula. The wiki&#x27;s example: against a ship at 91% absorbance, the x4 ammo&#x27;s 10% leaves the shields 81% of the hit and the hull 19%, and the Antimatter ammo&#x27;s 20% leaves them 71% and 29%.</p>
+<p>Aliens have no absorbance stat to speak of: their shields take 80% of a hit, and penetration comes off that too. Penetration matters most against ships whose hull is small next to their shield.</p>
+<h2 id="what-else-raises-my-damage">What else raises my damage?</h2>
+<p>Three things sit around the laser:</p>
+<ul><li><strong>Pilot skill.</strong> Laser tech raises damage with every level. At level 1 a laser does less than the item pages list, so the figures above are the item&#x27;s own. The <a href="https://play.spacecorps.tech/blog/2026-12-08-pilot-skills/">pilot skills post</a> covers training.</li><li><strong>Boosters.</strong> The Laser Damage Booster I and II are timed boosters, +10% laser damage for 10 hours, with nothing to fit. See <a href="https://play.spacecorps.tech/wiki/06-Items/Boosters.md">Boosters</a>.</li><li><strong>Laser Optics.</strong> New in 0.5.6, five craftable Extras that add 2 to 10 points to your laser hit chance. Only the best one fitted counts, and it costs an <a href="https://play.spacecorps.tech/wiki/06-Items/Extras.md">Extras</a> slot.</li></ul>
+<p>The <a href="https://play.spacecorps.tech/blog/2026-12-05-forge/">Forge</a> can also roll buffs on lasers and amps, for example range, which counts on its own laser before the average is taken. The word laser itself is short for <a href="https://en.wikipedia.org/wiki/Laser">light amplification by stimulated emission of radiation</a>. The game&#x27;s weapons are closer to the <a href="https://en.wikipedia.org/wiki/Directed-energy_weapon">directed-energy weapons</a> of science fiction, and the <a href="https://space3d.dev/">Space3d engine</a> draws the beams.</p>
+<h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
+<p>The <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 story page</a> on the main site tells more about the game.</p>
+<h2 id="questions-pilots-ask">Questions pilots ask</h2>
+<h3 id="which-laser-should-i-buy-first">Which laser should I buy first?</h3>
+<p>The Shop sells the Quantum Laser I (8,000 Credits) and II (80,000 Credits). The II has 70 damage and two amp slots, and it is also the starting point of the whole crafting chain.</p>
+<h3 id="which-amp-family-is-best">Which amp family is best?</h3>
+<p>It depends on the target. The wiki says a Crit Amp beats a Damage Amp from tier II up, on every laser. A Penetration Amp adds no damage, so it pays when the target&#x27;s shields would otherwise take most of your hit.</p>
+<h3 id="do-lasers-need-ammo">Do lasers need ammo?</h3>
+<p>Yes. Every volley spends one battery per laser. The Standard Battery is the cheapest at 5 Credits a unit, and better ammo multiplies the damage.</p>
+<h2 id="see-it-yourself">See it yourself</h2>
+<p>SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. Download the game from the <a href="https://play.spacecorps.tech/">play site</a>, open the Hangar and compare two laser fits, then tell us on <a href="https://discord.gg/VjW67tkrTb">Discord</a> what you found. The <a href="https://play.spacecorps.tech/blog/">blog index</a> lists more features.</p><aside class="related"><h2>More from the blog</h2><ul><li><a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">SpaceCorps shields: absorbance, recharge, limits</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-18-inventory/">SpaceCorps Hangar inventory and equipment slots</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-12-combat/">SpaceCorps Combat: Damage, Crits and Shields Explained</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-10-swarms/">Swarms in SpaceCorps 2027: Bosses and Followers</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-09-rockets/">Rockets in SpaceCorps 2027: Types, Tiers, Costs</a></li></ul></aside><div class="cta"><a class="btn" href="https://play.spacecorps.tech/">Play SpaceCorps 2027 free</a><a class="btn alt" href="https://discord.gg/VjW67tkrTb">Join the Discord</a></div><p><a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">Newer &rarr;</a> &nbsp; <a href="https://play.spacecorps.tech/blog/2026-12-18-speed/">&larr; Older</a> &nbsp; <a href="https://play.spacecorps.tech/blog/">All posts</a></p></article>
+  <footer><p>Every picture is a real frame from the game, rendered headless by the game's own client. SpaceCorps 2027 is in Early Access.</p></footer>
+</main>
+</body>
+</html>
