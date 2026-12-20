@@ -109,7 +109,13 @@ async function open(url) {
 const visible = (id) => ev(`(() => { const e = document.getElementById(${JSON.stringify(id)}); return !!e && !e.hidden && e.getClientRects().length > 0; })()`);
 const text = (id) => ev(`document.getElementById(${JSON.stringify(id)}).textContent`);
 async function signIn(user, pass = 'pilotpass') {
-  await ev(`document.getElementById('user').value = ${JSON.stringify(user)}; document.getElementById('pass').value = ${JSON.stringify(pass)}; document.getElementById('signin-form').requestSubmit();`);
+  await ev(`(() => {
+    if (!document.querySelector('.pilot-dialog').open) document.querySelector('#signin-btn').click();
+    const form = document.getElementById('pilot-form');
+    form.elements.username.value = ${JSON.stringify(user)};
+    form.elements.password.value = ${JSON.stringify(pass)};
+    form.requestSubmit();
+  })()`);
 }
 const signedIn = () => until(() => visible('signed-in'), 'the signed-in block');
 const tick = (id) => ev(`(() => { const c = document.getElementById(${JSON.stringify(id)}); if (!c.checked) c.click(); })()`);
@@ -137,8 +143,8 @@ async function scenarios() {
 
   // 2. wrong password, then an unknown user
   await signIn('newbie', 'wrong');
-  await until(() => visible('signin-msg'), 'the sign-in error');
-  note((await text('signin-msg')) === 'Wrong user name or password.', 'wrong password: "Wrong user name or password."');
+  await until(() => ev("!!document.querySelector('.pilot-dialog [role=alert]').textContent"), 'the sign-in error');
+  note((await ev("document.querySelector('.pilot-dialog [role=alert]').textContent")) === 'Check your pilot name and password.', 'wrong password: "Check your pilot name and password."');
   await shot('02-wrong-password');
 
   // 3. signed in, no Premium
@@ -148,7 +154,7 @@ async function scenarios() {
   note((await text('premium-badge')) === 'not running', 'no Premium: "not running"');
   note(await disabled('buy-premium') && await disabled('buy-sub'), 'signed in, box not ticked: both buy buttons are disabled');
   note(!(await visible('manage')), 'no subscription: no Manage subscription button');
-  const token = await ev("sessionStorage.getItem('spacecorps.premium.token')");
+  const token = await ev("sessionStorage.getItem('spacecorps.mock.http://127.0.0.1:8787')");
   note(token === 'mock-newbie' && !(await ev('location.href')).includes('mock-newbie'), 'the token is in sessionStorage and not in the address');
   await shot('03-signed-in-no-premium');
 
@@ -158,9 +164,9 @@ async function scenarios() {
   await shot('04-boxes-ticked');
 
   // 5. sign out clears the token
-  await ev("document.getElementById('signout').click()");
+  await ev("document.querySelector('#pilot button').click()");
   await until(() => visible('signed-out'), 'sign out');
-  note((await ev("sessionStorage.getItem('spacecorps.premium.token')")) === null, 'sign out: the token is gone from sessionStorage');
+  note((await ev("sessionStorage.getItem('spacecorps.mock.http://127.0.0.1:8787')")) === null, 'sign out: the token is gone from sessionStorage');
 
   // 6. Premium running and a subscription
   await signIn('supporter');
@@ -175,10 +181,10 @@ async function scenarios() {
   note(await disabled('buy-premium') && (await text('hint-premium')).includes('not available'), 'nopay: buttons disabled, "not available yet"');
   await shot('06-payments-not-available');
 
-  // 8. the server cannot be reached
+  // 8. the server unavailable
   await open(`${PAGE}/premium/?api=http://127.0.0.1:1`); await signIn('newbie');
-  await until(() => visible('signin-msg'), 'the unreachable error');
-  note((await text('signin-msg')).includes('cannot be reached'), 'server down: "The game server cannot be reached..."');
+  await until(() => ev("!!document.querySelector('.pilot-dialog [role=alert]').textContent"), 'the unreachable error');
+  note((await ev("document.querySelector('.pilot-dialog [role=alert]').textContent")).includes('unavailable'), 'server down: "The game server unavailable..."');
   await shot('07-server-unavailable');
 
   // 9. a busy server (503 from a payment call, while a season changes)

@@ -141,6 +141,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urllib.parse.urlparse(self.path)
         q = urllib.parse.parse_qs(url.query)
+        if url.path == "/api/auth/me":
+            who = self.pilot()
+            if who:
+                self.reply_json(200, {"username": who[0]})
+            return
         if url.path == "/api/payment/status":
             return self.status()
         if url.path == "/stripe/checkout":

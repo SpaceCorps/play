@@ -1,8 +1,11 @@
 // Use the same tab-scoped session as Premium. Only local development talks to localhost.
 (() => {
   'use strict';
-  const base = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname) ? 'http://localhost:5287' : 'https://spacecorps-game.sliplane.app';
-  const key = base.startsWith('http:') ? 'spacecorps.mods.local' : 'spacecorps.premium.token';
+  const local = ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+  const requested = local && location.pathname.startsWith('/premium/') && new URLSearchParams(location.search).get('api');
+  const mock = requested && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(requested) ? requested : '';
+  const base = mock || (local ? 'http://localhost:5287' : 'https://spacecorps-game.sliplane.app');
+  const key = mock ? 'spacecorps.mock.' + mock : local ? 'spacecorps.mods.local' : 'spacecorps.premium.token';
   const pilot = document.getElementById('pilot');
   const dialog = document.createElement('dialog');
   dialog.className = 'pilot-dialog';
@@ -53,7 +56,7 @@
     window.dispatchEvent(new Event('pilotchange'));
   }
   function logout() { save(''); user = null; render(); }
-  async function api(path, method = 'GET', body) {
+  async function request(path, method = 'GET', body) {
     const sent = token;
     const headers = {};
     if (sent) headers.Authorization = 'Bearer ' + sent;
@@ -65,14 +68,18 @@
     } catch { throw Error('Game server unavailable. Please try again.'); }
     const text = await res.text();
     if (res.status === 401 && sent === token && sent) logout();
+    const refreshed = res.headers.get('x-refreshed-token');
+    if (res.ok && sent && token === sent && refreshed) save(refreshed);
+    return {res, text};
+  }
+  async function api(path, method = 'GET', body) {
+    const {res, text} = await request(path, method, body);
     if (!res.ok) {
       if (res.status === 401) throw Error('Session expired. Log in again.');
       if (res.status === 429) throw Error('Too many requests. Please wait and try again.');
       if (path === 'auth/login' && res.status === 400) throw Error('Check your pilot name and password.');
       throw Error(res.status >= 500 ? 'Game server unavailable. Please try again.' : text.slice(0, 180) || 'Request failed.');
     }
-    const refreshed = res.headers.get('x-refreshed-token');
-    if (sent && token === sent && refreshed) save(refreshed);
     return res.headers.get('content-type')?.includes('application/json') ? JSON.parse(text) : text;
   }
   function mode(create) {
@@ -116,5 +123,8 @@
     }
     render();
   })();
-  window.pilotAccount = {api, open, ready, asset: (id,part) => base + '/api/mods/' + id + '/' + part, get user() { return user; }};
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) location.reload();
+  });
+  window.pilotAccount = {api, request, open, ready, asset: (id,part) => base + '/api/mods/' + id + '/' + part, get user() { return user; }};
 })();

@@ -16,9 +16,9 @@ You also get Premium for free by playing: Premium days are awarded at the end of
 
 Features may be added over time; what Premium gives is always shown in the game, on the server you are connected to.
 
-## Sign in with your game account
+## Your game account
 
-Use the user name and password of your SpaceCorps account. They go to the game server and nowhere else, and this page does not keep them. Don’t have an account yet? Create one in the game first.
+Use Log in or Create account in the top bar. The same pilot works on this page, in Mods and in the game. Check your pilot name before choosing a plan.
 
 ## Your account
 
