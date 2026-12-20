@@ -1,0 +1,66 @@
+/* Shared game account and HUD editor. */
+.topbar:has(#pilot) .topbar-inner { max-width:1420px;gap:12px }
+#pilot,.workshop nav,.filters,.filters form,.palette,#equipped,article:has(.hud)>div:last-child { display:flex;gap:10px;align-items:center }
+#pilot { flex:none;gap:4px }
+#pilot a { max-width:130px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap }
+.compact-mods { display:none }
+.workshop button,#pilot button,.pilot-dialog button,.workshop input,.pilot-dialog input {
+  font:inherit;font-size:14px;color:var(--text);border:1px solid var(--border);border-radius:8px;
+  padding:9px 13px;background:var(--surface);line-height:1.4
+}
+.workshop button,#pilot button,.pilot-dialog button { cursor:pointer;font-weight:600;white-space:nowrap }
+#pilot button {padding:6px 9px;font-size:13px}
+#pilot button:first-child,.pilot-dialog .switch-mode {background:transparent;border-color:transparent}
+.workshop .primary,.pilot-dialog .primary,#pilot button+button { background:var(--accent);color:#181412;border-color:transparent }
+.workshop button:hover,#pilot button:hover,.pilot-dialog button:hover { filter:brightness(1.17);border-color:var(--accent) }
+.workshop button:disabled,.pilot-dialog button:disabled {opacity:.6;cursor:default}
+.pilot-dialog { margin:auto;width:min(400px,94vw);background:var(--sheet);color:var(--text);border:1px solid var(--border);border-radius:16px;padding:26px;box-shadow:var(--shadow) }
+.pilot-dialog::backdrop {background:#080706bf;backdrop-filter:blur(5px)}
+.pilot-dialog .close-account {float:right;padding:0 9px;font-size:21px}
+.pilot-dialog p,.workshop p,.workshop small {color:var(--text-2);margin:8px 0 16px}
+.pilot-dialog p[role=alert] {color:#ffa18a}
+.pilot-dialog input,#editor input {width:100%;margin-top:5px;background:var(--bg)}
+.pilot-dialog label:not([hidden]),#editor label {display:block;margin:12px 0;font-size:14px}
+.workshop nav {margin-right:auto;gap:18px;padding-left:22px}
+.workshop nav a {color:var(--text-2)}
+.workshop nav [aria-current] {color:var(--accent-hover)}
+.workshop main {max-width:1120px;padding:40px var(--gutter);margin:auto}
+.workshop h1 {font-size:clamp(36px,5vw,52px);line-height:1.1;letter-spacing:-.04em}
+.workshop h2 {font-size:22px}
+.studio,.workshop article {background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.studio {display:grid;grid-template-columns:1.4fr 1fr;margin-top:24px}
+.scene {background:linear-gradient(90deg,#09081055,transparent),url(/img/hero-ship-1190.webp) 52% center/cover,#111018;display:flex;align-items:flex-end;padding:32px;min-height:290px}
+#preview {width:min(310px,100%)}
+.hud {border:1px solid var(--accent);background:#191816ef;box-shadow:0 14px 32px #0005;padding:16px;font-size:14px;line-height:1.35}
+.hud span,.hud b,.radius output {float:right;color:var(--text-2);font-weight:400;font-variant-numeric:tabular-nums}
+.hud div {margin-top:12px;font-size:13px}
+.hud i {height:7px;display:block;margin-top:5px;border-radius:4px;background:linear-gradient(to right,var(--hull) 82.5%,#393835 82.5%)}
+.hud i:last-child {background:linear-gradient(to right,var(--shield) 60%,#393835 60%)}
+#editor {padding:24px}
+#editor .palette label {flex:1;margin:0}
+#editor input[type=color] {cursor:pointer;padding:2px;height:40px}
+#editor input[type=range] {display:block;padding:0;accent-color:var(--accent)}
+#editor small {display:block;font-size:13px}
+#publish {width:100%}
+#feedback {color:var(--accent-hover)}
+#equipped {justify-content:space-between;flex-wrap:wrap;overflow-wrap:anywhere}
+.library {margin:36px 0}
+.filters,.filters form {flex-wrap:wrap;justify-content:space-between}
+.filters label {font-size:14px}
+#gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(306px,100%),1fr));gap:16px;margin-top:18px}
+.workshop article {padding:18px;max-width:420px;overflow-wrap:anywhere}
+.workshop article h3 {margin-top:16px}
+.workshop article p {font-size:14px;margin-top:0}
+.workshop .help {font-size:14px;border-top:1px solid var(--border);padding-top:18px}
+@media(max-width:1360px){
+  .topbar:has(#pilot) .nav {gap:0;min-width:0;overflow:auto}
+  .topbar:has(#pilot) .nav a {padding:6px}
+  .topbar:has(#pilot) .lang-name,.topbar:has(#pilot) .status-text {display:none}
+  .topbar:has(#pilot) .lang-code {display:inline}
+  .topbar:has(#pilot) .status {padding:6px;border:0}
+}
+@media(max-width:1130px){.topbar:has(#pilot) .nav {display:none}.topbar:has(#pilot) .status{margin-left:auto}.compact-mods{display:block;color:var(--text)}}
+@media(max-width:1130px) and (min-width:761px){.topbar:has(#pilot) .status-text,.topbar:has(#pilot) .lang-name{display:inline}.topbar:has(#pilot) .lang-code{display:none}}
+@media(max-width:760px){.studio{grid-template-columns:1fr}.scene{padding:18px}.workshop nav a:not([aria-current]),.topbar:has(#pilot) .brand-name,.topbar:has(#pilot) .status{display:none}.topbar:has(#pilot) .lang{margin-left:auto}.workshop nav{padding-left:0}.workshop main{padding-top:24px}.filters input[type=search]{width:100%}}
+@media(max-width:500px){#pilot button {padding:6px;font-size:12px}.topbar:has(#pilot) .topbar-inner{gap:8px}#pilot a{max-width:66px}.topbar:has(#pilot) .lang>summary{padding:0 3px}}
+@media(max-width:385px){#pilot button+button{display:none}.topbar:has(#pilot) .lang .icon {display:none}}

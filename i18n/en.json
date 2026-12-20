@@ -227,5 +227,5 @@
   "@footer.label": "Screen reader name of the footer's links (Discord, releases, issues).",
   "footer.releases": "Releases",
   "footer.issues": "Report a problem",
-  "footer.note": "Built on the Space3d engine. No cookies, no trackers: this page only remembers your language on your device and asks the game server whether it is up."
+  "footer.note": "Built on Space3d. No cookies or trackers. Your language stays on this device. Your game login lasts for this tab."
 }

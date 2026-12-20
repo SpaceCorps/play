@@ -171,5 +171,5 @@
   "footer.label": "Andra länkar",
   "footer.releases": "Versioner",
   "footer.issues": "Rapportera ett problem",
-  "footer.note": "Byggt på Space3d-motorn. Inga kakor, ingen spårning: sidan kommer bara ihåg ditt språk på din enhet och frågar spelservern om den är igång."
+  "footer.note": "Byggt med Space3d. Inga kakor eller spårare. Språket sparas på enheten och inloggningen gäller i den här fliken."
 }
