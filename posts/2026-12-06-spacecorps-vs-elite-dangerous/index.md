@@ -66,7 +66,7 @@ The sense of scale. Flying past a ringed gas giant at the speed of light, or lan
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22.
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI).
 - **Elite Dangerous:** trailers are on [Elite's YouTube channel](https://www.youtube.com/EliteDangerous) and its [Steam page](https://store.steampowered.com/app/359320/Elite_Dangerous/); the [Trailblazers announcement](https://frontier.co.uk/node/1347) explains colonisation.
 
 ## Questions pilots ask

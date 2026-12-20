@@ -80,7 +80,7 @@ Both games are free to play. DarkOrbit sells Premium and Uridium, its rare curre
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22, from the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html).
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI), from the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html).
 - **DarkOrbit Reloaded:** screenshots and videos are on its [Steam page](https://store.steampowered.com/app/4054110/DarkOrbit_Reloaded/), and news on the [official site](https://www.darkorbit.com/).
 
 ## Questions pilots ask

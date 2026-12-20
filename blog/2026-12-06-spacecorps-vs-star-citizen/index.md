@@ -67,7 +67,7 @@ Fidelity and scope. Nothing else lets you walk from your bed to your cockpit and
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22.
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI).
 - **Star Citizen:** the [Alpha 4.7 trailer](https://www.youtube.com/watch?v=sX4_Q6AuqSI) (March 2026), and many more on the [official Star Citizen channel](https://www.youtube.com/channel/UCTeLqJq1mXUX5WWoNXLmOIA).
 
 ## Questions pilots ask

@@ -75,7 +75,7 @@ Both games let you build. In EVE, industry is a whole career: blueprints, materi
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22.
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI).
 - **EVE Online:** the classic [This is EVE trailer](https://www.youtube.com/watch?v=e2X1MIR1KMs) (2014, from [CCP's own post](https://www.eveonline.com/news/view/new-trailer-this-is-eve)), and newer videos on its [Steam page](https://store.steampowered.com/app/8500/EVE_Online/).
 
 ## Questions pilots ask

@@ -67,7 +67,7 @@ Its universe is endless and beautiful, you can land anywhere, and it has years o
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22.
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI).
 - **No Man's Sky:** the [Cosmos update video](https://www.youtube.com/watch?v=inZfjVQxC3o) (September 2026, from [Hello Games' Cosmos post](https://www.nomanssky.com/2026/09/no-mans-sky-cosmos/)), and the trailers of every update on its [Steam page](https://store.steampowered.com/app/275850/No_Mans_Sky/).
 
 ## Questions pilots ask

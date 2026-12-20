@@ -67,7 +67,7 @@ SpaceCorps 2027 is a young game in Early Access with a small team. The older gam
 
 ![The hangar of SpaceCorps 2027: a Protos in its bay, combat stats, laser and generator slots, and the inventory](https://play.spacecorps.tech/img/hangar-1600.webp "The Hangar of SpaceCorps 2027.")
 
-A short [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4) of SpaceCorps 2027, captured in version 0.4.22, is in the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html). Every 1v1 article links the official trailers or videos of the other game.
+A short [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI) of SpaceCorps 2027, is in the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html). Every 1v1 article links the official trailers or videos of the other game.
 
 ## Questions pilots ask
 

@@ -69,7 +69,7 @@ Years of content on mobile, EVE's deep sandbox and industry, a polished touch in
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22.
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI).
 - **EVE Echoes:** the [launch trailer](https://www.youtube.com/watch?v=X9VcYInR65Y) from [CCP's launch post](https://www.eveonline.com/news/view/eve-echoes-now-live), and the [EVE Echoes YouTube channel](https://www.youtube.com/channel/UCd8xVjWv8A-E62knESgelKg).
 
 ## Questions pilots ask

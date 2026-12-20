@@ -59,7 +59,7 @@ Depth and freedom. Few games simulate an economy as fully, let you fly any ship 
 
 ## Watch both
 
-- **SpaceCorps 2027:** [gameplay video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22.
+- **SpaceCorps 2027:** [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI).
 - **X4: Foundations:** the [9.00 Empire Update trailer](https://www.youtube.com/watch?v=YC4zQuYOQ38) (June 2026), and more on its [Steam page](https://store.steampowered.com/app/392160/X4_Foundations/).
 
 ## Questions pilots ask
