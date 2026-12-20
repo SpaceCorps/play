@@ -60,6 +60,11 @@
     '-3':['mint-circuit','Mint Circuit · Mint hull bar and double ring']
   };
   function images(row) {
+    if(row.official && row.id===-5)return [
+      {src:'orbit-hangar.png',label:'Orbit · Hangar with inventory on the left'},
+      {src:'orbit-dashboard.png',label:'Orbit · Dashboard and station navigation'},
+      {src:'orbit-hud.png',label:'Orbit · Flight instruments and window controls'}
+    ];
     if (row.official && (starters[row.id] || row.id===-4)) {
       return (row.id===-4?[-1,-2,-3]:[row.id]).map(id=>{
         const [file,label]=starters[id];
@@ -79,7 +84,7 @@
     const img=el('img');
     img.loading='lazy';
     img.alt=first.label;
-    if(row.official)img.classList.add('flight');
+    if(row.official && row.id!==-5)img.classList.add('flight');
     img.src=first.src;
     img.onerror=()=>img.replaceWith(placeholder());
     return img;
@@ -88,7 +93,7 @@
     const shots=images(row);
     if(!shots.length)return;
     const figure=el('figure',undefined,'screens');
-    if(row.official)figure.classList.add('flight-shots');
+    if(row.official && row.id!==-5)figure.classList.add('flight-shots');
     const full=el('a');
     full.target='_blank';
     full.rel='noopener';

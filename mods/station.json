@@ -50,13 +50,13 @@
       {"kind": "label", "rect": [200, 72, 72, 33], "text": "{hp}", "color": "#94F2DA", "size": 14},
       {"kind": "shield", "rect": [30, 123, 168, 15], "color": "#72C9FF", "fill": "#243547", "radius": 4},
       {"kind": "label", "rect": [200, 114, 72, 33], "text": "{shield}", "color": "#94F2DA", "size": 14},
-      {"kind": "button", "rect": [304, 35, 92, 48], "text": "Target", "action": "target", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
-      {"kind": "button", "rect": [405, 35, 92, 48], "text": "Chat", "action": "chat", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
-      {"kind": "button", "rect": [506, 35, 92, 48], "text": "Hangar", "action": "hangar", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
-      {"kind": "button", "rect": [607, 35, 92, 48], "text": "Quests", "action": "quests", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
-      {"kind": "button", "rect": [708, 35, 92, 48], "text": "Settings", "action": "settings", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [304, 8, 92, 42], "text": "Target", "action": "target", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [405, 8, 92, 42], "text": "Chat", "action": "chat", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [506, 8, 92, 42], "text": "Hangar", "action": "hangar", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [607, 8, 92, 42], "text": "Quests", "action": "quests", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [708, 8, 92, 42], "text": "Settings", "action": "settings", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
       {"kind": "hotbar", "rect": [0, 0, 1000, 1000]},
-      {"kind": "mapWindow", "rect": [0, 0, 1000, 1000]}
+      {"kind": "button", "rect": [809, 8, 92, 42], "text": "Map", "action": "minimap", "fill": "#20475B", "color": "#D7FFFA", "radius": 6}
     ]
   },
   "incompatible": []
