@@ -23,16 +23,9 @@
 /* ---------- sign-in ---------- */
 .panel { padding: 22px; }
 .panel[hidden] { display: none; }
-.form { display: grid; gap: 14px; max-width: 420px; }
-.field { display: grid; gap: 6px; }
-.field label { font-size: 13.5px; font-weight: 600; color: var(--text-2); }
-.field input {
-  width: 100%; min-height: 44px; padding: 9px 12px; border-radius: var(--radius-control);
-  background: var(--bg); color: var(--text); border: 1px solid var(--border); font: 400 16px/1.3 var(--font);
-}
-.field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.form .btn { justify-self: start; }
-
+.pilot-actions { display:flex; flex-wrap:wrap; gap:12px; }
+#retry-status[hidden],.premium [hidden] {display:none}
+#retry-status {margin-top:12px}
 /* ---------- who is signed in ---------- */
 .who { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
 .who-name { font-size: 18px; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
@@ -80,8 +73,8 @@
   .panel, .product { padding: 18px; }
   .manage { padding: 16px 18px; }
   .block { margin-top: 32px; }
-  .form { max-width: none; }
-  .form .btn { justify-self: stretch; }
+
+
   .who .btn { width: 100%; }
 }
 

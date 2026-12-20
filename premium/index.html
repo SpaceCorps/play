@@ -15,6 +15,7 @@
 <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="/mods/style.css">
 <link rel="stylesheet" href="premium.css">
 </head>
 <body>
@@ -26,9 +27,12 @@
     </a>
     <nav class="nav" aria-label="Pages">
       <a href="../">Download</a>
+      <a href="/mods/">Mods</a>
       <a href="../privacy/">Privacy</a>
       <a href="terms/">Terms of sale</a>
     </nav>
+    <a class="compact-mods" href="/mods/">Mods</a>
+    <div id="pilot"></div>
   </div>
 </header>
 
@@ -47,34 +51,24 @@
   <!-- the result of the last step: thank you, nothing was charged, a problem -->
   <p class="msg" id="banner" role="status" aria-live="polite" hidden></p>
 
-  <section class="block" id="signed-out" aria-labelledby="signin-title">
-    <h2 id="signin-title">Sign in with your game account</h2>
-    <p class="intro">Use the user name and password of your SpaceCorps account. They go to the game server and nowhere else, and this page does not keep them. Don&rsquo;t have an account yet? Create one in the game first.</p>
-    <div class="card panel">
-      <form class="form" id="signin-form" novalidate>
-        <div class="field">
-          <label for="user">User name</label>
-          <input id="user" name="username" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
-        </div>
-        <div class="field">
-          <label for="pass">Password</label>
-          <input id="pass" name="password" type="password" autocomplete="current-password" required>
-        </div>
-        <button class="btn btn-primary" type="submit" id="signin-btn">Sign in</button>
-        <p class="msg msg-error" id="signin-msg" role="alert" hidden></p>
-      </form>
+  <section class="block card panel" id="signed-out" aria-labelledby="signin-title" hidden>
+    <h2 id="signin-title">Your game account</h2>
+    <p class="intro">Log in to check your Premium status or create a SpaceCorps account to get started.</p>
+    <div class="pilot-actions">
+      <button class="btn btn-primary" type="button" id="signin-btn">Log in</button>
+      <button class="btn btn-secondary" type="button" id="signup-btn">Create account</button>
     </div>
   </section>
+  <button class="btn btn-secondary" type="button" id="retry-status" hidden>Retry Premium status</button>
 
-  <section class="block" id="signed-in" aria-labelledby="account-title" hidden>
-    <h2 id="account-title">Your account</h2>
+  <section class="block" id="signed-in" aria-labelledby="premium-account-title" hidden>
+    <h2 id="premium-account-title">Your account</h2>
     <div class="card panel">
       <div class="who">
         <div>
           <div class="who-label">Signed in as</div>
           <div class="who-name" id="who-name"></div>
         </div>
-        <button class="btn btn-secondary" type="button" id="signout">Sign out</button>
       </div>
       <div class="state">
         <div>Premium: <span class="badge badge-off" id="premium-badge">not running</span> <span id="premium-until"></span></div>
@@ -152,6 +146,7 @@
   </div>
 </footer>
 
-<script src="premium.js"></script>
+<script src="/mods/account.js?v=2"></script>
+<script src="premium.js?v=2"></script>
 </body>
 </html>

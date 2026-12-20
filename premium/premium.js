@@ -4,32 +4,10 @@
 (function () {
   'use strict';
 
-  // The game server (Home). The ONE place the address is written.
-  const API = 'https://spacecorps-game.sliplane.app';
-
-  // For trying the page against a local mock API (scripts/mock-premium-api.py): only a page that is itself served from this machine may
-  // name another API, with ?api=http://127.0.0.1:8787. On the real site the constant above is all there is.
-  const LOCAL_PAGE = ['localhost', '127.0.0.1', '[::1]'].indexOf(location.hostname) !== -1;
-  function apiBase() {
-    const asked = LOCAL_PAGE ? new URLSearchParams(location.search).get('api') : null;
-    return asked && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(asked) ? asked : API;
-  }
-  const BASE = apiBase();
-
-  const TOKEN_KEY = 'spacecorps.premium.token';
-  const $ = function (id) { return document.getElementById(id); };
-
-  // ---- the session (this tab only) --------------------------------------------------------------------------------------------------------------
-
-  let token = '';
-  try { token = sessionStorage.getItem(TOKEN_KEY) || ''; } catch (e) { token = ''; }
-
-  function setToken(value) {
-    token = value || '';
-    try {
-      if (token) sessionStorage.setItem(TOKEN_KEY, token); else sessionStorage.removeItem(TOKEN_KEY);
-    } catch (e) { /* the page still works until it is reloaded */ }
-  }
+  const account = window.pilotAccount;
+  const LOCAL_PAGE = ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+  const $ = id => document.getElementById(id);
+  let generation = 0;
 
   // ---- the state of the page --------------------------------------------------------------------------------------------------------------------
 
@@ -47,28 +25,12 @@
     this.text = text || '';
   }
 
-  function api(method, path, body) {
-    const headers = {};
-    if (token) headers['Authorization'] = 'Bearer ' + token;
-    if (body !== undefined) headers['Content-Type'] = 'application/json';
-    return fetch(BASE + path, {
-      method: method,
-      headers: headers,
-      body: body === undefined ? undefined : JSON.stringify(body),
-      cache: 'no-store',
-      credentials: 'omit',
-      referrerPolicy: 'no-referrer',
-    }).then(function (res) {
-      // the server renews a token that is an hour old and says so in this header
-      const renewed = res.headers.get('x-refreshed-token');
-      if (renewed && token) setToken(renewed);
-      return res.text().then(function (text) {
-        if (!res.ok) throw new ApiError(res.status, text);
-        return text;
-      });
-    }, function () {
-      throw new ApiError(0, '');
-    });
+  async function api(method, path, body) {
+    let reply;
+    try { reply = await account.request(path.slice('/api/'.length), method, body); }
+    catch { throw new ApiError(0, ''); }
+    if (!reply.res.ok) throw new ApiError(reply.res.status, reply.text);
+    return reply.text;
   }
 
   function json(text) {
@@ -126,7 +88,7 @@
       try { el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { /* not important */ }
     }
   };
-  const signinMsg = function (text) { show($('signin-msg'), text, 'error'); };
+
 
   // "14 December 2026, 18:04 CET"
   function when(iso) {
@@ -140,7 +102,7 @@
   // ---- drawing ----------------------------------------------------------------------------------------------------------------------------------
 
   function render() {
-    $('signed-out').hidden = state.signedIn;
+    $('signed-out').hidden = !!account.user;
     $('signed-in').hidden = !state.signedIn;
 
     const canBuy = state.signedIn && state.paymentsOpen && !state.busy;
@@ -174,7 +136,7 @@
     // Manage subscription: for a pilot who has one (and when Stripe could not be asked, in case he has)
     $('manage').hidden = !(state.signedIn && state.paymentsOpen && state.subscription !== false);
     $('manage-btn').disabled = state.busy;
-    $('signout').disabled = false;
+
 
     const subState = $('sub-state');
     if (!state.signedIn) subState.textContent = '';
@@ -197,73 +159,39 @@
 
   // ---- sign in, sign out ------------------------------------------------------------------------------------------------------------------------
 
-  function signOut(message, kind) {
-    setToken('');
-    state.signedIn = false;
-    state.subscription = false;
-    state.paymentsOpen = true;
-    $('pass').value = '';
-    $('agree-premium').checked = false;
-    $('agree-sub').checked = false;
-    signinMsg('');
-    banner(message || '', kind);
-    render();
-  }
-
-  // Asks the server who this is and what he has. false: the token is no good (the page has gone back to the sign-in).
-  function refresh() {
-    return api('GET', '/api/payment/status').then(function (text) {
-      drawStatus(json(text));
+  async function refresh() {
+    const current = generation;
+    $('retry-status').hidden = true;
+    try {
+      const status = json(await api('GET', '/api/payment/status'));
+      if (current !== generation) return false;
+      if (!status.username || status.username !== account.user?.username) throw new ApiError(502, '');
+      drawStatus(status);
       state.signedIn = true;
       render();
       return true;
-    }, function (err) {
-      if (err instanceof ApiError && err.status === 401) {
-        signOut('Your session ended. Please sign in again.', 'info');
-        return false;
-      }
-      if (state.signedIn) {
-        banner(explain(err), 'error');
-      } else {
-        // a token from this tab that could not be checked (the server is down): sign-in stays, with the reason
-        setToken('');
-        signinMsg(explain(err));
-        render();
-      }
+    } catch (err) {
+      if (current !== generation) return false;
+      banner(explain(err), 'error');
+      $('retry-status').hidden = !account.user;
       return false;
-    });
+    }
   }
 
-  function signIn(ev) {
-    ev.preventDefault();
-    const username = $('user').value.trim();
-    const password = $('pass').value;
-    if (!username || !password) {
-      signinMsg('Enter your user name and your password.');
-      return;
+  async function pilotChanged() {
+    generation++;
+    state.signedIn = false;
+    state.subscription = false;
+    state.paymentsOpen = false;
+    $('who-name').textContent = '';
+    $('agree-premium').checked = $('agree-sub').checked = false;
+    $('retry-status').hidden = true;
+    restoreLabels();
+    if (account.user) {
+      if (await refresh()) await afterSignIn();
+    } else if (pendingSession) {
+      banner('Log in with the pilot used at checkout to check your payment.', 'info');
     }
-    signinMsg('');
-    banner('');
-    state.busy = true;
-    $('signin-btn').disabled = true;
-    $('signin-btn').textContent = 'Signing in…';
-    api('POST', '/api/auth/login', { username: username, password: password }).then(function (text) {
-      // the answer is the token as plain text (some servers may wrap it in a JSON string)
-      const value = text.trim().replace(/^"|"$/g, '');
-      if (!value) throw new ApiError(500, '');
-      setToken(value);
-      $('pass').value = '';
-      return refresh().then(function (ok) { if (ok) return afterSignIn(); });
-    }).catch(function (err) {
-      if (err instanceof ApiError && err.status === 400) signinMsg('Wrong user name or password.');
-      else if (err instanceof ApiError && err.status === 403) signinMsg(err.text || 'This account cannot sign in.');
-      else signinMsg(explain(err));
-    }).then(function () {
-      state.busy = false;
-      $('signin-btn').disabled = false;
-      $('signin-btn').textContent = 'Sign in';
-      render();
-    });
   }
 
   // ---- coming back from Stripe ------------------------------------------------------------------------------------------------------------------
@@ -295,17 +223,20 @@
     return confirmPayment(pendingSession, 0);
   }
 
-  function confirmPayment(id, attempt) {
+  function confirmPayment(id, attempt, current = generation) {
+    if (current !== generation) return;
     banner('Confirming your payment…', 'info');
     return api('POST', '/api/payment/sync-session', { session_id: id }).then(function () {
+      if (current !== generation) return;
       pendingSession = '';
       cleanUrl();
-      return refresh().then(function () {
+      return refresh().then(function (ok) {
+        if (!ok || current !== generation) return;
         const until = $('premium-until').textContent;
         banner('Thank you for supporting SpaceCorps! Premium is running' + (until ? ' ' + until : '') + '.', 'ok');
       });
     }, function (err) {
-      if (err instanceof ApiError && err.status === 401) { signOut('Your session ended. Please sign in again.', 'info'); return; }
+      if (current !== generation) return;
       // A payment that is not this pilot's is not asked about again
       if (err instanceof ApiError && err.status === 400 && /does not belong/i.test(err.text)) {
         pendingSession = '';
@@ -315,7 +246,7 @@
       }
       // Stripe may take a moment to say "paid": ask again a few times
       if (attempt < 4) {
-        return new Promise(function (resolve) { setTimeout(resolve, 3000); }).then(function () { return confirmPayment(id, attempt + 1); });
+        return new Promise(function (resolve) { setTimeout(resolve, 3000); }).then(function () { return confirmPayment(id, attempt + 1, current); });
       }
       pendingSession = '';
       cleanUrl();
@@ -337,22 +268,25 @@
   }
 
   function go(path, body, button, busyText) {
-    if (state.busy) return;
+    if (state.busy || !state.signedIn || button.disabled) return;
+    const current = generation;
     state.busy = true;
     banner('');
     const label = button.textContent;
     button.textContent = busyText;
     render();
     api('POST', path, body).then(function (text) {
+      if (current !== generation) return;
       const url = stripeUrl(json(text).url || '');
       if (!url) throw new ApiError(502, '');
       // the browser goes to Stripe; the busy state stays until it has left
       location.assign(url);
     }).catch(function (err) {
+      if (current !== generation) return;
       state.busy = false;
       button.textContent = label;
       if (err instanceof ApiError && err.status === 401) {
-        signOut('Your session ended. Please sign in again.', 'info');
+        banner(explain(err), 'info');
         return;
       }
       banner(err instanceof ApiError && err.status === 502 ? 'Stripe did not answer as expected. Nothing was charged. Try again in a minute.' : explain(err), 'error');
@@ -383,24 +317,17 @@
 
   // ---- start ------------------------------------------------------------------------------------------------------------------------------------
 
-  $('signin-form').addEventListener('submit', signIn);
-  $('signout').addEventListener('click', function () { signOut('You are signed out.', 'info'); });
+  $('signin-btn').onclick = () => account.open();
+  $('signup-btn').onclick = () => account.open(true);
+  $('retry-status').onclick = () => { banner(''); pilotChanged(); };
   $('agree-premium').addEventListener('change', render);
   $('agree-sub').addEventListener('change', render);
   $('buy-premium').addEventListener('click', buyPremium);
   $('buy-sub').addEventListener('click', buySubscription);
   $('manage-btn').addEventListener('click', manage);
-  window.addEventListener('pageshow', function (ev) { if (ev.persisted) restoreLabels(); });
-
-  // a tick left from before the page was reloaded or came back from Stripe is not consent to this payment
-  $('agree-premium').checked = false;
-  $('agree-sub').checked = false;
-
   readReturn();
-  render();
-  if (token) {
-    refresh().then(function (ok) { if (ok) return afterSignIn(); });
-  } else if (pendingSession) {
-    banner('Your payment went through. Sign in to see your Premium; it is added to your account automatically.', 'ok');
-  }
+  account.ready.then(() => {
+    window.addEventListener('pilotchange', () => { banner(''); pilotChanged(); });
+    pilotChanged();
+  });
 })();
