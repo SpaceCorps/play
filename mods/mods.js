@@ -60,6 +60,11 @@
     '-3':['mint-circuit','Mint Circuit · Mint hull bar and double ring']
   };
   function images(row) {
+    if(row.official && row.id===-6)return [
+      {src:'pulse-dashboard.png',label:'Pulse · Scripted station console and navigation tabs'},
+      {src:'pulse-hangar.png',label:'Pulse · Cargo rows and equipment in the hangar'},
+      {src:'pulse-flight.png',label:'Pulse · Clickable hull and shield gauges in flight'}
+    ];
     if(row.official && row.id===-5)return [
       {src:'orbit-hangar.png',label:'Orbit · Hangar with inventory on the left'},
       {src:'orbit-dashboard.png',label:'Orbit · Dashboard and station navigation'},
@@ -84,7 +89,7 @@
     const img=el('img');
     img.loading='lazy';
     img.alt=first.label;
-    if(row.official && row.id!==-5)img.classList.add('flight');
+    if(row.official && row.id>=-4)img.classList.add('flight');
     img.src=first.src;
     img.onerror=()=>img.replaceWith(placeholder());
     return img;
@@ -93,7 +98,7 @@
     const shots=images(row);
     if(!shots.length)return;
     const figure=el('figure',undefined,'screens');
-    if(row.official && row.id!==-5)figure.classList.add('flight-shots');
+    if(row.official && row.id>=-4)figure.classList.add('flight-shots');
     const full=el('a');
     full.target='_blank';
     full.rel='noopener';
@@ -332,6 +337,15 @@
       }
       body.append(el('p',(row.official?'Official · ':'By ')+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
         el('p',row.description,'description'));
+      if(row.official && row.id===-6){
+        const source=el('a','Download Pulse source (.zip)');
+        source.href='pulse-source.zip';
+        const guide=el('a','Learn to code components');
+        guide.href='create/#code';
+        const links=el('p');
+        links.append(source,' · ',guide);
+        body.append(links);
+      }
       body.append(el('p',collection?'Following a collection syncs additions and removals. Direct subscriptions take priority, then the first compatible mod in the newest collection.':
         row.format==='preset'?'Auto-installs with the next compatible game client at Home. Newest direct subscription wins, then collection order. A conflict pauses the whole package until the winning mod is removed.':
         'Manual install. Review the files and instructions before using this community download. Subscription tracks it in your library. The game never runs these files automatically.','notice'));
