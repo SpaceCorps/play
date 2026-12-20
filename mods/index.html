@@ -7,20 +7,21 @@
   <meta name="description" content="Discover client mods, follow collections and share your own creations with the SpaceCorps community.">
   <link rel="icon" href="/img/favicon.svg">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <script defer src="account.js"></script>
-  <script defer src="mods.js"></script>
+  <script defer src="mods.js?v=3"></script>
 </head>
 <body class="workshop">
 <header class="topbar"><div class="topbar-inner">
   <a class="brand" href="/" aria-label="SpaceCorps 2027 home"><img src="/img/icon-128.png" width="28" height="28" alt=""><span class="brand-name">SpaceCorps 2027</span></a>
-  <nav aria-label="Game"><a href="/#download">Download</a><a href="/wiki.html">Wiki</a><a aria-current="page" href="/mods/">Mods</a></nav>
+  <nav aria-label="Game"><a href="/#download">Download</a><a href="/wiki.html">Wiki</a><a aria-current="page" href="/mods/">Mods</a><a href="/premium/">Support project</a></nav>
   <div id="pilot"></div>
 </div></header>
 <main>
   <div class="heading">
     <h1>Mods</h1>
     <div class="actions">
+      <a class="creator-link" href="create/">Creator guide</a>
       <button id="collect"><svg viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Create collection</button>
       <button id="upload" class="primary"><svg viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v5h16v-5"/></svg>Upload mod</button>
     </div>
@@ -47,11 +48,11 @@
       <select id="sort" aria-label="Sort order"><option value="popular">Most subscribed</option><option value="new">Newest</option><option value="updated">Recently updated</option></select>
     </div>
   </div>
-  <p id="sync" hidden>Subscriptions sync at sign-in or when you refresh Mods in the game. Client ZIPs and source mods need manual installation. A direct subscription takes priority over a collection.</p>
+  <p id="sync" hidden>Subscriptions are saved now. The next game client will sync them at sign-in and when you refresh Mods. Client ZIPs and source mods need manual installation. A direct subscription takes priority over a collection.</p>
   <div id="gallery"></div>
   <div id="message" role="status">Loading mods…</div>
   <button id="more" hidden>Load more</button>
-  <footer>In SpaceCorps, open Settings → Interface → Mods to refresh your library. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></footer>
+  <footer>The in-game Mods menu arrives in the next client update. <a href="create/">Make a mod</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></footer>
 </main>
 <dialog id="panel" aria-labelledby="modal-title">
   <div class="modal-head"><h2 id="modal-title"></h2><button id="close" aria-label="Close">×</button></div>
@@ -63,11 +64,16 @@
     <label>Name<input name="name" required minlength="2" maxlength="64" placeholder="Give it a name"></label>
     <label>Description<textarea name="description" rows="3" maxlength="700" placeholder="What changes? Include any compatibility or installation notes."></textarea></label>
     <div id="file-panel">
+      <p class="notice">First upload? Download <a href="ice-vector.json" download>Ice Vector</a>, customize the JSON locally and attach it below. <a href="create/" target="_blank" rel="noopener">File formats and CLI guide ↗</a></p>
       <label>Category<select name="category"></select></label>
       <label>Client package<input name="file" type="file" accept=".zip,.scmod,.json"></label>
       <small>Upload a ZIP up to 8 MiB, a client source patch (.scmod) up to 4 MiB or a game preset (.json) up to 8 KiB. Only presets apply automatically. <a href="example.json" download>Example preset</a></small>
     </div>
     <label>Cover image <span>Optional</span><input name="cover" type="file" accept="image/png,image/jpeg,image/webp"></label>
+    <label>Gallery screenshots <span>Optional</span><input name="screenshots" type="file" multiple accept="image/png,image/jpeg,image/webp"></label>
+    <small>Choose up to four PNG, JPEG or WebP images, up to 8 MiB each. We resize them to fit 960 × 540 and remove metadata. New selections replace the gallery.</small>
+    <div id="thumbnails" class="previews"></div>
+    <label class="agree" id="remove-gallery" hidden><input name="clearImages" type="checkbox"> Remove existing screenshots</label>
     <div id="members-panel">
       <h3>Included mods</h3>
       <div id="selected"></div>

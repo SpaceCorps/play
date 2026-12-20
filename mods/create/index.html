@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator guide · SpaceCorps Mods</title>
+  <meta name="description" content="Make a SpaceCorps HUD or audio preset, package a client mod and publish from your browser or terminal.">
+  <link rel="icon" href="/img/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="../account.js?v=2"></script>
+</head>
+<body class="workshop">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="/" aria-label="SpaceCorps 2027 home"><img src="/img/icon-128.png" width="28" height="28" alt=""><span class="brand-name">SpaceCorps 2027</span></a>
+  <nav aria-label="Game"><a href="/#download">Download</a><a href="/wiki.html">Wiki</a><a aria-current="page" href="/mods/">Mods</a><a href="/premium/">Support project</a></nav>
+  <div id="pilot"></div>
+</div></header>
+<main>
+  <header class="heading"><div><a href="/mods/">← Mods</a><h1>Creator guide</h1></div>
+    <div class="actions"><a class="btn btn-secondary" href="../scmods.py" download>Download CLI</a><a class="btn btn-primary" href="../?upload=1">Upload mod</a></div>
+  </header>
+  <div class="guide">
+    <nav aria-label="Guide sections">
+      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
+      <a href="#upload">Upload and images</a><a href="#cli">Command line</a><a href="#manage">Updates and collections</a><a href="#help">Troubleshooting</a>
+    </nav>
+    <article>
+      <section id="first">
+        <h2>Make your first HUD</h2>
+        <p>Start with a working skin. Each file below is a complete mod. Open it in a text editor, change the colors, and save it with a <code>.json</code> extension.</p>
+        <div class="kits">
+          <a href="../ice-vector.json" download><img src="../ice-vector.svg" alt="Blue targeting ring with two short meters">Ice Vector ↓</a>
+          <a href="../solar-relay.json" download><img src="../solar-relay.svg" alt="Gold and coral bars with midpoint marks">Solar Relay ↓</a>
+          <a href="../mint-circuit.json" download><img src="../mint-circuit.svg" alt="Two green and violet concentric gauges">Mint Circuit ↓</a>
+        </div>
+        <ol>
+          <li>Download Ice Vector and change <code>hull</code> to <code>#FFCF82</code>. Set <code>corners</code> to <code>4</code> for a squarer frame. Keep the quotes around colors.</li>
+          <li>Save a copy as <code>my-hud.json</code> in UTF-8. Leave the script in place or remove that field for a color-only skin.</li>
+          <li>Run the optional <a href="#cli">local checks</a>, then <a href="../?upload=1">upload the file</a> under Interface. Use a distinct title and credit the original. Select Subscribe on the published listing.</li>
+        </ol>
+        <p class="note">You can subscribe now. In-game support starts with the client update after 0.5.17. At Home, open Settings → Interface → Mods and choose Refresh. The HUD is visible in flight.</p>
+      </section>
+      <section id="formats">
+        <h2>Choose what to upload</h2>
+        <h3>In-game presets · JSON up to 8 KiB</h3>
+        <p>Upload the JSON file itself. Include HUD colors, a drawing program, an audio mix or both HUD and audio. The official client applies supported presets on sign-in or refresh. <a href="../example.json" download>Download a combined example</a>.</p>
+        <h3>Client packages · ZIP up to 8 MiB</h3>
+        <p>Use a ZIP for client assets, fonts, sound packs, tools or code. Include a README with the supported game version, dependencies, exact installation and removal steps, and credits. Explain whether a separate build is needed. A typical archive contains <code>README.md</code>, <code>LICENSE</code> and a folder of your files.</p>
+        <p>Players download and review these manually. Subscribing tracks a package in the library. It does not install a ZIP, load a native plugin or change multiplayer rules.</p>
+        <h3>Custom builds · SCMod up to 4 MiB</h3>
+        <p>For developers with authorized source access, stage client-side text changes and run <code>python modkit/source.py pack ../my-mod.scmod</code>. Include the exact base commit and build steps in your listing. Supported patch roots are <code>client/</code>, <code>assets/</code>, <code>mobile/</code> and <code>web/</code>.</p>
+        <p>Review the patch and all dependencies before compiling. From a separate clean checkout at the stated commit, run <code>python modkit/source.py check ../my-mod.scmod</code>. For a reviewed patch use <code>python modkit/source.py apply ../my-mod.scmod --reviewed</code> and rebuild. Keep server changes and private game code out of uploads.</p>
+      </section>
+      <section id="preset">
+        <h2>Preset fields</h2>
+        <p>The smallest color preset needs a format number and a complete HUD. This example adds a live hull meter.</p>
+<pre><code>{
+  "format": 1,
+  "hud": {
+    "hull": "#80FFBB",
+    "shield": "#BEAFFF",
+    "accent": "#F0FF98",
+    "corners": 6,
+    "script": "10 5 hull 200 * 4 box.hull"
+  }
+}</code></pre>
+        <p>Use six-digit hex colors. The brightness check requires <code>299R + 587G + 114B ≥ 125000</code>, with each channel from 0 to 255. Corners range from 0 to 12. The script is optional.</p>
+        <h3>Audio without a HUD</h3>
+<pre><code>{
+  "format": 1,
+  "audio": {
+    "music": 100, "sfx": 40,
+    "ambient": 65, "ui": 90
+  }
+}</code></pre>
+        <p>Include all four channels. Each integer from 0 to 100 is a percentage of the player’s own setting. A muted channel stays muted. Use a single <code>format</code> field if combining HUD and audio.</p>
+      </section>
+      <section id="script">
+        <h2>HUD scripting</h2>
+        <p>Draw on a 220 × 64 canvas above the ship. Coordinates start at the upper left. Put values first, then the operation. In the example above, <code>hull 200 *</code> gives a width of 100 at half health. The box starts at x 10, y 5 and is four pixels high.</p>
+        <p>This pulsing ring and shield meter fit in one JSON string. Use <code>\n</code> for a line break.</p>
+<pre><code>"script": "110 32 time sin 2 * 16 + 2 ring.accent\n10 54 shield 200 * 4 box.shield"</code></pre>
+        <dl>
+          <dt>Inputs</dt><dd><code>hull shield</code> read fractions from 0 to 1. <code>speed config time</code> read ship speed, active configuration and elapsed UI seconds. Reduced motion freezes time.</dd>
+          <dt>Math</dt><dd><code>+ - * / &lt; &gt;</code> consume two numbers. Comparisons produce 0 or 1. Division by zero returns 0. <code>sin clamp dup</code> take a sine in radians, clamp to 0–1 or duplicate the last number.</dd>
+          <dt>Choose and store</dt><dd><code>condition yes no choose</code> selects yes if the condition is nonzero. <code>store0</code> through <code>store3</code> save values. <code>r0</code> through <code>r3</code> read them. Registers reset each frame.</dd>
+          <dt>Shapes</dt><dd><code>x y width height box.hull</code>, <code>x1 y1 x2 y2 line.shield</code> and <code>x y radius thickness ring.accent</code>. Use any of the three colors on any shape. Ring radius is capped at 64 and stroke at 1–6.</dd>
+        </dl>
+        <p>Finish with an empty stack. Limits are 2,048 ASCII bytes, 256 instructions, 32 stacked values, 32 shapes and numbers up to 1,000,000 in magnitude. A semicolon starts a line comment. Programs draw only. They cannot read files, contact servers or send game commands.</p>
+      </section>
+      <section id="upload">
+        <h2>Publish from your browser</h2>
+        <ol>
+          <li>Log in with your game account or choose Create account. Select <a href="../?upload=1">Upload mod</a>.</li>
+          <li>Choose a name of 2–64 characters and a category. Describe the effect, supported versions and installation in up to 700 characters. Attach one package.</li>
+          <li>Add a cover and up to four screenshots. Choose PNG, JPEG or WebP files up to 8 MiB each. Use a wide cover with the subject centered. The browser fits images into 960 × 540 and converts them to JPEG. Check the preview and remove private chat or account details before publishing.</li>
+          <li>Confirm that you can share the content. Select Publish mod. Your pilot name, files, images and description become public. Find your listing in My uploads and share its link.</li>
+        </ol>
+        <p>Upload only content you have permission to distribute. Exclude credentials, saved sessions and personal files. Review manual downloads before use. To report an item, open its listing and choose Report this item.</p>
+      </section>
+      <section id="cli">
+        <h2>Publish from the command line</h2>
+        <p><a href="../scmods.py" download>Download scmods.py</a> and save it beside your package. Use Python 3.9 or later with no additional packages. On macOS or Linux you may need <code>python3</code> in place of <code>python</code>.</p>
+        <h3>Check locally</h3>
+<pre><code>python scmods.py check my-hud.json</code></pre>
+        <p>This checks the package type, size and basic structure offline. The server validates HUD instructions and image dimensions when publishing.</p>
+        <h3>Upload a new mod</h3>
+<pre><code>python scmods.py upload my-hud.json --pilot YourPilot --name "Amber Vector" --category Interface --description "Gold hull and blue shields" --publish</code></pre>
+        <p>Replace YourPilot with your pilot name. Enter your password at the private terminal prompt. The CLI keeps the session in memory only. <code>--publish</code> confirms you have permission to share the files publicly.</p>
+        <p>Add <code>--cover cover.jpg --image flight.jpg --image map.jpg</code> for pictures. CLI images must already be JPEG, up to 960 × 540 and 256 KiB each. Repeat <code>--image</code> up to four times. The browser can convert larger images.</p>
+        <h3>Update an existing release</h3>
+<pre><code>python scmods.py update my-hud.json --pilot YourPilot --id 42 --revision 1 --publish</code></pre>
+        <p>Replace 42 with the number in your listing link and 1 with the displayed revision. The CLI prints the new revision and link. Omitted metadata and pictures stay unchanged. Run <code>python scmods.py --help</code> for categories and options.</p>
+      </section>
+      <section id="manage">
+        <h2>Keep subscribers up to date</h2>
+        <p>In My uploads, open your item and choose Update listing. Keep the package format the same. A replacement keeps your URL and subscribers. Use Remove to withdraw the listing for everyone. Files people already downloaded stay on their devices.</p>
+        <p>Create a collection or use Add to collection on a mod. Reorder up to 16 different mods with the arrow controls. Subscribers receive changes on refresh. Each pilot can publish 20 mods and 20 collections, and subscribe directly to 50 items.</p>
+        <p>HUD and audio resolve separately. The newest direct subscription wins, followed by the first compatible mod in the most recently subscribed collection. Removing a collection leaves direct subscriptions intact.</p>
+      </section>
+      <section id="help">
+        <h2>Troubleshooting</h2>
+        <details><summary>My JSON is rejected</summary><p>Use double quotes, no trailing commas and no extra fields. Keep format at 1. Try a starter file unchanged first, then add your changes one at a time.</p></details>
+        <details><summary>My upload changed while I was working</summary><p>Reopen the listing and review the current revision. Use the latest number with the CLI to keep a newer upload from being overwritten accidentally.</p></details>
+        <details><summary>I subscribed but nothing changed</summary><p>Check the package type and game version. ZIPs and source patches require manual installation. On compatible clients, refresh Mods at Home and check which preset is active. A directly subscribed HUD can override a collection.</p></details>
+      </section>
+      <a class="btn btn-primary" href="../?upload=1">Upload mod</a>
+    </article>
+  </div>
+</main></body></html>

@@ -59,8 +59,9 @@
     img.alt = '';
     img.loading = 'lazy';
     const fallback = ['wraith-1600','galaxy-1600','station-1600','combat-1600','hero-ship-1190','hangar-1600'];
-    const asset = '/img/' + fallback[row.id % fallback.length] + '.webp';
-    img.src = row.cover ? account.asset(row.id,'cover')+'?v='+row.revision : asset;
+    const asset = '/img/' + fallback[Math.abs(row.id) % fallback.length] + '.webp';
+    const starter = ({'-1':'ice-vector','-2':'solar-relay','-3':'mint-circuit','-4':'starter-kit'})[row.id];
+    img.src = row.official && starter ? starter+'.svg' : row.cover ? account.asset(row.id,'cover')+'?v='+row.revision : asset;
     img.onerror = () => {img.onerror=null; img.src=asset;};
     return img;
   }
@@ -110,7 +111,7 @@
     visual.append(art(row), el('span',row.category || 'Collection','tag'));
     if(row.format==='zip'||row.format==='source')visual.append(el('span','Manual','tag manual'));
     const copy=el('div',undefined,'card-copy');
-    copy.append(el('h3',row.name),el('p','by '+row.author+'  ·  '+packageType(row)));
+    copy.append(el('h3',row.name),el('p',(row.official?'Official · ':'by ')+row.author+'  ·  '+packageType(row)));
     open.append(visual,copy);
     const actions=el('div',undefined,'card-actions');
     const inherited = library.find(r=>r.id===row.id && r.via);
@@ -156,7 +157,7 @@
       } else if(tab==='mine') {
         const author=account.user.username;
         const both=await Promise.all(['mod','collection'].map(kind=>api('mods?'+new URLSearchParams({kind,author,q,sort}))));
-        result={items:both.flatMap(r=>r.items)};
+        result={items:both.flatMap(r=>r.items).filter(item=>!item.official)};
       } else {
         result=await api('mods?'+new URLSearchParams({kind:tab,category,q,sort,offset}));
       }
@@ -220,7 +221,7 @@
       if(panel.open)close();
       await load();
       const still=library.some(i=>i.id===row.id);
-      feedback(subscribed?row.name+' added to your subscriptions. '+(row.format==='preset'?'Refresh Mods in the game to sync.':row.kind==='collection'?'Membership changes will sync automatically.':'Download and review the files before manual installation.'):
+      feedback(subscribed?row.name+' added to your subscriptions. '+(row.format==='preset'?'Saved for the next game client.':row.kind==='collection'?'Your library follows membership changes.':'Download and review the files before manual installation.'):
         still?'Direct subscription removed. A collection still includes this mod.':'Unsubscribed from '+row.name+'.');
     });
   }
@@ -251,10 +252,25 @@
         link.className='download';
         buttons.append(link);
       }
-      body.append(img,el('p','By '+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
+      body.append(img);
+      if(row.screenshots) {
+        const gallery=el('div',undefined,'previews');
+        const cover=img.src;
+        for(let i=0;i<=row.screenshots;i++){
+          const src=i?account.asset(id,'images/'+i)+'?v='+row.revision:cover;
+          const thumb=el('img');
+          thumb.src=src;
+          thumb.alt=i?'Screenshot '+i:'Cover';
+          const show=button('',()=>{img.src=src;img.alt=thumb.alt;img.classList.toggle('full-image',i>0);});
+          show.append(thumb);
+          gallery.append(show);
+        }
+        body.append(gallery);
+      }
+      body.append(el('p',(row.official?'Official · ':'By ')+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
         el('p',row.description,'description'));
       body.append(el('p',collection?'Following a collection syncs additions and removals. Direct subscriptions take priority, then the first compatible mod in the newest collection.':
-        row.format==='preset'?'In-game preset. Refresh Mods at the station to apply. The most recent direct subscription wins for each type.':
+        row.format==='preset'?'HUD and audio presets apply with the next game client. The most recent direct subscription wins for each type.':
         'Manual install. Review the files and instructions before using this community download. Subscription tracks it in your library. The game never runs these files automatically.','notice'));
       const source=library.find(i=>i.id===id)?.via;
       const parent=source && library.find(i=>i.id===source);
@@ -266,7 +282,7 @@
           body.append(compact(member,[button('View',()=>details(member.id))]));
         }
       }
-      if(row.author===account.user?.username){
+      if(!row.official && row.author===account.user?.username){
         const owner=el('div',undefined,'actions owner');
         owner.append(button(collection?'Manage collection':'Update listing',()=>publish(row.kind,row,result.items)),
           button('Remove',()=>{
@@ -295,7 +311,7 @@
     try {
       const mine=await api('mods?kind=collection&author='+encodeURIComponent(account.user.username));
       if(request!==panelVersion)return;
-      for(const group of mine.items) {
+      for(const group of mine.items.filter(item=>!item.official)) {
         const add=button('Add',()=>mutate(async who=>{
           const {item,items}=await api('mods/'+group.id);
           if(request!==panelVersion||account.user!==who)return;
@@ -327,7 +343,11 @@
     canvas.height=Math.max(1,Math.round(bitmap.height*factor));
     canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);
     bitmap.close();
-    return canvas.toDataURL('image/jpeg',0.79).split(',')[1];
+    for (const quality of [0.83,0.72,0.58,0.44]) {
+      const encoded=canvas.toDataURL('image/jpeg',quality).split(',')[1];
+      if(encoded.length<=349520)return encoded;
+    }
+    throw Error('Try a smaller or less detailed picture.');
   }
   function publish(kind,original=null,initial=[]) {
     if(!requirePilot())return;
@@ -337,6 +357,26 @@
     const form=$('listing');
     const fields=form.elements;
     const picked=initial.slice();
+    $('remove-gallery').hidden=!original?.screenshots;
+    let previewVersion=0;
+    async function previews() {
+      const current=++previewVersion;
+      $('thumbnails').replaceChildren();
+      $('error').textContent='';
+      try {
+        if(fields.screenshots.files.length>4)throw Error('Choose at most four screenshots.');
+        for(const file of [...fields.cover.files,...fields.screenshots.files]) {
+          const img=el('img');
+          img.src='data:image/jpeg;base64,'+await thumbnail(file);
+          if(request!==panelVersion || current!==previewVersion)return;
+          img.alt=file.name;
+          $('thumbnails').append(img);
+        }
+      } catch(e) {if(request===panelVersion)report(e);}
+    }
+    fields.cover.onchange=previews;
+    fields.screenshots.onchange=()=>{fields.clearImages.checked=false;previews();};
+    fields.clearImages.onchange=()=>{if(fields.clearImages.checked)fields.screenshots.value='';previews();};
     fields.name.value=original?.name||'';
     fields.description.value=original?.description||'';
     for(const c of categories)fields.category.add(new Option(c,c));
@@ -398,7 +438,12 @@
             payload.file=await base64(file);
           }
         }
+        if(fields.screenshots.files.length>4)throw Error('Choose up to four screenshots.');
         if(fields.cover.files[0])payload.cover=await thumbnail(fields.cover.files[0]);
+        if(fields.clearImages.checked || fields.screenshots.files.length) {
+          payload.screenshots=[];
+          for (const file of fields.screenshots.files)payload.screenshots.push(await thumbnail(file));
+        }
         if(who!==account.user||request!==panelVersion)return;
         await api(original?'mods/'+original.id:'mods',original?'PUT':'POST',payload);
         if(who!==account.user)return;
@@ -418,15 +463,25 @@
   $('category').onchange=$('sort').onchange=()=>load();
   $('more').onclick=()=>load(true);
   account.ready.then(()=>{
+    let upload=new URLSearchParams(location.search).get('upload')==='1';
+    function openUpload() {
+      if(!upload)return;
+      if(!account.user){account.open();return;}
+      upload=false;
+      history.replaceState(null,'',location.pathname);
+      publish('mod');
+    }
     window.addEventListener('pilotchange',()=>{
       if(panel.open)close();
       synced=false;direct.clear();library=[];feedback();
       if(!account.user && ['mine','library'].includes(tab))switchTab('mod');
       else reload();
+      if(account.user)openUpload();
     });
     reload().then(()=>{
       const id=Number(new URLSearchParams(location.search).get('item'));
-      if(Number.isSafeInteger(id) && id>0)details(id);
+      if(upload)openUpload();
+      else if(Number.isSafeInteger(id) && id!==0)details(id);
     });
   });
 })();

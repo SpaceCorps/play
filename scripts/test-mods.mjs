@@ -36,6 +36,15 @@ try {
     await sleep(350);
     if(await expr("document.documentElement.scrollWidth>innerWidth"))throw Error("horizontal overflow");
   }
+  await S('Page.navigate',{url:BASE+'/mods/create/'});
+  await sleep(900);await size(1440,1080);
+  await wait("!!document.querySelector('.kits img') && [...document.images].every(i=>i.complete)");
+  await screenshot('guide');
+  await size(375,920);await screenshot('guide-phone');
+  await size(1280,970);
+  await expr("document.querySelector('.heading a.btn-primary').click()");
+  await sleep(950);await wait("document.querySelector('.pilot-dialog')?.open");
+  await expr("document.querySelector('.close-account').click()");
   await S('Page.navigate',{url:BASE+'/mods/'});
   await sleep(900);
   await size(1440,1260);
@@ -66,7 +75,9 @@ try {
     const cover=new DataTransfer();
     cover.items.add(new File([await (await fetch('/img/wraith-800.webp')).blob()],'cover.webp',{type:'image/webp'}));
     form.elements.cover.files=cover.files;
-    form.querySelector('[type=checkbox]').checked=true;
+    form.elements.screenshots.files=cover.files;
+    form.elements.screenshots.dispatchEvent(new Event('change'));
+    form.querySelector('[type=checkbox][required]').checked=true;
     form.requestSubmit()
   })()`);
   await wait("document.querySelector('#feedback').textContent.includes('Orbital Audio published')");
@@ -74,13 +85,19 @@ try {
   console.log("PASS account and upload with cover");
   await expr("document.querySelector('#gallery .card-open').click()");
   await wait("!!document.querySelector('#body a.download')");
+  await wait("document.querySelectorAll('#body .previews img').length===2 && document.querySelector('#body .previews img:last-child')?.naturalWidth>0");
+  await expr("document.querySelector('#body .previews button:last-child').click()");
+  await wait("document.querySelector('#body img.cover').naturalWidth>0 && document.querySelector('#body img.cover').src.includes('/images/1')");
+  await screenshot('gallery-upload');
+  const jpeg=await expr(`(async()=>{const response=await fetch(document.querySelector('#body img.cover').src);const data=await response.arrayBuffer();return btoa([...new Uint8Array(data)].map(b=>String.fromCharCode(b)).join(""));})()`);
+  writeFileSync(join(OUT,'example.jpg'),Buffer.from(jpeg,'base64'));
   await expr("[...document.querySelectorAll('#body button')].find(x=>x.textContent==='Add to collection').click()");
   await wait("document.querySelector('#body .primary')?.textContent==='Create collection'");
   await expr("document.querySelector('#body .primary').click()");
   await wait("document.querySelector('#candidates')?.innerText.includes('Glacier')");
   await expr(`[...document.querySelectorAll('#candidates .mini')].find(x=>x.innerText.includes('Glacier')).querySelector('button').click();
     document.querySelector('#listing').elements.name.value='Orbital Collection';
-    document.querySelector('#listing [type=checkbox]').checked=true;
+    document.querySelector('#listing [type=checkbox][required]').checked=true;
     document.querySelector('#listing').requestSubmit()`);
   await wait("document.querySelector('#feedback').textContent.includes('Orbital Collection published')");
   await expr("document.querySelector('[data-tab=collection]').click()");
@@ -104,7 +121,7 @@ try {
   await wait("document.querySelectorAll('#selected .mini').length===2");
   await expr(`document.querySelector('#selected .mini:last-child button:last-child').click();
      document.querySelector('#listing').elements.name.value='Wing squad';
-     document.querySelector('#listing [type=checkbox]').checked=true;
+     document.querySelector('#listing [type=checkbox][required]').checked=true;
      document.querySelector('#listing').requestSubmit()`);
   await wait("document.querySelector('#feedback').textContent.includes('Wing squad updated')");
   await S('Page.navigate',{url:BASE+'/mods/'});await sleep(1200);
