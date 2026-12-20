@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "hud": {
+    "hull": "#81e8bc",
+    "shield": "#77baff",
+    "accent": "#d1acff",
+    "corners": 8
+  },
+  "audio": {
+    "music": 80,
+    "sfx": 75,
+    "ambient": 100,
+    "ui": 90
+  }
+}
