@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "hud": {
+    "hull": "#ffcc79",
+    "shield": "#ff91af",
+    "accent": "#ffeaca",
+    "corners": 3,
+    "script": "6 16 hull 208 * 6 box.hull\n6 40 shield 208 * 6 box.shield\n6 11 6 50 line.accent\n214 11 214 50 line.accent\n110 12 110 50 line.accent"
+  }
+}
