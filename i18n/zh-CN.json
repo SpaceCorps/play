@@ -170,5 +170,5 @@
   "footer.label": "其他链接",
   "footer.releases": "版本发布",
   "footer.issues": "报告问题",
-  "footer.note": "基于 Space3d 引擎打造。没有 Cookie，也没有追踪器：本页面只在你的设备上记住语言选择，并询问游戏服务器是否在线。"
+  "footer.note": "基于 Space3d 构建。无 Cookie 或跟踪器。语言设置保存在此设备上，游戏登录仅在此标签页有效。"
 }
