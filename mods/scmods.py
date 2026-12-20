@@ -13,7 +13,7 @@ from pathlib import Path
 
 API = "https://spacecorps-game.sliplane.app/api/"
 CATEGORIES = ("Interface", "Audio", "Graphics", "Accessibility", "Gameplay", "Tools", "Other")
-FORMATS = {".json": ("preset", 8192), ".zip": ("zip", 8388608), ".scmod": ("source", 4194304)}
+FORMATS = {".json": ("preset", 65536), ".zip": ("zip", 8388608), ".scmod": ("source", 4194304)}
 
 
 def read(path, limit):
@@ -37,8 +37,39 @@ def image(path):
 
 def preset(data):
     obj = json.loads(data)
-    if not isinstance(obj, dict) or obj.get("format") != 1 or not ({"audio", "hud"} & obj.keys()) or set(obj) - {"audio", "hud", "format"}:
-        raise ValueError("Expected format 1 with hud, audio or both")
+    if not isinstance(obj, dict) or type(obj.get("format")) is not int or obj["format"] not in (1, 2):
+        raise ValueError("Expected format 1 or 2")
+    fields = {"audio", "hud", "format"}
+    if obj["format"] == 2:
+        fields.update(("incompatible", "screens"))
+    elif len(data) > 8192:
+        raise ValueError("Format 1 packages must fit in 8 KiB")
+    if set(obj) - fields or not ({"audio", "hud"} & obj.keys() or obj.get("screens")):
+        raise ValueError("Include hud, audio or screens and check field names")
+    ids = obj.get("incompatible", [])
+    if (not isinstance(ids, list) or len(ids) > 32 or
+            any(type(i) is not int or not 0 < abs(i) < 2**53 for i in ids) or len(set(ids)) != len(ids)):
+        raise ValueError("Use up to 32 distinct incompatible listing numbers")
+    screens = obj.get("screens", {})
+    if not isinstance(screens, dict) or ("hud" in screens and "hud" in obj):
+        raise ValueError("Use an object of screens with at most one HUD")
+    total = 0
+    for slot, nodes in screens.items():
+        if not isinstance(nodes, list) or not 1 <= len(nodes) <= 64:
+            raise ValueError(f"{slot} needs 1 to 64 elements")
+        total += len(nodes)
+        for node in nodes:
+            if not isinstance(node, dict) or not isinstance(node.get("kind"), str):
+                raise ValueError(f"Missing element kind on {slot}")
+            if "columns" in node and (node["kind"] != "grid" or type(node["columns"]) is not int or not 2 <= node["columns"] <= 10):
+                raise ValueError("Use 2 to 10 columns on an inventory grid")
+            rect = node.get("rect")
+            if (not isinstance(rect, list) or len(rect) != 4 or
+                    any(type(v) is not int or v < 0 for v in rect) or min(rect[2:]) == 0 or
+                    rect[0]+rect[2] > 1000 or rect[1]+rect[3] > 1000):
+                raise ValueError(f"Invalid rect on {slot}")
+    if total > 256:
+        raise ValueError("Use up to 256 elements per package")
     if "audio" in obj:
         audio = obj["audio"]
         if not isinstance(audio, dict) or set(audio) != {"music", "sfx", "ui", "ambient"} or not all(type(v) is int and 0 <= v <= 100 for v in audio.values()):
@@ -128,7 +159,7 @@ def main():
             parser.error("Choose at most four gallery images")
         fields["screenshots"] = [image(p) for p in args.image]
     if args.command == "check":
-        print(f"Local package checks passed ({kind}). The server verifies scripts and image dimensions on upload.")
+        print(f"Local package checks passed ({kind}). The server verifies UI components, scripts and image dimensions on upload.")
         return
     if not args.pilot or not args.publish:
         parser.error("Supply --pilot NAME and --publish to publish under that pilot name")

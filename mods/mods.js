@@ -54,16 +54,75 @@
     if (row.kind==='collection') return row.members + (row.members===1?' mod':' mods');
     return {preset:'In-game', source:'Source patch', zip:'Client ZIP'}[row.format];
   }
+  const starters = {
+    '-1':['ice-vector','Ice Vector · Cyan hull bar and split reticle'],
+    '-2':['solar-relay','Solar Relay · Amber flight gauge with three ticks'],
+    '-3':['mint-circuit','Mint Circuit · Mint hull bar and double ring']
+  };
+  function images(row) {
+    if (row.official && (starters[row.id] || row.id===-4)) {
+      return (row.id===-4?[-1,-2,-3]:[row.id]).map(id=>{
+        const [file,label]=starters[id];
+        return {src:file+'.png',label};
+      });
+    }
+    const list=[];
+    const asset=part=>account.asset(row.id,part)+'?v='+row.revision;
+    if(row.cover)list.push({src:asset('cover'),label:row.name+' · Cover',cover:true});
+    for(let i=1;i<=row.screenshots;i++)list.push({src:asset('images/'+i),label:row.name+' · Screenshot '+i});
+    return list;
+  }
+  function placeholder() {return el('span','No screenshot','no-shot');}
   function art(row) {
-    const img = el('img');
-    img.alt = '';
-    img.loading = 'lazy';
-    const fallback = ['wraith-1600','galaxy-1600','station-1600','combat-1600','hero-ship-1190','hangar-1600'];
-    const asset = '/img/' + fallback[Math.abs(row.id) % fallback.length] + '.webp';
-    const starter = ({'-1':'ice-vector','-2':'solar-relay','-3':'mint-circuit','-4':'starter-kit'})[row.id];
-    img.src = row.official && starter ? starter+'.svg' : row.cover ? account.asset(row.id,'cover')+'?v='+row.revision : asset;
-    img.onerror = () => {img.onerror=null; img.src=asset;};
+    const first=images(row)[0];
+    if(!first)return placeholder();
+    const img=el('img');
+    img.loading='lazy';
+    img.alt=first.label;
+    if(row.official)img.classList.add('flight');
+    img.src=first.src;
+    img.onerror=()=>img.replaceWith(placeholder());
     return img;
+  }
+  function gallery(body,row) {
+    const shots=images(row);
+    if(!shots.length)return;
+    const figure=el('figure',undefined,'screens');
+    if(row.official)figure.classList.add('flight-shots');
+    const full=el('a');
+    full.target='_blank';
+    full.rel='noopener';
+    const img=el('img');
+    img.className='cover full-image';
+    const caption=el('figcaption');
+    const thumbs=el('div',undefined,'previews');
+    function show(shot){
+      img.src=full.href=shot.src;
+      img.alt=shot.label;
+      caption.textContent=shot.label+' · Open full size ↗';
+      for(const [i,b] of [...thumbs.children].entries())b.setAttribute('aria-pressed',String(shot===shots[i]));
+    }
+    if(shots.length>1)for(const shot of shots){
+      const thumb=el('img');
+      thumb.src=shot.src;
+      thumb.alt=shot.label;
+      const b=button('',()=>show(shot));
+      b.title=shot.label;
+      b.append(thumb);
+      thumbs.append(b);
+    }
+    show(shots.find(s=>!s.cover)||shots[0]);
+    full.append(img,caption);
+    figure.append(full,thumbs);
+    body.append(figure);
+  }
+  function blocker(row) {
+    const entry=library.find(r=>r.id===row.id);
+    return library.find(r=>r.id===entry?.blockedBy);
+  }
+  function clashes(row) {
+    return library.filter(r=>r.id!==row.id && !r.blockedBy && r.format==='preset' &&
+      (row.incompatible?.includes(r.id) || r.incompatible?.includes(row.id) || row.targets?.some(t=>r.targets?.includes(t))));
   }
   function stats(row) {
     return row.subscribers.toLocaleString('en') + (row.subscribers===1?' subscriber':' subscribers');
@@ -92,6 +151,7 @@
     main.append(el('span','Spotlight  /  '+row.category,'eyebrow'),el('h2',row.name),el('p',row.description || 'By '+row.author),actions);
     const bg=art(row);
     bg.loading='eager';
+    if(bg.classList.contains('no-shot'))bg.hidden=true;
     spot.append(bg,main);
     if(count>1){
       const controls=el('div',undefined,'slides');
@@ -116,7 +176,8 @@
     const actions=el('div',undefined,'card-actions');
     const inherited = library.find(r=>r.id===row.id && r.via);
     const parent=inherited && library.find(r=>r.id===inherited.via);
-    actions.append(el('small',parent?'Via '+parent.name:stats(row)),follow(row));
+    const winner=blocker(row);
+    actions.append(el('small',winner?'Paused by '+winner.name:parent?'Via '+parent.name:stats(row)),follow(row));
     card.append(open,actions);
     return card;
   }
@@ -221,6 +282,11 @@
       if(panel.open)close();
       await load();
       const still=library.some(i=>i.id===row.id);
+      const paused=library.filter(r=>r.blockedBy && (r.blockedBy===row.id || r.id===row.id || r.via===row.id));
+      if(subscribed && paused.length){
+        feedback(row.name+' added to your subscriptions. '+paused.map(r=>r.name+' paused by '+(blocker(r)?.name||'#'+r.blockedBy)).join(' · '));
+        return;
+      }
       feedback(subscribed?row.name+' added to your subscriptions. '+(row.format==='preset'?'Saved for the next game client.':row.kind==='collection'?'Your library follows membership changes.':'Download and review the files before manual installation.'):
         still?'Direct subscription removed. A collection still includes this mod.':'Unsubscribed from '+row.name+'.');
     });
@@ -242,8 +308,6 @@
       const body=$('body');
       const collection=row.kind==='collection';
       const buttons=el('div',undefined,'actions');
-      const img=art(row);
-      img.className='cover';
       buttons.append(follow(row));
       if(!collection) {
         buttons.append(button('Add to collection',()=>addTo(row)));
@@ -252,25 +316,19 @@
         link.className='download';
         buttons.append(link);
       }
-      body.append(img);
-      if(row.screenshots) {
-        const gallery=el('div',undefined,'previews');
-        const cover=img.src;
-        for(let i=0;i<=row.screenshots;i++){
-          const src=i?account.asset(id,'images/'+i)+'?v='+row.revision:cover;
-          const thumb=el('img');
-          thumb.src=src;
-          thumb.alt=i?'Screenshot '+i:'Cover';
-          const show=button('',()=>{img.src=src;img.alt=thumb.alt;img.classList.toggle('full-image',i>0);});
-          show.append(thumb);
-          gallery.append(show);
-        }
-        body.append(gallery);
+      gallery(body,row);
+      if(row.format==='preset'){
+        body.append(el('strong','Mod #'+id+' · '+(row.targets||[]).join(' / ')));
+        if(row.incompatible?.length)body.append(el('p','Declared incompatible with '+row.incompatible.map(i=>'#'+i).join(', ')));
+        const winner=blocker(row);
+        const conflicts=clashes(row);
+        if(winner)body.append(button('Paused by '+winner.name+' · View',()=>details(winner.id)));
+        else if(conflicts.length)body.append(el('p','Subscribing directly will pause '+conflicts.map(r=>r.name).join(', ')+'.','notice'));
       }
       body.append(el('p',(row.official?'Official · ':'By ')+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
         el('p',row.description,'description'));
       body.append(el('p',collection?'Following a collection syncs additions and removals. Direct subscriptions take priority, then the first compatible mod in the newest collection.':
-        row.format==='preset'?'HUD and audio presets apply with the next game client. The most recent direct subscription wins for each type.':
+        row.format==='preset'?'Auto-installs with the next compatible game client at Home. Newest direct subscription wins, then collection order. A conflict pauses the whole package until the winning mod is removed.':
         'Manual install. Review the files and instructions before using this community download. Subscription tracks it in your library. The game never runs these files automatically.','notice'));
       const source=library.find(i=>i.id===id)?.via;
       const parent=source && library.find(i=>i.id===source);
@@ -435,6 +493,7 @@
             const ext=file.name.split('.').pop().toLowerCase();
             payload.format=({zip:'zip',json:'preset',scmod:'source'})[ext];
             if(!payload.format||file.size>8*1024*1024)throw Error('Select a supported file up to 8 MiB.');
+            if(ext==='json' && file.size>65536)throw Error('Use a JSON package up to 64 KiB.');
             payload.file=await base64(file);
           }
         }

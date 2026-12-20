@@ -45,6 +45,13 @@ try {
   await expr("document.querySelector('.heading a.btn-primary').click()");
   await sleep(950);await wait("document.querySelector('.pilot-dialog')?.open");
   await expr("document.querySelector('.close-account').click()");
+  await S('Page.navigate',{url:BASE+'/mods/?item=-4'});
+  await wait("document.querySelectorAll('#body .previews img').length===3 && document.querySelector('#body .screens a img')?.naturalWidth===1440");
+  await expr("document.querySelector('#body .previews button:last-child').click()");
+  await wait("document.querySelector('#body .screens a')?.href.endsWith('mint-circuit.png') && document.querySelector('#body .screens img')?.naturalHeight===900");
+  await screenshot('flight-capture');
+  await size(375,920);await screenshot('flight-phone');
+  await size(1280,970);
   await S('Page.navigate',{url:BASE+'/mods/'});
   await sleep(900);
   await size(1440,1260);
