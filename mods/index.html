@@ -7,9 +7,9 @@
   <meta name="description" content="Discover client mods, follow collections and share your own creations with the SpaceCorps community.">
   <link rel="icon" href="/img/favicon.svg">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script defer src="account.js"></script>
-  <script defer src="mods.js?v=3"></script>
+  <script defer src="mods.js?v=4"></script>
 </head>
 <body class="workshop">
 <header class="topbar"><div class="topbar-inner">
@@ -48,7 +48,7 @@
       <select id="sort" aria-label="Sort order"><option value="popular">Most subscribed</option><option value="new">Newest</option><option value="updated">Recently updated</option></select>
     </div>
   </div>
-  <p id="sync" hidden>Subscriptions are saved now. The next game client will sync them at sign-in and when you refresh Mods. Client ZIPs and source mods need manual installation. A direct subscription takes priority over a collection.</p>
+  <p id="sync" hidden>The next compatible client will install JSON packages at Home sign-in and check for updates every minute. ZIPs and source patches require manual installation. Newest direct subscriptions win conflicts, followed by collection order. <a href="create/#conflicts">How to restore a paused mod</a></p>
   <div id="gallery"></div>
   <div id="message" role="status">Loading mods…</div>
   <button id="more" hidden>Load more</button>
@@ -67,7 +67,7 @@
       <p class="notice">First upload? Download <a href="ice-vector.json" download>Ice Vector</a>, customize the JSON locally and attach it below. <a href="create/" target="_blank" rel="noopener">File formats and CLI guide ↗</a></p>
       <label>Category<select name="category"></select></label>
       <label>Client package<input name="file" type="file" accept=".zip,.scmod,.json"></label>
-      <small>Upload a ZIP up to 8 MiB, a client source patch (.scmod) up to 4 MiB or a game preset (.json) up to 8 KiB. Only presets apply automatically. <a href="example.json" download>Example preset</a></small>
+      <small>Upload a ZIP up to 8 MiB, a client source patch (.scmod) up to 4 MiB or a JSON package (8 KiB for format 1, 64 KiB for format 2). JSON installs automatically in compatible clients. <a href="station.json" download>UI example</a> · <a href="create/#layouts">Layout guide</a></small>
     </div>
     <label>Cover image <span>Optional</span><input name="cover" type="file" accept="image/png,image/jpeg,image/webp"></label>
     <label>Gallery screenshots <span>Optional</span><input name="screenshots" type="file" multiple accept="image/png,image/jpeg,image/webp"></label>

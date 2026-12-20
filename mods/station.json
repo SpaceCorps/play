@@ -1,0 +1,63 @@
+{
+  "format": 2,
+  "screens": {
+    "menu": [
+      {"kind": "panel", "rect": [0, 0, 1000, 1000], "fill": "#07111F", "radius": 10},
+      {"kind": "panel", "rect": [6, 6, 988, 78], "fill": "#0C1828", "radius": 10},
+      {"kind": "label", "rect": [10, 8, 212, 72], "text": "ORBIT   /   {pilot}", "color": "#94F2DA", "size": 19},
+      {"kind": "button", "rect": [240, 20, 92, 48], "text": "Home", "action": "dashboard", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [340, 20, 92, 48], "text": "Hangar", "action": "hangar", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [440, 20, 92, 48], "text": "Shop", "action": "shop", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [540, 20, 92, 48], "text": "Assembly", "action": "assembly", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [640, 20, 92, 48], "text": "Settings", "action": "settings", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "label", "rect": [742, 10, 140, 68], "text": "{credits} CR", "color": "#94F2DA", "size": 16},
+      {"kind": "button", "rect": [894, 20, 92, 48], "text": "Launch", "action": "launch", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "page", "rect": [14, 100, 972, 880]}
+    ],
+    "dashboard": [
+      {"kind": "panel", "rect": [20, 40, 960, 900], "fill": "#0C1828", "radius": 10},
+      {"kind": "label", "rect": [100, 125, 800, 104], "text": "WELCOME BACK, {pilot}", "color": "#94F2DA", "size": 34},
+      {"kind": "label", "rect": [100, 235, 800, 70], "text": "Level {level}    /    {company}    /    {map}", "color": "#94F2DA", "size": 19},
+      {"kind": "button", "rect": [114, 420, 178, 94], "text": "Outfit ship", "action": "hangar", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [312, 420, 178, 94], "text": "Pilot skills", "action": "pilot-skills", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [510, 420, 178, 94], "text": "Clan", "action": "clan", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [708, 420, 178, 94], "text": "Gates", "action": "gates", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [114, 545, 178, 94], "text": "Arena", "action": "arena", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [312, 545, 178, 94], "text": "Skylab", "action": "skylab", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [510, 545, 178, 94], "text": "Rankings", "action": "rankings", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [708, 545, 178, 94], "text": "Wiki", "action": "wiki", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [114, 670, 178, 94], "text": "Containers", "action": "containers", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [312, 670, 178, 94], "text": "Statistics", "action": "stats", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [510, 670, 178, 94], "text": "Achievements", "action": "achievements", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [708, 670, 178, 94], "text": "Builds", "action": "builds", "fill": "#20475B", "color": "#D7FFFA", "radius": 6}
+    ],
+    "hangar": [
+      {"kind": "panel", "rect": [0, 0, 345, 1000], "fill": "#0C1828", "radius": 10},
+      {"kind": "inventory", "rect": [10, 10, 325, 980]},
+      {"kind": "loadout", "rect": [360, 0, 640, 1000]}
+    ],
+    "inventory": [
+      {"kind": "panel", "rect": [0, 0, 1000, 1000], "fill": "#0C1828", "radius": 10},
+      {"kind": "label", "rect": [20, 8, 960, 70], "text": "CARGO   /   EQUIPMENT", "color": "#94F2DA", "size": 18},
+      {"kind": "search", "rect": [30, 86, 940, 65]},
+      {"kind": "filters", "rect": [30, 160, 940, 150]},
+      {"kind": "grid", "columns": 5, "rect": [30, 326, 940, 660]}
+    ],
+    "hud": [
+      {"kind": "panel", "rect": [16, 26, 260, 134], "fill": "#0C1828", "radius": 10},
+      {"kind": "label", "rect": [20, 29, 250, 42], "text": "{pilot}    /    {speed} m/s", "color": "#94F2DA", "size": 16},
+      {"kind": "hull", "rect": [30, 82, 168, 15], "color": "#69F7BE", "fill": "#243547", "radius": 4},
+      {"kind": "label", "rect": [200, 72, 72, 33], "text": "{hp}", "color": "#94F2DA", "size": 14},
+      {"kind": "shield", "rect": [30, 123, 168, 15], "color": "#72C9FF", "fill": "#243547", "radius": 4},
+      {"kind": "label", "rect": [200, 114, 72, 33], "text": "{shield}", "color": "#94F2DA", "size": 14},
+      {"kind": "button", "rect": [304, 35, 92, 48], "text": "Target", "action": "target", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [405, 35, 92, 48], "text": "Chat", "action": "chat", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [506, 35, 92, 48], "text": "Hangar", "action": "hangar", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [607, 35, 92, 48], "text": "Quests", "action": "quests", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "button", "rect": [708, 35, 92, 48], "text": "Settings", "action": "settings", "fill": "#20475B", "color": "#D7FFFA", "radius": 6},
+      {"kind": "hotbar", "rect": [0, 0, 1000, 1000]},
+      {"kind": "mapWindow", "rect": [0, 0, 1000, 1000]}
+    ]
+  },
+  "incompatible": []
+}

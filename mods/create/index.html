@@ -7,7 +7,7 @@
   <meta name="description" content="Make a SpaceCorps HUD or audio preset, package a client mod and publish from your browser or terminal.">
   <link rel="icon" href="/img/favicon.svg">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="../style.css?v=3">
+  <link rel="stylesheet" href="../style.css?v=4">
   <link rel="stylesheet" href="guide.css">
   <script defer src="../account.js?v=2"></script>
 </head>
@@ -23,7 +23,7 @@
   </header>
   <div class="guide">
     <nav aria-label="Guide sections">
-      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
+      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#layouts">UI layouts</a><a href="#conflicts">Conflicts</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
       <a href="#upload">Upload and images</a><a href="#cli">Command line</a><a href="#manage">Updates and collections</a><a href="#help">Troubleshooting</a>
     </nav>
     <article>
@@ -31,20 +31,20 @@
         <h2>Make your first HUD</h2>
         <p>Start with a working skin. Each file below is a complete mod. Open it in a text editor, change the colors, and save it with a <code>.json</code> extension.</p>
         <div class="kits">
-          <a href="../ice-vector.json" download><img src="../ice-vector.svg" alt="Blue targeting ring with two short meters">Ice Vector ↓</a>
-          <a href="../solar-relay.json" download><img src="../solar-relay.svg" alt="Gold and coral bars with midpoint marks">Solar Relay ↓</a>
-          <a href="../mint-circuit.json" download><img src="../mint-circuit.svg" alt="Two green and violet concentric gauges">Mint Circuit ↓</a>
+          <a href="../ice-vector.json" download><img src="../ice-vector.png" alt="Ice Vector HUD in flight">Ice Vector ↓</a>
+          <a href="../solar-relay.json" download><img src="../solar-relay.png" alt="Solar Relay HUD in flight">Solar Relay ↓</a>
+          <a href="../mint-circuit.json" download><img src="../mint-circuit.png" alt="Mint Circuit HUD in flight">Mint Circuit ↓</a>
         </div>
         <ol>
           <li>Download Ice Vector and change <code>hull</code> to <code>#FFCF82</code>. Set <code>corners</code> to <code>4</code> for a squarer frame. Keep the quotes around colors.</li>
           <li>Save a copy as <code>my-hud.json</code> in UTF-8. Leave the script in place or remove that field for a color-only skin.</li>
           <li>Run the optional <a href="#cli">local checks</a>, then <a href="../?upload=1">upload the file</a> under Interface. Use a distinct title and credit the original. Select Subscribe on the published listing.</li>
         </ol>
-        <p class="note">You can subscribe now. In-game support starts with the client update after 0.5.17. At Home, open Settings → Interface → Mods and choose Refresh. The HUD is visible in flight.</p>
+        <p class="note">You can subscribe now. In-game support starts with the client update after 0.5.17. Subscriptions install on Home sign-in and sync every minute. For an immediate check, choose Settings → Interface → Mods → Refresh. The HUD is visible in flight.</p>
       </section>
       <section id="formats">
         <h2>Choose what to upload</h2>
-        <h3>In-game presets · JSON up to 8 KiB</h3>
+        <h3>In-game JSON · 8 KiB for format 1, 64 KiB for format 2</h3>
         <p>Upload the JSON file itself. Include HUD colors, a drawing program, an audio mix or both HUD and audio. The official client applies supported presets on sign-in or refresh. <a href="../example.json" download>Download a combined example</a>.</p>
         <h3>Client packages · ZIP up to 8 MiB</h3>
         <p>Use a ZIP for client assets, fonts, sound packs, tools or code. Include a README with the supported game version, dependencies, exact installation and removal steps, and credits. Explain whether a separate build is needed. A typical archive contains <code>README.md</code>, <code>LICENSE</code> and a folder of your files.</p>
@@ -52,6 +52,39 @@
         <h3>Custom builds · SCMod up to 4 MiB</h3>
         <p>For developers with authorized source access, stage client-side text changes and run <code>python modkit/source.py pack ../my-mod.scmod</code>. Include the exact base commit and build steps in your listing. Supported patch roots are <code>client/</code>, <code>assets/</code>, <code>mobile/</code> and <code>web/</code>.</p>
         <p>Review the patch and all dependencies before compiling. From a separate clean checkout at the stated commit, run <code>python modkit/source.py check ../my-mod.scmod</code>. For a reviewed patch use <code>python modkit/source.py apply ../my-mod.scmod --reviewed</code> and rebuild. Keep server changes and private game code out of uploads.</p>
+      </section>
+      <section id="layouts">
+        <h2>Replace the game UI</h2>
+        <p><a href="../station.json" download>Download the Orbit layout ↓</a> for a working menu, dashboard, hangar, inventory and flight HUD. Open the JSON in a text editor. Change a color, move a button or delete the screens you want to leave alone. Upload this single file under Interface.</p>
+<pre><code>{
+  "format": 2,
+  "screens": {
+    "dashboard": [
+      {"kind":"panel","rect":[0,0,1000,1000],"fill":"#081526"},
+      {"kind":"label","rect":[0,270,1000,120],"text":"Hello {pilot}","size":32},
+      {"kind":"button","rect":[400,450,200,90],"text":"Outfit ship","action":"hangar"}
+    ]
+  }
+}</code></pre>
+        <h3>Place components</h3>
+        <p>Each screen holds 1–64 elements, up to 256 per package. Every element needs a <code>kind</code> and a <code>rect</code> of [left, top, width, height] in thousandths of the parent. The top left is [0,0]. A width of 500 spans half the parent. Stay within 1000 on both axes. Draw backgrounds first. Native controls render last. Use each native component once.</p>
+        <p>Use <code>panel</code>, <code>label</code> and <code>button</code> with optional <code>fill</code> and <code>color</code> (#RRGGBB), <code>size</code> (1–64), <code>radius</code> (0–32) and <code>text</code> (160 UTF-8 bytes). Buttons require text and an action. Labels in the station and HUD accept {pilot}, {company}, {level}, {credits} and {map}. In flight add {hp}, {shield} and {speed}.</p>
+        <dl>
+          <dt>menu</dt><dd>Replace station navigation. Reserve a <code>page</code> rectangle for the selected page. Buttons open any page below, hangar, settings or launch. Launch keeps its confirmation.</dd>
+          <dt>Pages</dt><dd>Replace a page or include its original content with <code>page</code>. Use dashboard, shop, assembly, skylab, pilot-skills, season, company, arena, pass, gates, auction, clan, rankings, stats, invites, wiki, recipes, builds, containers, achievements or winter.</dd>
+          <dt>hangar</dt><dd>Position both <code>loadout</code> and <code>inventory</code> in the hangar workspace. Keep their rectangles separate. The game handles equipment changes and dragging.</dd>
+          <dt>inventory</dt><dd>Include <code>grid</code> for live items. Use <code>"columns": 5</code> on the grid to change its density (2–10 columns, reduced to fit narrow panels). Add search, filters and loadouts as needed. Use panels and static labels here and in the hangar. These two surfaces use native controls instead of buttons. Allow at least 200 units per axis for grid, inventory, loadout and page. Small windows fall back to the standard layout.</dd>
+          <dt>hud</dt><dd>Add <code>hull</code> and <code>shield</code> meters. Buttons can open chat, minimap, quests, target, pilot, ship, group, settings or hangar. Include toolbar, hotbar, mapWindow, infoWindows, chatWindow, targetWindow or questWindow to keep that native element at its game position. Give these switches a rect of [0,0,1000,1000]. Mobile controls and critical alerts remain available.</dd>
+        </dl>
+        <p>Use <strong>Default UI</strong> or Ctrl + Shift + F12 to suspend custom layouts for the session. Choose Mod UI to resume. Sign-in, settings, payments, admin and confirmation dialogs stay under game control. The layout format accepts no executable files or network requests.</p>
+<pre><code>python scmods.py check station.json
+python scmods.py upload station.json --pilot YourPilot --name "Orbit" --category Interface --image hangar.jpg --publish</code></pre>
+        <p>Capture the changed screen in game and attach it under Gallery screenshots. The first screenshot opens with the description. Choose the most useful view first.</p>
+      </section>
+      <section id="conflicts">
+        <h2>Resolve conflicts</h2>
+        <p>Mods claiming the same screen, HUD or audio mix conflict automatically. Format 2 also supports a top-level <code>"incompatible": [42, 75]</code> list for other conflicts. Use up to 32 unique mod numbers from listing links. Either author can declare a conflict. A format 1 HUD and a replacement HUD share a slot.</p>
+        <p>The newest direct subscription wins. Collections follow, newest first, in their saved order. A conflict pauses the whole losing package. Subscriptions shows which mod won. Unsubscribe from the winner to restore the next compatible mod, or follow a collection member directly to give it priority.</p>
       </section>
       <section id="preset">
         <h2>Preset fields</h2>
@@ -118,7 +151,7 @@
         <h2>Keep subscribers up to date</h2>
         <p>In My uploads, open your item and choose Update listing. Keep the package format the same. A replacement keeps your URL and subscribers. Use Remove to withdraw the listing for everyone. Files people already downloaded stay on their devices.</p>
         <p>Create a collection or use Add to collection on a mod. Reorder up to 16 different mods with the arrow controls. Subscribers receive changes on refresh. Each pilot can publish 20 mods and 20 collections, and subscribe directly to 50 items.</p>
-        <p>HUD and audio resolve separately. The newest direct subscription wins, followed by the first compatible mod in the most recently subscribed collection. Removing a collection leaves direct subscriptions intact.</p>
+        <p>Check <a href="#conflicts">conflicts</a> before combining packages. Removing a collection leaves direct subscriptions intact.</p>
       </section>
       <section id="help">
         <h2>Troubleshooting</h2>

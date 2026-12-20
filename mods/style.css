@@ -176,3 +176,19 @@
   .heading #collect{grid-column:1;grid-row:2}
   .heading #upload{grid-column:2;grid-row:2}
 }
+
+.screens {margin:0 0 16px}
+.screens a {display:block;cursor:zoom-in}
+.screens figcaption {color:var(--text-2);font-size:13px;margin-top:8px;line-height:1.55}
+#panel .screens .cover {width:100%;height:auto;max-height:58vh;aspect-ratio:auto;object-fit:contain}
+#panel .previews button[aria-pressed=true] {border-color:currentColor}
+.no-shot {background:linear-gradient(145deg,#192538,#12161f);color:var(--text-2);font-size:13px}
+.visual .no-shot {height:100%;display:grid;place-items:center}
+.mini .no-shot {border-radius:6px;max-width:56px;font-size:10px;padding:4px;text-align:center}
+.visual img {object-fit:contain;background:#101012}
+
+/* Crop only the preview to the live gauges. The linked capture stays intact. */
+.visual .flight {object-fit:cover;object-position:center 25%;transform-origin:50% 25%;transform:scale(4) translateY(4%)}
+.flight-shots .previews button {overflow:hidden;isolation:isolate}
+.flight-shots .previews img {transform-origin:50% 25%;transform:scale(5) translateY(4%)}
+.flight-shots .previews button:not([aria-pressed=true]) {opacity:.78}

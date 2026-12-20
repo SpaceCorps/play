@@ -45,6 +45,13 @@ try {
   await expr("document.querySelector('.heading a.btn-primary').click()");
   await sleep(950);await wait("document.querySelector('.pilot-dialog')?.open");
   await expr("document.querySelector('.close-account').click()");
+  await S('Page.navigate',{url:BASE+'/mods/?item=-4'});
+  await wait("document.querySelectorAll('#body .previews img').length===3 && document.querySelector('#body .screens a img')?.naturalWidth===1440");
+  await expr("document.querySelector('#body .previews button:last-child').click()");
+  await wait("document.querySelector('#body .screens a')?.href.endsWith('mint-circuit.png') && document.querySelector('#body .screens img')?.naturalHeight===900");
+  await screenshot('flight-capture');
+  await size(375,920);await screenshot('flight-phone');
+  await size(1280,970);
   await S('Page.navigate',{url:BASE+'/mods/'});
   await sleep(900);
   await size(1440,1260);
@@ -141,4 +148,21 @@ try {
     }
   })()`);
   console.log("PASS direct link, add to collection, subscribe, membership, rename, unsubscribe, search, mobile layout");
+  await expr("document.querySelector('[data-tab=mod]').click()");
+  await expr("document.querySelector('#query').value='';document.querySelector('#query').dispatchEvent(new Event('input'))");
+  const card=name=>"[...document.querySelectorAll('#gallery article')].find(x=>x.innerText.includes('"+name+"'))";
+  for(const name of ["Ice Vector","Mint Circuit"]){
+    await wait(card(name)+"?.querySelector('.card-actions button:enabled')");
+    await expr(card(name)+".querySelector('.card-open').click()");
+    await wait("document.querySelector('#body button.primary:enabled')");
+    if(name==="Mint Circuit") await wait("document.querySelector('#body').innerText.includes('will pause Ice Vector')");
+    await expr("document.querySelector('#body button.primary').click()");
+    await wait(card(name)+"?.querySelector('.following:enabled')");
+  }
+  await expr("document.querySelector('[data-tab=library]').click()");
+  await wait("document.querySelectorAll('#gallery article').length===2 && document.querySelector('#gallery').innerText.includes('Paused by Mint Circuit')");
+  await screenshot("conflict");
+  await expr(card("Mint Circuit")+".querySelector('.following').click()");
+  await wait("document.querySelectorAll('#gallery article').length===1 && !document.querySelector('#gallery').innerText.includes('Paused by')");
+  console.log("PASS pre-subscribe conflict, winner, paused label, automatic restoration");
 } finally { chrome.kill(); ws.close(); }
