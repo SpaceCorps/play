@@ -23,7 +23,7 @@
   </header>
   <div class="guide">
     <nav aria-label="Guide sections">
-      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#layouts">UI layouts</a><a href="#conflicts">Conflicts</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
+      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#code">Code a component</a><a href="#layouts">UI layouts</a><a href="#conflicts">Conflicts</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
       <a href="#upload">Upload and images</a><a href="#cli">Command line</a><a href="#manage">Updates and collections</a><a href="#help">Troubleshooting</a>
     </nav>
     <article>
@@ -44,7 +44,7 @@
       </section>
       <section id="formats">
         <h2>Choose what to upload</h2>
-        <h3>In-game JSON · 8 KiB for format 1, 64 KiB for format 2</h3>
+        <h3>In-game JSON · 8 KiB for format 1, 64 KiB for formats 2 and 3</h3>
         <p>Upload the JSON file itself. Include HUD colors, a drawing program, an audio mix or both HUD and audio. The official client applies supported presets on sign-in or refresh. <a href="../example.json" download>Download a combined example</a>.</p>
         <h3>Client packages · ZIP up to 8 MiB</h3>
         <p>Use a ZIP for client assets, fonts, sound packs, tools or code. Include a README with the supported game version, dependencies, exact installation and removal steps, and credits. Explain whether a separate build is needed. A typical archive contains <code>README.md</code>, <code>LICENSE</code> and a folder of your files.</p>
@@ -52,6 +52,66 @@
         <h3>Custom builds · SCMod up to 4 MiB</h3>
         <p>For developers with authorized source access, stage client-side text changes and run <code>python modkit/source.py pack ../my-mod.scmod</code>. Include the exact base commit and build steps in your listing. Supported patch roots are <code>client/</code>, <code>assets/</code>, <code>mobile/</code> and <code>web/</code>.</p>
         <p>Review the patch and all dependencies before compiling. From a separate clean checkout at the stated commit, run <code>python modkit/source.py check ../my-mod.scmod</code>. For a reviewed patch use <code>python modkit/source.py apply ../my-mod.scmod --reviewed</code> and rebuild. Keep server changes and private game code out of uploads.</p>
+      </section>
+      <section id="code">
+        <h2>Code a UI component</h2>
+        <p>Format 3 lets you draw a control from scratch and decide how it reacts. <a href="../?item=-6">See Pulse in the game</a> for a tabbed station console, animated radar sweep, custom inventory and two independent instruments. It uses the SpaceCorps canvas scripting language.</p>
+        <p><a download href="../pulse-source.zip">Download the editable Pulse project ↓</a> · <a download href="../pulse.json">Get the ready-to-upload JSON ↓</a></p>
+        <h3>Build a clickable gauge</h3>
+        <p>Save this program as <code>gauge.scui</code>. A click switches the center between hit points and percentage. Each copy remembers its own choice.</p>
+<pre><code>state percent = 0;
+let r = min(w, h) * .38;
+let ratio = clamp(hp / max(1, maxHp), 0, 1);
+if (clicked) { percent = 1 - percent; }
+circle(w/2, h/2, r, "#091F30");
+ring(w/2, h/2, r, 3, "color");
+if (percent) {
+  number(w/2, h/2, 20, ratio*100, "color");
+} else {
+  number(w/2, h/2, 20, hp, "color");
+}</code></pre>
+        <p>Save the following layout as <code>layout.json</code>. Each canvas has a rectangle on its parent screen. The units inside the script are logical pixels, measured from the top left of that rectangle.</p>
+<pre><code>{
+  "format": 3,
+  "screens": {
+    "hud": [
+      {"kind":"canvas", "rect":[20,80,170,220],
+       "component":"Gauge", "color":"#76F7B1"},
+      {"kind":"toolbar", "rect":[0,0,1000,1000]},
+      {"kind":"hotbar", "rect":[0,0,1000,1000]}
+    ]
+  }
+}</code></pre>
+        <p>Put the <a href="../scmods.py" download>CLI</a> beside both files. Choose a new output filename each time. Packing and checking work offline.</p>
+<pre><code>python scmods.py pack layout.json --component Gauge=gauge.scui --out my-gauge.json
+python scmods.py check my-gauge.json</code></pre>
+        <p>Choose <a href="../?upload=1">Upload mod</a>, select Interface, attach <code>my-gauge.json</code> and screenshots, then publish. You can also <a href="#cli">publish from the CLI</a>. Subscribe on your game account to install it in the next compatible client. Home checks syntax and limits when you upload. The game compiles the same source before activation. ZIPs, DLLs and Rust patches never run through this scripting system.</p>
+        <details><summary>Customize and pack the Pulse example</summary>
+          <p>Extract the project. Edit <code>console.scui</code>, <code>gauge.scui</code> or <code>cargo.scui</code>. Run this in the extracted folder.</p>
+<pre><code>python scmods.py pack pulse-layout.json --component Gauge=gauge.scui --component Console=console.scui --component Cargo=cargo.scui --out custom.json</code></pre>
+          <p>Upload only the packed JSON. A project ZIP is a download for other creators. To work without the CLI, put source strings in a top-level <code>components</code> object keyed by name, or use <code>code</code> directly on a canvas. Each instance can supply its own <code>text</code>, <code>value</code> (integer), <code>color</code> and <code>fill</code>.</p>
+        </details>
+        <h3>Language reference</h3>
+        <p>Instructions run from top to bottom every frame. End assignments and drawing calls with a semicolon. Use <code>//</code> for a comment. Variables are numeric. Zero is false and nonzero is true.</p>
+        <dl>
+          <dt>Variables</dt><dd><code>let x = w/2;</code> recalculates each frame. <code>state page = 0;</code> starts with a number and survives until the instance is removed, updated or signed out. Declare both at the top level, then assign with <code>page = page+1;</code>. Each instance has its own state.</dd>
+          <dt>Branches</dt><dd><code>if (hp &lt; 500) { ... } else { ... }</code>. Operators include + - * / % &lt; &gt; &lt;= &gt;= == != &amp;&amp; || !. Nonfinite arithmetic gives zero.</dd>
+          <dt>Loops</dt><dd><code>repeat 8 { ... }</code> sets <code>index</code> from 0 to 7. Use a literal from 1 through 32 and one loop level.</dd>
+          <dt>Math</dt><dd><code>sin(x) cos(x) abs(x) floor(x) round(x) min(a,b) max(a,b) clamp(x,low,high)</code>. Angles use radians.</dd>
+          <dt>Inputs</dt><dd><code>w h time value</code> give canvas size, elapsed seconds modulo one day and the instance parameter. Station pages and the HUD can use <code>level credits</code> and <code>{pilot}</code> inside strings. In flight use <code>hp maxHp shield maxShield speed config</code>. Missing numeric readings are zero.</dd>
+          <dt>Pointer</dt><dd><code>mx my hovered clicked</code> describe the pointer inside an interactive canvas. <code>hover(x,y,width,height)</code> and <code>click(x,y,width,height)</code> test smaller regions. Keep interactive canvases tight so they leave room for game input.</dd>
+          <dt>Navigation</dt><dd><code>open(x,y,width,height,"hangar");</code> requests the named page or HUD window only on a real click inside the rectangle. Use the same targets as <a href="#layouts">layout buttons</a>. Hangar and inventory canvases use native item controls.</dd>
+        </dl>
+        <h3>Draw and interact</h3>
+<pre><code>rect(x,y,width,height,radius,"#081822");
+line(x1,y1,x2,y2,thickness,"color");
+circle(x,y,radius,"fill");
+ring(x,y,radius,thickness,"color");
+text(x,y,size,"{text}","color");
+number(x,y,size,credits,"#FFFFFF");</code></pre>
+        <p>Circles and text use their center as the origin. Text can include <code>{text}</code> from the instance. Numbers round to integers. Quoted colors accept hex RGB, <code>"color"</code> or <code>"fill"</code>. The game clips drawing to the canvas.</p>
+        <p>In inventory, <code>count</code> gives up to 512 filtered item stacks. <code>item(x,y,size,index,"color");</code> labels a zero-based stack. <code>tile(x,y,size,index);</code> places a native draggable tile at its upper-left corner. Use up to 48 separate, non-overlapping tiles of 36–128 pixels, wholly inside the canvas. Omit the stock grid to place tiles. A programmed hangar can omit the native loadout or inventory. Omitting inventory also claims its conflict slot.</p>
+        <p class="note">Each program can use 16 KiB, 32 variables, 2,048 tokens, 8,192 operations and 256 draws. A screen can use 16 canvases, 16,384 operations and 512 draws. Keep the package and expanded code within 64 KiB each. Scripts cannot import libraries, read files, access the network, enter text or send game commands. Use Default UI or Ctrl + Shift + F12 to suspend custom layouts.</p>
       </section>
       <section id="layouts">
         <h2>Replace the game UI</h2>
@@ -72,8 +132,8 @@
         <dl>
           <dt>menu</dt><dd>Replace station navigation. Reserve a <code>page</code> rectangle for the selected page. Buttons open any page below, hangar, settings or launch. Launch keeps its confirmation.</dd>
           <dt>Pages</dt><dd>Replace a page or include its original content with <code>page</code>. Use dashboard, shop, assembly, skylab, pilot-skills, season, company, arena, pass, gates, auction, clan, rankings, stats, invites, wiki, recipes, builds, containers, achievements or winter.</dd>
-          <dt>hangar</dt><dd>Position both <code>loadout</code> and <code>inventory</code> in the hangar workspace. Keep their rectangles separate. The game handles equipment changes and dragging.</dd>
-          <dt>inventory</dt><dd>Include <code>grid</code> for live items. Use <code>"columns": 5</code> on the grid to change its density (2–10 columns, reduced to fit narrow panels). Add search, filters and loadouts as needed. Use panels and static labels here and in the hangar. These two surfaces use native controls instead of buttons. Allow at least 200 units per axis for grid, inventory, loadout and page. Small windows fall back to the standard layout.</dd>
+          <dt>hangar</dt><dd>In format 2, position both <code>loadout</code> and <code>inventory</code> in the hangar workspace. Keep their rectangles separate. The game handles equipment changes and dragging.</dd>
+          <dt>inventory</dt><dd>Include <code>grid</code> or a format 3 canvas for live items. Use <code>"columns": 5</code> on the grid to change its density (2–10 columns, reduced to fit narrow panels). Add search, filters and loadouts as needed. Use panels and static labels here and in the hangar. These two surfaces use native controls instead of buttons. Allow at least 200 units per axis for grid, inventory, loadout and page. Small windows fall back to the standard layout.</dd>
           <dt>hud</dt><dd>Add <code>hull</code> and <code>shield</code> meters. Buttons can open chat, minimap, quests, target, pilot, ship, group, settings or hangar. Include toolbar, hotbar, mapWindow, infoWindows, chatWindow, targetWindow or questWindow to keep that native element at its game position. Give these switches a rect of [0,0,1000,1000]. Mobile controls and critical alerts remain available.</dd>
         </dl>
         <p>Use <strong>Default UI</strong> or Ctrl + Shift + F12 to suspend custom layouts for the session. Choose Mod UI to resume. Sign-in, settings, payments, admin and confirmation dialogs stay under game control. The layout format accepts no executable files or network requests.</p>

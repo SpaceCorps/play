@@ -1,0 +1,324 @@
+{
+  "format": 3,
+  "screens": {
+    "menu": [
+      {
+        "kind": "panel",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "fill": "#07111F",
+        "radius": 10
+      },
+      {
+        "kind": "panel",
+        "rect": [
+          6,
+          6,
+          988,
+          78
+        ],
+        "fill": "#0C1828",
+        "radius": 10
+      },
+      {
+        "kind": "label",
+        "rect": [
+          10,
+          8,
+          212,
+          72
+        ],
+        "text": "PULSE   /   {pilot}",
+        "color": "#94F2DA",
+        "size": 19
+      },
+      {
+        "kind": "button",
+        "rect": [
+          240,
+          20,
+          92,
+          48
+        ],
+        "text": "Home",
+        "action": "dashboard",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          340,
+          20,
+          92,
+          48
+        ],
+        "text": "Hangar",
+        "action": "hangar",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          440,
+          20,
+          92,
+          48
+        ],
+        "text": "Shop",
+        "action": "shop",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          540,
+          20,
+          92,
+          48
+        ],
+        "text": "Assembly",
+        "action": "assembly",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          640,
+          20,
+          92,
+          48
+        ],
+        "text": "Settings",
+        "action": "settings",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "label",
+        "rect": [
+          742,
+          10,
+          140,
+          68
+        ],
+        "text": "{credits} CR",
+        "color": "#94F2DA",
+        "size": 16
+      },
+      {
+        "kind": "button",
+        "rect": [
+          894,
+          20,
+          92,
+          48
+        ],
+        "text": "Launch",
+        "action": "launch",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "page",
+        "rect": [
+          14,
+          100,
+          972,
+          880
+        ]
+      }
+    ],
+    "dashboard": [
+      {
+        "kind": "canvas",
+        "component": "Console",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#66ECD3"
+      }
+    ],
+    "hangar": [
+      {
+        "kind": "panel",
+        "rect": [
+          0,
+          0,
+          345,
+          1000
+        ],
+        "fill": "#0C1828",
+        "radius": 10
+      },
+      {
+        "kind": "inventory",
+        "rect": [
+          10,
+          10,
+          325,
+          980
+        ]
+      },
+      {
+        "kind": "loadout",
+        "rect": [
+          360,
+          0,
+          640,
+          1000
+        ]
+      }
+    ],
+    "inventory": [
+      {
+        "kind": "canvas",
+        "component": "Cargo",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#66ECD3"
+      }
+    ],
+    "hud": [
+      {
+        "kind": "canvas",
+        "component": "Gauge",
+        "rect": [
+          12,
+          16,
+          165,
+          116
+        ],
+        "color": "#67EDC0",
+        "text": "HULL",
+        "value": 0
+      },
+      {
+        "kind": "canvas",
+        "component": "Gauge",
+        "rect": [
+          12,
+          142,
+          165,
+          116
+        ],
+        "color": "#78CFFF",
+        "text": "SHIELD",
+        "value": 1
+      },
+      {
+        "kind": "button",
+        "rect": [
+          304,
+          8,
+          92,
+          42
+        ],
+        "text": "Target",
+        "action": "target",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          405,
+          8,
+          92,
+          42
+        ],
+        "text": "Chat",
+        "action": "chat",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          506,
+          8,
+          92,
+          42
+        ],
+        "text": "Hangar",
+        "action": "hangar",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          607,
+          8,
+          92,
+          42
+        ],
+        "text": "Quests",
+        "action": "quests",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "button",
+        "rect": [
+          708,
+          8,
+          92,
+          42
+        ],
+        "text": "Settings",
+        "action": "settings",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      },
+      {
+        "kind": "hotbar",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "kind": "button",
+        "rect": [
+          809,
+          8,
+          92,
+          42
+        ],
+        "text": "Map",
+        "action": "minimap",
+        "fill": "#20475B",
+        "color": "#D7FFFA",
+        "radius": 6
+      }
+    ]
+  }
+}

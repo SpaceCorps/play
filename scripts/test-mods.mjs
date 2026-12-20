@@ -39,7 +39,11 @@ try {
   await S('Page.navigate',{url:BASE+'/mods/create/'});
   await sleep(900);await size(1440,1080);
   await wait("!!document.querySelector('.kits img') && [...document.images].every(i=>i.complete)");
+  await wait("document.querySelector('#code')?.innerText.includes('Gauge=gauge.scui') && document.querySelector('#code a[download]')");
   await screenshot('guide');
+  await expr("document.querySelector('#code').scrollIntoView()");
+  await screenshot('code-guide');
+  await expr("window.scrollTo(0,0)");
   await size(375,920);await screenshot('guide-phone');
   await size(1280,970);
   await expr("document.querySelector('.heading a.btn-primary').click()");

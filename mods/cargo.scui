@@ -1,0 +1,20 @@
+// Lay out live inventory by row, preserving native drag and equip.
+state first=0;
+let rows=clamp(floor((h-110)/66),1,12);
+let y=0;
+rect(0,0,w,h,12,"#081822");
+text(w*.39,28,16,"CARGO    /    ITEMS","color");
+number(w*.78,28,16,count,"#FFFFFF");
+if (click(0,h-50,w*.5,50)) {first=max(0,first-rows);}
+if (click(w*.5,h-50,w*.5,50) && first+rows<count) {first=first+rows;}
+if (first>=count) {first=0;}
+repeat 12 {
+ if (index<rows && first+index<count) {
+  y=54+index*66;
+  rect(8,y,w-16,60,8,"#143040");
+  tile(14,y+3,54,first+index);
+  item(w*.59,y+30,14,first+index,"#ECFAFF");
+ }
+}
+text(w*.25,h-24,14,"PREVIOUS","color");
+text(w*.75,h-24,14,"NEXT","color");
