@@ -332,6 +332,8 @@ if (typeof document !== 'undefined') {
 </script>
 <script src="i18n.js"></script>
 <script src="app.js" defer></script>
+<link rel="stylesheet" href="/mods/style.css">
+<script src="/mods/account.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -384,6 +386,7 @@ if (typeof document !== 'undefined') {
       <a href="#features" data-i18n="nav.features">Features</a>
       <a href="#download" data-i18n="nav.download">Download</a>
       <a href="#help" data-i18n="nav.help">Help</a>
+      <a href="/mods/">Mods</a>
       <a href="wiki.html" data-i18n="nav.wiki">Wiki</a>
       <a href="patchnotes.html" data-i18n="nav.patchnotes">Patch notes</a>
       <a href="blog/" data-i18n="nav.blog">Blog</a>
@@ -414,6 +417,8 @@ if (typeof document !== 'undefined') {
         <li><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
       </ul>
     </details>
+    <a class="compact-mods" href="/mods/">Mods</a>
+    <div id="pilot"></div>
   </div>
 </header>
 
@@ -777,7 +782,7 @@ if (typeof document !== 'undefined') {
       <a href="https://spacecorps.tech/">SpaceCorps</a>
       <a href="https://space3d.dev/">Space3d engine</a>
     </nav>
-    <p class="footer-note" data-i18n="footer.note">Built on the Space3d engine. No cookies, no trackers: this page only remembers your language on your device and asks the game server whether it is up.</p>
+    <p class="footer-note" data-i18n="footer.note">Built on Space3d. No cookies or trackers. Your language stays on this device. Your game login lasts for this tab.</p>
   </div>
 </footer>
 <div style="display:none" aria-hidden="true">

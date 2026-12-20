@@ -1,0 +1,432 @@
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const account = window.pilotAccount;
+  const {api} = account;
+  const categories = ['Interface','Audio','Graphics','Accessibility','Gameplay','Tools','Other'];
+  const labels = {mod:'Community mods',collection:'Community collections',library:'Subscriptions',mine:'My uploads'};
+  const panel = $('panel');
+  let tab = 'mod', data = [], direct = new Set(), library = [], page = 0, version = 0, panelVersion = 0;
+  let more = false, busy = false, timer, slide = 0, synced = false;
+  function el(tag, text, cls) {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  }
+  function button(label, fn, cls) {
+    const b = el('button',label,cls);
+    b.type = 'button';
+    b.onclick = fn;
+    return b;
+  }
+  function feedback(text = '') {
+    $('feedback').textContent = text;
+    $('feedback').hidden = !text;
+  }
+  function report(e) {
+    if (panel.open) $('error').textContent = e.message;
+    else feedback(e.message);
+  }
+  function requirePilot() {
+    if (account.user) return true;
+    if(panel.open)close();
+    account.open();
+    return false;
+  }
+  function modal(title) {
+    $('modal-title').textContent = title;
+    $('body').replaceChildren();
+    $('error').textContent = '';
+    if (!panel.open) panel.showModal();
+    panel.scrollTop = 0;
+    return ++panelVersion;
+  }
+  function close() { ++panelVersion; panel.close(); }
+  $('close').onclick = close;
+  panel.oncancel = () => {++panelVersion;};
+  panel.onclick = event => {
+    if (event.target !== panel) return;
+    const r=panel.getBoundingClientRect();
+    if (event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom) close();
+  };
+  function packageType(row) {
+    if (row.kind==='collection') return row.members + (row.members===1?' mod':' mods');
+    return {preset:'In-game', source:'Source patch', zip:'Client ZIP'}[row.format];
+  }
+  function art(row) {
+    const img = el('img');
+    img.alt = '';
+    img.loading = 'lazy';
+    const fallback = ['wraith-1600','galaxy-1600','station-1600','combat-1600','hero-ship-1190','hangar-1600'];
+    const asset = '/img/' + fallback[row.id % fallback.length] + '.webp';
+    img.src = row.cover ? account.asset(row.id,'cover')+'?v='+row.revision : asset;
+    img.onerror = () => {img.onerror=null; img.src=asset;};
+    return img;
+  }
+  function stats(row) {
+    return row.subscribers.toLocaleString('en') + (row.subscribers===1?' subscriber':' subscribers');
+  }
+  function follow(row) {
+    const on = direct.has(row.id);
+    const inherited = library.some(i=>i.id===row.id && i.via);
+    const b = button(on?'✓ Subscribed':inherited?'+ Follow directly':'+ Subscribe',() => subscribe(row,!on),on?'following':'primary');
+    b.setAttribute('aria-pressed',String(on));
+    b.setAttribute('aria-label',(on?'Unsubscribe from ':'Subscribe to ')+row.name);
+    b.title = on ? 'Unsubscribe' : inherited ? 'Keep this mod even if you leave the collection' : 'Subscribe';
+    b.disabled = busy || (!!account.user && !synced);
+    return b;
+  }
+  function spotlight() {
+    const spot=$('spotlight');
+    spot.replaceChildren();
+    spot.hidden = tab!=='mod' || !data.length || !!$('query').value.trim() || !!$('category').value;
+    if (spot.hidden) return;
+    const count=Math.min(data.length,5);
+    slide=slide%count;
+    const row=data[slide];
+    const main=el('div',undefined,'feature-copy');
+    const actions=el('div',undefined,'actions');
+    actions.append(follow(row),button('View details',()=>details(row.id),'glass'));
+    main.append(el('span','Spotlight  /  '+row.category,'eyebrow'),el('h2',row.name),el('p',row.description || 'By '+row.author),actions);
+    const bg=art(row);
+    bg.loading='eager';
+    spot.append(bg,main);
+    if(count>1){
+      const controls=el('div',undefined,'slides');
+      for(let i=0;i<count;i++){
+        const dot=button('',()=>{slide=i;spotlight();});
+        dot.setAttribute('aria-label','Show '+data[i].name);
+        dot.setAttribute('aria-pressed',String(i===slide));
+        controls.append(dot);
+      }
+      spot.append(controls);
+    }
+  }
+  function card(row) {
+    const card=el('article');
+    const open=button('',()=>details(row.id),'card-open');
+    const visual=el('div',undefined,'visual');
+    visual.append(art(row), el('span',row.category || 'Collection','tag'));
+    if(row.format==='zip'||row.format==='source')visual.append(el('span','Manual','tag manual'));
+    const copy=el('div',undefined,'card-copy');
+    copy.append(el('h3',row.name),el('p','by '+row.author+'  ·  '+packageType(row)));
+    open.append(visual,copy);
+    const actions=el('div',undefined,'card-actions');
+    const inherited = library.find(r=>r.id===row.id && r.via);
+    const parent=inherited && library.find(r=>r.id===inherited.via);
+    actions.append(el('small',parent?'Via '+parent.name:stats(row)),follow(row));
+    card.append(open,actions);
+    return card;
+  }
+  function render() {
+    spotlight();
+    $('gallery').replaceChildren(...data.map(card));
+    $('more').hidden=!more;
+    $('message').replaceChildren();
+    if (!data.length) {
+      const empty = tab==='library'?'Subscribe to a mod or collection to see it here.':
+        tab==='mine'?'Your published mods and collections will appear here.':
+        (tab==='collection'?'No matching collections.':'No matching mods.');
+      $('message').append(el('p',empty));
+    }
+  }
+  function setLibrary(result) {
+    library=result.items;
+    direct=new Set(result.direct);
+    synced=true;
+  }
+  async function load(append=false) {
+    const request=++version;
+    const q=$('query').value.trim(), sort=$('sort').value;
+    const category=$('category').value;
+    const offset=append?page:0;
+    $('more').hidden=true;
+    if (!append) {
+      data=[];
+      slide=0;
+      $('gallery').replaceChildren();
+      $('spotlight').hidden=true;
+    }
+    $('message').textContent='Loading…';
+    try {
+      let result;
+      if(tab==='library') {
+        result={items:library.filter(r=>[r.name,r.author,r.description].join(' ').toLowerCase().includes(q.toLowerCase()))};
+      } else if(tab==='mine') {
+        const author=account.user.username;
+        const both=await Promise.all(['mod','collection'].map(kind=>api('mods?'+new URLSearchParams({kind,author,q,sort}))));
+        result={items:both.flatMap(r=>r.items)};
+      } else {
+        result=await api('mods?'+new URLSearchParams({kind:tab,category,q,sort,offset}));
+      }
+      if(request!==version)return;
+      more=!!result.more;
+      page=offset+result.items.length;
+      data=append?[...data,...result.items]:result.items;
+      render();
+    } catch(e) {
+      if(request===version)$('message').replaceChildren(el('p',e.message),button('Retry',()=>reload()));
+    }
+  }
+  function switchTab(next, sync=false) {
+    if((next==='mine'||next==='library')&&!requirePilot())return;
+    tab=next;
+    $('section-title').textContent=labels[tab];
+    $('query').value='';
+    $('category').value='';
+    $('category').hidden=tab!=='mod';
+    $('sort').hidden=tab==='library'||tab==='mine';
+    $('sync').hidden=tab!=='library';
+    for(const node of $('tabs').children){
+      if(node.dataset.tab===tab)node.setAttribute('aria-current','page');
+      else node.removeAttribute('aria-current');
+    }
+    feedback();
+    return sync?reload():load();
+  }
+  async function reload() {
+    const pilot=account.user;
+    if(pilot) {
+      try {
+        const result=await api('mods/library');
+        if(pilot!==account.user)return;
+        setLibrary(result);
+      } catch(e) {
+        if(pilot!==account.user)return;
+        synced=false;
+        feedback('Could not sync subscriptions. Reload to try again.');
+      }
+    }
+    await load();
+  }
+  async function mutate(fn) {
+    if (!requirePilot()||busy) return;
+    busy=true;
+    $('error').textContent='';
+    feedback();
+    const who=account.user;
+    const submit=panel.querySelector('[type=submit]');
+    if(submit)submit.disabled=true;
+    try{ await fn(who); }
+    catch(e){if(who===account.user)report(e);}
+    finally{busy=false;if(submit)submit.disabled=false;render();}
+  }
+  function subscribe(row,subscribed) {
+    return mutate(async who=>{
+      const result=await api('mods/library','PUT',{id:row.id,subscribed});
+      if(who!==account.user)return;
+      setLibrary(result);
+      if(panel.open)close();
+      await load();
+      const still=library.some(i=>i.id===row.id);
+      feedback(subscribed?row.name+' added to your subscriptions. '+(row.format==='preset'?'Refresh Mods in the game to sync.':row.kind==='collection'?'Membership changes will sync automatically.':'Download and review the files before manual installation.'):
+        still?'Direct subscription removed. A collection still includes this mod.':'Unsubscribed from '+row.name+'.');
+    });
+  }
+  function compact(row, controls=[]) {
+    const line=el('div',undefined,'mini');
+    const copy=el('div');
+    copy.append(el('strong',row.name),el('small',row.author+' · '+packageType(row)));
+    line.append(art(row),copy,...controls);
+    return line;
+  }
+  async function details(id) {
+    const request=modal('Loading…');
+    try {
+      const result=await api('mods/'+id);
+      if(request!==panelVersion)return;
+      const row=result.item;
+      $('modal-title').textContent=row.name;
+      const body=$('body');
+      const collection=row.kind==='collection';
+      const buttons=el('div',undefined,'actions');
+      const img=art(row);
+      img.className='cover';
+      buttons.append(follow(row));
+      if(!collection) {
+        buttons.append(button('Add to collection',()=>addTo(row)));
+        const link=el('a','Download '+(row.bytes/1024<1024?Math.ceil(row.bytes/1024)+' KiB':(row.bytes/1048576).toFixed(1)+' MiB'));
+        link.href=account.asset(id,'file');
+        link.className='download';
+        buttons.append(link);
+      }
+      body.append(img,el('p','By '+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
+        el('p',row.description,'description'));
+      body.append(el('p',collection?'Following a collection syncs additions and removals. Direct subscriptions take priority, then the first compatible mod in the newest collection.':
+        row.format==='preset'?'In-game preset. Refresh Mods at the station to apply. The most recent direct subscription wins for each type.':
+        'Manual install. Review the files and instructions before using this community download. Subscription tracks it in your library. The game never runs these files automatically.','notice'));
+      const source=library.find(i=>i.id===id)?.via;
+      const parent=source && library.find(i=>i.id===source);
+      if(parent)body.append(button('Included via '+parent.name,()=>details(parent.id)));
+      body.append(buttons);
+      if(collection) {
+        body.append(el('h3',packageType(row)));
+        for (const member of result.items) {
+          body.append(compact(member,[button('View',()=>details(member.id))]));
+        }
+      }
+      if(row.author===account.user?.username){
+        const owner=el('div',undefined,'actions owner');
+        owner.append(button(collection?'Manage collection':'Update listing',()=>publish(row.kind,row,result.items)),
+          button('Remove',()=>{
+            if(!confirm('Remove '+row.name+' for all players?'))return;
+            mutate(async who=>{
+              await api('mods/'+id,'DELETE');
+              if(who!==account.user)return;
+              close(); await reload(); feedback('Removed '+row.name+'.');
+            });
+          },'danger'));
+        body.append(owner);
+      }
+      const link=el('a','Report this item');
+      link.href='mailto:support@spacecorpstechnology.com?subject='+encodeURIComponent('Report SpaceCorps Mods item '+id);
+      const permalink=el('a','Link to this '+row.kind,'permalink');
+      permalink.href='?item='+row.id;
+      const links=el('div',undefined,'actions');
+      links.append(permalink,link);
+      body.append(links);
+    } catch(e) { if(request===panelVersion)report(e); }
+  }
+  async function addTo(row) {
+    if(!account.user){close();account.open();return;}
+    const request=modal('Add to collection');
+    $('body').append(button('Create collection',()=>publish('collection',null,[row]),'primary'));
+    try {
+      const mine=await api('mods?kind=collection&author='+encodeURIComponent(account.user.username));
+      if(request!==panelVersion)return;
+      for(const group of mine.items) {
+        const add=button('Add',()=>mutate(async who=>{
+          const {item,items}=await api('mods/'+group.id);
+          if(request!==panelVersion||account.user!==who)return;
+          if(items.some(entry=>entry.id===row.id))throw Error('Already in this collection.');
+          await api('mods/'+item.id,'PUT',{kind:'collection',name:item.name,revision:item.revision,
+            description:item.description,members:[...items.map(i=>i.id),row.id]});
+          if(account.user!==who)return;
+          close();await reload();feedback(row.name+' added to '+group.name+'.');
+        }));
+        add.disabled=group.members>=16;
+        $('body').append(compact(group,[add]));
+      }
+    } catch(e){if(request===panelVersion)report(e);}
+  }
+  function base64(file) {
+    return new Promise((resolve,reject)=>{
+      const reader=new FileReader();
+      reader.onerror=()=>reject(Error('Could not read the file.'));
+      reader.onload=()=>resolve(reader.result.split(',')[1]);
+      reader.readAsDataURL(file);
+    });
+  }
+  async function thumbnail(file) {
+    if(file.size>8*1024*1024)throw Error('Use an image smaller than 8 MiB.');
+    const bitmap=await createImageBitmap(file);
+    const canvas=el('canvas');
+    const factor=Math.min(1,960/bitmap.width,540/bitmap.height);
+    canvas.width=Math.max(1,Math.round(bitmap.width*factor));
+    canvas.height=Math.max(1,Math.round(bitmap.height*factor));
+    canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);
+    bitmap.close();
+    return canvas.toDataURL('image/jpeg',0.79).split(',')[1];
+  }
+  function publish(kind,original=null,initial=[]) {
+    if(!requirePilot())return;
+    const collection=kind==='collection';
+    const request=modal(collection?(original?'Manage collection':'Create collection'):(original?'Update listing':'Upload mod'));
+    $('body').append($('publish').content.cloneNode(true));
+    const form=$('listing');
+    const fields=form.elements;
+    const picked=initial.slice();
+    fields.name.value=original?.name||'';
+    fields.description.value=original?.description||'';
+    for(const c of categories)fields.category.add(new Option(c,c));
+    fields.category.value=original?.category||categories[0];
+    $('file-panel').hidden=collection;
+    $('members-panel').hidden=!collection;
+    fields.file.required=!collection&&!original;
+    if(original&&!collection)fields.file.parentElement.append(el('small','Leave blank to keep the current file. Replacements must use the same format.'));
+    form.querySelector('[type=submit]').textContent=original?'Save changes':(collection?'Create collection':'Publish mod');
+    if(collection){
+      let candidates=[], findVersion=0, typing;
+      function choose() {
+        const chosen=$('selected'), results=$('candidates');
+        chosen.replaceChildren();
+        results.replaceChildren();
+        picked.forEach((item,index)=>{
+          const up=button('↑',()=>{picked.splice(index-1,0,picked.splice(index,1)[0]);choose();});
+          up.setAttribute('aria-label','Move '+item.name+' up');
+          up.disabled=index===0;
+          const remove=button('Remove',()=>{picked.splice(index,1);choose();});
+          chosen.append(compact(item,[up,remove]));
+        });
+        if(!picked.length)chosen.append(el('small','Choose up to 16 mods. You can also add them later.'));
+        for(const candidate of candidates) {
+          if(picked.some(p=>p.id===candidate.id))continue;
+          const add=button('Add',()=>{picked.push(candidate);choose();});
+          add.disabled=picked.length>=16;
+          results.append(compact(candidate,[add]));
+        }
+        if(!results.children.length)results.append(el('small','No additional results. Try a different name.'));
+      }
+      async function find() {
+        if(request!==panelVersion)return;
+        const v=++findVersion;
+        try {
+          const result=await api('mods?q='+encodeURIComponent($('find').value.trim()));
+          if(v!==findVersion||request!==panelVersion)return;
+          candidates=result.items;
+          choose();
+        }catch(e){if(request===panelVersion)report(e);}
+      }
+      $('find').oninput=()=>{clearTimeout(typing);typing=setTimeout(find,220);};
+      $('find').onkeydown=event=>{if(event.key==='Enter'){event.preventDefault();find();}};
+      choose();find();
+    }
+    form.onsubmit=event=>{
+      event.preventDefault();
+      mutate(async who=>{
+        const payload={kind,name:fields.name.value.trim(),description:fields.description.value.trim(),revision:original?.revision};
+        if(collection)payload.members=picked.map(i=>i.id);
+        else {
+          payload.category=fields.category.value;
+          const file=fields.file.files[0];
+          payload.format=original?.format;
+          if(file) {
+            const ext=file.name.split('.').pop().toLowerCase();
+            payload.format=({zip:'zip',json:'preset',scmod:'source'})[ext];
+            if(!payload.format||file.size>8*1024*1024)throw Error('Select a supported file up to 8 MiB.');
+            payload.file=await base64(file);
+          }
+        }
+        if(fields.cover.files[0])payload.cover=await thumbnail(fields.cover.files[0]);
+        if(who!==account.user||request!==panelVersion)return;
+        await api(original?'mods/'+original.id:'mods',original?'PUT':'POST',payload);
+        if(who!==account.user)return;
+        close();
+        await switchTab('mine',true);
+        feedback(payload.name+(original?' updated.':' published.'));
+      });
+    };
+    fields.name.focus();
+  }
+  for(const c of categories)$('category').add(new Option(c,c));
+  $('upload').onclick=()=>publish('mod');
+  $('collect').onclick=()=>publish('collection');
+  for(const b of $('tabs').children)b.onclick=()=>switchTab(b.dataset.tab);
+  $('filters').onsubmit=e=>{e.preventDefault();clearTimeout(timer);load();};
+  $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>load(),240);};
+  $('category').onchange=$('sort').onchange=()=>load();
+  $('more').onclick=()=>load(true);
+  account.ready.then(()=>{
+    window.addEventListener('pilotchange',()=>{
+      if(panel.open)close();
+      synced=false;direct.clear();library=[];feedback();
+      if(!account.user && ['mine','library'].includes(tab))switchTab('mod');
+      else reload();
+    });
+    reload().then(()=>{
+      const id=Number(new URLSearchParams(location.search).get('item'));
+      if(Number.isSafeInteger(id) && id>0)details(id);
+    });
+  });
+})();
