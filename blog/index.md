@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-20: [SpaceCorps hull plating: armour that adds hull](https://play.spacecorps.tech/blog/2026-12-20-hull-plating/index.md): How SpaceCorps hull plating works: the three plates, 8,000 to 25,000 hull each, hull plate slots, Skylab research, Forge buffs and the Booster it is not.
 - 2026-12-19: [SpaceCorps shields: absorbance, recharge, limits](https://play.spacecorps.tech/blog/2026-12-19-shields/index.md): How SpaceCorps shields work: absorbance, capacity, recharge, slot ranking, shield penetration and the Season Store, Forge and research that push it past 100%.
 - 2026-12-19: [SpaceCorps lasers and ammo: how a shot is built](https://play.spacecorps.tech/blog/2026-12-19-lasers/index.md): SpaceCorps lasers explained: the five lasers, amp families, ammo multipliers, range and shield penetration, and how a Quantum Laser becomes a Helios Beam.
 - 2026-12-18: [SpaceCorps ship speed: how engines add up](https://play.spacecorps.tech/blog/2026-12-18-speed/index.md): How ship speed is calculated in SpaceCorps 2027: engines, thrusters, slot bands, diminishing returns, shield penalties and the Afterburner, with the formula.
