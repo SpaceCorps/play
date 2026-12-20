@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps drone formations: 16 shapes, 16 trade-offs | SpaceCorps 2027</title>
+<meta name="description" content="How SpaceCorps drone formations work: 16 shapes that trade shield, speed, lasers and rockets, how to research and craft one, and which to wear when."><meta name="keywords" content="SpaceCorps drone formations, drone formation, Ballista formation, Gemini formation, Testudo formation, SpaceCorps 2027, space MMORPG, Early Access">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/blog/2026-12-20-formations/">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/blog/2026-12-20-formations/index.md">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 · Blog" href="https://play.spacecorps.tech/blog/feed.xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
+<meta property="og:site_name" content="SpaceCorps 2027"><meta property="og:title" content="SpaceCorps drone formations: 16 shapes, 16 trade-offs | SpaceCorps 2027"><meta property="og:description" content="How SpaceCorps drone formations work: 16 shapes that trade shield, speed, lasers and rockets, how to research and craft one, and which to wear when.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://play.spacecorps.tech/blog/2026-12-20-formations/"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2026-12-20">
+<meta property="og:image" content="https://play.spacecorps.tech/img/blog/2026-12-20-formations-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A grey ship with small drones beside it flies over a red nebula next to a large red alien ship wrapped in blue energy rings, with another alien ship above"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://play.spacecorps.tech/img/blog/2026-12-20-formations-og.jpg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SpaceCorps drone formations: 16 shapes, 16 trade-offs", "description": "How SpaceCorps drone formations work: 16 shapes that trade shield, speed, lasers and rockets, how to research and craft one, and which to wear when.", "image": ["https://play.spacecorps.tech/img/blog/2026-12-20-formations.webp"], "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "publisher": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "mainEntityOfPage": "https://play.spacecorps.tech/blog/2026-12-20-formations/", "wordCount": 1448, "inLanguage": "en", "keywords": "SpaceCorps drone formations, drone formation, Ballista formation, Gemini formation, Testudo formation, SpaceCorps 2027, space MMORPG, Early Access", "about": {"@type": "VideoGame", "name": "SpaceCorps 2027", "url": "https://play.spacecorps.tech/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SpaceCorps 2027", "item": "https://play.spacecorps.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://play.spacecorps.tech/blog/"}, {"@type": "ListItem", "position": 3, "name": "SpaceCorps drone formations: 16 shapes, 16 trade-offs", "item": "https://play.spacecorps.tech/blog/2026-12-20-formations/"}]}</script>
+<style>
+  :root { --bg:#141312; --fg:#e8e4de; --muted:#9c9689; --card:#1d1b19; --border:#332f2b; --accent:#e5a93c; --accent-hover:#f3be5d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:24px; line-height:1.7; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1000px; margin:0 auto; }
+  article { max-width:760px; margin:0 auto; }
+  .back { display:inline-block; margin-bottom:20px; font-size:.95rem; }
+  h1 { font-size:2rem; line-height:1.25; font-weight:700; margin:20px 0 12px; }
+  h2 { font-size:1.4rem; line-height:1.3; margin:40px 0 12px; color:var(--accent); }
+  h3 { font-size:1.12rem; margin:28px 0 8px; }
+  p, li, blockquote { color:#c9c4bb; margin-bottom:14px; }
+  ul, ol { padding-left:24px; margin-bottom:14px; } strong { color:var(--fg); }
+  blockquote { border-left:3px solid var(--accent); padding-left:14px; }
+  code { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:1px 5px; font-size:.92em; }
+  a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-hover); text-decoration:underline; }
+  figure { margin:0 0 32px; } figcaption { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  .hero { width:100%; border-radius:12px; border:1px solid var(--border); background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+  .toc { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin:0 0 32px; }
+  .toc strong { display:block; margin-bottom:6px; } .toc ol { margin:0; } .toc li { margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-top:20px; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; color:var(--fg); }
+  .card:hover { border-color:var(--accent); text-decoration:none; } .card img { width:100%; }
+  .card div { padding:12px 14px; } .card small { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
+  .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
+  .related ul { padding-left:20px; }
+  .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
+  .btn { background:var(--accent); color:#1a1306; padding:9px 18px; border-radius:8px; font-weight:600; } .btn:hover { background:var(--accent-hover); text-decoration:none; color:#1a1306; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  footer p { font-size:.85rem; margin-top:32px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="container">
+  <a class="back" href="https://play.spacecorps.tech/">&larr; SpaceCorps 2027</a>
+<article itemscope itemtype="https://schema.org/Article"><h1 itemprop="headline">SpaceCorps drone formations: 16 shapes, 16 trade-offs</h1><div class="meta"><time datetime="2026-12-20">2026-12-20</time> · 7 min read</div><div class="tags"><span>drones</span><span>combat</span></div><figure><img class="hero" src="https://play.spacecorps.tech/img/blog/2026-12-20-formations.webp" width="1600" height="900" alt="A grey ship with small drones beside it flies over a red nebula next to a large red alien ship wrapped in blue energy rings, with another alien ship above" fetchpriority="high"><figcaption>A grey ship with small drones beside it flies over a red nebula next to a large red alien ship wrapped in blue energy rings, with another alien ship above</figcaption></figure><nav class="toc" aria-label="Contents"><strong>In this post</strong><ol><li><a href="#what-is-a-drone-formation">What is a drone formation?</a></li><li><a href="#how-do-i-get-a-formation">How do I get a formation?</a></li><li><a href="#how-do-i-wear-a-formation">How do I wear a formation?</a></li><li><a href="#what-do-the-drones-look-like">What do the drones look like?</a></li><li><a href="#which-formation-should-i-wear">Which formation should I wear?</a></li><li><a href="#how-do-formations-change-shields-and-lasers">How do formations change shields and lasers?</a></li><li><a href="#what-about-rockets">What about rockets?</a></li><li><a href="#do-formations-survive-the-season-wipe">Do formations survive the season wipe?</a></li><li><a href="#watch-it">Watch it</a></li><li><a href="#questions-pilots-ask">Questions pilots ask</a></li><li><a href="#see-it-yourself">See it yourself</a></li></ol></nav><p>SpaceCorps drone formations are patterns your drones fly around your ship, and each one changes how the ship fights. The screenshot is a live frame of a grey ship in flight with its drones at its sides, next to a red alien ship caught in blue rings over a red nebula. There are 16 formations, and every one pays for its bonuses with a price.</p>
+<p>Everything here comes from the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Formations.md">Drone Formations wiki article</a> and the <a href="https://play.spacecorps.tech/patchnotes-v0.5.4.html">patch notes of version 0.5.4</a>. SpaceCorps 2027 is in Early Access, so numbers can still change.</p>
+<h2 id="what-is-a-drone-formation">What is a drone formation?</h2>
+<p>A formation is two things at once: a set of bonuses and prices, and a shape your drones take. A bigger shield for weaker lasers, harder rockets for a thinner hull, faster alien kills for a slower ship. You wear one at a time, any of the ones you own, and you can change it every 2 seconds, in a fight and in a safe zone alike.</p>
+<p>With no formation worn your drones fly the plain Wingman layout described in the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Drones.md">Drone Mechanics article</a>. The <a href="https://play.spacecorps.tech/blog/2026-12-08-drones/">drones post</a> covers levels, slots and the Master Drone, which this page does not repeat.</p>
+<h2 id="how-do-i-get-a-formation">How do I get a formation?</h2>
+<p>Three steps, according to the wiki:</p>
+<ul><li><strong>Research it.</strong> The Research Centre in your <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Skylab.md">Skylab</a> has two formation trees: Defence with 6 formations and Strike &amp; Mobility with 10. A research takes 10 hours, 1 day or 2 days and asks 5, 13 or 20 Dark Matter. Some need another formation first.</li><li><strong>Craft it.</strong> Assembly makes it in the Drones category for Thulium and materials, never Credits, in 5, 10 or 15 minutes. The Shop sells none.</li><li><strong>Keep a copy.</strong> Nothing is fitted: one copy in your inventory is enough. You need at least one Slave Drone or Master Drone, or no formation works.</li></ul>
+<p>The cheapest formation costs 14,000 Thulium and 5 Dark Matter, the dearest 92,000 Thulium and 20 Dark Matter. All sixteen together are 661,000 Thulium and 189 Dark Matter. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Research.md">Research wiki article</a> explains the fuel and the boost.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-20-formations-2.webp" alt="The grey ship with its drones while a red alien ship takes a hit surrounded by orange rings and sparks" loading="lazy"><figcaption>The grey ship with its drones while a red alien ship takes a hit surrounded by orange rings and sparks</figcaption></figure>
+<h2 id="how-do-i-wear-a-formation">How do I wear a formation?</h2>
+<p>Open the Formations button over the hotbar, drag a formation onto any slot, then click the slot or press its key. The slot of the formation you wear is lit. The list also holds Standard, which is no formation, so you can go back to plain Wingman.</p>
+<ul><li>After a change every other formation slot is dimmed by a dark wedge for 2 seconds. Press too early and the slot flashes red with a note such as &quot;Formation ready in 1.2 s&quot;.</li><li>There is no combat lock, and the new numbers work from the very next volley.</li><li>The game remembers your last formation and asks for it again when you launch or respawn.</li><li>Swapping configuration with <code>C</code> leaves the formation on.</li></ul>
+<h2 id="what-do-the-drones-look-like">What do the drones look like?</h2>
+<p>Each formation has its own shape, and the drones glide into it in 0.8 seconds, swinging round the hull. Testudo is a roof over the wings, Sanctum a heart ahead of the nose, Culler a pair of wings, Stiletto a sword with your ship as the hilt, Gyre a spinning wheel and Auger a drill-shaped cone. A shape is built for the drones you own, from 1 to 8, and all 8 show the whole shape.</p>
+<p>Other pilots see your shape too, and the Target window names the formation of the pilot you select. Settings has Show My Drones and Show Enemy Drones, which only change what you see: the bonuses work as before. Reduce Motion holds the moving shapes still and cuts the glide to 0.2 seconds. The <a href="https://space3d.dev/">engine</a> draws all of it in flight.</p>
+<h2 id="which-formation-should-i-wear">Which formation should I wear?</h2>
+<p>Every formation pays for its bonuses, so none is best everywhere. The wiki table in short:</p>
+<ul><li><strong>Defence:</strong> Testudo +14% shield points for all damage −5%. Sanctum +10% shield and +15% hull for laser damage −9%. Rampart +17% shield absorption for speed −17%. Cordon +95% shield points for slower rockets and weaker lasers.</li><li><strong>Rockets:</strong> Ballista +55% rocket damage for hull −13%. Bodkin +29% for laser damage −6%. Asterism +24% and 7% evasion for a slower reload.</li><li><strong>Hunting aliens:</strong> Auger +21% laser damage for speed −9%. Culler +12% damage to aliens and +12% XP for speed −10%.</li><li><strong>Duels:</strong> Gemini adds 15 points of shield penetration for 22% less shield.</li><li><strong>Running:</strong> Gyre gives +10% speed for 11% less laser damage.</li></ul>
+<p>Because you can change every 2 seconds, the wiki&#x27;s advice is to carry three or four on the hotbar: open with Gemini to strip a shield, switch to Rampart or Sanctum when you are the one being hit, and take Gyre when you want out. The <a href="https://play.spacecorps.tech/blog/2026-12-18-speed/">speed post</a> shows what a speed price means for the ship.</p>
+<h2 id="how-do-formations-change-shields-and-lasers">How do formations change shields and lasers?</h2>
+<p>Formations multiply the final numbers of your ship. A formation that changes your maximum hull changes the hull by the same share, so a swap never heals you and never hurts you. A formation that lowers your maximum shield cuts the current shield down to it, and one that raises it adds nothing.</p>
+<p>Adamant and Redoubt give shield back every second, in a fight too, as the <a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">shields post</a> mentions. Gemini and Stiletto change penetration, which the <a href="https://play.spacecorps.tech/blog/2026-12-19-lasers/">lasers post</a> and the <a href="https://play.spacecorps.tech/wiki/06-Items/Lasers.md">Lasers wiki article</a> explain. The <a href="https://play.spacecorps.tech/blog/2026-12-20-hull-plating/">hull plating post</a> shows the other half of the hull number, since plates are added before the formation multiplies it.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-20-formations-3.webp" alt="The grey ship firing a green laser at a red alien ship above it" loading="lazy"><figcaption>The grey ship firing a green laser at a red alien ship above it</figcaption></figure>
+<h2 id="what-about-rockets">What about rockets?</h2>
+<p>A formation&#x27;s rocket bonus multiplies the damage of every rocket. The wiki says all the factors on one rocket together stop at ×1.59, and your Rocket tech comes on top of that limit. With Ballista the wiki gives up to 116,250 damage for a N.I.K.E. and 77,500 for a N.U.K.E. Reload is set when you fire: Asterism makes the 3 seconds 4.05, Redoubt 2.19, but never less than the rocket&#x27;s flight. See the <a href="https://play.spacecorps.tech/blog/2026-12-09-rockets/">rockets post</a> and the <a href="https://play.spacecorps.tech/wiki/06-Items/Rockets.md">Rockets wiki article</a>.</p>
+<h2 id="do-formations-survive-the-season-wipe">Do formations survive the season wipe?</h2>
+<p>Yes. Drone formations stay with you through the wipe, like your drones: every formation you own stays, wherever it is, and your hotbar keeps its slots. The research stays too. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Wipe-Timeline.md">wipe timeline wiki article</a> has the rest of the rules.</p>
+<h2 id="watch-it">Watch it</h2>
+<figure class="inline"><video controls playsinline preload="metadata" src="https://spacecorps.tech/blog/media/spacecorps-2027.mp4"></video><figcaption><a href="https://spacecorps.tech/blog/media/spacecorps-2027.mp4">SpaceCorps 2027 gameplay video, captured in version 0.4.22</a></figcaption></figure>
+<p>The <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 story page</a> on the main site tells more about the game.</p>
+<h2 id="questions-pilots-ask">Questions pilots ask</h2>
+<h3 id="do-i-need-drones-to-use-a-formation">Do I need drones to use a formation?</h3>
+<p>Yes. With no Slave Drone or Master Drone in your fleet the formation does nothing. One drone is enough for the bonuses: their number, levels and what they carry do not change them.</p>
+<h3 id="can-i-change-formation-in-a-fight">Can I change formation in a fight?</h3>
+<p>Yes, every 2 seconds, with no combat lock. The first change after you launch or respawn goes at once.</p>
+<h3 id="can-i-forge-or-enchant-a-formation">Can I forge or enchant a formation?</h3>
+<p>No. The wiki says a formation cannot be forged or enchanted, and one copy is as good as many.</p>
+<h2 id="see-it-yourself">See it yourself</h2>
+<p>SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. Download the game from the <a href="https://play.spacecorps.tech/">play site</a>, try two formations against the same alien, then tell us on <a href="https://discord.gg/VjW67tkrTb">Discord</a> which one won. The <a href="https://play.spacecorps.tech/blog/">blog index</a> lists more features.</p><aside class="related"><h2>More from the blog</h2><ul><li><a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">SpaceCorps shields: absorbance, recharge, limits</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-19-lasers/">SpaceCorps lasers and ammo: how a shot is built</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-12-combat/">SpaceCorps Combat: Damage, Crits and Shields Explained</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-10-swarms/">Swarms in SpaceCorps 2027: Bosses and Followers</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-09-rockets/">Rockets in SpaceCorps 2027: Types, Tiers, Costs</a></li></ul></aside><div class="cta"><a class="btn" href="https://play.spacecorps.tech/">Play SpaceCorps 2027 free</a><a class="btn alt" href="https://discord.gg/VjW67tkrTb">Join the Discord</a></div><p><a href="https://play.spacecorps.tech/blog/2026-12-20-hull-plating/">Newer &rarr;</a> &nbsp; <a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">&larr; Older</a> &nbsp; <a href="https://play.spacecorps.tech/blog/">All posts</a></p></article>
+  <footer><p>Every picture is a real frame from the game, rendered headless by the game's own client. SpaceCorps 2027 is in Early Access.</p></footer>
+</main>
+</body>
+</html>
