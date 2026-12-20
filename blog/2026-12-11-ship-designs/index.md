@@ -75,7 +75,7 @@ Each design has a model of its own: the base ship's model with a few changes tha
 
 The gameplay video below shows general play, so you can see how the ships fly before you choose a design; the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html) tells the story behind it.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 For the real-world idea, this [Wikimedia Commons video of a ferry leaving dry dock after maintenance](https://commons.wikimedia.org/wiki/File:Brittany_Ferries_ferry_leaving_dry_dock.webm) shows a ship coming out of a yard after work.
 

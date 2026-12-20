@@ -63,9 +63,9 @@ Unopened containers are kept through the wipe. Items you got from a container ar
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
-Footage of the real game is in the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html), with a short video of the game in flight. It was captured in version 0.4.22, before containers existed.
+Footage of the real game is in the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html), with a short video of the game in flight. It was, before containers existed.
 
 ## Questions pilots ask
 

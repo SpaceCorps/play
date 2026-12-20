@@ -73,7 +73,7 @@ The trash button in the same row deletes the selected items after a question tha
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 The [SpaceCorps 2027 story page](https://spacecorps.tech/blog/spacecorps-2027.html) on the main site tells more about the game. The [Wraith post](https://play.spacecorps.tech/blog/2026-12-06-wraith/) and the [Ironclad post](https://play.spacecorps.tech/blog/2026-12-05-ironclad/) show two of the ships you will be fitting.
 

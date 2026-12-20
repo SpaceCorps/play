@@ -62,9 +62,9 @@ They are the two craft-only rockets, and they roll between 90 and 100 percent of
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
-The launch post of the game, [SpaceCorps 2027 is out](https://spacecorps.tech/blog/spacecorps-2027.html), carries a [short video of the game](https://spacecorps.tech/blog/media/spacecorps-2027.mp4) captured in version 0.4.22. It shows the game in flight, not a N.U.K.E. blast, which is easiest to see yourself.
+The launch post of the game, [SpaceCorps 2027 is out](https://spacecorps.tech/blog/spacecorps-2027.html), carries a [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI). It shows the game in flight, not a N.U.K.E. blast, which is easiest to see yourself.
 
 ## Questions pilots ask
 

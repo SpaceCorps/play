@@ -64,7 +64,7 @@ Safe zones are the other way out. A ring around every station and portal makes y
 
 The gameplay video below shows general play from an earlier build, not this boss fight.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 For a real-world cousin of the laser, the US Navy's [solid-state laser test aboard the USS Portland](https://commons.wikimedia.org/wiki/File:USS_Portland_Successful_Solid_State_Laser_Test.webm) is a short video on Wikimedia Commons. The game does not claim to model it.
 

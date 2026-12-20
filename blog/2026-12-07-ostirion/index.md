@@ -54,7 +54,7 @@ Five lasers is the first slot you fill; the [Lasers & Ammo article](https://play
 
 For the game in motion, here is the SpaceCorps 2027 gameplay video. It shows general play, not this ship alone; the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html) tells the story behind it.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 ## Questions pilots ask
 

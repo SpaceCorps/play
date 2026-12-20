@@ -89,7 +89,7 @@ The sector hears about it. The Seeker, Pirate, Phantasm, Goombah, Crystalys and 
 
 For the game in motion, here is the SpaceCorps 2027 gameplay video. It shows general play, not swarms alone; the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html) tells the story behind it.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 For the real-world idea behind a swarm, [this Wikimedia Commons video of a flock of birds at Rome](https://commons.wikimedia.org/wiki/File:Flock_of_birds_at_Rome.ogv) shows many animals moving as one group.
 

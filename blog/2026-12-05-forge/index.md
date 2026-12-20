@@ -80,9 +80,9 @@ The old Fusion Chamber, which needed five identical items and left the result to
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
-For the game itself in motion, see the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html) and its [short video](https://spacecorps.tech/blog/media/spacecorps-2027.mp4), captured in version 0.4.22. It shows flight, not the Forge page.
+For the game itself in motion, see the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html) and its [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI). It shows flight, not the Forge page.
 
 ## Questions pilots ask
 

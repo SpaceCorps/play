@@ -49,7 +49,7 @@ The idea of a computer-controlled ally is as old as the genre; the general term 
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 The [SpaceCorps 2027 story page](https://spacecorps.tech/blog/spacecorps-2027.html) on the main site has more about the game, and the [how to play post](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/) walks through the first hour.
 

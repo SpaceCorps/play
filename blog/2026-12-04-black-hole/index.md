@@ -84,7 +84,7 @@ The black hole is not the same size all season. In the last 72 hours before each
 
 For the game in motion, here is the SpaceCorps 2027 gameplay video. It shows general play, not this feature alone; the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html) tells the story behind it.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 ## Questions pilots ask
 

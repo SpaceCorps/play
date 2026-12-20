@@ -64,7 +64,7 @@ Routine entries are kept for 21 days and at most the newest 400. Milestones such
 
 The video below is general gameplay from an earlier build, not the Stats page.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 The [SpaceCorps 2027 story page](https://spacecorps.tech/blog/spacecorps-2027.html) on the main site has more about the game. The [leaderboard](https://en.wikipedia.org/wiki/Leaderboard) is an old idea; here it is tied to a 30-day season.
 

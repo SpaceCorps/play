@@ -71,7 +71,7 @@ At the wipe your PvE points start again from zero, so every season is a new clim
 
 The gameplay video below shows general play from an earlier build, not the Rankings page.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 The [SpaceCorps 2027 story page](https://spacecorps.tech/blog/spacecorps-2027.html) on the main site has more about the game. A [leaderboard](https://en.wikipedia.org/wiki/Leaderboard) is the general idea behind the Hall of Fame.
 

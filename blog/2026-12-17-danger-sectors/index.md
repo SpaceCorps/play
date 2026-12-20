@@ -57,7 +57,7 @@ Because the excavators are described as the richest thing to fight over, and bec
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 The [SpaceCorps 2027 story page](https://spacecorps.tech/blog/spacecorps-2027.html) on the main site tells more about the game. The [black hole post](https://play.spacecorps.tech/blog/2026-12-04-black-hole/) shows what DS-4's centre looks like.
 

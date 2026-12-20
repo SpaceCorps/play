@@ -66,7 +66,7 @@ SpaceCorps runs three worlds, each a separate copy of the galaxy. Alpha needs le
 
 The gameplay video below shows general play, not the wipe; the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html) tells the story behind it.
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
 For the idea behind the eruption, this [Wikimedia Commons simulation of gravitational lensing around merging black holes](https://commons.wikimedia.org/wiki/File:BBH_gravitational_lensing_of_gw150914.webm) shows how a black hole bends what is behind it.
 

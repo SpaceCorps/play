@@ -68,9 +68,9 @@ The Dormant Swarm's leader, the Dormant Force, is a Wraith at full strength with
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
-Footage of the real game is in the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html), with a short video of the game in flight. It was captured in version 0.4.22, so it is not the Wraith of today.
+Footage of the real game is in the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html), with a short video of the game in flight.
 
 ## Questions pilots ask
 

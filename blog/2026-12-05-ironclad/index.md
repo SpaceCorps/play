@@ -69,9 +69,9 @@ The Ironclad has 3 extra slots of its own. The Extra Slots CPUs you install in y
 
 ## Watch it
 
-[SpaceCorps 2027 gameplay video, captured in version 0.4.22](https://spacecorps.tech/blog/media/spacecorps-2027.mp4)
+[SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)](https://www.youtube.com/watch?v=Mbr-jYsxyNI)
 
-For footage of the real game, see the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html), which carries a [short video of the game](https://spacecorps.tech/blog/media/spacecorps-2027.mp4). It was captured in version 0.4.22 and shows the game in flight, not the Ironclad specifically.
+For footage of the real game, see the [SpaceCorps 2027 launch post](https://spacecorps.tech/blog/spacecorps-2027.html), which carries a [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI). It was and shows the game in flight, not the Ironclad specifically.
 
 ## Questions pilots ask
 
