@@ -148,4 +148,21 @@ try {
     }
   })()`);
   console.log("PASS direct link, add to collection, subscribe, membership, rename, unsubscribe, search, mobile layout");
+  await expr("document.querySelector('[data-tab=mod]').click()");
+  await expr("document.querySelector('#query').value='';document.querySelector('#query').dispatchEvent(new Event('input'))");
+  const card=name=>"[...document.querySelectorAll('#gallery article')].find(x=>x.innerText.includes('"+name+"'))";
+  for(const name of ["Ice Vector","Mint Circuit"]){
+    await wait(card(name)+"?.querySelector('.card-actions button:enabled')");
+    await expr(card(name)+".querySelector('.card-open').click()");
+    await wait("document.querySelector('#body button.primary:enabled')");
+    if(name==="Mint Circuit") await wait("document.querySelector('#body').innerText.includes('will pause Ice Vector')");
+    await expr("document.querySelector('#body button.primary').click()");
+    await wait(card(name)+"?.querySelector('.following:enabled')");
+  }
+  await expr("document.querySelector('[data-tab=library]').click()");
+  await wait("document.querySelectorAll('#gallery article').length===2 && document.querySelector('#gallery').innerText.includes('Paused by Mint Circuit')");
+  await screenshot("conflict");
+  await expr(card("Mint Circuit")+".querySelector('.following').click()");
+  await wait("document.querySelectorAll('#gallery article').length===1 && !document.querySelector('#gallery').innerText.includes('Paused by')");
+  console.log("PASS pre-subscribe conflict, winner, paused label, automatic restoration");
 } finally { chrome.kill(); ws.close(); }
