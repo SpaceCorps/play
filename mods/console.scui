@@ -1,0 +1,47 @@
+// A radar sweep, branching navigation and a local tab.
+state tab = 0;
+let x=w*.72;
+let y=h*.48;
+let r=min(w*.21,h*.35);
+let angle=time*.82;
+rect(0,0,w,h,18,"#081822");
+repeat 4 {ring(x,y,r*(index+1)/4,1,"#204257");}
+line(x-r,y,x+r,y,1,"#204257");
+line(x,y-r,x,y+r,1,"#204257");
+repeat 24 {
+ angle=index*.261799;
+ line(x+cos(angle)*r*.94,y+sin(angle)*r*.94,x+cos(angle)*r,y+sin(angle)*r,2,"#537689");
+}
+angle=time*.82;
+line(x,y,x+cos(angle)*r,y+sin(angle)*r,2,"#63EDD0");
+circle(x,y,4,"#D3F9EF");
+text(x,y+r+32,13,"PULSE    /    STATION","color");
+text(w*.24,h*.18,28,"{pilot}","color");
+text(w*.24,h*.25,14,"SELECT A DESTINATION","#BBD1D8");
+if(click(w*.08,h*.34,w*.16,h*.08)){tab=0;}
+if(click(w*.24,h*.34,w*.16,h*.08)){tab=1;}
+rect(w*.08,h*.34,w*.32,h*.08,8,"#132F40");
+rect(w*(.08+tab*.16),h*.34,w*.16,h*.08,8,"#27625D");
+text(w*.16,h*.38,15,"SHIP","#FFFFFF");
+text(w*.32,h*.38,15,"PILOT","#FFFFFF");
+let row=0;
+repeat 3 {
+ row=h*(.47+index*.13);
+ rect(w*.08,row,w*.32,h*.1,8,"#143040");
+ if (hover(w*.08,row,w*.32,h*.1)) {rect(w*.08,row,w*.32,h*.1,8,"#235263");}
+}
+if(tab==0){
+ text(w*.24,h*.52,18,"Outfit ship","#F2FFFF");
+ open(w*.08,h*.47,w*.32,h*.10,"hangar");
+ text(w*.24,h*.65,18,"Assembly","#F2FFFF");
+ open(w*.08,h*.60,w*.32,h*.10,"assembly");
+ text(w*.24,h*.78,18,"Launch","#F2FFFF");
+ open(w*.08,h*.73,w*.32,h*.10,"launch");
+}else{
+ text(w*.24,h*.52,18,"Skills","#F2FFFF");
+ open(w*.08,h*.47,w*.32,h*.10,"pilot-skills");
+ text(w*.24,h*.65,18,"Statistics","#F2FFFF");
+ open(w*.08,h*.60,w*.32,h*.10,"stats");
+ text(w*.24,h*.78,18,"Settings","#F2FFFF");
+ open(w*.08,h*.73,w*.32,h*.10,"settings");
+}

@@ -37,10 +37,15 @@ def image(path):
 
 def preset(data):
     obj = json.loads(data)
-    if not isinstance(obj, dict) or type(obj.get("format")) is not int or obj["format"] not in (1, 2):
-        raise ValueError("Expected format 1 or 2")
+    if not isinstance(obj, dict) or type(obj.get("format")) is not int or obj["format"] not in (1, 2, 3):
+        raise ValueError("Expected format 1, 2 or 3")
     fields = {"audio", "hud", "format"}
-    if obj["format"] == 2:
+    definitions = obj.get("components", {})
+    if obj["format"] == 3:
+        fields.add("components")
+        if not isinstance(definitions, dict) or not all(isinstance(s, str) for s in definitions.values()):
+            raise ValueError("Use component names mapped to source strings")
+    if obj["format"] >= 2:
         fields.update(("incompatible", "screens"))
     elif len(data) > 8192:
         raise ValueError("Format 1 packages must fit in 8 KiB")
@@ -53,7 +58,7 @@ def preset(data):
     screens = obj.get("screens", {})
     if not isinstance(screens, dict) or ("hud" in screens and "hud" in obj):
         raise ValueError("Use an object of screens with at most one HUD")
-    total = 0
+    total = expanded = 0
     for slot, nodes in screens.items():
         if not isinstance(nodes, list) or not 1 <= len(nodes) <= 64:
             raise ValueError(f"{slot} needs 1 to 64 elements")
@@ -61,6 +66,18 @@ def preset(data):
         for node in nodes:
             if not isinstance(node, dict) or not isinstance(node.get("kind"), str):
                 raise ValueError(f"Missing element kind on {slot}")
+            if node["kind"] == "canvas":
+                if obj["format"] != 3 or ("code" in node) == ("component" in node):
+                    raise ValueError("Canvas needs format 3 and either code or a component name")
+                key = node.get("component", "")
+                if not isinstance(key, str):
+                    raise ValueError("Expected a component name")
+                source = node.get("code", definitions.get(key))
+                if not isinstance(source, str) or not 1 <= len(source.encode()) <= 16384:
+                    raise ValueError(f"{slot} needs 1 to 16384 bytes of code for {key or 'inline canvas'}")
+                expanded += len(source.encode())
+                if expanded > 65536:
+                    raise ValueError("Use at most 64 KiB of expanded component code")
             if "columns" in node and (node["kind"] != "grid" or type(node["columns"]) is not int or not 2 <= node["columns"] <= 10):
                 raise ValueError("Use 2 to 10 columns on an inventory grid")
             rect = node.get("rect")
@@ -136,9 +153,35 @@ def request(path, method, data=None, token=None):
         raise ValueError(f"HTTP {err.code} {message!r}") from None
 
 
+def pack(layout, files, destination):
+    """Only read explicitly named files. Component names in JSON never resolve to paths."""
+    if not files or not destination or destination.suffix.lower() != ".json":
+        raise ValueError("pack needs --component Name=file.scui and --out output.json")
+    data = json.loads(read(layout, 65536))
+    if not isinstance(data, dict) or data.get("format") != 3:
+        raise ValueError("Use a format 3 layout file")
+    components = data.setdefault("components", {})
+    if not isinstance(components, dict):
+        raise ValueError("Use an object of components")
+    seen = set()
+    for spec in files:
+        name, sep, path = spec.partition("=")
+        if not sep or not name or name in seen:
+            raise ValueError("Specify each --component Name=file.scui once")
+        seen.add(name)
+        components[name] = read(Path(path), 16384).decode("utf8").replace("\r\n", "\n").rstrip("\r\n")
+    result = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode()
+    if len(result) > 65536:
+        raise ValueError("The packed JSON must fit in 64 KiB")
+    preset(result)
+    with destination.open("xb") as output:
+        output.write(result)
+    print(f"Packed {destination} ({len(result)} bytes). Upload this JSON as Interface.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["check", "upload", "update"])
+    parser.add_argument("command", choices=["check", "upload", "update", "pack"])
     parser.add_argument("file", type=Path)
     parser.add_argument("--pilot", help="Game account name. Password is prompted privately.")
     parser.add_argument("--name", help="Public listing title")
@@ -149,7 +192,13 @@ def main():
     parser.add_argument("--id", type=int, help="Listing ID for update")
     parser.add_argument("--revision", type=int, help="Current revision shown on listing, for update")
     parser.add_argument("--publish", action="store_true", help="I have permission to publish the files under my pilot name")
+    parser.add_argument("--component", action="append", help="pack only, repeat Name=file.scui")
+    parser.add_argument("--out", type=Path, help="pack only, a new JSON file")
     args = parser.parse_args()
+    if args.command == "pack":
+        return pack(args.file, args.component, args.out)
+    if args.component or args.out:
+        parser.error("Use --component and --out with pack")
     kind, payload = package(args.file)
     fields = dict(kind="mod", format=kind, file=payload)
     if args.cover:
