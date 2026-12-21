@@ -1,0 +1,157 @@
+{
+  "format": 3,
+  "screens": {
+    "menu": [
+      {
+        "kind": "canvas",
+        "component": "Station",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#BAF56C"
+      }
+    ],
+    "shop": [
+      {
+        "kind": "canvas",
+        "component": "Shop",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#BAF56C"
+      }
+    ],
+    "assembly": [
+      {
+        "kind": "canvas",
+        "component": "Assembly",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#78D5FF"
+      }
+    ],
+    "hangar": [
+      {
+        "kind": "canvas",
+        "component": "Hangar",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#F9BE7A"
+      }
+    ],
+    "settings": [
+      {
+        "kind": "canvas",
+        "component": "Mixer",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#BAF56C"
+      }
+    ],
+    "station-chat": [
+      {
+        "kind": "canvas",
+        "component": "Radio",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#BAF56C"
+      }
+    ],
+    "flight.chat": [
+      {
+        "kind": "canvas",
+        "component": "Radio",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#BAF56C"
+      }
+    ],
+    "hud": [
+      {
+        "kind": "canvas",
+        "component": "Actions",
+        "rect": [
+          180,
+          894,
+          640,
+          90
+        ],
+        "color": "#BAF56C"
+      },
+      {
+        "kind": "canvas",
+        "component": "Instruments",
+        "rect": [
+          20,
+          20,
+          280,
+          60
+        ],
+        "color": "#BAF56C"
+      },
+      {
+        "kind": "canvas",
+        "component": "Tools",
+        "rect": [
+          677,
+          20,
+          273,
+          60
+        ],
+        "color": "#BAF56C"
+      }
+    ],
+    "flight.minimap": [
+      {
+        "kind": "canvas",
+        "component": "Radar",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "color": "#BAF56C",
+        "borderless": true
+      }
+    ]
+  },
+  "components": {
+    "Station": "rect(0,0,w,h,10,\"#0C1118\");\nrect(0,0,w,62,10,\"#192334\");\nlet n=min(w/8,150);\nif(w>780){\n text(n/2,31,17,\"V E C T O R\",\"color\");\n text(w-78,31,13,\"LAUNCH   /   +\",\"color\");\n open(w-140,0,140,62,\"launch\");\n}else{n=w/6;}\nlet x=0;\n\nx=n*0+(w>780)*n;\nif(activeTab==0){rect(x+5,53,n-10,3,1,\"color\");}\nif(hover(x,5,n,45)){rect(x,5,n,45,6,\"#314154\");}\ntext(x+n/2,30,clamp(n*.13,9,14),\"HOME\",\"#E4ECFA\");\nopen(x,5,n,45,\"dashboard\");\n\nx=n*1+(w>780)*n;\nif(activeTab==3){rect(x+5,53,n-10,3,1,\"color\");}\nif(hover(x,5,n,45)){rect(x,5,n,45,6,\"#314154\");}\ntext(x+n/2,30,clamp(n*.13,9,14),\"SHOP\",\"#E4ECFA\");\nopen(x,5,n,45,\"shop\");\n\nx=n*2+(w>780)*n;\nif(activeTab==4){rect(x+5,53,n-10,3,1,\"color\");}\nif(hover(x,5,n,45)){rect(x,5,n,45,6,\"#314154\");}\ntext(x+n/2,30,clamp(n*.13,9,14),\"ASSEMBLY\",\"#E4ECFA\");\nopen(x,5,n,45,\"assembly\");\n\nx=n*3+(w>780)*n;\nif(activeTab==23){rect(x+5,53,n-10,3,1,\"color\");}\nif(hover(x,5,n,45)){rect(x,5,n,45,6,\"#314154\");}\ntext(x+n/2,30,clamp(n*.13,9,14),\"HANGAR\",\"#E4ECFA\");\nopen(x,5,n,45,\"hangar\");\n\nx=n*4+(w>780)*n;\nif(activeTab==1){rect(x+5,53,n-10,3,1,\"color\");}\nif(hover(x,5,n,45)){rect(x,5,n,45,6,\"#314154\");}\ntext(x+n/2,30,clamp(n*.13,9,14),\"SETTINGS\",\"#E4ECFA\");\nopen(x,5,n,45,\"settings\");\n\nview(12,74,w-24,h-86);",
+    "Shop": "// Keep selection and quantity local. The host resolves the final row.\nstate first=0;\nstate selected=0;\nstate ready=0;\nif(count && !ready){\n repeat 32 {\n  if(!ready && index<count && read(index,0)>0 && read(index,0)<=credits && read(index,1)==0 && !read(index,5)){\n   ready=1;\n   selected=index;\n   first=index;\n  }\n }\n ready=1;\n}\nstate qty=1;\nlet i=0;\nlet y=0;\nlet step=clamp((h-148)/9,36,68);\nlet rows=clamp(floor((h-137)/step),1,9);\nlet split=w*.61;\nif(count){first=clamp(first-wheel/step,0,max(0,count-rows));}\nif(count){selected=clamp(selected,0,count-1);}\nrect(0,0,w,h,10,\"#101824\");\nrect(split,0,w-split,h,10,\"#1C293A\");\ntext(split*.23,40,clamp(w*.026,15,28),\"Supply depot\",\"#F2F6FB\");\nnumber(split-48,40,18,count,\"color\");\ntext(split*.27,82,12,\"ITEM   /   INDEX\",\"#90A2BC\");\ntext(split*.64,82,clamp(w*.011,8,12),\"CREDITS\",\"#90A2BC\");\ntext(split*.85,82,clamp(w*.011,8,12),\"THULIUM\",\"#90A2BC\");\nrepeat 9 {\n i=floor(first)+index;\n y=100+index*step;\n if(index<rows && i<count){\n  if(click(14,y,split-28,step-4)){selected=i;qty=1;}\n  if(selected==i){\n   rect(14,y,split-28,step-4,6,\"#324356\");\n   rect(14,y+6,3,step-16,1,\"color\");\n  }else{\n   if(hover(14,y,split-28,step-4)){rect(14,y,split-28,step-4,6,\"#263343\");}\n   else{rect(14,y,split-28,step-4,6,\"#182333\");}\n  }\n  item(split*.27,y+step*.47,clamp(w*.013,9,16),i,\"#ECF4FF\");\n  if(read(i,5) || (read(i,0)==0 && read(i,1)==0)){\n   text(split*.745,y+step*.47,12,\"UNAVAILABLE\",\"#90A2BC\");\n  }else{\n   number(split*.64,y+step*.47,14,read(i,0),\"#DBE4F6\");\n   number(split*.85,y+step*.47,14,read(i,1),\"color\");\n  }\n }\n}\ntext(split*.3,h-18,13,\"<    PREV\",\"#B5C9E6\");\ntext(split*.7,h-18,13,\"NEXT    >\",\"#B5C9E6\");\nif(click(0,h-34,split/2,34)){first=max(0,first-rows);}\nif(click(split/2,h-34,split/2,34)){first=min(max(0,count-rows),first+rows);}\nlet cx=split+(w-split)/2;\ntext(cx,h*.12,12,\"V E C T O R    /    01\",\"color\");\nrepeat 3 {ring(cx,h*.33,h*(.06+index*.019),1,\"#485D71\");}\nring(cx,h*.33,h*.084,3,\"color\");\nline(cx-h*.026,h*.32,cx,h*.355,4,\"color\");\nline(cx,h*.355,cx+h*.026,h*.32,4,\"color\");\nif(count){\n item(cx,h*.51,clamp(w*.019,11,22),selected,\"#FFFFFF\");\n\n rect(cx-w*.1,h*.61,w*.2,38,7,\"#101824\");\n text(cx-w*.075,h*.61+19,22,\"-\",\"color\");\n number(cx,h*.61+19,17,qty,\"#FFFFFF\");\n text(cx+w*.075,h*.61+19,22,\"+\",\"color\");\n if(click(cx-w*.1,h*.61,w*.06,38)){qty=max(1,qty-1);}\n if(click(cx+w*.04,h*.61,w*.06,38)){qty=min(99,qty+1);}\n\n rect(cx-w*.14,h*.78,w*.28,46,7,\"color\");\n text(cx,h*.78+23,clamp(w*.014,9,16),\"REVIEW   /   BUY\",\"#101824\");\n request(cx-w*.14,h*.78,w*.28,46,selected,qty,\"buy\");\n}else{text(cx,h*.5,14,\"NO ITEMS\",\"#B5C9E6\");}",
+    "Assembly": "// Keep selection and quantity local. The host resolves the final row.\nstate first=0;\nstate selected=0;\nstate qty=1;\nlet i=0;\nlet y=0;\nlet step=clamp((h-148)/9,36,68);\nlet rows=clamp(floor((h-137)/step),1,9);\nlet split=w*.61;\nfirst=clamp(first-wheel/step,0,max(0,count-rows));\nselected=clamp(selected,0,max(count-1,0));\nrect(0,0,w,h,10,\"#101824\");\nrect(split,0,w-split,h,10,\"#1C293A\");\ntext(split*.23,40,clamp(w*.026,15,28),\"Fabrication\",\"#F2F6FB\");\nnumber(split-48,40,18,count,\"color\");\ntext(split*.27,82,12,\"ITEM   /   INDEX\",\"#90A2BC\");\ntext(split*.64,82,clamp(w*.011,8,12),\"CREDITS\",\"#90A2BC\");\ntext(split*.85,82,clamp(w*.011,8,12),\"THULIUM\",\"#90A2BC\");\nrepeat 9 {\n i=floor(first)+index;\n y=100+index*step;\n if(index<rows && i<count){\n  if(click(14,y,split-28,step-4)){selected=i;qty=1;}\n  if(selected==i){\n   rect(14,y,split-28,step-4,6,\"#324356\");\n   rect(14,y+6,3,step-16,1,\"color\");\n  }else{\n   if(hover(14,y,split-28,step-4)){rect(14,y,split-28,step-4,6,\"#263343\");}\n   else{rect(14,y,split-28,step-4,6,\"#182333\");}\n  }\n  item(split*.27,y+step*.47,clamp(w*.013,9,16),i,\"#ECF4FF\");\n  number(split*.64,y+step*.47,14,read(i,4),\"#DBE4F6\");\n  number(split*.85,y+step*.47,14,read(i,5),\"color\");\n }\n}\ntext(split*.3,h-18,13,\"<    PREV\",\"#B5C9E6\");\ntext(split*.7,h-18,13,\"NEXT    >\",\"#B5C9E6\");\nif(click(0,h-34,split/2,34)){first=max(0,first-rows);}\nif(click(split/2,h-34,split/2,34)){first=min(max(0,count-rows),first+rows);}\nlet cx=split+(w-split)/2;\ntext(cx,h*.12,12,\"V E C T O R    /    05\",\"color\");\nrepeat 3 {ring(cx,h*.33,h*(.06+index*.019),1,\"#485D71\");}\nring(cx,h*.33,h*.084,3,\"color\");\nline(cx-h*.026,h*.32,cx,h*.355,4,\"color\");\nline(cx,h*.355,cx+h*.026,h*.32,4,\"color\");\nif(count){\n item(cx,h*.51,clamp(w*.019,11,22),selected,\"#FFFFFF\");\n\n rect(cx-w*.1,h*.61,w*.2,38,7,\"#101824\");\n text(cx-w*.075,h*.61+19,22,\"-\",\"color\");\n number(cx,h*.61+19,17,qty,\"#FFFFFF\");\n text(cx+w*.075,h*.61+19,22,\"+\",\"color\");\n if(click(cx-w*.1,h*.61,w*.06,38)){qty=max(1,qty-1);}\n if(click(cx+w*.04,h*.61,w*.06,38)){qty=min(99,qty+1);}\n\n rect(cx-w*.14,h*.78,w*.28,46,7,\"color\");\n text(cx,h*.78+23,clamp(w*.014,9,16),\"REVIEW   /   CRAFT\",\"#101824\");\n request(cx-w*.14,h*.78,w*.28,46,selected,qty,\"craft\");\n}else{text(cx,h*.5,14,\"NO ITEMS\",\"#B5C9E6\");}",
+    "Hangar": "// Keep selection and quantity local. The host resolves the final row.\nstate first=0;\nstate selected=0;\nstate qty=1;\nlet i=0;\nlet y=0;\nlet step=clamp((h-148)/9,36,68);\nlet rows=clamp(floor((h-137)/step),1,9);\nlet split=w*.61;\nfirst=clamp(first-wheel/step,0,max(0,count-rows));\nselected=clamp(selected,0,max(count-1,0));\nrect(0,0,w,h,10,\"#101824\");\nrect(split,0,w-split,h,10,\"#1C293A\");\ntext(split*.23,40,clamp(w*.026,15,28),\"Equipment\",\"#F2F6FB\");\nnumber(split-48,40,18,count,\"color\");\ntext(split*.27,82,12,\"ITEM   /   INDEX\",\"#90A2BC\");\ntext(split*.64,82,clamp(w*.011,8,12),\"QUANTITY\",\"#90A2BC\");\ntext(split*.85,82,clamp(w*.011,8,12),\"RARITY\",\"#90A2BC\");\nrepeat 9 {\n i=floor(first)+index;\n y=100+index*step;\n if(index<rows && i<count){\n  if(click(14,y,split-28,step-4)){selected=i;qty=1;}\n  if(selected==i){\n   rect(14,y,split-28,step-4,6,\"#324356\");\n   rect(14,y+6,3,step-16,1,\"color\");\n  }else{\n   if(hover(14,y,split-28,step-4)){rect(14,y,split-28,step-4,6,\"#263343\");}\n   else{rect(14,y,split-28,step-4,6,\"#182333\");}\n  }\n  item(split*.27,y+step*.47,clamp(w*.013,9,16),i,\"#ECF4FF\");\n  number(split*.64,y+step*.47,14,read(i,0),\"#DBE4F6\");\n  number(split*.85,y+step*.47,14,read(i,2),\"color\");\n }\n}\ntext(split*.3,h-18,13,\"<    PREV\",\"#B5C9E6\");\ntext(split*.7,h-18,13,\"NEXT    >\",\"#B5C9E6\");\nif(click(0,h-34,split/2,34)){first=max(0,first-rows);}\nif(click(split/2,h-34,split/2,34)){first=min(max(0,count-rows),first+rows);}\nlet cx=split+(w-split)/2;\ntext(cx,h*.12,12,\"V E C T O R    /    01\",\"color\");\nrepeat 3 {ring(cx,h*.33,h*(.06+index*.019),1,\"#485D71\");}\nring(cx,h*.33,h*.084,3,\"color\");\nline(cx-h*.026,h*.32,cx,h*.355,4,\"color\");\nline(cx,h*.355,cx+h*.026,h*.32,4,\"color\");\nif(count){\n item(cx,h*.51,clamp(w*.019,11,22),selected,\"#FFFFFF\");\n text(cx,h*.64,13,\"FIT TO ACTIVE SHIP\",\"#B5C9E6\");\n\n rect(cx-w*.14,h*.78,w*.28,46,7,\"color\");\n text(cx,h*.78+23,clamp(w*.014,9,16),\"REVIEW   /   EQUIP\",\"#101824\");\n request(cx-w*.14,h*.78,w*.28,46,selected,qty,\"equip\");\n}else{text(cx,h*.5,14,\"NO ITEMS\",\"#B5C9E6\");}",
+    "Mixer": "rect(0,0,w,h,10,\"#101824\");\ntext(w*.5,h*.1,23,\"Audio mixer\",\"#FFFFFF\");\ntext(w*.5,h*.17,13,\"CLICK A LEVEL TO SAVE   /   TOGGLE SOUND ON THE RIGHT\",\"#99B6CE\");\nlet y=0;\nlet i=0;\nlet n=0;\nrepeat 5 {\n i=index+2;\n y=h*(.25+index*.14);\n rect(w*.08,y,w*.84,h*.12,9,\"#1A2939\");\n if(index==0){text(w*.2,y+h*.06,clamp(w*.013,9,16),\"Master\",\"#D4E5FF\");}\n if(index==1){text(w*.2,y+h*.06,clamp(w*.013,9,16),\"Music\",\"#D4E5FF\");}\n if(index==2){text(w*.2,y+h*.06,clamp(w*.013,9,16),\"Effects\",\"#D4E5FF\");}\n if(index==3){text(w*.2,y+h*.06,clamp(w*.013,9,16),\"Interface\",\"#D4E5FF\");}\n if(index==4){text(w*.2,y+h*.06,clamp(w*.013,9,16),\"Ambience\",\"#D4E5FF\");}\n n=read(i,1);\n if(held && hover(w*.32,y,w*.34,h*.12)){n=round(100*(mx-w*.32)/(w*.34));}\n rect(w*.32,y+h*.06-3,w*.34,6,3,\"#445874\");\n rect(w*.32,y+h*.06-3,w*.0034*n,6,3,\"color\");\n circle(w*.32+w*.0034*n,y+h*.06,8,\"color\");\n request(w*.32,y,w*.34,h*.12,i,round(100*(mx-w*.32)/(w*.34)),\"set\");\n number(w*.72,y+h*.06,17,n,\"#EDF5FF\");\n if(read(i,0)){text(w*.84,y+h*.06,13,\"MUTED\",\"#FFAC93\");}\n else{text(w*.84,y+h*.06,13,\"ON\",\"color\");}\n choose(w*.78,y,w*.12,h*.12,i);\n}",
+    "Radio": "rect(0,0,w,h,8,\"#131F2B\");\ntext(48,17,12,\"GLOBAL\",\"color\");\nrequest(4,2,88,28,0,0,\"channel\");\ntext(128,17,12,\"GROUP\",\"#D8EBFF\");\nrequest(96,2,64,28,2,0,\"channel\");\ntext(196,17,12,\"CLAN\",\"#D8EBFF\");\nrequest(164,2,64,28,3,0,\"channel\");\nlet y=0;\nrepeat 14 {\n y=h-62-index*19;\n if(index<count && y>36){item(w/2,y,13,index,\"#D8EBFF\");}\n}\nrect(6,h-41,w-86,35,5,\"#29384A\");\nfield(14,h-39,w-106,30,14,\"#F5F9FC\");\nrect(w-74,h-41,68,35,5,\"color\");\ntext(w-40,h-23,13,\"SEND\",\"#101824\");\nrequest(w-74,h-41,68,35,0,0,\"send\");",
+    "Actions": "let step=w/9;\nlet x=0;\nrect(0,0,w,h,10,\"#101824\");\nrepeat 9 {\n x=step*index;\n if(read(index+1,1)){rect(x+4,3,step-8,3,1,\"color\");}\n if(hover(x,0,step,h)){rect(x+2,5,step-4,h-10,6,\"#304152\");}\n number(x+step/2,h*.25,12,index+1,\"color\");\n item(x+step/2,h*.56,clamp(step*.15,9,14),index+1,\"#FFFFFF\");\n if(read(index+1,0)>=0){number(x+step/2,h*.82,11,read(index+1,0),\"#93B4CA\");}\n request(x,0,step,h,index+1,0,\"use\");\n}",
+    "Instruments": "rect(0,0,w,h,8,\"#101824\");\ntext(w*.17,h*.48,13,\"{pilot}\",\"color\");\nrect(w*.34,h*.22,w*.6,5,2,\"#253548\");\nrect(w*.34,h*.22,w*.6*hp/max(1,maxHp),5,2,\"color\");\nrect(w*.34,h*.58,w*.6,5,2,\"#253548\");\nrect(w*.34,h*.58,w*.6*shield/max(1,maxShield),5,2,\"#73C4FF\");",
+    "Tools": "rect(0,0,w,h,8,\"#101824\");\ntext(w*.17,h/2,13,\"COMMS\",\"#E2F3FF\");\nopen(0,0,w*.33,h,\"chat\");\ntext(w*.5,h/2,13,\"MAP\",\"color\");\nopen(w*.33,0,w*.33,h,\"map\");\ntext(w*.83,h/2,13,\"SYSTEM\",\"#E2F3FF\");\nopen(w*.66,0,w*.34,h,\"settings\");",
+    "Radar": "let dx=w-24;\nlet dy=h-48;\nrect(0,0,w,h,9,\"#131F2B\");\ntext(w*.37,18,14,\"{map}\",\"color\");\ntext(w-18,18,16,\"x\",\"#D8EBFF\");\nopen(w-34,0,34,32,\"close\");\nrect(12,36,dx,dy,3,\"#0B161E\");\nrepeat 5 {\n line(12+dx*index/5,36,12+dx*index/5,36+dy,1,\"#1D3342\");\n line(12,36+dy*index/5,12+dx,36+dy*index/5,1,\"#1D3342\");\n}\nlet x=12+dx*read(0,0)/max(1,read(0,2));\nlet y=36+dy*read(0,1)/max(1,read(0,3));\ncircle(x,y,4,\"color\");\nring(x,y,9,1,\"color\");\ncourse(12,36,dx,dy);"
+  }
+}

@@ -37,3 +37,16 @@ with tempfile.TemporaryDirectory() as work:
     subprocess.run([*cmd, "--out", "my-relay.json"], cwd=work, check=True)
     assert json.loads(Path(work, "my-relay.json").read_bytes()) == expected
 print("PASS Relay archive and all station, chat and flight components")
+
+with tempfile.TemporaryDirectory() as work:
+    expected = json.loads((mods / "vector.json").read_bytes())
+    with zipfile.ZipFile(mods / "vector-source.zip") as bundle:
+        assert bundle.read("scmods.py") == (mods / "scmods.py").read_bytes()
+        for name in ("layout.json", "scmods.py", *(key + ".scui" for key in expected["components"])):
+            Path(work, name).write_bytes(bundle.read(name))
+    cmd = [sys.executable, "-B", "scmods.py", "pack", "layout.json"]
+    for key in expected["components"]:
+        cmd.extend(["--component", f"{key}={key}.scui"])
+    subprocess.run([*cmd, "--out", "my-vector.json"], cwd=work, check=True)
+    assert json.loads(Path(work, "my-vector.json").read_bytes()) == expected
+print("PASS Vector archive and all station, chat and flight components")
