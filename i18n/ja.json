@@ -58,8 +58,7 @@
 
   "shots.title": "ゲーム画面",
   "shots.lede": "クライアント独自のエンジンで描画した、実際のゲーム画面です。",
-  "shots.combat.alt": "飛行中：青い星雲の上で、パイロットの Wraith がエイリアン Bulwark とレーザーを撃ち合っている。艦の周囲にはシールドの球、画面の周囲には HUD。",
-  "shots.combat.caption": "セクター T-3 での戦闘：レーザーと反撃、シールドで Bulwark に挑む。",
+  "shots.trailer": "予告編を見る",
   "shots.station.alt": "セクター M-1 で Mission Control の着陸パッドに接近する Wraith。",
   "shots.station.caption": "企業のステーション、Mission Control",
   "shots.wraith.alt": "ゲーム内 Wiki の Wraith のページ：塗装された戦艦がホログラムの台座の上で回転し、横に性能が表示されている。",
