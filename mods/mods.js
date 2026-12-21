@@ -60,6 +60,14 @@
     '-3':['mint-circuit','Mint Circuit · Mint hull bar and double ring']
   };
   function images(row) {
+    if(row.official && row.id===-7)return [
+      {src:'relay-shop.png',label:'Relay · Shop catalog and live prices'},
+      {src:'relay-assembly.png',label:'Relay · Recipes and crafting costs'},
+      {src:'relay-settings.png',label:'Relay · Sound and motion switches'},
+      {src:'relay-map.png',label:'Relay · Galaxy sector index'},
+      {src:'relay-chat.png',label:'Relay · Station channel history and message composer'},
+      {src:'relay-minimap.png',label:'Relay · Flight chart and ship position'}
+    ];
     if(row.official && row.id===-6)return [
       {src:'pulse-dashboard.png',label:'Pulse · Scripted station console and navigation tabs'},
       {src:'pulse-hangar.png',label:'Pulse · Cargo rows and equipment in the hangar'},
@@ -328,7 +336,17 @@
       }
       gallery(body,row);
       if(row.format==='preset'){
-        body.append(el('strong','Mod #'+id+' · '+(row.targets||[]).join(' / ')));
+        const targets=row.targets||[];
+        if(targets.length>5 || targets.some(t=>t.startsWith('flight.'))){
+          const details=el('details');
+          details.append(el('summary','Mod #'+id+' · '+targets.length+(targets.length===1?' screen':' screens')));
+          const label=t=>t==='map'?'Galaxy map':t==='hud'?'HUD':t.replaceAll('-',' ').replace(/^./,c=>c.toUpperCase());
+          const station=targets.filter(t=>!t.startsWith('flight.'));
+          const windows=targets.filter(t=>t.startsWith('flight.')).map(t=>t.slice(7));
+          if(station.length)details.append(el('p',station.map(label).join(' · ')));
+          if(windows.length)details.append(el('p','Flight windows · '+windows.map(label).join(' · ')));
+          body.append(details);
+        }else body.append(el('strong','Mod #'+id+' · '+targets.join(' / ')));
         if(row.incompatible?.length)body.append(el('p','Declared incompatible with '+row.incompatible.map(i=>'#'+i).join(', ')));
         const winner=blocker(row);
         const conflicts=clashes(row);
@@ -337,11 +355,12 @@
       }
       body.append(el('p',(row.official?'Official · ':'By ')+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
         el('p',row.description,'description'));
-      if(row.official && row.id===-6){
-        const source=el('a','Download Pulse source (.zip)');
-        source.href='pulse-source.zip';
+      if(row.official && (row.id===-6 || row.id===-7)){
+        const relay=row.id===-7;
+        const source=el('a',relay?'Download Relay source (.zip)':'Download Pulse source (.zip)');
+        source.href=relay?'relay-source.zip':'pulse-source.zip';
         const guide=el('a','Learn to code components');
-        guide.href='create/#code';
+        guide.href=relay?'create/#screens':'create/#code';
         const links=el('p');
         links.append(source,' · ',guide);
         body.append(links);
