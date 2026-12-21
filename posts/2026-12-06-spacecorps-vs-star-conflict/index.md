@@ -60,7 +60,7 @@ Every 30 days a season ends: rewards are paid by rank, and the ranking, clans an
 
 This is the big one. If what you loved in Star Conflict was aiming your own guns at full speed, SpaceCorps 2027 plays differently, closer to an action RPG in space. Try it for an evening before you decide.
 
-![SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula](https://play.spacecorps.tech/img/combat-1600.webp "A fight in SpaceCorps 2027, seen from above the ship.")
+![SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula](https://play.spacecorps.tech/img/combat-1600.webp?v=0517 "A fight in SpaceCorps 2027, seen from above the ship.")
 
 ## What you will miss
 

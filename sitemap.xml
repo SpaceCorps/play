@@ -15,41 +15,41 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://play.spacecorps.tech/?lang=ja" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://play.spacecorps.tech/?lang=ko" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://play.spacecorps.tech/?lang=zh-CN" />
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/hero-ship-1190.webp</image:loc>
+      <image:loc>https://play.spacecorps.tech/img/hero-ship-1190.webp?v=0517</image:loc>
       <image:title>SpaceCorps 2027 Flagship Starship</image:title>
-      <image:caption>Flagship cruiser in orbit in SpaceCorps 2027 space MMO simulator</image:caption>
+      <image:caption>A Wraith firing at a Bulwark in SpaceCorps 2027</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/combat-1600.webp</image:loc>
+      <image:loc>https://play.spacecorps.tech/img/combat-1600.webp?v=0517</image:loc>
       <image:title>SpaceCorps 2027 Fleet Combat</image:title>
       <image:caption>Real-time multiplayer fleet combat with lasers, rockets and alien incursions</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/station-1600.webp</image:loc>
+      <image:loc>https://play.spacecorps.tech/img/station-1600.webp?v=0517</image:loc>
       <image:title>SpaceCorps 2027 Orbital Station</image:title>
-      <image:caption>Corporate orbital space station docking, trading, and refinery systems</image:caption>
+      <image:caption>The Wraith approaches the landing pads of Mission Control in sector M-1.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/hangar-1600.webp</image:loc>
+      <image:loc>https://play.spacecorps.tech/img/hangar-1600.webp?v=0517</image:loc>
       <image:title>SpaceCorps 2027 Starship Hangar</image:title>
       <image:caption>Hangar interface with equipment configuration, weapon loadouts, and ship upgrades</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/wraith-1600.webp</image:loc>
-      <image:title>SpaceCorps 2027 Wraith Interceptor</image:title>
-      <image:caption>Stealth assault fighter craft equipped for sector patrol and skirmishes</image:caption>
+      <image:loc>https://play.spacecorps.tech/img/wraith-1600.webp?v=0517</image:loc>
+      <image:title>SpaceCorps 2027 Wraith Battleship</image:title>
+      <image:caption>The Wraith and its specifications in the in-game wiki</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/galaxy-1600.webp</image:loc>
+      <image:loc>https://play.spacecorps.tech/img/galaxy-1600.webp?v=0517</image:loc>
       <image:title>SpaceCorps 2027 Galaxy Map</image:title>
       <image:caption>Interactive galaxy map with sector routes, warp gates, and contested corporate zones</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://play.spacecorps.tech/img/og.jpg</image:loc>
+      <image:loc>https://play.spacecorps.tech/img/og.jpg?v=0517</image:loc>
       <image:title>SpaceCorps 2027 Official Artwork</image:title>
       <image:caption>SpaceCorps 2027 space MMO game client for macOS, Windows and Linux</image:caption>
     </image:image>
@@ -115,8 +115,8 @@
   <url><loc>https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority><image:image><image:loc>https://play.spacecorps.tech/img/blog/2026-12-14-clan-dungeons.webp</image:loc><image:caption>A clan group fighting Dungeon Goombahs, Pirates and a Crystalys Twin in a dungeon maze, inside the orange ring of a rocket blast</image:caption></image:image></url>
   <url><loc>https://play.spacecorps.tech/blog/2026-12-14-how-to-play/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority><image:image><image:loc>https://play.spacecorps.tech/img/blog/2026-12-14-how-to-play.webp</image:loc><image:caption>A Protos beside the ring-shaped Mission Control station in SpaceCorps 2027, with the ship, pilot, chat, hotbar and minimap windows around the screen</image:caption></image:image></url>
   <url><loc>https://play.spacecorps.tech/blog/2026-12-14-trailer/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority><image:image><image:loc>https://play.spacecorps.tech/img/blog/2026-12-14-trailer.webp</image:loc><image:caption>A black hole in the purple sky of a danger sector, with the words SpaceCorps 2027, free space MMO, early alpha</image:caption></image:image></url>
-  <url><loc>https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority><image:image><image:loc>https://play.spacecorps.tech/img/galaxy-1600.webp</image:loc><image:caption>The galaxy map of SpaceCorps 2027: the three companies&#x27; sectors linked by jump routes around the PvP sectors in the middle</image:caption></image:image></url>
-  <url><loc>https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/combat-1600.webp</image:loc><image:caption>SpaceCorps 2027 in flight: the pilot&#x27;s Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges</image:caption></image:image></url>
+  <url><loc>https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority><image:image><image:loc>https://play.spacecorps.tech/img/galaxy-1600.webp?v=0517</image:loc><image:caption>The galaxy map of SpaceCorps 2027: the three companies&#x27; sectors linked by jump routes around the PvP sectors in the middle</image:caption></image:image></url>
+  <url><loc>https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/combat-1600.webp?v=0517</image:loc><image:caption>SpaceCorps 2027 in flight: the pilot&#x27;s Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges</image:caption></image:image></url>
   <url><loc>https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-online/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/blog/2026-12-05-nuke.webp</image:loc><image:caption>The cloud of a N.U.K.E. blast in SpaceCorps 2027: a bright orange cloud fills the view behind a grey ship that is firing lasers at a Bulwark</image:caption></image:image></url>
   <url><loc>https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-elite-dangerous/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/blog/2026-12-04-black-hole.webp</image:loc><image:caption>The ray-traced black hole in SpaceCorps 2027: a black shadow with a thin white photon ring inside a bent orange accretion disk, with a grey planet and tumbling asteroids pulled around it</image:caption></image:image></url>
   <url><loc>https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-star-citizen/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://play.spacecorps.tech/img/blog/2026-12-05-skylab.webp</image:loc><image:caption>The Skylab space station of SpaceCorps 2027 seen from above: three ringed Cores joined by two bridges, with labelled modules such as Core, Thulium Farm and Solar, and unbuilt modules drawn as blue holograms</image:caption></image:image></url>

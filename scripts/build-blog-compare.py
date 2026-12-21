@@ -382,7 +382,7 @@ def og_card(slug, meta):
     src = meta["image"]
     if src.startswith(SITE):
         src = src[len(SITE):]
-    path = os.path.join(ROOT, src.lstrip("/"))
+    path = os.path.join(ROOT, src.split("?", 1)[0].lstrip("/"))
     try:
         from PIL import Image
     except ImportError:
