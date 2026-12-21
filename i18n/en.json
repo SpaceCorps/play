@@ -86,9 +86,7 @@
 
   "shots.title": "In the game",
   "shots.lede": "Real frames from the client, rendered by its own engine.",
-  "shots.combat.alt": "Flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges.",
-  "@shots.combat.alt": "Image descriptions (alt) are read aloud by screen readers. Seeker, Wraith, Protos: names from the game, keep them.",
-  "shots.combat.caption": "Combat in sector T-3: lasers, return fire and shields against a Bulwark.",
+  "shots.trailer": "Watch trailer",
   "shots.station.alt": "The Wraith approaches the landing pads of Mission Control in sector M-1.",
   "shots.station.caption": "Mission Control, the company's station",
   "@shots.station.caption": "Mission Control is the station's name in the game: keep it.",

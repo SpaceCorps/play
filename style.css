@@ -242,17 +242,20 @@ a.status:focus-visible { border-radius: 999px; }
   box-shadow: var(--shadow);
 }
 
-/* ---------- screenshots: macOS windows ---------- */
+/* ---------- trailer and screenshots ---------- */
 .window { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-window); overflow: hidden; box-shadow: var(--shadow); }
-.window-bar { display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 14px; background: var(--sheet); border-bottom: 1px solid var(--separator); position: relative; }
-.window-bar span { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; }
-.window-bar span:nth-child(2) { background: #febc2e; }
-.window-bar span:nth-child(3) { background: #28c840; }
-.window-bar em { position: absolute; left: 0; right: 0; text-align: center; font-style: normal; font-size: 13px; font-weight: 600; color: var(--text-2); pointer-events: none; }
 .shot-link { display: block; background: #0b0a0a; }
 .shot-link img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .window figcaption { padding: 10px 14px 12px; font-size: 13.5px; color: var(--text-2); border-top: 1px solid var(--separator); }
-.shot-main { margin-bottom: 20px; }
+.trailer { display: block; position: relative; overflow: hidden; text-decoration: none; background: #100a18; }
+.trailer img { display: block; width: 100%; height: auto; }
+.trailer-cta { position: absolute; top: 37%; left: 55%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .65em; color: white; background: rgb(10 9 15 / 90%); padding: .8em 1.15em; border: 1px solid rgb(255 255 255 / 40%); border-radius: 999px; box-shadow: 0 4px 20px #0006; font-size: clamp(13px, 1.5vw, 18px); font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.trailer-cta time { font-size: .85em; font-weight: 500; border-left: 1px solid #ffffff50; padding-left: .8em; }
+.trailer:is(:hover, :focus-visible) .trailer-cta { background: white; color: #141216; }
+.trailer:is(:hover, :focus-visible) time { border-color: #0004; }
+.window.trailer { margin-bottom: 20px; }
+@media (max-width: 440px) { .trailer-cta { left: 50%; padding: .6em .85em; gap: .5em; } }
+.trailer:hover { text-decoration: none; }
 .shot-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 
 /* ---------- features ---------- */
