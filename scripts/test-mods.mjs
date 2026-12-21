@@ -174,4 +174,9 @@ try {
   await expr("document.querySelector('#body .previews button:last-child').click()");
   await wait("document.querySelector('#body .screens a')?.href.endsWith('relay-minimap.png') && document.querySelector('#body .screens img')?.naturalWidth===1440");
   console.log("PASS Relay gallery and source download link");
+  await S('Page.navigate',{url:BASE+'/mods/?item=-8'});
+  await wait("document.querySelectorAll('#body .previews img').length===5 && !!document.querySelector('#body a[href*=vector-source]')");
+  await expr("document.querySelector('#body .previews button:last-child').click()");
+  await wait("document.querySelector('#body .screens a')?.href.endsWith('vector-minimap.png') && document.querySelector('#body .screens img')?.naturalWidth===1440");
+  console.log("PASS Vector gallery and source download link");
 } finally { chrome.kill(); ws.close(); }

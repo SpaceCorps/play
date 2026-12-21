@@ -60,6 +60,13 @@
     '-3':['mint-circuit','Mint Circuit · Mint hull bar and double ring']
   };
   function images(row) {
+    if(row.official && row.id===-8)return [
+      {src:'vector-shop.png',label:'Vector · Supply depot with a custom quantity selector'},
+      {src:'vector-review.png',label:'Vector · An order waiting for the pilot’s confirmation'},
+      {src:'vector-assembly.png',label:'Vector · Fabrication and recipe costs'},
+      {src:'vector-settings.png',label:'Vector · Five-channel mixer'},
+      {src:'vector-minimap.png',label:'Vector · Flight controls and borderless radar'}
+    ];
     if(row.official && row.id===-7)return [
       {src:'relay-shop.png',label:'Relay · Shop catalog and live prices'},
       {src:'relay-assembly.png',label:'Relay · Recipes and crafting costs'},
@@ -355,12 +362,12 @@
       }
       body.append(el('p',(row.official?'Official · ':'By ')+row.author+'  ·  '+stats(row)+'  ·  v'+row.revision+'  ·  '+new Date(row.updated*1000).toLocaleDateString()),
         el('p',row.description,'description'));
-      if(row.official && (row.id===-6 || row.id===-7)){
-        const relay=row.id===-7;
-        const source=el('a',relay?'Download Relay source (.zip)':'Download Pulse source (.zip)');
-        source.href=relay?'relay-source.zip':'pulse-source.zip';
+      if(row.official && (row.id===-6 || row.id===-7 || row.id===-8)){
+        const kit=({'-6':'Pulse','-7':'Relay','-8':'Vector'})[row.id];
+        const source=el('a','Download '+kit+' source (.zip)');
+        source.href=kit.toLowerCase()+'-source.zip';
         const guide=el('a','Learn to code components');
-        guide.href=relay?'create/#screens':'create/#code';
+        guide.href=row.id===-8?'create/#controls':row.id===-7?'create/#screens':'create/#code';
         const links=el('p');
         links.append(source,' · ',guide);
         body.append(links);

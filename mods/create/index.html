@@ -23,7 +23,7 @@
   </header>
   <div class="guide">
     <nav aria-label="Guide sections">
-      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#code">Code a component</a><a href="#screens">Screen APIs</a><a href="#layouts">UI layouts</a><a href="#conflicts">Conflicts</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
+      <a href="#first">Your first HUD</a><a href="#formats">Package types</a><a href="#code">Code a component</a><a href="#controls">Custom controls</a><a href="#screens">Screen APIs</a><a href="#layouts">UI layouts</a><a href="#conflicts">Conflicts</a><a href="#preset">Preset fields</a><a href="#script">HUD scripting</a>
       <a href="#upload">Upload and images</a><a href="#cli">Command line</a><a href="#manage">Updates and collections</a><a href="#help">Troubleshooting</a>
     </nav>
     <article>
@@ -113,6 +113,46 @@ number(x,y,size,credits,"#FFFFFF");</code></pre>
         <p>In inventory, <code>count</code> gives up to 512 filtered item stacks. <code>item(x,y,size,index,"color");</code> labels a zero-based stack. <code>tile(x,y,size,index);</code> places a native draggable tile at its upper-left corner. Use up to 48 separate, non-overlapping tiles of 36–128 pixels, wholly inside the canvas. Omit the stock grid to place tiles. A programmed hangar can omit the native loadout or inventory. Omitting inventory also claims its conflict slot.</p>
         <p class="note">Each program can use 16 KiB, 32 variables, 2,048 tokens, 8,192 operations and 256 draws. A screen can use 16 canvases, 16,384 operations and 512 draws. Keep the package and expanded code within 64 KiB each. Scripts cannot import libraries, read files, access the network, enter text or issue arbitrary game commands. Use Default UI or Ctrl + Shift + F12 to suspend custom layouts.</p>
       </section>
+      <section id="controls">
+        <h2>Build your own controls</h2>
+        <p><a href="../?item=-8">See Vector in game</a> · <a href="../vector-source.zip" download>Download the source and CLI</a> · <a href="../vector.json" download>Get the upload file</a></p>
+        <p>Vector draws every control in its screens with canvas code. Edit <code>Shop.scui</code> to change how players browse items or <code>Mixer.scui</code> to design your own sliders. Use the pack command in README.md, upload the JSON as Interface, then subscribe. The controls run in the next compatible client.</p>
+        <h3>From a click to a purchase</h3>
+        <p>In a <code>shop</code> canvas, use a local variable for the quantity. Put a hit region over your own artwork. The game looks up the selected record and shows the actual order total in a separate confirmation.</p>
+<pre><code>state qty=1;
+if(count &gt; 0){
+  item(w/2,36,18,0,"#FFFFFF");
+  if(click(20,66,50,40)){qty=max(1,qty-1);}
+  if(click(140,66,50,40)){qty=min(10,qty+1);}
+  text(45,86,20,"-","color");
+  number(105,86,18,qty,"color");
+  text(165,86,20,"+","color");
+  rect(20,120,170,44,6,"#BAF56C");
+  text(105,142,15,"Review order","#101824");
+  request(20,120,170,44,0,qty,"buy");
+}</code></pre>
+        <p><code>request(x,y,width,height,row,amount,"verb")</code> requires a player click in a visible rectangle at least 8 × 8 pixels inside your canvas. Use whole numbers. Rows start at 0. Pass 0 for unused arguments. The first valid request wins. Keep actions in separate hit regions. A request cannot confirm anything.</p>
+        <dl>
+          <dt>buy</dt><dd>In <code>shop</code>, pass the catalog row and quantity. The game checks item limits, ownership, discounts and funds. The player reviews the order before buying.</dd>
+          <dt>craft</dt><dd>In <code>assembly</code> or <code>flight.assembly</code>, pass a recipe row and 1–999 copies. Review shows costs and materials. Server batch and queue limits apply. Use the game’s upgrade flow for recipes that consume a specific piece of gear.</dd>
+          <dt>equip</dt><dd>In <code>hangar</code> or <code>inventory</code>, pass a free stack row to review fitting to the active loadout. Read columns 0–5 for quantity, type, rarity, boost, stack size and fit eligibility. Inventory follows the current filters. Hangar lists free items. Up to 512 stacks appear.</dd>
+          <dt>accept · track</dt><dd>Use <code>accept</code> on a <code>flight.mission</code> row or <code>track</code> on a <code>flight.quests</code> row. The game asks first and applies its normal station rules.</dd>
+          <dt>use</dt><dd>In <code>hud</code>, row 0 is your ship. Rows 1–9 and 10–18 are the primary and secondary action bars. Columns 0–4 give quantity (−1 if absent), active, occupied, slot number and secondary flag. A click uses the assigned slot with normal flight restrictions.</dd>
+          <dt>set</dt><dd>In <code>settings</code> or <code>flight.settings</code>, set rows 2–6 to a volume in percent, 24 to HUD opacity (88–100) or 25 to camera zoom (50–338). Read column 1 for the saved value. Use <code>held</code> and <code>mx</code> for a live preview. Click or release a drag over the slider to commit. Only <code>set</code> accepts drag release.</dd>
+        </dl>
+        <p><code>choose</code> also toggles rows 7–23 in this order. UI sounds, FPS, network info, grid, own drones, enemy drones, snowfall, gate calls, kill feed, other pilots’ damage, emotes, toys, station chat dock, chat flair, wall shadows, post processing and camera hold.</p>
+        <h3>Custom chat</h3>
+        <p>Use this in <code>station-chat</code> or <code>flight.chat</code>. Draw the rest of the screen yourself. Use <code>request(0,0,84,28,0,0,"channel")</code> to select Global. Channel rows 1–3 are Local, Group and Clan. Only available channels can be selected. Local is read-only at the station.</p>
+<pre><code>rect(4,h-42,w-92,36,6,"#263343");
+field(10,h-40,w-106,32,14,"#FFFFFF");
+text(w-42,h-24,14,"Send","color");
+request(w-82,h-42,78,36,0,0,"send");</code></pre>
+        <p><code>field(x,y,width,height,fontSize,ink)</code> positions a frameless text field. Give it at least 60 × 20 pixels. Only the game holds the draft. Send opens a review of the message and channel. Use the original chat for slash commands, private messages and moderation.</p>
+        <h3>Navigation and pointer input</h3>
+        <p>Use <code>wheel</code> for vertical scrolling and <code>held</code> or <code>released</code> for a drag inside the canvas. A canvas-only <code>menu</code> can draw its own pages or call <code>view(x,y,width,height)</code> for the current screen, including another mod’s canvas. <code>activeTab</code> gives −1 for unknown. From 0 to 23 the order is dashboard, settings, thulium, shop, assembly, skylab, pilot-skills, season, company, arena, pass, gates, auction, clan, rankings, stats, invites, wiki, recipes, builds, containers, achievements, winter and hangar.</p>
+        <p>Set <code>"borderless":true</code> on a full-size flight canvas to hide its title bar. Drag a floating window by its top 28 pixels. Draw a close button and wire it to <code>open(w-36,0,36,32,"close")</code>. Use the part after <code>flight.</code> to open any listed window. The game still owns window placement, protected prompts and recovery.</p>
+        <p class="note">Scripts cannot write drafts, approve prompts or supply server commands. Check the game’s review before accepting. If a replacement leaves out a tool, press Ctrl + Shift + F12 for Default UI.</p>
+      </section>
       <section id="screens">
         <h2>Code a screen with live game data</h2>
         <p><a href="../?item=-7">Preview Relay and subscribe</a> · <a href="../relay-source.zip" download>Download the editable project</a> · <a href="../relay.json" download>Get the upload file</a></p>
@@ -151,12 +191,12 @@ if(details){
   }
 }</code></pre>
         <dl>
-          <dt>Shop</dt><dd><code>shop</code> rows give credits, thulium, item type, rarity, owned flag and craft-only flag. <code>choose(x,y,w,h,row)</code> selects an item and resets quantity to one. Use <code>native</code> to review the exact price and buy. Script numbers are rounded for display.</dd>
-          <dt>Assembly</dt><dd><code>assembly</code> and <code>flight.assembly</code> give output amount, seconds, locked flag, recipe ID, credit cost and thulium cost. <code>choose</code> opens the Crafting tab filtered to the output name. Mount the native controls for materials, upgrades and crafting.</dd>
+          <dt>Shop</dt><dd><code>shop</code> rows give credits, thulium, item type, rarity, owned flag and craft-only flag. <code>choose(x,y,w,h,row)</code> selects an item and resets quantity to one. Use <code>request</code> with <code>buy</code> to review the exact price and buy. Script numbers are rounded for display.</dd>
+          <dt>Assembly</dt><dd><code>assembly</code> and <code>flight.assembly</code> give output amount, seconds, locked flag, recipe ID, credit cost and thulium cost. <code>choose</code> opens the Crafting tab filtered to the output name. Use <code>craft</code> for standard recipes and the original upgrade flow for targeted upgrades.</dd>
           <dt>Settings</dt><dd>In <code>settings</code> and <code>flight.settings</code>, rows 0–6 control reduced motion, reduced shake and the master, music, effects, interface and ambient mute switches. Column 0 is the switch, column 1 the volume in percent. <code>choose</code> toggles and saves one switch on a click. <code>section(x,y,w,h,tab)</code> mounts one scrollable settings section. Tabs 0–4 are General, Interface, Audio, Graphics and Controls. Give it at least 160 × 90 logical pixels.</dd>
           <dt>Minimap</dt><dd>In <code>flight.minimap</code>, row 0 gives the ship's x, y, sector width, height, rotation and speed. Row 1 gives destination x and y when set. <code>course(x,y,w,h)</code> maps an actual click in that rectangle to the same point in the sector. The whole sector must fit the rectangle. It uses the game's movement controls.</dd>
           <dt>Galaxy map</dt><dd><code>flight.map</code> and <code>wiki</code> rows give sector width, height, company ID, sector ID and portal count. Use the native chart to plan routes. A pending Jump CPU choice takes priority over a custom chart.</dd>
-          <dt>Chat</dt><dd><code>flight.chat</code> and the expanded <code>station-chat</code> dock draw up to 100 filtered channel lines, newest first. Add one <code>{"kind":"composer","rect":[0,570,1000,430]}</code> beside your canvas to let players type and send. Leave room for tabs in flight. A <code>page</code> instead keeps the full history, private messages and moderation. Only the player can compose and send.</dd>
+          <dt>Chat</dt><dd><code>flight.chat</code> and the expanded <code>station-chat</code> dock draw up to 100 filtered channel lines, newest first. Use a custom <code>field</code> and <code>send</code> or add one <code>{"kind":"composer","rect":[0,570,1000,430]}</code> beside your canvas to let players type and send. Leave room for tabs in flight. A <code>page</code> instead keeps the full history, private messages and moderation. Only the player can compose and send.</dd>
           <dt>Ships and pilot</dt><dd>The HUD, <code>flight.ship</code>, <code>flight.target</code> and <code>flight.group</code> give hull, max hull, shield, max shield, speed and configuration for the ship, selected target or group. <code>flight.log</code> draws recent log lines. The default pilot feed gives level, credits, thulium, rank points, honor and XP in row 0. Rows 1 and 2 label the company and current sector.</dd>
         </dl>
         <details><summary>More data feeds and fields</summary>
@@ -201,10 +241,10 @@ flight.quartermaster  flight.settings</code></pre>
         <p>Each screen holds 1–64 elements, up to 256 per package. Every element needs a <code>kind</code> and a <code>rect</code> of [left, top, width, height] in thousandths of the parent. The top left is [0,0]. A width of 500 spans half the parent. Stay within 1000 on both axes. Draw backgrounds first. Native controls render last. Use each native component once.</p>
         <p>Use <code>panel</code>, <code>label</code> and <code>button</code> with optional <code>fill</code> and <code>color</code> (#RRGGBB), <code>size</code> (1–64), <code>radius</code> (0–32) and <code>text</code> (160 UTF-8 bytes). Buttons require text and an action. Labels in the station and HUD accept {pilot}, {company}, {level}, {credits} and {map}. In flight add {hp}, {shield} and {speed}.</p>
         <dl>
-          <dt>menu</dt><dd>Replace station navigation. Reserve a <code>page</code> rectangle for the selected page. Buttons open any page below, hangar, settings or launch. Launch keeps its confirmation.</dd>
+          <dt>menu</dt><dd>Replace station navigation. Use a canvas or reserve a <code>page</code> rectangle for the selected page. Buttons open any page below, hangar, settings or launch. Launch keeps its confirmation.</dd>
           <dt>Pages</dt><dd>Replace a page or include its original content with <code>page</code>. Use dashboard, shop, assembly, skylab, pilot-skills, season, company, arena, pass, gates, auction, clan, rankings, stats, invites, wiki, recipes, builds, containers, achievements, winter, settings or thulium.</dd>
           <dt>hangar</dt><dd>In format 2, position both <code>loadout</code> and <code>inventory</code> in the hangar workspace. Keep their rectangles separate. The game handles equipment changes and dragging.</dd>
-          <dt>inventory</dt><dd>Include <code>grid</code> or a format 3 canvas for live items. Use <code>"columns": 5</code> on the grid to change its density (2–10 columns, reduced to fit narrow panels). Add search, filters and loadouts as needed. Use panels and static labels here and in the hangar. These two surfaces use native controls instead of buttons. Allow at least 200 units per axis for grid, inventory, loadout and page. Small windows fall back to the standard layout.</dd>
+          <dt>inventory</dt><dd>Include <code>grid</code> or a format 3 canvas for live items. Use <code>"columns": 5</code> on the grid to change its density (2–10 columns, reduced to fit narrow panels). Add search, filters and loadouts as needed. Use panels and static labels here and in the hangar. Use custom hit regions and <code>request</code> to fit items. Allow at least 200 units per axis for grid, inventory, loadout and page. Small windows fall back to the standard layout.</dd>
           <dt>hud</dt><dd>Add <code>hull</code> and <code>shield</code> meters. Buttons can open chat, minimap, quests, target, pilot, ship, group, settings or hangar. Include toolbar, hotbar, mapWindow, infoWindows, chatWindow, targetWindow or questWindow to keep that native element at its game position. Give these switches a rect of [0,0,1000,1000]. Mobile controls and critical alerts remain available.</dd>
         </dl>
         <p>Use <strong>Default UI</strong> or Ctrl + Shift + F12 to suspend custom layouts for the session. Choose Mod UI to resume. Sign-in, account actions, payments, admin and confirmation dialogs stay under game control. The layout format accepts no executable files or network requests.</p>
