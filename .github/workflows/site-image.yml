@@ -34,6 +34,9 @@ jobs:
           test "$(curl -s -o /dev/null -w '%{http_code} %{content_type}' -H 'Accept: text/markdown' $B/nope)" = "404 text/markdown; charset=utf-8"
           test "$(curl -s -o /dev/null -w '%{http_code}' $B/scripts/build-wiki.py)" = "404"
           curl -fsS -D - -o /dev/null $B/.well-known/ard.json | grep -qi '^content-type: application/json'
+          curl -fsS -D - -o /dev/null $B/game-release.json | grep -qi '^access-control-allow-origin: \*'
+          test "$(curl -fsS $B/game-release.json | jq -r .latest)" = "v$(curl -fsS $B/release.json | jq -r .version)"
+          test "$(curl -fsS -r 0-15 -o /dev/null -w '%{http_code}' $B/media/spacecorps-2027-trailer-20261214.mp4)" = "206"
           for p in /release.json /llms.txt /sitemap.xml /robots.txt /privacy/ /terms/ /status/ /premium/ /blog/2026-12-06-space-mmo-comparison/ /blog/2026-12-06-spacecorps-vs-darkorbit/ /wiki.html /patchnotes-v0.5.14.html; do
             test "$(curl -s -o /dev/null -w '%{http_code}' $B$p)" = "200" || { echo "FAIL $p"; exit 1; }
           done

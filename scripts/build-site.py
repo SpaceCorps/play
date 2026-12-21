@@ -61,6 +61,21 @@ def write(path, text):
         f.write(text)
 
 
+def game_release(out):
+    """Small feed for spacecorps.tech, rebuilt whenever the game ships."""
+    release = json.loads(read(os.path.join(out, "release.json")))
+    history = json.loads(read(os.path.join(out, "patchnotes.json")))["releases"]
+    dates = {item["version"]: item["date"] for item in history}
+    dates[release["version"]] = release["date"]
+    summary = {
+        "releases": len(dates),
+        "latest": "v" + release["version"],
+        "latestDate": release["date"],
+        "first": min(dates.values()),
+    }
+    write(os.path.join(out, "game-release.json"), json.dumps(summary) + "\n")
+
+
 def must(pattern, repl, text, what, count=1):
     new, n = re.subn(pattern, repl, text, count=count, flags=re.S)
     if not n:
@@ -368,6 +383,7 @@ def main():
         return skipped
 
     shutil.copytree(ROOT, out, ignore=ignore)
+    game_release(out)
     subprocess.run([sys.executable, os.path.join(out, "scripts", "build-blog-compare.py")], check=True)
 
     data = json.loads(read(os.path.join(out, "wiki.json")))

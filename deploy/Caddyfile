@@ -126,8 +126,13 @@
 		header @md Content-Type "text/markdown; charset=utf-8"
 		# The Markdown twins are for agents; the pages are what search engines should list.
 		header @md X-Robots-Tag noindex
-		@json path /release.json /web.json /patchnotes.json /wiki.json
+		@json path /game-release.json /release.json /web.json /patchnotes.json /wiki.json
 		header @json Access-Control-Allow-Origin *
+
+		@release path /game-release.json
+		header @release Cache-Control "no-cache"
+		@trailer path /media/*.mp4
+		header @trailer Cache-Control "public, max-age=31536000, immutable"
 
 		@img path /img/* /brand/*
 		header @img Cache-Control "public, max-age=604800"

@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="A space MMO for macOS, Windows and Linux. Fly for a corporation, hunt aliens with your clan and climb the season ranking.">
 <meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg?v=0517">
 <link rel="preload" as="image" href="img/hero-ship-1190.webp?v=0517" imagesrcset="img/hero-ship-640.webp?v=0517 640w, img/hero-ship-1190.webp?v=0517 1190w" imagesizes="(max-width: 900px) 100vw, (max-width: 1180px) 81vw, 62vw">
-<link rel="stylesheet" href="style.css?v=0517-trailer">
+<link rel="stylesheet" href="style.css?v=0517-video">
 <script>
 (function() {
   if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
@@ -191,6 +191,7 @@
         "name": "SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)",
         "url": "https://www.youtube.com/watch?v=Mbr-jYsxyNI",
         "thumbnailUrl": "https://play.spacecorps.tech/img/blog/2026-12-14-trailer.webp",
+        "contentUrl": "https://play.spacecorps.tech/media/spacecorps-2027-trailer-20261214.mp4",
         "uploadDate": "2026-12-14T21:30:00+01:00",
         "duration": "PT1M42S"
       },
@@ -339,6 +340,7 @@ if (typeof document !== 'undefined') {
 </script>
 <script src="i18n.js"></script>
 <script src="app.js" defer></script>
+<script src="trailer.js" defer></script>
 <link rel="stylesheet" href="/mods/style.css">
 <script src="/mods/account.js" defer></script>
 </head>
@@ -488,14 +490,15 @@ if (typeof document !== 'undefined') {
       <h2 id="shots-title" data-i18n="shots.title">In the game</h2>
       <p data-i18n="shots.lede">Real frames from the client, rendered by its own engine.</p>
     </div>
-    <a class="window trailer" href="https://www.youtube.com/watch?v=Mbr-jYsxyNI" target="_blank" rel="noopener noreferrer">
-      <img src="img/blog/2026-12-14-trailer.webp" srcset="img/blog/2026-12-14-trailer-thumb.webp 640w, img/blog/2026-12-14-trailer.webp 1280w" sizes="(max-width: 1160px) 100vw, 1120px" width="1280" height="720" loading="lazy" decoding="async" alt="SpaceCorps 2027">
-      <span class="trailer-cta">
-        <svg aria-hidden="true" width="30" height="22" viewBox="0 0 30 22"><rect y="1" width="30" height="20" rx="6" fill="#f03"/><path d="M12 6.5 20 11l-8 4.5Z" fill="#fff"/></svg>
-        <span data-i18n="shots.trailer">Watch trailer</span>
+    <div class="window trailer">
+      <video controls muted playsinline preload="none" width="1280" height="720" aria-label="SpaceCorps 2027 trailer"
+        poster="img/blog/2026-12-14-trailer.webp" src="/media/spacecorps-2027-trailer-20261214.mp4"></video>
+      <a class="trailer-cta" href="https://www.youtube.com/watch?v=Mbr-jYsxyNI" target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" width="24" height="18" viewBox="0 0 30 22"><rect y="1" width="30" height="20" rx="6" fill="#f03"/><path d="M12 6.5 20 11l-8 4.5Z" fill="#fff"/></svg>
+        <span><span data-i18n="shots.trailer">Watch trailer</span> · YouTube ↗</span>
         <time datetime="PT1M42S">1:42</time>
-      </span>
-    </a>
+      </a>
+    </div>
     <ul class="shot-grid" role="list">
       <li><figure class="window">
         <a href="img/station-1600.webp?v=0517" class="shot-link"><img src="img/station-800.webp?v=0517" srcset="img/station-800.webp?v=0517 800w, img/station-1600.webp?v=0517 1600w" sizes="(max-width: 760px) 100vw, 50vw" width="800" height="450" loading="lazy" decoding="async" alt="The Wraith approaches the landing pads of Mission Control in sector M-1." data-i18n-alt="shots.station.alt"></a>
