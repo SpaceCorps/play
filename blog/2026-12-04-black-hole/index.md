@@ -109,7 +109,7 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 - [SpaceCorps Danger Sectors: the PvP core](https://play.spacecorps.tech/blog/2026-12-17-danger-sectors/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
 - [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/)
+- [SpaceCorps ship abilities: Surge, Afterburner, Repair](https://play.spacecorps.tech/blog/2026-12-21-abilities/)
 - [SpaceCorps hull plating: armour that adds hull](https://play.spacecorps.tech/blog/2026-12-20-hull-plating/)
-- [SpaceCorps drone formations: 16 shapes, 16 trade-offs](https://play.spacecorps.tech/blog/2026-12-20-formations/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps ship abilities: Surge, Afterburner, Repair | SpaceCorps 2027</title>
+<meta name="description" content="How SpaceCorps ship abilities work: Shield Surge, Afterburner and Emergency Repair, which items make them, their cooldowns, and the design abilities."><meta name="keywords" content="SpaceCorps ship abilities, Shield Surge, Afterburner, Emergency Repair, ability slots, ship designs, SpaceCorps 2027, space MMORPG, Early Access">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/blog/2026-12-21-abilities/">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/blog/2026-12-21-abilities/index.md">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 · Blog" href="https://play.spacecorps.tech/blog/feed.xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
+<meta property="og:site_name" content="SpaceCorps 2027"><meta property="og:title" content="SpaceCorps ship abilities: Surge, Afterburner, Repair | SpaceCorps 2027"><meta property="og:description" content="How SpaceCorps ship abilities work: Shield Surge, Afterburner and Emergency Repair, which items make them, their cooldowns, and the design abilities.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://play.spacecorps.tech/blog/2026-12-21-abilities/"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2026-12-21">
+<meta property="og:image" content="https://play.spacecorps.tech/img/blog/2026-12-21-abilities-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A teal and grey ship seen from behind with glowing blue engines and a green shield glow, with round green energy orbs and a red laser in front of it, over a red nebula"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://play.spacecorps.tech/img/blog/2026-12-21-abilities-og.jpg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SpaceCorps ship abilities: Surge, Afterburner, Repair", "description": "How SpaceCorps ship abilities work: Shield Surge, Afterburner and Emergency Repair, which items make them, their cooldowns, and the design abilities.", "image": ["https://play.spacecorps.tech/img/blog/2026-12-21-abilities.webp"], "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "publisher": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "mainEntityOfPage": "https://play.spacecorps.tech/blog/2026-12-21-abilities/", "wordCount": 1457, "inLanguage": "en", "keywords": "SpaceCorps ship abilities, Shield Surge, Afterburner, Emergency Repair, ability slots, ship designs, SpaceCorps 2027, space MMORPG, Early Access", "about": {"@type": "VideoGame", "name": "SpaceCorps 2027", "url": "https://play.spacecorps.tech/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SpaceCorps 2027", "item": "https://play.spacecorps.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://play.spacecorps.tech/blog/"}, {"@type": "ListItem", "position": 3, "name": "SpaceCorps ship abilities: Surge, Afterburner, Repair", "item": "https://play.spacecorps.tech/blog/2026-12-21-abilities/"}]}</script>
+<style>
+  :root { --bg:#141312; --fg:#e8e4de; --muted:#9c9689; --card:#1d1b19; --border:#332f2b; --accent:#e5a93c; --accent-hover:#f3be5d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:24px; line-height:1.7; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1000px; margin:0 auto; }
+  article { max-width:760px; margin:0 auto; }
+  .back { display:inline-block; margin-bottom:20px; font-size:.95rem; }
+  h1 { font-size:2rem; line-height:1.25; font-weight:700; margin:20px 0 12px; }
+  h2 { font-size:1.4rem; line-height:1.3; margin:40px 0 12px; color:var(--accent); }
+  h3 { font-size:1.12rem; margin:28px 0 8px; }
+  p, li, blockquote { color:#c9c4bb; margin-bottom:14px; }
+  ul, ol { padding-left:24px; margin-bottom:14px; } strong { color:var(--fg); }
+  blockquote { border-left:3px solid var(--accent); padding-left:14px; }
+  code { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:1px 5px; font-size:.92em; }
+  a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-hover); text-decoration:underline; }
+  figure { margin:0 0 32px; } figcaption { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  .hero { width:100%; border-radius:12px; border:1px solid var(--border); background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+  .toc { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin:0 0 32px; }
+  .toc strong { display:block; margin-bottom:6px; } .toc ol { margin:0; } .toc li { margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-top:20px; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; color:var(--fg); }
+  .card:hover { border-color:var(--accent); text-decoration:none; } .card img { width:100%; }
+  .card div { padding:12px 14px; } .card small { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline .yt { position:relative; aspect-ratio:16/9; }
+  figure.inline .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:8px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
+  .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
+  .related ul { padding-left:20px; }
+  .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
+  .btn { background:var(--accent); color:#1a1306; padding:9px 18px; border-radius:8px; font-weight:600; } .btn:hover { background:var(--accent-hover); text-decoration:none; color:#1a1306; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  footer p { font-size:.85rem; margin-top:32px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="container">
+  <a class="back" href="https://play.spacecorps.tech/">&larr; SpaceCorps 2027</a>
+<article itemscope itemtype="https://schema.org/Article"><h1 itemprop="headline">SpaceCorps ship abilities: Surge, Afterburner, Repair</h1><div class="meta"><time datetime="2026-12-21">2026-12-21</time> · 7 min read</div><div class="tags"><span>ships</span><span>combat</span></div><figure><img class="hero" src="https://play.spacecorps.tech/img/blog/2026-12-21-abilities.webp" width="1600" height="900" alt="A teal and grey ship seen from behind with glowing blue engines and a green shield glow, with round green energy orbs and a red laser in front of it, over a red nebula" fetchpriority="high"><figcaption>A teal and grey ship seen from behind with glowing blue engines and a green shield glow, with round green energy orbs and a red laser in front of it, over a red nebula</figcaption></figure><nav class="toc" aria-label="Contents"><strong>In this post</strong><ol><li><a href="#where-do-abilities-come-from">Where do abilities come from?</a></li><li><a href="#what-does-shield-surge-do">What does Shield Surge do?</a></li><li><a href="#what-does-the-afterburner-do">What does the Afterburner do?</a></li><li><a href="#what-does-emergency-repair-do">What does Emergency Repair do?</a></li><li><a href="#what-happens-with-several-modules-of-one-kind">What happens with several modules of one kind?</a></li><li><a href="#how-do-cooldowns-and-limits-work">How do cooldowns and limits work?</a></li><li><a href="#what-are-ship-design-abilities">What are ship design abilities?</a></li><li><a href="#questions-pilots-ask">Questions pilots ask</a></li><li><a href="#watch-it">Watch it</a></li><li><a href="#see-it-yourself">See it yourself</a></li></ol></nav><p>SpaceCorps ship abilities are the buttons you press in the heat of a fight: a shield that comes back, a burst of speed, a repair when the hull is nearly gone. The screenshot is a live frame of a Kitefin seen from behind in a red nebula, wrapped in a green glow, with green orbs and a red laser in front of it. Each ability is a short, strong effect that then rests for a long time, so the skill is choosing the moment.</p>
+<p>This page follows the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Abilities.md">Active Ship Abilities wiki article</a>, and the Afterburner numbers were last rebalanced in the <a href="https://play.spacecorps.tech/patchnotes-v0.5.0.html">patch notes of version 0.5.0</a>. SpaceCorps 2027 is in Early Access, so numbers can still change.</p>
+<h2 id="where-do-abilities-come-from">Where do abilities come from?</h2>
+<p>From the item you fit in an Ability Slot. The slot takes a Shield Core, an Engine or a Repair Drone, and each makes its own ability. The better the item, the better the ability. An item in an ability slot gives nothing else: no shield capacity, no speed, no repair by itself. The same Heavy Shield Core either sits in a generator slot for its shield at every moment, or in an ability slot for its Surge. You choose.</p>
+<ul><li>Protos and Kitefin: 1 ability slot.</li><li>Ostirion and Nomad: 2 slots.</li><li>Paragon, Storm, Ironclad and Wraith: 3 slots.</li></ul>
+<p>Each configuration has its own slots, and the <a href="https://play.spacecorps.tech/blog/2026-12-06-kitefin/">Kitefin post</a> covers the ship in the picture. A new pilot already has one: the Repair Drone I of the starter kit sits in the Protos&#x27; ability slot, so the Emergency Repair button (<code>E</code>) works from the first minute.</p>
+<h2 id="what-does-shield-surge-do">What does Shield Surge do?</h2>
+<p>On key <code>Q</code>, for 10 seconds, it puts shield back. It restores a share of your maximum shield evenly and never goes over the maximum. It is not a barrier and does not change how hits are split. It also does not stop when you are hit, while the ordinary recharge waits 15 seconds after a hit.</p>
+<p>Rank I, II and III come from the Light, Basic and Heavy Shield Core and restore 18%, 36% and 60% of your max shield, with cooldowns of 120, 105 and 90 seconds. It is refused in a safe zone and on a ship with no shield. Press it when the shield is going: a full shield gets little from it. The <a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">shields post</a> and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Shields.md">Shields wiki article</a> explain the numbers it adds to.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-21-abilities-2.webp" alt="The ship with a white flash behind it and a blue-white burst on the alien ahead" loading="lazy"><figcaption>The ship with a white flash behind it and a blue-white burst on the alien ahead</figcaption></figure>
+<h2 id="what-does-the-afterburner-do">What does the Afterburner do?</h2>
+<p>On key <code>W</code> your final speed is multiplied by the rank&#x27;s bonus: +20%, +30% or +40% for Engine I, II and III, always for 15 seconds, with cooldowns of 120, 105 and 90 seconds. It changes nothing about turning, targeting or damage taken. It turns time into distance, which is why it is for leaving a fight, reaching a station or gate ring, or catching a target that runs. It works anywhere, safe zones included.</p>
+<p>The <a href="https://play.spacecorps.tech/blog/2026-12-18-speed/">speed post</a> shows where the base speed comes from. The idea is borrowed from real jets: an <a href="https://en.wikipedia.org/wiki/Afterburner">afterburner</a> burns extra fuel for a short burst of thrust. Here the price is the cooldown.</p>
+<h2 id="what-does-emergency-repair-do">What does Emergency Repair do?</h2>
+<p>On key <code>E</code> it heals a share of your maximum hull evenly over 10 seconds. Hits do not interrupt it, and it works under fire, in the black hole&#x27;s radiation, under a cloak and inside an EMP window. It ends when the time is up or the ship is destroyed. It does not touch your shield, is refused at full hull, and leaves the slow REP repair as it was.</p>
+<ul><li>Repair Drone I to IV heal 12%, 15%, 19.2% and 24% of your max hull.</li><li>The cooldown is 120, 105, 90 and 75 seconds.</li><li>A Repair Drone in an ability slot makes only this ability. The slow drone needs one in an extra slot, as the <a href="https://play.spacecorps.tech/blog/2026-12-21-extras/">extras post</a> explains.</li></ul>
+<h2 id="what-happens-with-several-modules-of-one-kind">What happens with several modules of one kind?</h2>
+<p>You can fit several shields, engines or Repair Drones in the ability slots of one configuration. They are still one ability, one button and one cooldown, but stronger. The worst-ranked module sets the strength and the cooldown, and every other one adds 50% of it, added up, not multiplied.</p>
+<ul><li>Engines make the Afterburner last longer: 15 seconds, 22.5 with two engines and 30 with three. Speed and cooldown do not change.</li><li>Shields and Repair Drones restore or heal more in the same 10 seconds: 100%, 150% and 200% for one, two and three modules.</li><li>The extra modules cost slots. A Protos or a Kitefin has one slot and cannot stack.</li></ul>
+<p>A better second module only buys the bonus, never a shorter cooldown. The cooldown starts when you press and includes the duration, so three Afterburners are up at most 33% of the time.</p>
+<h2 id="how-do-cooldowns-and-limits-work">How do cooldowns and limits work?</h2>
+<p>Each ability has its own cooldown, and using one does not lock the others. Cooldowns belong to you, not to the item: swapping configuration, changing the item, jumping to another sector and logging out do not reset them. A ship that is destroyed starts the next flight with every ability ready. A running effect keeps the numbers it started with. Other pilots see your ability timers on the map, so a spent Surge tells them the next minutes are open.</p>
+<p>An EMP that goes off near you jams the button for 5 seconds: a press is refused and no cooldown starts. For what the EMP is, see the <a href="https://play.spacecorps.tech/blog/2026-12-09-rockets/">rockets post</a>.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-21-abilities-3.webp" alt="The ship under a green shield arc with orange sparks and a red laser ahead of it" loading="lazy"><figcaption>The ship under a green shield arc with orange sparks and a red laser ahead of it</figcaption></figure>
+<h2 id="what-are-ship-design-abilities">What are ship design abilities?</h2>
+<p>Nine of the thirteen <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Ship-Designs.md">ship designs</a> come with an ability of their own. It takes no ability slot, needs nothing fitted and has its own button, the fourth in the hotbar&#x27;s column, with key <code>F</code>. Examples from the wiki:</p>
+<ul><li><strong>Blink</strong> (Storm NOTSUM, Ironclad TITANIC): speed 2,500 toward your move order for 1 second, cooldown 120 seconds.</li><li><strong>Focus Fire</strong> (Ironclad DUMA): enemies within 1,000 units are forced to attack you for 5 seconds.</li><li><strong>Diminisher</strong> (Wraith BILLY): you take 75% less damage and deal 25% less for 10 seconds.</li><li><strong>Venom</strong> (Wraith RAPTOR): 125,000 damage straight to a target&#x27;s hull over 30 seconds.</li></ul>
+<p>The <a href="https://play.spacecorps.tech/blog/2026-12-05-ironclad/">Ironclad post</a> and <a href="https://play.spacecorps.tech/blog/2026-12-06-wraith/">Wraith post</a> cover the ships. The wiki lists the other design abilities and their rules.</p>
+<h2 id="questions-pilots-ask">Questions pilots ask</h2>
+<h3 id="do-abilities-stop-me-being-hit">Do abilities stop me being hit?</h3>
+<p>No. Shield Surge and Emergency Repair put shield or hull back, and the Afterburner moves you. None blocks damage. The Diminisher of one Wraith design is the exception, as a design ability.</p>
+<h3 id="can-i-use-an-ability-in-a-safe-zone">Can I use an ability in a safe zone?</h3>
+<p>Shield Surge is refused inside a safe zone&#x27;s protection, so a misclick does not burn it. The Afterburner works there.</p>
+<h3 id="how-do-i-get-a-higher-rank">How do I get a higher rank?</h3>
+<p>The Engine II and the rank III shields and engines are not sold: you make them in Assembly. The wiki lists the plates, and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md">Dark Matter wiki article</a> explains the last tier.</p>
+<h2 id="watch-it">Watch it</h2>
+<figure class="inline video"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Mbr-jYsxyNI" title="SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=Mbr-jYsxyNI">SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)</a></figcaption></figure>
+<p>The <a href="https://spacecorps.tech/blog/spacecorps-2027.html">SpaceCorps 2027 story page</a> on the main site tells more about the game. The <a href="https://space3d.dev/">Space3d engine</a> draws the flight scene you see here.</p>
+<h2 id="see-it-yourself">See it yourself</h2>
+<p>SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. Download the game from the <a href="https://play.spacecorps.tech/">play site</a>, fit an Engine in your ability slot and try the Afterburner against a fast alien, then tell us on <a href="https://discord.gg/VjW67tkrTb">Discord</a> how long it lasted. The <a href="https://play.spacecorps.tech/blog/">blog index</a> lists more features.</p><aside class="related"><h2>More from the blog</h2><ul><li><a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">SpaceCorps shields: absorbance, recharge, limits</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-08-drones/">Drones in SpaceCorps 2027: Levels, Slots, Master Drone</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-21-extras/">SpaceCorps extra slots: cloaks, repair and CPUs</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-20-hull-plating/">SpaceCorps hull plating: armour that adds hull</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-20-formations/">SpaceCorps drone formations: 16 shapes, 16 trade-offs</a></li></ul></aside><div class="cta"><a class="btn" href="https://play.spacecorps.tech/">Play SpaceCorps 2027 free</a><a class="btn alt" href="https://discord.gg/VjW67tkrTb">Join the Discord</a></div><p><a href="https://play.spacecorps.tech/blog/2026-12-21-extras/">Newer &rarr;</a> &nbsp; <a href="https://play.spacecorps.tech/blog/2026-12-20-hull-plating/">&larr; Older</a> &nbsp; <a href="https://play.spacecorps.tech/blog/">All posts</a></p></article>
+  <footer><p>Every picture is a real frame from the game, rendered headless by the game's own client. SpaceCorps 2027 is in Early Access.</p></footer>
+</main>
+</body>
+</html>
