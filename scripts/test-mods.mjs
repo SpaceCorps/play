@@ -169,4 +169,9 @@ try {
   await expr(card("Mint Circuit")+".querySelector('.following').click()");
   await wait("document.querySelectorAll('#gallery article').length===1 && !document.querySelector('#gallery').innerText.includes('Paused by')");
   console.log("PASS pre-subscribe conflict, winner, paused label, automatic restoration");
+  await S('Page.navigate',{url:BASE+'/mods/?item=-7'});
+  await wait("document.querySelectorAll('#body .previews img').length===6 && !!document.querySelector('#body a[href*=relay-source]')");
+  await expr("document.querySelector('#body .previews button:last-child').click()");
+  await wait("document.querySelector('#body .screens a')?.href.endsWith('relay-minimap.png') && document.querySelector('#body .screens img')?.naturalWidth===1440");
+  console.log("PASS Relay gallery and source download link");
 } finally { chrome.kill(); ws.close(); }
