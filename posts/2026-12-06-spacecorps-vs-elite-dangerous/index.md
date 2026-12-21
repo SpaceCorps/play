@@ -41,7 +41,7 @@ SpaceCorps 2027 is not a flight sim. It is a space MMO seen from above your ship
 
 In Elite, flying is the game. You manage throttle, pitch, yaw and roll, you drop out of supercruise at the right moment, and docking by hand is a skill you are proud of. In SpaceCorps 2027 you click where to go and your ship flies there, so your attention is free for the fight: which target, which ammunition, which rocket, when to use an ability, when to leave.
 
-![SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges](https://play.spacecorps.tech/img/combat-1600.webp "SpaceCorps 2027: you click to fly and spend your attention on the fight.")
+![SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges](https://play.spacecorps.tech/img/combat-1600.webp?v=0517 "SpaceCorps 2027: you click to fly and spend your attention on the fight.")
 
 ## Exploring
 

@@ -7,7 +7,7 @@ hub: "yes"
 date: "2026-12-06"
 updated: "2026-12-06"
 tags: "compare, space MMO, overview"
-image: "img/galaxy-1600.webp"
+image: "img/galaxy-1600.webp?v=0517"
 image_alt: "The galaxy map of SpaceCorps 2027: the three companies' sectors linked by jump routes around the PvP sectors in the middle"
 ---
 
@@ -23,7 +23,7 @@ SpaceCorps 2027 is a free-to-play space MMO in Early Access, made by SpaceCorps 
 
 It runs natively on Windows, macOS and Linux, on x86-64 and ARM64, with an early-access Android APK and an early browser version on the same server, and it is built on our own open-source Rust engine, [Space3d](https://space3d.dev/). The only thing for sale is an optional Premium.
 
-![SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges](https://play.spacecorps.tech/img/combat-1600.webp "SpaceCorps 2027 in flight: a real frame from the game.")
+![SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges](https://play.spacecorps.tech/img/combat-1600.webp?v=0517 "SpaceCorps 2027 in flight: a real frame from the game.")
 
 ## The big table
 
@@ -65,7 +65,7 @@ SpaceCorps 2027 is a young game in Early Access with a small team. The older gam
 
 ## Watch it
 
-![The hangar of SpaceCorps 2027: a Protos in its bay, combat stats, laser and generator slots, and the inventory](https://play.spacecorps.tech/img/hangar-1600.webp "The Hangar of SpaceCorps 2027.")
+![The hangar shows the Wraith, its combat stats, equipped lasers and inventory.](https://play.spacecorps.tech/img/hangar-1600.webp?v=0517 "The Hangar of SpaceCorps 2027.")
 
 A short [trailer video](https://www.youtube.com/watch?v=Mbr-jYsxyNI) of SpaceCorps 2027, is in the [launch post](https://spacecorps.tech/blog/spacecorps-2027.html). Every 1v1 article links the official trailers or videos of the other game.
 

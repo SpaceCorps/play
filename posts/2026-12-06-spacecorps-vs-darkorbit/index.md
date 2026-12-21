@@ -10,7 +10,7 @@ order: 1
 date: "2026-12-06"
 updated: "2026-12-06"
 tags: "compare, DarkOrbit, space MMO"
-image: "img/combat-1600.webp"
+image: "img/combat-1600.webp?v=0517"
 image_alt: "SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges"
 ---
 
@@ -42,7 +42,7 @@ This article is for pilots who know one of the two games and wonder about the ot
 
 The bones are the same, and that is the point of a genre. In both games you fly for one of three companies, each with a home base and a ladder of maps that leads out to the sectors where the companies meet and fight. In SpaceCorps 2027 these are `M-1` to `M-4` for Mars, `T-1` to `T-4` for Terra and `G-1` to `G-4` for Galactic, around the four Danger Sectors, `DS-1` to `DS-4`, in the middle of the [galaxy map](https://play.spacecorps.tech/blog/2026-12-05-galaxy-map/).
 
-![The galaxy map of SpaceCorps 2027: the three companies' sectors linked by jump routes around the PvP sectors in the middle](https://play.spacecorps.tech/img/galaxy-1600.webp "The galaxy map of SpaceCorps 2027: three companies' sectors around the Danger Sectors in the middle.")
+![The galaxy map of SpaceCorps 2027: the three companies' sectors linked by jump routes around the PvP sectors in the middle](https://play.spacecorps.tech/img/galaxy-1600.webp?v=0517 "The galaxy map of SpaceCorps 2027: three companies' sectors around the Danger Sectors in the middle.")
 
 Both games have two currencies, one common and one rare: Credits and Thulium in SpaceCorps 2027, Credits and Uridium in DarkOrbit. Both reward loyalty to your company with Honor, and both have drones that fly with your ship, gates that you build from parts and fight alone, clans, ranks and a hangar full of ships you work towards. If you are good at one, your hands will know the other.
 
