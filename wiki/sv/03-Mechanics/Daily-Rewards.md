@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Dagliga belöningar -->
 # Dagliga belöningar {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; daglig belöning; dagliga belöningar; daglig inloggning; kalender; adventskalender; kista; säsongsbelöning; säsongsminne; ritning; svit -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; daglig belöning; dagliga belöningar; daglig inloggning; kalender; adventskalender; kista; säsongsbelöning; säsongsminne; ritning; svit; level bonus; pilot level -->
 
 Varje säsong har en **kalender med dagliga belöningar**: en present för varje dag i säsongen, alltid ammunition eller raketer. Tryck på **Hämta** vid stationen, så är dagens present din. Ju fler dagar du hämtar, desto mer får du: fyra **kistor** kommer vid 7, 14, 21 och 28 hämtade dagar, och under säsongens sista tre dagar kan du ta **säsongsbelöningen**. En missad dag kostar dig den dagens present och inget mer. Du hittar kalendern på **Hem** (kortet **Dagliga belöningar**) och under **Pilot › Säsong › Kalender**.
 
@@ -13,6 +13,7 @@ Varje säsong har en **kalender med dagliga belöningar**: en present för varje
 - **6 timmars respit.** En ruta förblir öppen i 6 timmar efter att dess dag har tagit slut.
 - **Ingen svit.** En missad dag förlorar bara den dagens ruta och inget mer. Det som räknas är hur många dagar du har hämtat, inte om de kom i rad.
 - **4 kistor**, vid 7, 14, 21 och 28 hämtade dagar.
+- **En nivåbonus.** Från pilotnivå 12 lägger kistorna vid 7, 14 och 21 dagar och tre av Void-kontrakten till Dark Matter Plate, Void Plate och andra material till Void-Forged-utrustning ([Nivåbonus](#level-bonus)).
 - **En säsongsbelöning** under säsongens sista tre dagar: ett minnesutseende vid 10 hämtade dagar och en ritning till en skeppsdesign vid 20.
 - **En ny kalender vid varje wipe.** Du ser varje present i säsongen från dag 1.
 - **Ammunition och raketer.** Varje daglig present är en av de två starkaste sorternas laserammunition eller en episk raket ([Presenterna](#the-gifts)). Kistorna och säsongsbelöningen är separata.
@@ -71,6 +72,25 @@ Varje kista innehåller en **Specimen Vault**, containern som rymmer lite av var
 
 Kan spelet inte lämna ut containern, till exempel för att containrar inte är påslagna, betalar kistan i stället ut ett **paket** av krediter, Thulium och en booster av ungefär samma värde. En kista går aldrig förlorad, och du får aldrig båda.
 
+## Nivåbonus {#level-bonus}
+
+Från **pilotnivå 12** lägger de dagliga belöningarna till material till [Void-Forged-utrustning](/wiki/06-Items/Resources.md#void-plate), och ju högre nivå du har, desto mer. Under nivå 12 ändras ingenting. Det som räknas är din pilotnivå **när du hämtar**: en nivå du når senare gäller från nästa hämtning, och en kista du redan har betalas inte ut igen.
+
+**Kistor.** Kistorna vid 7, 14 och 21 dagar innehåller det de alltid har gjort och, ovanpå det, raden för din nivå. Kistan vid 28 dagar och de dagliga rutorna har ingen nivåbonus.
+
+| Pilotnivå | 7 dagar | 14 dagar | 21 dagar |
+| :--- | :--- | :--- | :--- |
+| 1 till 11 | inget extra | inget extra | inget extra |
+| 12 till 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 till 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 till 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void-kontrakt.** Tre av de fjorton [Void-kontrakten](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) lägger till en bonus av samma slag när du hämtar dem: **Revenant-jakt** ger [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 från nivå 12, ×10 från nivå 14 och ×15 från nivå 17; **Mite-röjning** ger [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 från nivå 12, ×2 från nivå 14 och ×3 från nivå 17; det svåra kontraktet **Leviathan-jakt** ger [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 från nivå 14. Void Control sätter upp tre kontrakt om dagen, så vilka av dessa du kan hämta växlar från dag till dag. Vinteruppgifterna har ingen nivåbonus.
+
+Fliken Kalender visar bonusen under varje kista och Mission Control på varje kontrakt: grå, med den nivå som krävs, tills du har nått den. Om du håller muspekaren över den syns alla nivåer.
+
+Bonusen består av vanliga föremål: de har ingen **Säljbar**-märkning och kan därför inte läggas ut på auktionen, och wipen raderar dem om de inte ligger i ditt [Transportförråd](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Säsongsbelöning {#season-prize}
 
 Säsongsbelöningen har två steg. Du hämtar dem under säsongens **sista tre dagar** (dag 27 till 29), tills wipens nedräkning startar. Före dag 27 står det **Öppnas de tre sista dagarna** på fliken, även om du redan har dagarna. Varje steg hämtas en gång, i valfri ordning.
@@ -98,6 +118,7 @@ En ny säsong är en ny kalender. Vid [wipen](/wiki/03-Mechanics/Wipe-Timeline.m
 
 - **Behålls:** kalenderns ammunition och raketer följer med wipen av sig själva, upp till en gräns för varje sort ([Ammunition och raketer](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Boosters, krediter, Thulium, utseenden, tekniker (en ritning) och containrar behålls också.
 - **Raderas:** alla andra föremål du har, som de Dark Matter Plate som ersätter en ritning du redan kan, raderas av wipen om de inte ligger i ditt [Transportförråd](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Nivåbonus:** dess Dark Matter Plate, Void Plate, Revenant Ash och Mite Swarm Core raderas av wipen om de inte ligger i Transportförrådet ([Nivåbonus](#level-bonus)).
 - **De sista fyra dagarna (26 till 29) ger bara presenter som behålls**, så en present från sista veckan går aldrig förlorad i wipen.
 
 ## Sena spelare och sena kalendrar {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ En ny säsong är en ny kalender. Vid [wipen](/wiki/03-Mechanics/Wipe-Timeline.m
 - **Måste jag logga in varje dag?** Nej. Det finns ingen svit: en dag du hoppar över kostar dig den dagens present, och kistorna och säsongsbelöningen räknar bara hur många dagar du har hämtat.
 - **Ändrar Premium något?** Nej. Premium ger inga extra rutor och inga bättre presenter, och kalendern ger inga Premium-dagar.
 - **Behöver jag en klan?** Nej. Kalendern använder samma dag som klanernas dagliga linje, men den är bara din.
-- **Finns det en nivågräns?** Nej. Varje pilot kan hämta, från nivå 1.
+- **Finns det en nivågräns?** Nej. Varje pilot kan hämta, från nivå 1. Bara [nivåbonusen](#level-bonus) börjar vid nivå 12.
 - **Vad händer vid wipen?** Du får en ny kalender och börjar om på 0 dagar. Kalenderns ammunition och raketer följer med wipen, upp till dess gränser; alla andra föremål raderas om de inte ligger i Transportförrådet, och resten behålls ([Wipen](#the-wipe)).
 
 ## Bra att veta {#good-to-know}

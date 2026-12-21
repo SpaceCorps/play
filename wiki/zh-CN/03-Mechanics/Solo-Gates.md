@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
+<!-- wiki-i18n source: 74bb4fdfd85c5479 -->
 <!-- wiki-i18n title: 单人星门 -->
 # 单人星门 {#solo-gates}
 
@@ -203,7 +203,7 @@ Boss 是放大了的外星人飞船，有自己的船体、护盾和齐射，星
 
 ### 外星人 {#the-aliens}
 
-你在星门中击杀的每个外星人，无论你在哪个世界飞行，都按它在 Alpha 的数字发放：世界倍率、增益和高级会员加成都不会改变它们。一波对它的外星人每局**只发放一次**，不管你离开再回来多少次。奖励在这一局每一段结束时到账：当你离开、死亡、生命用尽、放弃或通关时。只有重置，以及你在星门内时服务器重启，才会让一段中的击杀得不到发放（这一局仍保持开启，但那一段的击杀会丢失）。星门中的击杀会在发生的当下计入**没有指明星区**的[任务](/wiki/03-Mechanics/Quests.md#where-it-counts)（例如挑战任务线中的大型猎杀）（一波对这些任务每局**只计一次**，就像它只发放一次一样）。[重置点数里程碑](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)的五种外星人（Seeker、Phantasm、Bulwark、Goombah 和 Crystalys）也会像地图上的同样击杀一样计入重置点数，一波每局**只计一次**：Boss Seeker、Seeker Slave 和星门的最后一个 Boss 和在地图上一样不属于这五种。除此之外，星门中的击杀不计入其他任何东西：不计入击杀统计、成就计数器、击杀播报，也不计入你的无人机和 P.E.T. 的经验值。不过它们发放的经验值和荣誉会像通关的经验值和荣誉一样计入你的 PvE 排名积分。外星人的战利品随奖励一起直接进入你的背包。
+你在星门中击杀的每个外星人，无论你在哪个世界飞行，都按它在 Alpha 的数字发放：世界倍率、增益和高级会员加成都不会改变它们。一波对它的外星人每局**只发放一次**，不管你离开再回来多少次。奖励在这一局每一段结束时到账：当你离开、死亡、生命用尽、放弃或通关时。只有重置，以及你在星门内时服务器重启，才会让一段中的击杀得不到发放（这一局仍保持开启，但那一段的击杀会丢失）。星门中的击杀会在发生的当下计入**没有指明星区**的[任务](/wiki/03-Mechanics/Quests.md#where-it-counts)（例如挑战任务线中的大型猎杀）（一波对这些任务每局**只计一次**，就像它只发放一次一样）。[重置点数里程碑](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)的五种外星人（Seeker、Phantasm、Bulwark、Goombah 和 Crystalys）也会像地图上的同样击杀一样计入重置点数，一波每局**只计一次**：Boss Seeker、Seeker Slave 和星门的最后一个 Boss 和在地图上一样不属于这五种。星门中的击杀不计入成就计数器、击杀播报，也不计入你的无人机和 P.E.T. 的经验值。但它们会计入你的击杀统计和 PvE 排名积分：每个外星人在奖励到账时按自己的名字计数（Boss Seeker 和 Seeker Slave 也一样），得分与地图上的同一种外星人相同，一波每局**只计一次**。它们发放的经验值和荣誉也像通关的经验值和荣誉一样计入积分。Davidski's Nightmare 的 Evil 战舰和星门的最后一个 Boss 不提供击杀积分。外星人的战利品随奖励一起直接进入你的背包。
 
 <!-- solo-kills:begin -->
 <!-- Generated from server/Resources/SoloGates.json (and Rockets.json, SpecialItems.json, Containers.json, Achievements.json, Data/Seeds/aliens.json, client/locales/<language>/achievements.toml) by scripts/solo-gates-wiki.sh: don't edit by hand. -->

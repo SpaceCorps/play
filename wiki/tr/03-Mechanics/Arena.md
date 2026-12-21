@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arena -->
 # Arena {#the-arena}
 
@@ -66,6 +66,8 @@ Bir Antrenman maçı, bir arkadaşın oyunu açacak zamanı olsun diye yaklaşı
 Arena sayfasındaki **Canlı izle**, izleyebileceğin maçları tur, skor ve kaç kişinin izlediğiyle listeler. **İzle**'ye bas ve oyun seni haritaya izleyici olarak koyar; iki kamera vardır: bir pilotu **takip et** (ve sonrakini) ya da **genel bakış**. **İzlemeyi bırak** seni geri götürür. Oynadığın bir maçı izleyemezsin ve bir Antrenman maçı pilotlarına özeldir.
 
 Herkese açık maçlar (Rekabetçi ve Arcade) varsayılan olarak **canlı** gösterilir. Ekip bir gün hayalet etkisi (ghosting) görürse, bir ayar onları sabit sayıda saniye geriden gösterir. **Turnuva maçları her zaman gecikmeli gösterilir**, gecikmeyi turnuva belirler (varsayılan bir dakika) ve izleme ekranı ilk görüntüye kadar geri sayar. Bölgesel bir sunucuda oynanan maç henüz izlenemez.
+
+**Bir turnuva serisinin oyunları arasında** izleme ekranında kalırsın. Bir kart, az önce gördüğün oyunu kimin kazandığını ve serinin o ana kadarki skorunu, sonra sıradaki oyunu ve ne zaman başlayacağını ya da sonra ne olacağını söyler: kazananın sonraki eşleşmesi, kaybedenin (çift elemeli turnuvada) alt ağaca düştüğü ya da elendiği, bir pilotun gelmediği ya da turnuvayı kimin kazandığı. Gecikmeli ekranında henüz görmediğin bir sonucu asla göstermez. **İzle** sıradaki oyunu takip eder, **Eşleşmelere dön** turnuvayı açar, **İzlemeyi bırak** seni geri götürür.
 
 ## Bildirimler ve yasaklar {#reports-and-bans}
 

@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Napi jutalmak -->
 # Napi jutalmak {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; napi jutalom; napi jutalmak; napi belépés; naptár; adventi naptár; láda; szezonjutalom; szezonemlék; tervrajz; sorozat -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; napi jutalom; napi jutalmak; napi belépés; naptár; adventi naptár; láda; szezonjutalom; szezonemlék; tervrajz; sorozat; level bonus; pilot level -->
 
 Minden szezonnak van egy **napi jutalmak naptára**: egy ajándék a szezon minden napjára, mindig lőszer vagy rakéta. Az állomáson nyomd meg az **Átvétel** gombot, és a nap ajándéka a tiéd. Minél több napot veszel át, annál többet kapsz: négy **láda** érkezik 7, 14, 21 és 28 átvett napnál, a szezon utolsó három napján pedig elvihetsz egy **szezonjutalmat**. Egy kihagyott nap csak az aznapi ajándékba kerül, másba nem. A naptárat a **Kezdőlapon** találod (a **Napi jutalmak** kártya), illetve a **Pilóta › Szezon › Naptár** alatt.
 
@@ -13,6 +13,7 @@ Minden szezonnak van egy **napi jutalmak naptára**: egy ajándék a szezon mind
 - **6 óra türelmi idő.** Egy mező a napja vége után még 6 óráig nyitva marad.
 - **Nincs sorozat.** Egy kihagyott nap az aznapi mezőbe kerül, másba nem. Az számít, hány napot vettél át, nem az, hogy egymás után voltak-e.
 - **4 láda**, 7, 14, 21 és 28 átvett napnál.
+- **Szintbónusz.** A 12. pilótaszinttől a 7, 14 és 21 napnál érkező ládák és három Void-szerződés Dark Matter Plate-et, Void Plate-et és más anyagokat ad a Void-Forged felszereléshez ([Szintbónusz](#level-bonus)).
 - **Egy szezonjutalom** a szezon utolsó három napján: egy emlék-kinézet 10 átvett napnál és egy hajódizájn tervrajza 20-nál.
 - **Minden wipe új naptárat hoz.** A szezon minden ajándékát látod az 1. naptól.
 - **Lőszer és rakéták.** Minden napi ajándék a két legerősebb lézerlőszer egyike vagy egy epikus rakéta ([Az ajándékok](#the-gifts)). A ládák és a szezonjutalom külön állnak.
@@ -71,6 +72,25 @@ Minden láda egy **Specimen Vault**-ot tartalmaz, azt a konténert, amelyben min
 
 Ha a játék nem tudja kiadni a konténert, például mert a konténerek nincsenek bekapcsolva, a láda helyette egy **csomagot** fizet ki kreditekből, Thuliumból és egy nagyjából egyenértékű boosterből. Egy láda sosem vész el, és sosem kapod meg mindkettőt.
 
+## Szintbónusz {#level-bonus}
+
+A **12. pilótaszinttől** a napi jutalmak anyagokat adnak a [Void-Forged felszereléshez](/wiki/06-Items/Resources.md#void-plate), és minél magasabb a szinted, annál többet. A 12. szint alatt semmi nem változik. A pilótaszinted számít **átvételkor**: egy később elért szint a következő átvételtől fizet, és a már megkapott ládát nem fizetik ki újra.
+
+**Ládák.** A 7, 14 és 21 napnál érkező ládák azt tartalmazzák, amit mindig is, és ezen felül a szinted sorát. A 28 napos láda és a napi mezők nem kapnak szintbónuszt.
+
+| Pilótaszint | 7 nap | 14 nap | 21 nap |
+| :--- | :--- | :--- | :--- |
+| 1–11 | nincs többlet | nincs többlet | nincs többlet |
+| 12–13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14–16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17–21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void-szerződések.** A tizennégy [Void-szerződés](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) közül három ugyanilyen bónuszt ad, amikor beváltod őket: a **Revenant-vadászat** [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5-öt fizet a 12. szinttől, ×10-et a 14.-től és ×15-öt a 17.-től; a **Mite-irtás** [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1-et fizet a 12. szinttől, ×2-t a 14.-től és ×3-at a 17.-től; a nehéz **Leviathan-vadászat** [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1-et fizet a 14. szinttől. A Void Control naponta három szerződést ír ki, ezért napról napra változik, hogy ezek közül melyiket válthatod be. A téli feladatoknak nincs szintbónuszuk.
+
+A Naptár fül a ládák alatt, a Mission Control pedig minden szerződésen megmutatja a bónuszt: szürkén, a szükséges szinttel, amíg el nem éred. Ha ráviszed az egeret, az összes szint látszik.
+
+A bónusz hétköznapi tárgyakból áll: nincs rajtuk **Eladható** címke, ezért nem tehetők fel aukcióra, és a wipe törli őket, ha nincsenek a [Tranzittárolódban](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Szezonjutalom {#season-prize}
 
 A szezonjutalomnak két lépcsője van. Ezeket a szezon **utolsó három napján** veheted át (a 27–29. napon), a wipe visszaszámlálásának indulásáig. A 27. nap előtt a fül azt mondja: **Az utolsó három napban nyílik**, még ha megvan is hozzá a napok száma. Minden lépcsőt egyszer lehet átvenni, tetszőleges sorrendben.
@@ -98,6 +118,7 @@ Egy új szezon új naptár. A [wipe](/wiki/03-Mechanics/Wipe-Timeline.md)-nál a
 
 - **Megmarad:** a naptár lőszerét és rakétáit a wipe magától átviszi, fajtánként egy határig ([Lőszer és rakéták](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Szintén megmarad: boosterek, kreditek, Thulium, kinézetek, technológiák (egy tervrajz) és konténerek.
 - **Törlődik:** minden más tárgy, ami nálad van, például a Dark Matter Plate-ek, amelyek egy már ismert tervrajz helyett járnak, törlődik a wipe-nál, ha nincs a [Tranzittárolódban](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Szintbónusz:** a Dark Matter Plate-ek, Void Plate-ek, Revenant Ash és Mite Swarm Core a wipe-nál törlődnek, ha nincsenek a Tranzittárolóban ([Szintbónusz](#level-bonus)).
 - **Az utolsó négy nap (26–29) csak megmaradó ajándékot ad**, így az utolsó hét ajándékát a wipe sosem viszi el.
 
 ## Későn érkezők és késői naptárak {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Egy új szezon új naptár. A [wipe](/wiki/03-Mechanics/Wipe-Timeline.md)-nál a
 - **Minden nap be kell jelentkeznem?** Nem. Nincs sorozat: egy kihagyott nap az aznapi ajándékba kerül, a ládák és a szezonjutalom pedig csak azt számolják, hány napot vettél át.
 - **Változtat valamit a Prémium?** Nem. A Prémium nem ad extra mezőket és jobb ajándékokat, és a naptár nem ad Prémium napokat.
 - **Kell hozzá klán?** Nem. A naptár ugyanazt a napot használja, mint a klánok napi vonala, de csak a tiéd.
-- **Van szintkorlát?** Nem. Minden pilóta átvehet, az 1. szinttől.
+- **Van szintkorlát?** Nem. Minden pilóta átvehet, az 1. szinttől. Csak a [szintbónusz](#level-bonus) kezdődik a 12. szinttől.
 - **Mi történik a wipe-nál?** Új naptárat kapsz, és újra 0 naptól kezded. A naptár lőszerét és rakétáit a wipe a határokig átviszi; bármely más tárgy törlődik, ha nincs a Tranzittárolóban, a többi pedig megmarad ([A wipe](#the-wipe)).
 
 ## Jó tudni {#good-to-know}

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Inventaire -->
 # Inventaire et équipement {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Certains objets principaux peuvent « équiper » des objets de soutien second
 | **Bouclier** | Cellule de bouclier | Augmente la capacité du bouclier et la vitesse de recharge |
 | **Moteur** | Propulseur | Augmente la vitesse du moteur et ses multiplicateurs |
 | **Générateur hybride** | Cellule de bouclier OU propulseur | Augmente la capacité du bouclier, la vitesse de recharge ou la vitesse |
-| **Drone** | Laser ou bouclier, dans chacun de ses emplacements (un Master Drone en a deux) | Un laser ajoute ses dégâts à votre salve ; un bouclier compte comme un bouclier dans un emplacement principal (100 % de ses stats) |
+| **Drone** | Laser ou bouclier, dans chacun de ses emplacements (un Master Drone en a deux ; un Abyssal Drone en a un troisième, réservé à un blindage) | Un laser ajoute ses dégâts à votre salve ; un bouclier compte comme un bouclier dans un emplacement principal (100 % de ses stats) ; un blindage ajoute sa coque à votre vaisseau |
 
 ---
 
@@ -61,4 +61,4 @@ Les munitions laser sont une ressource consommable.
 
 ## Cadenas et filtres {#padlocks-and-filters}
 
-Survolez un objet seul et appuyez sur le bouton **cadenas** pour le verrouiller : il ne peut alors être ni vendu, ni mis en vente aux enchères, ni consommé tant que vous n’avez pas retiré le cadenas. Les objets d’un [équipement](/wiki/03-Mechanics/Loadouts.md) sont aussi verrouillés, et une marque sur la tuile dit pourquoi. Les munitions, roquettes et ressources viennent en piles et ne peuvent pas recevoir de cadenas. Les puces **Tous**, **Verrouillés**, **Dans un équipement**, **Cadenas** et **Libres**, les menus de rareté et de palier de forge, **Comparer** et les **Filtres** enregistrés restreignent la liste.
+Survolez un objet seul et appuyez sur le bouton **cadenas** pour le verrouiller : il ne peut alors être ni vendu, ni mis en vente aux enchères, ni consommé tant que vous n’avez pas retiré le cadenas. Les objets d’un [équipement](/wiki/03-Mechanics/Loadouts.md) sont aussi verrouillés, et une marque sur la tuile dit pourquoi. Une amélioration d’équipement à l’Assemblage peut quand même consommer une pièce qui n’est que dans des équipements : elle demande d’abord, puis met à jour les équipements ([comment](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Les munitions, roquettes et ressources viennent en piles et ne peuvent pas recevoir de cadenas. Les puces **Tous**, **Verrouillés**, **Dans un équipement**, **Cadenas** et **Libres**, les menus de rareté et de palier de forge, **Comparer** et les **Filtres** enregistrés restreignent la liste.

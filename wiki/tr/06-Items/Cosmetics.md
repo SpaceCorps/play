@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Kozmetikler -->
 # Kozmetikler {#cosmetics}
 
@@ -44,7 +44,7 @@ Skinler bir gemiye değil, **hesabına** aittir ve [sıfırlama](/wiki/03-Mechan
 
 ## Dron kaplamaları {#drone-liveries}
 
-Her koleksiyonun dronların için aynı renklerde bir kaplaması vardır; Master Drone, bu kaplamanın Slave Drone için kullanılandan biraz daha açık bir tonunu giyer. Hangarın Dronlar görünümünde **Dron kaplaması** kutusu iki şey seçmene izin verir: geminin skinindeki kaplamayı alan **Gemimle eşleştir** ya da skinine sahip olduğun herhangi bir koleksiyonun kaplaması. Ayarlar › Arayüz bölümündeki **Dronlarımı göster** ve **Düşman dronlarını göster** hangi dronları göreceğini yine belirler.
+Her koleksiyonun dronların için aynı renklerde bir kaplaması vardır; Master Drone ve Abyssal Drone, bu kaplamanın Slave Drone için kullanılandan biraz daha açık bir tonunu giyer. Hangarın Dronlar görünümünde **Dron kaplaması** kutusu iki şey seçmene izin verir: geminin skinindeki kaplamayı alan **Gemimle eşleştir** ya da skinine sahip olduğun herhangi bir koleksiyonun kaplaması. Ayarlar › Arayüz bölümündeki **Dronlarımı göster** ve **Düşman dronlarını göster** hangi dronları göreceğini yine belirler.
 
 ## Aura ve egzoz {#aura-and-exhaust}
 

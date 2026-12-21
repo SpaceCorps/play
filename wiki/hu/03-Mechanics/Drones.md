@@ -1,14 +1,14 @@
-<!-- wiki-i18n source: ecb97ce5ddf9142a -->
+<!-- wiki-i18n source: 5bf7ac6d78c58f5a -->
 <!-- wiki-i18n title: Drónok -->
 # Drónmechanika {#drone-mechanics}
 
-A drónok önálló támogató egységek, amelyek a hajód mellett repülnek. További felszerelési foglalatokat adnak, és közvetlenül hozzájárulnak a hajód harci teljesítményéhez. A Slave Drone fejlődik is: minden alkalommal tapasztalatot szerez, amikor megsemmisítesz egy idegent, és **nyolc szinten** halad végig, a kis páncélozott gömbtől a félhold alakú szárnyú rohamhajóig. A Gyártásban egy Slave Drone **Master Drone**-ná fejleszthető, amelynek a szintjei újrakezdődnek (lásd lent: Master Drone). A drónok azt is lehetővé teszik, hogy **drónformációt** viselj: csak akkor működik, ha legalább egy drón van a flottádban (lásd: [Drónformációk](/wiki/03-Mechanics/Formations.md)).
+A drónok önálló támogató egységek, amelyek a hajód mellett repülnek. További felszerelési foglalatokat adnak, és közvetlenül hozzájárulnak a hajód harci teljesítményéhez. A Slave Drone fejlődik is: minden alkalommal tapasztalatot szerez, amikor megsemmisítesz egy idegent, és **nyolc szinten** halad végig, a kis páncélozott gömbtől a félhold alakú szárnyú rohamhajóig. A Gyártásban egy Slave Drone **Master Drone**-ná fejleszthető, amelynek a szintjei újrakezdődnek (lásd lent: Master Drone). A drónok azt is lehetővé teszik, hogy **drónformációt** viselj: csak akkor működik, ha legalább egy drón van a flottádban (lásd: [Drónformációk](/wiki/03-Mechanics/Formations.md)). A Master Drone pedig továbbfejleszthető **Abyssal Drone**-ná, amelynek eggyel több foglalata van, és semmit sem veszít (lásd lent: Abyssal Drone).
 
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
 
 ## Drónok beszerzése {#getting-drones}
 
-Minden drón, amelyet birtokolsz, akár **Slave Drone**, akár Master Drone, megnyitja a saját drónfoglalatait (a Slave Drone egyet, a Master Drone kettőt), legfeljebb **8** drónig. A Bolt Slave Drone-okat árul kreditért, a negyediktől kezdve Thuliumért is. Mindegyik többe kerül az előzőnél: az árak a [Drónok](/wiki/06-Items/Drones.md) oldalon vannak.
+Minden drón, amelyet birtokolsz, akár **Slave Drone**, akár Master Drone, akár Abyssal Drone, megnyitja a saját drónfoglalatait (a Slave Drone egyet, a Master Drone kettőt, az Abyssal Drone hármat), legfeljebb **8** drónig. A Bolt Slave Drone-okat árul kreditért, a negyediktől kezdve Thuliumért is. Mindegyik többe kerül az előzőnél: az árak a [Drónok](/wiki/06-Items/Drones.md) oldalon vannak.
 
 ## Repülési elrendezés és mozgás {#formation-movement}
 
@@ -30,11 +30,11 @@ A drónokat kikapcsolhatod a Beállítások › Felület alatt: a **Saját drón
 
 A drónok a hajód bővítő felszerelésállványaiként működnek.
 
-- Egy Slave Drone-nak **1 foglalata** van, egy Master Drone-nak **2**, legfeljebb **8 drónig**.
-- Ezekbe a foglalatokba **lézereket** és **pajzsokat** szerelhetsz, egy Master Drone mindkét foglalatába is. Más nem fér be: se hajtómű, se adaptív mag.
+- Egy Slave Drone-nak **1 foglalata** van, egy Master Drone-nak **2**, egy Abyssal Drone-nak **3** (a harmadikba csak páncélzat kerülhet), legfeljebb **8 drónig**.
+- Ezekbe a foglalatokba **lézereket** és **pajzsokat** szerelhetsz, egy Master Drone mindkét foglalatába, egy Abyssal Drone első kettőjébe is. Az Abyssal Drone harmadik foglalatába csak **páncélzat** kerülhet. Más sehová nem fér be: se hajtómű, se adaptív mag.
 - **A lézerek teljes értékkel számítanak.** A drónon lévő lézer akkor tüzel, amikor te tüzelsz, hozzáadja a sebzését a sortűzedhez, és lőszert használ, mint bármelyik másik lézer (minden lézer sortűzenként egy töltet lőszert éget el). Egy Master Drone két lézere két lézernek számít.
 - **A pajzsok is teljes értékkel számítanak.** A drónon lévő pajzs úgy számít, mint a magfoglalatban lévő, bármelyik foglalatban: a kapacitása és a töltődése a celláival együtt, az elnyelése a hajód átlagában, a pajzsbónusza és a lassulása. A hajód saját pajzsaival együtt aszerint sorolják be, hogy mi számít belőle a foglalat részesedése után (a drón foglalata 100%-ot számít; a négy legjobb teljes értékkel számít, az ötödik és a további kevesebbel, lásd: [Pajzsmechanika](/wiki/03-Mechanics/Shields.md)), és a Kovácsműhely buffjai, a Szezonbolt buffjai és a támadó pajzsáthatolása úgy hat rá, mint bármelyik pajzsra. A drón szintje csak a lézerét növeli, a pajzsát sosem. Amíg egy drónt fejlesztenek, a foglalatai offline vannak, a pajzs éppúgy, mint a lézer. A 0.4.7-es verzió előtt a drónon lévő pajzs semmit sem adott.
-- **Lézer vagy pajzs?** Egy foglalatba az egyik vagy a másik fér: a lézer egy lézert ad a sortűzedhez, a pajzs a pajzspontjait adja. Egy kis hajón, jó pajzsokkal a plusz pontok keveset adnak, mert előbb elfogy a hajótest; nagy hajótesten viszont sokkal többet bírsz ki velük.
+- **Lézer vagy pajzs?** Ezek közül mindegyik foglalatba az egyik vagy a másik fér: a lézer egy lézert ad a sortűzedhez, a pajzs a pajzspontjait adja. Egy kis hajón, jó pajzsokkal a plusz pontok keveset adnak, mert előbb elfogy a hajótest; nagy hajótesten viszont sokkal többet bírsz ki velük.
 - **A formációnak drón kell, nem foglalat.** A [drónformáció](/wiki/03-Mechanics/Formations.md) addig működik, amíg van legalább egy drónod. Nem foglal el drónfoglalatot, és a drónok száma, a szintjük és az, hogy mit hordoznak, nem változtat rajta.
 
 ## Szintek {#levels}
@@ -99,6 +99,12 @@ Egy Slave Drone **Master Drone**-ná válik, ha a Gyártásban továbbfejleszted
 Amíg a fejlesztés tart, a drón zárolva van: nem fejlesztheted újra, és nem törölheted, a foglalata pedig **offline**, ezért a benne lévő lézer nem tüzel, amíg a munka véget nem ér (addig még egy egyfoglalatos Slave Drone). A többi munkád mögé kerül a sorban, mint bármely gyártás.
 
 A Master Drone is a legfeljebb 8 drónod egyike: beleszámít a drónlimitbe és a következő Slave Drone árába, így a fejlesztés egyiket sem változtatja, és a szintjével és az XP-jével együtt megmarad a szezon wipe-ja után. Repülés közben ő a kész rohamhajó, aranyban. Egy Master Drone-nak **két felszerelési foglalata** van ott, ahol egy Slave Drone-nak egy: mindkettőbe lézer vagy pajzs kerülhet, és a szintbónusz bármelyikben lévő lézerre vonatkozik. Egyébként Slave Drone: ugyanaz a nyolc szint és ugyanaz a lézerbónusz. Azok a Master Drone-ok, amelyeket még a második foglalat előtt készítettél, most megkapták, és amit addig hordoztak, az ott marad, ahol volt. Azok a Master Drone-ok, amelyeket a helyben történő fejlesztés bevezetése előtt gyártottak, hétköznapi tárgyak a leltáradban, és nem repülnek.
+
+### Abyssal Drone
+
+A Master Drone **Abyssal Drone**-ná, a Void-Forged drónná válik, ha a Gyártásban továbbfejleszted, miután az Abyssal Drone technológiáját kikutattad ([Kutatás](/wiki/03-Mechanics/Research.md)). A recept ára 230 000 000 kredit, 2 300 000 Thulium, 15 Void Plate, 4 Abyssal Core, 1 Flagship Log, 2 Listener Shard, 100 Dark Matter, 1 000 Ship Fragment, 280 Reinforced Hull Plate és 100 Power Core, és 4 óráig tart (a Void tárgyak forrása a [Deep Void](/wiki/03-Mechanics/Deep-Void.md)). A Master Drone fejlesztéséhez hasonlóan ez sem használ el drónt: **te választod ki, melyik Master Drone legyen** (a választó mutatja mindegyik szintjét és XP-jét), és ugyanaz a drón a sorszámával és mindennel, ami beleszerelve van, Abyssal Drone-ná alakul, amikor a munka véget ér. A leltáradba nem kerül semmi, és nincs mit átvenni: a Játéknapló jelzi, ha elkészült, akkor is, ha a fejlesztés olyankor fejeződött be, amikor nem voltál ott.
+
+**Semmi nem áll vissza nullára:** az Abyssal Drone megtartja a Master Drone szintjét és XP-jét, és amit hordozott, az ott marad, ahol volt. Az egyetlen változás **eggyel több foglalat**: egy harmadik ott, ahol a Master Drone-nak kettő van. Az első kettő a régi, mindegyikbe lézer vagy pajzs kerülhet, és a szintbónusz bármelyikben lévő lézerre vonatkozik. A harmadikba [páncélzat](/wiki/06-Items/Hull-Plating.md#hull-plate-slots) kerülhet, más semmi, és ez az Abyssal Drone háttértörténete: a kvantum-alagúthatás révén minden drón hozzáadja a páncélzata hajótestét a hajódhoz. A páncélzat megemeli a hajó maximális hajótestét, bárhol repülsz, a hajó saját páncélzatai fölött, és olyan hajón is működik, amelynek nincs saját páncélzatfoglalata. A foglalathoz nem kell kutatás, és nyolc Abyssal Drone nyolc páncélzatot hordoz. A páncélzat felhelyezése és levétele megtartja a hajótestből meglévő arányodat, így sosem gyógyít és sosem sebez. Az arany rohamhajó, a sebzés, a hajótest, a sebesség, a képességek és a tömeg a Master Drone-éi. Amíg a munka fut, a drón zárolva van, és a foglalatai offline vannak, mint minden fejlesztésnél, a munka pedig a többi munkád mögé kerül a sorban. Az Abyssal Drone a 8 drónod egyikének számít, és egynek a következő Slave Drone árában, és a szintjével, az XP-jével és azzal, amit hordoz, megmarad a szezon wipe-ja után.
 
 ## Harci viselkedés {#combat-behavior}
 

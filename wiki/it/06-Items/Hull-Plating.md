@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Corazza dello scafo -->
 # Corazza dello scafo {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; corazza; slot corazza; piastra dello scafo -->
 
-Lo studio dello sciame Dormant ha mostrato progressi nella tecnologia delle corazze. Con questa tecnologia le navi possono migliorare il proprio scafo: la **corazza dello scafo** è una corazza che si monta in uno slot per piastre dello scafo di una nave e le aggiunge punti scafo. Non è l’Hull Plating **Booster** della pagina [Booster](/wiki/06-Items/Boosters.md), che è un bonus a tempo.
+Lo studio dello sciame Dormant ha mostrato progressi nella tecnologia delle corazze. Con questa tecnologia le navi possono migliorare il proprio scafo: la **corazza dello scafo** è una corazza che si monta in uno slot per piastre dello scafo di una nave (o di un Abyssal Drone) e le aggiunge punti scafo. Non è l’Hull Plating **Booster** della pagina [Booster](/wiki/06-Items/Boosters.md), che è un bonus a tempo.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ La [Forgia](/wiki/06-Items/Forge.md) accetta ogni corazza, e un potenziamento ma
 
 ## Slot corazza {#hull-plate-slots}
 
-La corazza dello scafo entra solo negli **slot corazza**, un tipo di slot a sé che ogni nave ha oltre ai suoi slot per laser, generatori, extra, abilità e droni. Le navi che costruisci nell’Assemblaggio sono quelle che ne hanno di più: le quattro della tabella e la [Miyuki](/wiki/02-Ships/Miyuki.md), che ne ha da 5 a 9, uno in più a ogni livello:
+La corazza dello scafo entra solo negli **slot corazza**, un tipo di slot a sé che ogni nave ha oltre ai suoi slot per laser, generatori, extra, abilità e droni (anche un Abyssal Drone ne ha uno, vedi l’elenco qui sotto). Le navi che costruisci nell’Assemblaggio sono quelle che ne hanno di più: le quattro della tabella e la [Miyuki](/wiki/02-Ships/Miyuki.md), che ne ha da 5 a 9, uno in più a ogni livello:
 
 | Nave | Slot corazza | Un set completo di Hull Plating III aggiunge |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ La corazza dello scafo entra solo negli **slot corazza**, un tipo di slot a sé 
 - **Un tipo di nave, non una sola nave.** Gli slot che hai aperto per la Paragon sono aperti anche su ogni design della Paragon ([Design delle navi](/wiki/03-Mechanics/Ship-Designs.md)). Una tecnologia è tua per sempre: il reset la mantiene.
 - **Le due configurazioni li condividono.** Le corazze appartengono alla nave: cambiare configurazione le lascia montate, e l’Hangar mostra le stesse in entrambe.
 - **Qualsiasi mescolanza.** Uno slot accetta qualsiasi corazza dello scafo, e due uguali vanno benissimo.
+- **Anche un drone può portarne una.** Un [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) ha un terzo slot, oltre ai due per un laser o uno scudo, che accetta una corazza e nient’altro. Non è uno degli slot propri della nave: non richiede ricerca, funziona su una nave che non ne ha, e la corazza aggiunge il suo scafo alla nave su cui il drone è montato.
 - **La tua quota di scafo resta.** Montare o smontare una corazza mantiene la quota di scafo che hai, quindi una corazza non ti cura mai e non ti ferisce mai.
 - **Come ogni equipaggiamento**, le corazze si montano e si smontano nell’Hangar, o nella sua finestra da una zona sicura, mai sul campo. Uno slot che non hai ricercato rifiuta la corazza.
 
@@ -60,7 +61,7 @@ Nell’Hangar la scheda **Corazza dello scafo** mostra gli slot. In quello apert
 
 ## Come si somma lo scafo {#how-the-hull-adds-up}
 
-Una corazza aggiunge il suo scafo a quello della nave, e l’Hangar e la finestra della nave mostrano il numero più grande. Lo scafo della nave più le sue corazze passa poi per i moltiplicatori di sempre: un [Hull Plating Booster](/wiki/06-Items/Boosters.md) e la [formazione di droni](/wiki/03-Mechanics/Formations.md) che indossi. Un design che cambia lo scafo (il BUCKY ne ha il 25% in più) cambia lo scafo proprio della nave, e le corazze si aggiungono sopra.
+Una corazza aggiunge il suo scafo a quello della nave, e l’Hangar e la finestra della nave mostrano il numero più grande. Lo scafo della nave più le sue corazze passa poi per i moltiplicatori di sempre: un [Hull Plating Booster](/wiki/06-Items/Boosters.md) e la [formazione di droni](/wiki/03-Mechanics/Formations.md) che indossi. Un design che cambia lo scafo (il BUCKY ne ha il 25% in più) cambia lo scafo proprio della nave, e le corazze si aggiungono sopra. Una corazza nello slot di un Abyssal Drone aggiunge il suo scafo allo stesso modo, in aggiunta alle corazze proprie della nave.
 
 ## Hull Plating o Hull Plating Booster? {#hull-plating-or-booster}
 

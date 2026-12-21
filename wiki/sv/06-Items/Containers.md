@@ -43,9 +43,9 @@ Chroma Archive finns också i [Säsongspasset](/wiki/03-Mechanics/Season-Pass.md
 | Container | Vad den rymmer | Passar | Stängs vid wipen | Garanti | Sällsyntaste belöning |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Provvalv (Specimen Vault)** | Lite av varje: krediter, Thulium, ammunition, raketer, utrustning, plåtar, Dark Matter, boosters och färger | Alla piloter | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 10 öppningar | 30 Day Premium Voucher: 0,020 % |
-| **Gjuteridegel (Foundry Crucible)** | Ammunition, raketer, lasrar, förstärkare, sköldceller, styrraketer och utrustning, och 5 skepp | Nivå 5 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | skepp: Wraith; Rocket Launcher II: 0,020 % var |
+| **Gjuteridegel (Foundry Crucible)** | Ammunition, raketer, lasrar, förstärkare, sköldceller, styrraketer, utrustning, Void Alloy och 5 skepp | Nivå 5 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | skepp: Wraith; Rocket Launcher II; 20 × Void Alloy: 0,020 % var |
 | **Kromaarkiv (Chroma Archive)** | Bara utseenden: skins, färger, avgaseffekter och auror | Alla piloter | Förblir öppen | En belöning i klassen Episk eller bättre inom 12 öppningar | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 0,286 % var |
-| **Provtagningsburk (Survey Canister)** | Skylab-malm, plåtar, Dark Matter, Cluster Chunks och Thulium | Skylab-kärna 10 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | 32 × Dark Matter Plate; 50 000 Thulium: 0,150 % var |
+| **Provtagningsburk (Survey Canister)** | Skylab-malm, plåtar, Dark Matter, material från Deep Void, Cluster Chunks och Thulium | Skylab-kärna 10 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 8 öppningar | 6 × Void Plate: 0,020 % |
 | **Reagensställ (Reagent Rack)** | Boosters, EMP Charges, Energetic Walls och ammunition | Nivå 4 och uppåt | Från säsongsdag 30 | En belöning i klassen Sällsynt eller bättre inom 10 öppningar | 30 Day Premium Voucher: 0,020 % |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 | Ovanlig | 30,000 % | 7 |
 | Sällsynt | 16,000 % | 6 |
 | Episk | 6,500 % | 7 |
-| Mytisk | 2,200 % | 7 |
-| Legendarisk | 0,300 % | 3 |
+| Mytisk | 2,200 % | 8 |
+| Legendarisk | 0,300 % | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Varje container har sin egen chans för varje klass, redovisad nedan. Det du äg
 | Episk | skepp: Storm | 0,050 % |
 | Episk | skepp: Ironclad | 0,050 % |
 | Episk | Laser Optics I | 0,400 % |
-| Mytisk | Helios Beam | 0,517 % |
-| Mytisk | **En cell eller styrraket på nivå IV**: ett av 4, lika chans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604 % |
-| Mytisk | **En förstärkare på nivå IV**: ett av 3, lika chans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414 % |
-| Mytisk | Cloaking CPU L | 0,345 % |
+| Mytisk | Helios Beam | 0,476 % |
+| Mytisk | **En cell eller styrraket på nivå IV**: ett av 4, lika chans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,556 % |
+| Mytisk | **En förstärkare på nivå IV**: ett av 3, lika chans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,381 % |
+| Mytisk | Cloaking CPU L | 0,317 % |
 | Mytisk | skepp: Wraith | 0,020 % |
 | Mytisk | Laser Optics II | 0,150 % |
 | Mytisk | Auto-Rocket CPU | 0,150 % |
-| Legendarisk | **Helios vapenförråd**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140 % |
-| Legendarisk | 50 000 Thulium | 0,140 % |
+| Mytisk | 6 × Void Alloy | 0,150 % |
+| Legendarisk | **Helios vapenförråd**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,130 % |
+| Legendarisk | 50 000 Thulium | 0,130 % |
 | Legendarisk | Rocket Launcher II | 0,020 % |
+| Legendarisk | 20 × Void Alloy | 0,020 % |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ Kromaarkivet drar först klassen och sedan ett utseende i den klassen som du int
 | Vanlig | 45,000 % | 8 |
 | Ovanlig | 30,000 % | 7 |
 | Sällsynt | 16,000 % | 6 |
-| Episk | 6,500 % | 5 |
-| Mytisk | 2,200 % | 3 |
-| Legendarisk | 0,300 % | 2 |
+| Episk | 6,500 % | 7 |
+| Mytisk | 2,200 % | 4 |
+| Legendarisk | 0,300 % | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ Kromaarkivet drar först klassen och sedan ett utseende i den klassen som du int
 | Sällsynt | 1 230 × Orvium (till Skylab) | 2,500 % |
 | Sällsynt | 2 × Legendary Cluster Chunk | 1,500 % |
 | Sällsynt | 3 500 Thulium | 3,000 % |
-| Episk | 45 × Dark Matter | 1,500 % |
-| Episk | 39 × Orvium Reinforced Plate | 1,200 % |
-| Episk | **Låda med blandade plåtar**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,200 % |
-| Episk | 9 000 Thulium | 1,500 % |
-| Episk | 6 × Dark Matter Plate | 1,100 % |
-| Mytisk | 13 × Dark Matter Plate | 0,900 % |
-| Mytisk | 20 000 Thulium | 0,800 % |
-| Mytisk | 100 × Dark Matter | 0,500 % |
-| Legendarisk | 32 × Dark Matter Plate | 0,150 % |
-| Legendarisk | 50 000 Thulium | 0,150 % |
+| Episk | 45 × Dark Matter | 1,454 % |
+| Episk | 39 × Orvium Reinforced Plate | 1,163 % |
+| Episk | **Låda med blandade plåtar**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,163 % |
+| Episk | 9 000 Thulium | 1,454 % |
+| Episk | 6 × Dark Matter Plate | 1,066 % |
+| Episk | 20 × Revenant Ash | 0,120 % |
+| Episk | 4 × Mite Swarm Core | 0,080 % |
+| Mytisk | 13 × Dark Matter Plate | 0,839 % |
+| Mytisk | 20 000 Thulium | 0,745 % |
+| Mytisk | 100 × Dark Matter | 0,466 % |
+| Mytisk | Void Plate | 0,150 % |
+| Legendarisk | 32 × Dark Matter Plate | 0,140 % |
+| Legendarisk | 50 000 Thulium | 0,140 % |
+| Legendarisk | 6 × Void Plate | 0,020 % |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ Varje chans på den här sidan är tabellen på spelets server. När en chans el
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Tabellens version**: 4
-- **Tabellens hash (de första 12 tecknen)**: `b73bb815820e`
+- **Tabellens version**: 5
+- **Tabellens hash (de första 12 tecknen)**: `cded91de37fe`
 
 Vad som ändrats:
 
+- Version 5: Material från Deep Void i två containrar. Provtagningsburk: Revenant Ash (20 för 120 delar) och Mite Swarm Core (4 för 80 delar) kommer in i graden Episk, en Void Plate (150 delar) i graden Mytisk och en hög med 6 Void Plate (20 delar) i graden Legendarisk. Gjuteridegel: Void Alloy kommer in i graden Mytisk (6 för 150 delar) och i graden Legendarisk (20 för 20 delar). Delarna är av 100 000. Övriga rader i de graderna lämnade ifrån sig de delar som de nya raderna tar, i proportion (skeppen, Laser Optics I och II, Auto-Rocket CPU och Rocket Launcher II behöll sina), så ingen grads chans och ingen skeppschans ändrades, och det en container i genomsnitt betalar ut ligger inom en halv procent av vad den betalade förut. Tabellerna på den här sidan är dragningen i den här versionen utan någon pågående händelse.
 - Version 4: Kromaarkiv: sju vinterutseenden (kollektionerna Santa och Evergreen, färgerna Frost, Holly och Pine, avgaseffekten Candy och auran Flurry) kan bara falla medan vinterhändelsen pågår; utan någon pågående händelse är dragningen exakt dragningen i version 3, och varje tabell på den här sidan visar den dragningen. Medan händelsen pågår har graden Ovanlig 17 utseenden i stället för 14, graden Sällsynt 10 i stället för 8 och graden Episk 14 i stället för 12, så vart och ett är lite ovanligare; chansen för graderna ändras inte. Kromaarkiv från händelsens uppdrag är samma lådor som alla andra: varifrån en låda än kommer finns vinterutseendena i den medan händelsen pågår.
 - Version 3: Nya priser. Gjuteridegel: Laser Optics I (400 delar), Laser Optics II (150), Auto-Rocket CPU (150) och Rocket Launcher II (20). Provvalv och Reagensställ: rader med Echo Shard, Lattice Shard och Heartshard, samt föremålen 1 Day Premium Voucher, 7 Day Premium Voucher och 30 Day Premium Voucher (250, 60 och 20 delar i vardera). Kromaarkiv: de fyra auror med svart hål-tema ansluter till de mytiska looken. Delarna är av 100 000. Klassens övriga rader lämnade ifrån sig de delar som de nya raderna tar, i proportion, så ingen klass chans och ingen skeppschans ändrades.
 - Version 2: Provtagningsburk: de fyra vanliga högarna är mindre. Reinforced Hull Plate från 1 300 till 100, Ship Fragment från 9 000 till 1 000, Power Core från 450 till 20, Regular Cluster Chunk från 4 till 2. Ingen belönings- eller klasschans har ändrats.

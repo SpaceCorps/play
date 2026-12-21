@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7a4a6e85a200042e -->
+<!-- wiki-i18n source: 333893c071e1675e -->
 <!-- wiki-i18n title: Forskning -->
 # Forskning {#research}
 
@@ -30,7 +30,7 @@ Den här sidan har hela teknologiträdet med tiden för varje teknologi, vetensk
 
 <!-- research-centre:end -->
 
-**Schematics.** Ett [Schematics](/wiki/06-Items/Special-Items.md#schematics) tar bort 24 timmar från den pågående forskningen: om 24 timmar eller mindre återstår slutförs den direkt, och en längre förlorar 24 timmar och fortsätter (220 av de 247 teknikerna tar 24 timmar eller mindre, så ett Schematics slutför dem från början; de andra 27 behöver 2 till 10). Vad forskningen kostade betalades vid starten och ges inte tillbaka, vetenskapen som den överhoppade tiden hade bränt stannar kvar i din tank, och när forskningen är slutförd startar nästa teknik i din kö direkt.
+**Schematics.** Ett [Schematics](/wiki/06-Items/Special-Items.md#schematics) tar bort 24 timmar från den pågående forskningen: om 24 timmar eller mindre återstår slutförs den direkt, och en längre förlorar 24 timmar och fortsätter (220 av de 248 teknikerna tar 24 timmar eller mindre, så ett Schematics slutför dem från början; de andra 28 behöver 2 till 10). Vad forskningen kostade betalades vid starten och ges inte tillbaka, vetenskapen som den överhoppade tiden hade bränt stannar kvar i din tank, och när forskningen är slutförd startar nästa teknik i din kö direkt.
 
 **Laserförstärkarna och sista nivån.** Damage Amp, Crit Amp och Penetration Amp på nivå II till IV forskas fram som allt annat som kan tillverkas. Piloter som hade eller hade köat förstärkare när förstärkarserierna kom fick teknologin för var och en av dem och för nivåerna under. Tretton teknologier kräver en teknologi i ett annat träd, Dark Matter Plates, i trädet Resurser, eftersom sista nivån i varje uppgraderingskedja kräver fyra plattor och en Ancient Control Unit: Damage Amp, Crit Amp och Penetration Amp av nivå IV, Absorption Shield Cell och Capacity Shield Cell av nivå IV, Impulse Thruster och Momentum Thruster av nivå IV, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III och Base CPU II. En pilot som har forskat fram en av dem tidigare behåller den, men behöver plattans teknologi för att tillverka dess plattor. Trädet nedan ritar ingen pil för den, men tabellen listar den och kortet i spelet nämner den ([Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -126,13 +126,13 @@ Teknologierna högst upp i trädet kräver också Dark Matter. Den kommer från 
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- **10 Dark Matter** för var och en av de 43 teknologierna i tabellen nedan, utöver vetenskapen: sätt i den i forskningscentrumet (från ditt inventarie, med landat skepp) innan du startar, så tar forskningen den när den börjar.
+- **10 Dark Matter** för var och en av de 44 teknologierna i tabellen nedan, utöver vetenskapen: sätt i den i forskningscentrumet (från ditt inventarie, med landat skepp) innan du startar, så tar forskningen den när den börjar.
 - **Regeln:** ett föremål med raritet Episk eller högre vars forskning tar 10 h eller mer. N.I.K.E., som är sättet att få fram Dark Matter, behöver den aldrig.
 - **Drönarformationer** står utanför regeln: varje formationsforskning kräver Dark Matter, 5, 13 eller 20 efter styrka, som tabellen visar.
 - **Skrovpansar** står också utanför regeln: dess två forskningar kräver mer, 25 Dark Matter för en dags forskning och 40 för två dagar, som tabellen visar.
 - **Avbryter du en forskning** går den Dark Matter du satte i för den tillbaka till centret. Framsteget och vetenskapen som redan bränts gör det inte.
 - **Hela kön.** Det kostar inget att köa, och varje köad teknologi tar sin Dark Matter när den startar, så sätt in Dark Matter för hela kön på en gång. Knappen Lägg till fyller centret upp till vad de köade teknologierna tar tillsammans (och den teknologi du valt, om den inte är köad än), hur mycket den första än behöver, och varje köad teknologi visar om Dark Matter i centret räcker till den. En kö som stannade för brist på Dark Matter startar av sig själv i samma ögonblick som du lägger till det som saknades.
-- Alla tillsammans kräver 684 Dark Matter.
+- Alla tillsammans kräver 694 Dark Matter.
 
 | Teknologi | Raritet | Forskningstid | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -193,6 +193,7 @@ Teknologierna högst upp i trädet kräver också Dark Matter. Den kommer från 
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Evig | 1 d | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Evig | 1 d | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | Evig | 1 d | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | Evig | 3 d | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Evig | 10 h | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Evig | 10 h | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Evig | 10 h | 10 |
@@ -480,6 +481,7 @@ Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | r
 Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Abyssal Drone | drone, eternal | craft 230000000 Credits, 2300000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Master Drone, 1000 Ship Fragment, 280 Reinforced Hull Plate, 100 Power Core, 100 Dark Matter, 1 Flagship Log, 2 Listener Shard, 15 Void Plate, 4 Abyssal Core | /wiki/06-Items/Drones.md#available-drones
 Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
@@ -505,6 +507,7 @@ Void Plate => Engine IV
 Void Plate => Impulse Thruster V
 Void Plate => Momentum Thruster V
 Void Plate => Adaptive Core IV
+Void Plate => Abyssal Drone
 Abyssal Core => Abyssal Lance
 Abyssal Core => Void Aegis Core
 Abyssal Core => Capacity Shield Cell V
@@ -516,6 +519,7 @@ Abyssal Core => Engine IV
 Abyssal Core => Impulse Thruster V
 Abyssal Core => Momentum Thruster V
 Abyssal Core => Adaptive Core IV
+Abyssal Core => Abyssal Drone
 ```
 
 
@@ -723,6 +727,7 @@ Familjen Pilot i forskningsvyn innehåller teknologier som inte är tillverkning
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86 400 | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86 400 | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86 400 | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Master Drone](/wiki/06-Items/Drones.md#available-drones), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3 d | 259 200 | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36 000 | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36 000 | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36 000 | 10 |
@@ -735,10 +740,10 @@ Klasserna efter forskningstid:
 | A | 30 min till 1 h | 18 | 10 h | 36 000 | 0 |
 | B | 2 h till 6 h | 39 | 6 d 1 h | 515 200 | 0 |
 | C | 7 h till 10 h | 27 | 10 d 23 h | 886 000 | 135 |
-| D | 11 h till 10 d | 62 | 90 d 5 h | 7 437 600 | 549 |
-| Alla |  | 146 | 107 d 15 h | 8 874 800 | 684 |
+| D | 11 h till 10 d | 63 | 93 d 5 h | 7 696 800 | 559 |
+| Alla |  | 147 | 110 d 15 h | 9 134 000 | 694 |
 
-Framforskat en efter en tar hela trädet 107 d 15 h. Med boosten på hela tiden tar det 53 d 19 h 30 min, alltså 54 boostar och 270 000 Thulium; vetenskapen är densamma.
+Framforskat en efter en tar hela trädet 110 d 15 h. Med boosten på hela tiden tar det 55 d 7 h 30 min, alltså 56 boostar och 280 000 Thulium; vetenskapen är densamma.
 
 <!-- research-technologies:end -->
 

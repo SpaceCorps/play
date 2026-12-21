@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Cosmétiques -->
 # Cosmétiques {#cosmetics}
 
@@ -44,7 +44,7 @@ L’[Archive chromatique](/wiki/06-Items/Containers.md#chroma-archive) peut donn
 
 ## Livrées des drones {#drone-liveries}
 
-Chaque collection a une livrée pour vos drones dans les mêmes couleurs, et un Master Drone la porte un peu plus claire qu’un Slave Drone. Dans la vue Drones du hangar, la case **Livrée des drones** vous laisse choisir **Comme mon vaisseau**, qui prend la livrée du skin de votre vaisseau, ou la livrée de n’importe quelle collection dont vous détenez un skin. **Afficher mes drones** et **Afficher les drones ennemis** dans Paramètres › Interface décident toujours des drones que vous voyez.
+Chaque collection a une livrée pour vos drones dans les mêmes couleurs, et un Master Drone ou un Abyssal Drone la porte un peu plus claire qu’un Slave Drone. Dans la vue Drones du hangar, la case **Livrée des drones** vous laisse choisir **Comme mon vaisseau**, qui prend la livrée du skin de votre vaisseau, ou la livrée de n’importe quelle collection dont vous détenez un skin. **Afficher mes drones** et **Afficher les drones ennemis** dans Paramètres › Interface décident toujours des drones que vous voyez.
 
 ## Aura et traînée {#aura-and-exhaust}
 

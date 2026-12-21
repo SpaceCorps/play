@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 77863cdb8082437f -->
+<!-- wiki-i18n source: bdb095311c6b540c -->
 <!-- wiki-i18n title: Formationer -->
 # Drönarformationer {#drone-formations}
 
@@ -17,7 +17,7 @@ En **drönarformation** är ett mönster som dina drönare tar runt skeppet, och
 ## På en minut {#in-one-minute}
 
 - **Skaffa en.** Forska fram dess teknik i Forskningscentrum (två träd, *Försvar* och *Anfall och rörlighet*) och tillverka den sedan i Monteringen för Thulium. Den billigaste kostar 14 000 Thulium och 5 Dark Matter, den dyraste 92 000 Thulium och 20 Dark Matter. Butiken säljer ingen.
-- **Äg den.** En formation sätts inte på någonstans: en kopia i ditt förråd räcker. Du behöver minst en drönare, en Slave Drone eller en Master Drone, annars fungerar ingen formation.
+- **Äg den.** En formation sätts inte på någonstans: en kopia i ditt förråd räcker. Du behöver minst en drönare, en Slave Drone, en Master Drone eller en Abyssal Drone, annars fungerar ingen formation.
 - **Bär den.** Dra den från Formationslistan i snabbfältet till valfri plats. Klicka på platsen eller tryck på dess tangent för att bära formationen. Listan har också **Standard**, som är ingen formation: dra den till en plats och tryck på den för att åter bära ingen. Du får byta en gång var 2:a sekund, också i en säker zon, och det finns ingen stridsspärr.
 - **Se den.** Varje formation har en egen form, och dina drönare flyger den runt ditt skepp: ett tak, ett hjärta, vingar, ett svärd, en borr. Andra piloter ser den också. Se [Så flyger de](#how-they-fly).
 - **Välj för nästa minut.** Varje formation tar betalt för sina bonusar, så ingen är bäst överallt. Bär den som passar det du ska göra: jaga, en envig, skjuta raketer eller fly.
@@ -39,7 +39,7 @@ En **drönarformation** är ett mönster som dina drönare tar runt skeppet, och
 - **Var 2:a sekund, överallt.** Det finns ingen stridsspärr och ingen inställningstid: de nya värdena gäller direkt, redan från nästa salva, och de 2 sekunderna håller bara tillbaka nästa byte. Efter ett byte väntar du 2 sekunder på nästa, i strid, i öppen rymd och i en säker zon lika. Det första bytet efter att du börjat flyga eller återuppstått går direkt och startar de 2 sekunderna.
 - **Väntan syns.** Under de 2 sekunderna efter ett byte är varje annan formationsplats nedtonad av en mörk kil som sveper bort och visar sekunderna som är kvar (1,8, 1,5, 0,4 …); varje post i Formationslistan visar samma sak. Trycker du på en plats för tidigt skickas ingenting: platsen blinkar rött, ett mjukt nekande ljud spelas och en notis säger ”Formationen redo om 1,2 s”. Håll tangenten nere så ändras sekunderna i samma notis. Med **Minska rörelser** förblir platserna bara nedtonade, med hela sekunder och utan svepet. Kommer en begäran ändå fram för tidigt, till exempel på en långsam anslutning, säger chatten ”Formationen kan bytas igen om 1,4 s.”
 - **Den följer dig.** Spelet minns formationen du bar senast och ber om den igen när du börjar flyga och vid återuppstånd. Det räknas som ditt första byte: det går direkt och startar de 2 sekunderna, så ett byte för hand strax efter måste vänta på dem. Ett byte av konfiguration (tangent `C` som standard) låter den sitta kvar, utan väntan.
-- **Den kräver en drönare.** Utan Slave Drone eller Master Drone i din flotta gör formationen ingenting. En räcker: antalet drönare, deras nivåer och vad de bär spelar ingen roll.
+- **Den kräver en drönare.** Utan Slave Drone, Master Drone eller Abyssal Drone i din flotta gör formationen ingenting. En räcker: antalet drönare, deras nivåer och vad de bär spelar ingen roll.
 - **Andra kan se den.** Varje pilot som ser ditt skepp ser dina drönare flyga formationens form. Markera en pilot, så skriver Målfönstret ”Formation:” och dess namn. Inget delas med din grupp.
 
 ## Så flyger de {#how-they-fly}

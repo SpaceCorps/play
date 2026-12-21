@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
+<!-- wiki-i18n source: f10681d48f6033ae -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -52,7 +52,7 @@ A nyitott kapu egy szerkezet, amely mindenkit visz, aki a közelében van, nem e
 - **Aktiválás.** Egy pilóta, akinél ott a **Dormant Keycard**, a Seedtől 800 egységen belül aktiválja a kaput, és fizet **5 000 Thuliumot**.
 - **A visszaszámlálás: 120 másodperc.** A szerver megtudja, ki nyitotta ki, és még egyszer 30 másodperccel a vége előtt. A Seed körüli **1 500 egységes** gyűrű jelöli az átkelés területét.
 - **A hullámok.** Négy hullám, **12, 15, 24 és 27** idegennel (összesen 78), érkezik a Threshold széléről 0, 30, 60 és 90 másodpercnél: előbb Slumbering Voidok és Lurkerek, a második hullámtól Dormant Sentinelek, az utolsóban Inert Massek. A gyűrűben és a közelében lévő pilótákra vadásznak, elsőként az aktiválóra. Riválisok is jöhetnek: a `DS-4` PvP. Maradnak, amikor a kapu átkel: a `DS-4`-en, amíg meg nem ölik őket. Egy térképen legfeljebb **312** átkelési idegen áll (négy teljes átkelés); ha egy új hullám túllépné, a legrégebbiek térnek vissza először a sötétbe.
-- **Az átkelés.** 0-nál a gyűrűben lévő összes élő pilóta együtt kel át a `DV-1`-be, és a **Breachnél** ér földet. Az utasoknak nem kell kulcskártya, és nem fizetnek semmit; az álcázott hajók is átkelnek. Küldetéstárgyat vivő pilóta nem kelhet át.
+- **Az átkelés.** 0-nál a gyűrűben lévő összes élő pilóta együtt kel át a `DV-1`-be, és a **Breachnél** ér földet. Az utasoknak nem kell kulcskártya, és nem fizetnek semmit; az álcázott hajók is átkelnek.
 - **Pihenés.** A kapu **3 percig** pihen, mielőtt újra aktiválható.
 - **Visszafelé ingyenes.** Last Light és a Breach portálja egyedül visz vissza a saját világod Void Gate-jéhez, mint egy szokásos portálugrás; egy Base CPU a Deep Voidban is működik.
 - **A wipe.** A wipe-kor minden Void Gate összeomlik a Seedjébe, és a következő szezon újra felépíti. A kulcskártyád, a felderített térképed, az Elveszett Expedíciód és az eredményeid megmaradnak.
@@ -200,7 +200,7 @@ A Deep Void minden idegene veszélyes egy magányos pilótára a sötétben, és
 - A **Void Mite-ok** tízes–harmincas felhőkben repülnek, többnyire a Glow-ban, és a fény vonzza őket: a legfényesebb pilóta, akire vadászhatnak (a fényrakéta sehová nem vonzza őket, és semmitől nem tartja vissza őket). A sötét repülés elveszíti őket (egy lövés 5 másodpercre újra bekapcsolja a fényed), és az igazi fény is, amelybe a Void idegenei nem lépnek be. Minden Mite, amely hozzáér a hajódhoz, szívja a pajzsodat, és ha a pajzs elfogyott, a hajótestedet is; egy egész felhő elpusztít egy védtelen hajót, és a hajó, amelyet a Mite-ok felfalnak, gyilkos és jóváírás nélkül hal meg. Egyenként gyengék: egy nagy robbanás vagy áthatoló tűz kitisztít egy felhőt. **A robbanás szétszórja őket**: egy területi rakéta (egy Ember, egy Scatter vagy egy N.U.K.E.), amely közöttük robban, minden Mite-ot, amelyet eléri, 3 másodpercre elengedi a hajódat, és az elrepül; amikor visszatérnek, a harapás újra az első, gyengébb másodperceivel indul. Magadra lőve, felhővel a nyakadon, ez is a robbanás felébe kerül a saját hajódnak. Egy figyelmeztetés egyszer szól, a sötétben repülés billentyűjével, ha a fényed által mutatott felhő 1 500 egységen belülre ér.
 - A **Shade-ek** pilótának látszanak: valódi hajó külseje, egy pont a minitérképen és zajnév (a `%`, `#`, `@`, `&` és `?` közül három–hat), és úgy világítanak, mint egy bekapcsolt fényű hajó. Egy pilóta neve betűkből, számjegyekből és alulvonásokból áll, soha nem zajból: ebből ismered fel őket. A Shade megmutatja, mi ő, ha közel kerülsz, vagy ha rád vadászik, egy találat pedig 20 másodpercre mindenkinek megmutatja; soha nem lép be az igazi fénybe. A neki szóló meghívásokra és privát üzenetekre úgy válaszol a játék, mintha nem lenne ilyen pilóta. A Shade-ek a Graveyardot és a Hollowst kísértik.
 - A **Snufferek** megeszik a Lámpásokat (lásd fent). **A Szörny** teli Félelemre jön (lásd fent).
-- **Hat zsákmány** tartozik az új fajokhoz: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard és Void Coordinates. Egyelőre gyűjteményi darabok: nem adhatók el az Aukción, és még nincs hozzájuk recept. Lásd: [Nyersanyagok](/wiki/06-Items/Resources.md).
+- **Hat zsákmány** tartozik az új fajokhoz: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard és Void Coordinates. Nem adhatók el az Aukción. A Void-Forged receptek ötöt kérnek belőlük (például a Flagship Logot az Abyssal Drone), csak a Void Coordinates maradt recept nélküli emléktárgy. Lásd: [Nyersanyagok](/wiki/06-Items/Resources.md).
 
 A kalauz soraik, ahogy a te kalauzodban állnak:
 
@@ -262,11 +262,27 @@ A Static forrása: egy hatalmas kristályfül a **Throat**-ban, az élő kristá
 
 Naponta egyszer a [Dormant-raj](/wiki/05-Swarms/Dormant-Swarm.md), egy Dormant Force a két Dormant Pulse-szal, megérkezik a **Silent Expanse**-ra, és 90 percig marad, vagy amíg el nem pusztítják, ha valaki megküzdött vele. Senki nem jelenti be, és semmilyen térkép nem jelöli: a sötétben találod meg. A Dormant Swamp rajáról van szó: passzív, amíg el nem találják, és akkor mindenki csatlakozik, aki a találat közelében van. A hajói annyit fizetnek és ejtenek, mint a `DS-4`-en, a Deep Void erősségével. Az első látogatás a térkép felépítése után egy–hat órával jön, a következő az előző befejezése után nagyjából egy nappal.
 
+### Egy főellenség visszahívása {#calling-a-boss-back}
+
+Ha ismersz egy főellenséget, visszahívhatod, amíg halott: a bejegyzéséből az [Utazó kalauz](/wiki/03-Mechanics/Travelers-Guide.md) oldalán, ahogyan a [Crystalys](/wiki/05-Swarms/Crystalys-Swarm.md), a [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) és a [Dormant](/wiki/05-Swarms/Dormant-Swarm.md) rajt is. A Leviathan, a Drowned Flagship és a Listener hívható.
+
+- **Ismerned kell.** Szkenneld a főellenséget 5 alkalommal (egy Organic Scanner II kétszer számít, tehát 3 szkennelés elég); a bejegyzés **Visszahívás** blokkja ezután felsorolja, mi hiányzik még. A `DV-1` térképen kell repülnöd, biztonságos zónán kívül.
+- **Minden világban egy ár.** Semmi sem szorozza: az Alpha, a Beta vagy a Gamma pilótája ugyanannyit fizet, a hangárjából és a pénztárcájából.
+- **A hívás után 60 másodperccel érkezik**, a saját megjelenésével, a szokásos ládájával, jutalmával, jogosultsági szabályaival és múzeumi alkatrészeivel. Csak te kapsz róla értesítést: egyetlen térkép sem értesül. Egy hívás után a `DV-1` 5 percig nem hívható újra, a három közül egyik sem.
+- **Az a főellenség, amelyhez senki sem nyúl, 10 perc után elmegy, és a hívás ára visszajár.** Az, amelyet eltaláltak, addig marad, amíg él, és 24 óra után megy el; ilyenkor a hívás ára nem jár vissza, és akkor sem, ha másik legénység öli meg, hiszen a hívás megtörtént.
+- **Néhány hívást elutasítanak.** Amíg a főellenség kint van, amíg hívása folyamatban van, és ha magától is visszatérne a percen belül: senki sem fizet olyan főellenségért, amely úgyis jött volna.
+
+| Főellenség | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Kredit | Thulium |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Leviathan | 25 270 | 25 270 | 320 | 8 | 33 697 500 | 67 395 |
+| Drowned Flagship | 10 190 | 10 190 | 260 | 3 | 16 880 000 | 33 760 |
+| Listener | 44 860 | 44 860 | 380 | nincs | 50 436 000 | 100 872 |
+
 ## Az Elveszett Expedíció {#the-lost-expedition}
 
 A Deep Void küldetéslánca, egyszerre egy lépés, és mindegyik egyszer az életedben (a wipe nem veszi el). Davidski adja az első két lépést a Breachnél, *A felvétel* és a *Gyújts meg egyet* címűt; a többit Last Lightban a **Void Control**. Davidski lépései után minden lépés egy Dark Matter Plate-et fizet, a három, amely egy boss halálával végződik (*A hosszú úszás*, *A vízbe fúltak* és *Az utolsó napló*), kettőt. A lépések és a fizetségük a [Küldetések](/wiki/03-Mechanics/Quests.md#lost-expedition-table) táblázatában vannak.
 
-**Void-szerződések.** Ha beváltottad a *First Light*-ot, a Void Control naponta három szerződést is kiír, minden pilótának ugyanazt: egy könnyűt, egy közepeset és egy nehezet, tizennégyből (adott számú Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler vagy Deep Mass levadászása, Lámpások meggyújtása, egy hosszú járőrrepülés, vagy részvétel egy Leviathan-lelövésben). Vedd fel, teljesítsd és váltsd be őket, mint a küldetéseket; ami nincs kész, az eltűnik, amikor a nap 00:00 UTC-kor átfordul. Sorozatok nincsenek. Mindegyik egy lépés negyedét fizeti, és a Deep Voidban végzett munka beváltását a **saját világod** szorzója fizeti (Alpha ×1, Beta ×2, Gamma ×3): a nap három szerződése erősítők nélkül 1 192 500 Creditset és 8 925 Thuliumot fizet Alphában, Betában a duplájának, Gammában a háromszorosának, plusz 38 Sötét Anyagot. Csak a nehéz szerződés ad hozzá egy Dark Matter Plate-et.
+**Void-szerződések.** Ha beváltottad a *First Light*-ot, a Void Control naponta három szerződést is kiír, minden pilótának ugyanazt: egy könnyűt, egy közepeset és egy nehezet, tizennégyből (adott számú Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler vagy Deep Mass levadászása, Lámpások meggyújtása, egy hosszú járőrrepülés, vagy részvétel egy Leviathan-lelövésben). Vedd fel, teljesítsd és váltsd be őket, mint a küldetéseket; ami nincs kész, az eltűnik, amikor a nap 00:00 UTC-kor átfordul. Sorozatok nincsenek. Mindegyik egy lépés negyedét fizeti, és a Deep Voidban végzett munka beváltását a **saját világod** szorzója fizeti (Alpha ×1, Beta ×2, Gamma ×3): a nap három szerződése erősítők nélkül 1 192 500 Creditset és 8 925 Thuliumot fizet Alphában, Betában a duplájának, Gammában a háromszorosának, plusz 38 Sötét Anyagot. Csak a nehéz szerződés ad hozzá egy Dark Matter Plate-et. A nehéz szerződés négy változatából kettő, a Leviathan Hunt és a False Lights, egy Void Plate-et is ad (az Aukción soha nem adható el).
 
 ## Jó tudni {#good-to-know}
 

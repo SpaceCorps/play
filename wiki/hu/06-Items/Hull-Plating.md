@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Hajótest-páncélzat -->
 # Hajótest-páncélzat {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; páncélzat; páncélzatfoglalat; páncélozás -->
 
-A Dormant raj tanulmányozása előrelépést mutatott a páncélzat technológiájában. Ezzel a technológiával a hajók javíthatják a hajótestüket: a **hajótest-páncélzat** olyan páncélzat, amely egy hajó hajótestlemez-foglalatába illeszkedik, és hajótestpontokat ad hozzá. Ez nem a Hull Plating **Booster**, amelyről a [Boosterek](/wiki/06-Items/Boosters.md) oldal szól: az egy időleges bónusz.
+A Dormant raj tanulmányozása előrelépést mutatott a páncélzat technológiájában. Ezzel a technológiával a hajók javíthatják a hajótestüket: a **hajótest-páncélzat** olyan páncélzat, amely egy hajó (vagy egy Abyssal Drone) hajótestlemez-foglalatába illeszkedik, és hajótestpontokat ad hozzá. Ez nem a Hull Plating **Booster**, amelyről a [Boosterek](/wiki/06-Items/Boosters.md) oldal szól: az egy időleges bónusz.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ A [Kovácsműhely](/wiki/06-Items/Forge.md) minden páncélzatot elfogad, a fejl
 
 ## Páncélzatfoglalatok {#hull-plate-slots}
 
-A hajótest-páncélzat csak **páncélzatfoglalatba** illik, egy önálló foglalattípusba, amely minden hajónak megvan a lézer-, generátor-, extra-, képesség- és drónfoglalatai mellett. A legtöbbel a Gyártásban készített hajók rendelkeznek: a táblázat négy hajója és a [Miyuki](/wiki/02-Ships/Miyuki.md), amelynek 5–9 van, szintenként eggyel több:
+A hajótest-páncélzat csak **páncélzatfoglalatba** illik, egy önálló foglalattípusba, amely minden hajónak megvan a lézer-, generátor-, extra-, képesség- és drónfoglalatai mellett (egy Abyssal Drone-nak is van egy, lásd az alábbi listát). A legtöbbel a Gyártásban készített hajók rendelkeznek: a táblázat négy hajója és a [Miyuki](/wiki/02-Ships/Miyuki.md), amelynek 5–9 van, szintenként eggyel több:
 
 | Hajó | Páncélzatfoglalatok | Egy teljes Hull Plating III készlet hozzáad |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ A hajótest-páncélzat csak **páncélzatfoglalatba** illik, egy önálló fogl
 - **Hajófajta, nem egy hajó.** A foglalatok, amelyeket a Paragonhoz kinyitottál, a Paragon minden dizájnján is nyitva vannak ([Hajódizájnok](/wiki/03-Mechanics/Ship-Designs.md)). A technológia örökre a tiéd: a wipe megtartja.
 - **A két konfiguráció osztozik rajtuk.** A páncélzatok a hajóhoz tartoznak: a konfigurációváltás rajta hagyja őket, és a hangár mindkettőben ugyanazokat mutatja.
 - **Bármilyen keverék.** A foglalat bármilyen hajótest-páncélzatot elfogad, és két egyforma is rendben van.
+- **Egy drón is hordozhat egyet.** Egy [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone)-nak van egy harmadik foglalata a lézernek vagy pajzsnak szánt kettő mellett, amelybe csak páncélzat kerülhet. Ez nem a hajó saját foglalatai közé tartozik: nem kell hozzá kutatás, olyan hajón is működik, amelynek nincs egy sem, és a páncélzat azon a hajón adja hozzá a hajótestét, amelyen a drón fel van szerelve.
 - **A hajótested aránya megmarad.** Egy páncélzat felszerelése vagy leszerelése megtartja a hajótested arányát, így a páncélzat soha nem gyógyít és soha nem árt.
 - **Mint minden felszerelést**, a páncélzatot a hangárban szereled fel és le, vagy annak ablakában biztonságos zónából, soha nem a nyílt űrben. A foglalat, amelyet nem kutattál ki, visszautasítja a páncélzatot.
 
@@ -60,7 +61,7 @@ A hangárban a **Hajótest-páncélzat** kártya mutatja a foglalatokat. A nyito
 
 ## Hogyan adódik össze a hajótest {#how-the-hull-adds-up}
 
-A páncélzat a hajó saját hajótestéhez adja a magáét, és a hangár meg a hajóablak a nagyobb számot mutatja. A hajó hajóteste plusz a páncélzatai ezután ugyanazokon a szorzókon megy át, mint mindig: egy [Hull Plating Booster](/wiki/06-Items/Boosters.md)-en és a viselt [drónformáción](/wiki/03-Mechanics/Formations.md). A dizájn, amely a hajótestet módosítja (a BUCKY-é 25%-kal több), a hajó saját hajótestét változtatja, és a páncélzatok ennek tetejére jönnek.
+A páncélzat a hajó saját hajótestéhez adja a magáét, és a hangár meg a hajóablak a nagyobb számot mutatja. A hajó hajóteste plusz a páncélzatai ezután ugyanazokon a szorzókon megy át, mint mindig: egy [Hull Plating Booster](/wiki/06-Items/Boosters.md)-en és a viselt [drónformáción](/wiki/03-Mechanics/Formations.md). A dizájn, amely a hajótestet módosítja (a BUCKY-é 25%-kal több), a hajó saját hajótestét változtatja, és a páncélzatok ennek tetejére jönnek. Az Abyssal Drone foglalatában lévő páncélzat ugyanígy adja hozzá a hajótestét, a hajó saját páncélzatai fölött.
 
 ## Hull Plating vagy Hull Plating Booster? {#hull-plating-or-booster}
 

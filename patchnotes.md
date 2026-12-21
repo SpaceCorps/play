@@ -16,48 +16,50 @@ The full text of a release (updating, platforms, first launch, known issues, che
 ---
 
 <!-- patchnotes:list -->
-## 0.5.17 · 2026-12-17
+## 0.5.18 · 2026-12-21
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.17)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.18)
 
-SpaceCorps 2027 0.5.17 is a patch on top of 0.5.16: every ship kit ability now has an effect you can see, and a round of balance changes and a new top tier of gear, Void-Forged, for the Deep Void. Ability effects come with sound, and the ones that damage or heal show numbers. Aura Bars of different pilots no longer add up, each kind of module has a limit, the Ion Coupler is removed and paid back, Skylab difficulty 4 and 5 are reworked, and you can use a harmful ability on a groupmate or company mate you select.
+SpaceCorps 2027 0.5.18 is a patch on top of 0.5.17. Dead bosses can be called back and the Void materials now come as rewards. Also new: an Abyssal Drone, player-made Mods, Multiverse and Hangar screens, and a combat layout for phones. Deep Void aliens take 95 % of a hit on their shield.
 
 ### What's new
 
 **Highlights**
-- **Move a Skylab out of difficulty 5.** Time before the update is counted with the old difficulty 5 figures. After it, a Skylab that does less damage than its cell now asks can be destroyed: in about 9 hours (full hull) if it only just held there before, later with more damage.
-- **Void-Forged gear.** One tier above today's best (Abyssal Lance, Amps V, Void Aegis Core, Cells V, Hull Plating IV, Repair Drone V, Laser Optics VI, Engine IV, Impulse and Momentum Thruster V, Adaptive Core IV and four Tier IV rockets), made from Deep Void drops. Research opens with the quest The Long Swim. A step costs 23 to 47 times the Thulium of what it replaces, and a full set is a long goal.
-- **Slower ships until Void-Forged.** The best build of every ship loses 9.4 to 14.1 % of its speed (Wraith 859 to 755) until its pilot makes Void-Forged engine parts, which bring it back to today's speed, not above it.
-- **Kit abilities you can see.** All 65 ship kit abilities show an effect: 58 are new and 7 already had one. The ones that damage or heal float the numbers, and all but the Protos passive Learner play a sound.
-- **Ship abilities in the Shop.** Shop, Assembly, Builds and Hangar list a ship's abilities and what they do.
-- **Abilities on a chosen mate.** Select a groupmate or company mate, and your harmful ability hits that one ship. Spread, clouds, auras and area damage never catch your other mates.
-- **Aura Bar.** Only the strongest aura in reach (800) counts. Ten pilots no longer add theirs together.
-- **Module limits.** Each kind of module counts in full up to +20 % and fades toward +30 % (Aura Bars have their own curve). A full row with a rock in it gives half the row bonus.
-- **Ion Coupler removed.** Every copy you hold is paid back: 55,000 Credits and 330 Thulium each, and what you paid the Forge for it (not for a copy merged into another).
-- **Skylab expeditions.** Difficulty 4 asks half the damage it did, difficulty 5 about 3.2 times as much.
-- **Range view.** Hold Alt to see how far abilities and attacks reach.
+- **Call a dead boss back.** Five scans of a boss, each on a different one, open a paid call in its Traveler's Guide entry: it arrives on your map 60 seconds later. The price is about 90 % of what the whole kill is worth. Can be called: the Crystalys and Tesseract Swarms. Also the Dormant Swarm and the Deep Void's Leviathan, Drowned Flagship and Listener.
+- **Void Plates as rewards.** The Season Pass pays Void Plates, Abyssal Cores, Listener Shards and Angler Lures on all three lanes, and a Leviathan Scale on the free lane. Two hard Deep Void contracts, Leviathan Hunt and False Lights, pay a Void Plate each.
+- **Level bonus.** From pilot level 12, calendar chests 7, 14 and 21, Revenant Hunt and Mite Sweep pay extra; Leviathan Hunt pays a Void Plate from level 14.
+- **Containers** can now hold Revenant Ash, Mite Swarm Cores, Void Plates and Void Alloy. Their average value stays.
+- **Abyssal Drone.** Upgrade a Master Drone, keeping its level and XP. It gains a slot for a hull plate only, and the plate adds its hull to your ship.
+- **Loadouts.** Upgrading a saved piece asks once; on Collect the Loadouts get the new one. Until then they have no piece in that slot.
+- **Mods** (Settings > Interface): subscribe to player-made changes to the HUD, sound levels and screens. Mods are not checked automatically.
+- **Multiverse and Hangar.** One Multiverse tab replaces Timeline and Servers, and the Hangar has a new layout.
+- **Phones and tablets:** a new combat layout, windows that fold, and group and Clan dungeon windows that no longer open by themselves.
+- **In flight:** shield bubbles on ships, and refined skins, auras and engine effects.
+- **Tournaments.** Sign up during check-in, double elimination, finished games open from the bracket, smoother watching.
+- **Builds, Crafting, Auction:** builds save a module layout taken from your grid, search finds item types, and your 24-hour selling limit shows as a meter.
+- **Also:** "Comes back in" times for the three Deep Void bosses in the Traveler's Guide (once researched), an ultra-wide Content width setting, HDR output (computer download, off by default) and a sign-in that lasts 7 days.
 
 **Changed**
-- **Aliens** outside the Deep Void take 85 % of a hit on their shield (80 % before).
-- **Crit Amp I to IV** give less critical chance: 10, 14, 17 and 20 % (15, 20, 25 and 30 before).
-- **Pets** pay more Credits and Thulium and add less HP, shield and damage.
-- **Laser reach** on aliens now counts their body, but never lets you newly out-range one.
-- **Dungeons:** over your daily or weekly limit you now get ordinary alien pay for your share.
-- **Screen:** menus and many numbers move softly (Reduce Motion turns it off), the interface size is Auto if you never chose one, and on a window wider than 2:1 the menus stay in the middle while the game fills the window.
-- **Arena:** change your drone formation in a match, and find a replay by its code.
-- **Loadouts** hold any number of items. Hull plates are never mounted alone.
-- **Rockets** need more hits on aliens with big shields (a Goombah takes 21 Lancet I, was 19).
-- **Giant Excavator:** with no shield penetration, five pilots hold a run in Alpha (four before).
+- **Deep Void aliens** take 95 % of a hit on their shield (90 before). Below 6.7 points of penetration nothing changes (4.3 for the Slumbering Void); a kill takes up to 30 % longer (the Slumbering Void 35 %), so an hour of kills pays less.
+- **Solo gate kills** count for PvE ranking points and kill statistics (not retroactive).
+- **Deep Void gate:** you can cross with a quest item on board.
+- **Dormant Force and Dormant Pulse** wear their world's tier letter.
+- **A password change** signs your other devices out at their next request.
+
+**Fixes**
+- **Winter dailies:** Accept was greyed for a pilot with three Void contracts active.
+- **Text fields:** paste (Ctrl+V, Cmd+V) works in the browser, and AltGr characters ($ @ { } [ ] \ ~ euro, š ž ä) type on computers.
+- **Chat** is no longer wiped when the connection drops.
 
 **If you already play**
-- Update: server and game change together.
-- Ion Couplers are taken from your bag, Transport Cache, ships and Loadouts when the new servers start, and paid back with what the Forge took from them (see "Ion Coupler refund" below). Crafts of it are cancelled or refunded, and a running research of it is dropped.
-- Module bonuses above +20 %, rows with a rock, Aura Bars, Crit Amps, pets and ship speed change for what you already own. Look over your builds.
+- Update: server and game change together. No change in this release removes or changes items you own.
+- Void items you have claimed from the pass or a bonus are loose resources: a wipe deletes them unless they are in the Transport Cache or built into Eternal gear. A pass tile you reached on a lane you own and did not claim is sent to you after the wipe.
 
 ## All releases
 
 Each line links the full notes of that release as Markdown (patchnotes/v<version>.md); its HTML page is patchnotes-v<version>.html.
 
+- [0.5.18](https://play.spacecorps.tech/patchnotes/v0.5.18.md) · 2026-12-21 · A patch on top of 0.5.17.
 - [0.5.17](https://play.spacecorps.tech/patchnotes/v0.5.17.md) · 2026-12-17 · A patch on top of 0.5.16: every ship kit ability now has an effect you can see, and a round of balance changes and a new top tier of gear…
 - [0.5.16](https://play.spacecorps.tech/patchnotes/v0.5.16.md) · 2026-12-12 · A patch on top of 0.5.15: a Winter Event, a PvP Arena and a new way for pilots and ships to grow.
 - [0.5.15](https://play.spacecorps.tech/patchnotes/v0.5.15.md) · 2026-12-05 · A patch on top of 0.5.14.

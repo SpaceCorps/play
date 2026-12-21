@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Asta -->
 # Asta {#auction}
 
@@ -164,6 +164,8 @@ Un **ordine di acquisto** è il Mercato alla rovescia. Invece di aspettare che u
 ## Limiti {#limits}
 
 Ogni valuta ha un suo limite giornaliero su quanto puoi vendere e su quanto puoi comprare, contato sulle ultime 24 ore, e un limite su ciò che passa tra due piloti, così un secondo account non è un modo rapido per spostare una fortuna. Crediti e Thulium non si sommano mai: chi vende per Thulium usa il suo limite di Thulium, e nient’altro. La scheda di vendita ti avvisa quando una vendita supererebbe il tuo limite giornaliero di vendita, e quando un acquisto supererebbe il tuo limite giornaliero di acquisto, il Mercato te lo dice e lascia spento **Compra**. I limiti crescono con il livello, e Premium non ne cambia nessuno. I lotti vinti non contano.
+
+Il limite di vendita è una **finestra mobile**, non un azzeramento a un’ora fissa: ogni vendita conta per 24 ore dal momento in cui avviene, poi esce dal totale, e solo il suo importo torna disponibile. L’Asta ti mostra quanto ne hai usato: una pillola nell’intestazione della pagina, se la pagina è abbastanza larga (quanto hai venduto e il tuo limite, per la valuta di cui hai usato di più; passaci sopra per vedere entrambe le valute e quando la tua vendita più vecchia smette di contare) e una scheda in cima alla scheda di vendita e alla vendita a un ordine d’acquisto, per la valuta in cui vendi. Diventa ambra dall’80 % del limite e rossa al limite. Un’inserzione che vale più di tutto il tuo limite viene rifiutata. Un’inserzione che supererebbe il limite è permessa, ma può vendersi solo quando le vendite più vecchie smettono di contare, e il pulsante **Vendi** di una vendita a un ordine d’acquisto aspetta quando la vendita supererebbe il limite. Alcuni tipi, la Laser Optics VI e il Rocket Launcher V, non si possono vendere a nessun livello: il loro prezzo minimo supera il massimo che il livello più alto può vendere in un giorno, o il massimo che può passare tra due piloti. Restano nell’elenco della scheda di vendita, in grigio, con il motivo: «Nessun livello può venderlo».
 
 I razzi in un’inserzione, in un lotto di cui sei in testa e nella tua stiva contano tutti nel massimo di un razzo che puoi portare: con un’inserzione non puoi portare più di quanto consente la pila del Negozio.
 

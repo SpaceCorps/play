@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Sezon bileti -->
 # Sezon bileti {#season-pass}
 
@@ -72,9 +72,9 @@ Her biri 100 puanlık 6 görev, 1. günden itibaren açık:
 
 | Şerit | Fiyat | Ödüller |
 | :--- | :--- | :--- |
-| **Ücretsiz şerit** | yok | mühimmat, roket, kredi, güçlendirici süresi ve 6 Chroma Archive |
-| **Hangar şeridi** | 250.000 Thulium ya da 1.000.000 onur | 15 görünüm ve 15 Chroma Archive |
-| **Bulutsu şeridi** | 250.000 Thulium ya da 1.000.000 onur | 16 görünüm ve 14 Chroma Archive |
+| **Ücretsiz şerit** | yok | mühimmat, roket, kredi, güçlendirici süresi ve 6 Chroma Archive, ayrıca birkaç Void eşyası |
+| **Hangar şeridi** | 250.000 Thulium ya da 1.000.000 onur | 15 görünüm ve 15 Chroma Archive, ayrıca birkaç Void eşyası |
+| **Bulutsu şeridi** | 250.000 Thulium ya da 1.000.000 onur | 16 görünüm ve 14 Chroma Archive, ayrıca birkaç Void eşyası |
 
 - Ücretli bir şerit sezonda bir kez, iki para biriminden **biriyle** alınır; gerçek parayla asla.
 - Harcadığın onur sıralama puanını düşürmez.
@@ -101,7 +101,7 @@ Seviyeleri Thulium ya da onurla alabilirsin; sezonda en fazla **10 tane** ve asl
 
 ## Seviyeye göre ödüller {#rewards}
 
-Ücretli şeritlerde yalnızca görünümler ve Chroma Archive bulunur. Tire boş bir kutudur.
+Ücretli şeritlerde görünümler, Chroma Archive ve 11. seviyeden itibaren birkaç [Void eşyası](#void-items) bulunur. Tire boş bir kutudur.
 
 | Seviye | Bulutsu şeridi | Hangar şeridi | Ücretsiz şerit |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ Seviyeleri Thulium ya da onurla alabilirsin; sezonda en fazla **10 tane** ve asl
 | 5 | Renk: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Renk: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2sa |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2sa + Void Plate ×1 |
 | 9 | Renk: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Renk: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Renk: Sunset | Chroma Archive | 150.000 kredi |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Renk: Sunset | Chroma Archive + Void Plate ×1 | 150.000 kredi |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Renk: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1sa |
-| 19 | Renk: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Renk: Jade | Chroma Archive | 200.000 kredi |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Renk: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1sa |
+| 19 | Renk: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Renk: Jade | Chroma Archive + Void Plate ×1 | 200.000 kredi |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Renk: Teal | Chroma Archive | Experience Booster, 4sa |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Egzoz: Twin | Chroma Archive | 300.000 kredi |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2.000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2.000 + Chroma Archive + Listener Shard ×1 |
+
+## Void eşyaları {#void-items}
+
+[Void-Forged](/wiki/06-Items/Resources.md#void-plate) donanımının beş nadir malzemesi, her şeritte bir kutunun görünümünün ya da konteynerinin yanında verilir. Ücretli şeritlerde 11. seviyeden başlar. Toplam, şerit başına:
+
+| Eşya | Ücretsiz şerit | Hangar şeridi | Bulutsu şeridi | Tüm şeritler |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Dört zor [Void kontratından](/wiki/03-Mechanics/Deep-Void.md) ikisi, Leviathan Hunt ve False Lights, birer Void Plate de verir.
+- Bunların hiçbiri Açık Artırma’da satılamaz.
+- Bunlar kaynaktır: aldığın birine ne olduğunu [Sıfırlama](#the-wipe) bölümü anlatır.
 
 ## Sıfırlama {#the-wipe}
 
 Bilet sezonla birlikte biter. Şeritlerinde ulaşıp almadığın ödüller sıfırlama sonrasında sana gönderilir ve Sistem sohbetindeki bir satır bunu bildirir.
 
 Sıfırlama öncesinde aldıkların, aynı türden diğer şeyler gibi saklanır: görünümler, konteynerler ve güçlendirici süresi kalır; mühimmat, roket ve kredi sıfırlamanın [sınırlarına](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) ve [tavanlarına](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) kadar kalır. Sıfırlama sonrasında gönderilenler bunların üstüne eklenir.
+
+**Void eşyaları kaynaktır.** Sıfırlamadan önce aldığın bir eşya açıkta durur ve sıfırlama açıktaki kaynakları siler ([Neler sıfırlanır](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)); [Nakliye Deposu](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)’ndaysa ya da Ebedi donanıma yerleştirilmişse kalır. Almadığın eşya, geri kalanlar gibi sıfırlamadan sonra sana gönderilir ve yeni sezona ait olur.
 
 Yeni sezon 0. seviyeden, satın alınmış şerit olmadan başlar.
 
@@ -151,3 +169,4 @@ Yeni sezon 0. seviyeden, satın alınmış şerit olmadan başlar.
 - **İki ücretli şeride de ihtiyacım var mı?** Hayır. Her şerit ayrı ayrı alınır.
 - **Geç katılırsam ne olur?** Daha önce açılan haftalık ve sezonluk görevler sezon sonuna kadar açık kalır.
 - **Kış etkinliği buna dahil mi?** Hayır. Kış etkinliğinin kendi ödül yolu, fiyatı ve sayfası vardır.
+- **Void eşyalarını Açık Artırma’da satabilir miyim?** Hayır. Bir kutunun ya da kontratın verdiği hiçbir şey satışa konmaz.

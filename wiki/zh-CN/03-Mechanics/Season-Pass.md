@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: 赛季通行证 -->
 # 赛季通行证 {#season-pass}
 
@@ -72,9 +72,9 @@
 
 | 通道 | 价格 | 奖励 |
 | :--- | :--- | :--- |
-| **免费通道** | 无 | 弹药、火箭、信用点、增益时间和 6 个 Chroma Archive |
-| **机库通道** | 250,000 Thulium 或 1,000,000 荣誉 | 15 个外观和 15 个 Chroma Archive |
-| **星云通道** | 250,000 Thulium 或 1,000,000 荣誉 | 16 个外观和 14 个 Chroma Archive |
+| **免费通道** | 无 | 弹药、火箭、信用点、增益时间和 6 个 Chroma Archive，外加少量 Void 物品 |
+| **机库通道** | 250,000 Thulium 或 1,000,000 荣誉 | 15 个外观和 15 个 Chroma Archive，外加少量 Void 物品 |
+| **星云通道** | 250,000 Thulium 或 1,000,000 荣誉 | 16 个外观和 14 个 Chroma Archive，外加少量 Void 物品 |
 
 - 付费通道每个赛季购买一次，用两种货币中的**一种**支付，从不使用真钱。
 - 花掉的荣誉不会降低你的排名积分。
@@ -101,7 +101,7 @@
 
 ## 各等级奖励 {#rewards}
 
-付费通道只包含外观和 Chroma Archive。短横线表示空格。
+付费通道包含外观、Chroma Archive，以及从 11 级起的少量 [Void 物品](#void-items)。短横线表示空格。
 
 | 等级 | 星云通道 | 机库通道 | 免费通道 |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@
 | 5 | 颜色：Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | 皮肤：Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | 颜色：Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | 皮肤：Company Supporter Paragon | Experience Booster，2 小时 |
+| 8 | Chroma Archive | 皮肤：Company Supporter Paragon | Experience Booster，2 小时 + Void Plate ×1 |
 | 9 | 颜色：Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | 光环：Gravity Well | Chroma Archive |
 | 11 | 颜色：Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | 皮肤：Company Supporter Storm | – |
-| 13 | 颜色：Sunset | Chroma Archive | 150,000 信用点 |
-| 14 | Chroma Archive | 皮肤：Company Supporter Ironclad | Rivet III ×80 |
-| 15 | 光环：Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | 皮肤：Company Supporter Storm | Void Plate ×1 |
+| 13 | 颜色：Sunset | Chroma Archive + Void Plate ×1 | 150,000 信用点 |
+| 14 | Chroma Archive + Void Plate ×1 | 皮肤：Company Supporter Ironclad | Rivet III ×80 |
+| 15 | 光环：Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | 皮肤：Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | 颜色：Gold | Chroma Archive | – |
-| 18 | Chroma Archive | 皮肤：Company Supporter Miyuki | Laser Damage Booster I，1 小时 |
-| 19 | 颜色：Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | 光环：Event Horizon | Chroma Archive |
-| 21 | 颜色：Jade | Chroma Archive | 200,000 信用点 |
-| 22 | Chroma Archive | 皮肤：Nature White Paragon | – |
+| 17 | 颜色：Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | 皮肤：Company Supporter Miyuki | Laser Damage Booster I，1 小时 |
+| 19 | 颜色：Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | 光环：Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | 颜色：Jade | Chroma Archive + Void Plate ×1 | 200,000 信用点 |
+| 22 | Chroma Archive + Void Plate ×1 | 皮肤：Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | 颜色：Teal | Chroma Archive | Experience Booster，4 小时 |
-| 24 | Chroma Archive | 皮肤：Nature White Miyuki | Ultra Core ×1,500 |
-| 25 | 光环：Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | 皮肤：Nature White Storm | Lancet III ×150 |
-| 27 | 光环：Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | 皮肤：Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | 皮肤：Nature White Miyuki | Ultra Core ×1,500 + Void Plate ×1 |
+| 25 | 光环：Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | 皮肤：Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | 光环：Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | 皮肤：Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | 尾焰：Twin | Chroma Archive | 300,000 信用点 |
-| 30 | 光环：Singularity | 皮肤：Nature White Wraith | Experimental Fusion Core ×2,000 + Chroma Archive |
+| 30 | 光环：Singularity + Listener Shard ×1 | 皮肤：Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2,000 + Chroma Archive + Listener Shard ×1 |
+
+## Void 物品 {#void-items}
+
+[Void-Forged](/wiki/06-Items/Resources.md#void-plate) 装备所需的五种稀有材料，会与格子的外观或容器一起发放，所有通道都有。付费通道从 11 级开始。各通道的合计如下：
+
+| 物品 | 免费通道 | 机库通道 | 星云通道 | 全部通道 |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- 四个高难度 [Void 合约](/wiki/03-Mechanics/Deep-Void.md)中的 Leviathan Hunt 和 False Lights 也各给 1 个 Void Plate。
+- 这里的任何东西都不能在拍卖行出售。
+- 它们是资源：领取后会怎样，见[重置](#the-wipe)。
 
 ## 重置 {#the-wipe}
 
 通行证随赛季结束。你在自己通道上已达到但未领取的奖励会在重置后发给你，系统聊天里会有一行提示。
 
 重置前领取的东西和同类的其他东西一样保留：外观、容器和增益时间保留；弹药、火箭和信用点保留到重置的[携带限额](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)和[上限](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps)为止。重置后发放的部分在此之外另行增加。
+
+**Void 物品是资源。** 重置前领取的会散放在你身上，而重置会删除散放的资源（[重置的内容](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)），除非它放在[运输储藏库](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)里或已装入永恒装备。没有领取的，会像其余奖励一样在重置后发给你，并归属新赛季。
 
 新赛季从 0 级开始，没有已购买的通道。
 
@@ -151,3 +169,4 @@
 - **需要两条付费通道都买吗？** 不需要。每条通道单独购买。
 - **加入得晚怎么办？** 之前开放的每周和赛季任务会一直开放到赛季结束。
 - **冬季活动包含在内吗？** 不包含。冬季活动有自己的奖励路线、价格和页面。
+- **Void 物品可以在拍卖行出售吗？** 不可以。格子或合约给的东西都不会上架。

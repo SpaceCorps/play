@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Auktion -->
 # Auktion {#auction}
 
@@ -164,6 +164,8 @@ Ein **Kaufauftrag** ist der Markt andersherum. Statt zu warten, bis ein Pilot ei
 ## Limits
 
 Jede Währung hat ein eigenes Tageslimit dafür, wie viel du verkaufen und wie viel du kaufen kannst, gezählt über die letzten 24 Stunden, und ein Limit dafür, was zwischen zwei Piloten fließt, damit ein zweiter Account kein schneller Weg ist, ein Vermögen zu verschieben. Credits und Thulium werden nie zusammengezählt: Wer für Thulium verkauft, verbraucht sein Thulium-Limit und sonst nichts. Das Verkaufsblatt warnt dich, wenn ein Verkauf dein Tageslimit fürs Verkaufen überschreiten würde, und wenn ein Kauf dein Tageslimit fürs Kaufen überschreiten würde, sagt der Markt es dir und sperrt **Kaufen für …**. Die Limits wachsen mit dem Level, und Premium ändert keines davon. Gewonnene Lose zählen nicht mit.
+
+Das Verkaufslimit ist ein **gleitendes Fenster**, kein Zurücksetzen zu einer festen Uhrzeit: Jeder Verkauf zählt ab dem Moment, in dem er stattfindet, 24 Stunden lang mit und fällt dann aus der Summe, und nur sein eigener Betrag kommt zurück. Die Auktion zeigt dir, wie viel davon du verbraucht hast: eine Plakette in der Kopfzeile der Seite, sofern die Seite breit genug dafür ist (was du verkauft hast und dein Limit, für die Währung, von der du mehr verbraucht hast; fahre darüber, um beide Währungen zu sehen und wann dein ältester Verkauf nicht mehr mitzählt) und eine Karte oben im Verkaufsblatt und im Verkauf an einen Kaufauftrag, für die Währung, in der du verkaufst. Ab 80 % des Limits wird sie gelb, am Limit rot. Ein Angebot, das mehr wert ist als dein ganzes Limit, wird abgelehnt. Ein Angebot, das das Limit überschreiten würde, ist erlaubt, kann sich aber erst verkaufen, wenn ältere Verkäufe nicht mehr mitzählen, und die Schaltfläche **Verkaufen** eines Verkaufs an einen Kaufauftrag wartet, wenn der Verkauf das Limit überschreiten würde. Einige Sorten, die Laser Optics VI und der Rocket Launcher V, lassen sich auf keinem Level verkaufen: Ihr Mindestpreis liegt über dem, was das höchste Level an einem Tag verkaufen kann, oder über dem, was zwischen zwei Piloten fließen kann. Sie bleiben in der Liste des Verkaufsblatts, ausgegraut, mit dem Grund: „Auf keinem Level verkäuflich“.
 
 Raketen in einem Angebot, in einem Los, das du anführst, und in deinem Frachtraum zählen alle zur größten Zahl einer Rakete, die du tragen darfst: Mit einem Angebot lässt sich nicht mehr tragen, als der Stapel des Shops erlaubt.
 

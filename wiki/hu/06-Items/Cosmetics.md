@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Kozmetika -->
 # Kozmetika {#cosmetics}
 
@@ -44,7 +44,7 @@ A [Króma-archívum](/wiki/06-Items/Containers.md#chroma-archive) bármelyik gy�
 
 ## Drónfestések {#drone-liveries}
 
-Minden kollekciónak van festése a drónjaid számára ugyanazokban a színekben, és a Master Drone egy kicsit világosabban viseli, mint a Slave Drone. A hangár Drónok nézetében a **Drónok festése** mező a **Mint a hajóm** lehetőséget kínálja, amely a hajód skinjének festését veszi át, vagy bármelyik kollekció festését, amelynek van skinje nálad. A **Saját drónok mutatása** és az **Ellenséges drónok mutatása** a Beállítások › Felület alatt továbbra is azt dönti el, mely drónokat látod.
+Minden kollekciónak van festése a drónjaid számára ugyanazokban a színekben, és a Master Drone és az Abyssal Drone egy kicsit világosabban viseli, mint a Slave Drone. A hangár Drónok nézetében a **Drónok festése** mező a **Mint a hajóm** lehetőséget kínálja, amely a hajód skinjének festését veszi át, vagy bármelyik kollekció festését, amelynek van skinje nálad. A **Saját drónok mutatása** és az **Ellenséges drónok mutatása** a Beállítások › Felület alatt továbbra is azt dönti el, mely drónokat látod.
 
 ## Aura és kipufogó {#aura-and-exhaust}
 

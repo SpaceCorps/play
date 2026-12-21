@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Objets spéciaux -->
 # Objets spéciaux {#special-items}
 
@@ -44,7 +44,7 @@ Termine **une amélioration du Skylab sur-le-champ** : choisissez le module en 
 
 ### Schematics
 
-Retire **24 heures à la recherche en cours**. S’il en reste **24 heures ou moins**, la recherche est **terminée** sur-le-champ ; s’il en reste plus, elle perd 24 heures et continue, et vous pouvez utiliser un autre Schematics dessus. 220 des 247 technologies du [Centre de recherche](/wiki/03-Mechanics/Research.md) demandent 24 heures ou moins : un Schematics les termine donc dès le départ. Les 27 autres demandent plus, 48 ou 72 heures pour la plupart et 96, 168 et 240 heures pour les Rocket Launcher III, IV et V, et exigent de 2 à 10 Schematics.
+Retire **24 heures à la recherche en cours**. S’il en reste **24 heures ou moins**, la recherche est **terminée** sur-le-champ ; s’il en reste plus, elle perd 24 heures et continue, et vous pouvez utiliser un autre Schematics dessus. 220 des 248 technologies du [Centre de recherche](/wiki/03-Mechanics/Research.md) demandent 24 heures ou moins : un Schematics les termine donc dès le départ. Les 28 autres demandent plus, 48 ou 72 heures pour la plupart et 96, 168 et 240 heures pour les Rocket Launcher III, IV et V, et exigent de 2 à 10 Schematics.
 
 - **Des heures de la technologie, pas de l’horloge.** Les 24 heures sont le temps de recherche propre à la technologie, celui de sa fiche. Le boost de Thulium fait avancer une recherche plus vite, mais ne change pas ce qu’une utilisation retire ; si un boost couvrirait la fin de la recherche, une utilisation fait donc gagner moins d’heures d’attente (à double vitesse, une journée de recherche vaut 12 heures d’attente). La confirmation indique ce que le compte à rebours affichera.
 - **La recherche continue comme avant.** Une recherche qui perd 24 heures garde sa place : le boost continue, la file n’est pas touchée et rien ne démarre derrière elle. Une recherche qui attend de la science attend toujours : Schematics donne du temps, pas du carburant.
@@ -77,7 +77,7 @@ Fait monter **une pièce d’équipement d’un rang de Forge**. Il **réussit t
 Saute **jusqu’à 30 minutes** de votre **file de production** : la file avance d’autant de travail, la tâche en cours se termine plus tôt et celles qui suivent démarrent plus tôt. S’il reste moins de 30 minutes dans toute la file, il saute ce qu’il y a.
 
 - **Les tâches qu’il termine ne peuvent plus être annulées.** Une tâche terminée ne s’annule pas, elle se récupère. La fiche liste ces tâches avant que vous confirmiez.
-- **Les améliorations sur place** (un Master Drone, un vaisseau transformé en [design](/wiki/03-Mechanics/Ship-Designs.md)) dont le Seal termine le temps sont achevées aussitôt.
+- **Les améliorations sur place** (un Master Drone ou un Abyssal Drone, un vaisseau transformé en [design](/wiki/03-Mechanics/Ship-Designs.md)) dont le Seal termine le temps sont achevées aussitôt.
 - **Annuler rembourse toujours.** Une tâche encore en attente que vous annulez retrouve tout son reçu, comme avant ; le Seal lui-même n’est pas rendu.
 - **Seulement la file de production.** Le Seal ne touche ni les travaux du Berceau de P.E.T., ni la recherche, ni les améliorations du Skylab, ni une expédition.
 - **Refusé** quand la file n’a rien en cours ni en attente.

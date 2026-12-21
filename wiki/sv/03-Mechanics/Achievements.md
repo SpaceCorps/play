@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aeaf5f25b4b77fbd -->
+<!-- wiki-i18n source: 8c2645a296dbe286 -->
 <!-- wiki-i18n title: Prestationer -->
 # Prestationer {#achievements}
 
@@ -83,7 +83,7 @@ De 66 prestationer som inte är dolda, per grupp. Där ett mål räknar något r
 | Stationsbyggare | Bygg 5 olika Skylab-moduler. | Vanlig |
 | Fullt utrustad | Bygg alla 16 Skylab-moduler. | Episk |
 | Lärd | Forska fram 50 tekniker. | Ovanlig |
-| Arkivarie | Forska fram alla 247 tekniker. | Legendarisk |
+| Arkivarie | Forska fram alla 248 tekniker. | Legendarisk |
 
 ### Flotta {#group-fleet}
 

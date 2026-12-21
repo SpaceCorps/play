@@ -28,7 +28,7 @@ This page has the whole technology tree with the time each technology takes, the
 
 <!-- research-centre:end -->
 
-**Schematics.** A [Schematics](/wiki/06-Items/Special-Items.md#schematics) takes 24 hours off the research that is running now: a research with 24 hours or less left is finished at once, and a longer one loses 24 hours and goes on (220 of the 247 technologies take 24 hours or less, so one finishes them from the start; the other 27 need 2 to 10). What the research cost was paid when it started and is not given back, the science the skipped time would have burned stays in your tank, and when the research is finished the next technology of your queue starts at once.
+**Schematics.** A [Schematics](/wiki/06-Items/Special-Items.md#schematics) takes 24 hours off the research that is running now: a research with 24 hours or less left is finished at once, and a longer one loses 24 hours and goes on (220 of the 248 technologies take 24 hours or less, so one finishes them from the start; the other 28 need 2 to 10). What the research cost was paid when it started and is not given back, the science the skipped time would have burned stays in your tank, and when the research is finished the next technology of your queue starts at once.
 
 **The laser amps and the last tier.** The Damage, Crit and Penetration Amps of tiers II to IV are researched crafts like the rest. Pilots who held or had queued amps when the amp families came received the technology of each of those amps and of the tiers below them. Thirteen technologies need a technology of another tree, the Dark Matter Plate's of the Resources tree, because the last tier of every upgrade chain asks for four plates and an Ancient Control Unit: the tier IV Damage, Crit and Penetration Amps, the tier IV Absorption and Capacity Shield Cells, the tier IV Impulse and Momentum Thrusters, the Heavy Shield Core, the Engine III, the Adaptive Core III, the Helios Beam, the Extra Slots CPU III and the Base CPU II. A pilot who researched one of them earlier keeps it, and needs the plate's technology to craft its plates. The tree below draws no arrow for it, but the table lists it and the card in the game names it ([Dark Matter and Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -124,13 +124,13 @@ The technologies at the top of the tree need Dark Matter as well. It comes from 
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- **10 Dark Matter** for each of the 43 technologies in the table below, on top of the science: plug it into the Research Centre (from your inventory, with your ship landed) before you start, and the research takes it when it starts.
+- **10 Dark Matter** for each of the 44 technologies in the table below, on top of the science: plug it into the Research Centre (from your inventory, with your ship landed) before you start, and the research takes it when it starts.
 - **The rule:** an item of rarity Epic or higher whose research takes 10 h or more. The N.I.K.E., which is how Dark Matter is made, never needs it.
 - **Drone formations** are outside the rule: every formation research asks Dark Matter, 5, 13 or 20 by strength, as the table shows.
 - **Hull Plating** is outside the rule too: its two researches ask more, 25 Dark Matter for a day of research and 40 for two days, as the table shows.
 - **Cancel a research** and the Dark Matter you plugged in for it comes back to the Centre. The progress and the science already burnt do not.
 - **A queue of them.** Nothing is paid when you queue, and each queued technology takes its own Dark Matter when it starts, so plug in the Dark Matter for the whole queue at once. The Add button fills the Research Centre up to what the queued technologies take in all (and the technology you picked, if it is not queued yet), however much the first one needs, and every queued technology shows whether the Dark Matter in the Centre covers it. A queue that stopped for lack of Dark Matter starts by itself the moment you add what was missing.
-- All of them together ask 684 Dark Matter.
+- All of them together ask 694 Dark Matter.
 
 | Technology | Rarity | Research time | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -191,6 +191,7 @@ The technologies at the top of the tree need Dark Matter as well. It comes from 
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Eternal | 1 d | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Eternal | 1 d | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | Eternal | 1 d | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | Eternal | 3 d | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eternal | 10 h | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eternal | 10 h | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Eternal | 10 h | 10 |
@@ -478,6 +479,7 @@ Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | r
 Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Abyssal Drone | drone, eternal | craft 230000000 Credits, 2300000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Master Drone, 1000 Ship Fragment, 280 Reinforced Hull Plate, 100 Power Core, 100 Dark Matter, 1 Flagship Log, 2 Listener Shard, 15 Void Plate, 4 Abyssal Core | /wiki/06-Items/Drones.md#available-drones
 Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
@@ -503,6 +505,7 @@ Void Plate => Engine IV
 Void Plate => Impulse Thruster V
 Void Plate => Momentum Thruster V
 Void Plate => Adaptive Core IV
+Void Plate => Abyssal Drone
 Abyssal Core => Abyssal Lance
 Abyssal Core => Void Aegis Core
 Abyssal Core => Capacity Shield Cell V
@@ -514,6 +517,7 @@ Abyssal Core => Engine IV
 Abyssal Core => Impulse Thruster V
 Abyssal Core => Momentum Thruster V
 Abyssal Core => Adaptive Core IV
+Abyssal Core => Abyssal Drone
 ```
 
 
@@ -721,6 +725,7 @@ The Pilot family of the Research view holds technologies that are not crafts: th
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86,400 | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86,400 | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 d | 86,400 | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Master Drone](/wiki/06-Items/Drones.md#available-drones), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3 d | 259,200 | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36,000 | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36,000 | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 h | 36,000 | 10 |
@@ -733,10 +738,10 @@ The classes, by research time:
 | A | 30 min to 1 h | 18 | 10 h | 36,000 | 0 |
 | B | 2 h to 6 h | 39 | 6 d 1 h | 515,200 | 0 |
 | C | 7 h to 10 h | 27 | 10 d 23 h | 886,000 | 135 |
-| D | 11 h to 10 d | 62 | 90 d 5 h | 7,437,600 | 549 |
-| All |  | 146 | 107 d 15 h | 8,874,800 | 684 |
+| D | 11 h to 10 d | 63 | 93 d 5 h | 7,696,800 | 559 |
+| All |  | 147 | 110 d 15 h | 9,134,000 | 694 |
 
-Researched one after another, the whole tree takes 107 d 15 h. With the boost on all the time it takes 53 d 19 h 30 min, which is 54 boosts and 270,000 Thulium; the science is the same.
+Researched one after another, the whole tree takes 110 d 15 h. With the boost on all the time it takes 55 d 7 h 30 min, which is 56 boosts and 280,000 Thulium; the science is the same.
 
 <!-- research-technologies:end -->
 

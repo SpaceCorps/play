@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: aeaf5f25b4b77fbd -->
+<!-- wiki-i18n source: 8c2645a296dbe286 -->
 <!-- wiki-i18n title: Eredmények -->
 # Eredmények {#achievements}
 
@@ -83,7 +83,7 @@ A 66 nem rejtett eredmény csoportonként. Ahol egy cél valamit számol, ott a 
 | Állomásépítő | Építs 5 különböző Skylab-modult. | Gyakori |
 | Teljes felszereltség | Építsd meg mind a 16 Skylab-modult. | Epikus |
 | Tudós | Fejezd be 50 technológia kutatását. | Szokatlan |
-| Levéltáros | Fejezd be mind a 247 technológia kutatását. | Legendás |
+| Levéltáros | Fejezd be mind a 248 technológia kutatását. | Legendás |
 
 ### Flotta {#group-fleet}
 

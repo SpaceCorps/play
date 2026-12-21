@@ -42,7 +42,7 @@ The [Chroma Archive](/wiki/06-Items/Containers.md#chroma-archive) can give every
 
 ## Drone liveries
 
-Every collection has a livery for your drones in the same colours, and a Master Drone wears a slightly lighter version of it than a Slave Drone. In the Hangar's Drones view the **Drone livery** box lets you pick **Match my ship**, which takes the livery of your ship's skin, or the livery of any collection you hold a skin of. **Show My Drones** and **Show Enemy Drones** in Settings › Interface still decide which drones you see.
+Every collection has a livery for your drones in the same colours, and a Master Drone or an Abyssal Drone wears a slightly lighter version of it than a Slave Drone. In the Hangar's Drones view the **Drone livery** box lets you pick **Match my ship**, which takes the livery of your ship's skin, or the livery of any collection you hold a skin of. **Show My Drones** and **Show Enemy Drones** in Settings › Interface still decide which drones you see.
 
 ## Aura and exhaust
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
+<!-- wiki-i18n source: f10681d48f6033ae -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -52,7 +52,7 @@ Açık kapı, yakınındaki herkesi götüren bir mekanizmadır; her pilotun tek
 - **Etkinleştirme.** **Dormant Keycard** taşıyan ve Seed'e 800 birim mesafe içindeki bir pilot kapıyı etkinleştirir ve **5.000 Thulium** öder.
 - **Geri sayım: 120 saniye.** Sunucuya kapıyı kimin açtığı bildirilir, sondan 30 saniye önce bir kez daha. Seed'in çevresindeki **1.500 birimlik** bir halka geçiş alanını gösterir.
 - **Dalgalar.** **12, 15, 24 ve 27** uzaylıdan oluşan (toplam 78) dört dalga, 0, 30, 60 ve 90. saniyelerde Threshold'un kenarından gelir: önce Slumbering Void ve Lurker, ikinci dalgadan itibaren Dormant Sentinel, sonuncuda Inert Mass da. Halkanın içindeki ve yakınındaki pilotları avlarlar, önce etkinleştireni. Rakipler de gelebilir: `DS-4` PvP'dir. Kapı geçtikten sonra da kalırlar: öldürülene kadar `DS-4`'te dururlar. Bir haritada en fazla **312** geçiş uzaylısı (dört tam geçiş) bulunur; yeni bir dalga bunu aşacaksa önce en eskiler karanlığa geri döner.
-- **Geçiş.** 0'da halkanın içindeki tüm canlı pilotlar birlikte `DV-1`'e geçer ve **Breach**'e iner. Yolcuların anahtar karta ihtiyacı yoktur ve hiçbir şey ödemezler; gizlenmiş gemiler de geçer. Görev eşyası taşıyan bir pilot geçemez.
+- **Geçiş.** 0'da halkanın içindeki tüm canlı pilotlar birlikte `DV-1`'e geçer ve **Breach**'e iner. Yolcuların anahtar karta ihtiyacı yoktur ve hiçbir şey ödemezler; gizlenmiş gemiler de geçer.
 - **Dinlenme.** Kapı yeniden etkinleştirilmeden önce **3 dakika** dinlenir.
 - **Dönüş ücretsizdir.** Last Light'ın ve Breach'in portalları seni tek başına kendi dünyanın Void Gate'ine götürür, normal bir portal atlaması gibi; Base CPU da Deep Void'de çalışır.
 - **Wipe.** Wipe'ta her Void Gate kendi Seed'ine çöker ve sonraki sezon onu yeniden inşa eder. Anahtar kartın, keşfettiğin harita, Kayıp Keşif Ekibi'n ve başarımların kalır.
@@ -200,7 +200,7 @@ Deep Void'in her uzaylısı karanlıkta yalnız bir pilot için tehlikelidir ve 
 - **Void Mite'lar** on ila otuzluk bulutlar hâlinde uçar, çoğunlukla Glow'dadır ve ışığa çekilirler: avlayabilecekleri en parlak pilota (bir işaret fişeği onları hiçbir yere çekmez ve hiçbir şeyden alıkoymaz). Karanlıkta uçmak seni kaybettirir (bir atış ışığını 5 saniyeliğine yeniden yakar), gerçek ışık da öyle; Void'in hiçbir uzaylısı oraya girmez. Geminize değen her Mite kalkanını, kalkan bitince de gövdeni emer; koca bir bulut korumasız bir gemiyi yok eder ve Mite'ların yediği gemi katilsiz ve puansız ölür. Tek başlarına zayıftırlar: büyük bir patlama ya da delici ateş bir bulutu temizler. **Bir patlama onları dağıtır**: aralarında patlayan bir alan roketi (bir Ember, bir Scatter ya da bir N.U.K.E.), eriştiği her Mite'ın 3 saniyeliğine geminizi bırakıp uçup gitmesini sağlar; geri döndüklerinde ısırık ilk, daha zayıf saniyelerinden yeniden başlar. Üzerinizde bir bulut varken kendinize ateşlenirse yine de kendi geminize patlamanın yarısına mal olur. Işığınızın gösterdiği bir bulut 1.500 birimin içine girdiğinde, karanlıkta uçma tuşuyla birlikte bir uyarı bunu size bir kez söyler.
 - **Shade'ler** pilot gibi görünür: gerçek bir geminin görünümü, mini haritada bir nokta ve gürültüden bir isim (`%`, `#`, `@`, `&` ve `?` arasından üç ila altı karakter), ve ışığı açık bir gemi gibi parlarlar. Bir pilotun adı harflerden, rakamlardan ve alt çizgilerden oluşur, asla gürültüden değil: onları böyle ayırt edersin. Bir Shade yaklaştığında ya da seni avladığında ne olduğunu gösterir, bir isabet de onu 20 saniyeliğine herkese gösterir; gerçek ışığa asla girmez. Ona gönderilen davetlere ve özel mesajlara, öyle bir pilot yokmuş gibi cevap verilir. Shade'ler Graveyard'ı ve Hollows'u dolaşır.
 - **Snuffer**'lar Fenerleri yer (yukarıya bak). **Canavar** dolu Korkuya gelir (yukarıya bak).
-- Yeni türlere ait **altı ganimet** vardır: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard ve Void Coordinates. Şimdilik koleksiyon eşyalarıdır: Müzayede'de satılamazlar ve henüz tarifleri yoktur. Bkz. [Kaynaklar](/wiki/06-Items/Resources.md).
+- Yeni türlere ait **altı ganimet** vardır: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard ve Void Coordinates. Müzayede'de satılamazlar. Void-Forged tarifleri bunlardan beşini ister (örneğin Flagship Log, Abyssal Drone için); tarifi olmayan tek hatıra eşya Void Coordinates'tir. Bkz. [Kaynaklar](/wiki/06-Items/Resources.md).
 
 Rehberin onlar hakkındaki satırları, senin rehberinde olduğu haliyle:
 
@@ -262,11 +262,27 @@ Static'in kaynağı: **Throat**'ta, yaşayan kristalin arkasında devasa bir kri
 
 Günde bir kez [Dormant sürüsü](/wiki/05-Swarms/Dormant-Swarm.md), yani bir Dormant Force ve iki Dormant Pulse, **Silent Expanse**'e gelir ve 90 dakika kalır; biri onunla savaştıysa yok edilene kadar kalır. Kimse duyurmaz ve hiçbir harita işaretlemez: onu karanlıkta bulursun. Dormant Swamp'ın sürüsüdür: vurulana kadar pasiftir, sonra vurulanın yakınındaki herkes katılır. Gemileri `DS-4`'te ne ödüyor ve düşürüyorsa onu öder ve düşürür, Deep Void'in gücünde. İlk ziyaret harita kurulduktan bir ila altı saat sonra gelir, bir sonraki bir öncekinin bitişinden yaklaşık bir gün sonra.
 
+### Bir patronu geri çağırmak {#calling-a-boss-back}
+
+Bir patronu tanıyorsan, ölüyken onu geri çağırabilirsin: [Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md)’ndeki kaydından, [Crystalys](/wiki/05-Swarms/Crystalys-Swarm.md), [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) ve [Dormant](/wiki/05-Swarms/Dormant-Swarm.md) sürüleri gibi. Leviathan, Drowned Flagship ve Listener çağrılabilir.
+
+- **Onu tanıman gerekir.** Patronu 5 kez tara (bir Organic Scanner II iki sayılır, yani 3 tarama yeter); kaydın **Geri çağır** bloğu sonra neyin eksik olduğunu listeler. `DV-1` üzerinde, güvenli bölgenin dışında uçuyor olmalısın.
+- **Her dünyada tek fiyat.** Hiçbir şey onu çarpmaz: Alpha, Beta veya Gamma pilotu aynı bedeli öder, hangarından ve cüzdanından.
+- **Çağrıdan 60 saniye sonra gelir**, kendi normal doğuşuyla, her zamanki sandığı, ödülü, hak kuralları ve Müze parçalarıyla. Yalnızca sen haberdar edilirsin: hiçbir harita duymaz. Bir çağrıdan sonra `DV-1` 5 dakika boyunca, üçünden hiçbiri için yeniden çağrılamaz.
+- **Kimsenin dokunmadığı bir patron 10 dakika sonra gider ve çağrının bedeli iade edilir.** Vurulmuş olan, yaşadığı sürece kalır ve 24 saat sonra gider; o zaman bedel iade edilmez, başka bir mürettebat onu öldürürse de edilmez, çünkü çağrı kullanılmıştır.
+- **Bazı çağrılar reddedilir.** Patron dışarıdayken, ona ait bir çağrı sürerken ve dakika içinde kendiliğinden geri gelecekken: zaten gelecek bir patron için kimse ödeme yapmaz.
+
+| Patron | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Kredi | Thulium |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Leviathan | 25.270 | 25.270 | 320 | 8 | 33.697.500 | 67.395 |
+| Drowned Flagship | 10.190 | 10.190 | 260 | 3 | 16.880.000 | 33.760 |
+| Listener | 44.860 | 44.860 | 380 | yok | 50.436.000 | 100.872 |
+
 ## Kayıp Keşif Ekibi {#the-lost-expedition}
 
 Deep Void'in görev zinciri; her seferinde bir adım ve her biri hayatında bir kez (wipe onu almaz). İlk iki adımı, *Kayıt* ve *Birini Yak*, Breach'te Davidski verir; gerisini Last Light'taki **Void Control** verir. Davidski'ninkilerden sonraki her adım bir Dark Matter Plate öder; bir patronun ölümüyle biten üç adım (*Uzun Yüzüş*, *Boğulanlar* ve *Son Kayıt*) ise iki öder. Adımlar ve ödemeleri [Görevler](/wiki/03-Mechanics/Quests.md#lost-expedition-table) tablosundadır.
 
-**Void kontratları.** *First Light*'ı teslim aldıktan sonra Void Control her gün üç kontrat daha asar, bütün pilotlar için aynı: biri kolay, biri orta, biri zor, on dörtten seçilir (belli sayıda Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler ya da Deep Mass avlamak, Fenerler yakmak, uzun bir devriye uçuşu yapmak ya da bir Leviathan yok edişine katılmak). Görevler gibi al, yap ve teslim al; bitirmediğin şey gün 00:00 UTC'de dönünce kaybolur. Seri yoktur. Her biri bir adımın dörtte birini öder ve Deep Void'de yapılan iş için teslim, **kendi dünyanın** çarpanıyla ödenir (Alpha ×1, Beta ×2, Gamma ×3): günün üçü, güçlendiriciler öncesi, Alpha'da 1.192.500 Credits ve 8.925 Thulium öder, Beta'da bunun iki katını, Gamma'da üç katını, artı 38 Karanlık Madde. Yalnızca zor kontrat bir Dark Matter Plate ekler.
+**Void kontratları.** *First Light*'ı teslim aldıktan sonra Void Control her gün üç kontrat daha asar, bütün pilotlar için aynı: biri kolay, biri orta, biri zor, on dörtten seçilir (belli sayıda Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler ya da Deep Mass avlamak, Fenerler yakmak, uzun bir devriye uçuşu yapmak ya da bir Leviathan yok edişine katılmak). Görevler gibi al, yap ve teslim al; bitirmediğin şey gün 00:00 UTC'de dönünce kaybolur. Seri yoktur. Her biri bir adımın dörtte birini öder ve Deep Void'de yapılan iş için teslim, **kendi dünyanın** çarpanıyla ödenir (Alpha ×1, Beta ×2, Gamma ×3): günün üçü, güçlendiriciler öncesi, Alpha'da 1.192.500 Credits ve 8.925 Thulium öder, Beta'da bunun iki katını, Gamma'da üç katını, artı 38 Karanlık Madde. Yalnızca zor kontrat bir Dark Matter Plate ekler. Zor kontratın dört satırından ikisi, Leviathan Hunt ve False Lights, ayrıca bir Void Plate ekler (Açık Artırma’da asla satılmaz).
 
 ## Bilmekte fayda var {#good-to-know}
 

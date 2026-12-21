@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7a4a6e85a200042e -->
+<!-- wiki-i18n source: 333893c071e1675e -->
 <!-- wiki-i18n title: Araştırma -->
 # Araştırma {#research}
 
@@ -30,7 +30,7 @@ Bu sayfada teknoloji ağacının tamamı, her teknolojinin süresi, her kaynağ�
 
 <!-- research-centre:end -->
 
-**Schematics.** Bir [Schematics](/wiki/06-Items/Special-Items.md#schematics), süren araştırmadan 24 saat götürür: geriye 24 saat ya da daha azı kalmışsa araştırma hemen biter, daha uzun olan 24 saat kaybeder ve sürer (247 teknolojiden 220’si 24 saat ya da daha kısa sürer, bu yüzden biri onları baştan bitirir; diğer 27’sı 2 ila 10 tane ister). Araştırmanın maliyeti başlarken ödenmişti ve geri verilmez, atlanan sürenin yakacağı bilim puanı tankında kalır ve araştırma bitince kuyruğundaki sıradaki teknoloji hemen başlar.
+**Schematics.** Bir [Schematics](/wiki/06-Items/Special-Items.md#schematics), süren araştırmadan 24 saat götürür: geriye 24 saat ya da daha azı kalmışsa araştırma hemen biter, daha uzun olan 24 saat kaybeder ve sürer (248 teknolojiden 220’si 24 saat ya da daha kısa sürer, bu yüzden biri onları baştan bitirir; diğer 28’sı 2 ila 10 tane ister). Araştırmanın maliyeti başlarken ödenmişti ve geri verilmez, atlanan sürenin yakacağı bilim puanı tankında kalır ve araştırma bitince kuyruğundaki sıradaki teknoloji hemen başlar.
 
 **Lazer amfileri ve son kademe.** II ile IV arasındaki kademelerin Damage Amp, Crit Amp ve Penetration Amp eşyaları da diğerleri gibi araştırılan üretimlerdir. Amfi serileri oyuna geldiğinde amfilere sahip olan ya da onları kuyruğa almış olan pilotlar, bu amfilerin her birinin ve altındaki kademelerin teknolojisini aldı. On üç teknoloji başka bir ağacın teknolojisini, Kaynaklar ağacındaki Dark Matter Plate teknolojisini gerektirir, çünkü her yükseltme zincirinin son kademesi dört plaka ve bir Ancient Control Unit ister: IV. kademe Damage Amp, Crit Amp ve Penetration Amp, IV. kademe Absorption Shield Cell ve Capacity Shield Cell, IV. kademe Impulse Thruster ve Momentum Thruster, Heavy Shield Core, Engine III, Adaptive Core III, Helios Beam, Extra Slots CPU III ve Base CPU II. Bunlardan birini daha önce araştırmış bir pilot onu korur ve plakalarını üretmek için plakanın teknolojisine ihtiyaç duyar. Aşağıdaki ağaç bunun için ok çizmez, ama tablo onu listeler ve oyundaki kart onu adıyla anar ([Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -126,13 +126,13 @@ Ağacın tepesindeki teknolojiler ayrıca Dark Matter ister. Dark Matter [kara d
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- Aşağıdaki tablodaki 43 teknolojinin her biri için, bilim puanının üstüne **10 Dark Matter**: başlamadan önce Araştırma Merkezi’ne ekle (envanterinden, gemin park halindeyken); araştırma başladığında onu alır.
+- Aşağıdaki tablodaki 44 teknolojinin her biri için, bilim puanının üstüne **10 Dark Matter**: başlamadan önce Araştırma Merkezi’ne ekle (envanterinden, gemin park halindeyken); araştırma başladığında onu alır.
 - **Kural:** nadirliği Destansı ya da daha yüksek olan ve araştırması 10 sa ya da daha uzun süren eşya. Dark Matter üretiminin yolu olan N.I.K.E. buna hiç ihtiyaç duymaz.
 - **Dron formasyonları** kuralın dışındadır: her formasyon araştırması, tablonun gösterdiği gibi güce göre 5, 13 ya da 20 Dark Matter ister.
 - **Gövde Kaplaması** da kuralın dışındadır: iki araştırması daha fazlasını ister; tablonun gösterdiği gibi bir günlük araştırma için 25, iki gün için 40 Dark Matter.
 - **Bir araştırmayı iptal edersen** onun için eklediğin Dark Matter Araştırma Merkezi’ne geri döner. İlerleme ve şimdiye kadar yakılan bilim puanı geri dönmez.
 - **Kuyruğun tamamı.** Sıraya alırken bir şey ödenmez ve kuyruktaki her teknoloji kendi Dark Matter’ını başlarken alır; bu yüzden tüm kuyruğun Dark Matter’ını tek seferde ekle. **Ekle** düğmesi Araştırma Merkezi’ni, kuyruktaki teknolojilerin toplamda alacağı miktara (ve henüz kuyrukta değilse seçtiğin teknolojiye) kadar doldurur; ilkinin ne kadar istediği önemli değildir. Kuyruktaki her teknoloji, Merkez’deki Dark Matter’ın ona yetip yetmediğini gösterir. Dark Matter yetmediği için duran bir kuyruk, eksik kalanı eklediğin anda kendiliğinden başlar.
-- Hepsi birlikte 684 Dark Matter ister.
+- Hepsi birlikte 694 Dark Matter ister.
 
 | Teknoloji | Nadirlik | Araştırma süresi | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -193,6 +193,7 @@ Ağacın tepesindeki teknolojiler ayrıca Dark Matter ister. Dark Matter [kara d
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Ebedi | 1 g | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Ebedi | 1 g | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | Ebedi | 1 g | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | Ebedi | 3 g | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Ebedi | 10 sa | 10 |
@@ -480,6 +481,7 @@ Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | r
 Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Abyssal Drone | drone, eternal | craft 230000000 Credits, 2300000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Master Drone, 1000 Ship Fragment, 280 Reinforced Hull Plate, 100 Power Core, 100 Dark Matter, 1 Flagship Log, 2 Listener Shard, 15 Void Plate, 4 Abyssal Core | /wiki/06-Items/Drones.md#available-drones
 Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
@@ -505,6 +507,7 @@ Void Plate => Engine IV
 Void Plate => Impulse Thruster V
 Void Plate => Momentum Thruster V
 Void Plate => Adaptive Core IV
+Void Plate => Abyssal Drone
 Abyssal Core => Abyssal Lance
 Abyssal Core => Void Aegis Core
 Abyssal Core => Capacity Shield Cell V
@@ -516,6 +519,7 @@ Abyssal Core => Engine IV
 Abyssal Core => Impulse Thruster V
 Abyssal Core => Momentum Thruster V
 Abyssal Core => Adaptive Core IV
+Abyssal Core => Abyssal Drone
 ```
 
 
@@ -723,6 +727,7 @@ Araştırma görünümünün Pilot grubunda, üretim olmayan teknolojiler vardı
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 g | 86.400 | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Master Drone](/wiki/06-Items/Drones.md#available-drones), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3 g | 259.200 | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 sa | 36.000 | 10 |
@@ -735,10 +740,10 @@ Sınıflar, araştırma süresine göre:
 | A | 30 dk – 1 sa | 18 | 10 sa | 36.000 | 0 |
 | B | 2 sa – 6 sa | 39 | 6 g 1 sa | 515.200 | 0 |
 | C | 7 sa – 10 sa | 27 | 10 g 23 sa | 886.000 | 135 |
-| D | 11 sa – 10 g | 62 | 90 g 5 sa | 7.437.600 | 549 |
-| Tümü |  | 146 | 107 g 15 sa | 8.874.800 | 684 |
+| D | 11 sa – 10 g | 63 | 93 g 5 sa | 7.696.800 | 559 |
+| Tümü |  | 147 | 110 g 15 sa | 9.134.000 | 694 |
 
-Art arda araştırılırsa tüm ağaç 107 g 15 sa sürer. Hızlandırma her zaman açıkken 53 g 19 sa 30 dk sürer, bu da 54 hızlandırma ve 270.000 Thulium eder; bilim puanı aynıdır.
+Art arda araştırılırsa tüm ağaç 110 g 15 sa sürer. Hızlandırma her zaman açıkken 55 g 7 sa 30 dk sürer, bu da 56 hızlandırma ve 280.000 Thulium eder; bilim puanı aynıdır.
 
 <!-- research-technologies:end -->
 

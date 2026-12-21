@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
+<!-- wiki-i18n source: f10681d48f6033ae -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -52,7 +52,7 @@
 - **启动。** 持有 **Dormant Keycard** 的飞行员在距离 Seed 800 单位以内启动大门，并支付 **5,000 Thulium**。
 - **倒计时：120 秒。** 全服会得知是谁开启了大门，结束前 30 秒会再通知一次。Seed 周围 **1,500 单位**的环标出穿越范围。
 - **波次。** 四波分别为 **12、15、24、27** 个外星人（共 78 个），在第 0、30、60、90 秒从 Threshold 边缘出现：先是 Slumbering Void 和 Lurker，从第二波起加入 Dormant Sentinel，最后一波还有 Inert Mass。它们猎杀环内和附近的飞行员，首先是启动者。对手也可能赶来：`DS-4` 是 PvP 区域。大门完成穿越后它们仍会留下：在 `DS-4` 上，直到被击杀。一张地图上最多有 **312** 个穿越外星人（四次完整穿越）；当新一波会超出这个数目时，最老的先回到黑暗中。
-- **穿越。** 倒计时到 0 时，环内所有存活的飞行员一起穿越到 `DV-1`，抵达 **Breach**。同行者不需要钥匙卡，也不用付钱；隐形的飞船也会一起穿越。携带任务物品的飞行员无法穿越。
+- **穿越。** 倒计时到 0 时，环内所有存活的飞行员一起穿越到 `DV-1`，抵达 **Breach**。同行者不需要钥匙卡，也不用付钱；隐形的飞船也会一起穿越。
 - **休息。** 大门要休息 **3 分钟**后才能再次启动。
 - **回程免费。** Last Light 和 Breach 的传送门会像普通传送门跳跃一样，把你一个人送回你自己世界的 Void Gate；Base CPU 在 Deep Void 中同样有效。
 - **重置。** 重置时，每座 Void Gate 都会坍缩进它的 Seed，下个赛季重新建造。你的钥匙卡、已探索的地图、失落的远征队和成就都会保留。
@@ -200,7 +200,7 @@ Deep Void 的每一种外星人在黑暗中对独行的飞行员都是威胁，�
 - **Void Mite** 以十到三十只为一群飞行，主要在 Glow，被光吸引：它们可以猎杀的最亮的飞行员（照明弹不会把它们引向任何地方，也拦不住它们）。关灯飞行会让它们丢失你（开火会让你的光重新亮起 5 秒），进入真正的光也一样，没有 Void 外星人会进入那里。每只碰到你飞船的 Mite 会吸走你的护盾，护盾耗尽后吸走你的船体；整群能摧毁一艘没有防护的飞船，被 Mite 吃掉的飞船会在没有击杀者、没有记功的情况下死亡。单只很弱：一次大爆炸或穿透火力就能清掉一群。 **爆炸能把它们打散**：范围火箭（Ember、Scatter 或 N.U.K.E.）在它们之间爆炸时，被波及的每只 Mite 会松开你的飞船并飞开 3 秒；它们回来后，啃咬会从最初较弱的几秒重新开始。云团缠着你时朝自己发射，你自己的飞船仍会承受一半的爆炸伤害。当你的光照出的云团进入 1,500 单位以内时，会提醒你一次，并带上关灯的按键。
 - **Shade** 看起来像飞行员：真实飞船的外观、小地图上的一个点，以及由噪声组成的名字（`%`、`#`、`@`、`&` 和 `?` 中的三到六个），并且像开着灯的飞船一样发光。飞行员的名字由字母、数字和下划线组成，绝不会是噪声：你就是这样分辨它们的。Shade 在你靠近或它猎杀你时会显出原形，一次命中会让所有人看到它 20 秒；它从不进入真正的光。发给它的邀请和私信，得到的回应就像没有这个飞行员一样。Shade 在 Graveyard 和 Hollows 出没。
 - **Snuffer** 会吃掉提灯（见上文）。**怪物**会在恐惧满格时到来（见上文）。
-- 新的种类有**六种掉落物**：Revenant Ash、Mite Swarm Core、Shade Mask、Flagship Log、Listener Shard 和 Void Coordinates。目前它们是收藏品：不能在拍卖行出售，也还没有配方。见[资源](/wiki/06-Items/Resources.md)。
+- 新的种类有**六种掉落物**：Revenant Ash、Mite Swarm Core、Shade Mask、Flagship Log、Listener Shard 和 Void Coordinates。它们不能在拍卖行出售。Void-Forged 配方需要其中五种（例如 Flagship Log 用于 Abyssal Drone）；只有 Void Coordinates 仍是没有配方的纪念品。见[资源](/wiki/06-Items/Resources.md)。
 
 指南中关于它们的条目，按你的指南所记录的显示：
 
@@ -262,11 +262,27 @@ Static 的源头：**Throat** 里一只巨大的水晶耳朵，藏在活水晶�
 
 每天一次，[Dormant 虫群](/wiki/05-Swarms/Dormant-Swarm.md)（一个 Dormant Force 和它的两个 Dormant Pulse）会来到 **Silent Expanse**，停留 90 分钟；如果有人与它交战，则会一直停留到被摧毁。没有人会宣布，任何地图上也没有标记：你要在黑暗中找到它。它是 Dormant Swamp 的虫群：被击中之前保持被动，被击中后，被击中者附近的一切都会加入。它的飞船支付和掉落的东西与在 `DS-4` 相同，强度是 Deep Void 的。第一次来访在地图建成后一到六小时，下一次在上一次结束约一天后。
 
+### 召回首领 {#calling-a-boss-back}
+
+认识一个首领后，它死亡期间你可以从[旅行者指南](/wiki/03-Mechanics/Travelers-Guide.md)中它的条目召回它，和 [Crystalys](/wiki/05-Swarms/Crystalys-Swarm.md)、[Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md)、[Dormant](/wiki/05-Swarms/Dormant-Swarm.md) 虫群一样。Leviathan、Drowned Flagship 和 Listener 都可以召回。
+
+- **你必须认识它。** 扫描该首领 5 次（Organic Scanner II 算两次，所以 3 次即可）；条目中的**召回**块会列出还缺什么。你必须在 `DV-1` 上飞行，且不在安全区内。
+- **所有世界同一价格。** 没有任何倍率：Alpha、Beta 或 Gamma 的飞行员付的一样，从机库和钱包中扣除。
+- **召回 60 秒后到来**，按它自己的刷新方式出现，掉落箱、报酬、归属规则和博物馆部件都与平时相同。只有你会收到通知，没有任何地图会听到。召回之后，`DV-1` 在 5 分钟内不能再次召回，三个首领都一样。
+- **无人触碰的首领会在 10 分钟后离开，召回费用会退还。** 被击中过的首领只要活着就会留下，并在 24 小时后离开，此时费用不退还；被别的机组击杀同样不退还，因为召回已被使用。
+- **有些召回会被拒绝。** 首领在场时、它的召回正在进行时，以及它在一分钟内会自行回来时：没有人会为一个本来就要来的首领付费。
+
+| 首领 | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | 信用点 | Thulium |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Leviathan | 25,270 | 25,270 | 320 | 8 | 33,697,500 | 67,395 |
+| Drowned Flagship | 10,190 | 10,190 | 260 | 3 | 16,880,000 | 33,760 |
+| Listener | 44,860 | 44,860 | 380 | 无 | 50,436,000 | 100,872 |
+
 ## 失落的远征队 {#the-lost-expedition}
 
 Deep Void 的任务链，一次一步，每一步一生只有一次（重置不会夺走它）。前两步 *录像* 和 *点亮一盏* 由 Davidski 在 Breach 发布；其余由 Last Light 的 **Void Control** 发布。Davidski 的步骤之后，每一步都会支付一块 Dark Matter Plate，其中以击杀首领结束的三步（*漫长的游弋*、*溺亡者*、*最后的日志*）支付两块。各步骤及报酬见[任务](/wiki/03-Mechanics/Quests.md#lost-expedition-table)表格。
 
-**Void 合约。** 领取了 *First Light* 之后，Void Control 每天还会张贴三份合约，所有飞行员都一样：一份简单、一份中等、一份困难，从十四份中选出（猎杀一定数量的 Void、Lurker、Snuffer、Revenant、Mite、Shade、Angler 或 Deep Mass，点亮提灯，飞一段长巡逻，或参与击杀 Leviathan）。像任务一样接取、完成和领取；没完成的会在每天 00:00 UTC 换日时消失。没有连续奖励。每份支付一个步骤的四分之一，在 Deep Void 完成的工作按**你自己世界**的倍率支付（Alpha ×1，Beta ×2，Gamma ×3）：一天的三份在加成之前，在 Alpha 支付 1,192,500 Credits 和 8,925 Thulium，在 Beta 是两倍，在 Gamma 是三倍，另加 38 暗物质。只有困难合约会额外加一块 Dark Matter Plate。
+**Void 合约。** 领取了 *First Light* 之后，Void Control 每天还会张贴三份合约，所有飞行员都一样：一份简单、一份中等、一份困难，从十四份中选出（猎杀一定数量的 Void、Lurker、Snuffer、Revenant、Mite、Shade、Angler 或 Deep Mass，点亮提灯，飞一段长巡逻，或参与击杀 Leviathan）。像任务一样接取、完成和领取；没完成的会在每天 00:00 UTC 换日时消失。没有连续奖励。每份支付一个步骤的四分之一，在 Deep Void 完成的工作按**你自己世界**的倍率支付（Alpha ×1，Beta ×2，Gamma ×3）：一天的三份在加成之前，在 Alpha 支付 1,192,500 Credits 和 8,925 Thulium，在 Beta 是两倍，在 Gamma 是三倍，另加 38 暗物质。只有困难合约会额外加一块 Dark Matter Plate。高难度合约的四种之中，Leviathan Hunt 和 False Lights 还会再给 1 个 Void Plate（不能在拍卖行出售）。
 
 ## 小贴士 {#good-to-know}
 

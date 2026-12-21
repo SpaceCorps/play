@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Libro de recetas -->
 # Libro de recetas y builds {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Ves lo que entra antes de que se guarde nada, y el juego te dice exactamente lo 
 Quince builds están listos para usar: tres fases del juego, **Inicio**, **Medio** y **Final**, con cinco tipos en cada una. **Farmeo** consigue más bajas por lo que cuesta, **Defensa** tiene el escudo más grande y la regeneración más rápida, **Ataque** el mayor daño y la mayor penetración, **Situacional** elige sus combates con camuflaje, saltos y velocidad, y **Tanque** tiene el casco y el escudo más altos juntos. Un build inicial no se puede cambiar: **Editar una copia** lo abre como tu propio borrador, y **Añadir a Mis builds** lo guarda tal cual. Cada fila muestra su Valor en pocos caracteres, calculado a partir de las recetas mientras miras; abre un build inicial para ver sus estadísticas y su coste.
 
 Cuando la actualización PvP está abierta, se suman tres cosas a la página. **Equipar** monta en la nave que pilotas lo que tienes de un build: primero una hoja muestra qué se monta, qué se quita, qué se queda fuera y qué te falta (su precio está en la tarjeta de **Coste**), y solo su botón cambia tu nave. **Guardar como equipamiento** guarda como equipamiento los objetos que tienes de un build, y los bloquea; y en la barra de equipamientos del hangar, **Exportar como build** escribe un equipamiento en **Mis builds**. En cada rango de poder (temprano, medio y tardío) un build inicial lleva la marca **Inicio PvP**: es el que más poder tiene de su rango. Los archivos de build tienen una segunda versión que también lleva un modo, el nivel de la Forja, el nivel de drones, boosters, mascota y aspecto; los archivos de la primera versión se siguen abriendo.
+
+Un build de **Mis builds** también puede guardar una **disposición de módulos**: dónde están los módulos de tu nave en la cuadrícula de la familia de casco del build. **Tomar de mi cuadrícula** lee los módulos que están ahí ahora, **Quitar disposición** los descarta y **Equipar** los vuelve a poner donde estaban, con los módulos que posees, sueltos o ya en esa cuadrícula. Un módulo que no tienes aparece en la lista como faltante, una celda que aún no has abierto se omite y se anota en la lista, y los módulos que la disposición no nombra vuelven al inventario, así que no se pierde nada de lo que posees. La disposición no cambia las estadísticas ni la potencia de un build, y el Entrenamiento se juega con tu propia cuadrícula. Los builds iniciales no tienen ninguna, y si das a un build una nave de otra familia de casco, se quita.
 
 ### Editar {#edit}
 

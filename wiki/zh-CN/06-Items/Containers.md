@@ -43,9 +43,9 @@ Chroma Archive 也可以从[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)�
 | 容器 | 里面有什么 | 适合 | 重置时关闭 | 保底 | 最稀有的奖励 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **标本库 (Specimen Vault)** | 什么都有一点：信用点、Thulium、弹药、火箭、装备、板材、Dark Matter、增益和颜色 | 任何飞行员 | 从赛季第 30 天起 | 10 次开启内必出 稀有 或更高等级的奖励 | 30 Day Premium Voucher：0.020% |
-| **铸造坩埚 (Foundry Crucible)** | 弹药、火箭、激光、增幅器、护盾电池、推进器和装备，以及 5 艘飞船 | 等级 5 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 飞船：Wraith; Rocket Launcher II：各 0.020% |
+| **铸造坩埚 (Foundry Crucible)** | 弹药、火箭、激光、增幅器、护盾电池、推进器、装备、Void Alloy，以及 5 艘飞船 | 等级 5 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 飞船：Wraith; Rocket Launcher II; 20 × Void Alloy：各 0.020% |
 | **色彩档案库 (Chroma Archive)** | 只有外观：皮肤、颜色、尾焰效果和光环 | 任何飞行员 | 保持开放 | 12 次开启内必出 史诗 或更高等级的奖励 | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity：各 0.286% |
-| **勘测罐 (Survey Canister)** | Skylab 矿石、板材、Dark Matter、Cluster Chunks 和 Thulium | Skylab 核心 10 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 32 × Dark Matter Plate; 50,000 Thulium：各 0.150% |
+| **勘测罐 (Survey Canister)** | Skylab 矿石、板材、Dark Matter、Deep Void 材料、Cluster Chunks 和 Thulium | Skylab 核心 10 及以上 | 从赛季第 30 天起 | 8 次开启内必出 稀有 或更高等级的奖励 | 6 × Void Plate：0.020% |
 | **试剂架 (Reagent Rack)** | 增益、EMP Charges、Energetic Walls 和弹药 | 等级 4 及以上 | 从赛季第 30 天起 | 10 次开启内必出 稀有 或更高等级的奖励 | 30 Day Premium Voucher：0.020% |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Chroma Archive 也可以从[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)�
 | 优秀 | 30.000% | 7 |
 | 稀有 | 16.000% | 6 |
 | 史诗 | 6.500% | 7 |
-| 神话 | 2.200% | 7 |
-| 传说 | 0.300% | 3 |
+| 神话 | 2.200% | 8 |
+| 传说 | 0.300% | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Chroma Archive 也可以从[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)�
 | 史诗 | 飞船：Storm | 0.050% |
 | 史诗 | 飞船：Ironclad | 0.050% |
 | 史诗 | Laser Optics I | 0.400% |
-| 神话 | Helios Beam | 0.517% |
-| 神话 | **一个 IV 阶电池或推进器**: 4 选 1，概率相同：Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
-| 神话 | **一个 IV 阶增幅器**: 3 选 1，概率相同：Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
-| 神话 | Cloaking CPU L | 0.345% |
+| 神话 | Helios Beam | 0.476% |
+| 神话 | **一个 IV 阶电池或推进器**: 4 选 1，概率相同：Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.556% |
+| 神话 | **一个 IV 阶增幅器**: 3 选 1，概率相同：Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.381% |
+| 神话 | Cloaking CPU L | 0.317% |
 | 神话 | 飞船：Wraith | 0.020% |
 | 神话 | Laser Optics II | 0.150% |
 | 神话 | Auto-Rocket CPU | 0.150% |
-| 传说 | **Helios 军械库**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
-| 传说 | 50,000 Thulium | 0.140% |
+| 神话 | 6 × Void Alloy | 0.150% |
+| 传说 | **Helios 军械库**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.130% |
+| 传说 | 50,000 Thulium | 0.130% |
 | 传说 | Rocket Launcher II | 0.020% |
+| 传说 | 20 × Void Alloy | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ Chroma Archive 也可以从[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)�
 | 普通 | 45.000% | 8 |
 | 优秀 | 30.000% | 7 |
 | 稀有 | 16.000% | 6 |
-| 史诗 | 6.500% | 5 |
-| 神话 | 2.200% | 3 |
-| 传说 | 0.300% | 2 |
+| 史诗 | 6.500% | 7 |
+| 神话 | 2.200% | 4 |
+| 传说 | 0.300% | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ Chroma Archive 也可以从[赛季通行证](/wiki/03-Mechanics/Season-Pass.md)�
 | 稀有 | 1,230 × Orvium（进入 Skylab） | 2.500% |
 | 稀有 | 2 × Legendary Cluster Chunk | 1.500% |
 | 稀有 | 3,500 Thulium | 3.000% |
-| 史诗 | 45 × Dark Matter | 1.500% |
-| 史诗 | 39 × Orvium Reinforced Plate | 1.200% |
-| 史诗 | **混合板材箱**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.200% |
-| 史诗 | 9,000 Thulium | 1.500% |
-| 史诗 | 6 × Dark Matter Plate | 1.100% |
-| 神话 | 13 × Dark Matter Plate | 0.900% |
-| 神话 | 20,000 Thulium | 0.800% |
-| 神话 | 100 × Dark Matter | 0.500% |
-| 传说 | 32 × Dark Matter Plate | 0.150% |
-| 传说 | 50,000 Thulium | 0.150% |
+| 史诗 | 45 × Dark Matter | 1.454% |
+| 史诗 | 39 × Orvium Reinforced Plate | 1.163% |
+| 史诗 | **混合板材箱**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.163% |
+| 史诗 | 9,000 Thulium | 1.454% |
+| 史诗 | 6 × Dark Matter Plate | 1.066% |
+| 史诗 | 20 × Revenant Ash | 0.120% |
+| 史诗 | 4 × Mite Swarm Core | 0.080% |
+| 神话 | 13 × Dark Matter Plate | 0.839% |
+| 神话 | 20,000 Thulium | 0.745% |
+| 神话 | 100 × Dark Matter | 0.466% |
+| 神话 | Void Plate | 0.150% |
+| 传说 | 32 × Dark Matter Plate | 0.140% |
+| 传说 | 50,000 Thulium | 0.140% |
+| 传说 | 6 × Void Plate | 0.020% |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **表的版本**：4
-- **表的哈希（前 12 个字符）**：`b73bb815820e`
+- **表的版本**：5
+- **表的哈希（前 12 个字符）**：`cded91de37fe`
 
 更改内容：
 
+- 版本 5：Deep Void 材料加入了两种容器。勘测罐：Revenant Ash（20 个，120 份）和 Mite Swarm Core（4 个，80 份）加入史诗等级，1 个 Void Plate（150 份）加入神话等级，6 个 Void Plate 的一堆（20 份）加入传说等级。铸造坩埚：Void Alloy 加入神话等级（6 个，150 份）和传说等级（20 个，20 份）。份数以 100,000 为总数。这些等级的其他条目按比例让出了新条目占用的份数（飞船、Laser Optics I 和 II、Auto-Rocket CPU 和 Rocket Launcher II 保留了各自的份数），因此任何等级的概率和飞船概率都没有变化，容器的平均产出也保持在此前的百分之零点五以内。本页的表格是没有活动进行时这一版的抽取。
 - 版本 4：色彩档案库：七种冬季外观（Santa 和 Evergreen 系列、Frost、Holly 和 Pine 颜色、Candy 尾焰效果以及 Flurry 光环）只会在冬季活动进行期间掉落；没有活动进行时，抽取与第 3 版完全相同，本页的所有表格都是这种抽取。活动进行期间，优秀等级的外观由 14 种变为 17 种，稀有等级由 8 种变为 10 种，史诗等级由 12 种变为 14 种，因此每一种都稍微少见一些；各等级本身的概率不变。活动任务给出的色彩档案库与其他档案库是同样的箱子：无论来源如何，活动进行期间冬季外观都在其中。
 - 版本 3：新奖品。铸造坩埚：Laser Optics I（400 份）、Laser Optics II（150）、Auto-Rocket CPU（150）和 Rocket Launcher II（20）。标本库和试剂架：Echo Shard、Lattice Shard 和 Heartshard 的条目，以及 1 Day Premium Voucher、7 Day Premium Voucher 和 30 Day Premium Voucher（各 250、60、20 份）。色彩档案库：四个黑洞光环加入神话外观。份数以 100,000 为总数。同一等级的其他条目按比例让出了新条目占用的份数，因此任何等级的概率和飞船概率都没有变化。
 - 版本 2：勘测罐：四个普通奖励的数量变少了。Reinforced Hull Plate 从 1,300 个减到 100 个，Ship Fragment 从 9,000 个减到 1,000 个，Power Core 从 450 个减到 20 个，Regular Cluster Chunk 从 4 个减到 2 个。任何奖励和等级的几率都没有改变。

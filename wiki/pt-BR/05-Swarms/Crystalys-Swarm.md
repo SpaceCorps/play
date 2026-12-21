@@ -18,6 +18,7 @@ O enxame Crystalys é um **Boss Crystalys** com seus **Crystalys Guards**: o mai
 - **Cura**: Cada Crystalys Guard a até 600 unidades do líder cura o casco dele, 250 HP por segundo em Alpha
 - **Líder destruído**: Os seguidores vão embora 30 s depois que o líder é destruído, a menos que estejam atacando
 - **Volta**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} depois que o líder é destruído, no mesmo setor
+- **Chamá-lo de volta**: Escaneie-o 5 vezes para o [Guia do Viajante](/wiki/03-Mechanics/Travelers-Guide.md) (um Scanner II conta em dobro) e depois chame-o de volta pela entrada dele enquanto estiver morto. Uma chamada custa 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core e 750 Experimental Fusion Core do seu hangar, mais 391.500 créditos e 783 Thulium em Alpha (2 vezes isso em Beta, 3 vezes isso em Gamma). O chefe chega 1 min após a chamada, no nível do seu mundo, e o setor não pode ser chamado de novo por 5 min. Um chefe que ninguém toca vai embora após 10 min e a chamada é devolvida. Um que foi atingido e ainda está vivo vai embora após 1 h, e a chamada não é devolvida.
 - **Avisos**: Os pilotos do setor são avisados quando o líder aparece e quando é destruído. São linhas do Sistema: aparecem na aba **Sistema** do chat, com uma contagem de linhas não lidas, e não em **Global** nem em **Local**. O registro de baixas nomeia o piloto a quem o abate é creditado.
 
 <!-- crystalys-glance:end -->

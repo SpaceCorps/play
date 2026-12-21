@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Szezonbérlet -->
 # Szezonbérlet {#season-pass}
 
@@ -72,9 +72,9 @@ Minden napnak három küldetése van, mindegyik csoportból egy. A nap választ�
 
 | Sáv | Ár | Jutalmak |
 | :--- | :--- | :--- |
-| **Ingyenes sáv** | nincs | lőszer, rakéták, kredit, boosteridő és 6 Chroma Archive |
-| **Hangár sáv** | 250 000 Thulium vagy 1 000 000 becsület | 15 kinézet és 15 Chroma Archive |
-| **Csillagköd sáv** | 250 000 Thulium vagy 1 000 000 becsület | 16 kinézet és 14 Chroma Archive |
+| **Ingyenes sáv** | nincs | lőszer, rakéták, kredit, boosteridő és 6 Chroma Archive, plusz néhány Void-tárgy |
+| **Hangár sáv** | 250 000 Thulium vagy 1 000 000 becsület | 15 kinézet és 15 Chroma Archive, plusz néhány Void-tárgy |
+| **Csillagköd sáv** | 250 000 Thulium vagy 1 000 000 becsület | 16 kinézet és 14 Chroma Archive, plusz néhány Void-tárgy |
 
 - A fizetős sávot szezononként egyszer veheted meg, a két pénznem **egyikével**, soha nem valódi pénzért.
 - Az elköltött becsület nem csökkenti a rangpontjaidat.
@@ -101,7 +101,7 @@ Mind a 10 ára 1 875 000 Thulium vagy 7 500 000 becsület. Fizetés előtt a
 
 ## Jutalmak szintenként {#rewards}
 
-A fizetős sávok csak kinézeteket és Chroma Archive ládákat tartalmaznak. A gondolatjel üres mezőt jelöl.
+A fizetős sávok kinézeteket, Chroma Archive ládákat és a 11. szinttől néhány [Void-tárgyat](#void-items) tartalmaznak. A gondolatjel üres mezőt jelöl.
 
 | Szint | Csillagköd sáv | Hangár sáv | Ingyenes sáv |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ A fizetős sávok csak kinézeteket és Chroma Archive ládákat tartalmaznak. A
 | 5 | Szín: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Szín: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 óra |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 óra + Void Plate ×1 |
 | 9 | Szín: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Szín: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Szín: Sunset | Chroma Archive | 150 000 kredit |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Szín: Sunset | Chroma Archive + Void Plate ×1 | 150 000 kredit |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Szín: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 óra |
-| 19 | Szín: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Szín: Jade | Chroma Archive | 200 000 kredit |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Szín: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 óra |
+| 19 | Szín: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Szín: Jade | Chroma Archive + Void Plate ×1 | 200 000 kredit |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Szín: Teal | Chroma Archive | Experience Booster, 4 óra |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1 500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1 500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Kipufogó: Twin | Chroma Archive | 300 000 kredit |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2 000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2 000 + Chroma Archive + Listener Shard ×1 |
+
+## Void-tárgyak {#void-items}
+
+A [Void-Forged](/wiki/06-Items/Resources.md#void-plate) felszerelés öt ritka alapanyaga a mező kinézete vagy ládája mellett jár, minden sávon. A fizetős sávokon a 11. szintnél kezdődik. Összesen, sávonként:
+
+| Tárgy | Ingyenes sáv | Hangár sáv | Csillagköd sáv | Összes sáv |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- A négy nehéz [Void-szerződés](/wiki/03-Mechanics/Deep-Void.md) közül kettő, a Leviathan Hunt és a False Lights, szintén egy-egy Void Plate-et ad.
+- Ezek közül semmi nem adható el az Aukción.
+- Alapanyagok: hogy mi lesz egy átvett darabbal, azt [A Wipe](#the-wipe) mondja el.
 
 ## A Wipe {#the-wipe}
 
 A bérlet a szezonnal együtt ér véget. Amit a sávjaidon elértél, de nem vettél át, azt a Wipe után elküldjük, és erről egy sor szól a Rendszer csevegésben.
 
 Amit a Wipe előtt átvettél, úgy marad meg, mint bármi más a maga fajtájából: a kinézetek, a konténerek és a boosteridő megmaradnak; a lőszer, a rakéták és a kredit a Wipe [korlátaiig](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) és [felső határaiig](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) maradnak meg. A Wipe után küldött jutalom ezeken felül érkezik.
+
+**A Void-tárgyak alapanyagok.** Amit a Wipe előtt átvettél, az szabadon van nálad, és a Wipe törli a szabad alapanyagokat ([Mi nullázódik](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)), hacsak nincs a [tranzittárolóban](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) vagy nincs beépítve Örök felszerelésbe. Amit nem vettél át, azt a Wipe után, a többivel együtt elküldjük, és az már az új szezonhoz tartozik.
 
 Az új szezon a 0. szintről indul, megvett sávok nélkül.
 
@@ -151,3 +169,4 @@ Az új szezon a 0. szintről indul, megvett sávok nélkül.
 - **Kell mindkét fizetős sáv?** Nem. Minden sáv külön vehető meg.
 - **Mi van, ha későn csatlakozom?** A korábban megnyílt heti és szezonküldetések a szezon végéig nyitva maradnak.
 - **A Téli esemény része ennek?** Nem. A Téli eseménynek saját jutalomsora, ára és oldala van.
+- **Eladhatom a Void-tárgyakat az Aukción?** Nem. Amit egy mező vagy egy szerződés ad, az soha nem kerül listázásra.

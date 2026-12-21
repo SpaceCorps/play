@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Aréna -->
 # Az Aréna {#the-arena}
 
@@ -66,6 +66,8 @@ A **Kilépés a meccsből** előbb rákérdez.
 Az Aréna oldalának **Élő nézés** része felsorolja a megnézhető meccseket a fordulóval, az állással és a nézők számával. Nyomd meg a **Nézés** gombot, és a játék nézőként a térképre tesz, két kamerával: egy pilóta **követése** (és a következőé) vagy az **áttekintés**. A **Nézés befejezése** visszavisz. Olyan meccset nem nézhetsz, amelyben játszol, a Gyakorlás-meccs pedig a pilótái számára privát.
 
 A nyilvános meccseket (Versenymód és Arcade) alapból **élőben** mutatják. Ha a csapat valaha szellemképet (ghosting) tapasztal, egy beállítás rögzített számú másodperc késéssel mutatja őket. **A tornameccseket mindig késleltetve mutatják**, a torna által megadott késéssel (alapból egy perc), és a nézőképernyő visszaszámol az első képig. A regionális szerveren futó meccs még nem nézhető.
+
+**A tornasorozat meccsei között** a nézőképernyőn maradsz. Egy kártya megmondja, ki nyerte a most látott meccset és hogy áll a sorozat addig, aztán a következő meccset és mikor kezdődik, vagy hogy mi jön utána: a győztes következő párosítása, hogy a vesztes átkerül az alsó ágra (kétszeres kieséses tornán) vagy kiesett, hogy egy pilóta nem jelent meg, vagy hogy ki nyerte a tornát. Soha nem mutat olyan eredményt, amelyet a késleltetett képernyődön még nem láttál. A **Megnézés** a következő meccset követi, a **Vissza az ágrajzhoz** megnyitja a tornát, a **Nézés befejezése** pedig visszavisz.
 
 ## Jelentések és tiltások {#reports-and-bans}
 

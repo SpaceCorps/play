@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Recompensas diarias -->
 # Recompensas diarias {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; recompensa diaria; recompensas diarias; inicio de sesión diario; calendario; cofre; premio de temporada; recuerdo; plano; racha -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; recompensa diaria; recompensas diarias; inicio de sesión diario; calendario; cofre; premio de temporada; recuerdo; plano; racha; level bonus; pilot level -->
 
 Cada temporada tiene un **calendario de recompensas diarias**: un regalo por cada día de la temporada, siempre de munición o cohetes. En la estación, pulsa **Recoger** y el regalo del día es tuyo. Cuantos más días recojas, más consigues: cuatro **cofres** llegan a los 7, 14, 21 y 28 días recogidos, y en los últimos tres días de la temporada puedes llevarte el **premio de temporada**. Un día que se te pasa solo te cuesta el regalo de ese día y nada más. El calendario está en **Inicio** (la tarjeta **Recompensas diarias**) y en **Piloto › Temporada › Calendario**.
 
@@ -13,6 +13,7 @@ Cada temporada tiene un **calendario de recompensas diarias**: un regalo por cad
 - **6 horas de margen de gracia.** Una casilla sigue abierta 6 horas después de que termine su día.
 - **Sin racha.** Un día perdido solo pierde la casilla de ese día y nada más. Lo que cuenta es cuántos días has recogido, no si fueron seguidos.
 - **4 cofres**, a los 7, 14, 21 y 28 días recogidos.
+- **Una bonificación por nivel.** Desde el nivel 12 de piloto, los cofres de 7, 14 y 21 días y tres de los contratos del Void añaden Dark Matter Plates, Void Plates y otros materiales para el equipo Void-Forged ([Bonificación por nivel](#level-bonus)).
 - **Un premio de temporada** en los últimos tres días de la temporada: un aspecto de recuerdo a los 10 días recogidos y un plano de diseño de nave a los 20.
 - **Un calendario nuevo en cada reinicio.** Ves todos los regalos de la temporada desde el día 1.
 - **Munición y cohetes.** Cada regalo diario es una de las dos municiones láser más fuertes o un cohete épico ([Los regalos](#the-gifts)). Los cofres y el premio de temporada van aparte.
@@ -71,6 +72,25 @@ Cada cofre contiene un **Specimen Vault**, el contenedor que guarda un poco de t
 
 Si el juego no puede entregar el contenedor, por ejemplo porque los contenedores no están activados, el cofre paga en su lugar un **lote** de créditos, Thulium y un potenciador de un valor parecido. Un cofre nunca se pierde, y nunca recibes las dos cosas.
 
+## Bonificación por nivel {#level-bonus}
+
+Desde el **nivel 12 de piloto**, las recompensas diarias añaden materiales para el [equipo Void-Forged](/wiki/06-Items/Resources.md#void-plate), y cuanto más alto es tu nivel, más recibes. Por debajo del nivel 12 no cambia nada. Cuenta tu nivel de piloto **al recoger**: un nivel que alcances más tarde se paga desde tu siguiente recogida, y un cofre que ya tienes no se vuelve a pagar.
+
+**Cofres.** Los cofres de 7, 14 y 21 días contienen lo que siempre contuvieron y, además, la línea de tu nivel. El cofre de 28 días y las casillas diarias no tienen bonificación por nivel.
+
+| Nivel de piloto | 7 días | 14 días | 21 días |
+| :--- | :--- | :--- | :--- |
+| 1 a 11 | nada extra | nada extra | nada extra |
+| 12 a 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 a 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 a 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Contratos del Void.** Tres de los catorce [contratos del Void](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) añaden una bonificación del mismo tipo cuando los reclamas: **Caza de Revenants** paga [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 desde el nivel 12, ×10 desde el nivel 14 y ×15 desde el nivel 17; **Barrido de Mites** paga [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 desde el nivel 12, ×2 desde el nivel 14 y ×3 desde el nivel 17; el contrato difícil **Caza del Leviathan** paga [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 desde el nivel 14. Void Control publica tres contratos al día, así que cuáles de ellos puedes reclamar cambia de un día a otro. Las tareas de invierno no tienen bonificación por nivel.
+
+La pestaña Calendario muestra la bonificación bajo cada cofre y Mission Control en cada contrato: en gris, con el nivel que pide, hasta que lo alcances. Al pasar el cursor por encima se ven todos los niveles.
+
+La bonificación son objetos normales: no llevan la etiqueta **Comercializable**, así que no se pueden poner a la venta en la subasta, y el reinicio los borra si no están en tu [Alijo de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Premio de temporada {#season-prize}
 
 El premio de temporada tiene dos pasos. Los recoges en los **últimos tres días** de la temporada (días 27 a 29), hasta que empieza la cuenta atrás del Reinicio. Antes del día 27, la pestaña dice **Se abre en los últimos tres días**, aunque ya tengas los días. Cada paso se recoge una vez, en el orden que quieras.
@@ -98,6 +118,7 @@ Una temporada nueva es un calendario nuevo. En el [Reinicio](/wiki/03-Mechanics/
 
 - **Se conservan:** la munición y los cohetes del calendario los conserva el reinicio por sí solo, hasta un límite para cada clase ([Munición y cohetes](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). También se conservan potenciadores, créditos, Thulium, aspectos, tecnologías (un plano) y contenedores.
 - **Se borran:** cualquier otro objeto que tengas, como las Dark Matter Plates que sustituyen a un plano que ya conoces, lo borra el reinicio si no está en tu [Alijo de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Bonificación por nivel:** el reinicio borra sus Dark Matter Plates, Void Plates, Revenant Ash y Mite Swarm Cores si no están en el Alijo de Transporte ([Bonificación por nivel](#level-bonus)).
 - **Los últimos cuatro días (26 a 29) solo dan regalos que se conservan**, así que un regalo de la última semana nunca se pierde por el reinicio.
 
 ## Quien llega tarde y calendarios tardíos {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Una temporada nueva es un calendario nuevo. En el [Reinicio](/wiki/03-Mechanics/
 - **¿Tengo que iniciar sesión todos los días?** No. No hay racha: un día que te saltas te cuesta el regalo de ese día, y los cofres y el premio de temporada solo cuentan cuántos días recogiste.
 - **¿Cambia algo Premium?** No. Premium no da casillas extra ni mejores regalos, y el calendario no da días de Premium.
 - **¿Necesito un clan?** No. El calendario usa el mismo día que la línea diaria de los clanes, pero es solo tuyo.
-- **¿Hay un límite de nivel?** No. Todos los pilotos pueden recoger, desde el nivel 1.
+- **¿Hay un límite de nivel?** No. Todos los pilotos pueden recoger, desde el nivel 1. Solo la [bonificación por nivel](#level-bonus) empieza en el nivel 12.
 - **¿Qué pasa en el reinicio?** Recibes un calendario nuevo y empiezas otra vez en 0 días. La munición y los cohetes del calendario los conserva el reinicio, hasta sus límites; cualquier otro objeto se borra si no está en el Alijo de Transporte, y el resto se conserva ([El reinicio](#the-wipe)).
 
 ## Conviene saber {#good-to-know}

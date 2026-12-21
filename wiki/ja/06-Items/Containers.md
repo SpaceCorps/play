@@ -43,9 +43,9 @@ Chroma Archive は[シーズンパス](/wiki/03-Mechanics/Season-Pass.md)から�
 | コンテナ | 入っているもの | 向いている人 | ワイプ時の閉鎖 | 保証 | 最もレアな報酬 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **標本保管庫 (Specimen Vault)** | いろいろ少しずつ: クレジット、Thulium、弾薬、ロケット、装備、プレート、Dark Matter、ブースター、色 | どのパイロットも | シーズン 30 日目から | 10回の開封以内に レア 以上の等級の報酬 | 30 Day Premium Voucher: 0.020% |
-| **鋳造所のるつぼ (Foundry Crucible)** | 弾薬、ロケット、レーザー、アンプ、シールドセル、スラスター、装備、そして艦5隻 | レベル 5 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 艦: Wraith; Rocket Launcher II: それぞれ 0.020% |
+| **鋳造所のるつぼ (Foundry Crucible)** | 弾薬、ロケット、レーザー、アンプ、シールドセル、スラスター、装備、Void Alloy、そして艦5隻 | レベル 5 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 艦: Wraith; Rocket Launcher II; 20 × Void Alloy: それぞれ 0.020% |
 | **クロマ・アーカイブ (Chroma Archive)** | 外観のみ: スキン、色、排気エフェクト、オーラ | どのパイロットも | 開いたまま | 12回の開封以内に エピック 以上の等級の報酬 | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: それぞれ 0.286% |
-| **調査キャニスター (Survey Canister)** | Skylab の鉱石、プレート、Dark Matter、Cluster Chunks、Thulium | Skylab のコア 10 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 32 × Dark Matter Plate; 50,000 Thulium: それぞれ 0.150% |
+| **調査キャニスター (Survey Canister)** | Skylab の鉱石、プレート、Dark Matter、Deep Void の素材、Cluster Chunks、Thulium | Skylab のコア 10 以上 | シーズン 30 日目から | 8回の開封以内に レア 以上の等級の報酬 | 6 × Void Plate: 0.020% |
 | **試薬ラック (Reagent Rack)** | ブースター、EMP Charges、Energetic Walls、弾薬 | レベル 4 以上 | シーズン 30 日目から | 10回の開封以内に レア 以上の等級の報酬 | 30 Day Premium Voucher: 0.020% |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Chroma Archive は[シーズンパス](/wiki/03-Mechanics/Season-Pass.md)から�
 | アンコモン | 30.000% | 7 |
 | レア | 16.000% | 6 |
 | エピック | 6.500% | 7 |
-| ミシカル | 2.200% | 7 |
-| レジェンダリー | 0.300% | 3 |
+| ミシカル | 2.200% | 8 |
+| レジェンダリー | 0.300% | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Chroma Archive は[シーズンパス](/wiki/03-Mechanics/Season-Pass.md)から�
 | エピック | 艦: Storm | 0.050% |
 | エピック | 艦: Ironclad | 0.050% |
 | エピック | Laser Optics I | 0.400% |
-| ミシカル | Helios Beam | 0.517% |
-| ミシカル | **ティア IV のセルまたはスラスター1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
-| ミシカル | **ティア IV のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
-| ミシカル | Cloaking CPU L | 0.345% |
+| ミシカル | Helios Beam | 0.476% |
+| ミシカル | **ティア IV のセルまたはスラスター1つ**: 4種から1つ（確率は同じ）: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.556% |
+| ミシカル | **ティア IV のアンプ1つ**: 3種から1つ（確率は同じ）: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.381% |
+| ミシカル | Cloaking CPU L | 0.317% |
 | ミシカル | 艦: Wraith | 0.020% |
 | ミシカル | Laser Optics II | 0.150% |
 | ミシカル | Auto-Rocket CPU | 0.150% |
-| レジェンダリー | **ヘリオス武器庫**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
-| レジェンダリー | 50,000 Thulium | 0.140% |
+| ミシカル | 6 × Void Alloy | 0.150% |
+| レジェンダリー | **ヘリオス武器庫**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.130% |
+| レジェンダリー | 50,000 Thulium | 0.130% |
 | レジェンダリー | Rocket Launcher II | 0.020% |
+| レジェンダリー | 20 × Void Alloy | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ Chroma Archive は[シーズンパス](/wiki/03-Mechanics/Season-Pass.md)から�
 | コモン | 45.000% | 8 |
 | アンコモン | 30.000% | 7 |
 | レア | 16.000% | 6 |
-| エピック | 6.500% | 5 |
-| ミシカル | 2.200% | 3 |
-| レジェンダリー | 0.300% | 2 |
+| エピック | 6.500% | 7 |
+| ミシカル | 2.200% | 4 |
+| レジェンダリー | 0.300% | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ Chroma Archive は[シーズンパス](/wiki/03-Mechanics/Season-Pass.md)から�
 | レア | 1,230 × Orvium（Skylab へ） | 2.500% |
 | レア | 2 × Legendary Cluster Chunk | 1.500% |
 | レア | 3,500 Thulium | 3.000% |
-| エピック | 45 × Dark Matter | 1.500% |
-| エピック | 39 × Orvium Reinforced Plate | 1.200% |
-| エピック | **混合プレートの箱**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.200% |
-| エピック | 9,000 Thulium | 1.500% |
-| エピック | 6 × Dark Matter Plate | 1.100% |
-| ミシカル | 13 × Dark Matter Plate | 0.900% |
-| ミシカル | 20,000 Thulium | 0.800% |
-| ミシカル | 100 × Dark Matter | 0.500% |
-| レジェンダリー | 32 × Dark Matter Plate | 0.150% |
-| レジェンダリー | 50,000 Thulium | 0.150% |
+| エピック | 45 × Dark Matter | 1.454% |
+| エピック | 39 × Orvium Reinforced Plate | 1.163% |
+| エピック | **混合プレートの箱**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.163% |
+| エピック | 9,000 Thulium | 1.454% |
+| エピック | 6 × Dark Matter Plate | 1.066% |
+| エピック | 20 × Revenant Ash | 0.120% |
+| エピック | 4 × Mite Swarm Core | 0.080% |
+| ミシカル | 13 × Dark Matter Plate | 0.839% |
+| ミシカル | 20,000 Thulium | 0.745% |
+| ミシカル | 100 × Dark Matter | 0.466% |
+| ミシカル | Void Plate | 0.150% |
+| レジェンダリー | 32 × Dark Matter Plate | 0.140% |
+| レジェンダリー | 50,000 Thulium | 0.140% |
+| レジェンダリー | 6 × Void Plate | 0.020% |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **テーブルのバージョン**: 4
-- **テーブルのハッシュ（先頭12文字）**: `b73bb815820e`
+- **テーブルのバージョン**: 5
+- **テーブルのハッシュ（先頭12文字）**: `cded91de37fe`
 
 変更点:
 
+- バージョン 5: Deep Void の素材を 2 つのコンテナに追加しました。調査キャニスター：Revenant Ash（20 個で 120 部分）と Mite Swarm Core（4 個で 80 部分）がエピックの等級に、Void Plate 1 枚（150 部分）がミシカルの等級に、Void Plate 6 枚の山（20 部分）がレジェンダリーの等級に加わります。鋳造所のるつぼ：Void Alloy がミシカルの等級（6 個で 150 部分）とレジェンダリーの等級（20 個で 20 部分）に加わります。部分は 100,000 のうちの数です。これらの等級のほかの行は、新しい行が取る部分を比率に応じて譲りました（艦、Laser Optics I と II、Auto-Rocket CPU、Rocket Launcher II は自分の分を保っています）。そのため、どの等級の確率も艦の確率も変わらず、コンテナの平均の払い出しも以前の 0.5 パーセント以内に収まっています。このページの表は、この版でイベントが開催されていないときの抽選です。
 - バージョン 4: クロマ・アーカイブ：冬の外観7種（コレクションのSantaとEvergreen、色のFrost・Holly・Pine、排気エフェクトのCandy、オーラのFlurry）は、冬のイベントが開催中のあいだだけ出ます。イベントが開催されていないときの抽選は、バージョン3の抽選とまったく同じで、このページのすべての表はその抽選のものです。イベント開催中は、アンコモンの等級は14種ではなく17種、レアは8種ではなく10種、エピックは12種ではなく14種になり、それぞれの外観の確率は少し下がります。等級ごとの確率は変わりません。イベントのクエストで手に入るクロマ・アーカイブは、ほかのものと同じケースです。入手元にかかわらず、イベント開催中は冬の外観がその中に入っています。
 - バージョン 3: 新しい報酬。鋳造所のるつぼ：Laser Optics I（400 部分）、Laser Optics II（150）、Auto-Rocket CPU（150）、Rocket Launcher II（20）。標本保管庫と試薬ラック：Echo Shard、Lattice Shard、Heartshard の行と、1 Day Premium Voucher・7 Day Premium Voucher・30 Day Premium Voucher（それぞれ 250、60、20 部分）。クロマ・アーカイブ：ブラックホールのオーラ 4 種がミシカルのルックに加わりました。部分は 100,000 のうちの数です。同じ等級のほかの行は、新しい行が取る部分を比率に応じて譲ったため、どの等級の確率も艦の確率も変わっていません。
 - バージョン 2: 調査キャニスター: コモンの4つの山が小さくなりました。Reinforced Hull Plate は1,300個から100個、Ship Fragment は9,000個から1,000個、Power Core は450個から20個、Regular Cluster Chunk は4個から2個。どの報酬も、どの等級も、確率は変わっていません。

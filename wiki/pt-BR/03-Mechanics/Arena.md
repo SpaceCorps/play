@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arena -->
 # A Arena {#the-arena}
 
@@ -66,6 +66,8 @@ Uma partida de Treino abre com uma **verificação de prontidão** de cerca de u
 **Assistir ao vivo** na página da Arena lista as partidas que você pode assistir, com a rodada, o placar e quantos estão assistindo. Aperte **Assistir** e o jogo coloca você no mapa como espectador, com duas câmeras: **seguir** um piloto (e o próximo) ou a **visão geral**. **Parar de assistir** leva você de volta. Você não pode assistir a uma partida em que joga, e uma partida de Treino é privada para seus pilotos.
 
 As partidas públicas (Competitivo e Arcade) são mostradas **ao vivo** por padrão. Se a equipe um dia notar ghosting, uma configuração as mostra com alguns segundos de atraso. **As partidas de torneio são sempre mostradas com atraso**, o que o torneio define (um minuto por padrão), e a tela de assistir faz uma contagem regressiva até a primeira imagem. Uma partida que roda em um servidor regional ainda não pode ser assistida.
+
+**Entre os jogos de uma série de torneio** você fica na tela de assistir. Um cartão diz quem ganhou o jogo que você acabou de ver e o placar da série até ali, depois o próximo jogo e quando começa, ou o que vem a seguir: o próximo confronto do vencedor, que o perdedor cai para a chave inferior (num torneio de eliminação dupla) ou está fora, que um piloto não apareceu, ou quem ganhou o torneio. Ele nunca mostra um resultado que você ainda não viu na sua tela com atraso. **Assistir** segue o próximo jogo, **Voltar à chave** abre o torneio e **Parar de assistir** leva você de volta.
 
 ## Denúncias e banimentos {#reports-and-bans}
 

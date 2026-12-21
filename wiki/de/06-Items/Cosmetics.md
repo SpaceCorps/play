@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Kosmetik -->
 # Kosmetik {#cosmetics}
 
@@ -44,7 +44,7 @@ Das [Chroma-Archiv](/wiki/06-Items/Containers.md#chroma-archive) kann jede Kolle
 
 ## Drohnenlackierungen {#drone-liveries}
 
-Jede Kollektion hat eine Lackierung für deine Drohnen in denselben Farben, und eine Master Drone trägt sie ein wenig heller als eine Slave Drone. In der Ansicht Drohnen des Hangars lässt dich das Feld **Drohnenlackierung** **Wie mein Schiff** wählen, was die Lackierung des Skins deines Schiffs übernimmt, oder die Lackierung einer Kollektion, von der du einen Skin hast. **Eigene Drohnen anzeigen** und **Gegnerische Drohnen anzeigen** in Einstellungen › Oberfläche entscheiden weiter, welche Drohnen du siehst.
+Jede Kollektion hat eine Lackierung für deine Drohnen in denselben Farben, und eine Master Drone oder eine Abyssal Drone trägt sie ein wenig heller als eine Slave Drone. In der Ansicht Drohnen des Hangars lässt dich das Feld **Drohnenlackierung** **Wie mein Schiff** wählen, was die Lackierung des Skins deines Schiffs übernimmt, oder die Lackierung einer Kollektion, von der du einen Skin hast. **Eigene Drohnen anzeigen** und **Gegnerische Drohnen anzeigen** in Einstellungen › Oberfläche entscheiden weiter, welche Drohnen du siehst.
 
 ## Aura und Triebwerksspur {#aura-and-exhaust}
 

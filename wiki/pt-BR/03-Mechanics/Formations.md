@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 77863cdb8082437f -->
+<!-- wiki-i18n source: bdb095311c6b540c -->
 <!-- wiki-i18n title: Formações -->
 # Formações de drones {#drone-formations}
 
@@ -17,7 +17,7 @@ Uma **formação de drones** é um padrão que seus drones assumem em volta da n
 ## Em um minuto {#in-one-minute}
 
 - **Consiga uma.** Pesquise a tecnologia dela no Centro de Pesquisa (duas árvores, *Defesa* e *Ataque e mobilidade*) e depois fabrique na Montagem com Thulium. A mais barata custa 14.000 Thulium e 5 Dark Matter, a mais cara 92.000 Thulium e 20 Dark Matter. A loja não vende nenhuma.
-- **Tenha-a.** Uma formação não é equipada em lugar nenhum: uma cópia no seu inventário basta. Você precisa de pelo menos um drone, um Slave Drone ou um Master Drone, ou nenhuma formação funciona.
+- **Tenha-a.** Uma formação não é equipada em lugar nenhum: uma cópia no seu inventário basta. Você precisa de pelo menos um drone, um Slave Drone, um Master Drone ou um Abyssal Drone, ou nenhuma formação funciona.
 - **Use.** Arraste-a da lista de Formações da barra de atalhos para qualquer slot. Clique no slot ou pressione a tecla dele para usar a formação. A lista também tem **Padrão**, que é nenhuma formação: arraste-o para um slot e pressione-o para voltar a não usar nenhuma. Você pode trocar uma vez a cada 2 segundos, também numa zona segura, e não há trava de combate.
 - **Veja.** Cada formação tem uma forma própria, e seus drones a voam ao redor da sua nave: um telhado, um coração, asas, uma espada, uma broca. Outros pilotos também a veem. Veja [Como voam](#how-they-fly).
 - **Escolha para o próximo minuto.** Toda formação cobra pelos seus bônus, então nenhuma é a melhor em tudo. Use a que combina com o que você vai fazer: caçar, um duelo, disparar foguetes ou fugir.
@@ -39,7 +39,7 @@ Uma **formação de drones** é um padrão que seus drones assumem em volta da n
 - **A cada 2 segundos, em qualquer lugar.** Não há trava de combate nem tempo de acomodação: os novos valores valem na hora, já na rajada seguinte, e os 2 segundos só seguram a próxima troca. Depois de uma troca você espera 2 segundos pela próxima, em combate, no espaço aberto e numa zona segura. A primeira troca depois de iniciar um voo ou reaparecer vale na hora e inicia os 2 segundos.
 - **A espera aparece.** Nos 2 segundos depois de uma troca, cada um dos outros slots de formação fica escurecido por uma cunha escura que vai sumindo e mostra os segundos que faltam (1,8, 1,5, 0,4 …); cada entrada da lista de Formações mostra o mesmo. Se você pressionar um slot cedo demais, nada é enviado: o slot pisca em vermelho, toca um som suave de recusa e um aviso diz “Formação pronta em 1,2 s”. Segure a tecla e os segundos mudam no mesmo aviso. Com **Reduzir movimento**, os slots só ficam escurecidos, com segundos inteiros e sem a varredura. Se um pedido ainda assim chegar cedo demais, numa conexão lenta, o chat diz “A formação poderá mudar de novo em 1,4 s.”
 - **Ela te acompanha.** O jogo lembra a última formação que você usou e a pede de novo ao iniciar um voo ou reaparecer. Isso conta como a sua primeira troca: ela vale na hora e inicia os 2 segundos, então uma troca manual logo depois precisa esperar por eles. Uma troca de configuração (tecla `C` por padrão) a mantém, sem espera.
-- **Ela precisa de um drone.** Sem nenhum Slave Drone nem Master Drone na sua frota, a formação não faz nada. Um basta: o número de drones, os níveis deles e o que carregam não importam.
+- **Ela precisa de um drone.** Sem nenhum Slave Drone, Master Drone nem Abyssal Drone na sua frota, a formação não faz nada. Um basta: o número de drones, os níveis deles e o que carregam não importam.
 - **Os outros veem.** Todo piloto que vê a sua nave vê seus drones voarem na forma da sua formação. Selecione um piloto, e a janela do alvo mostra “Formação:” e o nome dela. Nada é compartilhado com o seu grupo.
 
 ## Como voam {#how-they-fly}

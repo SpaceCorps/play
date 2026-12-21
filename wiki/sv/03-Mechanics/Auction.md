@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Auktionen -->
 # Auktionen {#auction}
 
@@ -164,6 +164,8 @@ En **köporder** är Marknaden åt andra hållet. I stället för att vänta på
 ## Gränser {#limits}
 
 Varje valuta har sin egen dagliga gräns för hur mycket du kan sälja och hur mycket du kan köpa, räknat över de senaste 24 timmarna, och en gräns för hur mycket som går mellan två piloter, så att ett andra konto inte är något snabbt sätt att flytta en förmögenhet. Krediter och Thulium läggs aldrig ihop: den som säljer för Thulium använder sin Thulium-gräns och inget annat. Säljbladet varnar dig när en försäljning skulle gå över din dagliga säljgräns, och när ett köp skulle gå över din dagliga köpgräns säger Marknaden det och låter **Köp för …** vara avstängd. Gränserna växer med nivån, och Premium ändrar ingen av dem. Vunna lotter räknas inte.
+
+Säljgränsen är ett **rullande fönster**, inte en nollställning vid en fast tid: varje försäljning räknas i 24 timmar från det ögonblick den sker, faller sedan ur summan, och bara dess eget belopp kommer tillbaka. Auktionen visar hur mycket av den du har använt: en pill i sidans rubrik, om sidan är bred nog (vad du har sålt och din gräns, för den valuta du har använt mest av; håll muspekaren över den för att se båda valutorna och när din äldsta försäljning slutar räknas) och ett kort överst i säljbladet och i försäljningen till en köporder, för den valuta du säljer i. Det blir bärnstensfärgat från 80 % av gränsen och rött vid gränsen. En annons som är värd mer än hela din gräns avvisas. En annons som skulle gå över gränsen är tillåten, men kan bara säljas när äldre försäljningar slutar räknas, och knappen **Sälj** i en försäljning till en köporder väntar när försäljningen skulle gå över gränsen. Några sorter, Laser Optics VI och Rocket Launcher V, kan inte säljas på någon nivå: deras lägsta pris ligger över det mesta den högsta nivån kan sälja på en dag, eller över det mesta som kan gå mellan två piloter. De ligger kvar i säljbladets lista, gråtonade, med skälet: ”Ingen nivå kan sälja det här”.
 
 Raketer i en annons, i en lott du leder och i ditt lastrum räknas alla in i det största antal av en raket du får bära: med en annons kan du inte bära mer än Butikens hög tillåter.
 

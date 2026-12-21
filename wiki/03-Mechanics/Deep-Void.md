@@ -1,6 +1,6 @@
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; call; call back; summon -->
 
 The **Deep Void** is the dark beyond the Dormant Swamp. Its first map, **`DV-1` "The Hollow Reach"**, is the biggest map in the game, and it is dark: you see only what a light shows. Each world opens its way in by killing the Unwakened and building a **Void Gate** in `DS-4`; a keycard holder then opens the gate and everyone near it crosses. Inside, light keeps you alive: the Lanterns and Last Light in the middle. The flares you carry light your way and pull guided rockets off you, but they keep nothing out. The longer you stay in the dark, the more **Fear** you gather, and full Fear brings something that cannot be killed.
 
@@ -50,7 +50,7 @@ The open gate is a mechanism that takes everyone near it, not a portal each pilo
 - **Activate.** A pilot who carries the **Dormant Keycard**, within 800 units of the Seed, activates the gate and pays **5,000 Thulium**.
 - **The countdown: 120 seconds.** The server is told who opened it, and again 30 seconds before the end. A ring of **1,500 units** round the Seed marks the crossing area.
 - **The waves.** Four waves of **12, 15, 24 and 27** aliens (78 in all) come from the Threshold's edge at 0, 30, 60 and 90 seconds: Slumbering Voids and Lurkers first, Dormant Sentinels from the second wave and Inert Masses in the last. They hunt the pilots in and near the ring, the activator first. Rivals can come too: `DS-4` is PvP. They stay after the gate crosses: on `DS-4`, until they are killed. At most **312** of a crossing's aliens (four whole crossings) stand on a map; where a new wave would take it over, the oldest go back to the dark first.
-- **The crossing.** At 0, every living pilot inside the ring crosses to `DV-1` together and lands at the **Breach**. Passengers need no keycard and pay nothing; cloaked ships cross too. A pilot who carries a mission item cannot cross.
+- **The crossing.** At 0, every living pilot inside the ring crosses to `DV-1` together and lands at the **Breach**. Passengers need no keycard and pay nothing; cloaked ships cross too.
 - **Rest.** The gate rests **3 minutes** before it can be activated again.
 - **The way back is free.** The portals of Last Light and the Breach take you alone to your own world's Void Gate, as a normal portal jump; a Base CPU works in the Deep Void too.
 - **The wipe.** At the wipe every Void Gate collapses into its Seed and the next season builds it again. Your keycard, your explored map, your Lost Expedition and your achievements stay.
@@ -198,7 +198,7 @@ Every alien of the Deep Void is a threat to a lone pilot in the dark, and none o
 - **Void Mites** fly in clouds of ten to thirty, mostly in the Glow, and are drawn to light: to the brightest pilot they may hunt (a flare draws them nowhere and holds them off nothing). Running dark loses them (a shot lights you again for 5 seconds), and so does true light, which no Void alien enters. Each Mite that touches your ship drains your shield, and your hull once the shield is gone; a whole cloud kills an unprotected ship, and a ship the Mites eat dies with no killer and no credit. Weak alone: a big blast or penetrating fire clears a cloud. **A blast scatters them**: an area rocket (an Ember, a Scatter or a N.U.K.E.) that bursts among them makes each Mite it reaches let go of your ship and fly off for 3 seconds, and when they come back the bite starts again from its first, weaker seconds. Fired at yourself with a cloud on you it still costs your own ship half of its blast. A warning tells you once, with the key to run dark, when a cloud your light shows comes within 1,500 units.
 - **Shades** look like pilots: a real ship's look, a dot on the minimap and a name of noise (three to six of `%`, `#`, `@`, `&` and `?`), and they shine as a ship with its light on does. A pilot's name is letters, digits and underscores, never noise: that is how you tell them. A Shade shows what it is when you come close or when it hunts you, and a hit shows it to everyone for 20 seconds; it never enters true light. Invitations and private messages to it are answered as if no such pilot were there. Shades haunt the Graveyard and the Hollows.
 - **Snuffers** eat the Lanterns (see above). **The Monster** comes for full Fear (see above).
-- **Six drops** belong to the new kinds: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard and Void Coordinates. They are collectibles for now: they cannot be sold at the Auction and have no recipe yet. See [Resources](/wiki/06-Items/Resources.md).
+- **Six drops** belong to the new kinds: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard and Void Coordinates. They cannot be sold at the Auction. Void-Forged recipes ask for five of them (the Flagship Log, for one, for the Abyssal Drone); only the Void Coordinates is a keepsake with no recipe yet. See [Resources](/wiki/06-Items/Resources.md).
 
 The guide's lines for them, as your guide has them:
 
@@ -260,11 +260,27 @@ The source of the Static: a huge crystal ear in the **Throat**, behind the livin
 
 Once a day the [Dormant Swarm](/wiki/05-Swarms/Dormant-Swarm.md), a Dormant Force with its two Dormant Pulses, comes to the **Silent Expanse** and stays 90 minutes, or until it is destroyed if anyone has fought it. Nobody announces it and no map marks it: you find it in the dark. It is the swarm of the Dormant Swamp: passive until it is hit, and then everything close to the one you hit joins in. Its ships pay and drop what they do at `DS-4`, at the Deep Void's strength. The first visit comes one to six hours after the map is built, and the next one about a day after the last has ended.
 
+### Calling a boss back
+
+Once you know a boss you can call it back while it is dead, from its entry in the [Traveler's Guide](/wiki/03-Mechanics/Travelers-Guide.md), as you can the [Crystalys](/wiki/05-Swarms/Crystalys-Swarm.md), [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) and [Dormant](/wiki/05-Swarms/Dormant-Swarm.md) swarms. The Leviathan, the Drowned Flagship and the Listener can be called.
+
+- **You must know it.** Scan the boss 5 times (an Organic Scanner II counts twice, so 3 scans); the entry's **Call it back** block then lists what is still missing. You must be flying on `DV-1`, outside a safe zone.
+- **One price in every world.** Nothing multiplies it: a pilot of Alpha, Beta or Gamma pays the same, from his hangar and his purse.
+- **It comes 60 seconds after the call**, by its own spawn, with its usual box, pay, claim rules and Museum parts. Only you are told: no map hears of it. After a call `DV-1` cannot be called again, for any of the three, for 5 minutes.
+- **A boss nobody touches leaves after 10 minutes and the call is given back.** One that was hit stays as long as it lives and leaves after 24 hours, and then the call is not given back; nor is it when another crew kills it, since the call was used.
+- **Some calls are refused.** While the boss is out, while a call of it is on, and when it would come back on its own within the minute: nobody pays for a boss that was coming anyway.
+
+| Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Credits | Thulium |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| The Leviathan | 25,270 | 25,270 | 320 | 8 | 33,697,500 | 67,395 |
+| The Drowned Flagship | 10,190 | 10,190 | 260 | 3 | 16,880,000 | 33,760 |
+| The Listener | 44,860 | 44,860 | 380 | none | 50,436,000 | 100,872 |
+
 ## The Lost Expedition
 
 The Deep Void's quest chain, one step at a time and each once in your life (a wipe does not take it). Davidski gives the first two steps at the Breach, *The Recording* and *Light One*; **Void Control** at Last Light gives the rest. Every step after Davidski's pays a Dark Matter Plate, and the three that end in a boss's death (*The Long Swim*, *The Drowned* and *The Last Log*) pay two. The steps and their pay are in the [Quests](/wiki/03-Mechanics/Quests.md#lost-expedition-table) table.
 
-**Void contracts.** Once you have claimed *First Light*, Void Control also posts three contracts a day, the same for every pilot: an easy one, a middle one and a hard one, out of fourteen (hunt a number of Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers or Deep Masses, kindle Lanterns, fly a long patrol, or take part in a Leviathan kill). Take, do and claim them like quests; what you have not finished is gone when the day rolls at 00:00 UTC. There are no streaks. Each pays a quarter of a step, and a claim for work done in the Deep Void is paid by **your own world's** multiplier (Alpha ×1, Beta ×2, Gamma ×3): the day's three pay, before boosts, 1,192,500 Credits and 8,925 Thulium in Alpha, twice that in Beta and three times that in Gamma, plus 38 Dark Matter. The hard contract alone adds one Dark Matter Plate.
+**Void contracts.** Once you have claimed *First Light*, Void Control also posts three contracts a day, the same for every pilot: an easy one, a middle one and a hard one, out of fourteen (hunt a number of Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers or Deep Masses, kindle Lanterns, fly a long patrol, or take part in a Leviathan kill). Take, do and claim them like quests; what you have not finished is gone when the day rolls at 00:00 UTC. There are no streaks. Each pays a quarter of a step, and a claim for work done in the Deep Void is paid by **your own world's** multiplier (Alpha ×1, Beta ×2, Gamma ×3): the day's three pay, before boosts, 1,192,500 Credits and 8,925 Thulium in Alpha, twice that in Beta and three times that in Gamma, plus 38 Dark Matter. The hard contract alone adds one Dark Matter Plate. Two of the hard contract's four rows, Leviathan Hunt and False Lights, add one Void Plate as well (never sold on the Auction).
 
 ## Good to know
 

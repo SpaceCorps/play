@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Inventário -->
 # Inventário e equipamento {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Alguns itens principais podem “equipar” itens de apoio secundários (o chama
 | **Escudo** | Célula de escudo | Aumenta a capacidade do escudo e a taxa de recarga |
 | **Motor** | Propulsor | Aumenta a velocidade do motor e os multiplicadores |
 | **Gerador híbrido** | Célula de escudo OU propulsor | Aumenta a capacidade do escudo, a taxa de recarga ou a velocidade |
-| **Drone** | Laser ou escudo, em cada um dos seus slots (um Master Drone tem dois) | Um laser soma o dano dele à sua rajada; um escudo conta como um em um slot de núcleo (100% dos atributos dele) |
+| **Drone** | Laser ou escudo, em cada um dos seus slots (um Master Drone tem dois; um Abyssal Drone tem um terceiro, só para uma blindagem) | Um laser soma o dano dele à sua rajada; um escudo conta como um em um slot de núcleo (100% dos atributos dele); uma blindagem soma o casco dela à sua nave |
 
 ---
 
@@ -61,4 +61,4 @@ A munição de laser é um recurso consumível.
 
 ## Cadeados e filtros {#padlocks-and-filters}
 
-Passe o mouse sobre um item avulso e aperte o botão do **cadeado** para bloqueá-lo: ele então não pode ser vendido, anunciado no Leilão nem gasto até você tirar o cadeado. Os itens de um [equipamento](/wiki/03-Mechanics/Loadouts.md) também ficam bloqueados, e uma marca no bloco diz por quê. Munição, foguetes e recursos vêm em pilhas e não podem ter cadeado. Os chips **Todos**, **Bloqueados**, **Em um equipamento**, **Cadeado** e **Livres**, os menus de raridade e de nível de forja, **Comparar** e os **Filtros** salvos restringem a lista.
+Passe o mouse sobre um item avulso e aperte o botão do **cadeado** para bloqueá-lo: ele então não pode ser vendido, anunciado no Leilão nem gasto até você tirar o cadeado. Os itens de um [equipamento](/wiki/03-Mechanics/Loadouts.md) também ficam bloqueados, e uma marca no bloco diz por quê. Uma melhoria de equipamento na Montagem ainda pode gastar uma peça que está só em equipamentos: ela pergunta antes e depois atualiza os equipamentos ([como](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Munição, foguetes e recursos vêm em pilhas e não podem ter cadeado. Os chips **Todos**, **Bloqueados**, **Em um equipamento**, **Cadeado** e **Livres**, os menus de raridade e de nível de forja, **Comparar** e os **Filtros** salvos restringem a lista.

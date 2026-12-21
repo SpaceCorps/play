@@ -18,6 +18,7 @@ L’essaim Crystalys est un **Boss Crystalys** avec ses **Crystalys Guards** : 
 - **Soins** : Chaque Crystalys Guard à moins de 600 unités du meneur soigne sa coque, 250 PV par seconde dans Alpha
 - **Meneur détruit** : Les suivants partent 30 s après la destruction du meneur, sauf s’ils attaquent
 - **Revient** : {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} après la destruction du meneur, dans le même secteur
+- **Le rappeler** : Scannez-le 5 fois pour le [Guide du voyageur](/wiki/03-Mechanics/Travelers-Guide.md) (un Scanner II compte double), puis rappelez-le depuis sa fiche tant qu’il est mort. Un appel coûte 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core et 750 Experimental Fusion Core de votre hangar, ainsi que 391 500 crédits et 783 Thulium dans Alpha (2 fois autant dans Beta, 3 fois autant dans Gamma). Le boss arrive 1 min après l’appel, au niveau de votre monde, et le secteur ne peut pas être rappelé pendant 5 min. Un boss que personne ne touche repart au bout de 10 min et l’appel est remboursé. Un boss touché et encore en vie repart au bout de 1 h, et l’appel n’est pas remboursé.
 - **Annonces** : Les pilotes du secteur sont prévenus quand le meneur apparaît et quand il est détruit. Ce sont des lignes Système : elles apparaissent dans l’onglet **Système** du chat, avec un compteur de lignes non lues, et pas dans **Global** ni **Local**. Le fil des éliminations nomme le pilote à qui l’élimination est créditée.
 
 <!-- crystalys-glance:end -->

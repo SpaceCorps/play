@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: 선체 장갑 -->
 # 선체 장갑 {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; 선체 장갑; 장갑 슬롯; 장갑판 -->
 
-Dormant 무리를 연구한 결과 장갑 기술의 진전이 확인되었습니다. 이 기술로 함선은 선체를 강화할 수 있습니다. **선체 장갑**은 함선의 선체 플레이트 슬롯에 장착해 선체 포인트를 더해 주는 장갑입니다. [부스터](/wiki/06-Items/Boosters.md) 페이지의 Hull Plating **Booster**와는 다르며, 그쪽은 시간제 보너스입니다.
+Dormant 무리를 연구한 결과 장갑 기술의 진전이 확인되었습니다. 이 기술로 함선은 선체를 강화할 수 있습니다. **선체 장갑**은 함선(또는 Abyssal Drone)의 선체 플레이트 슬롯에 장착해 선체 포인트를 더해 주는 장갑입니다. [부스터](/wiki/06-Items/Boosters.md) 페이지의 Hull Plating **Booster**와는 다르며, 그쪽은 시간제 보너스입니다.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ Hull Plating I은 구매합니다. **II와 III는 업그레이드입니다.** �
 
 ## 장갑 슬롯 {#hull-plate-slots}
 
-선체 장갑은 **장갑 슬롯**에만 들어갑니다. 모든 함선이 레이저, 발전기, 부가 장비, 능력, 드론 슬롯에 더해 갖는 별도의 슬롯 종류입니다. 가장 많이 가진 것은 어셈블리에서 제작하는 함선으로, 표의 네 함선과 레벨마다 하나씩 늘어 5개에서 9개인 [Miyuki](/wiki/02-Ships/Miyuki.md)입니다.
+선체 장갑은 **장갑 슬롯**에만 들어갑니다. 모든 함선이 레이저, 발전기, 부가 장비, 능력, 드론 슬롯에 더해 갖는 별도의 슬롯 종류입니다(Abyssal Drone도 하나를 가집니다. 아래 목록 참고). 가장 많이 가진 것은 어셈블리에서 제작하는 함선으로, 표의 네 함선과 레벨마다 하나씩 늘어 5개에서 9개인 [Miyuki](/wiki/02-Ships/Miyuki.md)입니다.
 
 | 함선 | 장갑 슬롯 | Hull Plating III 한 벌이 더하는 선체 |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Hull Plating I은 구매합니다. **II와 III는 업그레이드입니다.** �
 - **함선 한 척이 아니라 함선의 종류입니다.** Paragon을 위해 연 슬롯은 Paragon의 모든 디자인에서도 열려 있습니다([함선 디자인](/wiki/03-Mechanics/Ship-Designs.md)). 기술은 영구히 내 것입니다. 초기화 뒤에도 남습니다.
 - **두 구성이 함께 씁니다.** 장갑은 함선에 속합니다. 구성을 바꿔도 그대로 끼워져 있으며, 격납고는 두 구성에서 같은 장갑을 보여 줍니다.
 - **어떻게 섞어도 됩니다.** 슬롯에는 어떤 선체 장갑이든 들어가며, 같은 것 두 개도 괜찮습니다.
+- **드론도 하나를 장착할 수 있습니다.** [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone)에는 레이저나 실드용 두 슬롯 외에 장갑만 장착할 수 있는 세 번째 슬롯이 있습니다. 이 슬롯은 함선 자체의 슬롯이 아닙니다. 연구가 필요 없고, 자체 슬롯이 없는 함선에서도 작동하며, 장갑은 그 드론을 장착한 함선에 선체를 더합니다.
 - **선체의 비율은 그대로입니다.** 장갑을 끼우거나 빼도 지금 가진 선체의 비율이 유지되므로, 장갑이 나를 치료하지도 해치지도 않습니다.
 - **다른 장비와 마찬가지로** 장갑은 격납고에서, 또는 안전 지대 안에서 격납고 창으로 끼우고 뺍니다. 필드에서는 할 수 없습니다. 연구하지 않은 슬롯은 장갑을 받지 않습니다.
 
@@ -60,7 +61,7 @@ Hull Plating I은 구매합니다. **II와 III는 업그레이드입니다.** �
 
 ## 선체가 합쳐지는 방식 {#how-the-hull-adds-up}
 
-장갑은 함선 자체의 선체에 자기 선체를 더하며, 격납고와 함선 창에는 더 큰 수치가 표시됩니다. 함선의 선체와 장갑을 합한 값은 전과 같은 배율을 거칩니다. [Hull Plating Booster](/wiki/06-Items/Boosters.md)와 착용 중인 [드론 편대](/wiki/03-Mechanics/Formations.md)입니다. 선체를 바꾸는 디자인(BUCKY는 25% 더 많습니다)은 함선 자체의 선체를 바꾸며, 장갑은 그 위에 더해집니다.
+장갑은 함선 자체의 선체에 자기 선체를 더하며, 격납고와 함선 창에는 더 큰 수치가 표시됩니다. 함선의 선체와 장갑을 합한 값은 전과 같은 배율을 거칩니다. [Hull Plating Booster](/wiki/06-Items/Boosters.md)와 착용 중인 [드론 편대](/wiki/03-Mechanics/Formations.md)입니다. 선체를 바꾸는 디자인(BUCKY는 25% 더 많습니다)은 함선 자체의 선체를 바꾸며, 장갑은 그 위에 더해집니다. Abyssal Drone의 슬롯에 있는 장갑도 함선 자체의 장갑에 더해 같은 방식으로 선체를 더합니다.
 
 ## Hull Plating과 Hull Plating Booster {#hull-plating-or-booster}
 

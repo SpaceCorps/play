@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Сезонный пропуск -->
 # Сезонный пропуск {#season-pass}
 
@@ -72,9 +72,9 @@
 
 | Линия | Цена | Награды |
 | :--- | :--- | :--- |
-| **Бесплатная линия** | нет | боеприпасы, ракеты, кредиты, время бустеров и Chroma Archive ×6 |
-| **Линия «Ангар»** | 250 000 Thulium или 1 000 000 чести | обликов: 15; Chroma Archive ×15 |
-| **Линия «Туманность»** | 250 000 Thulium или 1 000 000 чести | обликов: 16; Chroma Archive ×14 |
+| **Бесплатная линия** | нет | боеприпасы, ракеты, кредиты, время бустеров и Chroma Archive ×6; плюс несколько предметов Void |
+| **Линия «Ангар»** | 250 000 Thulium или 1 000 000 чести | обликов: 15; Chroma Archive ×15; плюс несколько предметов Void |
+| **Линия «Туманность»** | 250 000 Thulium или 1 000 000 чести | обликов: 16; Chroma Archive ×14; плюс несколько предметов Void |
 
 - Платная линия покупается один раз за сезон, за **одну** из двух валют, никогда не за реальные деньги.
 - Потраченная честь не уменьшает ваши очки рейтинга.
@@ -101,7 +101,7 @@
 
 ## Награды по уровням {#rewards}
 
-В платных линиях только облики и Chroma Archive. Прочерк означает пустую клетку.
+В платных линиях облики, Chroma Archive и, с 11-го уровня, несколько [предметов Void](#void-items). Прочерк означает пустую клетку.
 
 | Уровень | Линия «Туманность» | Линия «Ангар» | Бесплатная линия |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@
 | 5 | Цвет: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Скин: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Цвет: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Скин: Company Supporter Paragon | Experience Booster, 2 ч |
+| 8 | Chroma Archive | Скин: Company Supporter Paragon | Experience Booster, 2 ч + Void Plate ×1 |
 | 9 | Цвет: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Аура: Gravity Well | Chroma Archive |
 | 11 | Цвет: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Скин: Company Supporter Storm | – |
-| 13 | Цвет: Sunset | Chroma Archive | 150 000 кредитов |
-| 14 | Chroma Archive | Скин: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Аура: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Скин: Company Supporter Storm | Void Plate ×1 |
+| 13 | Цвет: Sunset | Chroma Archive + Void Plate ×1 | 150 000 кредитов |
+| 14 | Chroma Archive + Void Plate ×1 | Скин: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Аура: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Скин: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Цвет: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Скин: Company Supporter Miyuki | Laser Damage Booster I, 1 ч |
-| 19 | Цвет: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Аура: Event Horizon | Chroma Archive |
-| 21 | Цвет: Jade | Chroma Archive | 200 000 кредитов |
-| 22 | Chroma Archive | Скин: Nature White Paragon | – |
+| 17 | Цвет: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Скин: Company Supporter Miyuki | Laser Damage Booster I, 1 ч |
+| 19 | Цвет: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Аура: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Цвет: Jade | Chroma Archive + Void Plate ×1 | 200 000 кредитов |
+| 22 | Chroma Archive + Void Plate ×1 | Скин: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Цвет: Teal | Chroma Archive | Experience Booster, 4 ч |
-| 24 | Chroma Archive | Скин: Nature White Miyuki | Ultra Core ×1 500 |
-| 25 | Аура: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Скин: Nature White Storm | Lancet III ×150 |
-| 27 | Аура: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Скин: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Скин: Nature White Miyuki | Ultra Core ×1 500 + Void Plate ×1 |
+| 25 | Аура: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Скин: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Аура: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Скин: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Выхлоп: Twin | Chroma Archive | 300 000 кредитов |
-| 30 | Аура: Singularity | Скин: Nature White Wraith | Experimental Fusion Core ×2 000 + Chroma Archive |
+| 30 | Аура: Singularity + Listener Shard ×1 | Скин: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2 000 + Chroma Archive + Listener Shard ×1 |
+
+## Предметы Void {#void-items}
+
+Пять редких материалов снаряжения [Void-Forged](/wiki/06-Items/Resources.md#void-plate) выдаются вместе с обликом или контейнером клетки на каждой линии. Платные линии начинаются с 11-го уровня. Всего по линиям:
+
+| Предмет | Бесплатная линия | Линия «Ангар» | Линия «Туманность» | Все линии |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Два из четырёх сложных [контрактов Void](/wiki/03-Mechanics/Deep-Void.md), Leviathan Hunt и False Lights, тоже дают по одному Void Plate.
+- Ничего из этого нельзя продать на аукционе.
+- Это ресурсы: что будет с забранным, написано в разделе [Вайп](#the-wipe).
 
 ## Вайп {#the-wipe}
 
 Пропуск заканчивается вместе с сезоном. Всё, до чего вы дошли на своих линиях и не забрали, придёт после вайпа, и об этом напишет системный чат.
 
 Всё, что вы забрали до вайпа, сохраняется так же, как другие вещи того же вида: облики, контейнеры и время бустеров остаются; боеприпасы, ракеты и кредиты остаются в пределах [лимитов](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) и [потолков](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) вайпа. Присланное после вайпа добавляется сверх них.
+
+**Предметы Void — это ресурсы.** Забранный до вайпа предмет лежит у вас без защиты, а вайп удаляет такие ресурсы ([Что сбрасывается](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)), если он не лежит в [Транспортном тайнике](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) и не встроен в Вечное снаряжение. Не забранный предмет придёт после вайпа, как и остальное, и будет принадлежать новому сезону.
 
 Новый сезон начинается с уровня 0 без купленных линий.
 
@@ -151,3 +169,4 @@
 - **Нужны ли обе платные линии?** Нет. Каждая линия покупается отдельно.
 - **Что, если я начну поздно?** Открывшиеся раньше недельные и сезонные задания остаются открытыми до конца сезона.
 - **Входит ли сюда Зимнее событие?** Нет. У Зимнего события своя дорожка наград, своя цена и своя страница.
+- **Можно ли продать предметы Void на аукционе?** Нет. Ничего из того, что дают клетка или контракт, нельзя выставить на продажу.

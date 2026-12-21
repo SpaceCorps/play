@@ -70,9 +70,9 @@ Every day has three missions, one from each pool. The day's pick is the same for
 
 | Lane | Price | Rewards |
 | :--- | :--- | :--- |
-| **Free Lane** | none | ammo, rockets, Credits, booster time and 6 Chroma Archives |
-| **Hangar Lane** | 250,000 Thulium or 1,000,000 honor | 15 looks and 15 Chroma Archives |
-| **Nebula Lane** | 250,000 Thulium or 1,000,000 honor | 16 looks and 14 Chroma Archives |
+| **Free Lane** | none | ammo, rockets, Credits, booster time and 6 Chroma Archives, plus a few Void items |
+| **Hangar Lane** | 250,000 Thulium or 1,000,000 honor | 15 looks and 15 Chroma Archives, plus a few Void items |
+| **Nebula Lane** | 250,000 Thulium or 1,000,000 honor | 16 looks and 14 Chroma Archives, plus a few Void items |
 
 - A paid lane is bought once a season, in **one** of the two currencies, never with real money.
 - Honor you spend does not lower your ranking points.
@@ -99,7 +99,7 @@ All 10 are 1,875,000 Thulium or 7,500,000 honor. Before you pay, the pass shows 
 
 ## Rewards by Level {#rewards}
 
-The paid lanes hold looks and Chroma Archives only. A dash is an empty tile.
+The paid lanes hold looks, Chroma Archives and, from level 11, a few [Void items](#void-items). A dash is an empty tile.
 
 | Level | Nebula Lane | Hangar Lane | Free Lane |
 | ---: | :--- | :--- | :--- |
@@ -110,35 +110,53 @@ The paid lanes hold looks and Chroma Archives only. A dash is an empty tile.
 | 5 | Colour: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Colour: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h + Void Plate ×1 |
 | 9 | Colour: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Colour: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Colour: Sunset | Chroma Archive | 150,000 Credits |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Colour: Sunset | Chroma Archive + Void Plate ×1 | 150,000 Credits |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Colour: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
-| 19 | Colour: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Colour: Jade | Chroma Archive | 200,000 Credits |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Colour: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
+| 19 | Colour: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Colour: Jade | Chroma Archive + Void Plate ×1 | 200,000 Credits |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Colour: Teal | Chroma Archive | Experience Booster, 4 h |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1,500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1,500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Exhaust: Twin | Chroma Archive | 300,000 Credits |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2,000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2,000 + Chroma Archive + Listener Shard ×1 |
+
+## Void Items
+
+Five rare materials of the [Void-Forged](/wiki/06-Items/Resources.md#void-plate) gear are paid beside the look or case of a tile, on every lane. The paid lanes start at level 11. In all, per lane:
+
+| Item | Free Lane | Hangar Lane | Nebula Lane | All lanes |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Two of the four hard [Void contracts](/wiki/03-Mechanics/Deep-Void.md), Leviathan Hunt and False Lights, pay one Void Plate each too.
+- None of them can be sold on the Auction.
+- They are resources: [The Wipe](#the-wipe) says what happens to one you claim.
 
 ## The Wipe
 
 The pass ends with the season. What you reached on your lanes and did not claim is sent to you after the wipe, and a line in the System chat says so.
 
 What you claimed before the wipe is kept like anything else of its kind: looks, containers and booster time stay; ammo, rockets and Credits stay up to the wipe's [limits](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) and [caps](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps). What is sent after the wipe comes on top of them.
+
+**Void items are resources.** One you claimed before the wipe is loose, and the wipe deletes loose resources ([What resets](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)) unless it is in your [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) or built into Eternal gear. One you did not claim is sent to you after the wipe, as the rest is, and belongs to the new season.
 
 The new season starts at level 0 with no lanes bought.
 
@@ -149,3 +167,4 @@ The new season starts at level 0 with no lanes bought.
 - **Do I need both paid lanes?** No. Each lane is bought on its own.
 - **What if I join late?** The weekly and season missions that opened earlier stay open until the season ends.
 - **Is the Winter Event part of it?** No. The Winter Event has its own track, price and page.
+- **Can I sell the Void items on the Auction?** No. Nothing a tile or a contract gives is ever listed.

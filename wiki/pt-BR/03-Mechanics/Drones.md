@@ -1,14 +1,14 @@
-<!-- wiki-i18n source: ecb97ce5ddf9142a -->
+<!-- wiki-i18n source: 5bf7ac6d78c58f5a -->
 <!-- wiki-i18n title: Drones -->
 # Mecânica dos drones {#drone-mechanics}
 
-Os drones são unidades de apoio autônomas que voam ao lado da sua nave. Eles oferecem slots de equipamento adicionais e contribuem diretamente para o desempenho de combate da sua nave. Um Slave Drone também cresce: ele ganha experiência toda vez que você destrói um alienígena e sobe por **oito níveis**, de uma pequena esfera blindada a uma canhoneira de asas em crescente. Na Montagem, um Slave Drone pode ser melhorado para **Master Drone**, que recomeça os níveis (veja Master Drone abaixo). Os drones também permitem que você use uma **formação de drones**: ela só funciona se você tiver pelo menos um drone na sua frota (veja [Formações de drones](/wiki/03-Mechanics/Formations.md)).
+Os drones são unidades de apoio autônomas que voam ao lado da sua nave. Eles oferecem slots de equipamento adicionais e contribuem diretamente para o desempenho de combate da sua nave. Um Slave Drone também cresce: ele ganha experiência toda vez que você destrói um alienígena e sobe por **oito níveis**, de uma pequena esfera blindada a uma canhoneira de asas em crescente. Na Montagem, um Slave Drone pode ser melhorado para **Master Drone**, que recomeça os níveis (veja Master Drone abaixo). Os drones também permitem que você use uma **formação de drones**: ela só funciona se você tiver pelo menos um drone na sua frota (veja [Formações de drones](/wiki/03-Mechanics/Formations.md)). Um Master Drone, por sua vez, pode ser melhorado para **Abyssal Drone**, que tem um slot a mais e não perde nada (veja Abyssal Drone abaixo).
 
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
 
 ## Como obter drones {#getting-drones}
 
-Cada drone que você possui, um **Slave Drone** ou um Master Drone, abre os seus slots de drone (um para um Slave Drone, dois para um Master Drone), até **8** drones. A Loja vende Slave Drones por créditos e, a partir do quarto, também por Thulium. Cada um custa mais do que o anterior: os preços estão em [Drones](/wiki/06-Items/Drones.md).
+Cada drone que você possui, um **Slave Drone**, um Master Drone ou um Abyssal Drone, abre os seus slots de drone (um para um Slave Drone, dois para um Master Drone, três para um Abyssal Drone), até **8** drones. A Loja vende Slave Drones por créditos e, a partir do quarto, também por Thulium. Cada um custa mais do que o anterior: os preços estão em [Drones](/wiki/06-Items/Drones.md).
 
 ## Disposição de voo e movimento {#formation-movement}
 
@@ -30,11 +30,11 @@ Você pode desligar os drones em Configurações › Interface: **Mostrar meus d
 
 Os drones funcionam como suportes de equipamento que ampliam a sua nave.
 
-- Um Slave Drone tem **1 slot** e um Master Drone **2**, até **8 drones**.
-- Você pode equipar **lasers** e **escudos** nesses slots, em qualquer um dos dois slots de um Master Drone. Mais nada cabe: nem motores, nem núcleos adaptativos.
+- Um Slave Drone tem **1 slot**, um Master Drone **2** e um Abyssal Drone **3** (o terceiro aceita apenas uma blindagem), até **8 drones**.
+- Você pode equipar **lasers** e **escudos** nesses slots, em qualquer um dos dois slots de um Master Drone e nos dois primeiros de um Abyssal Drone. O terceiro slot de um Abyssal Drone aceita apenas uma **blindagem**. Mais nada cabe em lugar nenhum: nem motores, nem núcleos adaptativos.
 - **Os lasers contam por inteiro.** Um laser em um drone dispara quando você dispara, soma o dano dele à sua rajada e gasta munição como qualquer outro laser (cada laser queima uma unidade de munição por rajada). Os dois lasers de um Master Drone são dois lasers.
 - **Os escudos também contam por inteiro.** Um escudo em um drone conta como um em um slot de núcleo, em qualquer um dos dois slots: a capacidade e a recarga dele, com as células de escudo encaixadas, a absorção dele na média da sua nave, o bônus de escudo e a penalidade de velocidade. Ele é ordenado junto com os escudos da própria nave pelo que conta depois da parcela do slot (o slot de um drone conta 100%; os quatro melhores contam por inteiro, o quinto e os seguintes valem menos, veja [Mecânica dos escudos](/wiki/03-Mechanics/Shields.md)), e os bônus da Forja, os bônus da Loja de PR e a penetração de escudo de quem ataca agem sobre ele como sobre qualquer escudo. O nível do drone aumenta só o laser dele, nunca o escudo. Enquanto um drone está sendo melhorado, os slots dele ficam desligados, tanto o escudo quanto o laser. Antes da versão 0.4.7, um escudo em um drone não somava nada.
-- **Um laser ou um escudo?** Um slot guarda um ou outro: um laser soma um laser à sua rajada, um escudo soma os pontos de escudo dele. Em uma nave pequena com bons escudos, os pontos extras somam pouco, porque o casco acaba primeiro; em um casco grande, eles permitem aguentar muito mais.
+- **Um laser ou um escudo?** Cada um desses slots guarda um ou outro: um laser soma um laser à sua rajada, um escudo soma os pontos de escudo dele. Em uma nave pequena com bons escudos, os pontos extras somam pouco, porque o casco acaba primeiro; em um casco grande, eles permitem aguentar muito mais.
 - **As formações precisam de um drone, não de um slot.** Uma [formação de drones](/wiki/03-Mechanics/Formations.md) funciona enquanto você tiver pelo menos um drone. Ela não ocupa nenhum slot de drone, e o número de drones, os níveis deles e o que carregam não a alteram.
 
 ## Níveis {#levels}
@@ -99,6 +99,12 @@ Um Slave Drone vira um **Master Drone** quando você o melhora na Montagem, depo
 Enquanto a melhoria está em andamento, o drone fica bloqueado: você não pode melhorá-lo de novo nem excluí-lo, e o slot dele fica **offline**, então o laser nele não dispara até a tarefa terminar (até lá, ele continua sendo um Slave Drone com um slot). Ela entra na fila atrás das suas outras tarefas, como qualquer criação.
 
 Um Master Drone é um dos seus 8 drones: ele conta para o limite de drones e para o preço do próximo Slave Drone, de modo que melhorar não muda nenhum dos dois, e ele permanece no reset da temporada com o nível e o XP. Em voo, ele é a canhoneira completa em dourado. Um Master Drone tem **dois slots de equipamento** onde um Slave Drone tem um: cada um aceita um laser ou um escudo, e o bônus de nível vale para o laser em qualquer um deles. No mais, é um Slave Drone: os mesmos oito níveis e o mesmo bônus de laser. Os Master Drones que você fez antes de ele ter o segundo slot agora o têm, e o que carregavam continua onde estava. Os Master Drones criados antes de existirem as melhorias no próprio drone são itens comuns no seu inventário e não voam.
+
+### Abyssal Drone
+
+Um Master Drone vira um **Abyssal Drone**, o drone Void-Forged, quando você o melhora na Montagem, depois de pesquisada a tecnologia do Abyssal Drone ([Pesquisa](/wiki/03-Mechanics/Research.md)). A receita custa 230.000.000 de créditos, 2.300.000 Thulium, 15 Void Plates, 4 Abyssal Cores, 1 Flagship Log, 2 Listener Shards, 100 Dark Matter, 1.000 Ship Fragments, 280 Reinforced Hull Plates e 100 Power Cores e leva 4 horas (os itens do Void vêm do [Deep Void](/wiki/03-Mechanics/Deep-Void.md)). Como a melhoria do Master Drone, ela não consome um drone: **você escolhe qual Master Drone** será melhorado (o seletor mostra o nível e o XP de cada um), e esse mesmo drone, com o seu número e tudo o que está encaixado nele, vira um Abyssal Drone quando a tarefa termina. Nada vai para o seu inventário e não há nada para coletar: o Registro do jogo avisa quando termina, inclusive no caso de uma melhoria que terminou enquanto você estava fora.
+
+**Nada é reiniciado:** um Abyssal Drone mantém o nível e o XP do seu Master Drone, e o que ele carregava continua onde estava. A única mudança é **um slot a mais**: um terceiro, onde um Master Drone tem dois. Os dois primeiros continuam como antes, cada um aceita um laser ou um escudo, e o bônus de nível vale para o laser em qualquer um deles. O terceiro aceita uma [blindagem](/wiki/06-Items/Hull-Plating.md#hull-plate-slots) e mais nada, e essa é a história do Abyssal Drone: por tunelamento quântico, cada drone soma à sua nave o casco da própria blindagem. A blindagem aumenta o casco máximo da nave onde quer que você voe, além das blindagens da própria nave, e funciona também em uma nave sem slots de blindagem próprios. O slot não exige pesquisa, e oito Abyssal Drones carregam oito blindagens. Colocar ou tirar a blindagem mantém a sua proporção de casco, então ela nunca cura nem machuca você. A canhoneira dourada, o dano, o casco, a velocidade, as habilidades e o peso são os do Master Drone. Enquanto a tarefa roda, o drone fica bloqueado e os slots dele ficam offline, como em qualquer melhoria, e a tarefa entra na fila atrás das suas outras tarefas. Um Abyssal Drone conta como um dos seus 8 drones e como um para o preço do próximo Slave Drone, e permanece no reset da temporada com o nível, o XP e o que carrega.
 
 ## Comportamento em combate {#combat-behavior}
 

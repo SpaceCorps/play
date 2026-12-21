@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8744540e231a0dfa -->
+<!-- wiki-i18n source: a8f859e7f8deeb7a -->
 <!-- wiki-i18n title: 锻造炉 -->
 # 锻造炉 {#the-forge}
 
@@ -143,7 +143,7 @@
 - **加成保持不变。** 新物品沿用你消耗的部件的加成：属性相同、数值相同，不会重新随机（有两项加成的共鸣·Damage Amp III 制成带有这两项加成的共鸣·Damage Amp IV，只有一项的则制成带有这一项的）。部件的每一项属性在升级后的物品上也有，所以每一项加成都有位置，升级既不会为空插槽调谐，也不会拿走任何加成。加成在你把任务加入队列的那一刻就已确定，你领取到的就是当时确定的结果：等待领取不会改变任何东西；如果取消任务，退回的就是完全相同的部件，等级和加成都和原来一样。在这条规则之前加入队列的任务保留它当时随机出的加成。真正花钱的是锻造炉为部件做的事：一件升华部件相当于超过一百万信用点的锻造步骤，而升级会保留它的全部。**装备的完整度和重排次数也会一并保留**：升级不是修复，也不会抹掉任何一道裂痕。
 - **强化板。** 除了 Thulium 和外星人的掉落物之外，每次模块升级都需要板。最后一阶需要 **4 块 Dark Matter Plate** 和至少 1 个 Ancient Control Unit：IV 阶的增幅器、护盾电池或推进器，以及 Heavy Shield Core、Engine III、Adaptive Core III 和 Helios Beam。更前面的几步需要 **Velkonite Reinforced Plate**：II 或 III 阶的增幅器需要 2 块，II 或 III 阶的护盾电池或推进器需要 4 块，Quantum Laser III 需要 3 块，Engine II 或 Adaptive Core II 需要 4 块，Starfire-III 需要 8 块（Helios Beam 还需要 18 块 Orvium Reinforced Plate）。外星人不会掉落其中任何一种。你的 [Skylab](/wiki/03-Mechanics/Skylab.md) 锻造厂会用矿石制造 Velkonite 和 Orvium 强化板，锻造厂 1 级时每块 Velkonite 板需要 40 个矿石。1 级的 Velkonite 采集器每小时开采 10 个矿石，所以一个 III 阶增幅器的强化板需要 8 小时的开采，一个 III 阶护盾电池或推进器的则需要 16 小时（5 级采集器分别是 4 小时和 9 小时）。装配站在你研究了这块板的配方之后，用 5 个 Dark Matter、1 块 Velkonite Reinforced Plate、1 块 Orvium Reinforced Plate 和 250 Thulium 压制一块 [Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)。各种材料的来源见[资源](/wiki/06-Items/Resources.md)页面。锻造炉自己的步骤需要掉落物和信用点，其最高几步还需要 Dark Matter Plate（共鸣升至辉耀：23 块 Reinforced Hull Plate 和 2 块 Dark Matter Plate；辉耀升至升华：2 块 Dark Matter Plate），与模块升级最后一阶所用的是同一种板。
 - **使用哪一件副本。** 由你选择。当你持有的副本各不相同（等级或加成不同）时，配方卡片会把它们显示成一排图块：点击要使用的那一件，图块下方的一行会显示它将变成什么（“共鸣·Damage Amp III”，接着是“成品：共鸣·Damage Amp IV”）。如果你没有选择，最普通的那件会被使用：先用等级最低的，同一等级的副本中先用最旧的，无论它们的加成如何。只要还有更普通的未使用副本，共鸣或更高等级的副本就绝不会被使用。使用高于标准等级的副本时会先询问，并写明该物品的名称。
-- **哪些副本可以使用。** 未使用的：舰船上的（技能槽位中的也算）、嵌入在另一件物品中的、装在你的 Skylab 引擎模块或防御模块里的、自身带有电池或推进器的，或在[运输储藏库](/wiki/03-Mechanics/Cargo.md)中的副本都不能使用，装配站会告诉你这一点。请先把它取下或从储藏库中取出。同时开始的两次升级不能使用同一件副本。
+- **哪些副本可以使用。** 未使用的：舰船上的（技能槽位中的也算）、嵌入在另一件物品中的、装在你的 Skylab 引擎模块或防御模块里的、自身带有电池或推进器的，或在[运输储藏库](/wiki/03-Mechanics/Cargo.md)中的副本都不能使用，装配站会告诉你这一点。请先把它取下或从储藏库中取出。同时开始的两次升级不能使用同一件副本。挂着**挂锁**的副本同样不能使用。放在[配装](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)里的副本可以：装配站会先询问并列出这些配装，你领取升级后，它们会在同一槽位以相同的模块持有新部件。
 
 - **Quantum Laser III 同样是一次升级。** 它由一把 **Quantum Laser II**（商店里的激光）制成（另需 1,500 Thulium、10 个 Ship Fragment 和 3 块 Velkonite Reinforced Plate：见[激光与弹药](/wiki/06-Items/Lasers.md)），以上所有规则都适用：共鸣·Quantum Laser II 制成共鸣·Quantum Laser III，带有相同的加成，由你选择副本，使用高于标准等级的副本前配方卡片会先询问，Quantum Laser II 必须是未使用状态：请先在机库中把它取下，在你取下之前，“组装”按钮会显示“请先取下 Quantum Laser II”。等级随后继续向上传递：共鸣·Quantum Laser III 制成共鸣·Starfire-III。
 

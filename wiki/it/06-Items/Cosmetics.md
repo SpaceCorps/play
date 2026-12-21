@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Cosmetici -->
 # Cosmetici {#cosmetics}
 
@@ -44,7 +44,7 @@ L’[Archivio cromatico](/wiki/06-Items/Containers.md#chroma-archive) può dare 
 
 ## Livree dei droni {#drone-liveries}
 
-Ogni collezione ha una livrea per i tuoi droni negli stessi colori, e un Master Drone la porta un po’ più chiara di uno Slave Drone. Nella vista Droni dell’Hangar il riquadro **Livrea dei droni** ti lascia scegliere **Come la mia nave**, che prende la livrea della skin della tua nave, o la livrea di una qualsiasi collezione di cui hai una skin. **Mostra i miei droni** e **Mostra droni nemici** in Impostazioni › Interfaccia continuano a decidere quali droni vedi.
+Ogni collezione ha una livrea per i tuoi droni negli stessi colori, e un Master Drone o un Abyssal Drone la porta un po’ più chiara di uno Slave Drone. Nella vista Droni dell’Hangar il riquadro **Livrea dei droni** ti lascia scegliere **Come la mia nave**, che prende la livrea della skin della tua nave, o la livrea di una qualsiasi collezione di cui hai una skin. **Mostra i miei droni** e **Mostra droni nemici** in Impostazioni › Interfaccia continuano a decidere quali droni vedi.
 
 ## Aura e scia {#aura-and-exhaust}
 

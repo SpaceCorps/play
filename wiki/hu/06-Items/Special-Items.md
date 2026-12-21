@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Különleges tárgyak -->
 # Különleges tárgyak {#special-items}
 
@@ -44,7 +44,7 @@ A ritkaság a játék szokásos skáláját követi. Hogy a fiókod egy fajtáb�
 
 ### Schematics
 
-**24 órát levesz a most futó kutatásból.** Ha **legfeljebb 24 óra** van hátra, a kutatás azonnal **befejeződik**; ha több, 24 órát veszít, és fut tovább, és még egy Schematics használható rajta. A [Kutatóközpont](/wiki/03-Mechanics/Research.md) 247 technológiájából 220 legfeljebb 24 órát vesz igénybe, ezért egyetlen Schematics az elejétől befejezi őket. A másik 27 tovább tart, a legtöbb 48 vagy 72 órát, a Rocket Launcher III, IV és V pedig 96, 168 és 240 órát, és 2–10 Schematics kell hozzájuk.
+**24 órát levesz a most futó kutatásból.** Ha **legfeljebb 24 óra** van hátra, a kutatás azonnal **befejeződik**; ha több, 24 órát veszít, és fut tovább, és még egy Schematics használható rajta. A [Kutatóközpont](/wiki/03-Mechanics/Research.md) 248 technológiájából 220 legfeljebb 24 órát vesz igénybe, ezért egyetlen Schematics az elejétől befejezi őket. A másik 28 tovább tart, a legtöbb 48 vagy 72 órát, a Rocket Launcher III, IV és V pedig 96, 168 és 240 órát, és 2–10 Schematics kell hozzájuk.
 
 - **A technológia saját idejét veszi le, nem a falióráét.** A 24 óra a technológia saját kutatási ideje, az, amelyik a kártyáján áll. A Thulium-boost gyorsabban futtat egy kutatást, de nem változtatja meg, mennyit vesz le egy használat; ha egy boost lefedné a kutatás végét, egy használat kevesebb várakozási órát spórol (dupla sebességnél egy nap kutatás 12 óra várakozás). A megerősítés megmondja, mit fog mutatni az időzítő.
 - **A kutatás úgy megy tovább, ahogy volt.** A kutatás, amely 24 órát veszít, megtartja a helyét: a boost tovább fut, a sor érintetlen marad, és mögötte semmi sem indul el. A tudományra váró kutatás továbbra is vár: a Schematics időt ad, nem üzemanyagot.
@@ -77,7 +77,7 @@ A ritkaság a játék szokásos skáláját követi. Hogy a fiókod egy fajtáb�
 **Legfeljebb 30 percet** átugrik a **gyártási soródból**: a sor ennyi munkával előrébb lép, a futó munka hamarabb véget ér, és a mögötte lévők hamarabb indulnak. Ha az egész sorban 30 percnél kevesebb van hátra, azt ugrja át, ami van.
 
 - **Az általa befejezett munkák utána nem szakíthatók meg.** Egy kész munkát nem lehet megszakítani, csak átvenni. A lap kilistázza ezeket a munkákat, mielőtt megerősítenéd.
-- **A helyben fejlesztések** (egy Master Drone, egy [dizájnná](/wiki/03-Mechanics/Ship-Designs.md) átalakított hajó), amelyek idejét a Seal befejezi, azonnal elkészülnek.
+- **A helyben fejlesztések** (egy Master Drone vagy egy Abyssal Drone, egy [dizájnná](/wiki/03-Mechanics/Ship-Designs.md) átalakított hajó), amelyek idejét a Seal befejezi, azonnal elkészülnek.
 - **A megszakítás továbbra is visszatérít.** Egy még várakozó munka, amelyet megszakítasz, a teljes elszámolását visszakapja, mint eddig; maga a Seal nem jön vissza.
 - **Csak a gyártási sor.** A Seal nem érinti a P.E.T.-bölcső munkáit, a kutatást, a Skylab fejlesztéseit és az expedíciót sem.
 - **Elutasítja** a rendszer, ha a sorban semmi sem fut vagy vár.

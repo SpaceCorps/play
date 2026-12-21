@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7a4a6e85a200042e -->
+<!-- wiki-i18n source: 333893c071e1675e -->
 <!-- wiki-i18n title: Kutatás -->
 # Kutatás {#research}
 
@@ -30,7 +30,7 @@ Ez az oldal tartalmazza a teljes technológiafát az egyes technológiák idejé
 
 <!-- research-centre:end -->
 
-**Schematics.** Egy [Schematics](/wiki/06-Items/Special-Items.md#schematics) 24 órát levesz a most futó kutatásból: ha legfeljebb 24 óra van hátra, azonnal befejeződik, a hosszabb pedig 24 órát veszít, és fut tovább (a 247 technológiából 220 legfeljebb 24 órát vesz igénybe, így egyetlen Schematics az elejétől befejezi őket; a másik 27-nek 2–10 kell). Amibe a kutatás került, azt az elején kifizetted, és nem adják vissza, a tudomány, amelyet a kihagyott idő elégetett volna, a tartályodban marad, és amikor a kutatás befejeződött, a sorod következő technológiája azonnal elindul.
+**Schematics.** Egy [Schematics](/wiki/06-Items/Special-Items.md#schematics) 24 órát levesz a most futó kutatásból: ha legfeljebb 24 óra van hátra, azonnal befejeződik, a hosszabb pedig 24 órát veszít, és fut tovább (a 248 technológiából 220 legfeljebb 24 órát vesz igénybe, így egyetlen Schematics az elejétől befejezi őket; a másik 28-nek 2–10 kell). Amibe a kutatás került, azt az elején kifizetted, és nem adják vissza, a tudomány, amelyet a kihagyott idő elégetett volna, a tartályodban marad, és amikor a kutatás befejeződött, a sorod következő technológiája azonnal elindul.
 
 **A lézererősítők és az utolsó szint.** A II–IV. szintű Damage, Crit és Penetration Amp-eket úgy kell kikutatni, mint minden mást, ami gyártható. Azok a pilóták, akik az erősítővonalak érkezésekor erősítőt birtokoltak vagy sorba állítottak, megkapták mindegyik technológiáját és az alatta lévő szintekét. Tizenhárom technológiához másik fa technológiája kell, a Dark Matter Plate-é, az Erőforrások fáról, mert minden fejlesztési lánc utolsó szintje négy plate-et és egy Ancient Control Unitot kér. Ezek: a IV. szintű Damage, Crit és Penetration Amp, a IV. szintű Absorption és Capacity Shield Cell, a IV. szintű Impulse és Momentum Thruster, a Heavy Shield Core, az Engine III, az Adaptive Core III, a Helios Beam, az Extra Slots CPU III és a Base CPU II. Aki korábban kikutatta valamelyiket, az megtartja, de a plate-jeinek elkészítéséhez szüksége van a plate technológiájára. Az alábbi fa nem rajzol hozzá nyilat, de a táblázat felsorolja, a játékbeli kártya pedig megnevezi ([Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md)).
 
@@ -126,13 +126,13 @@ A fa csúcsán lévő technológiákhoz Dark Matter is kell. A [feketelyukból](
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- **10 Dark Matter** az alábbi táblázat 43 technológiájának mindegyikéhez, a tudományon felül: a kutatás indulása előtt helyezd be a Kutatóközpontba (a leltáradból, leszállt hajóval), és a kutatás induláskor elveszi.
+- **10 Dark Matter** az alábbi táblázat 44 technológiájának mindegyikéhez, a tudományon felül: a kutatás indulása előtt helyezd be a Kutatóközpontba (a leltáradból, leszállt hajóval), és a kutatás induláskor elveszi.
 - **A szabály:** egy Epikus vagy magasabb ritkaságú tárgy, amelynek kutatása 10 óra vagy tovább tart. Az N.I.K.E.-nek, amely a Dark Matter forrása, soha nincs rá szüksége.
 - **A drónformációk** kívül esnek a szabályon: minden formációkutatás Dark Mattert kér, erősségtől függően 5, 13 vagy 20 darabot, ahogy a táblázat mutatja.
 - **A hajótest-páncélzat** szintén kívül esik a szabályon: két kutatása többet kér, egy napnyi kutatásért 25, két napért 40 Dark Mattert, ahogy a táblázat mutatja.
 - **Ha megszakítasz egy kutatást,** a hozzá belehelyezett Dark Matter visszakerül a Kutatóközpontba. A haladás és az addig elégetett tudomány nem.
 - **Egy egész sor.** A sorba állítás ingyen van, és minden sorban álló technológia az indulásakor veszi el a saját adagját, ezért az egész sorhoz szükséges Dark Matter-t egyszerre helyezd be. A Hozzáadás gomb addig tölti fel a Kutatóközpontot, amennyit a sorban álló technológiák összesen elvisznek (és a kiválasztott technológia, ha még nincs sorban), akármennyi kell is az elsőnek, és minden sorban álló technológia mutatja, fedezi-e a Központ Dark Matter-e. A Dark Matter hiánya miatt megállt sor magától elindul, amint hozzáadod a hiányzót.
-- Együtt 684 Dark Mattert kérnek.
+- Együtt 694 Dark Mattert kérnek.
 
 | Technológia | Ritkaság | Kutatási idő | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -193,6 +193,7 @@ A fa csúcsán lévő technológiákhoz Dark Matter is kell. A [feketelyukból](
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Örök | 1 nap | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | Örök | 1 nap | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | Örök | 1 nap | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | Örök | 3 nap | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Örök | 10 óra | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Örök | 10 óra | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | Örök | 10 óra | 10 |
@@ -480,6 +481,7 @@ Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | r
 Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Abyssal Drone | drone, eternal | craft 230000000 Credits, 2300000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Master Drone, 1000 Ship Fragment, 280 Reinforced Hull Plate, 100 Power Core, 100 Dark Matter, 1 Flagship Log, 2 Listener Shard, 15 Void Plate, 4 Abyssal Core | /wiki/06-Items/Drones.md#available-drones
 Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
@@ -505,6 +507,7 @@ Void Plate => Engine IV
 Void Plate => Impulse Thruster V
 Void Plate => Momentum Thruster V
 Void Plate => Adaptive Core IV
+Void Plate => Abyssal Drone
 Abyssal Core => Abyssal Lance
 Abyssal Core => Void Aegis Core
 Abyssal Core => Capacity Shield Cell V
@@ -516,6 +519,7 @@ Abyssal Core => Engine IV
 Abyssal Core => Impulse Thruster V
 Abyssal Core => Momentum Thruster V
 Abyssal Core => Adaptive Core IV
+Abyssal Core => Abyssal Drone
 ```
 
 
@@ -723,6 +727,7 @@ A Kutatás nézet Pilóta családja olyan technológiákat tartalmaz, amelyek ne
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 nap | 86 400 | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 nap | 86 400 | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1 nap | 86 400 | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Master Drone](/wiki/06-Items/Drones.md#available-drones), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3 nap | 259 200 | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 óra | 36 000 | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 óra | 36 000 | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10 óra | 36 000 | 10 |
@@ -735,10 +740,10 @@ Az osztályok kutatási idő szerint:
 | A | 30 perc–1 óra | 18 | 10 óra | 36 000 | 0 |
 | B | 2 óra–6 óra | 39 | 6 nap 1 óra | 515 200 | 0 |
 | C | 7 óra–10 óra | 27 | 10 nap 23 óra | 886 000 | 135 |
-| D | 11 óra–10 nap | 62 | 90 nap 5 óra | 7 437 600 | 549 |
-| Összesen |  | 146 | 107 nap 15 óra | 8 874 800 | 684 |
+| D | 11 óra–10 nap | 63 | 93 nap 5 óra | 7 696 800 | 559 |
+| Összesen |  | 147 | 110 nap 15 óra | 9 134 000 | 694 |
 
-Egymás után kutatva a teljes fa 107 nap 15 óra alatt készül el. Ha a boost végig be van kapcsolva, 53 nap 19 óra 30 perc alatt, ami 54 boost és 270 000 Thulium; a tudomány ugyanannyi.
+Egymás után kutatva a teljes fa 110 nap 15 óra alatt készül el. Ha a boost végig be van kapcsolva, 55 nap 7 óra 30 perc alatt, ami 56 boost és 280 000 Thulium; a tudomány ugyanannyi.
 
 <!-- research-technologies:end -->
 

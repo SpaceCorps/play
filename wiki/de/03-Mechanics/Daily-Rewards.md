@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Tägliche Belohnungen -->
 # Tägliche Belohnungen {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; tägliche belohnung; täglicher login; login-bonus; kalender; adventskalender; truhe; saisonprämie; bauplan; serie -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; tägliche belohnung; täglicher login; login-bonus; kalender; adventskalender; truhe; saisonprämie; bauplan; serie; level bonus; pilot level -->
 
 Jede Saison hat einen **Kalender der täglichen Belohnungen**: ein Geschenk für jeden Tag der Saison, immer Munition oder Raketen. Drück an der Station auf **Abholen**, und das Geschenk des Tages gehört dir. Je mehr Tage du abholst, desto mehr bekommst du: Vier **Truhen** kommen bei 7, 14, 21 und 28 abgeholten Tagen, und in den letzten drei Tagen der Saison kannst du die **Saisonprämie** nehmen. Ein verpasster Tag kostet dich das Geschenk dieses Tages und sonst nichts. Du findest den Kalender auf der **Startseite** (die Karte **Tägliche Belohnungen**) und unter **Pilot › Saison › Kalender**.
 
@@ -13,6 +13,7 @@ Jede Saison hat einen **Kalender der täglichen Belohnungen**: ein Geschenk für
 - **6 Stunden Gnadenfrist.** Eine Kachel bleibt 6 Stunden nach dem Ende ihres Tages offen.
 - **Keine Serie.** Ein verpasster Tag kostet nur die Kachel dieses Tages und sonst nichts. Es zählt, wie viele Tage du abgeholt hast, nicht ob sie aufeinanderfolgten.
 - **4 Truhen**, bei 7, 14, 21 und 28 abgeholten Tagen.
+- **Ein Levelbonus.** Ab Pilotenlevel 12 legen die Truhen bei 7, 14 und 21 Tagen und drei der Void-Aufträge Dark Matter Plates, Void Plates und weitere Materialien für Void-Forged-Ausrüstung dazu ([Levelbonus](#level-bonus)).
 - **Eine Saisonprämie** in den letzten drei Tagen der Saison: ein Souvenir-Look bei 10 abgeholten Tagen und ein Bauplan für ein Schiffsdesign bei 20.
 - **Jeder Wipe bringt einen neuen Kalender.** Du siehst jedes Geschenk der Saison ab Tag 1.
 - **Munition und Raketen.** Jedes tägliche Geschenk ist eine der beiden stärksten Sorten Lasermunition oder eine epische Rakete ([Die Geschenke](#the-gifts)). Die Truhen und die Saisonprämie sind davon getrennt.
@@ -71,6 +72,25 @@ Jede Truhe enthält einen **Specimen Vault**, den Container, der von allem ein b
 
 Kann das Spiel den Container nicht ausgeben, zum Beispiel weil Container nicht eingeschaltet sind, zahlt die Truhe stattdessen ein **Bündel** aus Credits, Thulium und einem Booster von ungefähr gleichem Wert. Eine Truhe geht nie verloren, und du bekommst nie beides.
 
+## Levelbonus {#level-bonus}
+
+Ab **Pilotenlevel 12** legen die Tagesbelohnungen Materialien für [Void-Forged-Ausrüstung](/wiki/06-Items/Resources.md#void-plate) dazu, und zwar mehr, je höher dein Level ist. Unter Level 12 ändert sich nichts. Es zählt dein Pilotenlevel **beim Abholen**: Ein Level, das du später erreichst, wirkt ab deinem nächsten Abholen, und eine Truhe, die du schon hast, wird nicht noch einmal bezahlt.
+
+**Truhen.** Die Truhen bei 7, 14 und 21 Tagen enthalten, was sie immer enthielten, und obendrauf die Zeile deines Levels. Die Truhe bei 28 Tagen und die täglichen Kacheln haben keinen Levelbonus.
+
+| Pilotenlevel | 7 Tage | 14 Tage | 21 Tage |
+| :--- | :--- | :--- | :--- |
+| 1 bis 11 | nichts extra | nichts extra | nichts extra |
+| 12 bis 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 bis 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 bis 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void-Aufträge.** Drei der vierzehn [Void-Aufträge](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) legen beim Abholen einen Bonus derselben Art dazu: **Revenant-Jagd** zahlt [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 ab Level 12, ×10 ab Level 14 und ×15 ab Level 17; **Mite-Säuberung** zahlt [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 ab Level 12, ×2 ab Level 14 und ×3 ab Level 17; der schwere Auftrag **Leviathan-Jagd** zahlt [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 ab Level 14. Void Control hängt drei Aufträge am Tag aus, daher wechselt von Tag zu Tag, welche davon du abholen kannst. Die Winteraufgaben haben keinen Levelbonus.
+
+Der Reiter Kalender zeigt den Bonus unter jeder Truhe und Mission Control bei jedem Auftrag: grau und mit dem nötigen Level, bis du es erreichst. Fährst du mit der Maus darüber, siehst du alle Level.
+
+Der Bonus besteht aus gewöhnlichen Gegenständen: Sie tragen kein Label **Handelbar** und lassen sich daher nicht in der Auktion anbieten, und der Wipe löscht sie, wenn sie nicht in deinem [Transport-Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) liegen.
+
 ## Saisonprämie {#season-prize}
 
 Die Saisonprämie hat zwei Stufen. Du holst sie in den **letzten drei Tagen** der Saison ab (Tag 27 bis 29), bis der Countdown des Wipe beginnt. Vor Tag 27 sagt der Reiter **Öffnet an den letzten drei Tagen**, auch wenn du die Tage schon hast. Jede Stufe wird einmal abgeholt, in beliebiger Reihenfolge.
@@ -98,6 +118,7 @@ Eine neue Saison ist ein neuer Kalender. Beim [Wipe](/wiki/03-Mechanics/Wipe-Tim
 
 - **Behalten:** die Munition und die Raketen des Kalenders nimmt der Wipe von selbst mit, bis zu einer Grenze für jede Sorte ([Munition und Raketen](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Ebenfalls behalten: Booster, Credits, Thulium, Looks, Technologien (ein Bauplan) und Container.
 - **Gelöscht:** jeder andere Gegenstand, den du besitzt, etwa die Dark Matter Plates, die einen schon bekannten Bauplan ersetzen, wird vom Wipe gelöscht, wenn er nicht in deinem [Transport-Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) liegt.
+- **Levelbonus:** Seine Dark Matter Plates, Void Plates, Revenant Ash und Mite Swarm Cores löscht der Wipe, wenn sie nicht im Transport-Cache liegen ([Levelbonus](#level-bonus)).
 - **Die letzten vier Tage (26 bis 29) geben nur Geschenke, die behalten werden**, sodass ein Geschenk der letzten Woche dem Wipe nie zum Opfer fällt.
 
 ## Späte Einsteiger und späte Kalender {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Eine neue Saison ist ein neuer Kalender. Beim [Wipe](/wiki/03-Mechanics/Wipe-Tim
 - **Muss ich mich jeden Tag anmelden?** Nein. Es gibt keine Serie: Ein Tag, den du auslässt, kostet dich das Geschenk dieses Tages, und die Truhen und die Saisonprämie zählen nur, wie viele Tage du abgeholt hast.
 - **Ändert Premium etwas?** Nein. Premium gibt keine zusätzlichen Kacheln und keine besseren Geschenke, und der Kalender verschenkt keine Premium-Tage.
 - **Brauche ich einen Clan?** Nein. Der Kalender nutzt denselben Tag wie die Tageslinie der Clans, aber er gehört dir allein.
-- **Gibt es eine Levelgrenze?** Nein. Jeder Pilot kann abholen, ab Level 1.
+- **Gibt es eine Levelgrenze?** Nein. Jeder Pilot kann abholen, ab Level 1. Nur der [Levelbonus](#level-bonus) beginnt bei Level 12.
 - **Was passiert beim Wipe?** Du bekommst einen neuen Kalender und fängst wieder bei 0 Tagen an. Die Munition und die Raketen des Kalenders nimmt der Wipe bis zu seinen Grenzen mit; jeder andere Gegenstand wird gelöscht, wenn er nicht im Transport-Cache liegt, und der Rest bleibt ([Der Wipe](#the-wipe)).
 
 ## Gut zu wissen {#good-to-know}

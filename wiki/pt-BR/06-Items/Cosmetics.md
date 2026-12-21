@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Cosméticos -->
 # Cosméticos {#cosmetics}
 
@@ -44,7 +44,7 @@ O [Arquivo Cromático](/wiki/06-Items/Containers.md#chroma-archive) pode dar qua
 
 ## Pinturas dos drones {#drone-liveries}
 
-Cada coleção tem uma pintura para os seus drones nas mesmas cores, e um Master Drone a usa um pouco mais clara que um Slave Drone. Na visão Drones do hangar, a caixa **Pintura dos drones** deixa você escolher **Igual à minha nave**, que adota a pintura da skin da sua nave, ou a pintura de qualquer coleção de que você tenha uma skin. **Mostrar meus drones** e **Mostrar drones inimigos** em Configurações › Interface continuam decidindo quais drones você vê.
+Cada coleção tem uma pintura para os seus drones nas mesmas cores, e um Master Drone ou um Abyssal Drone a usa um pouco mais clara que um Slave Drone. Na visão Drones do hangar, a caixa **Pintura dos drones** deixa você escolher **Igual à minha nave**, que adota a pintura da skin da sua nave, ou a pintura de qualquer coleção de que você tenha uma skin. **Mostrar meus drones** e **Mostrar drones inimigos** em Configurações › Interface continuam decidindo quais drones você vê.
 
 ## Aura e rastro {#aura-and-exhaust}
 

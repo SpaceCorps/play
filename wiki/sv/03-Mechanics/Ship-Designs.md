@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f38290e67391f79 -->
+<!-- wiki-i18n source: 8ac9f19a5c053894 -->
 <!-- wiki-i18n title: Skeppsdesigner -->
 # Skeppsdesigner {#ship-designs}
 
@@ -68,7 +68,7 @@ Skeppet som byggs om är det du äger av den sorten (en Paragon för THUNDER, BU
 | **Protos** | 0 | 0 h | 0 | 1 | 10 h | 10 |
 | **Alla fem** | 38 | 38 h | 380 | 14 | 140 h | 140 |
 
-Tillsammans kräver de 520 Dark Matter, utöver de 1 189 som alla andra teknologier kräver, och modulnivåerna i Skylab kräver 115 till: 1 824 för alla teknologier i spelet.
+Tillsammans kräver de 520 Dark Matter, utöver de 1 199 som alla andra teknologier kräver, och modulnivåerna i Skylab kräver 115 till: 1 834 för alla teknologier i spelet.
 
 ## Vad som händer med ditt skepp {#what-happens-to-your-ship}
 

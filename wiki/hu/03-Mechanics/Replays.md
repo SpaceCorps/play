@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Visszajátszások -->
 # Visszajátszások {#replays}
 
@@ -38,4 +38,4 @@ A csapat kérésre **eltávolíthat egy felvételt** is. A meccs a listákban ma
 
 ## Tornák {#tournaments}
 
-Egy torna játszmáinak felvételeit a rendes felvételektől külön **végleg is lemásolják**, hogy a lezárult eseményt mindig újra meg lehessen nézni.
+Egy torna játszmáinak felvételeit a rendes felvételektől külön **végleg is lemásolják**, hogy a lezárult eseményt mindig újra meg lehessen nézni. Nyisd meg a tornát, nyomd meg a **Játszmák** gombot egy lezárult párosításnál, majd a **Visszajátszás megtekintése** gombot; a meccs nélkül eldőlt játszmának (meg nem jelenésnek) nincs felvétele, a még mentés alatt álló pedig ezt mondja: **Még nem kész**.

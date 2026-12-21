@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Özel eşyalar -->
 # Özel eşyalar {#special-items}
 
@@ -44,7 +44,7 @@ Nadirlik oyunun olağan ölçeğidir. Hesabının bir türden kaç tane tutabile
 
 ### Schematics
 
-**Şu an süren araştırmadan 24 saat götürür.** Geriye **24 saat ya da daha azı** kalmışsa araştırma hemen **bitirilir**; daha fazlası kalmışsa 24 saat kaybeder ve sürer, onun üzerine bir Schematics daha kullanabilirsin. [Araştırma Merkezi](/wiki/03-Mechanics/Research.md)’nin 247 teknolojisinden 220’si 24 saat ya da daha kısa sürer, bu yüzden bir Schematics onları baştan bitirir. Diğer 27’sı daha uzun sürer; çoğu 48 ya da 72 saat, Rocket Launcher III, IV ve V ise 96, 168 ve 240 saat sürer ve 2 ila 10 Schematics gerekir.
+**Şu an süren araştırmadan 24 saat götürür.** Geriye **24 saat ya da daha azı** kalmışsa araştırma hemen **bitirilir**; daha fazlası kalmışsa 24 saat kaybeder ve sürer, onun üzerine bir Schematics daha kullanabilirsin. [Araştırma Merkezi](/wiki/03-Mechanics/Research.md)’nin 248 teknolojisinden 220’si 24 saat ya da daha kısa sürer, bu yüzden bir Schematics onları baştan bitirir. Diğer 28’sı daha uzun sürer; çoğu 48 ya da 72 saat, Rocket Launcher III, IV ve V ise 96, 168 ve 240 saat sürer ve 2 ila 10 Schematics gerekir.
 
 - **Teknolojinin saatleri, saatin kendisi değil.** 24 saat, teknolojinin kartında yazan kendi araştırma süresidir. Thulium hızlandırması araştırmayı daha hızlı yürütür ama bir kullanımın götürdüğünü değiştirmez; bir hızlandırma araştırmanın sonunu kapsıyorsa bir kullanım daha az bekleme saati kazandırır (iki kat hızda bir günlük araştırma 12 saatlik beklemedir). Onay penceresi sayacın ne göstereceğini söyler.
 - **Araştırma olduğu gibi sürer.** 24 saat kaybeden araştırma yerini korur: hızlandırma işlemeye devam eder, kuyruğa dokunulmaz ve arkasında hiçbir şey başlamaz. Bilim bekleyen bir araştırma beklemeye devam eder: Schematics zaman verir, yakıt vermez.
@@ -77,7 +77,7 @@ Gerçek zamanla **10 saat** boyunca **Kredi Çiftliğin ve Thulium Çiftliğin i
 **Üretim kuyruğundan en fazla 30 dakikayı** atlar: kuyruk o kadar iş ilerler, çalışan iş daha erken biter, arkasındakiler daha erken başlar. Tüm kuyrukta 30 dakikadan az kalmışsa, olanı atlar.
 
 - **Bitirdiği işler sonradan iptal edilemez.** Biten bir iş iptal edilmez, yalnızca toplanır. Sayfa, sen onaylamadan önce bu işleri listeler.
-- **Yerinde yükseltmeler** (bir Master Drone, bir [tasarıma](/wiki/03-Mechanics/Ship-Designs.md) çevrilen gemi) Seal sürelerini bitirirse hemen tamamlanır.
+- **Yerinde yükseltmeler** (bir Master Drone ya da bir Abyssal Drone, bir [tasarıma](/wiki/03-Mechanics/Ship-Designs.md) çevrilen gemi) Seal sürelerini bitirirse hemen tamamlanır.
 - **İptal yine geri öder.** Hâlâ bekleyen ve senin iptal ettiğin bir iş, eskisi gibi makbuzunun tamamını geri alır; Seal’in kendisi geri gelmez.
 - **Yalnızca Üretim kuyruğu.** Seal, P.E.T. Beşiği’nin işlerine, araştırmaya, Skylab yükseltmelerine ve seferlere dokunmaz.
 - **Reddedilir**: kuyrukta ne süren ne bekleyen bir iş varsa.

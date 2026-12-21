@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Subasta -->
 # Subasta {#auction}
 
@@ -164,6 +164,8 @@ Una **orden de compra** es el Mercado al revés. En lugar de esperar a que un pi
 ## Límites {#limits}
 
 Cada moneda tiene su propio límite diario de lo que puedes vender y de lo que puedes comprar, contado en las últimas 24 horas, y un límite de lo que pasa entre dos pilotos, para que una segunda cuenta no sea una forma rápida de mover una fortuna. Los créditos y el Thulium nunca se suman: quien vende por Thulium gasta su límite de Thulium y nada más. La hoja de venta te avisa cuando una venta pasaría tu límite diario de ventas, y cuando una compra pasaría tu límite diario de compras, el Mercado te lo dice y deja **Comprar por …** desactivado. Los límites crecen con el nivel, y Premium no cambia ninguno. Lo que ganas en los Lotes no cuenta.
+
+El límite de venta es una **ventana móvil**, no un reinicio a una hora fija: cada venta cuenta durante 24 horas desde el momento en que ocurre, luego sale del total, y solo su propio importe vuelve a quedar libre. La Subasta te muestra cuánto has usado: una insignia en la cabecera de la página, si la página es lo bastante ancha (lo que has vendido y tu límite, de la moneda de la que has usado más; pasa el ratón por encima para ver las dos monedas y cuándo deja de contar tu venta más antigua) y una tarjeta arriba en la hoja de venta y en la venta a una orden de compra, de la moneda en la que vendes. Se vuelve ámbar a partir del 80 % del límite y roja en el límite. Se rechaza un anuncio que vale más que todo tu límite. Un anuncio que superaría el límite está permitido, pero solo puede venderse cuando las ventas más antiguas dejen de contar, y el botón **Vender** de una venta a una orden de compra espera cuando la venta superaría el límite. Unas pocas clases, la Laser Optics VI y el Rocket Launcher V, no pueden venderse en ningún nivel: su precio mínimo supera lo máximo que el nivel más alto puede vender en un día, o lo máximo que puede pasar entre dos pilotos. Siguen en la lista de la hoja de venta, en gris, con el motivo: «Ningún nivel puede venderlo».
 
 Los cohetes de un anuncio, de un lote en el que vas en cabeza y de tu bodega cuentan todos para el máximo de un cohete que puedes llevar: un anuncio no sirve para llevar más de lo que permite la pila de la Tienda.
 

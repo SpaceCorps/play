@@ -43,9 +43,9 @@ Chroma Archive는 [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)에서도 �
 | 컨테이너 | 들어 있는 것 | 적합한 대상 | 초기화 때 닫힘 | 보장 | 가장 희귀한 보상 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **표본 금고 (Specimen Vault)** | 이것저것 조금씩: 크레딧, Thulium, 탄약, 로켓, 장비, 플레이트, Dark Matter, 부스터, 색상 | 모든 파일럿 | 시즌 30일째부터 | 개봉 10회 안에 희귀 등급 이상의 보상 | 30 Day Premium Voucher: 0.020% |
-| **주조소 도가니 (Foundry Crucible)** | 탄약, 로켓, 레이저, 증폭기, 실드 셀, 추진기, 장비, 그리고 함선 5척 | 레벨 5 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 함선: Wraith; Rocket Launcher II: 각각 0.020% |
+| **주조소 도가니 (Foundry Crucible)** | 탄약, 로켓, 레이저, 증폭기, 실드 셀, 추진기, 장비, Void Alloy, 그리고 함선 5척 | 레벨 5 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 함선: Wraith; Rocket Launcher II; 20 × Void Alloy: 각각 0.020% |
 | **크로마 기록보관소 (Chroma Archive)** | 외형만: 스킨, 색상, 배기 효과, 오라 | 모든 파일럿 | 계속 열려 있음 | 개봉 12회 안에 영웅 등급 이상의 보상 | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 각각 0.286% |
-| **탐사 캐니스터 (Survey Canister)** | Skylab 광석, 플레이트, Dark Matter, Cluster Chunks, Thulium | Skylab 코어 10 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 32 × Dark Matter Plate; 50,000 Thulium: 각각 0.150% |
+| **탐사 캐니스터 (Survey Canister)** | Skylab 광석, 플레이트, Dark Matter, Deep Void 재료, Cluster Chunks, Thulium | Skylab 코어 10 이상 | 시즌 30일째부터 | 개봉 8회 안에 희귀 등급 이상의 보상 | 6 × Void Plate: 0.020% |
 | **시약 랙 (Reagent Rack)** | 부스터, EMP Charges, Energetic Walls, 탄약 | 레벨 4 이상 | 시즌 30일째부터 | 개봉 10회 안에 희귀 등급 이상의 보상 | 30 Day Premium Voucher: 0.020% |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Chroma Archive는 [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)에서도 �
 | 고급 | 30.000% | 7 |
 | 희귀 | 16.000% | 6 |
 | 영웅 | 6.500% | 7 |
-| 신화 | 2.200% | 7 |
-| 전설 | 0.300% | 3 |
+| 신화 | 2.200% | 8 |
+| 전설 | 0.300% | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Chroma Archive는 [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)에서도 �
 | 영웅 | 함선: Storm | 0.050% |
 | 영웅 | 함선: Ironclad | 0.050% |
 | 영웅 | Laser Optics I | 0.400% |
-| 신화 | Helios Beam | 0.517% |
-| 신화 | **티어 IV 셀 또는 추진기 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
-| 신화 | **티어 IV 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
-| 신화 | Cloaking CPU L | 0.345% |
+| 신화 | Helios Beam | 0.476% |
+| 신화 | **티어 IV 셀 또는 추진기 1개**: 4개 중 하나 (확률 동일): Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.556% |
+| 신화 | **티어 IV 증폭기 1개**: 3개 중 하나 (확률 동일): Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.381% |
+| 신화 | Cloaking CPU L | 0.317% |
 | 신화 | 함선: Wraith | 0.020% |
 | 신화 | Laser Optics II | 0.150% |
 | 신화 | Auto-Rocket CPU | 0.150% |
-| 전설 | **헬리오스 무기고**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
-| 전설 | 50,000 Thulium | 0.140% |
+| 신화 | 6 × Void Alloy | 0.150% |
+| 전설 | **헬리오스 무기고**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.130% |
+| 전설 | 50,000 Thulium | 0.130% |
 | 전설 | Rocket Launcher II | 0.020% |
+| 전설 | 20 × Void Alloy | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ Chroma Archive는 [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)에서도 �
 | 일반 | 45.000% | 8 |
 | 고급 | 30.000% | 7 |
 | 희귀 | 16.000% | 6 |
-| 영웅 | 6.500% | 5 |
-| 신화 | 2.200% | 3 |
-| 전설 | 0.300% | 2 |
+| 영웅 | 6.500% | 7 |
+| 신화 | 2.200% | 4 |
+| 전설 | 0.300% | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ Chroma Archive는 [시즌 패스](/wiki/03-Mechanics/Season-Pass.md)에서도 �
 | 희귀 | 1,230 × Orvium (Skylab으로) | 2.500% |
 | 희귀 | 2 × Legendary Cluster Chunk | 1.500% |
 | 희귀 | 3,500 Thulium | 3.000% |
-| 영웅 | 45 × Dark Matter | 1.500% |
-| 영웅 | 39 × Orvium Reinforced Plate | 1.200% |
-| 영웅 | **혼합 플레이트 상자**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.200% |
-| 영웅 | 9,000 Thulium | 1.500% |
-| 영웅 | 6 × Dark Matter Plate | 1.100% |
-| 신화 | 13 × Dark Matter Plate | 0.900% |
-| 신화 | 20,000 Thulium | 0.800% |
-| 신화 | 100 × Dark Matter | 0.500% |
-| 전설 | 32 × Dark Matter Plate | 0.150% |
-| 전설 | 50,000 Thulium | 0.150% |
+| 영웅 | 45 × Dark Matter | 1.454% |
+| 영웅 | 39 × Orvium Reinforced Plate | 1.163% |
+| 영웅 | **혼합 플레이트 상자**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.163% |
+| 영웅 | 9,000 Thulium | 1.454% |
+| 영웅 | 6 × Dark Matter Plate | 1.066% |
+| 영웅 | 20 × Revenant Ash | 0.120% |
+| 영웅 | 4 × Mite Swarm Core | 0.080% |
+| 신화 | 13 × Dark Matter Plate | 0.839% |
+| 신화 | 20,000 Thulium | 0.745% |
+| 신화 | 100 × Dark Matter | 0.466% |
+| 신화 | Void Plate | 0.150% |
+| 전설 | 32 × Dark Matter Plate | 0.140% |
+| 전설 | 50,000 Thulium | 0.140% |
+| 전설 | 6 × Void Plate | 0.020% |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ and better are in play.
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **표 버전**: 4
-- **표 해시 (앞 12자)**: `b73bb815820e`
+- **표 버전**: 5
+- **표 해시 (앞 12자)**: `cded91de37fe`
 
 바뀐 내용:
 
+- 버전 5: Deep Void 재료가 컨테이너 두 곳에 추가되었습니다. 탐사 캐니스터: Revenant Ash(20개, 120 몫)와 Mite Swarm Core(4개, 80 몫)는 영웅 등급에, Void Plate 1개(150 몫)는 신화 등급에, Void Plate 6개 더미(20 몫)는 전설 등급에 들어갑니다. 주조소 도가니: Void Alloy가 신화 등급(6개, 150 몫)과 전설 등급(20개, 20 몫)에 들어갑니다. 몫은 100,000 중의 수입니다. 이 등급들의 다른 줄은 새 줄이 차지하는 몫을 비율대로 내놓았으므로(함선, Laser Optics I과 II, Auto-Rocket CPU, Rocket Launcher II는 자기 몫을 그대로 유지했습니다) 어떤 등급의 확률도, 함선 확률도 바뀌지 않았고, 컨테이너가 평균적으로 내주는 가치는 이전의 0.5퍼센트 이내로 유지됩니다. 이 페이지의 표는 진행 중인 이벤트가 없을 때 이 버전의 추첨입니다.
 - 버전 4: 크로마 기록보관소: 겨울 외형 7종(컬렉션 Santa와 Evergreen, 색상 Frost·Holly·Pine, 배기 효과 Candy, 오라 Flurry)은 겨울 이벤트가 진행 중일 때만 나옵니다. 진행 중인 이벤트가 없으면 추첨은 버전 3의 추첨과 똑같고, 이 페이지의 모든 표는 그 추첨을 보여 줍니다. 이벤트가 진행되는 동안 고급 등급은 외형이 14개가 아니라 17개, 희귀 등급은 8개가 아니라 10개, 영웅 등급은 12개가 아니라 14개가 되어, 각각의 외형은 조금 더 희귀해집니다. 등급별 확률은 바뀌지 않습니다. 이벤트 퀘스트로 받는 크로마 기록보관소는 다른 상자와 같은 상자입니다. 어디서 얻었든 이벤트가 진행되는 동안에는 겨울 외형이 그 안에 들어 있습니다.
 - 버전 3: 새 보상. 주조소 도가니: Laser Optics I(400 몫), Laser Optics II(150), Auto-Rocket CPU(150), Rocket Launcher II(20). 표본 금고와 시약 랙: Echo Shard, Lattice Shard, Heartshard 줄과 1 Day Premium Voucher, 7 Day Premium Voucher, 30 Day Premium Voucher(각각 250, 60, 20 몫). 크로마 기록보관소: 블랙홀 오라 네 개가 신화 외형에 추가되었습니다. 몫은 100,000 중의 수입니다. 같은 등급의 다른 줄은 새 줄이 차지하는 몫을 비율대로 내놓았으므로 어떤 등급의 확률도, 함선 확률도 바뀌지 않았습니다.
 - 버전 2: 탐사 캐니스터: 일반 등급 묶음 네 개가 작아졌습니다. Reinforced Hull Plate 1,300개에서 100개, Ship Fragment 9,000개에서 1,000개, Power Core 450개에서 20개, Regular Cluster Chunk 4개에서 2개. 어떤 보상이나 등급의 확률도 바뀌지 않았습니다.

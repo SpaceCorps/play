@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Ricompense giornaliere -->
 # Ricompense giornaliere {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; ricompensa giornaliera; ricompense giornaliere; accesso giornaliero; calendario; forziere; premio stagionale; ricordo; progetto; serie -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; ricompensa giornaliera; ricompense giornaliere; accesso giornaliero; calendario; forziere; premio stagionale; ricordo; progetto; serie; level bonus; pilot level -->
 
 Ogni stagione ha un **calendario delle ricompense giornaliere**: un regalo per ogni giorno della stagione, sempre di munizioni o razzi. Alla stazione, premi **Riscuoti** e il regalo del giorno è tuo. Più giorni riscuoti, più ricevi: quattro **forzieri** arrivano a 7, 14, 21 e 28 giorni riscossi e, negli ultimi tre giorni della stagione, puoi prendere il **premio stagionale**. Un giorno perso ti costa il regalo di quel giorno e nient’altro. Trovi il calendario nella **Home** (la scheda **Ricompense giornaliere**) e sotto **Pilota › Stagione › Calendario**.
 
@@ -13,6 +13,7 @@ Ogni stagione ha un **calendario delle ricompense giornaliere**: un regalo per o
 - **6 ore di tolleranza.** Un riquadro resta aperto per 6 ore dopo la fine del suo giorno.
 - **Nessuna serie.** Un giorno perso fa perdere il riquadro di quel giorno e nient’altro. Conta quanti giorni hai riscosso, non se erano di fila.
 - **4 forzieri**, a 7, 14, 21 e 28 giorni riscossi.
+- **Un bonus di livello.** Dal livello 12 da pilota, i forzieri a 7, 14 e 21 giorni e tre dei contratti del Void aggiungono Dark Matter Plate, Void Plate e altri materiali per l’equipaggiamento Void-Forged ([Bonus di livello](#level-bonus)).
 - **Un premio stagionale** negli ultimi tre giorni della stagione: un look ricordo a 10 giorni riscossi e il progetto di un design di nave a 20.
 - **Un calendario nuovo a ogni reset.** Vedi ogni regalo della stagione dal giorno 1.
 - **Munizioni e razzi.** Ogni regalo giornaliero è una delle due munizioni laser più potenti oppure un razzo epico ([I regali](#the-gifts)). I forzieri e il premio stagionale restano a parte.
@@ -71,6 +72,25 @@ Ogni forziere contiene uno **Specimen Vault**, il contenitore che tiene un po’
 
 Se il gioco non può consegnare il contenitore, per esempio perché i contenitori non sono attivi, il forziere paga al suo posto un **pacchetto** di crediti, Thulium e un booster di valore pressoché uguale. Un forziere non si perde mai, e non ricevi mai entrambi.
 
+## Bonus di livello {#level-bonus}
+
+Dal **livello 12 da pilota**, le ricompense giornaliere aggiungono materiali per l’[equipaggiamento Void-Forged](/wiki/06-Items/Resources.md#void-plate), e più è alto il tuo livello, più ce ne sono. Sotto il livello 12 non cambia nulla. Conta il tuo livello da pilota **al momento della riscossione**: un livello raggiunto più tardi paga dalla riscossione successiva, e un forziere che hai già non viene pagato di nuovo.
+
+**Forzieri.** I forzieri a 7, 14 e 21 giorni contengono quello che hanno sempre contenuto e, in più, la riga del tuo livello. Il forziere a 28 giorni e i riquadri giornalieri non hanno bonus di livello.
+
+| Livello da pilota | 7 giorni | 14 giorni | 21 giorni |
+| :--- | :--- | :--- | :--- |
+| da 1 a 11 | nulla in più | nulla in più | nulla in più |
+| da 12 a 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| da 14 a 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| da 17 a 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Contratti del Void.** Tre dei quattordici [contratti del Void](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) aggiungono un bonus dello stesso tipo quando li riscuoti: **Caccia ai Revenant** paga [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 dal livello 12, ×10 dal livello 14 e ×15 dal livello 17; **Disinfestazione** paga [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 dal livello 12, ×2 dal livello 14 e ×3 dal livello 17; il contratto difficile **Caccia al Leviathan** paga [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 dal livello 14. Void Control espone tre contratti al giorno, quindi quali di questi puoi riscuotere cambia di giorno in giorno. Le attività invernali non hanno bonus di livello.
+
+La linguetta Calendario mostra il bonus sotto ogni forziere e Mission Control su ogni contratto: in grigio, con il livello richiesto, finché non lo raggiungi. Passandoci sopra si vedono tutti i livelli.
+
+Il bonus è fatto di oggetti normali: non portano l’etichetta **Vendibile**, quindi non si possono mettere in vendita all’asta, e il reset li cancella se non sono nel tuo [Deposito di trasporto](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Premio stagionale {#season-prize}
 
 Il premio stagionale ha due passi. Li riscuoti negli **ultimi tre giorni** della stagione (giorni da 27 a 29), finché non parte il conto alla rovescia del reset. Prima del giorno 27 la linguetta dice **Si apre negli ultimi tre giorni**, anche se hai già i giorni. Ogni passo si riscuote una volta, in qualsiasi ordine.
@@ -98,6 +118,7 @@ Una stagione nuova è un calendario nuovo. Al [reset](/wiki/03-Mechanics/Wipe-Ti
 
 - **Conservati:** le munizioni e i razzi del calendario passano il reset da soli, fino a un limite per ogni tipo ([Munizioni e razzi](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Si conservano anche booster, crediti, Thulium, look, tecnologie (un progetto) e contenitori.
 - **Cancellati:** ogni altro oggetto che possiedi, come le Dark Matter Plate che sostituiscono un progetto che conosci già, viene cancellato dal reset se non è nel tuo [Deposito di trasporto](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Bonus di livello:** le sue Dark Matter Plate, Void Plate, Revenant Ash e Mite Swarm Core vengono cancellate dal reset se non sono nel Deposito di trasporto ([Bonus di livello](#level-bonus)).
 - **Gli ultimi quattro giorni (da 26 a 29) danno solo regali che si conservano**, così un regalo dell’ultima settimana non si perde mai a causa del reset.
 
 ## Chi arriva tardi e calendari tardivi {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Una stagione nuova è un calendario nuovo. Al [reset](/wiki/03-Mechanics/Wipe-Ti
 - **Devo accedere ogni giorno?** No. Non c’è nessuna serie: un giorno che salti ti costa il regalo di quel giorno, e i forzieri e il premio stagionale contano solo quanti giorni hai riscosso.
 - **Premium cambia qualcosa?** No. Premium non dà riquadri in più né regali migliori, e il calendario non dà giorni Premium.
 - **Mi serve un clan?** No. Il calendario usa lo stesso giorno della linea giornaliera dei clan, ma è solo tuo.
-- **C’è un limite di livello?** No. Ogni pilota può riscuotere, dal livello 1.
+- **C’è un limite di livello?** No. Ogni pilota può riscuotere, dal livello 1. Solo il [bonus di livello](#level-bonus) parte dal livello 12.
 - **Cosa succede al reset?** Ricevi un calendario nuovo e riparti da 0 giorni. Le munizioni e i razzi del calendario passano il reset, entro i suoi limiti; ogni altro oggetto viene cancellato se non è nel Deposito di trasporto, e il resto si conserva ([Il reset](#the-wipe)).
 
 ## Da sapere {#good-to-know}

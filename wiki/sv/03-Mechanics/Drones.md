@@ -1,14 +1,14 @@
-<!-- wiki-i18n source: ecb97ce5ddf9142a -->
+<!-- wiki-i18n source: 5bf7ac6d78c58f5a -->
 <!-- wiki-i18n title: Drönare -->
 # Drönarmekanik {#drone-mechanics}
 
-Drönare är autonoma stödenheter som flyger vid sidan av ditt skepp. De ger extra utrustningsplatser och bidrar direkt till skeppets stridsprestanda. En Slave Drone växer dessutom: den får erfarenhet varje gång du förstör en utomjording och stiger genom **åtta nivåer**, från ett litet pansrat klot till ett kanonskepp med vingar som en månskära. I Monteringen kan en Slave Drone uppgraderas till en **Master Drone**, som börjar om sina nivåer (se Master Drone nedan). Drönare låter dig också bära en **drönarformation**: den fungerar bara om du har minst en drönare i din flotta (se [Drönarformationer](/wiki/03-Mechanics/Formations.md)).
+Drönare är autonoma stödenheter som flyger vid sidan av ditt skepp. De ger extra utrustningsplatser och bidrar direkt till skeppets stridsprestanda. En Slave Drone växer dessutom: den får erfarenhet varje gång du förstör en utomjording och stiger genom **åtta nivåer**, från ett litet pansrat klot till ett kanonskepp med vingar som en månskära. I Monteringen kan en Slave Drone uppgraderas till en **Master Drone**, som börjar om sina nivåer (se Master Drone nedan). Drönare låter dig också bära en **drönarformation**: den fungerar bara om du har minst en drönare i din flotta (se [Drönarformationer](/wiki/03-Mechanics/Formations.md)). En Master Drone kan i sin tur uppgraderas till en **Abyssal Drone**, som har en plats till och inte förlorar något (se Abyssal Drone nedan).
 
 ![Emergency Repair: repair drones beam the hull](../../img/wiki-img/shots/emergency-repair.jpg)
 
 ## Skaffa drönare {#getting-drones}
 
-Varje drönare du har, en **Slave Drone** eller en Master Drone, öppnar sina drönarplatser (en för en Slave Drone, två för en Master Drone), upp till **8** drönare. Butiken säljer Slave Drone för krediter, och från den fjärde även för Thulium. Varje drönare kostar mer än den förra: priserna finns under [Drönare](/wiki/06-Items/Drones.md).
+Varje drönare du har, en **Slave Drone**, en Master Drone eller en Abyssal Drone, öppnar sina drönarplatser (en för en Slave Drone, två för en Master Drone, tre för en Abyssal Drone), upp till **8** drönare. Butiken säljer Slave Drone för krediter, och från den fjärde även för Thulium. Varje drönare kostar mer än den förra: priserna finns under [Drönare](/wiki/06-Items/Drones.md).
 
 ## Flyguppställning och rörelse {#formation-movement}
 
@@ -30,11 +30,11 @@ Du kan stänga av drönarna under Inställningar › Gränssnitt: **Visa mina dr
 
 Drönare fungerar som utbyggbara utrustningsställ för ditt skepp.
 
-- En Slave Drone har **1 plats** och en Master Drone **2**, upp till **8 drönare**.
-- Du kan utrusta **lasrar** och **sköldar** i de här platserna, i vilken plats som helst på en Master Drone. Inget annat passar: inga motorer, inga adaptiva kärnor.
+- En Slave Drone har **1 plats**, en Master Drone **2** och en Abyssal Drone **3** (den tredje tar bara ett pansar), upp till **8 drönare**.
+- Du kan utrusta **lasrar** och **sköldar** i de här platserna, i vilken plats som helst på en Master Drone och i de två första på en Abyssal Drone. Den tredje platsen på en Abyssal Drone tar bara ett **skrovpansar**. Inget annat passar någonstans: inga motorer, inga adaptiva kärnor.
 - **Lasrar räknas fullt ut.** En laser på en drönare skjuter när du skjuter, lägger sin skada till din salva och förbrukar ammunition som vilken annan laser som helst (varje laser gör av med ett skott ammunition per salva). De två lasrarna på en Master Drone är två lasrar.
 - **Sköldar räknas fullt ut också.** En sköld på en drönare räknas som en i en kärnplats, i vilken plats som helst: dess kapacitet och återladdning med dess celler, dess absorption i ditt skepps medelvärde, dess sköldbonus och dess fartavdrag. Den rangordnas med skeppets egna sköldar efter vad som räknas efter platsens andel (en drönares plats räknas 100 %; de fyra bästa räknas fullt ut, den femte och senare för mindre, se [Sköldmekanik](/wiki/03-Mechanics/Shields.md)), och Smedjans bonusar, säsongsbutikens buffar och en angripares sköldgenomträngning verkar på den som på vilken sköld som helst. Drönarens nivå höjer bara dess laser, aldrig dess sköld. Medan en drönare uppgraderas är dess platser offline, både skölden och lasern. Före 0.4.7 gav en sköld på en drönare ingenting.
-- **Laser eller sköld?** En plats rymmer det ena eller det andra: en laser lägger en laser till din salva, en sköld lägger till sina sköldpoäng. På ett litet skepp med bra sköldar tillför de extra poängen lite, eftersom skrovet tar slut först; på ett stort skrov gör de att du tål mycket mer.
+- **Laser eller sköld?** Var och en av dessa platser rymmer det ena eller det andra: en laser lägger en laser till din salva, en sköld lägger till sina sköldpoäng. På ett litet skepp med bra sköldar tillför de extra poängen lite, eftersom skrovet tar slut först; på ett stort skrov gör de att du tål mycket mer.
 - **Formationer kräver en drönare, inte en plats.** En [drönarformation](/wiki/03-Mechanics/Formations.md) fungerar så länge du äger minst en drönare. Den tar ingen drönarplats, och antalet drönare, deras nivåer och vad de bär ändrar ingenting.
 
 ## Nivåer {#levels}
@@ -99,6 +99,12 @@ En Slave Drone blir en **Master Drone** när du uppgraderar den i Monteringen, s
 Medan uppgraderingen pågår är drönaren låst: du kan inte uppgradera den igen eller ta bort den, och dess plats är **offline**, så lasern i den skjuter inte förrän jobbet är klart (den är fortfarande en Slave Drone med en plats tills dess). Den ställs i kö efter dina andra jobb, som all annan tillverkning.
 
 En Master Drone är en av dina 8 drönare: den räknas mot drönargränsen och mot priset på nästa Slave Drone, så en uppgradering ändrar ingetdera, och den följer med genom säsongens wipe med sin nivå och sin XP. Under flygning är den det färdiga kanonskeppet i guld. En Master Drone har **två utrustningsplatser** där en Slave Drone har en: varje plats tar en laser eller en sköld, och nivåbonusen gäller lasern i vilken som helst av dem. I övrigt är den en Slave Drone: samma åtta nivåer och samma laserbonus. Master Drone som du gjorde innan den andra platsen fanns har nu fått den, med det de bar kvar på sin plats. Master Drone som tillverkades innan uppgraderingar på plats fanns är vanliga föremål i ditt inventarie och flyger inte.
+
+### Abyssal Drone
+
+En Master Drone blir en **Abyssal Drone**, Void-Forged-drönaren, när du uppgraderar den i Monteringen, sedan Abyssal Drones teknologi är framforskad ([Forskning](/wiki/03-Mechanics/Research.md)). Receptet kostar 230 000 000 krediter, 2 300 000 Thulium, 15 Void Plates, 4 Abyssal Cores, 1 Flagship Log, 2 Listener Shards, 100 Dark Matter, 1 000 Ship Fragments, 280 Reinforced Hull Plates och 100 Power Cores och tar 4 timmar (Void-föremålen kommer från [Deep Void](/wiki/03-Mechanics/Deep-Void.md)). Liksom Master Drones uppgradering förbrukar den ingen drönare: **du väljer vilken Master Drone det gäller** (väljaren visar nivå och XP för var och en), och just den drönaren, med sitt nummer och allt som sitter i den, förvandlas till en Abyssal Drone när jobbet är klart. Ingenting hamnar i ditt inventarie och det finns inget att hämta: Spelloggen talar om när det är klart, även för en uppgradering som blev klar medan du var borta.
+
+**Inget nollställs:** en Abyssal Drone behåller nivån och XP:n från sin Master Drone, och det den bar sitter kvar där det satt. Den enda ändringen är **en plats till**: en tredje, där en Master Drone har två. De två första är som förut, varje plats tar en laser eller en sköld, och nivåbonusen gäller lasern i vilken som helst av dem. Den tredje tar ett [pansar](/wiki/06-Items/Hull-Plating.md#hull-plate-slots) och inget annat, och det är bakgrunden till Abyssal Drone: genom kvanttunnling lägger varje drönare skrovet från sitt pansar till ditt skepp. Pansaret höjer skeppets maximala skrov var du än flyger, ovanpå skeppets egna pansar, och fungerar även på ett skepp utan egna pansarplatser. Platsen kräver ingen forskning, och åtta Abyssal Drones bär åtta pansar. När pansaret sätts på eller tas av behålls din andel skrov, så det läker dig aldrig och skadar dig aldrig. Det gyllene kanonskeppet, skadan, skrovet, farten, förmågorna och vikten är desamma som hos Master Drone. Medan jobbet pågår är drönaren låst och dess platser är offline, som vid varje uppgradering, och jobbet ställs i kö efter dina andra jobb. En Abyssal Drone räknas som en av dina 8 drönare och som en i priset på nästa Slave Drone, och den följer med genom säsongens wipe med sin nivå, sin XP och det den bär.
 
 ## Stridsbeteende {#combat-behavior}
 

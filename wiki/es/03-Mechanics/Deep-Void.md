@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
+<!-- wiki-i18n source: f10681d48f6033ae -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -52,7 +52,7 @@ La puerta abierta es un mecanismo que se lleva a todos los que están cerca, no 
 - **Activar.** Un piloto que lleva la **Dormant Keycard**, a menos de 800 unidades de la Seed, activa la puerta y paga **5.000 de Thulium**.
 - **La cuenta atrás: 120 segundos.** El servidor se entera de quién la abrió, y otra vez 30 segundos antes del final. Un anillo de **1.500 unidades** alrededor de la Seed marca la zona del cruce.
 - **Las oleadas.** Cuatro oleadas de **12, 15, 24 y 27** alienígenas (78 en total) llegan desde el borde del Threshold a los 0, 30, 60 y 90 segundos: primero Slumbering Voids y Lurkers, desde la segunda oleada Dormant Sentinels y en la última Inert Masses. Cazan a los pilotos dentro y cerca del anillo, primero al que activó. También pueden venir rivales: `DS-4` es PvP. Se quedan cuando la puerta cruza: en `DS-4`, hasta que las matan. Como máximo **312** alienígenas de los cruces (cuatro cruces enteros) están en un mapa; cuando una oleada nueva lo sobrepasaría, los más antiguos vuelven antes a la oscuridad.
-- **El cruce.** Al llegar a 0, todos los pilotos vivos dentro del anillo cruzan juntos a `DV-1` y aparecen en el **Breach**. Los pasajeros no necesitan tarjeta ni pagan nada; las naves camufladas también cruzan. Un piloto que lleva un objeto de misión no puede cruzar.
+- **El cruce.** Al llegar a 0, todos los pilotos vivos dentro del anillo cruzan juntos a `DV-1` y aparecen en el **Breach**. Los pasajeros no necesitan tarjeta ni pagan nada; las naves camufladas también cruzan.
 - **Descanso.** La puerta descansa **3 minutos** antes de poder activarse de nuevo.
 - **La vuelta es gratis.** Los portales de Last Light y del Breach te llevan solo al Void Gate de tu propio mundo, como un salto de portal normal; una Base CPU también funciona en el Deep Void.
 - **El reinicio.** En el reinicio cada Void Gate se derrumba en su Seed y la siguiente temporada lo construye de nuevo. Tu tarjeta, tu mapa explorado, tu Expedición Perdida y tus logros se quedan.
@@ -200,7 +200,7 @@ Todo alienígena del Deep Void es una amenaza para un piloto solo en la oscurida
 - Los **Void Mites** vuelan en nubes de diez a treinta, sobre todo en el Glow, y los atrae la luz: el piloto más brillante al que puedan cazar (una bengala no los atrae a ningún sitio ni los frena). Volar a oscuras les hace perderte (un disparo vuelve a encender tu luz 5 segundos), y la luz verdadera también, en la que ningún alienígena del Void entra. Cada Mite que toca tu nave drena tu escudo y, cuando el escudo se acaba, tu casco; una nube entera destruye una nave desprotegida, y una nave que los Mites devoran muere sin asesino ni crédito. Débiles de uno en uno: una explosión grande o un fuego penetrante despeja una nube. **Una explosión las dispersa**: un cohete de área (un Ember, un Scatter o una N.U.K.E.) que estalla entre ellos hace que cada Mite que alcanza suelte tu nave y se aleje volando durante 3 segundos; cuando vuelven, la mordedura empieza de nuevo con sus primeros segundos, más débiles. Disparado contra ti mismo con una nube encima, sigue costándole a tu propia nave la mitad de su explosión. Un aviso te lo dice una sola vez, con la tecla para volar a oscuras, cuando una nube que tu luz muestra se acerca a menos de 1.500 unidades.
 - Los **Shades** parecen pilotos: el aspecto de una nave real, un punto en el minimapa y un nombre de ruido (de tres a seis de `%`, `#`, `@`, `&` y `?`), y brillan como una nave con la luz encendida. El nombre de un piloto son letras, dígitos y guiones bajos, nunca ruido: así los distingues. Un Shade muestra lo que es cuando te acercas o cuando te caza, y un golpe lo muestra a todos durante 20 segundos; nunca entra en la luz verdadera. Las invitaciones y los mensajes privados a él se responden como si no existiera tal piloto. Los Shades rondan el Graveyard y los Hollows.
 - **Snuffers** se comen las Linternas (ver arriba). **El Monstruo** llega con el Miedo lleno (ver arriba).
-- **Seis botines** pertenecen a los nuevos tipos: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard y Void Coordinates. Por ahora son objetos de colección: no se pueden vender en la Subasta y aún no tienen receta. Mira [Recursos](/wiki/06-Items/Resources.md).
+- **Seis botines** pertenecen a los nuevos tipos: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard y Void Coordinates. No se pueden vender en la Subasta. Las recetas Void-Forged piden cinco de ellos (el Flagship Log, por ejemplo, para el Abyssal Drone); solo las Void Coordinates son un recuerdo sin receta todavía. Mira [Recursos](/wiki/06-Items/Resources.md).
 
 Las líneas de la guía sobre ellos, tal como las tiene tu guía:
 
@@ -262,11 +262,27 @@ La fuente del Static: una enorme oreja de cristal en la **Throat**, tras el cris
 
 Una vez al día el [Enjambre Dormant](/wiki/05-Swarms/Dormant-Swarm.md), una Dormant Force con sus dos Dormant Pulses, llega a la **Silent Expanse** y se queda 90 minutos, o hasta que lo destruyan si alguien lo ha combatido. Nadie lo anuncia y ningún mapa lo marca: lo encuentras en la oscuridad. Es el enjambre del Dormant Swamp: pasivo hasta que lo golpean, y entonces todo lo que está cerca del golpeado se une. Sus naves pagan y sueltan lo mismo que en `DS-4`, con la fuerza del Deep Void. La primera visita llega de una a seis horas después de construirse el mapa, y la siguiente aproximadamente un día después de que termine la anterior.
 
+### Volver a llamar a un jefe {#calling-a-boss-back}
+
+Cuando conoces a un jefe puedes volver a llamarlo mientras esté muerto, desde su entrada en la [Guía del Viajero](/wiki/03-Mechanics/Travelers-Guide.md), igual que a los enjambres [Crystalys](/wiki/05-Swarms/Crystalys-Swarm.md), [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) y [Dormant](/wiki/05-Swarms/Dormant-Swarm.md). Se pueden llamar el Leviathan, el Drowned Flagship y el Listener.
+
+- **Tienes que conocerlo.** Escanea al jefe 5 veces (un Organic Scanner II cuenta doble, así que bastan 3 escaneos); el bloque **Volver a llamarlo** de la entrada indica entonces lo que aún falta. Tienes que volar en `DV-1`, fuera de una zona segura.
+- **Un precio en todos los mundos.** Nada lo multiplica: un piloto de Alpha, Beta o Gamma paga lo mismo, de su hangar y de su monedero.
+- **Llega 60 segundos después de la llamada**, por su propia aparición, con su cofre, su recompensa, sus reglas de reclamación y sus piezas del Museo de siempre. Solo tú lo sabes: ningún mapa se entera. Tras una llamada, `DV-1` no puede volver a llamarse durante 5 minutos, para ninguno de los tres.
+- **Un jefe al que nadie toca se marcha a los 10 minutos y la llamada se devuelve.** Uno que fue golpeado se queda mientras viva y se marcha a las 24 horas, y entonces la llamada no se devuelve; tampoco si lo mata otra tripulación, porque la llamada se usó.
+- **Algunas llamadas se rechazan.** Mientras el jefe está fuera, mientras hay una llamada suya en curso y cuando volvería por sí solo dentro del minuto: nadie paga por un jefe que iba a venir de todos modos.
+
+| Jefe | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Créditos | Thulium |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Leviathan | 25.270 | 25.270 | 320 | 8 | 33.697.500 | 67.395 |
+| Drowned Flagship | 10.190 | 10.190 | 260 | 3 | 16.880.000 | 33.760 |
+| Listener | 44.860 | 44.860 | 380 | ninguna | 50.436.000 | 100.872 |
+
 ## La Expedición Perdida {#the-lost-expedition}
 
 La cadena de misiones del Deep Void, un paso cada vez y cada uno una sola vez en tu vida (un reinicio no te la quita). Davidski da los dos primeros pasos en el Breach, *La grabación* y *Enciende una*; **Void Control** en Last Light da el resto. Cada paso después de los de Davidski paga una Dark Matter Plate, y los tres que terminan con la muerte de un jefe (*El largo nado*, *Los ahogados* y *El último registro*) pagan dos. Los pasos y su pago están en la tabla de [Misiones](/wiki/03-Mechanics/Quests.md#lost-expedition-table).
 
-**Contratos del Void.** Cuando hayas reclamado *First Light*, Void Control también publica tres contratos al día, iguales para todos los pilotos: uno fácil, uno medio y uno difícil, de entre catorce (cazar cierto número de Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers o Deep Masses, encender Linternas, volar una patrulla larga o participar en la destrucción del Leviathan). Acéptalos, hazlos y reclámalos como misiones; lo que no hayas terminado desaparece cuando el día cambia a las 00:00 UTC. No hay rachas. Cada uno paga una cuarta parte de un paso, y una reclamación por trabajo hecho en el Deep Void se paga con el multiplicador de **tu propio mundo** (Alpha ×1, Beta ×2, Gamma ×3): los tres del día pagan, antes de potenciadores, 1.192.500 Credits y 8.925 Thulium en Alpha, el doble en Beta y el triple en Gamma, más 38 de Materia Oscura. Solo el contrato difícil añade una Dark Matter Plate.
+**Contratos del Void.** Cuando hayas reclamado *First Light*, Void Control también publica tres contratos al día, iguales para todos los pilotos: uno fácil, uno medio y uno difícil, de entre catorce (cazar cierto número de Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers o Deep Masses, encender Linternas, volar una patrulla larga o participar en la destrucción del Leviathan). Acéptalos, hazlos y reclámalos como misiones; lo que no hayas terminado desaparece cuando el día cambia a las 00:00 UTC. No hay rachas. Cada uno paga una cuarta parte de un paso, y una reclamación por trabajo hecho en el Deep Void se paga con el multiplicador de **tu propio mundo** (Alpha ×1, Beta ×2, Gamma ×3): los tres del día pagan, antes de potenciadores, 1.192.500 Credits y 8.925 Thulium en Alpha, el doble en Beta y el triple en Gamma, más 38 de Materia Oscura. Solo el contrato difícil añade una Dark Matter Plate. Dos de las cuatro filas del contrato difícil, Leviathan Hunt y False Lights, añaden además un Void Plate (nunca se vende en la Subasta).
 
 ## Conviene saber {#good-to-know}
 

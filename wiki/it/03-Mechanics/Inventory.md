@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Inventario -->
 # Inventario ed equipaggiamento {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Alcuni oggetti primari possono “equipaggiare” oggetti di supporto secondari 
 | **Shield Core** | Cella scudo | Aumenta la capacità dello scudo e la velocità di ricarica |
 | **Motore** | Propulsore | Aumenta la velocità del motore e i moltiplicatori |
 | **Generatore ibrido** | Cella scudo OPPURE propulsore | Aumenta la capacità dello scudo, la velocità di ricarica o la velocità |
-| **Drone** | Laser o scudo, in ciascuno dei suoi slot (un Master Drone ne ha due) | Un laser aggiunge il suo danno alla tua raffica; uno scudo conta come uno in uno slot principale (il 100% delle sue statistiche) |
+| **Drone** | Laser o scudo, in ciascuno dei suoi slot (un Master Drone ne ha due; un Abyssal Drone ne ha un terzo, solo per una corazza) | Un laser aggiunge il suo danno alla tua raffica; uno scudo conta come uno in uno slot principale (il 100% delle sue statistiche); una corazza aggiunge il suo scafo alla tua nave |
 
 ---
 
@@ -61,4 +61,4 @@ Le munizioni laser sono una risorsa consumabile.
 
 ## Lucchetti e filtri {#padlocks-and-filters}
 
-Passa il mouse su un singolo oggetto e premi il pulsante del **lucchetto** per bloccarlo: allora non può essere venduto, messo in Asta o consumato finché non togli il lucchetto. Anche gli oggetti di un [equipaggiamento](/wiki/03-Mechanics/Loadouts.md) sono bloccati, e un segno sul riquadro dice perché. Munizioni, razzi e risorse arrivano in pile e non possono avere un lucchetto. I chip **Tutti**, **Bloccati**, **In un equipaggiamento**, **Lucchetto** e **Liberi**, i menu di rarità e livello di forgia, **Confronta** e i **Filtri** salvati restringono l’elenco.
+Passa il mouse su un singolo oggetto e premi il pulsante del **lucchetto** per bloccarlo: allora non può essere venduto, messo in Asta o consumato finché non togli il lucchetto. Anche gli oggetti di un [equipaggiamento](/wiki/03-Mechanics/Loadouts.md) sono bloccati, e un segno sul riquadro dice perché. Un potenziamento di equipaggiamento nell’Assemblaggio può comunque consumare un pezzo che si trova solo in equipaggiamenti: chiede prima conferma, poi aggiorna gli equipaggiamenti ([come](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Munizioni, razzi e risorse arrivano in pile e non possono avere un lucchetto. I chip **Tutti**, **Bloccati**, **In un equipaggiamento**, **Lucchetto** e **Liberi**, i menu di rarità e livello di forgia, **Confronta** e i **Filtri** salvati restringono l’elenco.

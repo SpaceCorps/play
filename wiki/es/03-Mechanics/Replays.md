@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Repeticiones -->
 # Repeticiones {#replays}
 
@@ -38,4 +38,4 @@ El personal también puede **retirar una grabación** a petición. La partida si
 
 ## Torneos {#tournaments}
 
-Las grabaciones de las partidas de un torneo se **copian además para siempre**, aparte de las normales, para que un evento terminado pueda volver a verse siempre.
+Las grabaciones de las partidas de un torneo se **copian además para siempre**, aparte de las normales, para que un evento terminado pueda volver a verse siempre. Abre el torneo, pulsa **Partidas** en un emparejamiento terminado y luego **Ver repetición**; una partida decidida sin jugar (una incomparecencia) no tiene grabación, y una que aún se guarda dice **Aún no está lista**.

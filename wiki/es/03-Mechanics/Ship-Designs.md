@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f38290e67391f79 -->
+<!-- wiki-i18n source: 8ac9f19a5c053894 -->
 <!-- wiki-i18n title: Diseños de naves -->
 # Diseños de naves {#ship-designs}
 
@@ -68,7 +68,7 @@ La nave que se convierte es la que posees de esa clase (una Paragon para THUNDER
 | **Protos** | 0 | 0 h | 0 | 1 | 10 h | 10 |
 | **Las cinco** | 38 | 38 h | 380 | 14 | 140 h | 140 |
 
-Juntas piden 520 Dark Matter, además de los 1.189 que piden todas las demás tecnologías, y los niveles de módulo del Skylab piden 115 más: 1.824 por todas las tecnologías del juego.
+Juntas piden 520 Dark Matter, además de los 1.199 que piden todas las demás tecnologías, y los niveles de módulo del Skylab piden 115 más: 1.834 por todas las tecnologías del juego.
 
 ## Qué le pasa a tu nave {#what-happens-to-your-ship}
 

@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Recompensas diárias -->
 # Recompensas diárias {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; recompensa diária; recompensas diárias; login diário; calendário; baú; prêmio da temporada; lembrança; projeto; sequência -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; recompensa diária; recompensas diárias; login diário; calendário; baú; prêmio da temporada; lembrança; projeto; sequência; level bonus; pilot level -->
 
 Cada temporada tem um **calendário de recompensas diárias**: um presente para cada dia da temporada, sempre de munição ou foguetes. Na estação, aperte **Coletar** e o presente do dia é seu. Quanto mais dias você coleta, mais você ganha: quatro **baús** chegam com 7, 14, 21 e 28 dias coletados e, nos últimos três dias da temporada, você pode levar o **prêmio da temporada**. Um dia perdido custa o presente daquele dia e mais nada. O calendário fica no **Início** (o cartão **Recompensas diárias**) e em **Piloto › Temporada › Calendário**.
 
@@ -13,6 +13,7 @@ Cada temporada tem um **calendário de recompensas diárias**: um presente para 
 - **6 horas de tolerância.** Um bloco continua aberto por 6 horas depois do fim do seu dia.
 - **Sem sequência.** Um dia perdido faz perder só o bloco daquele dia e mais nada. O que conta é quantos dias você coletou, não se foram seguidos.
 - **4 baús**, com 7, 14, 21 e 28 dias coletados.
+- **Um bônus de nível.** A partir do nível 12 de piloto, os baús de 7, 14 e 21 dias e três dos contratos do Void acrescentam Dark Matter Plates, Void Plates e outros materiais para o equipamento Void-Forged ([Bônus de nível](#level-bonus)).
 - **Um prêmio da temporada** nos últimos três dias da temporada: um visual de lembrança com 10 dias coletados e o projeto de um design de nave com 20.
 - **Um calendário novo a cada reset.** Você vê todos os presentes da temporada desde o dia 1.
 - **Munição e foguetes.** Todo presente diário é um dos dois tipos mais fortes de munição de laser ou um foguete Épico ([Os presentes](#the-gifts)). Os baús e o prêmio da temporada ficam à parte.
@@ -71,6 +72,25 @@ Cada baú contém um **Specimen Vault**, o contêiner que guarda um pouco de tud
 
 Se o jogo não puder entregar o contêiner, por exemplo porque os contêineres não estão ativados, o baú paga no lugar um **pacote** de créditos, Thulium e um booster de valor parecido. Um baú nunca se perde, e você nunca recebe os dois.
 
+## Bônus de nível {#level-bonus}
+
+A partir do **nível 12 de piloto**, as recompensas diárias acrescentam materiais para o [equipamento Void-Forged](/wiki/06-Items/Resources.md#void-plate), e quanto mais alto o seu nível, mais você recebe. Abaixo do nível 12 nada muda. Conta o seu nível de piloto **na hora de coletar**: um nível alcançado depois paga a partir da sua próxima coleta, e um baú que você já tem não é pago de novo.
+
+**Baús.** Os baús de 7, 14 e 21 dias trazem o que sempre trouxeram e, além disso, a linha do seu nível. O baú de 28 dias e os blocos diários não têm bônus de nível.
+
+| Nível de piloto | 7 dias | 14 dias | 21 dias |
+| :--- | :--- | :--- | :--- |
+| 1 a 11 | nada extra | nada extra | nada extra |
+| 12 a 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 a 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 a 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Contratos do Void.** Três dos catorze [contratos do Void](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) acrescentam um bônus do mesmo tipo quando você os resgata: **Caça aos Revenants** paga [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 a partir do nível 12, ×10 a partir do nível 14 e ×15 a partir do nível 17; **Varredura de Mites** paga [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 a partir do nível 12, ×2 a partir do nível 14 e ×3 a partir do nível 17; o contrato difícil **Caça ao Leviathan** paga [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 a partir do nível 14. O Void Control afixa três contratos por dia, então quais deles você pode resgatar muda de um dia para o outro. As tarefas de inverno não têm bônus de nível.
+
+A aba Calendário mostra o bônus sob cada baú, e o Mission Control em cada contrato: em cinza, com o nível necessário, até você alcançá-lo. Passando o cursor por cima você vê todos os níveis.
+
+O bônus é feito de itens comuns: eles não têm a etiqueta **Vendável**, então não podem ser anunciados no leilão, e o reset os apaga se não estiverem no seu [Cache de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Prêmio da temporada {#season-prize}
 
 O prêmio da temporada tem duas etapas. Você as coleta nos **últimos três dias** da temporada (dias 27 a 29), até a contagem regressiva do Reset começar. Antes do dia 27, a aba diz **Abre nos últimos três dias**, mesmo que você já tenha os dias. Cada etapa é coletada uma vez, em qualquer ordem.
@@ -98,6 +118,7 @@ Uma temporada nova é um calendário novo. No [Reset](/wiki/03-Mechanics/Wipe-Ti
 
 - **Mantidos:** a munição e os foguetes do calendário passam pelo reset por conta própria, até um limite para cada tipo ([Munição e foguetes](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Também são mantidos boosters, créditos, Thulium, visuais, tecnologias (um projeto) e contêineres.
 - **Apagados:** qualquer outro item que você tenha, como as Dark Matter Plates que substituem um projeto que você já conhece, é apagado pelo reset se não estiver no seu [Cache de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Bônus de nível:** suas Dark Matter Plates, Void Plates, Revenant Ash e Mite Swarm Cores são apagados pelo reset se não estiverem no Cache de Transporte ([Bônus de nível](#level-bonus)).
 - **Os últimos quatro dias (26 a 29) só dão presentes que são mantidos**, então um presente da última semana nunca se perde por causa do reset.
 
 ## Quem chega tarde e calendários tardios {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Uma temporada nova é um calendário novo. No [Reset](/wiki/03-Mechanics/Wipe-Ti
 - **Preciso entrar todo dia?** Não. Não há sequência: um dia que você pula custa o presente daquele dia, e os baús e o prêmio da temporada só contam quantos dias você coletou.
 - **O Premium muda alguma coisa?** Não. O Premium não dá blocos extras nem presentes melhores, e o calendário não dá dias de Premium.
 - **Preciso de um clã?** Não. O calendário usa o mesmo dia da linha diária dos clãs, mas é só seu.
-- **Existe limite de nível?** Não. Todo piloto pode coletar, a partir do nível 1.
+- **Existe limite de nível?** Não. Todo piloto pode coletar, a partir do nível 1. Só o [bônus de nível](#level-bonus) começa no nível 12.
 - **O que acontece no reset?** Você recebe um calendário novo e recomeça em 0 dias. A munição e os foguetes do calendário passam pelo reset, até os seus limites; qualquer outro item é apagado se não estiver no Cache de Transporte, e o resto é mantido ([O Reset](#the-wipe)).
 
 ## Bom saber {#good-to-know}

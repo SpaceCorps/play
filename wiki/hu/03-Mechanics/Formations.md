@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 77863cdb8082437f -->
+<!-- wiki-i18n source: bdb095311c6b540c -->
 <!-- wiki-i18n title: Formációk -->
 # Drónformációk {#drone-formations}
 
@@ -17,7 +17,7 @@ A **drónformáció** egy minta, amelyet a drónjaid a hajó körül felvesznek,
 ## Egy percben {#in-one-minute}
 
 - **Szerezd meg.** Kutasd ki a technológiáját a Kutatóközpontban (két fa, *Védelem* és *Támadás és mozgékonyság*), aztán készítsd el a Gyártásban Thuliumból. A legolcsóbb 14 000 Thuliumba és 5 Dark Matterbe kerül, a legdrágább 92 000 Thuliumba és 20 Dark Matterbe. A bolt egyet sem árul.
-- **Szerezd meg.** A formációt nem kell sehova felszerelni: elég egy példány a készletedben. Legalább egy drón kell hozzá, egy Slave Drone vagy egy Master Drone, különben egyik formáció sem működik.
+- **Szerezd meg.** A formációt nem kell sehova felszerelni: elég egy példány a készletedben. Legalább egy drón kell hozzá, egy Slave Drone, egy Master Drone vagy egy Abyssal Drone, különben egyik formáció sem működik.
 - **Viseld.** Húzd a gyorssáv Formációk listájából bármelyik helyre. Kattints a helyre, vagy nyomd meg a billentyűjét, hogy viseld a formációt. A listán ott van az **Alap** is, vagyis a formáció nélküli állapot: húzd egy helyre, és nyomd meg, hogy újra egyiket se viseld. 2 másodpercenként egyszer válthatsz, biztonságos zónában is, és nincs harci zár.
 - **Nézd meg.** Minden formációnak saját alakzata van, és a drónjaid azt repülik a hajód körül: egy tetőt, egy szívet, szárnyakat, egy kardot, egy fúrót. A többi pilóta is látja. Lásd a [Hogyan repülnek](#how-they-fly) részt.
 - **A következő percre válassz.** Minden formáció megfizeti a bónuszait, így egyik sem a legjobb mindenhol. Azt viseld, amelyik illik ahhoz, amit tenni készülsz: vadászat, párbaj, rakétázás vagy menekülés.
@@ -39,7 +39,7 @@ A **drónformáció** egy minta, amelyet a drónjaid a hajó körül felvesznek,
 - **2 másodpercenként, bárhol.** Nincs harci zár és nincs beállási idő: az új értékek azonnal érvényesek, már a következő sortűztől, és a 2 másodperc csak a következő váltást tartja vissza. Váltás után 2 másodpercet kell várnod a következőig, harcban, nyílt térben és biztonságos zónában egyaránt. A repülés megkezdése vagy az újraéledés utáni első váltás azonnal megtörténik, és elindítja a 2 másodpercet.
 - **A várakozás látszik.** A váltás utáni 2 másodpercben minden más formációhelyet egy sötét ék homályosít el, amely elsöpör, és mutatja a hátralévő másodperceket (1,8, 1,5, 0,4 …); a Formációk lista minden bejegyzése ugyanezt mutatja. Ha túl korán nyomsz meg egy helyet, nem megy el semmi: a hely pirosan felvillan, halk elutasító hang szólal meg, és egy jelzés ezt mondja: „Formáció kész 1,2 mp múlva”. Ha lenyomva tartod a billentyűt, a másodpercek ugyanabban a jelzésben változnak. A **Kevesebb mozgás** esetén a helyek egyszerűen halványak maradnak, egész másodpercekkel és söprés nélkül. Ha egy kérés mégis túl korán ér célba, például lassú kapcsolaton, a chat ezt írja: „A formáció 1,4 mp múlva válthat újra.”
 - **Követ téged.** A játék megjegyzi az utoljára viselt formációt, és a repülés megkezdésekor, újraéledéskor újra kéri. Ez az első váltásodnak számít: azonnal megtörténik, és elindítja a 2 másodpercet, így az utána kézzel végzett váltásnak várnia kell. A konfigurációváltás (`C`, alapértelmezés szerint gomb) rajta hagyja, várakozás nélkül.
-- **Drón kell hozzá.** Ha nincs Slave Droneod vagy Master Droneod a flottádban, a formáció nem csinál semmit. Egy is elég: a drónok száma, a szintjük és az, hogy mit hordoznak, nem számít.
+- **Drón kell hozzá.** Ha nincs Slave Droneod, Master Droneod vagy Abyssal Droneod a flottádban, a formáció nem csinál semmit. Egy is elég: a drónok száma, a szintjük és az, hogy mit hordoznak, nem számít.
 - **Mások látják.** Minden pilóta, aki látja a hajódat, látja, hogy a drónjaid a formációd alakzatában repülnek. Jelölj ki egy pilótát, és a Célpontablak kiírja: „Formáció:” és a nevét. A csoportoddal semmi sincs megosztva.
 
 ## Hogyan repülnek {#how-they-fly}

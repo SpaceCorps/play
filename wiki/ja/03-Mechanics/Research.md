@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7a4a6e85a200042e -->
+<!-- wiki-i18n source: 333893c071e1675e -->
 <!-- wiki-i18n title: 研究 -->
 # 研究 {#research}
 
@@ -30,7 +30,7 @@
 
 <!-- research-centre:end -->
 
-**Schematics。** [Schematics](/wiki/06-Items/Special-Items.md#schematics) は、進行中の研究から24時間を引きます。残りが24時間以内なら研究はすぐに完了し、それより長ければ24時間が減って続きます（247の技術のうち220は24時間以内なので、1つで最初から完了させられます。残りの27は2〜10個必要です）。研究にかかった費用は開始時に支払い済みで返ってきません。飛ばした時間が燃やすはずだった科学ポイントはタンクに残り、研究が完了するとキューの次の技術はすぐに始まります。
+**Schematics。** [Schematics](/wiki/06-Items/Special-Items.md#schematics) は、進行中の研究から24時間を引きます。残りが24時間以内なら研究はすぐに完了し、それより長ければ24時間が減って続きます（248の技術のうち220は24時間以内なので、1つで最初から完了させられます。残りの28は2〜10個必要です）。研究にかかった費用は開始時に支払い済みで返ってきません。飛ばした時間が燃やすはずだった科学ポイントはタンクに残り、研究が完了するとキューの次の技術はすぐに始まります。
 
 **レーザーアンプと最終ティア。** ティアII～IVの Damage Amp、Crit Amp、Penetration Amp は、ほかの製作物と同じく研究します。アンプの系統が登場した時点でアンプを所持していた、または製作待ちにしていたパイロットは、そのアンプそれぞれの技術と、その下のティアの技術を受け取りました。別のツリーの技術を必要とする技術は13あります。リソースのツリーにある Dark Matter Plate の技術です。各強化系統の最終ティアがプレートを4枚と Ancient Control Unit を1個要求するためで、ティアIVの Damage Amp・Crit Amp・Penetration Amp、ティアIVの Absorption Shield Cell・Capacity Shield Cell、ティアIVの Impulse Thruster・Momentum Thruster、Heavy Shield Core、Engine III、Adaptive Core III、Helios Beam、Extra Slots CPU III、Base CPU II が該当します。以前にそのどれかを研究済みなら、その技術はそのまま残りますが、必要なプレートを作るには Dark Matter Plate の技術が要ります。下のツリーにはそのための矢印は描かれませんが、表には載っており、ゲーム内のカードにも名前が出ます（[Dark Matter と Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)）。
 
@@ -126,13 +126,13 @@ Skylab の**研究**表示では、技術が下のツリーのボックスより
 <!-- research-dark-matter:begin -->
 <!-- Generated from server/Resources/{Research,CpuConfig,SkylabConfig}.json and Data/Seeds/{items,recipes}.json by scripts/research-wiki.sh: don't edit by hand. -->
 
-- 下の表の 43個の技術それぞれに、科学に加えて **10 個の Dark Matter** が必要です。開始前に研究センターへセットしてください（インベントリから、艦は着陸した状態で）。研究は開始時にそれを受け取ります。
+- 下の表の 44個の技術それぞれに、科学に加えて **10 個の Dark Matter** が必要です。開始前に研究センターへセットしてください（インベントリから、艦は着陸した状態で）。研究は開始時にそれを受け取ります。
 - **ルール：** レアリティが エピック 以上で、研究に 10時間 以上かかるアイテム。Dark Matter を作るための N.I.K.E. には、これは決して必要ありません。
 - **ドローン編成**はこのルールの対象外です。編成の研究はどれも Dark Matter を必要とし、強さに応じて 5、13、20 のいずれかです（表のとおり）。
 - **船体装甲**もこのルールの対象外です。2つの研究はより多く必要とし、1日の研究で Dark Matter 25、2日の研究で 40 です（表のとおり）。
 - **研究をキャンセルすると、**そのためにセットした Dark Matter はセンターに戻ります。進捗と、すでに燃やした科学は戻りません。
 - **キュー全体の分。** キューに追加しても何も支払わず、キュー内の各技術は開始時に自分の分の Dark Matter を使うので、キュー全体の Dark Matter を一度にセットしてください。「追加」ボタンは、最初の技術に必要な量にかかわらず、キュー内の技術が合計で使う量（選んだ技術がまだキューにない場合はその分も）まで研究センターを満たします。キュー内の各技術には、センターの Dark Matter でまかなえるかどうかが表示されます。Dark Matter 不足で止まったキューは、足りない分を追加した瞬間に自動で始まります。
-- すべて合わせて 684 個の Dark Matter が必要です。
+- すべて合わせて 694 個の Dark Matter が必要です。
 
 | 技術 | レアリティ | 研究時間 | Dark Matter |
 | :--- | :--- | :--- | ---: |
@@ -193,6 +193,7 @@ Skylab の**研究**表示では、技術が下のツリーのボックスより
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | エターナル | 1日 | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | エターナル | 1日 | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | エターナル | 1日 | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | エターナル | 3日 | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | エターナル | 10時間 | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | エターナル | 10時間 | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | エターナル | 10時間 | 10 |
@@ -480,6 +481,7 @@ Engine IV | engine, eternal | craft 18000000 Credits, 180000 Thulium, 7200 s | r
 Impulse Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Impulse Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Momentum Thruster V | thruster, eternal | craft 9000000 Credits, 90000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Momentum Thruster IV, 200 Ship Fragment, 28 Reinforced Hull Plate, 16 Power Core, 15 Dark Matter, 2 Shade Mask, 3 Void Plate, 1 Abyssal Core | /wiki/06-Items/Propulsion.md#thrusters
 Adaptive Core IV | hybrid-generator, eternal | craft 14000000 Credits, 140000 Thulium, 3600 s | research 86400 s, 86400 science, 10 Dark Matter | 1 Adaptive Core III, 200 Ship Fragment, 42 Reinforced Hull Plate, 20 Power Core, 20 Dark Matter, 2 Shade Mask, 4 Void Plate, 1 Abyssal Core | /wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-
+Abyssal Drone | drone, eternal | craft 230000000 Credits, 2300000 Thulium, 14400 s | research 259200 s, 259200 science, 10 Dark Matter | 1 Master Drone, 1000 Ship Fragment, 280 Reinforced Hull Plate, 100 Power Core, 100 Dark Matter, 1 Flagship Log, 2 Listener Shard, 15 Void Plate, 4 Abyssal Core | /wiki/06-Items/Drones.md#available-drones
 Rivet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Rivet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Lancet IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Lancet III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
 Ember IV | rocket, eternal | craft 900000 Credits, 9000 Thulium, 600 s, x100 | research 36000 s, 36000 science, 10 Dark Matter | 100 Ember III, 20 Ship Fragment, 7 Reinforced Hull Plate, 5 Dark Matter, 2 Void Alloy | /wiki/06-Items/Rockets.md#the-twelve-rockets
@@ -505,6 +507,7 @@ Void Plate => Engine IV
 Void Plate => Impulse Thruster V
 Void Plate => Momentum Thruster V
 Void Plate => Adaptive Core IV
+Void Plate => Abyssal Drone
 Abyssal Core => Abyssal Lance
 Abyssal Core => Void Aegis Core
 Abyssal Core => Capacity Shield Cell V
@@ -516,6 +519,7 @@ Abyssal Core => Engine IV
 Abyssal Core => Impulse Thruster V
 Abyssal Core => Momentum Thruster V
 Abyssal Core => Adaptive Core IV
+Abyssal Core => Abyssal Drone
 ```
 
 
@@ -723,6 +727,7 @@ Skylab の研究画面の「艦」ファミリーには、製作ではない技�
 | [Impulse Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Impulse Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1日 | 86,400 | 10 |
 | [Momentum Thruster V](/wiki/06-Items/Propulsion.md#thrusters) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Momentum Thruster IV](/wiki/06-Items/Propulsion.md#thrusters), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1日 | 86,400 | 10 |
 | [Adaptive Core IV](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Adaptive Core III](/wiki/06-Items/Shields.md#hybrid-generators-adaptive-cores-), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 1日 | 86,400 | 10 |
+| [Abyssal Drone](/wiki/06-Items/Drones.md#available-drones) | [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core), [Master Drone](/wiki/06-Items/Drones.md#available-drones), [Void Plate](/wiki/06-Items/Resources.md#void-plate) | D | 3日 | 259,200 | 10 |
 | [Rivet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Rivet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10時間 | 36,000 | 10 |
 | [Lancet IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Lancet III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10時間 | 36,000 | 10 |
 | [Ember IV](/wiki/06-Items/Rockets.md#the-twelve-rockets) | [Ember III](/wiki/06-Items/Rockets.md#the-twelve-rockets), [Void Alloy](/wiki/06-Items/Resources.md#void-alloy) | C | 10時間 | 36,000 | 10 |
@@ -735,10 +740,10 @@ Skylab の研究画面の「艦」ファミリーには、製作ではない技�
 | A | 30分～1時間 | 18 | 10時間 | 36,000 | 0 |
 | B | 2時間～6時間 | 39 | 6日1時間 | 515,200 | 0 |
 | C | 7時間～10時間 | 27 | 10日23時間 | 886,000 | 135 |
-| D | 11時間～10日 | 62 | 90日5時間 | 7,437,600 | 549 |
-| 合計 |  | 146 | 107日15時間 | 8,874,800 | 684 |
+| D | 11時間～10日 | 63 | 93日5時間 | 7,696,800 | 559 |
+| 合計 |  | 147 | 110日15時間 | 9,134,000 | 694 |
 
-1つずつ順に研究すると、ツリー全体で 107日15時間 かかります。ブーストを常にかけると 53日19時間30分 で、ブースト 54 個と 270,000 Thulium になります。科学は同じです。
+1つずつ順に研究すると、ツリー全体で 110日15時間 かかります。ブーストを常にかけると 55日7時間30分 で、ブースト 56 個と 280,000 Thulium になります。科学は同じです。
 
 <!-- research-technologies:end -->
 

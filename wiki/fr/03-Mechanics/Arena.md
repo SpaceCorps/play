@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arène -->
 # L’Arène {#the-arena}
 
@@ -66,6 +66,8 @@ Un match d’Entraînement s’ouvre par une **vérification de disponibilité**
 **Regarder en direct** sur la page de l’Arène liste les matchs que vous pouvez regarder, avec la manche, le score et le nombre de spectateurs. Appuyez sur **Regarder** et le jeu vous met sur la carte comme spectateur, avec deux caméras : **suivre** un pilote (et le suivant) ou la **vue d’ensemble**. **Arrêter de regarder** vous ramène. Vous ne pouvez pas regarder un match dans lequel vous jouez, et un match d’Entraînement est privé pour ses pilotes.
 
 Les matchs publics (Compétitif et Arcade) sont montrés **en direct** par défaut. Si l’équipe constate du ghosting, un réglage les montre avec un nombre de secondes de retard. **Les matchs de tournoi sont toujours montrés avec retard**, celui que fixe le tournoi (une minute par défaut), et l’écran de visionnage compte à rebours jusqu’à la première image. Un match qui se joue sur un serveur régional ne peut pas encore être regardé.
+
+**Entre les matchs d’une série de tournoi**, vous restez sur l’écran de visionnage. Une carte vous dit qui a gagné le match que vous venez de voir et le score de la série jusque-là, puis le match suivant et quand il commence, ou ce qui vient ensuite : le prochain duel du vainqueur, que le perdant descend dans le tableau inférieur (dans un tournoi à double élimination) ou est éliminé, qu’un pilote ne s’est pas présenté, ou qui a gagné le tournoi. Elle ne montre jamais un résultat que vous n’avez pas encore vu sur votre écran en différé. **Regarder** suit le match suivant, **Retour au tableau** ouvre le tournoi et **Arrêter de regarder** vous ramène.
 
 ## Signalements et bannissements {#reports-and-bans}
 

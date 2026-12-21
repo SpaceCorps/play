@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Saisonpass -->
 # Saisonpass {#season-pass}
 
@@ -72,9 +72,9 @@ Jeder Tag hat drei Missionen, eine aus jedem Topf. Die Wahl des Tages ist für a
 
 | Spur | Preis | Belohnungen |
 | :--- | :--- | :--- |
-| **Freie Spur** | keiner | Munition, Raketen, Credits, Booster-Zeit und 6 Chroma Archives |
-| **Hangar-Spur** | 250.000 Thulium oder 1.000.000 Ehre | 15 Looks und 15 Chroma Archives |
-| **Nebula-Spur** | 250.000 Thulium oder 1.000.000 Ehre | 16 Looks und 14 Chroma Archives |
+| **Freie Spur** | keiner | Munition, Raketen, Credits, Booster-Zeit und 6 Chroma Archives, dazu ein paar Void-Items |
+| **Hangar-Spur** | 250.000 Thulium oder 1.000.000 Ehre | 15 Looks und 15 Chroma Archives, dazu ein paar Void-Items |
+| **Nebula-Spur** | 250.000 Thulium oder 1.000.000 Ehre | 16 Looks und 14 Chroma Archives, dazu ein paar Void-Items |
 
 - Eine bezahlte Spur wird einmal pro Saison gekauft, in **einer** der beiden Währungen, nie mit echtem Geld.
 - Ausgegebene Ehre senkt deine Rangpunkte nicht.
@@ -101,7 +101,7 @@ Alle 10 kosten 1.875.000 Thulium oder 7.500.000 Ehre. Bevor du bezahlst, zeigt d
 
 ## Belohnungen je Level {#rewards}
 
-Die bezahlten Spuren enthalten nur Looks und Chroma Archives. Ein Strich ist eine leere Kachel.
+Die bezahlten Spuren enthalten Looks, Chroma Archives und ab Level 11 ein paar [Void-Items](#void-items). Ein Strich ist eine leere Kachel.
 
 | Level | Nebula-Spur | Hangar-Spur | Freie Spur |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ Die bezahlten Spuren enthalten nur Looks und Chroma Archives. Ein Strich ist ein
 | 5 | Farbe: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Farbe: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 Std. |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 Std. + Void Plate ×1 |
 | 9 | Farbe: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Farbe: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Farbe: Sunset | Chroma Archive | 150.000 Credits |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Farbe: Sunset | Chroma Archive + Void Plate ×1 | 150.000 Credits |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Farbe: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 Std. |
-| 19 | Farbe: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Farbe: Jade | Chroma Archive | 200.000 Credits |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Farbe: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 Std. |
+| 19 | Farbe: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Farbe: Jade | Chroma Archive + Void Plate ×1 | 200.000 Credits |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Farbe: Teal | Chroma Archive | Experience Booster, 4 Std. |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Triebwerksspur: Twin | Chroma Archive | 300.000 Credits |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2.000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2.000 + Chroma Archive + Listener Shard ×1 |
+
+## Void-Items
+
+Fünf seltene Materialien der [Void-Forged](/wiki/06-Items/Resources.md#void-plate)-Ausrüstung kommen zusätzlich zum Look oder Container einer Kachel, auf jeder Spur. Die bezahlten Spuren fangen bei Level 11 an. Insgesamt, je Spur:
+
+| Item | Freie Spur | Hangar-Spur | Nebula-Spur | Alle Spuren |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Zwei der vier schweren [Void-Aufträge](/wiki/03-Mechanics/Deep-Void.md), Leviathan Hunt und False Lights, zahlen zusätzlich je ein Void Plate.
+- Nichts davon kann in der Auktion verkauft werden.
+- Das sind Rohstoffe: [Der Wipe](#the-wipe) sagt, was mit einem abgeholten passiert.
 
 ## Der Wipe {#the-wipe}
 
 Der Pass endet mit der Saison. Was du auf deinen Spuren erreicht und nicht abgeholt hast, wird dir nach dem Wipe zugeschickt, und eine Zeile im Systemchat sagt es dir.
 
 Was du vor dem Wipe abgeholt hast, bleibt wie alles andere seiner Art: Looks, Container und Booster-Zeit bleiben; Munition, Raketen und Credits bleiben bis zu den [Grenzen](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) und [Obergrenzen](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) des Wipes. Was nach dem Wipe geschickt wird, kommt obendrauf.
+
+**Void-Items sind Rohstoffe.** Eines, das du vor dem Wipe abgeholt hast, liegt lose bei dir, und der Wipe löscht lose Rohstoffe ([Was zurückgesetzt wird](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)), außer es liegt in deinem [Transport-Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) oder ist in Ewig-Ausrüstung verbaut. Eines, das du nicht abgeholt hast, wird dir nach dem Wipe zugeschickt wie der Rest und gehört zur neuen Saison.
 
 Die neue Saison beginnt bei Level 0 ohne gekaufte Spuren.
 
@@ -151,3 +169,4 @@ Die neue Saison beginnt bei Level 0 ohne gekaufte Spuren.
 - **Brauche ich beide bezahlten Spuren?** Nein. Jede Spur wird einzeln gekauft.
 - **Was, wenn ich spät einsteige?** Die früher geöffneten Wochen- und Saisonmissionen bleiben bis zum Saisonende offen.
 - **Gehört das Winterevent dazu?** Nein. Das Winterevent hat seine eigene Leiste, seinen eigenen Preis und seine eigene Seite.
+- **Kann ich die Void-Items in der Auktion verkaufen?** Nein. Nichts, was eine Kachel oder ein Auftrag gibt, wird je gelistet.

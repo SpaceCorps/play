@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Inventar -->
 # Inventar & Ausrüstung {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Manche Hauptgegenstände können sekundäre Hilfsgegenstände „ausrüsten“ (
 | **Schild** | Schildzelle | Erhöht Schildkapazität und Aufladerate |
 | **Triebwerk** | Schubdüse | Erhöht Tempo und Faktoren des Triebwerks |
 | **Hybridgenerator** | Schildzelle ODER Schubdüse | Erhöht Schildkapazität, Aufladerate oder Tempo |
-| **Drohne** | Laser oder Schild, in jedem ihrer Slots (eine Master Drone hat zwei) | Ein Laser fügt deiner Salve seinen Schaden hinzu; ein Schild zählt wie einer in einem Kern-Slot (100 % seiner Werte) |
+| **Drohne** | Laser oder Schild, in jedem ihrer Slots (eine Master Drone hat zwei; eine Abyssal Drone hat einen dritten, nur für eine Panzerung) | Ein Laser fügt deiner Salve seinen Schaden hinzu; ein Schild zählt wie einer in einem Kern-Slot (100 % seiner Werte); eine Panzerung fügt deinem Schiff ihre Hülle hinzu |
 
 ---
 
@@ -61,4 +61,4 @@ Lasermunition ist eine verbrauchbare Ressource.
 
 ## Vorhängeschlösser und Filter {#padlocks-and-filters}
 
-Fahre über einen einzelnen Gegenstand und drücke den Knopf **Vorhängeschloss**, um ihn zu sperren: Er kann dann nicht verkauft, im Auktionshaus angeboten oder verbraucht werden, bis du das Vorhängeschloss abnimmst. Die Gegenstände eines [Loadouts](/wiki/03-Mechanics/Loadouts.md) sind ebenfalls gesperrt, und eine Markierung auf der Kachel sagt, warum. Munition, Raketen und Ressourcen kommen in Stapeln und können kein Vorhängeschloss bekommen. Die Chips **Alle**, **Gesperrt**, **In einem Loadout**, **Vorhängeschloss** und **Frei**, die Menüs für Seltenheit und Schmiedestufe, **Vergleichen** und gespeicherte **Filter** grenzen die Liste ein.
+Fahre über einen einzelnen Gegenstand und drücke den Knopf **Vorhängeschloss**, um ihn zu sperren: Er kann dann nicht verkauft, im Auktionshaus angeboten oder verbraucht werden, bis du das Vorhängeschloss abnimmst. Die Gegenstände eines [Loadouts](/wiki/03-Mechanics/Loadouts.md) sind ebenfalls gesperrt, und eine Markierung auf der Kachel sagt, warum. Ein Ausrüstungs-Upgrade in der Montage darf ein Teil, das nur in Loadouts steckt, trotzdem verbrauchen: Es fragt zuerst und aktualisiert dann die Loadouts ([so geht es](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Munition, Raketen und Ressourcen kommen in Stapeln und können kein Vorhängeschloss bekommen. Die Chips **Alle**, **Gesperrt**, **In einem Loadout**, **Vorhängeschloss** und **Frei**, die Menüs für Seltenheit und Schmiedestufe, **Vergleichen** und gespeicherte **Filter** grenzen die Liste ein.

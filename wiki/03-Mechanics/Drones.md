@@ -1,12 +1,12 @@
 # Drone Mechanics
 
-Drones are autonomous support units that fly alongside your ship. They provide additional equipment slots and contribute directly to your ship's combat performance. A Slave Drone also grows: it earns experience every time you destroy an alien and rises through **eight levels**, from a small armoured sphere to a crescent-winged gunship. In the Assembly a Slave Drone can be upgraded into a **Master Drone**, which starts its levels again (see Master Drone below). Drones also let you wear a **drone formation**: it works only when you have at least one drone in your fleet (see [Drone Formations](/wiki/03-Mechanics/Formations.md)).
+Drones are autonomous support units that fly alongside your ship. They provide additional equipment slots and contribute directly to your ship's combat performance. A Slave Drone also grows: it earns experience every time you destroy an alien and rises through **eight levels**, from a small armoured sphere to a crescent-winged gunship. In the Assembly a Slave Drone can be upgraded into a **Master Drone**, which starts its levels again (see Master Drone below). Drones also let you wear a **drone formation**: it works only when you have at least one drone in your fleet (see [Drone Formations](/wiki/03-Mechanics/Formations.md)). A Master Drone can in turn be upgraded into an **Abyssal Drone**, which has one more slot and loses nothing (see Abyssal Drone below).
 
 ![Emergency Repair: repair drones beam the hull](../img/wiki-img/shots/emergency-repair.jpg)
 
 ## Getting Drones
 
-Every drone you hold, a **Slave Drone** or a Master Drone, opens its drone slots (one for a Slave Drone, two for a Master Drone), up to **8** drones. The Shop sells Slave Drones for Credits, and from the fourth on for Thulium too. Each one costs more than the last: the prices are in [Drones](/wiki/06-Items/Drones.md).
+Every drone you hold, a **Slave Drone**, a Master Drone or an Abyssal Drone, opens its drone slots (one for a Slave Drone, two for a Master Drone, three for an Abyssal Drone), up to **8** drones. The Shop sells Slave Drones for Credits, and from the fourth on for Thulium too. Each one costs more than the last: the prices are in [Drones](/wiki/06-Items/Drones.md).
 
 ## Flight Layout & Movement {#formation-movement}
 
@@ -28,11 +28,11 @@ You can switch the drones off in Settings › Interface: **Show My Drones** for 
 
 Drones function as extending equipment racks for your ship.
 
-- A Slave Drone has **1 slot** and a Master Drone **2**, up to **8 drones**.
-- You can equip **Lasers** and **Shields** into these slots, in either slot of a Master Drone. Nothing else fits: no engines, no Adaptive Cores.
+- A Slave Drone has **1 slot**, a Master Drone **2** and an Abyssal Drone **3** (the third takes a hull plate only), up to **8 drones**.
+- You can equip **Lasers** and **Shields** into these slots, in either slot of a Master Drone and in the first two slots of an Abyssal Drone. The third slot of an Abyssal Drone takes a **Hull Plating** and nothing else. Nothing else fits anywhere: no engines, no Adaptive Cores.
 - **Lasers count fully.** A laser on a drone fires when you fire, adds its damage to your volley and uses ammo like any other laser (each laser burns one unit of ammo a volley). The two lasers of a Master Drone are two lasers.
 - **Shields count fully too.** A shield on a drone counts like one in a core slot, in either slot: its capacity and recharge with its cells, its absorbance in your ship's average, its shield bonus and its speed penalty. It is ranked with your ship's own shields by what counts after the slot's share (a drone's slot counts 100%; the four best count in full, the fifth and later for less, see [Shield Mechanics](/wiki/03-Mechanics/Shields.md)), and Forge buffs, the Season Store's buffs and an attacker's shield penetration work on it as on any shield. The drone's level raises its laser only, never its shield. While a drone is being upgraded, its slots are offline, the shield as well as the laser. Before 0.4.7 a shield on a drone added nothing.
-- **A laser or a shield?** One slot holds one or the other: a laser adds a laser to your volley, a shield adds its shield points. On a small ship with good shields the extra points add little, because its hull runs out first; on a big hull they let you take much more.
+- **A laser or a shield?** Each of these slots holds one or the other: a laser adds a laser to your volley, a shield adds its shield points. On a small ship with good shields the extra points add little, because its hull runs out first; on a big hull they let you take much more.
 - **Formations need a drone, not a slot.** A [drone formation](/wiki/03-Mechanics/Formations.md) works as long as you own at least one drone. It takes no drone slot, and the number of drones, their levels and what they carry do not change it.
 
 ## Levels
@@ -97,6 +97,12 @@ A Slave Drone becomes a **Master Drone** when you upgrade it in the Assembly, on
 While the upgrade runs the drone is locked: you cannot upgrade it again or delete it, and its slot is **offline**, so the laser in it does not fire until the job finishes (it is still a Slave Drone with one slot until then). It is queued behind your other jobs, like any craft.
 
 A Master Drone is one of your 8 drones: it counts for the drone limit and for the price of the next Slave Drone, so upgrading changes neither, and it stays through the season wipe with its level and XP. In flight it is the finished gunship in gold. A Master Drone has **two equipment slots** where a Slave Drone has one: each takes a laser or a shield, and the level bonus applies to the laser in either. Otherwise it is a Slave Drone: the same eight levels and the same laser bonus. Master Drones you made before it had the second slot have it now, with what they carried where it was. Master Drones crafted before upgrades in place existed are ordinary items in your inventory and do not fly.
+
+### Abyssal Drone
+
+A Master Drone becomes an **Abyssal Drone**, the Void-Forged drone, when you upgrade it in the Assembly, once the Abyssal Drone's technology is researched ([Research](/wiki/03-Mechanics/Research.md)). The recipe costs 230,000,000 Credits, 2,300,000 Thulium, 15 Void Plates, 4 Abyssal Cores, 1 Flagship Log, 2 Listener Shards, 100 Dark Matter, 1,000 Ship Fragments, 280 Reinforced Hull Plates and 100 Power Cores and takes 4 hours (the Void items come from the [Deep Void](/wiki/03-Mechanics/Deep-Void.md)). Like the Master Drone's upgrade it does not use up a drone: **you pick which Master Drone it is** (the picker shows the level and XP of each), and that same drone, with its number and everything fitted in it, turns into an Abyssal Drone when the job finishes. Nothing goes into your inventory and there is nothing to collect: the Game Log tells you when it is done, also for an upgrade that finished while you were away.
+
+**Nothing is reset:** an Abyssal Drone keeps the level and XP of its Master Drone, and what it carried stays where it was. The only change is **one more slot**: a third one, where a Master Drone has two. The first two are as before, each taking a laser or a shield, with the level bonus applying to the laser in either. The third takes a [hull plate](/wiki/06-Items/Hull-Plating.md#hull-plate-slots) and nothing else, and that is the lore of the Abyssal Drone: through quantum tunnelling, each drone adds the hull of its plate to your ship. The plate raises the ship's maximum hull wherever you fly, on top of the ship's own plates, and it works on a ship that has no plate slots of its own. The slot needs no research, and eight Abyssal Drones hold eight plates. Fitting or taking off the plate keeps the share of hull you have, so it never heals you and never hurts you. The gold gunship, the damage, the hull, the speed, the abilities and the weight are those of the Master Drone. While the job runs the drone is locked and its slots are offline, as for any upgrade, and the job is queued behind your other jobs. An Abyssal Drone counts as one of your 8 drones and as one for the price of the next Slave Drone, and it stays through the season wipe with its level, XP and what it carries.
 
 ## Combat Behavior
 

@@ -15,7 +15,7 @@ A **drone formation** is a pattern your drones take around the ship, and it chan
 ## In one minute
 
 - **Get one.** Research its technology in the Research Centre (two trees, *Defence* and *Strike & Mobility*), then craft it in Assembly for Thulium. The cheapest costs 14,000 Thulium and 5 Dark Matter, the dearest 92,000 Thulium and 20 Dark Matter. The Shop sells none.
-- **Own it.** A formation is not fitted anywhere: a copy in your inventory is enough. You need at least one drone, a Slave Drone or a Master Drone, or no formation works.
+- **Own it.** A formation is not fitted anywhere: a copy in your inventory is enough. You need at least one drone, a Slave Drone, a Master Drone or an Abyssal Drone, or no formation works.
 - **Wear it.** Drag it from the hotbar's Formations list onto any slot. Click the slot or press its key to wear the formation. The list also has **Standard**, which is no formation: drag it onto a slot and press that to wear none again. You may change once every 2 seconds, in a safe zone as well, and there is no combat lock.
 - **See it.** Each formation has its own shape, and your drones fly it round your ship: a roof, a heart, wings, a sword, a drill. Other pilots see it too. See [How they fly](#how-they-fly).
 - **Pick for the next minute.** Every formation pays for its bonuses, so none is best everywhere. Wear the one that suits what you are about to do: hunt, duel, fire rockets or run.
@@ -37,7 +37,7 @@ A **drone formation** is a pattern your drones take around the ship, and it chan
 - **Every 2 seconds, anywhere.** There is no combat lock and no settle time: the new numbers are in force at once, from the very next volley, and the 2 seconds only hold back the next change. After a change you wait 2 seconds for the next one, in a fight, in open space and in a safe zone alike. The first change after you start a flight or respawn goes at once and starts the 2 seconds.
 - **You see the wait.** For 2 seconds after a change, every other formation slot is dimmed by a dark wedge that sweeps away with the seconds left on it (1.8, 1.5, 0.4 …), and so is every entry of the Formations list. Press a slot too early and nothing is sent: the slot flashes red, a soft refusal sound plays and a note says "Formation ready in 1.2 s". Keep the key down and the seconds change in the same note. With **Reduce Motion** the slots just stay dim, with whole seconds and no sweep. If a request still gets through too early, on a laggy connection, the chat says "The formation can change again in 1.4 s."
 - **It follows you.** The game remembers the formation you wore last and asks for it again when you start a flight or respawn. That counts as your first change: it goes at once and starts the 2 seconds, so a change by hand right after starting a flight has to wait for them. A swap of configuration (key `C` by default) leaves it on, with no wait.
-- **It needs a drone.** With no Slave Drone or Master Drone in your fleet, the formation does nothing. One is enough: the number of drones, their levels and what they carry do not matter.
+- **It needs a drone.** With no Slave Drone, Master Drone or Abyssal Drone in your fleet, the formation does nothing. One is enough: the number of drones, their levels and what they carry do not matter.
 - **Others can see it.** Every pilot who sees your ship sees your drones fly the shape of your formation. Select a pilot, and the Target window says "Formation:" and its name. Nothing is shared with your group.
 
 ## How they fly

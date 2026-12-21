@@ -46,7 +46,7 @@ Some primary items can "equip" secondary support items (called sub-socketing) to
 | **Shield Core** | Shield Cell | Boosts shield capacity and recharge rate |
 | **Engine** | Thruster | Boosts engine speed and multipliers |
 | **Hybrid Generator** | Shield Cell OR Thruster | Boosts shield capacity, recharge rate, or speed |
-| **Drone** | Laser or Shield, in each of its slots (a Master Drone has two) | A laser adds its damage to your volley; a shield counts as one in a core slot (100% of its stats) |
+| **Drone** | Laser or Shield, in each of its slots (a Master Drone has two; an Abyssal Drone has a third, for a Hull Plating only) | A laser adds its damage to your volley; a shield counts as one in a core slot (100% of its stats); a Hull Plating adds its hull to your ship |
 
 ---
 
@@ -59,4 +59,4 @@ Laser Ammo is a consumable resource.
 
 ## Padlocks and filters
 
-Hover a single item and press the **padlock** button to lock it: it can then not be sold, listed on the Auction or used up until you take the padlock off. The items of a [Loadout](/wiki/03-Mechanics/Loadouts.md) are locked too, and a mark on the tile says why. Ammunition, rockets and resources come in stacks and cannot be padlocked. The chips **All**, **Locked**, **In a Loadout**, **Padlock** and **Free**, the rarity and Forge tier menus, **Compare** and saved **Filters** narrow the list.
+Hover a single item and press the **padlock** button to lock it: it can then not be sold, listed on the Auction or used up until you take the padlock off. The items of a [Loadout](/wiki/03-Mechanics/Loadouts.md) are locked too, and a mark on the tile says why; an equipment upgrade in the Assembly may still use a piece that is only in Loadouts, after asking, and then updates them ([how](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Ammunition, rockets and resources come in stacks and cannot be padlocked. The chips **All**, **Locked**, **In a Loadout**, **Padlock** and **Free**, the rarity and Forge tier menus, **Compare** and saved **Filters** narrow the list.

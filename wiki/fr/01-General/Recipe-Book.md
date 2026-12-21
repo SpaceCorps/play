@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Livre de recettes -->
 # Livre de recettes et builds {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Vous voyez ce qui arrive avant que quoi que ce soit soit enregistré, et le jeu 
 Quinze builds sont prêts à l’emploi : trois phases du jeu, **Début**, **Milieu** et **Fin**, avec cinq types dans chacune. **Farm** obtient le plus de destructions pour ce qu’il coûte, **Défense** a le plus grand bouclier et la régénération la plus rapide, **Attaque** les plus gros dégâts et la plus forte pénétration, **Situationnel** choisit ses combats grâce à l’occultation, aux sauts et à la vitesse, et **Tank** a la coque et le bouclier les plus élevés ensemble. Un build de départ ne se modifie pas : **Modifier une copie** l’ouvre comme votre propre brouillon, et **Ajouter à Mes builds** le garde tel quel. Chaque ligne montre sa Valeur en quelques caractères, calculée à partir des recettes pendant que vous regardez ; ouvrez un build de départ pour ses statistiques et son coût.
 
 Quand la mise à jour PvP est ouverte, trois choses s’ajoutent à la page. **Équiper** monte sur le vaisseau que tu pilotes ce que tu possèdes d’un build : une fenêtre montre d’abord ce qui est monté, ce qui est retiré, ce qui reste dehors et ce qui te manque (son prix est dans la carte **Coût**), et seul son bouton change ton vaisseau. **Enregistrer comme équipement** garde comme équipement les objets que tu possèdes d’un build, ce qui les verrouille ; et dans la barre d’équipements du hangar, **Exporter comme build** écrit un équipement dans **Mes builds**. Dans chaque tranche de puissance (précoce, moyenne et tardive), un build de départ porte la marque **Départ PvP** : c’est celui qui a le plus de puissance de sa tranche. Les fichiers de build ont une deuxième version, qui porte aussi un mode, le niveau de la Forge, le niveau des drones, les boosters, le familier et l’apparence ; les fichiers de la première version s’ouvrent toujours.
+
+Un build de **Mes builds** peut aussi garder une **disposition des modules** : où se trouvent les modules de votre vaisseau dans la grille de la famille de coque du build. **Prendre depuis ma grille** lit les modules qui s’y trouvent maintenant, **Retirer la disposition** les abandonne, et **Équiper** les remet là où ils étaient, avec les modules que vous possédez, libres ou déjà dans cette grille. Un module que vous n’avez pas est signalé comme manquant, une case que vous n’avez pas encore ouverte est ignorée et signalée, et les modules que la disposition ne nomme pas retournent à l’inventaire : rien de ce que vous possédez n’est perdu. La disposition ne change ni les statistiques ni la puissance d’un build, et l’entraînement se joue avec votre propre grille. Les builds de départ n’en ont pas, et donner à un build un vaisseau d’une autre famille de coque la retire.
 
 ### Modifier {#edit}
 

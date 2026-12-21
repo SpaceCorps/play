@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 77863cdb8082437f -->
+<!-- wiki-i18n source: bdb095311c6b540c -->
 <!-- wiki-i18n title: Formationen -->
 # Drohnenformationen {#drone-formations}
 
@@ -17,7 +17,7 @@ Eine **Drohnenformation** ist ein Muster, in dem deine Drohnen dein Schiff umgeb
 ## In einer Minute {#in-one-minute}
 
 - **Beschaffen.** Erforsche ihre Technologie im Forschungszentrum (zwei Bäume, *Verteidigung* und *Angriff & Mobilität*) und baue sie dann in der Montage für Thulium. Die günstigste kostet 14.000 Thulium und 5 Dark Matter, die teuerste 92.000 Thulium und 20 Dark Matter. Der Shop verkauft keine.
-- **Besitzen.** Eine Formation wird nirgends angelegt: Ein Exemplar in deinem Inventar genügt. Du brauchst mindestens eine Drohne, eine Slave Drone oder eine Master Drone, sonst wirkt keine Formation.
+- **Besitzen.** Eine Formation wird nirgends angelegt: Ein Exemplar in deinem Inventar genügt. Du brauchst mindestens eine Drohne, eine Slave Drone, eine Master Drone oder eine Abyssal Drone, sonst wirkt keine Formation.
 - **Tragen.** Ziehe sie aus der Formationenliste der Aktionsleiste auf einen beliebigen Slot. Klicke den Slot an oder drücke seine Taste, um die Formation zu tragen. In der Liste steht auch **Standard**, also keine Formation: Ziehe es auf einen Slot und drücke ihn, um wieder keine zu tragen. Du darfst einmal alle 2 Sekunden wechseln, auch in einer Schutzzone, und es gibt keine Kampfsperre.
 - **Ansehen.** Jede Formation hat eine eigene Form, und deine Drohnen fliegen sie rund um dein Schiff: ein Dach, ein Herz, Flügel, ein Schwert, einen Bohrer. Andere Piloten sehen sie auch. Siehe [So fliegen sie](#how-they-fly).
 - **Wähle für die nächste Minute.** Jede Formation lässt sich ihre Boni bezahlen, also ist keine überall die beste. Trage die, die zu dem passt, was du gleich tust: jagen, ein Duell, Raketen abfeuern oder fliehen.
@@ -39,7 +39,7 @@ Eine **Drohnenformation** ist ein Muster, in dem deine Drohnen dein Schiff umgeb
 - **Alle 2 Sekunden, überall.** Es gibt keine Kampfsperre und keine Wartezeit zum Einschwingen: Die neuen Werte gelten sofort, schon ab der nächsten Salve, und die 2 Sekunden halten nur den nächsten Wechsel zurück. Nach einem Wechsel wartest du 2 Sekunden auf den nächsten, im Kampf, im freien Raum und in einer Schutzzone gleichermaßen. Der erste Wechsel nach Flugbeginn oder Respawn gilt sofort und startet die 2 Sekunden.
 - **Du siehst die Wartezeit.** In den 2 Sekunden nach einem Wechsel ist jeder andere Formations-Slot von einem dunklen Keil überzogen, der wegläuft und die verbleibenden Sekunden zeigt (1,8, 1,5, 0,4 …); jeder Eintrag der Formationenliste zeigt dasselbe. Drückst du einen Slot zu früh, wird nichts gesendet: Der Slot blitzt rot auf, ein leiser Ablehnungston erklingt und ein Hinweis sagt „Formation bereit in 1,2 s“. Hältst du die Taste gedrückt, ändern sich die Sekunden in demselben Hinweis. Mit **Bewegung reduzieren** bleiben die Slots einfach gedimmt, zeigen ganze Sekunden und kein Wischen. Kommt eine Anfrage doch zu früh durch, etwa bei einer schlechten Verbindung, schreibt der Chat „Die Formation kann in 1,4 s wieder gewechselt werden.“
 - **Sie folgt dir.** Das Spiel merkt sich die Formation, die du zuletzt getragen hast, und verlangt sie bei Flugbeginn und beim Respawn erneut. Das zählt als dein erster Wechsel: Er gilt sofort und startet die 2 Sekunden, ein Wechsel von Hand gleich danach muss also warten. Ein Wechsel der Konfiguration (Taste `C`, standardmäßig) lässt sie an, ohne Wartezeit.
-- **Sie braucht eine Drohne.** Ohne Slave Drone oder Master Drone in deiner Flotte tut die Formation nichts. Eine genügt: Die Zahl der Drohnen, ihre Level und was sie tragen, spielen keine Rolle.
+- **Sie braucht eine Drohne.** Ohne Slave Drone, Master Drone oder Abyssal Drone in deiner Flotte tut die Formation nichts. Eine genügt: Die Zahl der Drohnen, ihre Level und was sie tragen, spielen keine Rolle.
 - **Andere sehen sie.** Jeder Pilot, der dein Schiff sieht, sieht deine Drohnen die Form deiner Formation fliegen. Wähle einen Piloten an, und das Zielfenster zeigt „Formation:“ und ihren Namen. Mit deiner Gruppe wird nichts geteilt.
 
 ## So fliegen sie {#how-they-fly}

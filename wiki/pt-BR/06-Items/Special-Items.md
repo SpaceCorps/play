@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Itens especiais -->
 # Itens especiais {#special-items}
 
@@ -44,7 +44,7 @@ Conclui **uma melhoria do Skylab na hora**: escolha o módulo que está sendo me
 
 ### Schematics
 
-Tira **24 horas da pesquisa em andamento agora**. Se restarem **24 horas ou menos**, a pesquisa é **concluída** na hora; se restar mais, ela perde 24 horas e continua, e você pode usar outro Schematics nela. 220 das 247 tecnologias do [Centro de Pesquisa](/wiki/03-Mechanics/Research.md) levam 24 horas ou menos, então um Schematics as conclui desde o começo. As outras 27 levam mais, 48 ou 72 horas na maioria e 96, 168 e 240 horas os Rocket Launcher III, IV e V, e precisam de 2 a 10 Schematics.
+Tira **24 horas da pesquisa em andamento agora**. Se restarem **24 horas ou menos**, a pesquisa é **concluída** na hora; se restar mais, ela perde 24 horas e continua, e você pode usar outro Schematics nela. 220 das 248 tecnologias do [Centro de Pesquisa](/wiki/03-Mechanics/Research.md) levam 24 horas ou menos, então um Schematics as conclui desde o começo. As outras 28 levam mais, 48 ou 72 horas na maioria e 96, 168 e 240 horas os Rocket Launcher III, IV e V, e precisam de 2 a 10 Schematics.
 
 - **Horas da tecnologia, não do relógio.** As 24 horas são o tempo de pesquisa próprio da tecnologia, o do seu cartão. O boost de Thulium faz uma pesquisa correr mais rápido, mas não muda o que um uso tira; se um boost cobrisse o fim da pesquisa, um uso poupa menos horas de espera (em velocidade dupla, um dia de pesquisa são 12 horas de espera). A confirmação diz o que o cronômetro vai mostrar.
 - **A pesquisa continua como estava.** Uma pesquisa que perde 24 horas mantém o seu lugar: o boost continua correndo, a fila não é tocada e nada começa atrás dela. Uma pesquisa que espera ciência continua esperando: Schematics dá tempo, não combustível.
@@ -77,7 +77,7 @@ Eleva **um equipamento em um grau da Forja**. **Sempre funciona** e **não custa
 Pula **até 30 minutos** da sua **fila de produção**: a fila avança essa quantidade de trabalho, o trabalho em andamento termina antes e os de trás começam antes. Se restam menos de 30 minutos em toda a fila, ele pula o que houver.
 
 - **Os trabalhos que ele termina não podem mais ser cancelados.** Um trabalho terminado não se cancela, só se coleta. A folha lista esses trabalhos antes de você confirmar.
-- **As melhorias no lugar** (um Master Drone, uma nave convertida num [design](/wiki/03-Mechanics/Ship-Designs.md)) cujo tempo o Seal termina são concluídas na hora.
+- **As melhorias no lugar** (um Master Drone ou um Abyssal Drone, uma nave convertida num [design](/wiki/03-Mechanics/Ship-Designs.md)) cujo tempo o Seal termina são concluídas na hora.
 - **Cancelar ainda reembolsa.** Um trabalho que ainda espera e que você cancela recebe o recibo inteiro de volta, como antes; o próprio Seal não volta.
 - **Só a fila de produção.** O Seal não mexe nos trabalhos do Berço de P.E.T., na pesquisa, nas melhorias do Skylab nem numa expedição.
 - **É recusado** quando a fila não tem nada em andamento nem esperando.

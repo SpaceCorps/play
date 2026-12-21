@@ -19,6 +19,7 @@ Dormant 虫群由一个 **Dormant Force** 和它的 **Dormant Pulse** 组成：�
 - **头领被击毁后**：头领被击毁后 30 秒，随从会离开，即使它们正在攻击
 - **移动**：在一张地图上停留 8 至 15 分钟，然后飞向另一个危险星区的传送门。它从不使用通往危险星区之外的传送门，也从不进入黑洞的环带
 - **回归**：整个虫群 被击毁 {{guide:vitals.respawn@Dormant Force#1;Dormant Force#2;Dormant Force#3}} 后， 在随机的 危险星区
+- **召回**：先为 [旅行者指南](/wiki/03-Mechanics/Travelers-Guide.md) 扫描它 5 次（Scanner II 算两次），之后可在它死亡期间从该条目召回。一次召回需要从你的机库取出 2,590 Ultra Core, 2,590 Experimental Fusion Core 和 2 Dark Matter，在 Alpha 还需 389,000 信用点和 778 Thulium（Beta 为 2 倍，Gamma 为 3 倍）。虫群在呼叫 1 分钟 后到达你呼叫它的危险星区，该星区在 5 分钟 内不能再次召回。从赛季第 11 天起，只能在 `DS-4` 的 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md) 召回它，一次召回的信用点和 Thulium 费用为 ×2（材料不变）。无人触碰的首领会在 10 分钟 后离开，召回费用会退还。被击中且仍然存活的首领会在 1 小时 后离开，召回费用不退还。
 - **从赛季第 11 天起**：它出现在 `DS-4` 的 [Dormant Swamp](/wiki/03-Mechanics/Dormant-Swamp.md)，而不是随机的危险星区；整个虫群被击毁 约 30 分钟 后回归；每艘飞船的奖励为 ×2（信用点、Thulium、XP 和荣誉；掉落不变）
 - **通知**：整个世界的飞行员会被告知虫群何时出现、何时被击毁。这些是系统行：它们显示在聊天的**系统**标签页中，带有未读计数，不会出现在**全球**或**本地**标签页里。危险星区的地图和星系地图上会标出它。击杀播报会写明获得这次击杀功劳的飞行员。
 

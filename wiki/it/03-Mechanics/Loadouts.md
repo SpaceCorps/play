@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7584df9f01f45c56 -->
+<!-- wiki-i18n source: 845b8be3ae0b697e -->
 <!-- wiki-i18n title: Equipaggiamenti -->
 # Equipaggiamenti {#loadouts}
 
@@ -7,7 +7,7 @@ Un **equipaggiamento** è una nave e **tutto ciò che vi è montato**, salvato p
 **In un minuto**
 
 - Nella pagina **Hangar**, la barra **Equipaggiamenti** sotto la tabella delle navi salva la nave che guardi e applica uno già salvato.
-- Un oggetto in un equipaggiamento è **bloccato**: non può essere venduto, messo in Asta, consumato, forgiato via né creato in qualcos’altro. Anche ogni singolo oggetto può ricevere un **lucchetto**.
+- Un oggetto in un equipaggiamento è **bloccato**: non può essere venduto, messo in Asta, ceduto come donatore di una fusione della Forgia né eliminato. L’unica cosa che può ancora consumarlo è un **potenziamento di equipaggiamento nell’Assemblaggio**: chiede prima conferma, poi gli equipaggiamenti ricevono il pezzo potenziato. Anche ogni singolo oggetto può ricevere un **lucchetto**, che rifiuta anche questo.
 - **Applica** mostra prima cosa cambierebbe. Su una nave c’è un solo equipaggiamento alla volta.
 - In una partita dell’[Arena](/wiki/03-Mechanics/Arena.md) il tuo assetto viene **copiato** quando la partita si apre, così nulla di esso può andare perso.
 
@@ -24,9 +24,18 @@ Un **equipaggiamento** è una nave e **tutto ciò che vi è montato**, salvato p
 
 Un oggetto è **bloccato** finché è in **un qualsiasi** equipaggiamento o sotto un **lucchetto**. Lo stesso oggetto può stare in più equipaggiamenti, e resta bloccato finché non li lascia tutti. Un piccolo segno sul suo riquadro dice perché: **Con lucchetto**, **In un equipaggiamento** o entrambi. Il pulsante del lucchetto compare al passaggio del mouse: metterlo o toglierlo. Munizioni, razzi e risorse arrivano in pile e non possono avere un lucchetto.
 
-Il rifiuto è lo stesso ovunque: *Quell’oggetto è bloccato in un equipaggiamento o con un lucchetto. Sbloccalo prima.* Vale per l’Asta, le fusioni e i potenziamenti della Forgia, la creazione e l’eliminazione dall’Hangar.
+Il rifiuto è lo stesso ovunque: *Quell’oggetto è bloccato in un equipaggiamento o con un lucchetto. Sbloccalo prima.* Vale per l’Asta, il donatore di una fusione della Forgia, l’eliminazione dall’Hangar e ogni uso di un pezzo con **lucchetto** (compreso il potenziamento di un drone). Salire di grado, regolare, ridisporre e riparare nella Forgia cambiano un pezzo senza consumarlo, quindi non hanno mai avuto bisogno dello sblocco.
 
 L’inventario ha dei **chip** per filtrare in base a questo: **Tutti**, **Bloccati**, **In un equipaggiamento**, **Lucchetto** e **Liberi**. Ha anche un menu **rarità**, un menu **livello di forgia**, **Confronta** (scegli due oggetti per vederli affiancati) e **Filtri**, combinazioni salvate di questi ([Inventario ed equipaggiamento](/wiki/03-Mechanics/Inventory.md)).
+
+### Potenziare un pezzo che è in un equipaggiamento {#upgrading-a-piece-in-a-loadout}
+
+Un potenziamento di equipaggiamento nell’Assemblaggio ([Potenziamenti dei moduli](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly): un Damage Amp III in un Damage Amp IV, uno Starfire-III in un Helios Beam) consuma un pezzo e ne crea uno nuovo. Quando il pezzo scelto si trova in equipaggiamenti, l’Assemblaggio **chiede prima** e li nomina (i primi cinque, poi «e altri N»). Se rispondi di sì, il lavoro parte come sempre, allo stesso prezzo e con lo stesso tempo.
+
+- **Quando lo ritiri,** ogni equipaggiamento che conteneva il vecchio pezzo contiene al suo posto il nuovo, nello **stesso slot** della stessa configurazione, con gli **stessi moduli** (un laser conserva gli amplificatori salvati con lui). Il nuovo pezzo è bloccato in essi fin dal momento in cui esiste.
+- **Mentre il lavoro è in corso,** questi equipaggiamenti non hanno alcun pezzo in quello slot: applicandone uno, il pezzo risulta tra quelli che non ci sono più. Conservano il posto per il nuovo pezzo e nulla viene segnato come perso.
+- **Se annulli il lavoro,** il vecchio pezzo torna e gli equipaggiamenti lo seguono. Un lavoro ancora in attesa quando arriva il wipe viene annullato da questo allo stesso modo.
+- **Resta rifiutato:** un pezzo con **lucchetto**, un pezzo **indossato su una nave** (toglilo prima: il pezzo potenziato torna libero e l’equipaggiamento lo rimette quando lo applichi), e un laser, uno scudo, un motore o un nucleo con moduli **davvero montati**. Un laser i cui amplificatori sono salvati solo in un equipaggiamento si può potenziare.
 
 ## Potenza {#power}
 

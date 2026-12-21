@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 77863cdb8082437f -->
+<!-- wiki-i18n source: bdb095311c6b540c -->
 <!-- wiki-i18n title: Formazioni -->
 # Formazioni di droni {#drone-formations}
 
@@ -17,7 +17,7 @@ Una **formazione di droni** è uno schema che i tuoi droni prendono attorno alla
 ## In un minuto {#in-one-minute}
 
 - **Procurala.** Ricerca la sua tecnologia nel Centro ricerche (due alberi, *Difesa* e *Attacco e mobilità*), poi costruiscila all’Assemblaggio in cambio di Thulium. La più economica costa 14.000 Thulium e 5 Dark Matter, la più cara 92.000 Thulium e 20 Dark Matter. Il Negozio non ne vende nessuna.
-- **Possiedila.** Una formazione non si monta da nessuna parte: basta un esemplare nel tuo inventario. Ti serve almeno un drone, uno Slave Drone o un Master Drone, altrimenti nessuna formazione funziona.
+- **Possiedila.** Una formazione non si monta da nessuna parte: basta un esemplare nel tuo inventario. Ti serve almeno un drone, uno Slave Drone, un Master Drone o un Abyssal Drone, altrimenti nessuna formazione funziona.
 - **Indossala.** Trascinala dall’elenco Formazioni della barra rapida su uno slot qualsiasi. Clicca lo slot o premi il suo tasto per indossare la formazione. L’elenco ha anche **Standard**, che è nessuna formazione: trascinalo su uno slot e premilo per non indossarne più nessuna. Puoi cambiare una volta ogni 2 secondi, anche in una zona sicura, e non c’è blocco di combattimento.
 - **Guardala.** Ogni formazione ha la sua forma, e i tuoi droni la volano intorno alla tua nave: un tetto, un cuore, ali, una spada, una trivella. Anche gli altri piloti la vedono. Vedi [Come volano](#how-they-fly).
 - **Scegli per il prossimo minuto.** Ogni formazione fa pagare i suoi bonus, quindi nessuna è la migliore ovunque. Indossa quella adatta a ciò che stai per fare: cacciare, un duello, lanciare razzi o scappare.
@@ -39,7 +39,7 @@ Una **formazione di droni** è uno schema che i tuoi droni prendono attorno alla
 - **Ogni 2 secondi, ovunque.** Non c’è blocco di combattimento né tempo di assestamento: i nuovi valori valgono subito, già dalla raffica successiva, e i 2 secondi frenano solo il cambio successivo. Dopo un cambio aspetti 2 secondi per il successivo, in combattimento, nello spazio aperto e in una zona sicura. Il primo cambio dopo l’inizio di un volo o la rinascita avviene subito e fa partire i 2 secondi.
 - **L’attesa si vede.** Nei 2 secondi dopo un cambio, ogni altro slot di formazione è oscurato da uno spicchio scuro che si ritira e mostra i secondi che restano (1,8, 1,5, 0,4 …); ogni voce dell’elenco Formazioni mostra lo stesso. Se premi uno slot troppo presto non viene inviato nulla: lo slot lampeggia di rosso, si sente un suono di rifiuto lieve e un avviso dice “Formazione pronta tra 1,2 s”. Tieni premuto il tasto e i secondi cambiano nello stesso avviso. Con **Riduci movimento** gli slot restano semplicemente oscurati, con secondi interi e senza scorrimento. Se una richiesta arriva comunque troppo presto, su una connessione lenta, la chat dice “La formazione potrà cambiare di nuovo tra 1,4 s.”
 - **Ti segue.** Il gioco ricorda l’ultima formazione che hai indossato e la richiede di nuovo all’inizio di un volo e alla rinascita. Conta come il tuo primo cambio: avviene subito e fa partire i 2 secondi, quindi un cambio a mano subito dopo deve aspettarli. Un cambio di configurazione (tasto `C` per impostazione predefinita) la lascia addosso, senza attesa.
-- **Serve un drone.** Senza uno Slave Drone o un Master Drone nella tua flotta, la formazione non fa niente. Ne basta uno: il numero di droni, i loro livelli e ciò che portano non contano.
+- **Serve un drone.** Senza uno Slave Drone, un Master Drone o un Abyssal Drone nella tua flotta, la formazione non fa niente. Ne basta uno: il numero di droni, i loro livelli e ciò che portano non contano.
 - **Gli altri la vedono.** Ogni pilota che vede la tua nave vede i tuoi droni volare nella forma della tua formazione. Seleziona un pilota, e la finestra Bersaglio dice “Formazione:” e il suo nome. Con il tuo gruppo non si condivide niente.
 
 ## Come volano {#how-they-fly}

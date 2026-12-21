@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Objetos especiales -->
 # Objetos especiales {#special-items}
 
@@ -44,7 +44,7 @@ Termina **una mejora del Skylab al instante**: elige el módulo que se está mej
 
 ### Schematics
 
-Quita **24 horas a la investigación que está en marcha**. Si quedan **24 horas o menos**, la investigación se **termina** al instante; si queda más, pierde 24 horas y sigue, y puedes usar otro Schematics sobre ella. 220 de las 247 tecnologías del [Centro de investigación](/wiki/03-Mechanics/Research.md) tardan 24 horas o menos, así que un Schematics las termina desde el principio. Las otras 27 tardan más, 48 o 72 horas la mayoría y 96, 168 y 240 horas los Rocket Launcher III, IV y V, y necesitan de 2 a 10 Schematics.
+Quita **24 horas a la investigación que está en marcha**. Si quedan **24 horas o menos**, la investigación se **termina** al instante; si queda más, pierde 24 horas y sigue, y puedes usar otro Schematics sobre ella. 220 de las 248 tecnologías del [Centro de investigación](/wiki/03-Mechanics/Research.md) tardan 24 horas o menos, así que un Schematics las termina desde el principio. Las otras 28 tardan más, 48 o 72 horas la mayoría y 96, 168 y 240 horas los Rocket Launcher III, IV y V, y necesitan de 2 a 10 Schematics.
 
 - **Horas de la tecnología, no del reloj.** Las 24 horas son el tiempo de investigación propio de la tecnología, el de su tarjeta. El impulso de Thulium hace que una investigación corra más deprisa, pero no cambia lo que quita un uso; si un impulso cubriría el final de la investigación, un uso ahorra menos horas de espera (a doble velocidad, un día de investigación son 12 horas de espera). La confirmación indica lo que mostrará el temporizador.
 - **La investigación sigue como estaba.** Una investigación que pierde 24 horas conserva su sitio: el impulso sigue corriendo, la cola no se toca y no empieza nada detrás. Una investigación que espera ciencia sigue esperando: Schematics da tiempo, no combustible.
@@ -77,7 +77,7 @@ Sube **una pieza de equipo un grado de la Forja**. **Siempre funciona** y no cue
 Salta **hasta 30 minutos** de tu **cola de producción**: la cola avanza esa cantidad de trabajo, el trabajo en marcha termina antes y los que van detrás empiezan antes. Si en toda la cola quedan menos de 30 minutos, salta lo que haya.
 
 - **Los trabajos que termina ya no se pueden cancelar.** Un trabajo terminado no se puede cancelar, solo recoger. La hoja los enumera antes de que confirmes.
-- **Las mejoras en el sitio** (un Master Drone, una nave convertida en un [diseño](/wiki/03-Mechanics/Ship-Designs.md)) cuyo tiempo termina el Seal se completan al instante.
+- **Las mejoras en el sitio** (un Master Drone o un Abyssal Drone, una nave convertida en un [diseño](/wiki/03-Mechanics/Ship-Designs.md)) cuyo tiempo termina el Seal se completan al instante.
 - **Cancelar sigue reembolsando.** Un trabajo que aún espera y que cancelas recupera todo su recibo, como antes; el Seal en sí no se devuelve.
 - **Solo la cola de producción.** El Seal no toca los trabajos de la Cuna de P.E.T., ni la investigación, ni las mejoras del Skylab, ni una expedición.
 - **Se rechaza** cuando la cola no tiene nada en marcha ni en espera.

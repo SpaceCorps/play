@@ -2,7 +2,7 @@
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl -->
 
-The study of the Dormant swarm showed advancements in armour technology. Using this technology, ships are able to improve their hull: **Hull Plating** is armour that fits a hull plate slot of a ship and adds hull points to it. It is not the Hull Plating **Booster** of the [Boosters](/wiki/06-Items/Boosters.md) page, which is a timed bonus.
+The study of the Dormant swarm showed advancements in armour technology. Using this technology, ships are able to improve their hull: **Hull Plating** is armour that fits a hull plate slot of a ship (or of an Abyssal Drone) and adds hull points to it. It is not the Hull Plating **Booster** of the [Boosters](/wiki/06-Items/Boosters.md) page, which is a timed bonus.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../img/wiki-img/shots/hull-plates.jpg)
 
@@ -37,7 +37,7 @@ The [Forge](/wiki/06-Items/Forge.md) takes every plating, and an upgrade keeps t
 
 ## Hull plate slots
 
-Hull Plating fits only in **hull plate slots**, a kind of slot of its own that every ship has besides its laser, generator, extra, ability and drone slots. The ships you craft in Assembly have the most: the four in the table, and the [Miyuki](/wiki/02-Ships/Miyuki.md) with 5 to 9, one more with each level:
+Hull Plating fits only in **hull plate slots**, a kind of slot of its own that every ship has besides its laser, generator, extra, ability and drone slots (an Abyssal Drone has one too, see the list below). The ships you craft in Assembly have the most: the four in the table, and the [Miyuki](/wiki/02-Ships/Miyuki.md) with 5 to 9, one more with each level:
 
 | Ship | Hull plate slots | A full set of Hull Plating III adds |
 | :--- | ---: | ---: |
@@ -51,6 +51,7 @@ Hull Plating fits only in **hull plate slots**, a kind of slot of its own that e
 - **A kind of ship, not one ship.** The slots you opened for the Paragon are open on every Paragon design too ([Ship Designs](/wiki/03-Mechanics/Ship-Designs.md)). A technology is yours for good: the wipe keeps it.
 - **Both configurations share them.** The plates belong to the ship: swapping configuration leaves them on, and the Hangar shows the same plates in both.
 - **Any mix.** A slot takes any Hull Plating, and two of a kind are fine.
+- **A drone can hold one too.** An [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) has a third slot, besides the two for a laser or a shield, that takes a Hull Plating and nothing else. It is not one of the ship's own slots: it needs no research, it works on a ship that has none, and the plate adds its hull to the ship the drone is fitted on.
 - **Your share of hull stays.** Fitting or taking off a plate keeps the share of hull you have, so a plate never heals you and never hurts you.
 - **Like any gear**, you fit and take off plates in the Hangar, or in its window from a safe zone, never in the field. A slot you have not researched refuses a plate.
 
@@ -58,7 +59,7 @@ In the Hangar the **Hull plates** card shows the slots. An open one takes a plat
 
 ## How the hull adds up
 
-A plate adds its hull to the ship's own, and the Hangar and the Ship window show the bigger number. The ship's hull plus its plates then goes through the multipliers it always did: a [Hull Plating Booster](/wiki/06-Items/Boosters.md) and the [drone formation](/wiki/03-Mechanics/Formations.md) you wear. A design that changes the hull (BUCKY has 25% more) changes the ship's own hull, and the plates come on top of that.
+A plate adds its hull to the ship's own, and the Hangar and the Ship window show the bigger number. The ship's hull plus its plates then goes through the multipliers it always did: a [Hull Plating Booster](/wiki/06-Items/Boosters.md) and the [drone formation](/wiki/03-Mechanics/Formations.md) you wear. A design that changes the hull (BUCKY has 25% more) changes the ship's own hull, and the plates come on top of that. A plate in an Abyssal Drone's slot adds its hull the same way, on top of the ship's own plates.
 
 ## Hull Plating or Hull Plating Booster? {#hull-plating-or-booster}
 

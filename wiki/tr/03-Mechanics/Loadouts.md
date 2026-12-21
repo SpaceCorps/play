@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7584df9f01f45c56 -->
+<!-- wiki-i18n source: 845b8be3ae0b697e -->
 <!-- wiki-i18n title: Donanımlar -->
 # Donanımlar {#loadouts}
 
@@ -7,7 +7,7 @@
 **Bir dakikada**
 
 - **Hangar** sayfasında gemi tahtasının altındaki **Donanımlar** çubuğu baktığın gemiyi kaydeder ve kayıtlı birini uygular.
-- Bir donanımdaki eşya **kilitlidir**: satılamaz, Açık Artırma'da listelenemez, harcanamaz, dövmede yok edilemez ya da başka bir şeye dönüştürülemez. Tek tek her eşyaya ayrıca bir **asma kilit** de takılabilir.
+- Bir donanımdaki eşya **kilitlidir**: satılamaz, Açık Artırma'da listelenemez, Dövme birleştirmesinde donör olarak verilemez ve silinemez. Onu hâlâ harcayabilen tek şey **Montaj’daki ekipman yükseltmesidir**: önce sorar, sonra donanımlar yükseltilmiş parçayı alır. Tek tek her eşyaya ayrıca bir **asma kilit** de takılabilir; asma kilit buna da izin vermez.
 - **Uygula** önce neyin değişeceğini gösterir. Bir gemide aynı anda yalnızca bir donanım olur.
 - Bir [Arena](/wiki/03-Mechanics/Arena.md) maçında kurulumun maç açılırken **kopyalanır**, böylece hiçbiri kaybolamaz.
 
@@ -24,9 +24,18 @@
 
 Bir eşya **herhangi bir** donanımdaysa ya da bir **asma kilit** altındaysa **kilitlidir**. Aynı eşya birkaç donanımda bulunabilir ve hepsinden çıkana kadar kilitli kalır. Karosundaki küçük bir işaret nedenini söyler: **Asma kilitli**, **Bir donanımda** ya da ikisi. Asma kilit düğmesi üzerine gelince belirir: tak ya da çıkar. Cephane, roketler ve kaynaklar yığınlar halinde gelir ve asma kilitlenemez.
 
-Ret her yerde aynıdır: *Bu eşya bir donanımda ya da asma kilitle kilitli. Önce kilidini aç.* Açık Artırma'yı, Dövme birleştirmelerini ve yükseltmelerini, üretimi ve Hangar'daki silmeyi kapsar.
+Ret her yerde aynıdır: *Bu eşya bir donanımda ya da asma kilitle kilitli. Önce kilidini aç.* Açık Artırma'yı, Dövme birleştirmesinin donörünü, Hangar'daki silmeyi ve **asma kilitli** bir parçanın her kullanımını (dron yükseltmesi dahil) kapsar. Dövmedeki kademe yükseltme, ayarlama, yeniden dizme ve onarım bir parçayı harcamadan değiştirir; bu yüzden kilide hiç ihtiyaç duymadılar.
 
 Envanterde buna göre süzmek için **çipler** vardır: **Hepsi**, **Kilitli**, **Donanımda**, **Asma kilit** ve **Serbest**. Ayrıca bir **nadirlik** menüsü, bir **dövme seviyesi** menüsü, **Karşılaştır** (iki eşya seç, yan yana gör) ve bunların kayıtlı bileşimleri olan **Süzgeçler** vardır ([Envanter ve donanım](/wiki/03-Mechanics/Inventory.md)).
+
+### Donanımdaki bir parçayı yükseltmek {#upgrading-a-piece-in-a-loadout}
+
+Montaj’daki bir ekipman yükseltmesi ([Modül yükseltmeleri](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly): Damage Amp III’ten Damage Amp IV’e, Starfire-III’ten Helios Beam’e) bir parçayı harcar ve yenisini yapar. Seçtiğin parça donanımlardaysa Montaj **önce sorar** ve onları adlandırır (ilk beşi, sonra “ve N tane daha”). Evet dersen iş her zamanki gibi, aynı fiyat ve aynı sürede başlar.
+
+- **Topladığında** eski parçayı tutan her donanım onun yerine yenisini tutar: aynı yapılandırmanın **aynı yuvasında**, **aynı modüllerle** (bir lazer, onunla kaydedilen amp’leri korur). Yeni parça, var olduğu andan itibaren onlarda kilitlidir.
+- **İş sürerken** bu donanımların o yuvasında parça yoktur: biri uygulandığında o parça yok olmuş olarak listelenir. Yeni parçanın yeri korunur ve hiçbir şey kayıp olarak işaretlenmez.
+- **İşi iptal edersen** eski parça geri gelir ve donanımlar onu izler. Sıfırlama geldiğinde hâlâ bekleyen bir iş, sıfırlama tarafından aynı şekilde iptal edilir.
+- **Yine reddedilenler:** **asma kilitli** bir parça, **gemide takılı** bir parça (önce çıkar: yükseltilmiş parça gevşek olarak geri gelir ve donanımı uyguladığında donanım onu yeniden takar) ve içinde **gerçekten modül takılı** bir lazer, kalkan, motor ya da çekirdek. Amp’leri yalnızca bir donanımda kayıtlı olan lazer yükseltilebilir.
 
 ## Güç {#power}
 

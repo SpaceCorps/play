@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 6584e6d87a3d3c5d -->
+<!-- wiki-i18n source: f10681d48f6033ae -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -52,7 +52,7 @@ Den öppna porten är en mekanism som tar med alla nära den, inte en portal som
 - **Aktivera.** En pilot som bär **Dormant Keycard**, inom 800 enheter från Seed, aktiverar porten och betalar **5 000 Thulium**.
 - **Nedräkningen: 120 sekunder.** Servern får veta vem som öppnade den, och igen 30 sekunder före slutet. En ring på **1 500 enheter** runt Seed markerar överfartens område.
 - **Vågorna.** Fyra vågor om **12, 15, 24 och 27** utomjordingar (78 allt som allt) kommer från Thresholds kant vid 0, 30, 60 och 90 sekunder: först Slumbering Voids och Lurkers, från den andra vågen Dormant Sentinels och i den sista Inert Masses. De jagar piloterna i och nära ringen, den som aktiverade först. Rivaler kan också komma: `DS-4` är PvP. De stannar kvar när porten har gått över: på `DS-4`, tills de dödas. Högst **312** utomjordingar från överfarterna (fyra hela överfarter) står på en karta; när en ny våg skulle gå över det går de äldsta först tillbaka in i mörkret.
-- **Överfarten.** Vid 0 far alla levande piloter inom ringen tillsammans över till `DV-1` och landar vid **Breach**. Passagerare behöver inget kort och betalar inget; kamouflerade skepp följer med. En pilot som bär ett uppdragsföremål kan inte fara över.
+- **Överfarten.** Vid 0 far alla levande piloter inom ringen tillsammans över till `DV-1` och landar vid **Breach**. Passagerare behöver inget kort och betalar inget; kamouflerade skepp följer med.
 - **Vila.** Porten vilar i **3 minuter** innan den kan aktiveras igen.
 - **Vägen tillbaka är gratis.** Portalerna vid Last Light och Breach tar dig ensam till din egen världs Void Gate, som ett vanligt portalhopp; en Base CPU fungerar också i Deep Void.
 - **Wipen.** Vid wipen faller varje Void Gate samman i sin Seed och nästa säsong bygger den igen. Ditt kort, din utforskade karta, din försvunna expedition och dina prestationer finns kvar.
@@ -200,7 +200,7 @@ Varje utomjording i Deep Void är ett hot mot en ensam pilot i mörkret, och ing
 - **Void Mites** flyger i moln om tio till trettio, mest i Glow, och dras till ljus: till den ljusaste piloten de får jaga (en lysraket drar dem ingenstans och håller dem inte tillbaka). Att flyga mörkt får dem att tappa dig (ett skott tänder ditt ljus igen i 5 sekunder), och det gör äkta ljus också, dit ingen Void-utomjording går in. Varje Mite som rör ditt skepp tömmer din sköld och, när skölden är slut, ditt skrov; ett helt moln förstör ett oskyddat skepp, och ett skepp som Mites äter dör utan mördare och utan poäng. Svaga var för sig: en stor explosion eller genomträngande eld rensar ett moln. **En explosion skingrar dem**: en områdesraket (en Ember, en Scatter eller en N.U.K.E.) som brister bland dem får varje Mite den når att släppa ditt skepp och flyga iväg i 3 sekunder; när de kommer tillbaka börjar bettet om från sina första, svagare sekunder. Avfyrad mot dig själv med ett moln på dig kostar den ändå ditt eget skepp hälften av sin explosion. En varning säger det en enda gång, med tangenten för att flyga mörkt, när ett moln som ditt ljus visar kommer närmare än 1 500 enheter.
 - **Shades** ser ut som piloter: ett riktigt skepps utseende, en prick på minikartan och ett namn av brus (tre till sex av `%`, `#`, `@`, `&` och `?`), och de lyser som ett skepp med ljuset på. En pilots namn består av bokstäver, siffror och understreck, aldrig av brus: så känner du igen dem. En Shade visar vad den är när du kommer nära eller när den jagar dig, och en träff visar den för alla i 20 sekunder; den går aldrig in i äkta ljus. Inbjudningar och privata meddelanden till den besvaras som om ingen sådan pilot fanns. Shades hemsöker Graveyard och Hollows.
 - **Snuffers** äter Lyktorna (se ovan). **Monstret** kommer vid full Rädsla (se ovan).
-- **Sex byten** hör till de nya sorterna: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard och Void Coordinates. Än så länge är de samlarobjekt: de kan inte säljas på Auktionen och har ännu inget recept. Se [Resurser](/wiki/06-Items/Resources.md).
+- **Sex byten** hör till de nya sorterna: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard och Void Coordinates. De kan inte säljas på Auktionen. Void-Forged-recepten kräver fem av dem (Flagship Log till exempel för Abyssal Drone); bara Void Coordinates är kvar som ett minnesföremål utan recept. Se [Resurser](/wiki/06-Items/Resources.md).
 
 Guidens rader om dem, så som din guide har dem:
 
@@ -262,11 +262,27 @@ Källan till Static: ett enormt kristallöra i **Throat**, bakom den levande kri
 
 En gång om dagen kommer [Dormant-svärmen](/wiki/05-Swarms/Dormant-Swarm.md), en Dormant Force med sina två Dormant Pulses, till **Silent Expanse** och stannar 90 minuter, eller tills den förstörs om någon har kämpat mot den. Ingen utlyser det och ingen karta markerar det: du hittar den i mörkret. Det är Dormant Swamps svärm: passiv tills den träffas, och då går allt nära den träffade med i striden. Dess skepp betalar och tappar vad de gör på `DS-4`, med Deep Voids styrka. Det första besöket kommer en till sex timmar efter att kartan byggts, och nästa cirka en dag efter att det förra tagit slut.
 
+### Kalla tillbaka en boss {#calling-a-boss-back}
+
+Känner du en boss kan du kalla tillbaka den medan den är död, från dess post i [Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md), liksom svärmarna [Crystalys](/wiki/05-Swarms/Crystalys-Swarm.md), [Tesseract](/wiki/05-Swarms/Tesseract-Swarm.md) och [Dormant](/wiki/05-Swarms/Dormant-Swarm.md). Leviathan, Drowned Flagship och Listener kan kallas.
+
+- **Du måste känna den.** Skanna bossen 5 gånger (en Organic Scanner II räknas som två, så 3 skanningar räcker); blocket **Kalla tillbaka** i posten visar sedan vad som fattas. Du måste flyga på `DV-1`, utanför en säker zon.
+- **Ett pris i alla världar.** Inget multiplicerar det: en pilot i Alpha, Beta eller Gamma betalar lika mycket, från sin hangar och sin plånbok.
+- **Den kommer 60 sekunder efter anropet**, genom sin egen uppdykning, med sin vanliga låda, betalning, anspråksregler och museidelar. Bara du får veta det: ingen karta hör något. Efter ett anrop kan `DV-1` inte kallas igen på 5 minuter, för ingen av de tre.
+- **En boss som ingen rör går efter 10 minuter, och anropet ges tillbaka.** En som har blivit träffad stannar så länge den lever och går efter 24 timmar, och då ges anropet inte tillbaka; inte heller om en annan besättning dödar den, eftersom anropet användes.
+- **Vissa anrop avvisas.** Medan bossen är ute, medan ett anrop av den pågår och när den skulle komma tillbaka av sig själv inom minuten: ingen betalar för en boss som ändå skulle ha kommit.
+
+| Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Krediter | Thulium |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Leviathan | 25 270 | 25 270 | 320 | 8 | 33 697 500 | 67 395 |
+| Drowned Flagship | 10 190 | 10 190 | 260 | 3 | 16 880 000 | 33 760 |
+| Listener | 44 860 | 44 860 | 380 | ingen | 50 436 000 | 100 872 |
+
 ## Den försvunna expeditionen {#the-lost-expedition}
 
 Deep Voids uppdragskedja, ett steg i taget och vart och ett en gång i ditt liv (en wipe tar den inte). Davidski ger de två första stegen vid Breach, *Inspelningen* och *Tänd en*; **Void Control** vid Last Light ger resten. Varje steg efter Davidskis ger en Dark Matter Plate, och de tre som slutar med en bosss död (*Den långa simturen*, *De drunknade* och *Den sista loggen*) ger två. Stegen och deras lön finns i tabellen under [Uppdrag](/wiki/03-Mechanics/Quests.md#lost-expedition-table).
 
-**Void-kontrakt.** När du har hämtat *First Light* sätter Void Control också upp tre kontrakt om dagen, lika för alla piloter: ett lätt, ett medelsvårt och ett svårt, bland fjorton (jaga ett visst antal Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers eller Deep Masses, tända Lyktor, flyga en lång patrull eller delta i en Leviathan-nedkämpning). Ta, gör och hämta dem som uppdrag; det du inte hunnit klart försvinner när dagen byter klockan 00:00 UTC. Det finns inga serier. Vart och ett betalar en fjärdedel av ett steg, och en hämtning för arbete i Deep Void betalas med **din egen världs** multiplikator (Alpha ×1, Beta ×2, Gamma ×3): dagens tre betalar, före boostar, 1 192 500 Credits och 8 925 Thulium i Alpha, dubbelt så mycket i Beta och tre gånger så mycket i Gamma, plus 38 Mörk materia. Bara det svåra kontraktet lägger till en Dark Matter Plate.
+**Void-kontrakt.** När du har hämtat *First Light* sätter Void Control också upp tre kontrakt om dagen, lika för alla piloter: ett lätt, ett medelsvårt och ett svårt, bland fjorton (jaga ett visst antal Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers eller Deep Masses, tända Lyktor, flyga en lång patrull eller delta i en Leviathan-nedkämpning). Ta, gör och hämta dem som uppdrag; det du inte hunnit klart försvinner när dagen byter klockan 00:00 UTC. Det finns inga serier. Vart och ett betalar en fjärdedel av ett steg, och en hämtning för arbete i Deep Void betalas med **din egen världs** multiplikator (Alpha ×1, Beta ×2, Gamma ×3): dagens tre betalar, före boostar, 1 192 500 Credits och 8 925 Thulium i Alpha, dubbelt så mycket i Beta och tre gånger så mycket i Gamma, plus 38 Mörk materia. Bara det svåra kontraktet lägger till en Dark Matter Plate. Två av det svåra kontraktets fyra rader, Leviathan Hunt och False Lights, lägger också till en Void Plate (säljs aldrig på Auktionen).
 
 ## Bra att veta {#good-to-know}
 

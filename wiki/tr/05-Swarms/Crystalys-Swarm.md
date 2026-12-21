@@ -18,6 +18,7 @@ Crystalys sürüsü, bir **Boss Crystalys** ve **Crystalys Guard** gemilerinden 
 - **Onarım**: Liderin 600 birim yakınındaki her Crystalys Guard, liderin gövdesini Alpha dünyasında saniyede 250 HP onarır
 - **Lider yok edilince**: Takipçiler, saldırmıyorlarsa, lider yok edildikten 30 sn sonra ayrılır
 - **Geri gelir**: Lider yok edildikten {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} sonra, aynı sektörde
+- **Geri çağırma**: Onu [Gezgin Rehberi](/wiki/03-Mechanics/Travelers-Guide.md) için 5 kez tara (bir Scanner II iki sayılır), sonra ölüyken oradaki kaydından geri çağır. Bir çağrının bedeli hangarından 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core ve 750 Experimental Fusion Core ile Alpha’da 391.500 kredi ve 783 Thulium’dur (Beta’da 2 katı, Gamma’da 3 katı). Patron, çağrıdan 1 dk sonra dünyanın kademesinde gelir ve sektör 5 dk boyunca yeniden çağrılamaz. Kimsenin dokunmadığı bir patron 10 dk sonra gider ve çağrının bedeli iade edilir. Vurulmuş ve hâlâ hayatta olan bir patron 1 sa sonra gider ve çağrının bedeli iade edilmez.
 - **Duyuru**: Sektördeki pilotlara liderin ne zaman belirdiği ve ne zaman yok edildiği bildirilir. Bunlar Sistem satırlarıdır: sohbetin **Sistem** sekmesinde, okunmamış sayısıyla birlikte görünür; **Genel** ya da **Yerel** sekmesinde görünmez. Öldürme akışı, öldürmeyi alan pilotu adıyla gösterir.
 
 <!-- crystalys-glance:end -->

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Livro de receitas -->
 # Livro de receitas e builds {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Você vê o que entra antes de qualquer coisa ser salva, e o jogo diz exatamente
 Quinze builds estão prontos para usar: três fases do jogo, **Início**, **Meio** e **Fim**, com cinco tipos em cada uma. **Farm** consegue mais destruições pelo que custa, **Defesa** tem o maior escudo e a regeneração mais rápida, **Ataque** o maior dano e a maior penetração, **Situacional** escolhe seus combates com camuflagem, saltos e velocidade, e **Tanque** tem o casco e o escudo mais altos juntos. Um build inicial não pode ser alterado: **Editar uma cópia** a abre como um rascunho seu, e **Adicionar a Meus builds** a guarda como está. Cada linha mostra o Valor em poucos caracteres, calculado a partir das receitas enquanto você olha; abra um build inicial para ver suas estatísticas e seu custo.
 
 Quando a atualização PvP está aberta, três coisas se juntam à página. **Equipar** monta na nave que você pilota o que você tem de um build: primeiro uma janela mostra o que entra, o que sai, o que fica de fora e o que falta (o preço está no cartão de **Custo**), e só o botão dela muda a sua nave. **Salvar como equipamento** guarda como equipamento os itens que você tem de um build, bloqueando-os; e na barra de equipamentos do hangar, **Exportar como build** escreve um equipamento em **Meus builds**. Em cada faixa de poder (inicial, média e final) um build inicial leva a marca **Inicial PvP**: é o que tem mais poder da sua faixa. Os arquivos de build têm uma segunda versão, que também leva um modo, o nível da Forja, o nível dos drones, boosters, mascote e visual; os arquivos da primeira versão continuam abrindo.
+
+Um build de **Meus builds** também pode guardar uma **disposição dos módulos**: onde os módulos da sua nave ficam na grade da família de casco do build. **Pegar da minha grade** lê os módulos que estão ali agora, **Remover disposição** os descarta e **Equipar** os coloca de volta onde estavam, com os módulos que você possui, soltos ou já nessa grade. Um módulo que você não tem aparece na lista como faltando, uma célula que você ainda não abriu é pulada e listada, e os módulos que a disposição não nomeia voltam para o inventário, então nada do que você possui se perde. A disposição não muda as estatísticas nem o poder de um build, e o Treino voa com a sua própria grade. Os builds iniciais não têm nenhuma, e dar a um build uma nave de outra família de casco a remove.
 
 ### Editar {#edit}
 

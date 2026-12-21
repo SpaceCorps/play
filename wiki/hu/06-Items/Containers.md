@@ -43,9 +43,9 @@ Chroma Archive a [Szezonbérlet](/wiki/03-Mechanics/Season-Pass.md) jutalmai kö
 | Konténer | Mit tartalmaz | Ajánlott | Bezár a wipe-nál | Garancia | Legritkább jutalom |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Mintatrezor (Specimen Vault)** | Egy kicsit mindenből: kredit, Thulium, lőszer, rakéták, felszerelés, lemezek, Dark Matter, boosterek és színek | Bármely pilóta | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 10 nyitáson belül | 30 Day Premium Voucher: 0,020% |
-| **Öntödei tégely (Foundry Crucible)** | Lőszer, rakéták, lézerek, erősítők, pajzscellák, fúvókák és felszerelés, valamint 5 hajó | 5. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | hajó: Wraith; Rocket Launcher II: egyenként 0,020% |
+| **Öntödei tégely (Foundry Crucible)** | Lőszer, rakéták, lézerek, erősítők, pajzscellák, fúvókák, felszerelés, Void Alloy, valamint 5 hajó | 5. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | hajó: Wraith; Rocket Launcher II; 20 × Void Alloy: egyenként 0,020% |
 | **Króma-archívum (Chroma Archive)** | Csak kinézetek: skinek, színek, kipufogóeffektek és aurák | Bármely pilóta | Nyitva marad | Legalább Epikus fokozatú jutalom 12 nyitáson belül | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: egyenként 0,286% |
-| **Felmérő tartály (Survey Canister)** | Skylab-érc, lemezek, Dark Matter, Cluster Chunks és Thulium | Skylab-mag 10. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | 32 × Dark Matter Plate; 50 000 Thulium: egyenként 0,150% |
+| **Felmérő tartály (Survey Canister)** | Skylab-érc, lemezek, Dark Matter, Deep Void-anyagok, Cluster Chunks és Thulium | Skylab-mag 10. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 8 nyitáson belül | 6 × Void Plate: 0,020% |
 | **Reagensállvány (Reagent Rack)** | Boosterek, EMP Charges, Energetic Walls és lőszer | 4. szinttől | A szezon 30. napjától | Legalább Ritka fokozatú jutalom 10 nyitáson belül | 30 Day Premium Voucher: 0,020% |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ A **Színminta** egy olyan színt ad, amely még nincs meg neked. Ha a minta min
 | Szokatlan | 30,000% | 7 |
 | Ritka | 16,000% | 6 |
 | Epikus | 6,500% | 7 |
-| Mitikus | 2,200% | 7 |
-| Legendás | 0,300% | 3 |
+| Mitikus | 2,200% | 8 |
+| Legendás | 0,300% | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ A **Színminta** egy olyan színt ad, amely még nincs meg neked. Ha a minta min
 | Epikus | hajó: Storm | 0,050% |
 | Epikus | hajó: Ironclad | 0,050% |
 | Epikus | Laser Optics I | 0,400% |
-| Mitikus | Helios Beam | 0,517% |
-| Mitikus | **Egy IV. szintű cella vagy fúvóka**: 4 közül egy, azonos eséllyel: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604% |
-| Mitikus | **Egy IV. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414% |
-| Mitikus | Cloaking CPU L | 0,345% |
+| Mitikus | Helios Beam | 0,476% |
+| Mitikus | **Egy IV. szintű cella vagy fúvóka**: 4 közül egy, azonos eséllyel: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,556% |
+| Mitikus | **Egy IV. szintű erősítő**: 3 közül egy, azonos eséllyel: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,381% |
+| Mitikus | Cloaking CPU L | 0,317% |
 | Mitikus | hajó: Wraith | 0,020% |
 | Mitikus | Laser Optics II | 0,150% |
 | Mitikus | Auto-Rocket CPU | 0,150% |
-| Legendás | **Helios fegyvertár**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140% |
-| Legendás | 50 000 Thulium | 0,140% |
+| Mitikus | 6 × Void Alloy | 0,150% |
+| Legendás | **Helios fegyvertár**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,130% |
+| Legendás | 50 000 Thulium | 0,130% |
 | Legendás | Rocket Launcher II | 0,020% |
+| Legendás | 20 × Void Alloy | 0,020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ A Króma-archívum először a fokozatot húzza, majd az adott fokozat egy olyan
 | Gyakori | 45,000% | 8 |
 | Szokatlan | 30,000% | 7 |
 | Ritka | 16,000% | 6 |
-| Epikus | 6,500% | 5 |
-| Mitikus | 2,200% | 3 |
-| Legendás | 0,300% | 2 |
+| Epikus | 6,500% | 7 |
+| Mitikus | 2,200% | 4 |
+| Legendás | 0,300% | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ A Króma-archívum először a fokozatot húzza, majd az adott fokozat egy olyan
 | Ritka | 1 230 × Orvium (a Skylabba) | 2,500% |
 | Ritka | 2 × Legendary Cluster Chunk | 1,500% |
 | Ritka | 3 500 Thulium | 3,000% |
-| Epikus | 45 × Dark Matter | 1,500% |
-| Epikus | 39 × Orvium Reinforced Plate | 1,200% |
-| Epikus | **Vegyes lemezláda**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,200% |
-| Epikus | 9 000 Thulium | 1,500% |
-| Epikus | 6 × Dark Matter Plate | 1,100% |
-| Mitikus | 13 × Dark Matter Plate | 0,900% |
-| Mitikus | 20 000 Thulium | 0,800% |
-| Mitikus | 100 × Dark Matter | 0,500% |
-| Legendás | 32 × Dark Matter Plate | 0,150% |
-| Legendás | 50 000 Thulium | 0,150% |
+| Epikus | 45 × Dark Matter | 1,454% |
+| Epikus | 39 × Orvium Reinforced Plate | 1,163% |
+| Epikus | **Vegyes lemezláda**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,163% |
+| Epikus | 9 000 Thulium | 1,454% |
+| Epikus | 6 × Dark Matter Plate | 1,066% |
+| Epikus | 20 × Revenant Ash | 0,120% |
+| Epikus | 4 × Mite Swarm Core | 0,080% |
+| Mitikus | 13 × Dark Matter Plate | 0,839% |
+| Mitikus | 20 000 Thulium | 0,745% |
+| Mitikus | 100 × Dark Matter | 0,466% |
+| Mitikus | Void Plate | 0,150% |
+| Legendás | 32 × Dark Matter Plate | 0,140% |
+| Legendás | 50 000 Thulium | 0,140% |
+| Legendás | 6 × Void Plate | 0,020% |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ Az oldalon minden esély a játék szerverének táblája. Ha egy esély vagy eg
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **A tábla verziója**: 4
-- **A tábla hashe (az első 12 karakter)**: `b73bb815820e`
+- **A tábla verziója**: 5
+- **A tábla hashe (az első 12 karakter)**: `cded91de37fe`
 
 Mi változott:
 
+- 5. verzió: Deep Void-anyagok két konténerben. Felmérő tartály: a Revenant Ash (20 darab 120 részért) és a Mite Swarm Core (4 darab 80 részért) az Epikus fokozatba kerül, egy Void Plate (150 rész) a Mitikus fokozatba, és egy 6 Void Plate-ből álló kincs (20 rész) a Legendás fokozatba. Öntödei tégely: a Void Alloy a Mitikus fokozatba (6 darab 150 részért) és a Legendás fokozatba (20 darab 20 részért) kerül. A részek összesen 100 000 részből állnak. Ezeknek a fokozatoknak a többi sora arányosan lemondott az új sorok részeiről (a hajók, a Laser Optics I és II, az Auto-Rocket CPU és a Rocket Launcher II megtartotta a sajátját), így egyetlen fokozat és egyetlen hajó esélye sem változott, és az, amit egy konténer átlagosan kifizet, fél százalékon belül marad a korábbitól. Az oldal táblázatai ennek a verziónak a húzását mutatják esemény nélkül.
 - 4. verzió: Króma-archívum: hét téli kinézet (a Santa és az Evergreen gyűjtemény, a Frost, a Holly és a Pine szín, a Candy kipufogóeffekt és a Flurry aura) csak a téli esemény ideje alatt eshet; ha nincs esemény, a húzás pontosan a 3. verzió húzása, és az oldal minden táblázata ezt a húzást mutatja. Amíg az esemény tart, a Szokatlan fokozatban 17 kinézet van 14 helyett, a Ritka fokozatban 10 8 helyett, az Epikusban 14 12 helyett, így mindegyik egy kicsit ritkább; a fokozatok esélye nem változik. Az esemény küldetéseiből származó Króma-archívumok ugyanolyan ládák, mint a többi: bárhonnan is vannak, a téli kinézetek benne vannak, amíg az esemény tart.
 - 3. verzió: Új nyeremények. Öntödei tégely: Laser Optics I (400 rész), Laser Optics II (150), Auto-Rocket CPU (150) és Rocket Launcher II (20). Mintatrezor és Reagensállvány: Echo Shard, Lattice Shard és Heartshard sorok, valamint az 1 Day Premium Voucher, 7 Day Premium Voucher és 30 Day Premium Voucher tárgyak (250, 60 és 20 rész mindegyikben). Króma-archívum: a négy fekete lyuk aura csatlakozik a mitikus külsőkhöz. A részek összesen 100 000 részből állnak. Egy fokozat többi sora arányosan lemondott az új sorok részeiről, így egyetlen fokozat és egyetlen hajó esélye sem változott.
 - 2. verzió: Felmérő tartály: a négy gyakori készlet kisebb lett. Reinforced Hull Plate 1 300 helyett 100, Ship Fragment 9 000 helyett 1 000, Power Core 450 helyett 20, Regular Cluster Chunk 4 helyett 2. Egyetlen jutalom és egyetlen fokozat esélye sem változott.

@@ -18,6 +18,7 @@ El enjambre Crystalys es un **Boss Crystalys** con sus **Crystalys Guards**: el 
 - **Curación**: Cada Crystalys Guard a menos de 600 unidades del líder cura su casco, 250 HP por segundo en Alpha
 - **Líder destruido**: Los seguidores se van 30 s después de que destruyan al líder, salvo que estén atacando
 - **Vuelve**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} después de que destruyan al líder, en el mismo sector
+- **Volver a llamarlo**: Escanéalo 5 veces para la [Guía del Viajero](/wiki/03-Mechanics/Travelers-Guide.md) (un Scanner II cuenta doble) y luego llámalo de vuelta desde su entrada mientras esté muerto. Una llamada cuesta 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core y 750 Experimental Fusion Core de tu hangar, y 391.500 créditos y 783 Thulium en Alpha (2 veces esa cantidad en Beta, 3 veces en Gamma). El jefe llega 1 min después de la llamada, al nivel de tu mundo, y el sector no se puede volver a llamar durante 5 min. Un jefe al que nadie toca se marcha pasados 10 min y la llamada se devuelve. Uno que fue golpeado y sigue vivo se marcha pasados 1 h, y la llamada no se devuelve.
 - **Avisos**: Se avisa a los pilotos del sector cuándo aparece el líder y cuándo es destruido. Son líneas del Sistema: aparecen en la pestaña **Sistema** del chat, con un contador de no leídas, y no en **Global** ni en **Local**. El registro de bajas nombra al piloto al que se acredita el derribo.
 
 <!-- crystalys-glance:end -->

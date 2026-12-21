@@ -7,7 +7,7 @@ A **Loadout** is a ship and **everything fitted to it**, saved by item: lasers, 
 **In one minute**
 
 - On the **Hangar** page, the **Loadouts** bar under the ship board saves the ship you look at and applies a saved one.
-- An item in a Loadout is **locked**: it cannot be sold, listed on the Auction, used up, forged away or crafted into something else. Any single item can also get a **padlock**.
+- An item in a Loadout is **locked**: it cannot be sold, listed on the Auction, merged away as a Forge donor or deleted. The one thing that may still use it up is an **equipment upgrade in the Assembly**: it asks first, and the Loadouts then get the upgraded piece. Any single item can also get a **padlock**, which refuses that too.
 - **Applying** first shows what would change. Only one Loadout is on a ship at a time.
 - In an [Arena](/wiki/03-Mechanics/Arena.md) match your setup is **copied** when the match opens, so nothing of it can be lost.
 
@@ -24,9 +24,18 @@ A **Loadout** is a ship and **everything fitted to it**, saved by item: lasers, 
 
 An item is **locked** while it is in **any** Loadout or under a **padlock**. The same item may be in several Loadouts, and it stays locked until it leaves all of them. A small mark on its tile says why: **Padlocked**, **In a Loadout** or both. The padlock's button appears on hover: put it on, or take it off. Ammunition, rockets and resources come in stacks and cannot be padlocked.
 
-The refusal is the same everywhere: *That item is locked in a Loadout or with a padlock. Unlock it first.* It covers the Auction, Forge merges and upgrades, crafting and the Hangar's delete.
+The refusal is the same everywhere: *That item is locked in a Loadout or with a padlock. Unlock it first.* It covers the Auction, the donor of a Forge merge, the Hangar's delete, and every use of a **padlocked** piece (a drone's upgrade included). The Forge's tier-up, tuning, re-lay and repair change a piece without using it up, so they never needed the lock.
 
 The inventory has **chips** to filter by it: **All**, **Locked**, **In a Loadout**, **Padlock** and **Free**. It also has a **rarity** menu, a **Forge tier** menu, **Compare** (pick two items to see them side by side) and **Filters**, saved combinations of these ([Inventory & Equipment](/wiki/03-Mechanics/Inventory.md)).
+
+### Upgrading a piece that is in a Loadout {#upgrading-a-piece-in-a-loadout}
+
+An equipment upgrade in the Assembly ([Module upgrades](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly): a Damage Amp III into a Damage Amp IV, a Starfire-III into a Helios Beam) uses up one piece and makes a new one. When the piece you chose sits in Loadouts, the Assembly **asks first** and names them (the first five, then "and N more"). Say yes and the job starts as always, at the same price and time.
+
+- **When you collect it,** every Loadout that held the old piece holds the new one instead, in the **same slot** of the same configuration, with the **same modules** (a laser keeps the amps saved with it). The new piece is locked in them from the moment it exists.
+- **While the job runs** those Loadouts have no piece in that slot: applying one lists it as gone. They keep the place for the new piece, and nothing is marked as lost.
+- **If you cancel the job,** the old piece comes back and the Loadouts follow it. A job that is still waiting when the wipe comes is cancelled by it in the same way.
+- **Still refused:** a piece under a **padlock**, a piece **worn on a ship** (take it off first: the upgraded piece then comes back loose, and the Loadout puts it on again when you apply it), and a laser, shield, engine or core with modules **really fitted** in it. A laser whose amps are only saved in a Loadout can be upgraded.
 
 ## Power
 

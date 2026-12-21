@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 20a50cc6f67db439 -->
+<!-- wiki-i18n source: 9cc28fc1134a6ad1 -->
 <!-- wiki-i18n title: Strid -->
 # Stridsmekanik {#combat-mechanics}
 
@@ -124,7 +124,7 @@ Inkommande skada delas mellan sköldar och träffpoäng efter ditt skepps **geno
 - **Absorption** (t.ex. 91 % för den bästa skölden med de bästa cellerna, 62 % för en Basic Shield Core med två Absorption Shield Cell I) av varje träff tas av sköldarna, minus träffens genomträngning: en Lancet IIIs 35 % lämnar 56 % på sköldarna hos ett skepp med 91 %, och resten (44 % där) träffar HP direkt.
 - **Sköldgenomträngning** kommer från enkelmålsraketer (10 till 35 %) och x3- och x4-laserammunitionen (5 % och 10 %); utomjordingar har ingen. Ett skepp över 100 % (112 %, till exempel) tål en hel träff mot genomträngning upp till skillnaden (12 % där). Penetration Amps i skyttens lasrar (+7 % till +25 % per plats) och en drönarformation läggs till, och inget sätter tak för summan.
 - En sköld som är för låg för sin andel för över skillnaden till HP; om sköldarna är helt tömda träffar **100 %** av all återstående skada HP.
-- Utomjordingar har inget absorptionsvärde: deras sköldar tar 85 % av varje träff (minus träffens genomträngning), deras skrov resten. Varelserna i Deep Void är undantaget: deras sköldar tar 90 %.
+- Utomjordingar har inget absorptionsvärde: deras sköldar tar 85 % av varje träff (minus träffens genomträngning), deras skrov resten. Varelserna i Deep Void är undantaget: deras sköldar tar 95 %.
 - **Drönarformationer.** Rampart höjer din absorption med 17 % (Shrike sänker den med 10 %), och Asterism ger varje direkt träff på dig 7 % chans att inte göra någon skada alls (ett flytande ”Miss” visas), och de träffar som landar delas av sköld och skrov som vanligt. Gemini (+12 poäng) lägger genomträngning till din egen ammunition och direkta raketer, och Stiletto (+25 poäng raketgenomträngning) bara till direkta raketer, utan tak ([Drönarformationer](/wiki/03-Mechanics/Formations.md)). För en laser räknas även dess förstärkare.
 
 ### 2. Immunitet i säker zon {#2-safe-zone-immunity}

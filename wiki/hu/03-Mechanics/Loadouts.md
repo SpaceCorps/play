@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7584df9f01f45c56 -->
+<!-- wiki-i18n source: 845b8be3ae0b697e -->
 <!-- wiki-i18n title: Felszerelések -->
 # Felszerelések {#loadouts}
 
@@ -7,7 +7,7 @@ A **felszerelés** egy hajó és **minden, ami rá van szerelve**, tárgyanként
 **Egy percben**
 
 - A **Hangár** oldalon a hajótábla alatti **Felszerelések** sáv elmenti a hajót, amelyet nézel, és alkalmaz egy elmentettet.
-- A felszerelésben lévő tárgy **zárolt**: nem adható el, nem hirdethető meg az Árverésen, nem használható fel, nem kovácsolható el, és nem alakítható mássá. Bármelyik tárgyra külön is tehetsz **lakatot**.
+- A felszerelésben lévő tárgy **zárolt**: nem adható el, nem hirdethető meg az Árverésen, nem adható fel donorként egy Kovácsműhely-összeolvasztásban, és nem törölhető. Egyedül a **Gyártás felszerelésfejlesztése** használhatja fel: előbb rákérdez, majd a felszerelések megkapják a fejlesztett darabot. Bármelyik tárgyra külön is tehetsz **lakatot**, és az ezt is megtiltja.
 - Az **Alkalmazás** először megmutatja, mi változna. Egy hajón egyszerre csak egy felszerelés van.
 - Egy [Aréna](/wiki/03-Mechanics/Arena.md)-meccsen a felszerelésedet a meccs megnyitásakor **lemásolják**, így semmi sem veszhet el belőle.
 
@@ -24,9 +24,18 @@ A **felszerelés** egy hajó és **minden, ami rá van szerelve**, tárgyanként
 
 Egy tárgy **zárolt**, amíg **bármelyik** felszerelésben van, vagy **lakat** alatt áll. Ugyanaz a tárgy több felszerelésben is lehet, és zárolt marad, amíg mindből ki nem kerül. A csempéjén egy kis jelzés megmondja, miért: **Lakattal zárva**, **Egy felszerelésben van** vagy mindkettő. A lakat gombja rávitt egérnél jelenik meg: feltenni vagy levenni. A lőszer, a rakéták és az erőforrások halmokban jönnek, és nem lakatolhatók.
 
-Az elutasítás mindenhol ugyanaz: *Ez a tárgy egy felszerelésben vagy lakattal zárolt. Előbb oldd fel.* Érvényes az Árverésre, a Kovácsműhely összeolvasztásaira és fejlesztéseire, a barkácsolásra és a Hangár törlésére.
+Az elutasítás mindenhol ugyanaz: *Ez a tárgy egy felszerelésben vagy lakattal zárolt. Előbb oldd fel.* Érvényes az Árverésre, egy Kovácsműhely-összeolvasztás donorára, a Hangár törlésére és a **lakattal** zárt darabok minden felhasználására (a drón fejlesztését is beleértve). A Kovácsműhely fokozatemelése, hangolása, újrarendezése és javítása úgy változtat egy darabon, hogy nem használja fel, ezért sosem kellett hozzájuk a zárolás feloldása.
 
 A leltárban **szűrőgombok** vannak ehhez: **Mind**, **Zárolt**, **Felszerelésben**, **Lakat** és **Szabad**. Van **ritkaság** menü, **kovácsolási szint** menü, **Összevetés** (válassz két tárgyat, hogy egymás mellett lásd őket) és **Szűrők**, ezek elmentett kombinációi ([Leltár és felszerelés](/wiki/03-Mechanics/Inventory.md)).
+
+### Felszerelésben lévő darab fejlesztése {#upgrading-a-piece-in-a-loadout}
+
+A Gyártás felszerelésfejlesztése ([Modulfejlesztések](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly): Damage Amp III-ból Damage Amp IV, Starfire-III-ból Helios Beam) elhasznál egy darabot, és újat készít. Ha a választott darab felszerelésekben van, a Gyártás **előbb rákérdez**, és megnevezi őket (az első ötöt, utána „és még N”). Ha igent mondasz, a munka a szokott módon indul, ugyanazzal az árral és idővel.
+
+- **Amikor átveszed,** minden felszerelés, amely a régi darabot tartotta, helyette az újat tartalmazza, ugyanannak a konfigurációnak **ugyanazon a helyén**, **ugyanazokkal a modulokkal** (a lézer megtartja a vele elmentett erősítőket). Az új darab attól a pillanattól zárolt bennük, hogy létrejön.
+- **Amíg a munka fut,** ezekben a felszerelésekben nincs darab azon a helyen: alkalmazáskor elveszettként szerepel. A hely megmarad az új darabnak, és semmi sem lesz elveszettnek jelölve.
+- **Ha megszakítod a munkát,** a régi darab visszakerül, és a felszerelések követik. A wipe-kor még várakozó munkát a wipe ugyanígy megszakítja.
+- **Továbbra is elutasított:** a **lakattal** zárt darab, a **hajón viselt** darab (előbb vedd le: a fejlesztett darab szabadon kerül vissza, és a felszerelés akkor teszi fel újra, amikor alkalmazod), valamint az a lézer, pajzs, hajtómű vagy mag, amelyben **ténylegesen modulok vannak**. Az a lézer, amelynek erősítői csak egy felszerelésben vannak elmentve, fejleszthető.
 
 ## Erő {#power}
 

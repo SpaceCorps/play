@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: 每日奖励 -->
 # 每日奖励 {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; 每日奖励; 每日登录; 签到; 签到奖励; 日历; 宝箱; 赛季奖励; 纪念品; 蓝图; 连续 -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; 每日奖励; 每日登录; 签到; 签到奖励; 日历; 宝箱; 赛季奖励; 纪念品; 蓝图; 连续; level bonus; pilot level -->
 
 每个赛季都有一份**每日奖励日历**：赛季的每一天都有一份礼物，永远是弹药或火箭。在空间站按下**领取**，当天的礼物就是你的了。领取的天数越多，得到的越多：领取满 7、14、21 和 28 天时，会各有一个**宝箱**送到；赛季的最后三天，你还可以领取**赛季奖励**。错过的一天只会让你失去那一天的礼物，别的什么都不会少。日历在**主页**（**每日奖励**卡片）和**飞行员 › 赛季 › 日历**里。
 
@@ -13,6 +13,7 @@
 - **6 小时宽限时间。** 一个格子在它那一天结束后，还会开放 6 小时。
 - **没有连续记录。** 错过的一天只会失去那一天的格子，别的都不受影响。重要的是你领取了多少天，而不是它们是否连续。
 - **4 个宝箱**，在领取满 7、14、21 和 28 天时送到。
+- **等级奖励。** 从飞行员 12 级起，累计领取 7、14、21 天的宝箱和三份 Void 合约会额外送出 Dark Matter Plate、Void Plate 等 Void-Forged 装备所需的材料（[等级奖励](#level-bonus)）。
 - **一份赛季奖励**，在赛季的最后三天领取：领取满 10 天得到一件纪念品外观，满 20 天得到一种舰船设计的蓝图。
 - **每次重置都有新日历。** 赛季的每一份礼物，从第 1 天起你就能看到。
 - **弹药和火箭。** 每日礼物是最强的两种激光弹药之一，或一枚史诗火箭（[礼物](#the-gifts)）。宝箱和赛季奖励另算。
@@ -71,6 +72,25 @@
 
 如果游戏无法发放容器，例如容器功能没有开启，宝箱会改为发放一份价值大致相当的**礼包**，内含信用点、Thulium 和一个增益。宝箱绝不会丢，你也绝不会两样都拿到。
 
+## 等级奖励 {#level-bonus}
+
+从**飞行员 12 级**起，每日奖励会额外送出 [Void-Forged 装备](/wiki/06-Items/Resources.md#void-plate)所需的材料，等级越高越多。12 级以下一切照旧。按的是你**领取时**的飞行员等级：之后才达到的等级从下一次领取起生效，已经拿到的宝箱不会重新结算。
+
+**宝箱。** 累计 7、14、21 天的宝箱在原有内容之外，再加上你所在等级的那一行。28 天的宝箱和每日格子没有等级奖励。
+
+| 飞行员等级 | 7 天 | 14 天 | 21 天 |
+| :--- | :--- | :--- | :--- |
+| 1 到 11 | 无额外 | 无额外 | 无额外 |
+| 12 到 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 到 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 到 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void 合约。** 十四份 [Void 合约](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition)中有三份在领取时会送出同类奖励：**Revenant 猎杀**从 12 级起送 [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5，14 级起 ×10，17 级起 ×15；**清扫 Mite**从 12 级起送 [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1，14 级起 ×2，17 级起 ×3；困难合约 **Leviathan 猎杀**从 14 级起送 [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1。Void Control 每天张贴三份合约，所以其中哪些能领取每天都不同。冬季任务没有等级奖励。
+
+日历标签页在每个宝箱下方、Mission Control 在每份合约上显示这项奖励：达到等级之前显示为灰色，并注明所需等级。鼠标悬停可以看到所有等级。
+
+这项奖励是普通物品：不带**可交易**标签，所以不能在拍卖行上架；如果不在你的[运输储藏库](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)里，会在重置时被删除。
+
 ## 赛季奖励 {#season-prize}
 
 赛季奖励分两步。你可以在赛季的**最后三天**（第 27 天到第 29 天）领取，直到重置倒计时开始。第 27 天之前，即使天数已经够了，标签页也会显示**赛季最后三天开放**。每一步领取一次，顺序不限。
@@ -98,6 +118,7 @@
 
 - **会保留：** 日历给的弹药和火箭会在重置时自动保留，每种有数量上限（[弹药和火箭](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)）。增益、信用点、Thulium、外观、科技（蓝图）和容器也会保留。
 - **会被删除：** 你持有的其他物品（例如代替你已掌握蓝图的 Dark Matter Plate），如果不在你的[运输储藏库](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)里，就会在重置时被删除。
+- **等级奖励：** 其中的 Dark Matter Plate、Void Plate、Revenant Ash 和 Mite Swarm Core，如果不在运输储藏库里，会在重置时被删除（[等级奖励](#level-bonus)）。
 - **最后四天（第 26 天到第 29 天）只给会保留的礼物**，所以最后一周的礼物绝不会因重置而丢失。
 
 ## 中途加入与晚开的日历 {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@
 - **我必须每天登录吗？** 不必。没有连续记录：跳过的一天只让你失去那一天的礼物，宝箱和赛季奖励只统计你领取了多少天。
 - **高级会员会改变什么吗？** 不会。高级会员不会带来额外的格子或更好的礼物，日历也不会赠送高级会员天数。
 - **我需要加入战队吗？** 不需要。日历和战队每日线路使用同一天，但它只属于你。
-- **有等级限制吗？** 没有。每位飞行员从 1 级起都可以领取。
+- **有等级限制吗？** 没有。每位飞行员从 1 级起都可以领取。只有[等级奖励](#level-bonus)从 12 级开始。
 - **重置时会发生什么？** 你会得到一份新日历，从 0 天重新开始。日历给的弹药和火箭会在上限内保留，其他物品如果不在运输储藏库里就会被删除，其余的会保留（[重置](#the-wipe)）。
 
 ## 须知 {#good-to-know}

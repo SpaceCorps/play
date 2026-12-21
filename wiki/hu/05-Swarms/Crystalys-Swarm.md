@@ -18,6 +18,7 @@ A Crystalys-raj egy **Boss Crystalys** és a **Crystalys Guardjai**: a legszív�
 - **Gyógyítás**: Minden Crystalys Guard, amely a vezértől 600 egységen belül van, gyógyítja a hajótestét, Alphában másodpercenként 250 HP-t
 - **A vezér megsemmisül**: A kísérők a vezér megsemmisülése után 30 mp múlva eltűnnek, kivéve ha éppen támadnak
 - **Visszatér**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} azután, hogy a vezér megsemmisült, ugyanabban a szektorban
+- **Visszahívás**: Szkenneld 5 alkalommal az [Utazó kalauza](/wiki/03-Mechanics/Travelers-Guide.md) számára (egy Scanner II kétszer számít), aztán hívd vissza a bejegyzéséből, amíg halott. Egy hívás ára 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core és 750 Experimental Fusion Core a hangárodból, valamint 391 500 kredit és 783 Thulium Alphában (Betában ×2, Gammában ×3). A főellenség a hívás után 1 perc múlva érkezik meg, a világod fokozatán, és a szektort 5 perc ideig nem lehet újra hívni. Az a főellenség, amelyhez senki sem nyúl, 10 perc után elmegy, és a hívás ára visszajár. Az, amelyet eltaláltak, és még él, 1 óra után megy el, és a hívás ára nem jár vissza.
 - **Értesítés**: A szektor pilótái értesülnek arról, mikor jelenik meg a vezér, és mikor semmisül meg. Ezek rendszersorok: a chat **Rendszer** lapján jelennek meg, olvasatlan sorok számlálójával, és nem a **Globális** vagy a **Helyi** lapon. A kill feed megnevezi a pilótát, akinek a kilövést jóváírják.
 
 <!-- crystalys-glance:end -->

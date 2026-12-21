@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f38290e67391f79 -->
+<!-- wiki-i18n source: 8ac9f19a5c053894 -->
 <!-- wiki-i18n title: Design delle navi -->
 # Design delle navi {#ship-designs}
 
@@ -68,7 +68,7 @@ La nave da convertire è quella che possiedi di quel tipo (una Paragon per THUND
 | **Protos** | 0 | 0 h | 0 | 1 | 10 h | 10 |
 | **Tutte e cinque** | 38 | 38 h | 380 | 14 | 140 h | 140 |
 
-Insieme chiedono 520 Dark Matter, oltre ai 1.189 che chiedono tutte le altre tecnologie, e i livelli dei moduli dello Skylab ne chiedono 115 in più: 1.824 per tutte le tecnologie del gioco.
+Insieme chiedono 520 Dark Matter, oltre ai 1.199 che chiedono tutte le altre tecnologie, e i livelli dei moduli dello Skylab ne chiedono 115 in più: 1.834 per tutte le tecnologie del gioco.
 
 ## Cosa succede alla tua nave {#what-happens-to-your-ship}
 

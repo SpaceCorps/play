@@ -18,6 +18,7 @@ Lo sciame Crystalys è un **Boss Crystalys** con i suoi **Crystalys Guard**: il 
 - **Cura**: Ogni Crystalys Guard entro 600 unità dal capo ne cura lo scafo, 250 HP al secondo in Alpha
 - **Capo distrutto**: I seguaci se ne vanno 30 s dopo la distruzione del capo, a meno che stiano attaccando
 - **Ritorna**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} dopo la distruzione del capo, nello stesso settore
+- **Richiamarlo**: Scansionalo 5 volte per la [Guida del Viaggiatore](/wiki/03-Mechanics/Travelers-Guide.md) (uno Scanner II conta doppio), poi richiamalo dalla sua scheda finché è morto. Una chiamata costa 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core e 750 Experimental Fusion Core dal tuo hangar, più 391.500 crediti e 783 Thulium in Alpha (2 volte tanto in Beta, 3 volte tanto in Gamma). Il boss arriva 1 min dopo la chiamata, al livello del tuo mondo, e il settore non può essere richiamato per 5 min. Un boss che nessuno tocca se ne va dopo 10 min e la chiamata viene restituita. Uno che è stato colpito ed è ancora vivo se ne va dopo 1 h, e la chiamata non viene restituita.
 - **Avvisi**: I piloti del settore vengono avvisati quando il capo compare e quando viene distrutto. Sono righe di Sistema: compaiono nella scheda **Sistema** della chat, con un conteggio delle righe non lette, e non in **Globale** né in **Locale**. Il kill feed nomina il pilota a cui viene accreditato l’abbattimento.
 
 <!-- crystalys-glance:end -->

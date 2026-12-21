@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7584df9f01f45c56 -->
+<!-- wiki-i18n source: 845b8be3ae0b697e -->
 <!-- wiki-i18n title: Utrustningar -->
 # Utrustningar {#loadouts}
 
@@ -7,7 +7,7 @@ En **utrustning** är ett skepp och **allt som är monterat på det**, sparat pe
 **På en minut**
 
 - På sidan **Hangar** sparar fältet **Utrustningar** under skeppsbrädet skeppet du tittar på och tillämpar en sparad.
-- En sak i en utrustning är **låst**: den kan inte säljas, läggas ut på Auktionen, förbrukas, smidas bort eller tillverkas till något annat. Varje enskild sak kan också få ett **hänglås**.
+- En sak i en utrustning är **låst**: den kan inte säljas, läggas ut på Auktionen, ges bort som donator i en sammanslagning i Smidet eller raderas. Det enda som fortfarande får förbruka den är en **utrustningsuppgradering i Monteringen**: den frågar först, och utrustningarna får sedan den uppgraderade delen. Varje enskild sak kan också få ett **hänglås**, som nekar även det.
 - **Tillämpa** visar först vad som skulle ändras. Bara en utrustning sitter på ett skepp åt gången.
 - I en [Arena](/wiki/03-Mechanics/Arena.md)-match **kopieras** din uppsättning när matchen öppnas, så att inget av den kan förloras.
 
@@ -24,9 +24,18 @@ En **utrustning** är ett skepp och **allt som är monterat på det**, sparat pe
 
 En sak är **låst** så länge den finns i **någon** utrustning eller sitter under ett **hänglås**. Samma sak kan finnas i flera utrustningar, och den förblir låst tills den lämnat alla. Ett litet märke på dess ruta säger varför: **Hänglås**, **I en utrustning** eller båda. Hänglåsets knapp visas när du för musen över: sätt på eller ta bort. Ammunition, raketer och resurser kommer i staplar och kan inte få hänglås.
 
-Avvisningen är densamma överallt: *Den saken är låst i en utrustning eller med ett hänglås. Lås upp den först.* Den gäller Auktionen, Smidets sammanslagningar och uppgraderingar, tillverkning och raderingen i Hangaren.
+Avvisningen är densamma överallt: *Den saken är låst i en utrustning eller med ett hänglås. Lås upp den först.* Den gäller Auktionen, donatorn i en sammanslagning i Smidet, raderingen i Hangaren och varje användning av en del med **hänglås** (en drönares uppgradering inräknad). Nivå upp, trimning, omläggning och reparation i Smidet ändrar en del utan att förbruka den, så de behövde aldrig låset.
 
 Inventariet har **brickor** för att filtrera efter det: **Alla**, **Låsta**, **I en utrustning**, **Hänglås** och **Fria**. Det har också en meny för **raritet**, en meny för **smidesnivå**, **Jämför** (välj två saker för att se dem sida vid sida) och **Filter**, sparade kombinationer av dessa ([Inventarium och utrustning](/wiki/03-Mechanics/Inventory.md)).
+
+### Uppgradera en del som ligger i en utrustning {#upgrading-a-piece-in-a-loadout}
+
+En utrustningsuppgradering i Monteringen ([Modulupgraderingar](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly): en Damage Amp III till en Damage Amp IV, en Starfire-III till en Helios Beam) förbrukar en del och gör en ny. När den valda delen finns i utrustningar **frågar** Monteringen **först** och nämner dem (de fem första, sedan ”och N till”). Säger du ja startar jobbet som vanligt, till samma pris och med samma tid.
+
+- **När du hämtar den** har varje utrustning som höll den gamla delen den nya i stället, på **samma plats** i samma konfiguration, med **samma moduler** (en laser behåller de förstärkare som sparades med den). Den nya delen är låst i dem från det ögonblick den finns.
+- **Medan jobbet pågår** har de utrustningarna ingen del på den platsen: när du tillämpar en visas delen som borta. De behåller platsen åt den nya delen, och inget markeras som förlorat.
+- **Om du avbryter jobbet** kommer den gamla delen tillbaka och utrustningarna följer den. Ett jobb som fortfarande väntar när wipen kommer avbryts av den på samma sätt.
+- **Nekas fortfarande:** en del med **hänglås**, en del som **bärs på ett skepp** (ta av den först: den uppgraderade delen kommer tillbaka lös, och utrustningen sätter på den igen när du tillämpar den) och en laser, sköld, motor eller kärna med moduler som **verkligen är monterade** i den. En laser vars förstärkare bara är sparade i en utrustning kan uppgraderas.
 
 ## Styrka {#power}
 

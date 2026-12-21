@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: 船体装甲 -->
 # 船体装甲 {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; 船体装甲; 装甲スロット; 装甲板 -->
 
-Dormant の群れの研究で、装甲技術の進歩が明らかになりました。この技術を使って、艦は船体を強化できます。**船体装甲**は、艦の船体プレートスロットに装着し、船体ポイントを加える装甲です。[ブースター](/wiki/06-Items/Boosters.md)のページにある Hull Plating **Booster** とは別物で、そちらは時間制のボーナスです。
+Dormant の群れの研究で、装甲技術の進歩が明らかになりました。この技術を使って、艦は船体を強化できます。**船体装甲**は、艦（または Abyssal Drone）の船体プレートスロットに装着し、船体ポイントを加える装甲です。[ブースター](/wiki/06-Items/Boosters.md)のページにある Hull Plating **Booster** とは別物で、そちらは時間制のボーナスです。
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ Hull Plating I は購入します。**II と III は強化品です**。アセ�
 
 ## 装甲スロット {#hull-plate-slots}
 
-船体装甲は**装甲スロット**にしか入りません。これは、どの艦もレーザー、ジェネレーター、エクストラ、アビリティ、ドローンの各スロットに加えて持つ、専用の種類のスロットです。最も多く持つのはアセンブリで製作する艦で、表の4隻と、5から9まで、レベルごとに1つ増える[Miyuki](/wiki/02-Ships/Miyuki.md)です。
+船体装甲は**装甲スロット**にしか入りません。これは、どの艦もレーザー、ジェネレーター、エクストラ、アビリティ、ドローンの各スロットに加えて持つ、専用の種類のスロットです（Abyssal Drone にも1つあります。下のリストを参照）。最も多く持つのはアセンブリで製作する艦で、表の4隻と、5から9まで、レベルごとに1つ増える[Miyuki](/wiki/02-Ships/Miyuki.md)です。
 
 | 艦 | 装甲スロット | Hull Plating III のフルセットで増える船体 |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Hull Plating I は購入します。**II と III は強化品です**。アセ�
 - **艦1隻ではなく、艦の種類ごと。** Paragon のために開いたスロットは、Paragon のすべてのデザインでも開いています（[艦のデザイン](/wiki/03-Mechanics/Ship-Designs.md)）。技術は永久にあなたのものです。ワイプでも残ります。
 - **2つの構成で共有。** 装甲は艦に属します。構成を切り替えても付いたままで、ハンガーはどちらの構成でも同じ装甲を表示します。
 - **自由な組み合わせ。** スロットにはどの船体装甲でも入り、同じものを2つ入れても構いません。
+- **ドローンも1枚載せられます。** [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) には、レーザーかシールド用の2つのほかに、装甲だけを入れられる3つ目のスロットがあります。これは艦自身のスロットではありません。研究は不要で、自前のスロットがない艦でも働き、装甲はそのドローンを装備している艦に船体値を加えます。
 - **船体の割合は変わりません。** 装甲を付けても外しても、今ある船体の割合が保たれるので、装甲で回復することも、傷つくこともありません。
 - **ほかの装備と同じく**、装甲の着脱はハンガーで、またはセーフゾーンの中からそのウィンドウで行います。フィールドでは行えません。研究していないスロットは装甲を受け付けません。
 
@@ -60,7 +61,7 @@ Hull Plating I は購入します。**II と III は強化品です**。アセ�
 
 ## 船体の合計の仕組み {#how-the-hull-adds-up}
 
-装甲は艦自身の船体に自分の船体を足し、ハンガーと艦のウィンドウには大きいほうの数値が表示されます。艦の船体と装甲の合計は、これまでどおりの倍率を通ります。[Hull Plating Booster](/wiki/06-Items/Boosters.md)と、装着中の[ドローン編成](/wiki/03-Mechanics/Formations.md)です。船体を変えるデザイン（BUCKY は25%多い）は艦自身の船体を変えるもので、装甲はその上に加わります。
+装甲は艦自身の船体に自分の船体を足し、ハンガーと艦のウィンドウには大きいほうの数値が表示されます。艦の船体と装甲の合計は、これまでどおりの倍率を通ります。[Hull Plating Booster](/wiki/06-Items/Boosters.md)と、装着中の[ドローン編成](/wiki/03-Mechanics/Formations.md)です。船体を変えるデザイン（BUCKY は25%多い）は艦自身の船体を変えるもので、装甲はその上に加わります。Abyssal Drone のスロットにある装甲も、艦自身の装甲に上乗せして、同じように船体値を加えます。
 
 ## Hull Plating か、Hull Plating Booster か {#hull-plating-or-booster}
 

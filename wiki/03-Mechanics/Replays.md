@@ -38,4 +38,4 @@ The staff can also **remove a recording** on request. The match stays in the lis
 
 ## Tournaments
 
-Recordings of a tournament's games are also **copied for keeps**, apart from the ordinary ones, so that a finished event can always be looked at again.
+Recordings of a tournament's games are also **copied for keeps**, apart from the ordinary ones, so that a finished event can always be looked at again. Open the tournament, press **Games** on a finished pairing and then **Watch replay**; a game decided without a match (a no-show) has no recording, and one that is still being saved says **Not ready yet**.

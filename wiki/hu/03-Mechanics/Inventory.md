@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Leltár -->
 # Leltár és felszerelés {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Egyes elsődleges tárgyak „felszerelhetnek” másodlagos támogató tárgyak
 | **Pajzs** | Pajzscella | Növeli a pajzskapacitást és a töltődési sebességet |
 | **Hajtómű** | Fúvóka | Növeli a hajtómű sebességét és szorzóit |
 | **Hibridgenerátor** | Pajzscella VAGY fúvóka | Növeli a pajzskapacitást, a töltődési sebességet vagy a sebességet |
-| **Drón** | Lézer vagy pajzs a drón mindegyik foglalatába (egy Master Drone-nak kettő van) | A lézer hozzáadja a sebzését a sortüzedhez; a pajzs úgy számít, mint a magfoglalatban lévő (az alapértékeinek 100%-a) |
+| **Drón** | Lézer vagy pajzs a drón mindegyik foglalatába (egy Master Drone-nak kettő van; egy Abyssal Drone-nak van egy harmadik is, csak páncélzatnak) | A lézer hozzáadja a sebzését a sortüzedhez; a pajzs úgy számít, mint a magfoglalatban lévő (az alapértékeinek 100%-a); a páncélzat hozzáadja a hajótestét a hajódhoz |
 
 ---
 
@@ -61,4 +61,4 @@ A lézerlőszer fogyóeszköz.
 
 ## Lakatok és szűrők {#padlocks-and-filters}
 
-Vidd az egeret egy tárgy fölé, és nyomd meg a **lakat** gombot, hogy zárold: ekkor nem adható el, nem hirdethető meg az Árverésen és nem használható fel, amíg le nem veszed a lakatot. Egy [felszerelés](/wiki/03-Mechanics/Loadouts.md) tárgyai is zároltak, és a csempén egy jelzés megmondja, miért. A lőszer, a rakéták és az erőforrások halmokban jönnek, és nem lakatolhatók. A **Mind**, **Zárolt**, **Felszerelésben**, **Lakat** és **Szabad** gombok, a ritkaság- és kovácsolásiszint-menük, az **Összevetés** és az elmentett **Szűrők** szűkítik a listát.
+Vidd az egeret egy tárgy fölé, és nyomd meg a **lakat** gombot, hogy zárold: ekkor nem adható el, nem hirdethető meg az Árverésen és nem használható fel, amíg le nem veszed a lakatot. Egy [felszerelés](/wiki/03-Mechanics/Loadouts.md) tárgyai is zároltak, és a csempén egy jelzés megmondja, miért. A Gyártás felszerelésfejlesztése ettől még felhasználhat egy olyan darabot, amely csak felszerelésekben van: előbb rákérdez, majd frissíti a felszereléseket ([hogyan](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). A lőszer, a rakéták és az erőforrások halmokban jönnek, és nem lakatolhatók. A **Mind**, **Zárolt**, **Felszerelésben**, **Lakat** és **Szabad** gombok, a ritkaság- és kovácsolásiszint-menük, az **Összevetés** és az elmentett **Szűrők** szűkítik a listát.

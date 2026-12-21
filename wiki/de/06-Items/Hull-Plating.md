@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Hüllenpanzerung -->
 # Hüllenpanzerung {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; panzerung; panzerungs-slot; panzerungsplatte -->
 
-Die Erforschung des Dormant-Schwarms zeigte Fortschritte in der Panzerungstechnik. Mit dieser Technik können Schiffe ihre Hülle verbessern: **Hüllenpanzerung** ist eine Panzerung, die in einen Hüllenplatten-Slot eines Schiffs passt und ihm Hüllenpunkte hinzufügt. Sie ist nicht der Hull Plating **Booster** der Seite [Booster](/wiki/06-Items/Boosters.md), ein Bonus auf Zeit.
+Die Erforschung des Dormant-Schwarms zeigte Fortschritte in der Panzerungstechnik. Mit dieser Technik können Schiffe ihre Hülle verbessern: **Hüllenpanzerung** ist eine Panzerung, die in einen Hüllenplatten-Slot eines Schiffs (oder einer Abyssal Drone) passt und ihm Hüllenpunkte hinzufügt. Sie ist nicht der Hull Plating **Booster** der Seite [Booster](/wiki/06-Items/Boosters.md), ein Bonus auf Zeit.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ Die [Schmiede](/wiki/06-Items/Forge.md) nimmt jede Panzerung an, und eine Aufwer
 
 ## Panzerungs-Slots {#hull-plate-slots}
 
-Hüllenpanzerung passt nur in **Panzerungs-Slots**, eine eigene Art von Slot, die jedes Schiff zusätzlich zu seinen Laser-, Generator-, Extra-, Fähigkeits- und Drohnen-Slots hat. Die meisten haben die Schiffe, die du in der Montage baust: die vier in der Tabelle und die [Miyuki](/wiki/02-Ships/Miyuki.md) mit 5 bis 9, einem mehr mit jeder Stufe:
+Hüllenpanzerung passt nur in **Panzerungs-Slots**, eine eigene Art von Slot, die jedes Schiff zusätzlich zu seinen Laser-, Generator-, Extra-, Fähigkeits- und Drohnen-Slots hat (eine Abyssal Drone hat ebenfalls einen, siehe die Liste unten). Die meisten haben die Schiffe, die du in der Montage baust: die vier in der Tabelle und die [Miyuki](/wiki/02-Ships/Miyuki.md) mit 5 bis 9, einem mehr mit jeder Stufe:
 
 | Schiff | Panzerungs-Slots | Ein voller Satz Hull Plating III fügt hinzu |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Hüllenpanzerung passt nur in **Panzerungs-Slots**, eine eigene Art von Slot, di
 - **Eine Schiffsart, nicht ein Schiff.** Die Slots, die du für die Paragon geöffnet hast, sind auch an jedem Paragon-Design offen ([Schiffsdesigns](/wiki/03-Mechanics/Ship-Designs.md)). Eine Technologie gehört dir für immer: Der Wipe lässt sie dir.
 - **Beide Konfigurationen teilen sie.** Die Panzerungen gehören zum Schiff: Ein Wechsel der Konfiguration lässt sie dran, und der Hangar zeigt in beiden dieselben.
 - **Beliebig gemischt.** Ein Slot nimmt jede Hüllenpanzerung auf, auch zwei gleiche.
+- **Auch eine Drohne kann eine tragen.** Eine [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) hat einen dritten Slot, neben den zwei für einen Laser oder einen Schild, der nur eine Panzerung aufnimmt. Er gehört nicht zu den eigenen Slots des Schiffs: Er braucht keine Forschung, er funktioniert auch auf einem Schiff, das keine hat, und die Panzerung fügt dem Schiff, auf dem die Drohne eingesetzt ist, ihre Hülle hinzu.
 - **Dein Hüllenanteil bleibt.** Beim Einbauen oder Ablegen einer Panzerung bleibt der Anteil deiner Hülle gleich, sie heilt dich also nie und schadet dir nie.
 - **Wie jede Ausrüstung** baust du Panzerungen im Hangar ein und ab, oder in seinem Fenster aus einer Schutzzone, nie im freien Raum. Ein Slot, den du nicht erforscht hast, lehnt eine Panzerung ab.
 
@@ -60,7 +61,7 @@ Im Hangar zeigt die Karte **Hüllenpanzerung** die Slots. In einen offenen ziehs
 
 ## Wie sich die Hülle summiert {#how-the-hull-adds-up}
 
-Eine Panzerung fügt ihre Hülle der eigenen des Schiffs hinzu, und der Hangar und das Schiffsfenster zeigen die größere Zahl. Die Hülle des Schiffs plus seine Panzerungen geht dann durch dieselben Multiplikatoren wie immer: einen [Hull Plating Booster](/wiki/06-Items/Boosters.md) und die [Drohnenformation](/wiki/03-Mechanics/Formations.md), die du trägst. Ein Design, das die Hülle ändert (BUCKY hat 25 % mehr), ändert die eigene Hülle des Schiffs, und die Panzerungen kommen obendrauf.
+Eine Panzerung fügt ihre Hülle der eigenen des Schiffs hinzu, und der Hangar und das Schiffsfenster zeigen die größere Zahl. Die Hülle des Schiffs plus seine Panzerungen geht dann durch dieselben Multiplikatoren wie immer: einen [Hull Plating Booster](/wiki/06-Items/Boosters.md) und die [Drohnenformation](/wiki/03-Mechanics/Formations.md), die du trägst. Ein Design, das die Hülle ändert (BUCKY hat 25 % mehr), ändert die eigene Hülle des Schiffs, und die Panzerungen kommen obendrauf. Eine Panzerung im Slot einer Abyssal Drone fügt ihre Hülle auf dieselbe Weise hinzu, zusätzlich zu den eigenen Panzerungen des Schiffs.
 
 ## Hull Plating oder Hull Plating Booster? {#hull-plating-or-booster}
 

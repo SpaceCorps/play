@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Açık Artırma -->
 # Açık Artırma {#auction}
 
@@ -164,6 +164,8 @@ Bir ilanın bedeli, ilan verirken ödenen ve asla iade edilmeyen bir **ilan ücr
 ## Sınırlar {#limits}
 
 Her para biriminin, son 24 saat boyunca sayılan, satabileceğin ve satın alabileceğin tutar için kendi günlük sınırı ve iki pilot arasında geçebilecek tutar için bir sınırı vardır; bu yüzden ikinci bir hesap bir serveti taşımanın kolay yolu değildir. Kredi ve Thulium asla toplanmaz: Thulium karşılığında satan bir pilot yalnızca Thulium sınırını kullanır. Bir satış günlük satış sınırını aşacaksa satış paneli seni uyarır; bir alım günlük alım sınırını aşacaksa pazar bunu söyler ve **Satın al** düğmesini devre dışı bırakır. Sınırlar seviyeyle büyür ve Premium hiçbirini değiştirmez. Lot kazanımları sayılmaz.
+
+Satış limiti **kayan bir penceredir**, belirli bir saatte sıfırlanmaz: her satış gerçekleştiği andan itibaren 24 saat sayılır, sonra toplamdan düşer ve yalnızca kendi tutarı geri gelir. Müzayede ne kadarını kullandığını gösterir: sayfa yeterince genişse sayfa başlığındaki bir hap (sattığın tutar ve limitin, daha çok kullandığın para birimi için; iki para birimini ve en eski satışının ne zaman sayılmayı bırakacağını görmek için üzerine gel) ve sattığın para birimi için satış panelinin ve bir alım emrine yapılan satışın en üstündeki bir kart. Limitin %80’inden itibaren kehribar, limite gelince kırmızı olur. Limitinin tamamından daha değerli bir ilan reddedilir. Limiti aşacak bir ilana izin verilir, ama ancak eski satışlar sayılmayı bıraktıktan sonra satılabilir; bir alım emrine yapılan satış limiti aşacaksa **Sat** düğmesi bekler. Laser Optics VI ve Rocket Launcher V gibi birkaç tür hiçbir seviyede satılamaz: en düşük fiyatları, en yüksek seviyenin bir günde satabileceği tutarı ya da iki pilot arasında geçebilecek tutarı aşar. Bunlar satış panelinin listesinde gri olarak, şu gerekçeyle kalır: “Hiçbir seviye bunu satamaz”.
 
 Bir ilandaki, önde olduğun bir lottaki ve elinde tuttuğun roketlerin hepsi, taşıyabileceğin en fazla roket sayısına dahildir: bir ilan, Mağaza’nın yığın sınırından fazlasını taşımak için kullanılamaz.
 

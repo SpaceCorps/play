@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Specialföremål -->
 # Specialföremål {#special-items}
 
@@ -44,7 +44,7 @@ Slutför **en Skylab-uppgradering direkt**: välj modulen som uppgraderas så av
 
 ### Schematics
 
-Tar bort **24 timmar från forskningen som pågår just nu**. Om **24 timmar eller mindre** återstår, **slutförs** forskningen direkt; om mer återstår förlorar den 24 timmar och fortsätter, och du kan använda ett till Schematics på den. 220 av de 247 teknikerna i [Forskningscentrumet](/wiki/03-Mechanics/Research.md) tar 24 timmar eller mindre, så ett Schematics slutför dem från början. De andra 27 tar längre tid, de flesta 48 eller 72 timmar och Rocket Launcher III, IV och V 96, 168 och 240 timmar, och kräver 2 till 10 Schematics.
+Tar bort **24 timmar från forskningen som pågår just nu**. Om **24 timmar eller mindre** återstår, **slutförs** forskningen direkt; om mer återstår förlorar den 24 timmar och fortsätter, och du kan använda ett till Schematics på den. 220 av de 248 teknikerna i [Forskningscentrumet](/wiki/03-Mechanics/Research.md) tar 24 timmar eller mindre, så ett Schematics slutför dem från början. De andra 28 tar längre tid, de flesta 48 eller 72 timmar och Rocket Launcher III, IV och V 96, 168 och 240 timmar, och kräver 2 till 10 Schematics.
 
 - **Teknikens timmar, inte klockans.** De 24 timmarna är teknikens egen forskningstid, den som står på dess kort. Thulium-boosten får en forskning att gå snabbare men ändrar inte vad en användning tar bort; om en boost skulle täcka forskningens slut sparar en användning färre väntetimmar (vid dubbel hastighet är ett dygn av forskning 12 timmars väntan). Bekräftelsen säger vad timern kommer att visa.
 - **Forskningen fortsätter som förut.** En forskning som förlorar 24 timmar behåller sin plats: boosten fortsätter, kön rörs inte och inget startar bakom den. En forskning som väntar på vetenskap väntar fortfarande: Schematics ger tid, inte bränsle.
@@ -77,7 +77,7 @@ Höjer **en utrustningsdel en nivå i Smedjan**. Det **lyckas alltid** och kosta
 Hoppar över **upp till 30 minuter** av din **produktionskö**: kön rör sig fram så mycket arbete, jobbet som körs blir klart tidigare och jobben bakom det startar tidigare. Om det återstår mindre än 30 minuter i hela kön hoppar det över det som finns.
 
 - **Jobben det avslutar kan inte avbrytas efteråt.** Ett färdigt jobb kan inte avbrytas, bara hämtas. Bladet listar de jobben innan du bekräftar.
-- **Uppgraderingar på plats** (en Master Drone, ett skepp som byggs om till en [design](/wiki/03-Mechanics/Ship-Designs.md)) vars tid Seal avslutar blir klara direkt.
+- **Uppgraderingar på plats** (en Master Drone eller en Abyssal Drone, ett skepp som byggs om till en [design](/wiki/03-Mechanics/Ship-Designs.md)) vars tid Seal avslutar blir klara direkt.
 - **Avbrott återbetalar fortfarande.** Ett jobb som fortfarande väntar och som du avbryter får hela kvittot tillbaka, som förut; själva Seal kommer inte tillbaka.
 - **Bara produktionskön.** Seal rör inte Vaggans jobb för P.E.T., forskning, Skylabs uppgraderingar eller en expedition.
 - **Nekas** när kön inte har något som körs eller väntar.

@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Gövde Kaplaması -->
 # Gövde Kaplaması {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; gövde kaplaması; kaplama; gövde plakası; gövde plakası yuvası; plaka; zırh -->
 
-Dormant sürüsünün incelenmesi zırh teknolojisinde ilerlemeleri ortaya koydu. Bu teknolojiyle gemiler gövdelerini geliştirebilir: **gövde kaplaması** (Hull Plating), bir geminin gövde plakası yuvasına takılan ve ona gövde puanı ekleyen zırhtır. [Boosterlar](/wiki/06-Items/Boosters.md) sayfasındaki zamanlı bir bonus olan Hull Plating **Booster** ile aynı şey değildir.
+Dormant sürüsünün incelenmesi zırh teknolojisinde ilerlemeleri ortaya koydu. Bu teknolojiyle gemiler gövdelerini geliştirebilir: **gövde kaplaması** (Hull Plating), bir geminin (ya da bir Abyssal Drone’un) gövde plakası yuvasına takılan ve ona gövde puanı ekleyen zırhtır. [Boosterlar](/wiki/06-Items/Boosters.md) sayfasındaki zamanlı bir bonus olan Hull Plating **Booster** ile aynı şey değildir.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ Hull Plating I satın alınır. **II ve III yükseltmedir**: Montaj bir alt kade
 
 ## Gövde plakası yuvaları {#hull-plate-slots}
 
-Gövde kaplaması yalnızca **gövde plakası yuvalarına** takılır; her geminin lazer, jeneratör, ekstra, yetenek ve dron yuvalarının yanında bir de bu kendine özgü yuva türü vardır. En çoğuna Montaj’da ürettiğin gemiler sahiptir: tablodaki dört gemi ve her seviyede bir tane artarak 5 ile 9 arası yuvası olan [Miyuki](/wiki/02-Ships/Miyuki.md):
+Gövde kaplaması yalnızca **gövde plakası yuvalarına** takılır; her geminin lazer, jeneratör, ekstra, yetenek ve dron yuvalarının yanında bir de bu kendine özgü yuva türü vardır (Abyssal Drone’un da bir tane vardır, aşağıdaki listeye bak). En çoğuna Montaj’da ürettiğin gemiler sahiptir: tablodaki dört gemi ve her seviyede bir tane artarak 5 ile 9 arası yuvası olan [Miyuki](/wiki/02-Ships/Miyuki.md):
 
 | Gemi | Gövde plakası yuvaları | Tam bir Hull Plating III seti şunu ekler |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Gövde kaplaması yalnızca **gövde plakası yuvalarına** takılır; her gemin
 - **Tek bir gemi değil, bir gemi türü.** Paragon için açtığın yuvalar her Paragon tasarımında da açıktır ([Gemi tasarımları](/wiki/03-Mechanics/Ship-Designs.md)). Bir teknoloji kalıcı olarak senindir: sıfırlama onu korur.
 - **İki konfigürasyon da bunları paylaşır.** Plakalar gemiye aittir: konfigürasyon değiştirmek onları takılı bırakır ve ikisinde de hangarda aynı plakalar görünür.
 - **Karışık olabilir.** Bir yuva herhangi bir gövde kaplamasını alır, aynı türden iki tane de olabilir.
+- **Bir dron da bir tane taşıyabilir.** Bir [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone), lazer veya kalkan için olan ikisinin yanında, yalnızca gövde plakası alan üçüncü bir yuvaya sahiptir. Bu, geminin kendi yuvalarından biri değildir: araştırma gerektirmez, hiç yuvası olmayan bir gemide de çalışır ve plaka, gövdesini dronun takılı olduğu gemiye ekler.
 - **Gövde oranın korunur.** Bir plakayı takmak ya da çıkarmak sahip olduğun gövde oranını korur; yani bir plaka seni ne iyileştirir ne de zarar verir.
 - **Her ekipman gibi**, plakaları hangarda ya da bir güvenli bölgeden hangar penceresinde takar ve çıkarırsın, sahada asla. Araştırmadığın bir yuva plaka kabul etmez.
 
@@ -60,7 +61,7 @@ Hangarda **Gövde plakaları** kartı yuvaları gösterir. Açık bir yuva, her 
 
 ## Gövde nasıl toplanır {#how-the-hull-adds-up}
 
-Bir plaka gövdesini geminin kendi gövdesine ekler; hangar ve Gemi penceresi büyük sayıyı gösterir. Geminin gövdesi artı plakaları, sonra her zaman geçtiği çarpanlardan geçer: bir [Hull Plating Booster](/wiki/06-Items/Boosters.md) ve kuşandığın [dron formasyonu](/wiki/03-Mechanics/Formations.md). Gövdeyi değiştiren bir tasarım (BUCKY tasarımında %25 fazladır) geminin kendi gövdesini değiştirir, plakalar bunun üstüne gelir.
+Bir plaka gövdesini geminin kendi gövdesine ekler; hangar ve Gemi penceresi büyük sayıyı gösterir. Geminin gövdesi artı plakaları, sonra her zaman geçtiği çarpanlardan geçer: bir [Hull Plating Booster](/wiki/06-Items/Boosters.md) ve kuşandığın [dron formasyonu](/wiki/03-Mechanics/Formations.md). Gövdeyi değiştiren bir tasarım (BUCKY tasarımında %25 fazladır) geminin kendi gövdesini değiştirir, plakalar bunun üstüne gelir. Bir Abyssal Drone’un yuvasındaki plaka da gövdesini aynı şekilde, geminin kendi plakalarının üstüne ekler.
 
 ## Gövde kaplaması mı, Hull Plating Booster mı? {#hull-plating-or-booster}
 

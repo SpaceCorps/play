@@ -43,9 +43,9 @@ Chroma Archive [Sezon bileti](/wiki/03-Mechanics/Season-Pass.md) ile de gelir.
 | Konteyner | İçindekiler | Uygun olan | Sıfırlamada kapanır | Garanti | En nadir ödül |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Numune Kasası (Specimen Vault)** | Her şeyden biraz: kredi, Thulium, mühimmat, roketler, ekipman, plakalar, Dark Matter, boosterlar ve renkler | Her pilot | Sezonun 30. gününden itibaren | 10 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 30 Day Premium Voucher: %0,020 |
-| **Döküm Potası (Foundry Crucible)** | Mühimmat, roketler, lazerler, yükselticiler, kalkan hücreleri, iticiler ve ekipman; ayrıca 5 gemi | 5. seviye ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | gemi: Wraith; Rocket Launcher II: her biri %0,020 |
+| **Döküm Potası (Foundry Crucible)** | Mühimmat, roketler, lazerler, yükselticiler, kalkan hücreleri, iticiler, ekipman, Void Alloy; ayrıca 5 gemi | 5. seviye ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | gemi: Wraith; Rocket Launcher II; 20 × Void Alloy: her biri %0,020 |
 | **Kroma Arşivi (Chroma Archive)** | Yalnızca görünümler: skinler, renkler, egzoz efektleri ve auralar | Her pilot | Açık kalır | 12 açılış içinde Destansı sınıfında veya daha iyi bir ödül | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: her biri %0,286 |
-| **Keşif Silindiri (Survey Canister)** | Skylab cevheri, plakalar, Dark Matter, Cluster Chunks ve Thulium | Skylab çekirdeği 10 ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 32 × Dark Matter Plate; 50.000 Thulium: her biri %0,150 |
+| **Keşif Silindiri (Survey Canister)** | Skylab cevheri, plakalar, Dark Matter, Deep Void malzemeleri, Cluster Chunks ve Thulium | Skylab çekirdeği 10 ve üstü | Sezonun 30. gününden itibaren | 8 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 6 × Void Plate: %0,020 |
 | **Reaktif Rafı (Reagent Rack)** | Booster etkileri, EMP Charges, Energetic Walls ve mühimmat | 4. seviye ve üstü | Sezonun 30. gününden itibaren | 10 açılış içinde Nadir sınıfında veya daha iyi bir ödül | 30 Day Premium Voucher: %0,020 |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 | Seyrek | %30,000 | 7 |
 | Nadir | %16,000 | 6 |
 | Destansı | %6,500 | 7 |
-| Mitik | %2,200 | 7 |
-| Efsanevi | %0,300 | 3 |
+| Mitik | %2,200 | 8 |
+| Efsanevi | %0,300 | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Her konteynerin her sınıf için kendi şansı vardır ve aşağıda yazılıd�
 | Destansı | gemi: Storm | %0,050 |
 | Destansı | gemi: Ironclad | %0,050 |
 | Destansı | Laser Optics I | %0,400 |
-| Mitik | Helios Beam | %0,517 |
-| Mitik | **IV. kademe bir hücre veya itici**: 4 taneden biri, eşit şans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | %0,604 |
-| Mitik | **IV. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | %0,414 |
-| Mitik | Cloaking CPU L | %0,345 |
+| Mitik | Helios Beam | %0,476 |
+| Mitik | **IV. kademe bir hücre veya itici**: 4 taneden biri, eşit şans: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | %0,556 |
+| Mitik | **IV. kademe bir yükseltici**: 3 taneden biri, eşit şans: Damage Amp IV, Crit Amp IV, Penetration Amp IV | %0,381 |
+| Mitik | Cloaking CPU L | %0,317 |
 | Mitik | gemi: Wraith | %0,020 |
 | Mitik | Laser Optics II | %0,150 |
 | Mitik | Auto-Rocket CPU | %0,150 |
-| Efsanevi | **Helios cephaneliği**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | %0,140 |
-| Efsanevi | 50.000 Thulium | %0,140 |
+| Mitik | 6 × Void Alloy | %0,150 |
+| Efsanevi | **Helios cephaneliği**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | %0,130 |
+| Efsanevi | 50.000 Thulium | %0,130 |
 | Efsanevi | Rocket Launcher II | %0,020 |
+| Efsanevi | 20 × Void Alloy | %0,020 |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ Kroma Arşivi önce sınıfı, sonra o sınıftan sende henüz olmayan bir gör�
 | Sıradan | %45,000 | 8 |
 | Seyrek | %30,000 | 7 |
 | Nadir | %16,000 | 6 |
-| Destansı | %6,500 | 5 |
-| Mitik | %2,200 | 3 |
-| Efsanevi | %0,300 | 2 |
+| Destansı | %6,500 | 7 |
+| Mitik | %2,200 | 4 |
+| Efsanevi | %0,300 | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ Kroma Arşivi önce sınıfı, sonra o sınıftan sende henüz olmayan bir gör�
 | Nadir | 1.230 × Orvium (Skylab’a) | %2,500 |
 | Nadir | 2 × Legendary Cluster Chunk | %1,500 |
 | Nadir | 3.500 Thulium | %3,000 |
-| Destansı | 45 × Dark Matter | %1,500 |
-| Destansı | 39 × Orvium Reinforced Plate | %1,200 |
-| Destansı | **Karışık plaka sandığı**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | %1,200 |
-| Destansı | 9.000 Thulium | %1,500 |
-| Destansı | 6 × Dark Matter Plate | %1,100 |
-| Mitik | 13 × Dark Matter Plate | %0,900 |
-| Mitik | 20.000 Thulium | %0,800 |
-| Mitik | 100 × Dark Matter | %0,500 |
-| Efsanevi | 32 × Dark Matter Plate | %0,150 |
-| Efsanevi | 50.000 Thulium | %0,150 |
+| Destansı | 45 × Dark Matter | %1,454 |
+| Destansı | 39 × Orvium Reinforced Plate | %1,163 |
+| Destansı | **Karışık plaka sandığı**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | %1,163 |
+| Destansı | 9.000 Thulium | %1,454 |
+| Destansı | 6 × Dark Matter Plate | %1,066 |
+| Destansı | 20 × Revenant Ash | %0,120 |
+| Destansı | 4 × Mite Swarm Core | %0,080 |
+| Mitik | 13 × Dark Matter Plate | %0,839 |
+| Mitik | 20.000 Thulium | %0,745 |
+| Mitik | 100 × Dark Matter | %0,466 |
+| Mitik | Void Plate | %0,150 |
+| Efsanevi | 32 × Dark Matter Plate | %0,140 |
+| Efsanevi | 50.000 Thulium | %0,140 |
+| Efsanevi | 6 × Void Plate | %0,020 |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ Bu sayfadaki her şans, oyunun sunucusunun tablosudur. Bir şans veya miktar de�
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Tablonun sürümü**: 4
-- **Tablonun özeti (ilk 12 karakter)**: `b73bb815820e`
+- **Tablonun sürümü**: 5
+- **Tablonun özeti (ilk 12 karakter)**: `cded91de37fe`
 
 Ne değişti:
 
+- Sürüm 5: İki konteynerde Deep Void malzemeleri. Keşif Silindiri: Revenant Ash (20 adet, 120 pay) ve Mite Swarm Core (4 adet, 80 pay) Destansı kademeye, bir Void Plate (150 pay) Mitik kademeye, 6 Void Plate'lik bir yığın (20 pay) ise Efsanevi kademeye katılır. Döküm Potası: Void Alloy Mitik kademeye (6 adet, 150 pay) ve Efsanevi kademeye (20 adet, 20 pay) katılır. Paylar 100.000 üzerindendir. Bu kademelerin diğer satırları, yeni satırların aldığı payları oranlı olarak bıraktı (gemiler, Laser Optics I ve II, Auto-Rocket CPU ve Rocket Launcher II paylarını korudu); bu yüzden hiçbir kademenin ve hiçbir geminin şansı değişmedi, bir konteynerin ortalama ödemesi de öncekinin yüzde yarımı içinde kaldı. Bu sayfadaki tablolar, hiçbir etkinlik sürmezken bu sürümün çekilişidir.
 - Sürüm 4: Kroma Arşivi: yedi kış görünümü (Santa ve Evergreen koleksiyonları, Frost, Holly ve Pine renkleri, Candy egzoz efekti ve Flurry aurası) yalnızca kış etkinliği sürerken çıkabilir; hiçbir etkinlik sürmüyorsa çekiliş tam olarak 3. sürümün çekilişidir ve bu sayfadaki her tablo o çekilişi gösterir. Etkinlik sürerken Seyrek kademede 14 yerine 17 görünüm, Nadir kademede 8 yerine 10, Destansı kademede 12 yerine 14 görünüm bulunur; bu yüzden her biri biraz daha az çıkar; kademelerin şansı değişmez. Etkinlik görevlerinden gelen Kroma Arşivleri diğerleriyle aynı kutulardır: nereden gelirse gelsin, etkinlik sürdükçe kış görünümleri içindedir.
 - Sürüm 3: Yeni ödüller. Döküm Potası: Laser Optics I (400 pay), Laser Optics II (150), Auto-Rocket CPU (150) ve Rocket Launcher II (20). Numune Kasası ve Reaktif Rafı: Echo Shard, Lattice Shard ve Heartshard satırları ile 1 Day Premium Voucher, 7 Day Premium Voucher ve 30 Day Premium Voucher eşyaları (her birinde 250, 60 ve 20 pay). Kroma Arşivi: dört kara delik aurası mitik görünümlere katıldı. Paylar 100.000 üzerindendir. Bir sınıfın diğer satırları, yeni satırların aldığı payları oranlı olarak bıraktı; bu yüzden hiçbir sınıfın ve hiçbir geminin şansı değişmedi.
 - Sürüm 2: Keşif Silindiri: dört Sıradan yığın küçüldü. Reinforced Hull Plate 1.300 adetten 100 adede, Ship Fragment 9.000 adetten 1.000 adede, Power Core 450 adetten 20 adede, Regular Cluster Chunk 4 adetten 2 adede. Hiçbir ödülün ve hiçbir sınıfın şansı değişmedi.

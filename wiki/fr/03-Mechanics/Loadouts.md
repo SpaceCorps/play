@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7584df9f01f45c56 -->
+<!-- wiki-i18n source: 845b8be3ae0b697e -->
 <!-- wiki-i18n title: Équipements -->
 # Équipements {#loadouts}
 
@@ -7,7 +7,7 @@ Un **équipement** est un vaisseau et **tout ce qui y est installé**, enregistr
 **En une minute**
 
 - Sur la page **Hangar**, la barre **Équipements** sous le tableau des vaisseaux enregistre le vaisseau que vous regardez et applique un équipement enregistré.
-- Un objet d’un équipement est **verrouillé** : il ne peut être ni vendu, ni mis en vente aux enchères, ni consommé, ni sacrifié en forge, ni fabriqué en autre chose. N’importe quel objet seul peut aussi recevoir un **cadenas**.
+- Un objet d’un équipement est **verrouillé** : il ne peut être ni vendu, ni mis en vente aux enchères, ni donné comme donneur d’une fusion de la Forge, ni supprimé. Seule une **amélioration d’équipement à l’Assemblage** peut encore le consommer : elle demande d’abord, puis les équipements reçoivent la pièce améliorée. N’importe quel objet seul peut aussi recevoir un **cadenas**, qui refuse cela aussi.
 - **Appliquer** montre d’abord ce qui changerait. Un seul équipement est sur un vaisseau à la fois.
 - Dans un match de l’[Arène](/wiki/03-Mechanics/Arena.md), votre configuration est **copiée** à l’ouverture du match, si bien que rien ne peut en être perdu.
 
@@ -24,9 +24,18 @@ Un **équipement** est un vaisseau et **tout ce qui y est installé**, enregistr
 
 Un objet est **verrouillé** tant qu’il est dans **un** équipement quelconque ou sous un **cadenas**. Le même objet peut être dans plusieurs équipements, et il reste verrouillé jusqu’à ce qu’il les quitte tous. Une petite marque sur sa tuile dit pourquoi : **Protégé par un cadenas**, **Dans un équipement** ou les deux. Le bouton du cadenas apparaît au survol : le poser ou le retirer. Les munitions, roquettes et ressources viennent en piles et ne peuvent pas recevoir de cadenas.
 
-Le refus est le même partout : *Cet objet est verrouillé dans un équipement ou par un cadenas. Déverrouillez-le d’abord.* Il couvre les Enchères, les fusions et améliorations de la Forge, la fabrication et la suppression du Hangar.
+Le refus est le même partout : *Cet objet est verrouillé dans un équipement ou par un cadenas. Déverrouillez-le d’abord.* Il couvre les Enchères, le donneur d’une fusion de la Forge, la suppression du Hangar et tout usage d’une pièce sous **cadenas** (l’amélioration d’un drone comprise). Monter de rang, régler, réagencer et réparer à la Forge modifient une pièce sans la consommer : ils n’ont jamais eu besoin du verrou.
 
 L’inventaire a des **puces** pour filtrer selon cela : **Tous**, **Verrouillés**, **Dans un équipement**, **Cadenas** et **Libres**. Il a aussi un menu de **rareté**, un menu de **palier de forge**, **Comparer** (choisissez deux objets pour les voir côte à côte) et **Filtres**, des combinaisons enregistrées de ceux-ci ([Inventaire et équipement](/wiki/03-Mechanics/Inventory.md)).
+
+### Améliorer une pièce qui est dans un équipement {#upgrading-a-piece-in-a-loadout}
+
+Une amélioration d’équipement à l’Assemblage ([Améliorations de modules](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly) : un Damage Amp III en Damage Amp IV, un Starfire-III en Helios Beam) consomme une pièce et en fabrique une nouvelle. Quand la pièce choisie est dans des équipements, l’Assemblage **demande d’abord** et les nomme (les cinq premiers, puis « et N autres »). Si vous répondez oui, la tâche démarre comme d’habitude, au même prix et pour la même durée.
+
+- **Quand vous la récupérez,** chaque équipement qui contenait l’ancienne pièce contient la nouvelle à sa place, dans le **même emplacement** de la même configuration, avec les **mêmes modules** (un laser garde les amplificateurs enregistrés avec lui). La nouvelle pièce y est verrouillée dès l’instant où elle existe.
+- **Pendant que la tâche tourne,** ces équipements n’ont aucune pièce à cet emplacement : en appliquer un affiche cette pièce comme disparue. Ils gardent la place de la nouvelle pièce et rien n’est marqué comme perdu.
+- **Si vous annulez la tâche,** l’ancienne pièce revient et les équipements la suivent. Une tâche encore en attente lors de la réinitialisation est annulée par celle-ci de la même façon.
+- **Toujours refusé :** une pièce sous **cadenas**, une pièce **portée sur un vaisseau** (retirez-la d’abord : la pièce améliorée revient libre, et l’équipement la remet quand vous l’appliquez), et un laser, un bouclier, un moteur ou un noyau avec des modules **réellement installés**. Un laser dont les amplificateurs ne sont enregistrés que dans un équipement peut être amélioré.
 
 ## Puissance {#power}
 

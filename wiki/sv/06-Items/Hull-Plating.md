@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Skrovpansar -->
 # Skrovpansar {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; skrovpansar; pansarplats; pansarplatta -->
 
-Studien av Dormant-svärmen visade framsteg i pansarteknik. Med den tekniken kan skepp förbättra sitt skrov: **skrovpansar** är pansar som passar i en plats för skrovplattor på ett skepp och ger det skrovpoäng. Det är inte Hull Plating **Booster** på sidan [Boosters](/wiki/06-Items/Boosters.md), som är en tidsbegränsad bonus.
+Studien av Dormant-svärmen visade framsteg i pansarteknik. Med den tekniken kan skepp förbättra sitt skrov: **skrovpansar** är pansar som passar i en plats för skrovplattor på ett skepp (eller en Abyssal Drone) och ger det skrovpoäng. Det är inte Hull Plating **Booster** på sidan [Boosters](/wiki/06-Items/Boosters.md), som är en tidsbegränsad bonus.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ Hull Plating I köps. **II och III är uppgraderingar**: Monteringen förbrukar 
 
 ## Pansarplatser {#hull-plate-slots}
 
-Skrovpansar passar bara i **pansarplatser**, en egen sorts plats som varje skepp har utöver sina platser för laser, generator, extrautrustning, förmåga och drönare. Skeppen du tillverkar i Monteringen har flest: de fyra i tabellen och [Miyuki](/wiki/02-Ships/Miyuki.md) med 5 till 9, en fler för varje nivå:
+Skrovpansar passar bara i **pansarplatser**, en egen sorts plats som varje skepp har utöver sina platser för laser, generator, extrautrustning, förmåga och drönare (en Abyssal Drone har också en, se listan nedan). Skeppen du tillverkar i Monteringen har flest: de fyra i tabellen och [Miyuki](/wiki/02-Ships/Miyuki.md) med 5 till 9, en fler för varje nivå:
 
 | Skepp | Pansarplatser | En full uppsättning Hull Plating III ger |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Skrovpansar passar bara i **pansarplatser**, en egen sorts plats som varje skepp
 - **En sorts skepp, inte ett enda skepp.** Platserna du har öppnat för Paragon är öppna också på varje Paragon-design ([Skeppsdesigner](/wiki/03-Mechanics/Ship-Designs.md)). En teknologi är din för alltid: wipen behåller den.
 - **De två konfigurationerna delar dem.** Pansaren hör till skeppet: att byta konfiguration låter dem sitta kvar, och hangaren visar samma i båda.
 - **Valfri blandning.** En plats tar vilket skrovpansar som helst, och två lika är inget problem.
+- **Även en drönare kan bära ett.** En [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) har en tredje plats, vid sidan av de två för en laser eller en sköld, som bara tar ett pansar. Den är ingen av skeppets egna platser: den kräver ingen forskning, den fungerar på ett skepp som saknar egna, och pansaret lägger sitt skrov till det skepp som drönaren är monterad på.
 - **Din andel skrov består.** Att montera eller ta av ett pansar behåller den andel skrov du har, så ett pansar läker dig aldrig och skadar dig aldrig.
 - **Som all utrustning** monterar och tar du av pansar i hangaren, eller i dess fönster från en säker zon, aldrig ute i fält. En plats du inte har forskat fram nekar pansaret.
 
@@ -60,7 +61,7 @@ I hangaren visar kortet **Skrovpansar** platserna. I en öppen lägger du ett pa
 
 ## Så läggs skrovet ihop {#how-the-hull-adds-up}
 
-Ett pansar lägger sitt skrov till skeppets eget, och hangaren och skeppsfönstret visar det större talet. Skeppets skrov plus dess pansar går sedan genom samma multiplikatorer som alltid: en [Hull Plating Booster](/wiki/06-Items/Boosters.md) och den [drönarformation](/wiki/03-Mechanics/Formations.md) du bär. En design som ändrar skrovet (BUCKY har 25 % mer) ändrar skeppets eget skrov, och pansaren kommer ovanpå.
+Ett pansar lägger sitt skrov till skeppets eget, och hangaren och skeppsfönstret visar det större talet. Skeppets skrov plus dess pansar går sedan genom samma multiplikatorer som alltid: en [Hull Plating Booster](/wiki/06-Items/Boosters.md) och den [drönarformation](/wiki/03-Mechanics/Formations.md) du bär. En design som ändrar skrovet (BUCKY har 25 % mer) ändrar skeppets eget skrov, och pansaren kommer ovanpå. Ett pansar på en Abyssal Drones plats lägger till sitt skrov på samma sätt, ovanpå skeppets egna pansar.
 
 ## Hull Plating eller Hull Plating Booster? {#hull-plating-or-booster}
 

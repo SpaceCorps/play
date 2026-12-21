@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arenan -->
 # Arenan {#the-arena}
 
@@ -66,6 +66,8 @@ En Träningsmatch öppnas med en **beredskapskontroll** på ungefär en minut, s
 **Titta live** på Arena-sidan listar matcherna du får titta på, med rond, ställning och hur många som tittar. Tryck på **Titta** och spelet sätter dig på kartan som åskådare, med två kameror: **följ** en pilot (och nästa) eller **översikten**. **Sluta titta** tar dig tillbaka. Du kan inte titta på en match du spelar i, och en Träningsmatch är privat för sina piloter.
 
 Offentliga matcher (Tävling och Arkad) visas som standard **live**. Om personalen någonsin ser ghosting visar en inställning dem i stället ett fast antal sekunder efter. **Turneringsmatcher visas alltid med fördröjning**, den som turneringen sätter (en minut som standard), och tittarskärmen räknar ner till första bilden. En match som körs på en regional server kan ännu inte ses.
+
+**Mellan matcherna i en turneringsserie** stannar du på tittarskärmen. Ett kort visar vem som vann matchen du just såg och seriens ställning fram till då, sedan nästa match och när den börjar, eller vad som kommer härnäst: vinnarens nästa möte, att förloraren flyttas ner till det undre spelschemat (i en turnering med dubbel utslagning) eller är ute, att en pilot inte kom, eller vem som vann turneringen. Det visar aldrig ett resultat du inte ännu har sett på din fördröjda skärm. **Titta** följer nästa match, **Tillbaka till spelschemat** öppnar turneringen och **Sluta titta** tar dig tillbaka.
 
 ## Rapporter och avstängningar {#reports-and-bans}
 

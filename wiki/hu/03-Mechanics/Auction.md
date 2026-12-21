@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Aukció -->
 # Aukció {#auction}
 
@@ -164,6 +164,8 @@ A **vételi megbízás** a Piac fordítva. Ahelyett, hogy megvárnád, hogy egy 
 ## Korlátok {#limits}
 
 Minden pénznemnek külön napi korlátja van arra, mennyit adhatsz el és mennyit vehetsz, az utolsó 24 órában számolva, és van korlát arra is, mennyi mehet át két pilóta között, hogy egy második fiók ne legyen gyors módja egy vagyon áthelyezésének. A kreditet és a Thuliumot soha nem adják össze: aki Thuliumért ad el, az a Thulium-korlátját használja, mást nem. Az eladási lap figyelmeztet, ha egy eladás átlépné a napi eladási korlátodat, és ha egy vásárlás átlépné a napi vásárlási korlátodat, a Piac szól, és nem engedi a **Vásárlás** gombot. A korlátok a szinttel nőnek, és a Premium egyiket sem változtatja meg. A megnyert tételek nem számítanak.
+
+Az eladási korlát **gördülő ablak**, nem egy fix órában történő nullázás: minden eladás attól a pillanattól 24 órán át számít, aztán kiesik az összegből, és csak a saját összege szabadul fel. Az Aukció megmutatja, mennyit használtál fel belőle: egy jelvény az oldal fejlécében, ha az oldal elég széles hozzá (mennyit adtál el és mekkora a korlátod, abban a pénznemben, amelyből többet használtál; vidd fölé az egeret, hogy lásd mindkét pénznemet és azt, mikor számít ki a legrégebbi eladásod) és egy kártya az eladási lap tetején és a vételi megbízásnak történő eladáson, abban a pénznemben, amelyben eladsz. A korlát 80%-ától borostyánsárga, a korlátnál piros. Az a hirdetés, amely többet ér a teljes korlátodnál, nem fogadható el. Az a hirdetés, amely átlépné a korlátot, megengedett, de csak akkor kelhet el, ha a régebbi eladások kiesnek a számításból, és a vételi megbízásnak történő eladás **Eladás** gombja vár, ha az eladás átlépné a korlátot. Néhány fajta, a Laser Optics VI és a Rocket Launcher V, egyetlen szinten sem adható el: a legalacsonyabb áruk meghaladja azt, amennyit a legmagasabb szint egy nap alatt eladhat, vagy amennyi két pilóta között átmehet. Ezek az eladási lap listájában maradnak, szürkén, az indokkal: „Egyetlen szinten sem adható el”.
 
 A hirdetésben lévő, a vezetett tételben lévő és a rakteredben lévő rakéták mind beleszámítanak abba a legnagyobb számba, amennyit egy rakétából vihetsz: egy hirdetéssel nem vihetsz többet, mint amennyit a Bolt köteg megenged.
 

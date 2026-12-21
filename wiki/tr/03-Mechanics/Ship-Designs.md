@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f38290e67391f79 -->
+<!-- wiki-i18n source: 8ac9f19a5c053894 -->
 <!-- wiki-i18n title: Gemi tasarımları -->
 # Gemi tasarımları {#ship-designs}
 
@@ -68,7 +68,7 @@ Dönüştürülecek gemi, o türden sahip olduğun gemidir (THUNDER, BUCKY veya 
 | **Protos** | 0 | 0 sa | 0 | 1 | 10 sa | 10 |
 | **Beşi birden** | 38 | 38 sa | 380 | 14 | 140 sa | 140 |
 
-Birlikte, diğer tüm teknolojilerin istediği 1.189’e ek olarak 520 Dark Matter ister; Skylab’ın modül seviyeleri 115 tane daha ister: oyundaki her teknoloji için toplam 1.824.
+Birlikte, diğer tüm teknolojilerin istediği 1.199’e ek olarak 520 Dark Matter ister; Skylab’ın modül seviyeleri 115 tane daha ister: oyundaki her teknoloji için toplam 1.834.
 
 ## Geminin başına ne gelir {#what-happens-to-your-ship}
 

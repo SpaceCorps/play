@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: 船体装甲 -->
 # 船体装甲 {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; 船体装甲; 装甲槽位; 装甲板 -->
 
-对 Dormant 虫群的研究显示出装甲技术的进步。借助这项技术，飞船可以强化自己的船体：**船体装甲**是装入飞船船体装甲槽位、为其增加船体值的装甲。它不是[增益](/wiki/06-Items/Boosters.md)页面里的 Hull Plating **Booster**，后者是限时加成。
+对 Dormant 虫群的研究显示出装甲技术的进步。借助这项技术，飞船可以强化自己的船体：**船体装甲**是装入飞船（或 Abyssal Drone）船体装甲槽位、为其增加船体值的装甲。它不是[增益](/wiki/06-Items/Boosters.md)页面里的 Hull Plating **Booster**，后者是限时加成。
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ Hull Plating I 是买来的。**II 和 III 是升级**：装配站会消耗一�
 
 ## 装甲槽位 {#hull-plate-slots}
 
-船体装甲只能装进**装甲槽位**。这是每艘舰船除激光、发生器、附加、技能和无人机槽位之外另有的一种槽位。槽位最多的是你在装配站制造的舰船：表中的四艘，以及有 5 到 9 个、每升一级多一个的 [Miyuki](/wiki/02-Ships/Miyuki.md)：
+船体装甲只能装进**装甲槽位**。这是每艘舰船除激光、发生器、附加、技能和无人机槽位之外另有的一种槽位（Abyssal Drone 也有一个，见下面的列表）。槽位最多的是你在装配站制造的舰船：表中的四艘，以及有 5 到 9 个、每升一级多一个的 [Miyuki](/wiki/02-Ships/Miyuki.md)：
 
 | 舰船 | 装甲槽位 | 一整套 Hull Plating III 增加 |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Hull Plating I 是买来的。**II 和 III 是升级**：装配站会消耗一�
 - **按舰船种类，而不是按单艘舰船。** 你为 Paragon 开启的槽位，在 Paragon 的每一种设计上也是开启的（[舰船设计](/wiki/03-Mechanics/Ship-Designs.md)）。科技永远属于你：重置也会保留。
 - **两种配置共用。** 装甲属于舰船：切换配置时它们仍然装着，机库在两种配置里显示的是同样的装甲。
 - **任意混搭。** 槽位可以装任何一种船体装甲，两块相同的也没问题。
+- **无人机也能装一块。** [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) 除了两个装激光或护盾的槽位外，还有第三个只能装装甲的槽位。它不属于飞船自身的槽位：无需研究，飞船没有装甲槽位也能用，装甲会把它的船体值加到这台无人机所装备的飞船上。
 - **你的船体比例不变。** 装上或卸下装甲，都会保持你现有的船体比例，所以装甲不会治疗你，也不会伤到你。
 - **和所有装备一样**，装甲在机库里装卸，或者在安全区内通过机库窗口装卸，绝不能在野外进行。没有研究的槽位会拒绝装甲。
 
@@ -60,7 +61,7 @@ Hull Plating I 是买来的。**II 和 III 是升级**：装配站会消耗一�
 
 ## 船体如何叠加 {#how-the-hull-adds-up}
 
-装甲把自己的船体加到舰船本身的船体上，机库和舰船窗口显示的是更大的数字。舰船的船体加上装甲，随后仍然经过原来的那些倍率：[Hull Plating Booster](/wiki/06-Items/Boosters.md) 和你所佩戴的[无人机编队](/wiki/03-Mechanics/Formations.md)。改变船体的设计（BUCKY 多 25%）改变的是舰船本身的船体，装甲再叠加在其上。
+装甲把自己的船体加到舰船本身的船体上，机库和舰船窗口显示的是更大的数字。舰船的船体加上装甲，随后仍然经过原来的那些倍率：[Hull Plating Booster](/wiki/06-Items/Boosters.md) 和你所佩戴的[无人机编队](/wiki/03-Mechanics/Formations.md)。改变船体的设计（BUCKY 多 25%）改变的是舰船本身的船体，装甲再叠加在其上。Abyssal Drone 槽位中的装甲以同样的方式加上它的船体值，叠加在飞船自身的装甲之外。
 
 ## Hull Plating 还是 Hull Plating Booster？ {#hull-plating-or-booster}
 

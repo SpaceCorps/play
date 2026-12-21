@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Günlük ödüller -->
 # Günlük ödüller {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; günlük ödül; günlük ödüller; günlük giriş; takvim; sandık; sezon ödülü; hatıra; plan; seri -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; günlük ödül; günlük ödüller; günlük giriş; takvim; sandık; sezon ödülü; hatıra; plan; seri; level bonus; pilot level -->
 
 Her sezonun bir **günlük ödül takvimi** vardır: sezonun her günü için bir hediye, her zaman cephane ya da roket. İstasyonda **Ödülü al** düğmesine bas, günün hediyesi senin olsun. Ne kadar çok gün toplarsan o kadar çok şey kazanırsın: dört **sandık** 7, 14, 21 ve 28 toplanan günde gelir, sezonun son üç gününde de **sezon ödülü**nü alabilirsin. Kaçırdığın bir gün sana yalnızca o günün hediyesine mal olur, başka bir şeye değil. Takvimi **Ana sayfa**da (**Günlük ödüller** kartı) ve **Pilot › Sezon › Takvim** altında bulursun.
 
@@ -13,6 +13,7 @@ Her sezonun bir **günlük ödül takvimi** vardır: sezonun her günü için bi
 - **6 saatlik ek süre.** Bir kutucuk, günü bittikten sonra 6 saat daha açık kalır.
 - **Seri yok.** Kaçırılan bir gün yalnızca o günün kutucuğunu kaybettirir, başka bir şeyi değil. Önemli olan kaç gün topladığındır, art arda olup olmadığı değil.
 - **4 sandık**, 7, 14, 21 ve 28 toplanan günde.
+- **Seviye bonusu.** 12. pilot seviyesinden itibaren 7, 14 ve 21. günde gelen sandıklar ile üç Void kontratı, Void-Forged ekipman için Dark Matter Plate, Void Plate ve başka malzemeler ekler ([Seviye bonusu](#level-bonus)).
 - **Bir sezon ödülü** sezonun son üç gününde: 10 toplanan günde bir hatıra görünümü, 20 günde bir gemi tasarımının planı.
 - **Her sıfırlamada yeni bir takvim.** Sezonun her hediyesini 1. günden itibaren görürsün.
 - **Cephane ve roketler.** Her günlük hediye, en güçlü iki lazer cephanesinden biri ya da Destansı bir roket olur ([Hediyeler](#the-gifts)). Sandıklar ve sezon ödülü ayrıdır.
@@ -71,6 +72,25 @@ Her sandık bir **Specimen Vault** içerir; bu, her şeyden biraz barındıran k
 
 Oyun konteyneri veremiyorsa, örneğin konteynerler açık değilse, sandık onun yerine yaklaşık aynı değerde kredi, Thulium ve bir booster’dan oluşan bir **paket** öder. Bir sandık asla kaybolmaz ve ikisini birden almazsın.
 
+## Seviye bonusu {#level-bonus}
+
+**12. pilot seviyesinden** itibaren günlük ödüller [Void-Forged ekipman](/wiki/06-Items/Resources.md#void-plate) için malzeme ekler; seviyen yükseldikçe daha fazlası gelir. 12. seviyenin altında hiçbir şey değişmez. Sayılan şey **alırken** pilot seviyendir: sonradan ulaştığın seviye bir sonraki alışından itibaren geçerli olur, elinde olan bir sandık da yeniden ödenmez.
+
+**Sandıklar.** 7, 14 ve 21. günlerdeki sandıklar eskiden olduğu gibi içeriklerini verir ve üstüne seviyenin satırını ekler. 28. gündeki sandığın ve günlük kutucukların seviye bonusu yoktur.
+
+| Pilot seviyesi | 7 gün | 14 gün | 21 gün |
+| :--- | :--- | :--- | :--- |
+| 1–11 | ekstra yok | ekstra yok | ekstra yok |
+| 12–13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14–16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17–21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void kontratları.** On dört [Void kontratından](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) üçü, teslim aldığında aynı türden bir bonus ekler: **Revenant Avı** 12. seviyeden itibaren [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5, 14. seviyeden itibaren ×10, 17. seviyeden itibaren ×15 öder; **Mite Temizliği** 12. seviyeden itibaren [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1, 14. seviyeden itibaren ×2, 17. seviyeden itibaren ×3 öder; zor kontrat **Leviathan Avı** 14. seviyeden itibaren [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 öder. Void Control günde üç kontrat asar; bu yüzden bunlardan hangilerini teslim alabileceğin günden güne değişir. Kış görevlerinin seviye bonusu yoktur.
+
+Takvim sekmesi bonusu her sandığın altında, Mission Control ise her kontratın üzerinde gösterir: ulaşana kadar gri ve gereken seviyeyle birlikte. Üzerine geldiğinde bütün seviyeler görünür.
+
+Bonus sıradan eşyalardan oluşur: **Satılabilir** etiketi taşımazlar, bu yüzden açık artırmaya konamazlar ve [Nakliye Deposu](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)’nda değilse sıfırlamada silinirler.
+
 ## Sezon ödülü {#season-prize}
 
 Sezon ödülünün iki basamağı vardır. Onları sezonun **son üç gününde** (27. günden 29. güne), sıfırlamanın geri sayımı başlayana kadar toplarsın. 27. günden önce, gerekli günlere zaten sahip olsan bile sekme **Son üç günde açılır** der. Her basamak bir kez, istediğin sırayla toplanır.
@@ -98,6 +118,7 @@ Yeni bir sezon yeni bir takvimdir. [Sıfırlamada](/wiki/03-Mechanics/Wipe-Timel
 
 - **Kalır:** takvimin cephanesi ve roketleri, her tür için bir sınıra kadar, sıfırlamada kendiliğinden aktarılır ([Cephane ve roketler](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Booster’lar, kredi, Thulium, görünümler, teknolojiler (bir plan) ve konteynerler de kalır.
 - **Silinir:** elindeki diğer eşyalar (bildiğin bir planın yerine verilen Dark Matter Plate gibi), [Nakliye Deposu](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)’nda değilse sıfırlamada silinir.
+- **Seviye bonusu:** Dark Matter Plate, Void Plate, Revenant Ash ve Mite Swarm Core, Nakliye Deposu’nda değilse sıfırlamada silinir ([Seviye bonusu](#level-bonus)).
 - **Son dört gün (26’dan 29’a) yalnızca kalan hediyeler verir**, böylece son haftanın bir hediyesi sıfırlamada asla kaybolmaz.
 
 ## Geç katılanlar ve geç başlayan takvimler {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Yeni bir sezon yeni bir takvimdir. [Sıfırlamada](/wiki/03-Mechanics/Wipe-Timel
 - **Her gün giriş yapmam gerekir mi?** Hayır. Seri yok: atladığın bir gün sana o günün hediyesine mal olur, sandıklar ve sezon ödülü yalnızca kaç gün topladığını sayar.
 - **Premium bir şeyi değiştirir mi?** Hayır. Premium fazladan kutucuk ya da daha iyi hediye vermez, takvim de Premium günü vermez.
 - **Klana ihtiyacım var mı?** Hayır. Takvim klanların günlük hattıyla aynı günü kullanır ama yalnızca senindir.
-- **Seviye sınırı var mı?** Hayır. Her pilot 1. seviyeden itibaren toplayabilir.
+- **Seviye sınırı var mı?** Hayır. Her pilot 1. seviyeden itibaren toplayabilir. Yalnızca [seviye bonusu](#level-bonus) 12. seviyede başlar.
 - **Sıfırlamada ne olur?** Yeni bir takvim alırsın ve 0 günden yeniden başlarsın. Takvimin cephanesi ve roketleri sınırlarına kadar sıfırlamada aktarılır; diğer eşyalar Nakliye Deposu’nda değilse silinir, gerisi kalır ([Sıfırlama](#the-wipe)).
 
 ## Bilmekte fayda var {#good-to-know}

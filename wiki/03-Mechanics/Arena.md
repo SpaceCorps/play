@@ -67,6 +67,8 @@ A Training match opens with a **ready check** of about a minute, so a friend has
 
 Public matches (Competitive and the Arcade) are shown **live** by default. If the staff ever sees ghosting, one setting shows them a fixed number of seconds behind instead. **Tournament matches are always shown behind**, by the delay the tournament sets (a minute by default), and the watching screen counts down to the first picture. A match that runs on a regional server cannot be watched yet.
 
+**Between the games of a tournament series** you stay on the watching screen. A card tells you who won the game you just saw and the series score up to it, then the next game and when it starts, or what comes next: the winner's next pairing, that the loser drops to the lower bracket (in a double-elimination tournament) or is out, that a pilot did not show up, or who won the tournament. It never shows a result you have not yet seen on your own delayed screen. **Watch** follows the next game, **Back to the bracket** opens the tournament, and **Stop watching** takes you back.
+
 ## Reports and bans
 
 The **Report** button is on the result sheet and in every replay. You pick the pilot (never yourself), one of the reasons (**Cheating**, **Griefing**, **Abuse or harassment**, **Spam** or **Something else**) and may add one line. From a replay the report also notes the moment you were watching. An admin reads it together with the recording, and **a report never punishes anyone by itself**. You can report a pilot once for a match, and reports share their hourly limit with the chat's.

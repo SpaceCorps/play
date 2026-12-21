@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f8b8dc3bb2e9aac5 -->
+<!-- wiki-i18n source: 74bb4fdfd85c5479 -->
 <!-- wiki-i18n title: 솔로 게이트 -->
 # 솔로 게이트 {#solo-gates}
 
@@ -203,7 +203,7 @@ Chrono-Gate의 부품은 초기화 때 0으로 돌아가며 시즌마다 다시 
 
 ### 외계인 {#the-aliens}
 
-게이트에서 처치한 외계인은 어느 월드를 날든 Alpha에서의 수치로 지급합니다. 월드 배율, 부스터, 프리미엄 보너스는 영향을 주지 않습니다. 웨이브는 외계인에 대한 보상을 런마다 **한 번만** 지급하며, 몇 번을 떠났다 돌아와도 같습니다. 보상은 런의 각 구간이 끝날 때 지급됩니다. 떠날 때, 죽을 때, 목숨이 다할 때, 포기할 때, 클리어할 때입니다. 구간의 처치가 지급되지 않는 경우는 초기화와, 안에 있는 동안 서버가 재시작될 때뿐입니다(런은 열린 채로 남지만 그 구간의 처치는 사라집니다). 게이트에서의 처치는 **섹터를 지정하지 않는** [미션](/wiki/03-Mechanics/Quests.md#where-it-counts)(도전 과제 라인의 큰 사냥 등)에 처치하는 순간 집계됩니다(웨이브는 보상이 한 번만 지급되듯이 런마다 **한 번만** 집계됩니다). [초기화 포인트 마일스톤](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)이 있는 다섯 외계인(Seeker, Phantasm, Bulwark, Goombah, Crystalys)은 맵에서의 같은 처치와 마찬가지로 초기화 포인트에도 집계됩니다. 웨이브는 런마다 **한 번만** 집계되며, Boss Seeker, Seeker Slave, 게이트의 마지막 보스는 맵에서와 마찬가지로 이 다섯에 들지 않습니다. 그 밖의 어디에도 집계되지 않습니다. 처치 통계, 도전 과제 카운터, 킬 피드, 드론과 P.E.T.의 경험치 어디에도 들어가지 않습니다. 다만 처치가 지급하는 경험치와 명예는 클리어의 경험치·명예처럼 PvE 랭킹 포인트에 들어갑니다. 외계인의 전리품은 보상과 함께 바로 인벤토리로 들어옵니다.
+게이트에서 처치한 외계인은 어느 월드를 날든 Alpha에서의 수치로 지급합니다. 월드 배율, 부스터, 프리미엄 보너스는 영향을 주지 않습니다. 웨이브는 외계인에 대한 보상을 런마다 **한 번만** 지급하며, 몇 번을 떠났다 돌아와도 같습니다. 보상은 런의 각 구간이 끝날 때 지급됩니다. 떠날 때, 죽을 때, 목숨이 다할 때, 포기할 때, 클리어할 때입니다. 구간의 처치가 지급되지 않는 경우는 초기화와, 안에 있는 동안 서버가 재시작될 때뿐입니다(런은 열린 채로 남지만 그 구간의 처치는 사라집니다). 게이트에서의 처치는 **섹터를 지정하지 않는** [미션](/wiki/03-Mechanics/Quests.md#where-it-counts)(도전 과제 라인의 큰 사냥 등)에 처치하는 순간 집계됩니다(웨이브는 보상이 한 번만 지급되듯이 런마다 **한 번만** 집계됩니다). [초기화 포인트 마일스톤](/wiki/03-Mechanics/Wipe-Timeline.md#earning-wipe-points)이 있는 다섯 외계인(Seeker, Phantasm, Bulwark, Goombah, Crystalys)은 맵에서의 같은 처치와 마찬가지로 초기화 포인트에도 집계됩니다. 웨이브는 런마다 **한 번만** 집계되며, Boss Seeker, Seeker Slave, 게이트의 마지막 보스는 맵에서와 마찬가지로 이 다섯에 들지 않습니다. 게이트에서의 처치는 도전 과제 카운터, 킬 피드, 드론과 P.E.T.의 경험치에는 집계되지 않습니다. 반면 처치 통계와 PvE 랭킹 포인트에는 집계됩니다. 외계인은 저마다 자기 이름으로 집계되며(Boss Seeker와 Seeker Slave도 마찬가지입니다), 보상이 지급될 때 맵에서의 같은 외계인과 같은 포인트로 더해집니다. 웨이브는 런마다 **한 번만** 집계됩니다. 처치가 지급하는 경험치와 명예도 클리어의 경험치·명예처럼 포인트에 들어갑니다. Davidski's Nightmare의 Evil 함선과 게이트의 마지막 보스는 처치 포인트를 주지 않습니다. 외계인의 전리품은 보상과 함께 바로 인벤토리로 들어옵니다.
 
 <!-- solo-kills:begin -->
 <!-- Generated from server/Resources/SoloGates.json (and Rockets.json, SpecialItems.json, Containers.json, Achievements.json, Data/Seeds/aliens.json, client/locales/<language>/achievements.toml) by scripts/solo-gates-wiki.sh: don't edit by hand. -->

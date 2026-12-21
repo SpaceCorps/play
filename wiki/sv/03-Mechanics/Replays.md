@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Repriser -->
 # Repriser {#replays}
 
@@ -38,4 +38,4 @@ Personalen kan också **ta bort en inspelning** på begäran. Matchen stannar i 
 
 ## Turneringar {#tournaments}
 
-Inspelningarna av en turnerings spel **kopieras också för alltid**, vid sidan av de vanliga, så att ett avslutat event alltid kan ses igen.
+Inspelningarna av en turnerings spel **kopieras också för alltid**, vid sidan av de vanliga, så att ett avslutat event alltid kan ses igen. Öppna turneringen, tryck på **Spel** på en avslutad match och sedan på **Se repris**; ett spel som avgjorts utan match (ett uteblivande) har ingen inspelning, och en som fortfarande sparas säger **Inte klart än**.

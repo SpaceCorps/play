@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Tekrarlar -->
 # Tekrarlar {#replays}
 
@@ -38,4 +38,4 @@ Ekip ayrıca istek üzerine **bir kaydı kaldırabilir**. Maç listelerde kalır
 
 ## Turnuvalar {#tournaments}
 
-Bir turnuvanın oyunlarının kayıtları, sıradan olanlardan ayrı olarak **sonsuza dek de kopyalanır**, böylece bitmiş bir etkinlik her zaman yeniden izlenebilir.
+Bir turnuvanın oyunlarının kayıtları, sıradan olanlardan ayrı olarak **sonsuza dek de kopyalanır**, böylece bitmiş bir etkinlik her zaman yeniden izlenebilir. Turnuvayı aç, biten bir eşleşmede **Oyunlar**'a, sonra **Tekrarı izle**'ye bas; maç yapılmadan karara bağlanan bir oyunun (gelmeme) kaydı yoktur, hâlâ kaydedilen bir kayıt ise **Henüz hazır değil** der.

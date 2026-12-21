@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Passe de temporada -->
 # Passe de temporada {#season-pass}
 
@@ -72,9 +72,9 @@ Cada dia tem três missões, uma de cada grupo. A escolha do dia é a mesma para
 
 | Pista | Preço | Recompensas |
 | :--- | :--- | :--- |
-| **Pista grátis** | nenhum | munição, foguetes, créditos, tempo de booster e 6 Chroma Archives |
-| **Pista Hangar** | 250.000 de Thulium ou 1.000.000 de honra | 15 visuais e 15 Chroma Archives |
-| **Pista Nebulosa** | 250.000 de Thulium ou 1.000.000 de honra | 16 visuais e 14 Chroma Archives |
+| **Pista grátis** | nenhum | munição, foguetes, créditos, tempo de booster e 6 Chroma Archives, mais alguns itens Void |
+| **Pista Hangar** | 250.000 de Thulium ou 1.000.000 de honra | 15 visuais e 15 Chroma Archives, mais alguns itens Void |
+| **Pista Nebulosa** | 250.000 de Thulium ou 1.000.000 de honra | 16 visuais e 14 Chroma Archives, mais alguns itens Void |
 
 - Uma pista paga é comprada uma vez por temporada, com **uma** das duas moedas, nunca com dinheiro de verdade.
 - A honra gasta não reduz seus pontos de classificação.
@@ -101,7 +101,7 @@ Todos os 10 somam 1.875.000 de Thulium ou 7.500.000 de honra. Antes de pagar, o 
 
 ## Recompensas por nível {#rewards}
 
-As pistas pagas têm apenas visuais e Chroma Archives. Um traço é um espaço vazio.
+As pistas pagas têm visuais, Chroma Archives e, a partir do nível 11, alguns [itens Void](#void-items). Um traço é um espaço vazio.
 
 | Nível | Pista Nebulosa | Pista Hangar | Pista grátis |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ As pistas pagas têm apenas visuais e Chroma Archives. Um traço é um espaço v
 | 5 | Cor: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Cor: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h + Void Plate ×1 |
 | 9 | Cor: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Cor: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Cor: Sunset | Chroma Archive | 150.000 créditos |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Cor: Sunset | Chroma Archive + Void Plate ×1 | 150.000 créditos |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Cor: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
-| 19 | Cor: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Cor: Jade | Chroma Archive | 200.000 créditos |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Cor: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
+| 19 | Cor: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Cor: Jade | Chroma Archive + Void Plate ×1 | 200.000 créditos |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Cor: Teal | Chroma Archive | Experience Booster, 4 h |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Rastro: Twin | Chroma Archive | 300.000 créditos |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2.000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2.000 + Chroma Archive + Listener Shard ×1 |
+
+## Itens Void {#void-items}
+
+Cinco materiais raros do equipamento [Void-Forged](/wiki/06-Items/Resources.md#void-plate) são pagos junto com o visual ou o contêiner de um espaço, em todas as pistas. As pistas pagas começam no nível 11. No total, por pista:
+
+| Item | Pista grátis | Pista Hangar | Pista Nebulosa | Todas as pistas |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Dois dos quatro [contratos do Void](/wiki/03-Mechanics/Deep-Void.md) difíceis, Leviathan Hunt e False Lights, também pagam um Void Plate cada.
+- Nada disso pode ser vendido no Leilão.
+- São recursos: [O reset](#the-wipe) diz o que acontece com um que você resgatou.
 
 ## O reset {#the-wipe}
 
 O passe termina com a temporada. O que você alcançou nas suas pistas e não resgatou é enviado depois do reset, e uma linha no chat do Sistema avisa.
 
 O que você resgatou antes do reset é mantido como qualquer outra coisa do mesmo tipo: visuais, contêineres e tempo de booster ficam; munição, foguetes e créditos ficam até os [limites](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) e os [tetos](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) do reset. O que é enviado depois do reset soma por cima.
+
+**Os itens Void são recursos.** Um que você resgatou antes do reset fica solto, e o reset apaga os recursos soltos ([O que é zerado](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)) a menos que esteja no seu [Cache de Transporte](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) ou embutido em equipamento Eterno. Um que você não resgatou é enviado depois do reset, como o resto, e pertence à nova temporada.
 
 A nova temporada começa no nível 0, sem pistas compradas.
 
@@ -151,3 +169,4 @@ A nova temporada começa no nível 0, sem pistas compradas.
 - **Preciso das duas pistas pagas?** Não. Cada pista é comprada separadamente.
 - **E se eu entrar tarde?** As missões semanais e de temporada abertas antes continuam abertas até o fim da temporada.
 - **O Evento de inverno faz parte dele?** Não. O Evento de inverno tem sua própria trilha, preço e página.
+- **Posso vender os itens Void no Leilão?** Não. Nada do que um espaço ou um contrato dá é listado.

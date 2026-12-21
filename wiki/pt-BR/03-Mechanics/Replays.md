@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Replays -->
 # Replays
 
@@ -38,4 +38,4 @@ A equipe também pode **remover uma gravação** a pedido. A partida continua na
 
 ## Torneios {#tournaments}
 
-As gravações das partidas de um torneio também são **copiadas para sempre**, à parte das comuns, para que um evento encerrado possa sempre ser visto de novo.
+As gravações das partidas de um torneio também são **copiadas para sempre**, à parte das comuns, para que um evento encerrado possa sempre ser visto de novo. Abra o torneio, toque em **Partidas** em um confronto terminado e depois em **Assistir ao replay**; uma partida decidida sem jogar (uma ausência) não tem gravação, e uma ainda sendo salva diz **Ainda não está pronto**.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Pass de saison -->
 # Pass de saison {#season-pass}
 
@@ -72,9 +72,9 @@ Chaque jour a trois missions, une de chaque groupe. Le choix du jour est le mêm
 
 | Voie | Prix | Récompenses |
 | :--- | :--- | :--- |
-| **Voie gratuite** | aucun | munitions, roquettes, crédits, temps de booster et 6 Chroma Archives |
-| **Voie Hangar** | 250 000 de Thulium ou 1 000 000 d’honneur | 15 apparences et 15 Chroma Archives |
-| **Voie Nébuleuse** | 250 000 de Thulium ou 1 000 000 d’honneur | 16 apparences et 14 Chroma Archives |
+| **Voie gratuite** | aucun | munitions, roquettes, crédits, temps de booster et 6 Chroma Archives, plus quelques objets Void |
+| **Voie Hangar** | 250 000 de Thulium ou 1 000 000 d’honneur | 15 apparences et 15 Chroma Archives, plus quelques objets Void |
+| **Voie Nébuleuse** | 250 000 de Thulium ou 1 000 000 d’honneur | 16 apparences et 14 Chroma Archives, plus quelques objets Void |
 
 - Une voie payante s’achète une fois par saison, avec **une** des deux monnaies, jamais avec de l’argent réel.
 - L’honneur dépensé ne baisse pas vos points de classement.
@@ -101,7 +101,7 @@ Les 10 font 1 875 000 de Thulium ou 7 500 000 d’honneur. Avant le paiement
 
 ## Récompenses par niveau {#rewards}
 
-Les voies payantes ne contiennent que des apparences et des Chroma Archives. Un tiret est une case vide.
+Les voies payantes contiennent des apparences, des Chroma Archives et, dès le niveau 11, quelques [objets Void](#void-items). Un tiret est une case vide.
 
 | Niveau | Voie Nébuleuse | Voie Hangar | Voie gratuite |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ Les voies payantes ne contiennent que des apparences et des Chroma Archives. Un 
 | 5 | Couleur : Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin : Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Couleur : Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin : Company Supporter Paragon | Experience Booster, 2 h |
+| 8 | Chroma Archive | Skin : Company Supporter Paragon | Experience Booster, 2 h + Void Plate ×1 |
 | 9 | Couleur : Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura : Gravity Well | Chroma Archive |
 | 11 | Couleur : Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin : Company Supporter Storm | – |
-| 13 | Couleur : Sunset | Chroma Archive | 150 000 crédits |
-| 14 | Chroma Archive | Skin : Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura : Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin : Company Supporter Storm | Void Plate ×1 |
+| 13 | Couleur : Sunset | Chroma Archive + Void Plate ×1 | 150 000 crédits |
+| 14 | Chroma Archive + Void Plate ×1 | Skin : Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura : Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin : Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Couleur : Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin : Company Supporter Miyuki | Laser Damage Booster I, 1 h |
-| 19 | Couleur : Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura : Event Horizon | Chroma Archive |
-| 21 | Couleur : Jade | Chroma Archive | 200 000 crédits |
-| 22 | Chroma Archive | Skin : Nature White Paragon | – |
+| 17 | Couleur : Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin : Company Supporter Miyuki | Laser Damage Booster I, 1 h |
+| 19 | Couleur : Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura : Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Couleur : Jade | Chroma Archive + Void Plate ×1 | 200 000 crédits |
+| 22 | Chroma Archive + Void Plate ×1 | Skin : Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Couleur : Teal | Chroma Archive | Experience Booster, 4 h |
-| 24 | Chroma Archive | Skin : Nature White Miyuki | Ultra Core ×1 500 |
-| 25 | Aura : Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin : Nature White Storm | Lancet III ×150 |
-| 27 | Aura : Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin : Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin : Nature White Miyuki | Ultra Core ×1 500 + Void Plate ×1 |
+| 25 | Aura : Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin : Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura : Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin : Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Traînée : Twin | Chroma Archive | 300 000 crédits |
-| 30 | Aura : Singularity | Skin : Nature White Wraith | Experimental Fusion Core ×2 000 + Chroma Archive |
+| 30 | Aura : Singularity + Listener Shard ×1 | Skin : Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2 000 + Chroma Archive + Listener Shard ×1 |
+
+## Objets Void {#void-items}
+
+Cinq matériaux rares de l’équipement [Void-Forged](/wiki/06-Items/Resources.md#void-plate) sont versés avec l’apparence ou le conteneur d’une case, sur chaque voie. Les voies payantes commencent au niveau 11. Au total, par voie :
+
+| Objet | Voie gratuite | Voie Hangar | Voie Nébuleuse | Toutes les voies |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Deux des quatre [contrats du Void](/wiki/03-Mechanics/Deep-Void.md) difficiles, Leviathan Hunt et False Lights, versent aussi un Void Plate chacun.
+- Rien de tout cela ne peut être vendu aux Enchères.
+- Ce sont des ressources : [La réinitialisation](#the-wipe) dit ce qu’il advient d’un objet récupéré.
 
 ## La réinitialisation {#the-wipe}
 
 Le pass se termine avec la saison. Ce que vous avez atteint sur vos voies sans le récupérer vous est envoyé après la réinitialisation, et une ligne du chat Système le signale.
 
 Ce que vous avez récupéré avant la réinitialisation est gardé comme tout ce qui est du même type : les apparences, les conteneurs et le temps de booster restent ; les munitions, les roquettes et les crédits restent jusqu’aux [limites](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) et [plafonds](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) de la réinitialisation. Ce qui est envoyé après la réinitialisation s’ajoute en plus.
+
+**Les objets Void sont des ressources.** Un objet récupéré avant la réinitialisation est en vrac, et la réinitialisation supprime les ressources en vrac ([Ce qui est réinitialisé](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)) sauf s’il est dans votre [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) ou intégré à un équipement Éternel. Un objet que vous n’avez pas récupéré vous est envoyé après la réinitialisation, comme le reste, et appartient à la nouvelle saison.
 
 La nouvelle saison commence au niveau 0 sans voie achetée.
 
@@ -151,3 +169,4 @@ La nouvelle saison commence au niveau 0 sans voie achetée.
 - **Faut-il les deux voies payantes ?** Non. Chaque voie s’achète séparément.
 - **Et si j’arrive tard ?** Les missions hebdomadaires et de saison ouvertes plus tôt le restent jusqu’à la fin de la saison.
 - **L’Événement d’hiver en fait-il partie ?** Non. L’Événement d’hiver a son propre parcours, son prix et sa page.
+- **Puis-je vendre les objets Void aux Enchères ?** Non. Rien de ce que donne une case ou un contrat n’est jamais mis en vente.

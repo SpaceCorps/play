@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Tarif Kitabı -->
 # Tarif Kitabı ve Build’ler {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Hiçbir şey kaydedilmeden önce neyin içe aktarılacağını görürsün ve oy
 On beş build kullanıma hazırdır: oyunun üç aşaması, **Erken**, **Orta** ve **Geç**, her birinde beş tür. **Farm**, maliyetine göre en çok öldürmeyi sağlar, **Savunma** en büyük kalkana ve en hızlı yenilenmeye sahiptir, **Saldırı** en çok hasara ve kalkan delmeye, **Duruma göre** savaşlarını gizlenme, sıçrama ve hızla seçer, **Tank** ise gövde ve kalkan toplamı en yüksek olandır. Bir başlangıç build’i değiştirilemez: **Kopyasını düzenle** onu kendi taslağın olarak açar, **Build’lerime ekle** ise olduğu gibi saklar. Her satır Değerini birkaç karakterle gösterir, sen baktıkça tariflerden hesaplanır; istatistikleri ve maliyeti için bir başlangıç build’ini aç.
 
 PvP güncellemesi açıkken sayfaya üç şey daha eklenir. **Tak**, bir build’den sahip olduklarını uçurduğun gemiye takar: önce bir pencere nelerin takılacağını, nelerin çıkacağını, nelerin dışarıda kalacağını ve nelerin eksik olduğunu gösterir (fiyatı **Maliyet** kartındadır), gemini ancak onun düğmesi değiştirir. **Donanım olarak kaydet**, bir build’den sahip olduğun eşyaları donanım olarak saklar ve onları kilitler; hangardaki donanım çubuğunda **Build olarak dışa aktar** bir donanımı **Build’lerim**’e yazar. Her güç aralığında (erken, orta ve geç) bir başlangıç build’i **PvP başlangıcı** işaretini taşır: aralığının en yüksek Gücüne sahip olandır. Build dosyalarının bir ikinci sürümü vardır; mod, Demirhane kademesi, drone seviyesi, güçlendiriciler, evcil hayvan ve görünümü de taşır; ilk sürüm dosyalar yine açılır.
+
+**Build’lerim** içindeki bir build, bir **modül yerleşimi** de saklayabilir: geminin modüllerinin build’in gövde ailesinin ızgarasında nerede durduğu. **Izgaramdan al** şu an orada duran modülleri okur, **Yerleşimi kaldır** onları yeniden bırakır, **Tak** ise sahip olduğun modüllerle, boşta olanlarla ya da zaten o ızgarada olanlarla, onları eskiden durdukları yere geri koyar. Sahip olmadığın bir modül eksik olarak listelenir, henüz açmadığın bir hücre atlanır ve listelenir, yerleşimde adı geçmeyen modüller envantere döner; böylece sahip olduğun hiçbir şey kaybolmaz. Yerleşim bir build’in istatistiklerini ve gücünü değiştirmez, Antrenman ise kendi ızgaranla uçulur. Başlangıç build’lerinde yerleşim yoktur ve bir build’e başka gövde ailesinden bir gemi verirsen yerleşim kalkar.
 
 ### Düzenle {#edit}
 

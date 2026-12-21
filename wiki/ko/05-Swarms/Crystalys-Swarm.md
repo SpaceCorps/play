@@ -18,6 +18,7 @@ Crystalys 무리는 **Boss Crystalys**와 그 **Crystalys Guard**로 이루어�
 - **회복**: 리더로부터 600유닛 이내에 있는 Crystalys Guard는 한 마리마다 리더의 선체를 회복시킵니다(Alpha에서 초당 250 HP)
 - **리더 격파 후**: 리더가 격파되고 30초 뒤에 부하는 사라집니다. 단, 공격 중이면 남습니다
 - **복귀**: 리더가 격파되고 {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} 뒤, 같은 섹터에서
+- **다시 부르기**: [여행자 안내서](/wiki/03-Mechanics/Travelers-Guide.md)를 위해 5번 스캔하세요(Scanner II는 두 번으로 칩니다). 그다음 쓰러져 있는 동안 그 항목에서 다시 부를 수 있습니다. 호출 비용: 격납고의 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core와 750 Experimental Fusion Core, 그리고 Alpha 기준 391,500 크레딧과 783 Thulium(Beta는 2배, Gamma는 3배). 보스는 호출 1분 후에 당신의 월드 등급으로 도착하며, 이 섹터는 5분 동안 다시 호출할 수 없습니다. 아무도 건드리지 않은 보스는 10분 후에 떠나며 호출 비용은 돌려받습니다. 공격받았지만 아직 살아 있는 보스는 1시간 후에 떠나며 호출 비용은 돌려받지 못합니다.
 - **알림**: 해당 섹터의 파일럿에게 리더가 나타날 때와 격파될 때 알려 줍니다. 이 줄들은 시스템 줄입니다. 채팅의 **시스템** 탭에 읽지 않은 줄 수와 함께 표시되고, **전체** 탭이나 **지역** 탭에는 나오지 않습니다. 킬 피드에 처치 공로를 인정받은 파일럿의 이름이 나옵니다.
 
 <!-- crystalys-glance:end -->

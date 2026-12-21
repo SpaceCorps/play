@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Pase de temporada -->
 # Pase de temporada {#season-pass}
 
@@ -72,9 +72,9 @@ Cada día tiene tres misiones, una de cada grupo. La elegida del día es la mism
 
 | Carril | Precio | Recompensas |
 | :--- | :--- | :--- |
-| **Carril gratis** | ninguno | munición, cohetes, créditos, tiempo de potenciador y 6 Chroma Archives |
-| **Carril Hangar** | 250.000 de Thulium o 1.000.000 de honor | 15 aspectos y 15 Chroma Archives |
-| **Carril Nebulosa** | 250.000 de Thulium o 1.000.000 de honor | 16 aspectos y 14 Chroma Archives |
+| **Carril gratis** | ninguno | munición, cohetes, créditos, tiempo de potenciador y 6 Chroma Archives, más unos pocos objetos Void |
+| **Carril Hangar** | 250.000 de Thulium o 1.000.000 de honor | 15 aspectos y 15 Chroma Archives, más unos pocos objetos Void |
+| **Carril Nebulosa** | 250.000 de Thulium o 1.000.000 de honor | 16 aspectos y 14 Chroma Archives, más unos pocos objetos Void |
 
 - Un carril de pago se compra una vez por temporada, con **una** de las dos monedas, nunca con dinero real.
 - El honor que gastas no reduce tus puntos de clasificación.
@@ -101,7 +101,7 @@ Los 10 suman 1.875.000 de Thulium o 7.500.000 de honor. Antes de pagar, el pase 
 
 ## Recompensas por nivel {#rewards}
 
-Los carriles de pago solo contienen aspectos y Chroma Archives. Un guion es una casilla vacía.
+Los carriles de pago contienen aspectos, Chroma Archives y, desde el nivel 11, unos pocos [objetos Void](#void-items). Un guion es una casilla vacía.
 
 | Nivel | Carril Nebulosa | Carril Hangar | Carril gratis |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ Los carriles de pago solo contienen aspectos y Chroma Archives. Un guion es una 
 | 5 | Color: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Color: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h + Void Plate ×1 |
 | 9 | Color: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Color: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Color: Sunset | Chroma Archive | 150.000 créditos |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Color: Sunset | Chroma Archive + Void Plate ×1 | 150.000 créditos |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Color: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
-| 19 | Color: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Color: Jade | Chroma Archive | 200.000 créditos |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Color: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
+| 19 | Color: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Color: Jade | Chroma Archive + Void Plate ×1 | 200.000 créditos |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Color: Teal | Chroma Archive | Experience Booster, 4 h |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Estela: Twin | Chroma Archive | 300.000 créditos |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2.000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2.000 + Chroma Archive + Listener Shard ×1 |
+
+## Objetos Void {#void-items}
+
+Cinco materiales raros del equipo [Void-Forged](/wiki/06-Items/Resources.md#void-plate) se pagan junto al aspecto o al contenedor de una casilla, en todos los carriles. Los carriles de pago empiezan en el nivel 11. En total, por carril:
+
+| Objeto | Carril gratis | Carril Hangar | Carril Nebulosa | Todos los carriles |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Dos de los cuatro [contratos del Void](/wiki/03-Mechanics/Deep-Void.md) difíciles, Leviathan Hunt y False Lights, pagan también un Void Plate cada uno.
+- Nada de esto se puede vender en la Subasta.
+- Son recursos: [El reinicio](#the-wipe) explica qué pasa con uno que reclamas.
 
 ## El reinicio {#the-wipe}
 
 El pase termina con la temporada. Lo que alcanzaste en tus carriles y no reclamaste se te envía después del reinicio, y una línea en el chat del sistema te lo dice.
 
 Lo que reclamaste antes del reinicio se conserva como cualquier otra cosa de su clase: los aspectos, los contenedores y el tiempo de potenciador se quedan; la munición, los cohetes y los créditos se quedan hasta los [límites](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) y [topes](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) del reinicio. Lo que se envía después del reinicio se suma por encima.
+
+**Los objetos Void son recursos.** Uno que reclamaste antes del reinicio está suelto, y el reinicio borra los recursos sueltos ([Qué se reinicia](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)) salvo que esté en tu [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) o integrado en equipo Eterno. Uno que no reclamaste se te envía después del reinicio, como el resto, y pertenece a la temporada nueva.
 
 La temporada nueva empieza en el nivel 0 sin carriles comprados.
 
@@ -151,3 +169,4 @@ La temporada nueva empieza en el nivel 0 sin carriles comprados.
 - **¿Necesito los dos carriles de pago?** No. Cada carril se compra por separado.
 - **¿Y si me uno tarde?** Las misiones semanales y de temporada que se abrieron antes siguen abiertas hasta el final de la temporada.
 - **¿Forma parte de él el Evento de invierno?** No. El Evento de invierno tiene su propio recorrido, precio y página.
+- **¿Puedo vender los objetos Void en la Subasta?** No. Nada de lo que da una casilla o un contrato se pone nunca a la venta.

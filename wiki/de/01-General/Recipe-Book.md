@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Rezeptbuch -->
 # Rezeptbuch und Builds {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Du siehst, was hereinkommt, bevor etwas gespeichert wird, und das Spiel sagt dir
 Fünfzehn Builds liegen bereit: drei Phasen des Spiels, **Früh**, **Mitte** und **Spät**, mit je fünf Arten. **Farmen** holt die meisten Abschüsse für das, was es kostet, **Verteidigung** hat den größten Schild und die schnellste Regeneration, **Angriff** den meisten Schaden und die meiste Durchschlagskraft, **Situativ** sucht sich seine Kämpfe mit Tarnung, Sprüngen und Tempo aus, und **Tank** hat Hülle und Schild zusammen am höchsten. Ein Starter-Build lässt sich nicht ändern: **Kopie bearbeiten** öffnet es als deinen eigenen Entwurf, und **Zu Meinen Builds** behält es, wie es ist. Jede Zeile zeigt ihren Wert in wenigen Zeichen, errechnet aus den Rezepten, während du hinsiehst; öffne einen Starter-Build für seine Werte und seine Kosten.
 
 Wenn das PvP-Update offen ist, kommen drei Dinge zur Seite hinzu. **Ausrüsten** setzt auf das Schiff, das du fliegst, was du von einem Build besitzt: Zuerst zeigt ein Fenster, was angebracht wird, was abgenommen wird, was draußen bleibt und was dir fehlt (der Preis steht in der **Kosten**-Karte); erst sein Knopf ändert dein Schiff. **Als Loadout speichern** behält die Gegenstände, die du von einem Build besitzt, als Loadout und sperrt sie, und in der Loadout-Leiste des Hangars schreibt **Als Build exportieren** ein Loadout in **Meine Builds**. In jeder Power-Klasse (früh, mittel und spät) trägt ein Starter-Build die Markierung **PvP-Start**: Er hat die meiste Power seiner Klasse. Build-Dateien haben eine zweite Version, die auch einen Modus, die Schmiedestufe, die Drohnenstufe, Booster, Haustier und Skin enthält; Dateien der ersten Version lassen sich weiter öffnen.
+
+Ein Build in **Meine Builds** kann auch ein **Modul-Layout** speichern: wo die Module deines Schiffs im Raster der Rumpffamilie des Builds sitzen. **Aus meinem Raster übernehmen** liest die Module, die dort jetzt sitzen, **Layout entfernen** verwirft sie wieder, und **Ausrüsten** setzt sie dorthin zurück, wo sie saßen, aus den Modulen, die du besitzt, lose oder schon in diesem Raster. Ein Modul, das du nicht hast, wird als fehlend aufgelistet, ein Feld, das du noch nicht freigeschaltet hast, wird übersprungen und aufgelistet, und Module, die das Layout nicht nennt, gehen zurück ins Inventar; so geht nichts verloren, was du besitzt. Das Layout ändert weder die Werte noch die Power eines Builds, und im Training fliegst du mit deinem eigenen Raster. Starter-Builds haben keines, und wenn du einem Build ein Schiff einer anderen Rumpffamilie gibst, entfällt es.
 
 ### Bearbeiten {#edit}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 77863cdb8082437f -->
+<!-- wiki-i18n source: bdb095311c6b540c -->
 <!-- wiki-i18n title: Formations -->
 # Formations de drones {#drone-formations}
 
@@ -17,7 +17,7 @@ Une **formation de drones** est une disposition que prennent vos drones autour d
 ## En une minute {#in-one-minute}
 
 - **L’obtenir.** Recherchez sa technologie au Centre de recherche (deux arbres, *Défense* et *Frappe et mobilité*), puis fabriquez-la à l’Assemblage contre du Thulium. La moins chère coûte 14 000 Thulium et 5 Dark Matter, la plus chère 92 000 Thulium et 20 Dark Matter. La boutique n’en vend aucune.
-- **La posséder.** Une formation ne se monte nulle part : un exemplaire dans votre inventaire suffit. Il vous faut au moins un drone, un Slave Drone ou un Master Drone, sinon aucune formation ne fonctionne.
+- **La posséder.** Une formation ne se monte nulle part : un exemplaire dans votre inventaire suffit. Il vous faut au moins un drone, un Slave Drone, un Master Drone ou un Abyssal Drone, sinon aucune formation ne fonctionne.
 - **La porter.** Faites-la glisser depuis la liste Formations de la barre rapide sur n’importe quel emplacement. Cliquez sur l’emplacement ou appuyez sur sa touche pour porter la formation. La liste contient aussi **Standard**, qui n’est aucune formation : faites-le glisser sur un emplacement et appuyez dessus pour n’en porter plus aucune. Vous pouvez changer une fois toutes les 2 secondes, dans une zone sûre aussi, et il n’y a pas de verrou de combat.
 - **La voir.** Chaque formation a sa propre forme, et vos drones la volent autour de votre vaisseau : un toit, un cœur, des ailes, une épée, une foreuse. Les autres pilotes la voient aussi. Voir [Comment ils volent](#how-they-fly).
 - **Choisir pour la minute qui vient.** Chaque formation fait payer ses bonus, donc aucune n’est la meilleure partout. Portez celle qui convient à ce que vous allez faire : chasser, un duel, tirer des roquettes ou fuir.
@@ -39,7 +39,7 @@ Une **formation de drones** est une disposition que prennent vos drones autour d
 - **Toutes les 2 secondes, partout.** Il n’y a ni verrou de combat ni délai de mise en place : les nouvelles valeurs s’appliquent aussitôt, dès la salve suivante, et les 2 secondes ne retardent que le changement suivant. Après un changement, vous attendez 2 secondes avant le suivant, en combat, en espace libre et dans une zone sûre. Le premier changement après le début d’un vol ou la réapparition se fait aussitôt et lance les 2 secondes.
 - **L’attente se voit.** Pendant les 2 secondes qui suivent un changement, chacun des autres emplacements de formation est assombri par un secteur sombre qui se retire et affiche les secondes restantes (1,8, 1,5, 0,4 …) ; chaque entrée de la liste Formations montre la même chose. Si vous appuyez trop tôt sur un emplacement, rien n’est envoyé : l’emplacement clignote en rouge, un son de refus discret retentit et une note dit « Formation prête dans 1,2 s ». Si vous maintenez la touche, les secondes changent dans cette même note. Avec **Réduire les animations**, les emplacements restent simplement assombris, avec des secondes entières et sans balayage. Si une demande arrive malgré tout trop tôt, sur une connexion lente, le chat dit « La formation pourra changer de nouveau dans 1,4 s. »
 - **Elle vous suit.** Le jeu retient la dernière formation que vous avez portée et la redemande au début d’un vol et à la réapparition. Cela compte comme votre premier changement : il se fait aussitôt et lance les 2 secondes, donc un changement manuel juste après doit les attendre. Un changement de configuration (touche `C` par défaut) la laisse en place, sans attente.
-- **Elle demande un drone.** Sans Slave Drone ni Master Drone dans votre flotte, la formation ne fait rien. Un seul suffit : le nombre de drones, leur niveau et ce qu’ils portent n’ont aucune importance.
+- **Elle demande un drone.** Sans Slave Drone, Master Drone ni Abyssal Drone dans votre flotte, la formation ne fait rien. Un seul suffit : le nombre de drones, leur niveau et ce qu’ils portent n’ont aucune importance.
 - **Les autres la voient.** Tout pilote qui voit votre vaisseau voit vos drones voler dans la forme de votre formation. Sélectionnez un pilote, et la fenêtre Cible affiche « Formation : » et son nom. Rien n’est partagé avec votre groupe.
 
 ## Comment ils volent {#how-they-fly}

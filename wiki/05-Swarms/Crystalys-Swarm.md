@@ -16,6 +16,7 @@ The Crystalys Swarm is a **Boss Crystalys** with its **Crystalys Guards**: the t
 - **Healing**: Each Crystalys Guard within 600 units of the leader heals its hull, 250 HP a second in Alpha
 - **Leader destroyed**: The followers leave 30 s after the leader is destroyed, unless they are attacking
 - **Comes back**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} after the leader is destroyed, in the same sector
+- **Calling it back**: Scan it 5 times for the [Traveler's Guide](/wiki/03-Mechanics/Travelers-Guide.md) (a Scanner II counts twice), then call it back from its entry there while it is dead. A call costs 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core and 750 Experimental Fusion Core from your hangar, and 391,500 Credits and 783 Thulium in Alpha (2 times as much in Beta, 3 times as much in Gamma). The boss arrives 1 min after the call, at the tier of your world, and the sector cannot be called again for 5 min. A boss nobody touches leaves after 10 min and the call is given back. One that was hit and is still alive leaves after 1 h, and the call is not given back.
 - **Announced**: The pilots of the sector are told when the leader appears and when it is destroyed. These are System lines: they show in the chat's **System** tab, with an unread count, and not in **Global** or **Local**. The kill feed names the pilot credited with the kill.
 
 <!-- crystalys-glance:end -->

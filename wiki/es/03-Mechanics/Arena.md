@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arena -->
 # La Arena {#the-arena}
 
@@ -66,6 +66,8 @@ Una partida de Entrenamiento se abre con una **comprobación de preparación** d
 **Ver en vivo** en la página de la Arena lista las partidas que puedes mirar, con la ronda, el marcador y cuántos las miran. Pulsa **Mirar** y el juego te pone en el mapa como espectador, con dos cámaras: **seguir** a un piloto (y al siguiente) o el **resumen**. **Dejar de mirar** te devuelve. No puedes mirar una partida en la que juegas, y una partida de Entrenamiento es privada para sus pilotos.
 
 Las partidas públicas (Competitivo y el Arcade) se muestran **en directo** de forma predeterminada. Si el personal llega a ver ghosting, un ajuste las muestra con unos segundos fijos de retraso. **Las partidas de torneo se muestran siempre con retraso**, el que fija el torneo (un minuto por defecto), y la pantalla de visionado cuenta hacia atrás hasta la primera imagen. Una partida que se juega en un servidor regional todavía no se puede mirar.
+
+**Entre las partidas de una serie de torneo** te quedas en la pantalla de visionado. Una tarjeta te dice quién ganó la partida que acabas de ver y cómo va la serie hasta ahí, luego la siguiente partida y cuándo empieza, o lo que viene después: el siguiente emparejamiento del ganador, que el perdedor baja al cuadro inferior (en un torneo de doble eliminación) o queda fuera, que un piloto no se presentó, o quién ganó el torneo. Nunca muestra un resultado que aún no hayas visto en tu pantalla con retraso. **Ver** sigue la siguiente partida, **Volver al cuadro** abre el torneo y **Dejar de mirar** te devuelve.
 
 ## Denuncias y bloqueos {#reports-and-bans}
 

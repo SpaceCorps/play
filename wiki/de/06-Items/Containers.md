@@ -43,9 +43,9 @@ Chroma Archives gibt es außerdem im [Saisonpass](/wiki/03-Mechanics/Season-Pass
 | Container | Was drin ist | Geeignet für | Schließt beim Wipe | Garantie | Seltenste Belohnung |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Probentresor (Specimen Vault)** | Ein bisschen von allem: Credits, Thulium, Munition, Raketen, Ausrüstung, Platten, Dark Matter, Booster und Farben | Jeder Pilot | Ab Saisontag 30 | Eine Belohnung der Stufe Selten oder besser innerhalb von 10 Öffnungen | 30 Day Premium Voucher: 0,020 % |
-| **Gießerei-Tiegel (Foundry Crucible)** | Munition, Raketen, Laser, Verstärker, Schildzellen, Schubdüsen und Ausrüstung sowie 5 Schiffe | Level 5 und höher | Ab Saisontag 30 | Eine Belohnung der Stufe Selten oder besser innerhalb von 8 Öffnungen | Schiff: Wraith; Rocket Launcher II: je 0,020 % |
+| **Gießerei-Tiegel (Foundry Crucible)** | Munition, Raketen, Laser, Verstärker, Schildzellen, Schubdüsen, Ausrüstung, Void Alloy sowie 5 Schiffe | Level 5 und höher | Ab Saisontag 30 | Eine Belohnung der Stufe Selten oder besser innerhalb von 8 Öffnungen | Schiff: Wraith; Rocket Launcher II; 20 × Void Alloy: je 0,020 % |
 | **Chroma-Archiv (Chroma Archive)** | Nur Looks: Skins, Farben, Triebwerksspuren und Auren | Jeder Pilot | Bleibt offen | Eine Belohnung der Stufe Episch oder besser innerhalb von 12 Öffnungen | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: je 0,286 % |
-| **Vermessungskanister (Survey Canister)** | Skylab-Erz, Platten, Dark Matter, Cluster Chunks und Thulium | Skylab-Kern 10 und höher | Ab Saisontag 30 | Eine Belohnung der Stufe Selten oder besser innerhalb von 8 Öffnungen | 32 × Dark Matter Plate; 50.000 Thulium: je 0,150 % |
+| **Vermessungskanister (Survey Canister)** | Skylab-Erz, Platten, Dark Matter, Materialien aus dem Deep Void, Cluster Chunks und Thulium | Skylab-Kern 10 und höher | Ab Saisontag 30 | Eine Belohnung der Stufe Selten oder besser innerhalb von 8 Öffnungen | 6 × Void Plate: 0,020 % |
 | **Reagenzgestell (Reagent Rack)** | Booster, EMP Charges, Energetic Walls und Munition | Level 4 und höher | Ab Saisontag 30 | Eine Belohnung der Stufe Selten oder besser innerhalb von 10 Öffnungen | 30 Day Premium Voucher: 0,020 % |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Die **Farbprobe** gibt eine Farbe, die du noch nicht besitzt. Besitzt du schon a
 | Ungewöhnlich | 30,000 % | 7 |
 | Selten | 16,000 % | 6 |
 | Episch | 6,500 % | 7 |
-| Mythisch | 2,200 % | 7 |
-| Legendär | 0,300 % | 3 |
+| Mythisch | 2,200 % | 8 |
+| Legendär | 0,300 % | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Die **Farbprobe** gibt eine Farbe, die du noch nicht besitzt. Besitzt du schon a
 | Episch | Schiff: Storm | 0,050 % |
 | Episch | Schiff: Ironclad | 0,050 % |
 | Episch | Laser Optics I | 0,400 % |
-| Mythisch | Helios Beam | 0,517 % |
-| Mythisch | **Eine Zelle oder Schubdüse der Stufe IV**: eines von 4, gleiche Chance: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604 % |
-| Mythisch | **Ein Verstärker der Stufe IV**: eines von 3, gleiche Chance: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414 % |
-| Mythisch | Cloaking CPU L | 0,345 % |
+| Mythisch | Helios Beam | 0,476 % |
+| Mythisch | **Eine Zelle oder Schubdüse der Stufe IV**: eines von 4, gleiche Chance: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,556 % |
+| Mythisch | **Ein Verstärker der Stufe IV**: eines von 3, gleiche Chance: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,381 % |
+| Mythisch | Cloaking CPU L | 0,317 % |
 | Mythisch | Schiff: Wraith | 0,020 % |
 | Mythisch | Laser Optics II | 0,150 % |
 | Mythisch | Auto-Rocket CPU | 0,150 % |
-| Legendär | **Helios-Waffenkammer**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140 % |
-| Legendär | 50.000 Thulium | 0,140 % |
+| Mythisch | 6 × Void Alloy | 0,150 % |
+| Legendär | **Helios-Waffenkammer**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,130 % |
+| Legendär | 50.000 Thulium | 0,130 % |
 | Legendär | Rocket Launcher II | 0,020 % |
+| Legendär | 20 × Void Alloy | 0,020 % |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ Das Chroma-Archiv zieht zuerst die Stufe und dann einen Look dieser Stufe, den d
 | Gewöhnlich | 45,000 % | 8 |
 | Ungewöhnlich | 30,000 % | 7 |
 | Selten | 16,000 % | 6 |
-| Episch | 6,500 % | 5 |
-| Mythisch | 2,200 % | 3 |
-| Legendär | 0,300 % | 2 |
+| Episch | 6,500 % | 7 |
+| Mythisch | 2,200 % | 4 |
+| Legendär | 0,300 % | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ Das Chroma-Archiv zieht zuerst die Stufe und dann einen Look dieser Stufe, den d
 | Selten | 1.230 × Orvium (ins Skylab) | 2,500 % |
 | Selten | 2 × Legendary Cluster Chunk | 1,500 % |
 | Selten | 3.500 Thulium | 3,000 % |
-| Episch | 45 × Dark Matter | 1,500 % |
-| Episch | 39 × Orvium Reinforced Plate | 1,200 % |
-| Episch | **Gemischte Plattenkiste**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,200 % |
-| Episch | 9.000 Thulium | 1,500 % |
-| Episch | 6 × Dark Matter Plate | 1,100 % |
-| Mythisch | 13 × Dark Matter Plate | 0,900 % |
-| Mythisch | 20.000 Thulium | 0,800 % |
-| Mythisch | 100 × Dark Matter | 0,500 % |
-| Legendär | 32 × Dark Matter Plate | 0,150 % |
-| Legendär | 50.000 Thulium | 0,150 % |
+| Episch | 45 × Dark Matter | 1,454 % |
+| Episch | 39 × Orvium Reinforced Plate | 1,163 % |
+| Episch | **Gemischte Plattenkiste**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,163 % |
+| Episch | 9.000 Thulium | 1,454 % |
+| Episch | 6 × Dark Matter Plate | 1,066 % |
+| Episch | 20 × Revenant Ash | 0,120 % |
+| Episch | 4 × Mite Swarm Core | 0,080 % |
+| Mythisch | 13 × Dark Matter Plate | 0,839 % |
+| Mythisch | 20.000 Thulium | 0,745 % |
+| Mythisch | 100 × Dark Matter | 0,466 % |
+| Mythisch | Void Plate | 0,150 % |
+| Legendär | 32 × Dark Matter Plate | 0,140 % |
+| Legendär | 50.000 Thulium | 0,140 % |
+| Legendär | 6 × Void Plate | 0,020 % |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ Jede Chance auf dieser Seite ist die Tabelle des Servers des Spiels. Wenn sich e
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Version der Tabelle**: 4
-- **Hash der Tabelle (erste 12 Zeichen)**: `b73bb815820e`
+- **Version der Tabelle**: 5
+- **Hash der Tabelle (erste 12 Zeichen)**: `cded91de37fe`
 
 Was sich geändert hat:
 
+- Version 5: Materialien aus dem Deep Void in zwei Containern. Vermessungskanister: Revenant Ash (20 für 120 Teile) und Mite Swarm Core (4 für 80 Teile) kommen in die Stufe Episch, ein Void Plate (150 Teile) in die Stufe Mythisch und ein Hort aus 6 Void Plate (20 Teile) in die Stufe Legendär. Gießerei-Tiegel: Void Alloy kommt in die Stufe Mythisch (6 für 150 Teile) und in die Stufe Legendär (20 für 20 Teile). Die Teile sind aus 100.000. Die übrigen Zeilen dieser Stufen haben die Teile der neuen Zeilen anteilig abgegeben (die Schiffe, Laser Optics I und II, die Auto-Rocket CPU und der Rocket Launcher II behielten ihre), daher hat sich keine Chance einer Stufe und keine Schiffschance geändert, und was ein Container im Durchschnitt auszahlt, bleibt innerhalb eines halben Prozents dessen, was er vorher auszahlte. Die Tabellen dieser Seite zeigen die Ziehung dieser Version ohne laufendes Event.
 - Version 4: Chroma-Archiv: sieben Winter-Looks (die Kollektionen Santa und Evergreen, die Farben Frost, Holly und Pine, die Triebwerksspur Candy und die Aura Flurry) können nur fallen, solange das Winter-Event läuft; ohne laufendes Event ist die Ziehung genau die Ziehung von Version 3, und jede Tabelle dieser Seite zeigt diese Ziehung. Solange das Event läuft, enthält die Stufe Ungewöhnlich 17 Looks statt 14, die Stufe Selten 10 statt 8 und die Stufe Episch 14 statt 12; jeder einzelne Look ist dadurch etwas seltener, die Chance der Stufen ändert sich nicht. Chroma-Archive aus den Aufträgen des Events sind dieselben Behälter wie alle anderen: Woher ein Behälter auch stammt, die Winter-Looks sind darin, solange das Event läuft.
 - Version 3: Neue Belohnungen. Gießerei-Tiegel: Laser Optics I (400 Teile), Laser Optics II (150), Auto-Rocket CPU (150) und Rocket Launcher II (20). Probentresor und Reagenzgestell: Zeilen mit Echo Shards, Lattice Shards und Heartshards sowie die Items 1 Day Premium Voucher, 7 Day Premium Voucher und 30 Day Premium Voucher (250, 60 und 20 Teile in jedem). Chroma-Archiv: Die vier Schwarzes-Loch-Auren kommen zu den mythischen Looks. Die Teile sind aus 100.000. Die übrigen Zeilen einer Stufe haben die Teile der neuen Zeilen anteilig abgegeben, daher hat sich keine Chance einer Stufe und keine Schiffschance geändert.
 - Version 2: Vermessungskanister: Die vier gewöhnlichen Stapel sind kleiner. Reinforced Hull Plate 1.300 auf 100, Ship Fragment 9.000 auf 1.000, Power Core 450 auf 20, Regular Cluster Chunk 4 auf 2. Keine Chance einer Belohnung oder einer Stufe hat sich geändert.

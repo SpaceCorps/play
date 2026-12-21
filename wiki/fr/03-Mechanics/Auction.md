@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Enchères -->
 # Enchères {#auction}
 
@@ -164,6 +164,8 @@ Un **ordre d’achat** est le Marché à l’envers. Au lieu d’attendre qu’u
 ## Limites {#limits}
 
 Chaque monnaie a sa propre limite quotidienne de ce que vous pouvez vendre et de ce que vous pouvez acheter, comptée sur les dernières 24 heures, et une limite de ce qui passe entre deux pilotes, pour qu’un second compte ne soit pas un moyen rapide de déplacer une fortune. Les crédits et le Thulium ne sont jamais additionnés : qui vend en Thulium use sa limite de Thulium, et rien d’autre. La fiche de vente vous avertit quand une vente dépasserait votre limite quotidienne de vente, et quand un achat dépasserait votre limite quotidienne d’achat, le Marché vous le dit et laisse **Acheter pour …** inactif. Les limites grandissent avec le niveau, et Premium n’en change aucune. Les lots gagnés ne comptent pas.
+
+La limite de vente est une **fenêtre glissante**, pas une remise à zéro à heure fixe : chaque vente compte pendant 24 heures à partir du moment où elle a lieu, puis sort du total, et seul son propre montant revient. L’Enchère te montre ce que tu en as utilisé : une pastille dans l’en-tête de la page, si la page est assez large (ce que tu as vendu et ta limite, pour la monnaie dont tu as utilisé le plus ; survole-la pour voir les deux monnaies et le moment où ta plus ancienne vente cesse de compter) et une carte en haut de la fiche de vente et de la vente à un ordre d’achat, pour la monnaie dans laquelle tu vends. Elle passe à l’orange dès 80 % de la limite et au rouge à la limite. Une annonce qui vaut plus que toute ta limite est refusée. Une annonce qui dépasserait la limite est permise, mais elle ne peut se vendre que lorsque les ventes plus anciennes cessent de compter, et le bouton **Vendre** d’une vente à un ordre d’achat attend quand la vente dépasserait la limite. Quelques sortes, la Laser Optics VI et le Rocket Launcher V, ne peuvent être vendues à aucun niveau : leur prix minimal dépasse ce que le niveau le plus haut peut vendre en un jour, ou ce qui peut passer entre deux pilotes. Elles restent dans la liste de la fiche de vente, grisées, avec la raison : « Aucun niveau ne peut le vendre ».
 
 Les roquettes d’une annonce, d’un lot que vous menez et de votre soute comptent toutes dans le maximum d’une roquette que vous pouvez emporter : une annonce ne permet pas d’emporter plus que ce qu’autorise la pile de la Boutique.
 

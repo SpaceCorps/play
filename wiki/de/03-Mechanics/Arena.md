@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arena -->
 # Die Arena {#the-arena}
 
@@ -66,6 +66,8 @@ Ein Trainingskampf beginnt mit einem **Bereitschaftscheck** von etwa einer Minut
 **Live zuschauen** auf der Arena-Seite listet die Kämpfe, die du ansehen darfst, mit Runde, Stand und der Zahl der Zuschauer. Drücke **Zuschauen**, und das Spiel setzt dich als Zuschauer auf die Karte, mit zwei Kameras: einem Piloten **folgen** (und dem nächsten) oder die **Übersicht**. **Zuschauen beenden** bringt dich zurück. Einen Kampf, in dem du selbst spielst, kannst du nicht ansehen, und ein Trainingskampf ist privat für seine Piloten.
 
 Öffentliche Kämpfe (Wettkampf und Arcade) werden standardmäßig **live** gezeigt. Sollte das Team je Ghosting sehen, zeigt eine Einstellung sie stattdessen einige Sekunden verzögert. **Turnierkämpfe werden immer verzögert gezeigt**, um die Zeit, die das Turnier festlegt (standardmäßig eine Minute), und der Zuschauerbildschirm zählt bis zum ersten Bild herunter. Ein Kampf, der auf einem regionalen Server läuft, lässt sich noch nicht ansehen.
+
+**Zwischen den Spielen einer Turnierserie** bleibst du auf dem Zuschauerbildschirm. Eine Karte sagt dir, wer das gerade gesehene Spiel gewonnen hat und wie die Serie bis dahin steht, dann das nächste Spiel und wann es beginnt, oder was als Nächstes kommt: die nächste Paarung des Siegers, dass der Verlierer in den unteren Turnierbaum fällt (bei doppeltem K.-o.-System) oder ausgeschieden ist, dass ein Pilot nicht erschienen ist oder wer das Turnier gewonnen hat. Sie zeigt nie ein Ergebnis, das du auf deinem verzögerten Bildschirm noch nicht gesehen hast. **Ansehen** folgt dem nächsten Spiel, **Zurück zum Turnierbaum** öffnet das Turnier, und **Zuschauen beenden** bringt dich zurück.
 
 ## Meldungen und Sperren {#reports-and-bans}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Inventario -->
 # Inventario y equipamiento {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Algunos objetos principales pueden «equipar» objetos secundarios de apoyo (lo 
 | **Escudo** | Célula de escudo | Aumenta la capacidad de escudo y la velocidad de recarga |
 | **Motor** | Propulsor | Aumenta la velocidad del motor y sus multiplicadores |
 | **Generador híbrido** | Célula de escudo O propulsor | Aumenta la capacidad de escudo, la velocidad de recarga o la velocidad |
-| **Dron** | Un láser o un escudo, en cada una de sus ranuras (un Master Drone tiene dos) | Un láser suma su daño a tu andanada; un escudo cuenta como uno en una ranura principal (el 100 % de sus estadísticas) |
+| **Dron** | Un láser o un escudo, en cada una de sus ranuras (un Master Drone tiene dos; un Abyssal Drone tiene una tercera, solo para un blindaje) | Un láser suma su daño a tu andanada; un escudo cuenta como uno en una ranura principal (el 100 % de sus estadísticas); un blindaje suma su casco a tu nave |
 
 ---
 
@@ -61,4 +61,4 @@ La munición láser es un recurso consumible.
 
 ## Candados y filtros {#padlocks-and-filters}
 
-Pasa el ratón sobre un objeto suelto y pulsa el botón del **candado** para bloquearlo: entonces no se puede vender, poner en la Subasta ni gastar hasta que quites el candado. Los objetos de un [equipamiento](/wiki/03-Mechanics/Loadouts.md) también están bloqueados, y una marca en la casilla dice por qué. La munición, los cohetes y los recursos vienen en pilas y no pueden llevar candado. Los chips **Todos**, **Bloqueados**, **En un equipamiento**, **Candado** y **Libres**, los menús de rareza y de nivel de forja, **Comparar** y los **Filtros** guardados acotan la lista.
+Pasa el ratón sobre un objeto suelto y pulsa el botón del **candado** para bloquearlo: entonces no se puede vender, poner en la Subasta ni gastar hasta que quites el candado. Los objetos de un [equipamiento](/wiki/03-Mechanics/Loadouts.md) también están bloqueados, y una marca en la casilla dice por qué. Una mejora de equipo en Ensamblaje sí puede gastar una pieza que solo está en equipamientos: pregunta antes y luego actualiza los equipamientos ([cómo](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). La munición, los cohetes y los recursos vienen en pilas y no pueden llevar candado. Los chips **Todos**, **Bloqueados**, **En un equipamiento**, **Candado** y **Libres**, los menús de rareza y de nivel de forja, **Comparar** y los **Filtros** guardados acotan la lista.

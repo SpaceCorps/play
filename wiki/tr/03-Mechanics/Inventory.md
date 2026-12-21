@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Envanter -->
 # Envanter ve ekipman {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Bazı ana eşyalar, parametrelerini güçlendirmek için ikincil destek eşyalar
 | **Kalkan çekirdeği** | Kalkan hücresi | Kalkan kapasitesini ve dolum hızını artırır |
 | **Motor** | İtici | Motor hızını ve çarpanları artırır |
 | **Hibrit jeneratör** | Kalkan hücresi VEYA itici | Kalkan kapasitesini, dolum hızını veya hızı artırır |
-| **Dron** | Her yuvasında bir lazer veya kalkan (Master Drone eşyasında iki yuva vardır) | Lazer, hasarını salvona ekler; kalkan, çekirdek yuvasındaki gibi sayılır (değerlerinin %100’ü) |
+| **Dron** | Her yuvasında bir lazer veya kalkan (Master Drone eşyasında iki yuva vardır; Abyssal Drone eşyasında yalnızca gövde plakası alan üçüncü bir yuva daha vardır) | Lazer, hasarını salvona ekler; kalkan, çekirdek yuvasındaki gibi sayılır (değerlerinin %100’ü); gövde plakası, gövdesini gemine ekler |
 
 ---
 
@@ -61,4 +61,4 @@ Lazer cephanesi tüketilen bir kaynaktır.
 
 ## Asma kilitler ve süzgeçler {#padlocks-and-filters}
 
-Tek bir eşyanın üzerine gel ve kilitlemek için **asma kilit** düğmesine bas: asma kilidi çıkarana kadar satılamaz, Açık Artırma'da listelenemez ya da harcanamaz. Bir [donanımın](/wiki/03-Mechanics/Loadouts.md) eşyaları da kilitlidir ve karodaki bir işaret nedenini söyler. Cephane, roketler ve kaynaklar yığınlar halinde gelir ve asma kilitlenemez. **Hepsi**, **Kilitli**, **Donanımda**, **Asma kilit** ve **Serbest** çipleri, nadirlik ve dövme seviyesi menüleri, **Karşılaştır** ve kayıtlı **Süzgeçler** listeyi daraltır.
+Tek bir eşyanın üzerine gel ve kilitlemek için **asma kilit** düğmesine bas: asma kilidi çıkarana kadar satılamaz, Açık Artırma'da listelenemez ya da harcanamaz. Bir [donanımın](/wiki/03-Mechanics/Loadouts.md) eşyaları da kilitlidir ve karodaki bir işaret nedenini söyler. Montaj’daki bir ekipman yükseltmesi, yalnızca donanımlarda bulunan bir parçayı yine de harcayabilir: önce sorar, sonra donanımları günceller ([nasıl](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Cephane, roketler ve kaynaklar yığınlar halinde gelir ve asma kilitlenemez. **Hepsi**, **Kilitli**, **Donanımda**, **Asma kilit** ve **Serbest** çipleri, nadirlik ve dövme seviyesi menüleri, **Karşılaştır** ve kayıtlı **Süzgeçler** listeyi daraltır.

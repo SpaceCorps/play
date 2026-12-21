@@ -20,6 +20,7 @@ Tesseract 虫群是一艘巨大的母舰 **Tesseract**，以及它在被击中�
 - **追猎者**：每个 Facet 都在头领周围、距头领 3,600 单位以内自行飞行，不追击任何人。只要击中过头领的飞行员进入射程，它就向其中最近的一个开火。没有目标时，它会继续绕着头领飞行，并在最后一次命中后 20 秒 离去
 - **头领被击毁后**：头领被击毁后 1 分钟，随从会离开，即使它们正在攻击
 - **回归**：头领 被击毁 {{guide:vitals.respawn@Tesseract#1;Tesseract#2;Tesseract#3}} 后， 在同一星区
+- **召回**：先为 [旅行者指南](/wiki/03-Mechanics/Travelers-Guide.md) 扫描它 5 次（Scanner II 算两次），之后可在它死亡期间从该条目召回。一次召回需要从你的机库取出 6 Reinforced Hull Plate, 6 Velkonite Reinforced Plate, 2 Orvium Reinforced Plate, 3 Power Core, 2 Ancient Control Unit 和 14 Dark Matter，在 Alpha 还需 870,500 信用点和 1,741 Thulium（Beta 为 2 倍，Gamma 为 3 倍）。首领在呼叫 1 分钟 后到达，难度为你所在世界的等级；该星区在 5 分钟 内不能再次召回。无人触碰的首领会在 10 分钟 后离开，召回费用会退还。被击中且仍然存活的首领会在 1 小时 后离开，召回费用不退还。
 - **通知**：该星区的飞行员会被告知头领何时出现、何时被击毁。这些是系统行：它们显示在聊天的**系统**标签页中，带有未读计数，不会出现在**全球**或**本地**标签页里。击杀播报会写明获得这次击杀功劳的飞行员。
 
 <!-- tesseract-glance:end -->

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c4e4f347b545334 -->
+<!-- wiki-i18n source: dee0ce2c8bdb8204 -->
 <!-- wiki-i18n title: Arena -->
 # L’Arena {#the-arena}
 
@@ -66,6 +66,8 @@ Una partita di Addestramento si apre con un **controllo di prontezza** di circa 
 **Guarda dal vivo** nella pagina dell’Arena elenca le partite che puoi guardare, con il round, il punteggio e quanti guardano. Premi **Guarda** e il gioco ti mette sulla mappa come spettatore, con due telecamere: **segui** un pilota (e il successivo) o la **panoramica**. **Smetti di guardare** ti riporta indietro. Non puoi guardare una partita in cui giochi, e una partita di Addestramento è privata per i suoi piloti.
 
 Le partite pubbliche (Competitivo e Arcade) sono mostrate **dal vivo** per impostazione predefinita. Se lo staff dovesse notare ghosting, un’impostazione le mostra con un certo numero di secondi di ritardo. **Le partite dei tornei sono sempre mostrate in differita**, del ritardo che fissa il torneo (un minuto per impostazione predefinita), e la schermata di visione fa il conto alla rovescia fino alla prima immagine. Una partita che si gioca su un server regionale non si può ancora guardare.
+
+**Tra le partite di una serie di torneo** resti sulla schermata di visione. Una scheda ti dice chi ha vinto la partita appena vista e il punteggio della serie fino a lì, poi la partita successiva e quando inizia, oppure cosa viene dopo: il prossimo incontro del vincitore, che il perdente scende nel tabellone inferiore (in un torneo a doppia eliminazione) o è fuori, che un pilota non si è presentato, o chi ha vinto il torneo. Non mostra mai un risultato che non hai ancora visto sulla tua schermata in differita. **Guarda** segue la partita successiva, **Torna al tabellone** apre il torneo e **Smetti di guardare** ti riporta indietro.
 
 ## Segnalazioni e ban {#reports-and-bans}
 

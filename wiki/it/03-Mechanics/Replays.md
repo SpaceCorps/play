@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Replay -->
 # Replay {#replays}
 
@@ -38,4 +38,4 @@ Lo staff può anche **rimuovere una registrazione** su richiesta. La partita res
 
 ## Tornei {#tournaments}
 
-Le registrazioni delle partite di un torneo vengono anche **copiate per sempre**, a parte da quelle ordinarie, così un evento concluso può sempre essere rivisto.
+Le registrazioni delle partite di un torneo vengono anche **copiate per sempre**, a parte da quelle ordinarie, così un evento concluso può sempre essere rivisto. Apri il torneo, premi **Partite** su un incontro concluso e poi **Guarda il replay**; una partita decisa senza giocare (un’assenza) non ha registrazione, e una ancora in salvataggio dice **Non ancora pronto**.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9d59121510bbcdbd -->
+<!-- wiki-i18n source: affb26e14a27c045 -->
 <!-- wiki-i18n title: Kosmetik -->
 # Kosmetik {#cosmetics}
 
@@ -44,7 +44,7 @@ Skins hör till ditt **konto**, inte till ett skepp, och de finns kvar över [wi
 
 ## Drönarnas lackering {#drone-liveries}
 
-Varje kollektion har en lackering för dina drönare i samma färger, och en Master Drone bär den något ljusare än en Slave Drone. I hangarens vy Drönare låter rutan **Drönarnas lackering** dig välja **Som mitt skepp**, som tar lackeringen från ditt skepps skin, eller lackeringen från vilken kollektion som helst som du har en skin av. **Visa mina drönare** och **Visa fientliga drönare** i Inställningar › Gränssnitt avgör fortfarande vilka drönare du ser.
+Varje kollektion har en lackering för dina drönare i samma färger, och en Master Drone eller en Abyssal Drone bär den något ljusare än en Slave Drone. I hangarens vy Drönare låter rutan **Drönarnas lackering** dig välja **Som mitt skepp**, som tar lackeringen från ditt skepps skin, eller lackeringen från vilken kollektion som helst som du har en skin av. **Visa mina drönare** och **Visa fientliga drönare** i Inställningar › Gränssnitt avgör fortfarande vilka drönare du ser.
 
 ## Aura och avgasspår {#aura-and-exhaust}
 

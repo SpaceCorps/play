@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f9bed4ac4b891a06 -->
+<!-- wiki-i18n source: c2190dd82c13f841 -->
 <!-- wiki-i18n title: Inventarie -->
 # Inventarie och utrustning {#inventory-equipment}
 
@@ -48,7 +48,7 @@ Vissa primära föremål kan ”utrusta” sekundära stödföremål (kallas att
 | **Sköld** | Sköldcell | Ökar sköldkapaciteten och laddningstakten |
 | **Motor** | Styrraket | Ökar motorns fart och multiplikatorer |
 | **Hybridgenerator** | Sköldcell ELLER styrraket | Ökar sköldkapaciteten, laddningstakten eller farten |
-| **Drönare** | Laser eller sköld, i var och en av dess platser (en Master Drone har två) | En laser lägger sin skada till din salva; en sköld räknas som en i en kärnplats (100 % av sina grundvärden) |
+| **Drönare** | Laser eller sköld, i var och en av dess platser (en Master Drone har två; en Abyssal Drone har en tredje, bara för ett pansar) | En laser lägger sin skada till din salva; en sköld räknas som en i en kärnplats (100 % av sina grundvärden); ett pansar lägger sitt skrov till ditt skepp |
 
 ---
 
@@ -61,4 +61,4 @@ Laserammunition är en förbrukningsresurs.
 
 ## Hänglås och filter {#padlocks-and-filters}
 
-För musen över en enskild sak och tryck på knappen **hänglås** för att låsa den: den kan då inte säljas, läggas ut på Auktionen eller förbrukas förrän du tar bort hänglåset. Sakerna i en [utrustning](/wiki/03-Mechanics/Loadouts.md) är också låsta, och ett märke på rutan säger varför. Ammunition, raketer och resurser kommer i staplar och kan inte få hänglås. Brickorna **Alla**, **Låsta**, **I en utrustning**, **Hänglås** och **Fria**, menyerna för raritet och smidesnivå, **Jämför** och sparade **Filter** avgränsar listan.
+För musen över en enskild sak och tryck på knappen **hänglås** för att låsa den: den kan då inte säljas, läggas ut på Auktionen eller förbrukas förrän du tar bort hänglåset. Sakerna i en [utrustning](/wiki/03-Mechanics/Loadouts.md) är också låsta, och ett märke på rutan säger varför. En utrustningsuppgradering i Monteringen kan ändå förbruka en del som bara finns i utrustningar: den frågar först och uppdaterar sedan utrustningarna ([så går det till](/wiki/03-Mechanics/Loadouts.md#upgrading-a-piece-in-a-loadout)). Ammunition, raketer och resurser kommer i staplar och kan inte få hänglås. Brickorna **Alla**, **Låsta**, **I en utrustning**, **Hänglås** och **Fria**, menyerna för raritet och smidesnivå, **Jämför** och sparade **Filter** avgränsar listan.

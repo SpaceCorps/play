@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Receptkönyv -->
 # Receptkönyv és buildek {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Látod, mi érkezik, mielőtt bármi mentésre kerülne, és a játék pontosan 
 Tizenöt build áll készen: a játék három szakasza, **Korai**, **Közép** és **Késői**, mindegyikben öt fajtával. A **Farmolás** a költségéhez képest a legtöbb leszedést hozza, a **Védelem** a legnagyobb pajzzsal és a leggyorsabb regenerációval bír, a **Támadás** a legtöbb sebzéssel és áthatolással, a **Szituatív** az álcázással, ugrásokkal és sebességgel válogat a harcok között, a **Tank** pedig együtt a legnagyobb hajótesttel és pajzzsal rendelkezik. Egy kezdő build nem módosítható: a **Másolat szerkesztése** a saját vázlatodként nyitja meg, a **Hozzáadás a saját buildekhez** pedig úgy tartja meg, ahogy van. Minden sor néhány karakterben mutatja az Értékét, a receptekből számolva, miközben nézed; nyiss meg egy kezdő buildet az értékeiért és a költségéért.
 
 Amikor a PvP-frissítés nyitva van, három új dolog kerül az oldalra. A **Felszerelés** felteszi az éppen használt hajódra, ami megvan egy buildből: előbb egy ablak megmutatja, mi kerül fel, mi kerül le, mi marad kint és mi hiányzik (az árát a **Költség** kártyán látod), és csak a gombja változtatja meg a hajódat. A **Mentés felszerelésként** felszerelésként elmenti a buildből meglévő tárgyaidat, és zárolja őket; a hangár felszerelés-sávjában pedig az **Exportálás buildként** egy felszerelést ír a **Saját buildek** közé. Minden erősségi sávban (korai, közepes és késői) egy kezdő build kapja a **PvP kezdő** jelölést: ennek van a legtöbb Ereje a sávjában. A build-fájloknak van egy második verziójuk, amely módot, kovácsszintet, drónszintet, boostereket, kisállatot és kinézetet is hordoz; az első verziójú fájlok továbbra is megnyílnak.
+
+A **Saját buildek** egyik buildje **modulelrendezést** is megőrizhet: hol állnak a hajód moduljai a build hajócsaládjának rácsában. Az **Átvétel a rácsomból** beolvassa a modulokat, amelyek most ott állnak, az **Elrendezés törlése** elveti őket, a **Felszerelés** pedig visszateszi őket oda, ahol álltak, a tulajdonodban lévő modulokból, akár szabadok, akár már ebben a rácsban vannak. Amelyik modulod nincs, azt hiányzóként listázza, amelyik cellát még nem nyitottad meg, azt kihagyja és kilistázza, és amelyiket az elrendezés nem nevez meg, az visszakerül a készletbe, így semmi sem vész el abból, ami a tiéd. Az elrendezés nem változtat a build értékein és erején, a gyakorlás pedig a saját rácsoddal repül. A kezdő buildeknek nincs ilyenük, és ha a build hajóját másik hajócsalád hajójára cseréled, az elrendezés eltűnik.
 
 ### Szerkesztés {#edit}
 

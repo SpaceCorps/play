@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: Récompenses quotidiennes -->
 # Récompenses quotidiennes {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; récompense quotidienne; connexion quotidienne; calendrier; coffre; récompense de saison; plan; série -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; récompense quotidienne; connexion quotidienne; calendrier; coffre; récompense de saison; plan; série; level bonus; pilot level -->
 
 Chaque saison a un **calendrier de récompenses quotidiennes** : un cadeau pour chaque jour de la saison, toujours des munitions ou des roquettes. À la station, appuyez sur **Récupérer** et le cadeau du jour est à vous. Plus vous récupérez de jours, plus vous recevez : quatre **coffres** arrivent à 7, 14, 21 et 28 jours récupérés, et pendant les trois derniers jours de la saison vous pouvez prendre la **récompense de saison**. Un jour manqué vous coûte le cadeau de ce jour et rien d’autre. Le calendrier se trouve sur l’**Accueil** (la carte **Récompenses quotidiennes**) et sous **Pilote › Saison › Calendrier**.
 
@@ -13,6 +13,7 @@ Chaque saison a un **calendrier de récompenses quotidiennes** : un cadeau pour
 - **6 heures de délai de grâce.** Une case reste ouverte 6 heures après la fin de son jour.
 - **Pas de série.** Un jour manqué fait perdre la case de ce jour et rien d’autre. Ce qui compte, c’est le nombre de jours que vous avez récupérés, pas qu’ils se suivent.
 - **4 coffres**, à 7, 14, 21 et 28 jours récupérés.
+- **Un bonus de niveau.** À partir du niveau 12 de pilote, les coffres à 7, 14 et 21 jours et trois des contrats du Void ajoutent des Dark Matter Plates, des Void Plates et d’autres matériaux pour l’équipement Void-Forged ([Bonus de niveau](#level-bonus)).
 - **Une récompense de saison** pendant les trois derniers jours de la saison : un look souvenir à 10 jours récupérés et un plan de design de vaisseau à 20.
 - **Un nouveau calendrier à chaque réinitialisation.** Vous voyez chaque cadeau de la saison dès le jour 1.
 - **Munitions et roquettes.** Chaque cadeau quotidien est l’une des deux munitions laser les plus puissantes ou une roquette épique ([Les cadeaux](#the-gifts)). Les coffres et la récompense de saison sont à part.
@@ -71,6 +72,25 @@ Chaque coffre contient un **Specimen Vault**, le conteneur qui contient un peu d
 
 Si le jeu ne peut pas donner le conteneur, par exemple parce que les conteneurs ne sont pas activés, le coffre verse à la place un **lot** de crédits, de Thulium et d’un booster de valeur à peu près égale. Un coffre n’est jamais perdu, et vous ne recevez jamais les deux.
 
+## Bonus de niveau {#level-bonus}
+
+À partir du **niveau 12 de pilote**, les récompenses quotidiennes ajoutent des matériaux pour l’[équipement Void-Forged](/wiki/06-Items/Resources.md#void-plate), et plus votre niveau est haut, plus il y en a. En dessous du niveau 12, rien ne change. Ce qui compte, c’est votre niveau de pilote **au moment de la récupération** : un niveau atteint plus tard paie à partir de votre récupération suivante, et un coffre que vous avez déjà n’est pas payé une seconde fois.
+
+**Coffres.** Les coffres à 7, 14 et 21 jours contiennent ce qu’ils ont toujours contenu et, en plus, la ligne de votre niveau. Le coffre à 28 jours et les cases quotidiennes n’ont pas de bonus de niveau.
+
+| Niveau de pilote | 7 jours | 14 jours | 21 jours |
+| :--- | :--- | :--- | :--- |
+| 1 à 11 | rien de plus | rien de plus | rien de plus |
+| 12 à 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 à 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 à 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Contrats du Void.** Trois des quatorze [contrats du Void](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) ajoutent un bonus du même genre quand vous les réclamez : **Chasse aux Revenants** paie [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 dès le niveau 12, ×10 dès le niveau 14 et ×15 dès le niveau 17 ; **Balayage des Mites** paie [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 dès le niveau 12, ×2 dès le niveau 14 et ×3 dès le niveau 17 ; le contrat difficile **Chasse au Leviathan** paie [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 dès le niveau 14. Void Control affiche trois contrats par jour : ceux que vous pouvez réclamer changent donc d’un jour à l’autre. Les quêtes d’hiver n’ont pas de bonus de niveau.
+
+L’onglet Calendrier montre le bonus sous chaque coffre et Mission Control sur chaque contrat : en gris, avec le niveau requis, tant que vous ne l’avez pas atteint. Le survol montre tous les niveaux.
+
+Le bonus se compose d’objets ordinaires : ils ne portent pas l’étiquette **Vendable**, donc ils ne peuvent pas être mis en vente aux enchères, et la réinitialisation les supprime s’ils ne sont pas dans votre [Cache de transport](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Récompense de saison {#season-prize}
 
 La récompense de saison a deux paliers. Vous les récupérez pendant les **trois derniers jours** de la saison (jours 27 à 29), jusqu’au début du compte à rebours de la réinitialisation. Avant le jour 27, l’onglet indique **S’ouvre les trois derniers jours**, même si vous avez déjà les jours. Chaque palier se récupère une fois, dans l’ordre que vous voulez.
@@ -98,6 +118,7 @@ Une nouvelle saison, c’est un nouveau calendrier. À la [réinitialisation](/w
 
 - **Conservés :** les munitions et les roquettes du calendrier sont reportées d’elles-mêmes par la réinitialisation, jusqu’à une limite pour chaque type ([Munitions et roquettes](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Sont aussi conservés : boosters, crédits, Thulium, looks, technologies (un plan) et conteneurs.
 - **Supprimés :** tout autre objet que vous possédez, comme les Dark Matter Plates qui remplacent un plan que vous connaissez déjà, est supprimé par la réinitialisation s’il n’est pas dans votre [Cache de transport](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Bonus de niveau :** la réinitialisation supprime ses Dark Matter Plates, Void Plates, Revenant Ash et Mite Swarm Cores s’ils ne sont pas dans le Cache de transport ([Bonus de niveau](#level-bonus)).
 - **Les quatre derniers jours (26 à 29) ne donnent que des cadeaux conservés**, si bien qu’un cadeau de la dernière semaine n’est jamais perdu à cause de la réinitialisation.
 
 ## Arrivées tardives et calendriers tardifs {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@ Une nouvelle saison, c’est un nouveau calendrier. À la [réinitialisation](/w
 - **Dois-je me connecter tous les jours ?** Non. Il n’y a pas de série : un jour sauté vous coûte le cadeau de ce jour, et les coffres et la récompense de saison comptent seulement combien de jours vous avez récupérés.
 - **Premium change-t-il quelque chose ?** Non. Premium ne donne ni cases en plus ni meilleurs cadeaux, et le calendrier ne donne pas de jours Premium.
 - **Ai-je besoin d’un clan ?** Non. Le calendrier utilise le même jour que la ligne quotidienne des clans, mais il est à vous seul.
-- **Y a-t-il une limite de niveau ?** Non. Tout pilote peut récupérer, dès le niveau 1.
+- **Y a-t-il une limite de niveau ?** Non. Tout pilote peut récupérer, dès le niveau 1. Seul le [bonus de niveau](#level-bonus) commence au niveau 12.
 - **Que se passe-t-il à la réinitialisation ?** Vous recevez un nouveau calendrier et repartez à 0 jour. Les munitions et les roquettes du calendrier sont reportées, dans leurs limites ; tout autre objet est supprimé s’il n’est pas dans le Cache de transport, et le reste est conservé ([La réinitialisation](#the-wipe)).
 
 ## Bon à savoir {#good-to-know}

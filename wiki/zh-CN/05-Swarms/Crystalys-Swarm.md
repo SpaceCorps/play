@@ -18,6 +18,7 @@ Crystalys 虫群由一个 **Boss Crystalys** 和它的 **Crystalys Guard** 组�
 - **治疗**：距头领 600 单位以内的每个 Crystalys Guard 都会治疗它的船体，在 Alpha 中每秒 250 HP
 - **头领被击毁后**：头领被击毁后 30 秒，随从会离开，除非它们正在攻击
 - **回归**：头领 被击毁 {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} 后， 在同一星区
+- **召回**：先为 [旅行者指南](/wiki/03-Mechanics/Travelers-Guide.md) 扫描它 5 次（Scanner II 算两次），之后可在它死亡期间从该条目召回。一次召回需要从你的机库取出 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core 和 750 Experimental Fusion Core，在 Alpha 还需 391,500 信用点和 783 Thulium（Beta 为 2 倍，Gamma 为 3 倍）。首领在呼叫 1 分钟 后到达，难度为你所在世界的等级；该星区在 5 分钟 内不能再次召回。无人触碰的首领会在 10 分钟 后离开，召回费用会退还。被击中且仍然存活的首领会在 1 小时 后离开，召回费用不退还。
 - **通知**：该星区的飞行员会被告知头领何时出现、何时被击毁。这些是系统行：它们显示在聊天的**系统**标签页中，带有未读计数，不会出现在**全球**或**本地**标签页里。击杀播报会写明获得这次击杀功劳的飞行员。
 
 <!-- crystalys-glance:end -->

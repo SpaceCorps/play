@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7584df9f01f45c56 -->
+<!-- wiki-i18n source: 845b8be3ae0b697e -->
 <!-- wiki-i18n title: Equipamentos -->
 # Equipamentos {#loadouts}
 
@@ -7,7 +7,7 @@ Um **equipamento** é uma nave e **tudo o que está instalado nela**, salvo por 
 **Em um minuto**
 
 - Na página **Hangar**, a barra **Equipamentos** sob o quadro de naves salva a nave que você está vendo e aplica um já salvo.
-- Um item em um equipamento fica **bloqueado**: não pode ser vendido, anunciado no Leilão, gasto, perdido na forja nem fabricado em outra coisa. Qualquer item avulso também pode receber um **cadeado**.
+- Um item em um equipamento fica **bloqueado**: não pode ser vendido, anunciado no Leilão, entregue como doador de uma fusão da Forja nem excluído. A única coisa que ainda pode gastá-lo é uma **melhoria de equipamento na Montagem**: ela pergunta antes e depois os equipamentos recebem a peça melhorada. Qualquer item avulso também pode receber um **cadeado**, que recusa isso também.
 - **Aplicar** mostra primeiro o que mudaria. Só há um equipamento por vez em uma nave.
 - Em uma partida da [Arena](/wiki/03-Mechanics/Arena.md), sua configuração é **copiada** quando a partida abre, então nada dela pode ser perdido.
 
@@ -24,9 +24,18 @@ Um **equipamento** é uma nave e **tudo o que está instalado nela**, salvo por 
 
 Um item fica **bloqueado** enquanto está em **qualquer** equipamento ou sob um **cadeado**. O mesmo item pode estar em vários equipamentos e continua bloqueado até sair de todos. Uma marquinha no bloco dele diz por quê: **Com cadeado**, **Em um equipamento** ou os dois. O botão do cadeado aparece ao passar o mouse: colocar ou tirar. Munição, foguetes e recursos vêm em pilhas e não podem ter cadeado.
 
-A recusa é a mesma em todo lugar: *Esse item está bloqueado em um equipamento ou com um cadeado. Desbloqueie-o primeiro.* Ela vale para o Leilão, as fusões e melhorias da Forja, a fabricação e a exclusão do Hangar.
+A recusa é a mesma em todo lugar: *Esse item está bloqueado em um equipamento ou com um cadeado. Desbloqueie-o primeiro.* Ela vale para o Leilão, o doador de uma fusão da Forja, a exclusão do Hangar e todo uso de uma peça com **cadeado** (inclusive a melhoria de um drone). Subir de grau, ajustar, reorganizar e reparar na Forja mudam uma peça sem gastá-la, então nunca precisaram do desbloqueio.
 
 O inventário tem **chips** para filtrar por isso: **Todos**, **Bloqueados**, **Em um equipamento**, **Cadeado** e **Livres**. Também tem um menu de **raridade**, um menu de **nível de forja**, **Comparar** (escolha dois itens para vê-los lado a lado) e **Filtros**, combinações salvas desses ([Inventário e equipamento](/wiki/03-Mechanics/Inventory.md)).
+
+### Melhorar uma peça que está em um equipamento {#upgrading-a-piece-in-a-loadout}
+
+Uma melhoria de equipamento na Montagem ([Melhorias de módulos](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly): um Damage Amp III em um Damage Amp IV, um Starfire-III em um Helios Beam) gasta uma peça e cria uma nova. Quando a peça escolhida está em equipamentos, a Montagem **pergunta antes** e os nomeia (os cinco primeiros, depois “e mais N”). Se você disser que sim, o trabalho começa como sempre, com o mesmo preço e o mesmo tempo.
+
+- **Quando você coletar,** todo equipamento que tinha a peça antiga passa a ter a nova, no **mesmo espaço** da mesma configuração, com os **mesmos módulos** (um laser mantém os amplificadores salvos com ele). A peça nova fica bloqueada neles desde o instante em que existe.
+- **Enquanto o trabalho roda,** esses equipamentos não têm peça nesse espaço: ao aplicar um, a peça aparece como sumida. Eles guardam o lugar da peça nova e nada é marcado como perdido.
+- **Se você cancelar o trabalho,** a peça antiga volta e os equipamentos a acompanham. Um trabalho que ainda está na fila quando o reset chega é cancelado por ele do mesmo jeito.
+- **Continua recusado:** uma peça com **cadeado**, uma peça **usada em uma nave** (tire-a antes: a peça melhorada volta solta e o equipamento a coloca de novo quando você o aplica) e um laser, escudo, motor ou núcleo com módulos **realmente encaixados**. Um laser cujos amplificadores só estão salvos em um equipamento pode ser melhorado.
 
 ## Poder {#power}
 

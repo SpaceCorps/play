@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: シーズンパス -->
 # シーズンパス {#season-pass}
 
@@ -72,9 +72,9 @@
 
 | レーン | 価格 | 報酬 |
 | :--- | :--- | :--- |
-| **無料レーン** | なし | 弾薬、ロケット、クレジット、ブースター時間、Chroma Archive 6 個 |
-| **ハンガーレーン** | 250,000 Thulium または 1,000,000 名誉 | 外見 15 点と Chroma Archive 15 個 |
-| **ネビュラレーン** | 250,000 Thulium または 1,000,000 名誉 | 外見 16 点と Chroma Archive 14 個 |
+| **無料レーン** | なし | 弾薬、ロケット、クレジット、ブースター時間、Chroma Archive 6 個、さらに Void アイテム数点 |
+| **ハンガーレーン** | 250,000 Thulium または 1,000,000 名誉 | 外見 15 点と Chroma Archive 15 個、さらに Void アイテム数点 |
+| **ネビュラレーン** | 250,000 Thulium または 1,000,000 名誉 | 外見 16 点と Chroma Archive 14 個、さらに Void アイテム数点 |
 
 - 有料レーンはシーズンに 1 回、2 つの通貨の**どちらか一方**で購入します。現実のお金は使いません。
 - 使った名誉でランキングポイントは下がりません。
@@ -101,7 +101,7 @@
 
 ## レベルごとの報酬 {#rewards}
 
-有料レーンに入っているのは外見と Chroma Archive だけです。ダッシュは空のマスです。
+有料レーンに入っているのは外見と Chroma Archive、そしてレベル 11 からの少数の [Void アイテム](#void-items)です。ダッシュは空のマスです。
 
 | レベル | ネビュラレーン | ハンガーレーン | 無料レーン |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@
 | 5 | カラー：Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | スキン：Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | カラー：Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | スキン：Company Supporter Paragon | Experience Booster、2時間 |
+| 8 | Chroma Archive | スキン：Company Supporter Paragon | Experience Booster、2時間 + Void Plate ×1 |
 | 9 | カラー：Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | オーラ：Gravity Well | Chroma Archive |
 | 11 | カラー：Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | スキン：Company Supporter Storm | – |
-| 13 | カラー：Sunset | Chroma Archive | 150,000 クレジット |
-| 14 | Chroma Archive | スキン：Company Supporter Ironclad | Rivet III ×80 |
-| 15 | オーラ：Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | スキン：Company Supporter Storm | Void Plate ×1 |
+| 13 | カラー：Sunset | Chroma Archive + Void Plate ×1 | 150,000 クレジット |
+| 14 | Chroma Archive + Void Plate ×1 | スキン：Company Supporter Ironclad | Rivet III ×80 |
+| 15 | オーラ：Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | スキン：Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | カラー：Gold | Chroma Archive | – |
-| 18 | Chroma Archive | スキン：Company Supporter Miyuki | Laser Damage Booster I、1時間 |
-| 19 | カラー：Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | オーラ：Event Horizon | Chroma Archive |
-| 21 | カラー：Jade | Chroma Archive | 200,000 クレジット |
-| 22 | Chroma Archive | スキン：Nature White Paragon | – |
+| 17 | カラー：Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | スキン：Company Supporter Miyuki | Laser Damage Booster I、1時間 |
+| 19 | カラー：Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | オーラ：Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | カラー：Jade | Chroma Archive + Void Plate ×1 | 200,000 クレジット |
+| 22 | Chroma Archive + Void Plate ×1 | スキン：Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | カラー：Teal | Chroma Archive | Experience Booster、4時間 |
-| 24 | Chroma Archive | スキン：Nature White Miyuki | Ultra Core ×1,500 |
-| 25 | オーラ：Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | スキン：Nature White Storm | Lancet III ×150 |
-| 27 | オーラ：Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | スキン：Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | スキン：Nature White Miyuki | Ultra Core ×1,500 + Void Plate ×1 |
+| 25 | オーラ：Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | スキン：Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | オーラ：Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | スキン：Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | 排気：Twin | Chroma Archive | 300,000 クレジット |
-| 30 | オーラ：Singularity | スキン：Nature White Wraith | Experimental Fusion Core ×2,000 + Chroma Archive |
+| 30 | オーラ：Singularity + Listener Shard ×1 | スキン：Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2,000 + Chroma Archive + Listener Shard ×1 |
+
+## Void アイテム {#void-items}
+
+[Void-Forged](/wiki/06-Items/Resources.md#void-plate) 装備に使う 5 種のレアな素材が、マスの外見やコンテナと並んで、すべてのレーンで支払われます。有料レーンはレベル 11 から始まります。レーンごとの合計は次のとおりです。
+
+| アイテム | 無料レーン | ハンガーレーン | ネビュラレーン | 全レーン |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- 難しい [Void 契約](/wiki/03-Mechanics/Deep-Void.md) 4 種のうち、Leviathan Hunt と False Lights の 2 つも、Void Plate を 1 個ずつ支払います。
+- ここにあるものは、オークションで売ることはできません。
+- これらは素材です。受け取ったものがどうなるかは[ワイプ](#the-wipe)を参照してください。
 
 ## ワイプ {#the-wipe}
 
 パスはシーズンと一緒に終わります。自分のレーンで到達して未受け取りの報酬はワイプ後に送られ、システムチャットに表示されます。
 
 ワイプ前に受け取ったものは、同じ種類のほかのものと同じように扱われます。外見、コンテナ、ブースター時間は残ります。弾薬、ロケット、クレジットはワイプの[持ち越し上限](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)と[所持上限](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps)まで残ります。ワイプ後に送られる分は、その上限とは別に追加されます。
+
+**Void アイテムは素材です。** ワイプ前に受け取ったものは持ち物の中にそのまま残り、ワイプは持ち物の素材を削除します([リセットされるもの](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets))。ただし、[トランスポートキャッシュ](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)にあるか、エターナル装備に組み込まれているものは残ります。受け取っていないものは、ほかの報酬と同じくワイプ後に送られ、新しいシーズンのものになります。
 
 新しいシーズンはレベル 0、レーン未購入から始まります。
 
@@ -151,3 +169,4 @@
 - **有料レーンは両方必要ですか？** いいえ。レーンは別々に購入します。
 - **途中から参加した場合は？** 先に開いたウィークリーとシーズンのミッションは、シーズン終了まで開いたままです。
 - **ウィンターイベントも含まれますか？** いいえ。ウィンターイベントには専用の報酬枠、価格、ページがあります。
+- **Void アイテムをオークションで売れますか？** いいえ。マスや契約で得たものは、出品できません。

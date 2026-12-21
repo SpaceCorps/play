@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Blindagem de casco -->
 # Blindagem de casco {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; blindagem; slot de blindagem; placa de casco -->
 
-O estudo do enxame Dormant mostrou avanços na tecnologia de blindagem. Com ela, as naves podem melhorar o casco: a **blindagem de casco** é uma blindagem que se encaixa em um slot de placa de casco de uma nave e acrescenta pontos de casco. Não é o Hull Plating **Booster** da página [Boosters](/wiki/06-Items/Boosters.md), que é um bônus temporário.
+O estudo do enxame Dormant mostrou avanços na tecnologia de blindagem. Com ela, as naves podem melhorar o casco: a **blindagem de casco** é uma blindagem que se encaixa em um slot de placa de casco de uma nave (ou de um Abyssal Drone) e acrescenta pontos de casco. Não é o Hull Plating **Booster** da página [Boosters](/wiki/06-Items/Boosters.md), que é um bônus temporário.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ A [Forja](/wiki/06-Items/Forge.md) aceita todas as blindagens, e uma melhoria ma
 
 ## Slots de blindagem {#hull-plate-slots}
 
-A blindagem de casco só entra em **slots de blindagem**, um tipo de slot próprio que toda nave tem além dos slots de laser, gerador, extra, habilidade e drone. As naves que você fabrica na Montagem são as que mais têm: as quatro da tabela e a [Miyuki](/wiki/02-Ships/Miyuki.md), que tem de 5 a 9, um a mais a cada nível:
+A blindagem de casco só entra em **slots de blindagem**, um tipo de slot próprio que toda nave tem além dos slots de laser, gerador, extra, habilidade e drone (um Abyssal Drone também tem um, veja a lista abaixo). As naves que você fabrica na Montagem são as que mais têm: as quatro da tabela e a [Miyuki](/wiki/02-Ships/Miyuki.md), que tem de 5 a 9, um a mais a cada nível:
 
 | Nave | Slots de blindagem | Um conjunto completo de Hull Plating III soma |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ A blindagem de casco só entra em **slots de blindagem**, um tipo de slot própr
 - **Um tipo de nave, não uma nave só.** Os slots que você abriu para a Paragon estão abertos também em todos os designs da Paragon ([Designs de naves](/wiki/03-Mechanics/Ship-Designs.md)). Uma tecnologia é sua para sempre: o reset a mantém.
 - **As duas configurações os compartilham.** As blindagens pertencem à nave: trocar de configuração as deixa no lugar, e o hangar mostra as mesmas nas duas.
 - **Qualquer mistura.** Um slot aceita qualquer blindagem de casco, e duas iguais não são problema.
+- **Um drone também pode carregar uma.** Um [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) tem um terceiro slot, além dos dois para um laser ou um escudo, que aceita uma blindagem e mais nada. Ele não é um dos slots próprios da nave: não exige pesquisa, funciona em uma nave que não tem nenhum, e a blindagem soma o casco dela à nave em que o drone está equipado.
 - **A sua proporção de casco continua.** Encaixar ou tirar uma blindagem mantém a proporção de casco que você tem, então uma blindagem nunca cura você nem machuca você.
 - **Como todo equipamento**, as blindagens são encaixadas e tiradas no hangar, ou na janela dele a partir de uma zona segura, nunca em campo. Um slot que você não pesquisou recusa a blindagem.
 
@@ -60,7 +61,7 @@ No hangar, o cartão **Blindagem de casco** mostra os slots. Em um slot aberto v
 
 ## Como o casco se soma {#how-the-hull-adds-up}
 
-Uma blindagem soma o seu casco ao da própria nave, e o hangar e a janela da nave mostram o número maior. O casco da nave mais as suas blindagens passa então pelos multiplicadores de sempre: um [Hull Plating Booster](/wiki/06-Items/Boosters.md) e a [formação de drones](/wiki/03-Mechanics/Formations.md) que você usa. Um design que muda o casco (o BUCKY tem 25% a mais) muda o casco da própria nave, e as blindagens se somam por cima.
+Uma blindagem soma o seu casco ao da própria nave, e o hangar e a janela da nave mostram o número maior. O casco da nave mais as suas blindagens passa então pelos multiplicadores de sempre: um [Hull Plating Booster](/wiki/06-Items/Boosters.md) e a [formação de drones](/wiki/03-Mechanics/Formations.md) que você usa. Um design que muda o casco (o BUCKY tem 25% a mais) muda o casco da própria nave, e as blindagens se somam por cima. Uma blindagem no slot de um Abyssal Drone soma o casco dela do mesmo jeito, além das blindagens da própria nave.
 
 ## Hull Plating ou Hull Plating Booster? {#hull-plating-or-booster}
 

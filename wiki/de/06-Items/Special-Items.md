@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Spezialgegenstände -->
 # Spezialgegenstände {#special-items}
 
@@ -44,7 +44,7 @@ Schließt **einen Skylab-Ausbau sofort ab**: Wähle das Modul, das gerade ausgeb
 
 ### Schematics
 
-Nimmt **24 Stunden von der Forschung ab, die gerade läuft**. Fehlen **höchstens 24 Stunden**, wird die Forschung sofort **abgeschlossen**; fehlt mehr, verliert sie 24 Stunden und läuft weiter, und du kannst ein weiteres Schematics darauf anwenden. 220 der 247 Technologien des [Forschungszentrums](/wiki/03-Mechanics/Research.md) dauern höchstens 24 Stunden, ein Schematics schließt sie also von Anfang an ab. Die übrigen 27 dauern länger, bei den meisten 48 oder 72 Stunden und bei den Rocket Launchern III, IV und V 96, 168 und 240 Stunden, und brauchen 2 bis 10 Schematics.
+Nimmt **24 Stunden von der Forschung ab, die gerade läuft**. Fehlen **höchstens 24 Stunden**, wird die Forschung sofort **abgeschlossen**; fehlt mehr, verliert sie 24 Stunden und läuft weiter, und du kannst ein weiteres Schematics darauf anwenden. 220 der 248 Technologien des [Forschungszentrums](/wiki/03-Mechanics/Research.md) dauern höchstens 24 Stunden, ein Schematics schließt sie also von Anfang an ab. Die übrigen 28 dauern länger, bei den meisten 48 oder 72 Stunden und bei den Rocket Launchern III, IV und V 96, 168 und 240 Stunden, und brauchen 2 bis 10 Schematics.
 
 - **Stunden der Technologie, nicht der Uhr.** Die 24 Stunden sind die eigene Forschungszeit der Technologie, die auf ihrer Karte steht. Der Thulium-Boost lässt eine Forschung schneller laufen, ändert aber nicht, was ein Einsatz abzieht; deckt ein Boost das Ende der Forschung ab, spart ein Einsatz also weniger Wartezeit (bei doppelter Geschwindigkeit entspricht ein Tag Forschung 12 Stunden Wartezeit). Die Bestätigung nennt die Zeit, die der Timer danach zeigt.
 - **Die Forschung läuft weiter wie bisher.** Eine Forschung, die 24 Stunden verliert, behält ihren Platz: Der Boost läuft weiter, die Warteschlange bleibt unberührt, und dahinter startet nichts. Wartet eine Forschung auf Wissenschaft, wartet sie weiter: Schematics geben Zeit, keinen Treibstoff.
@@ -77,7 +77,7 @@ Hebt **ein Ausrüstungsstück um eine Schmiede-Stufe** an. Es **gelingt immer** 
 Überspringt **bis zu 30 Minuten** deiner **Produktionswarteschlange**: Die Warteschlange rückt um so viel Arbeit vor, der laufende Auftrag endet früher, und die Aufträge dahinter beginnen früher. Bleiben in der ganzen Warteschlange weniger als 30 Minuten, überspringt es, was da ist.
 
 - **Die Aufträge, die es beendet, lassen sich danach nicht mehr abbrechen.** Ein beendeter Auftrag lässt sich nicht abbrechen, nur abholen. Das Fenster listet diese Aufträge auf, bevor du bestätigst.
-- **Umbauten an Ort und Stelle** (eine Master Drone, ein Schiff, das zu einem [Design](/wiki/03-Mechanics/Ship-Designs.md) umgebaut wird), deren Zeit das Seal beendet, werden sofort abgeschlossen.
+- **Umbauten an Ort und Stelle** (eine Master Drone oder eine Abyssal Drone, ein Schiff, das zu einem [Design](/wiki/03-Mechanics/Ship-Designs.md) umgebaut wird), deren Zeit das Seal beendet, werden sofort abgeschlossen.
 - **Abbrechen erstattet weiter.** Einen Auftrag, der noch wartet und den du abbrichst, bekommst du wie bisher mit dem ganzen Beleg zurück; das Seal selbst bekommst du nicht zurück.
 - **Nur die Produktionswarteschlange.** Das Seal berührt weder die Aufträge der P.E.T.-Wiege noch Forschung, Skylab-Ausbauten oder eine Expedition.
 - **Abgelehnt** wird es, wenn in der Warteschlange nichts läuft oder wartet.

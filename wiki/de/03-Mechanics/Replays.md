@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Wiederholungen -->
 # Wiederholungen {#replays}
 
@@ -38,4 +38,4 @@ Das Team kann auf Wunsch auch **eine Aufzeichnung entfernen**. Der Kampf bleibt 
 
 ## Turniere {#tournaments}
 
-Aufzeichnungen der Spiele eines Turniers werden außerdem **dauerhaft kopiert**, getrennt von den gewöhnlichen, damit ein beendetes Event immer wieder angesehen werden kann.
+Aufzeichnungen der Spiele eines Turniers werden außerdem **dauerhaft kopiert**, getrennt von den gewöhnlichen, damit ein beendetes Event immer wieder angesehen werden kann. Öffne das Turnier, drücke bei einer beendeten Paarung auf **Spiele** und dann auf **Wiederholung ansehen**; ein Spiel, das ohne Match entschieden wurde (ein Nichterscheinen), hat keine Aufzeichnung, und eine, die noch gespeichert wird, sagt **Noch nicht bereit**.

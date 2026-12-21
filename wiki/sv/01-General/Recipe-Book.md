@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Receptbok -->
 # Receptbok och builds {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Du ser vad som kommer in innan något sparas, och spelet säger exakt vad det in
 Femton builds är redo att användas: tre faser i spelet, **Tidig**, **Mitten** och **Sen**, med fem slag i varje. **Farmning** ger flest nedskjutningar för vad den kostar, **Försvar** har den största skölden och den snabbaste regenereringen, **Anfall** mest skada och genomträngning, **Situationsstyrd** väljer sina strider med osynlighet, hopp och fart, och **Tank** har skrov och sköld tillsammans högst. En startbuild kan inte ändras: **Redigera en kopia** öppnar den som ditt eget utkast, och **Lägg till i Mina builds** behåller den som den är. Varje rad visar dess Värde i några få tecken, uträknat av recepten medan du tittar; öppna en startbuild för dess värden och dess kostnad.
 
 När PvP-uppdateringen är öppen tillkommer tre saker på sidan. **Utrusta** sätter det du äger av en build på skeppet du flyger: först visar ett fönster vad som sätts på, vad som tas av, vad som blir utanför och vad du saknar (priset står på kortet **Kostnad**), och först dess knapp ändrar ditt skepp. **Spara som utrustning** sparar de föremål du äger av en build som en utrustning och låser dem; och i utrustningsraden i hangaren skriver **Exportera som build** en utrustning till **Mina builds**. I varje styrkeklass (tidig, mellan och sen) bär en startbuild märket **PvP-start**: den har mest Styrka i sin klass. Buildfiler har en andra version som också bär ett läge, smedjenivån, dronnivån, boosters, husdjur och utseende; filer av den första versionen öppnas fortfarande.
+
+En build i **Mina builds** kan också spara en **modulplacering**: var skeppets moduler står i rutnätet för buildens skrovfamilj. **Ta från mitt rutnät** läser modulerna som står där nu, **Ta bort placering** kastar dem igen och **Utrusta** sätter tillbaka dem där de stod, med de moduler du äger, lösa eller redan i det rutnätet. En modul du inte har listas som saknad, en ruta du ännu inte har öppnat hoppas över och listas, och moduler som placeringen inte nämner går tillbaka till inventariet, så inget du äger går förlorat. Placeringen ändrar inte en builds värden eller styrka, och träningen flygs med ditt eget rutnät. Startbuilds har ingen, och ger du en build ett skepp av en annan skrovfamilj tas den bort.
 
 ### Redigera {#edit}
 

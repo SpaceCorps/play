@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f38290e67391f79 -->
+<!-- wiki-i18n source: 8ac9f19a5c053894 -->
 <!-- wiki-i18n title: Hajódizájnok -->
 # Hajódizájnok {#ship-designs}
 
@@ -68,7 +68,7 @@ Az átalakítandó hajó az, amelyet az adott fajtából birtokolsz (Paragon a T
 | **Protos** | 0 | 0 óra | 0 | 1 | 10 óra | 10 |
 | **Mind az öt** | 38 | 38 óra | 380 | 14 | 140 óra | 140 |
 
-Együtt 520 Dark Mattert kérnek, az összes többi technológia 1 189-én felül, a Skylab modulszintjei pedig további 115-öt kérnek: 1 824 a játék összes technológiájára.
+Együtt 520 Dark Mattert kérnek, az összes többi technológia 1 199-én felül, a Skylab modulszintjei pedig további 115-öt kérnek: 1 834 a játék összes technológiájára.
 
 ## Mi történik a hajóddal {#what-happens-to-your-ship}
 

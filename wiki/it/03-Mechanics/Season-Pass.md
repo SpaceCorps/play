@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: Pass stagionale -->
 # Pass stagionale {#season-pass}
 
@@ -72,9 +72,9 @@ Ogni giorno ha tre missioni, una per gruppo. La scelta del giorno è uguale per 
 
 | Corsia | Prezzo | Ricompense |
 | :--- | :--- | :--- |
-| **Corsia gratuita** | nessuno | munizioni, razzi, crediti, tempo di booster e 6 Chroma Archive |
-| **Corsia Hangar** | 250.000 di Thulium o 1.000.000 di onore | 15 look e 15 Chroma Archive |
-| **Corsia Nebulosa** | 250.000 di Thulium o 1.000.000 di onore | 16 look e 14 Chroma Archive |
+| **Corsia gratuita** | nessuno | munizioni, razzi, crediti, tempo di booster e 6 Chroma Archive, più qualche oggetto Void |
+| **Corsia Hangar** | 250.000 di Thulium o 1.000.000 di onore | 15 look e 15 Chroma Archive, più qualche oggetto Void |
+| **Corsia Nebulosa** | 250.000 di Thulium o 1.000.000 di onore | 16 look e 14 Chroma Archive, più qualche oggetto Void |
 
 - Una corsia a pagamento si compra una volta a stagione, con **una** delle due valute, mai con denaro vero.
 - L’onore speso non abbassa i tuoi punti classifica.
@@ -101,7 +101,7 @@ Tutti e 10 costano 1.875.000 di Thulium o 7.500.000 di onore. Prima di pagare, i
 
 ## Ricompense per livello {#rewards}
 
-Le corsie a pagamento contengono solo look e Chroma Archive. Un trattino è una casella vuota.
+Le corsie a pagamento contengono look, Chroma Archive e, dal livello 11, qualche [oggetto Void](#void-items). Un trattino è una casella vuota.
 
 | Livello | Corsia Nebulosa | Corsia Hangar | Corsia gratuita |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@ Le corsie a pagamento contengono solo look e Chroma Archive. Un trattino è una 
 | 5 | Colore: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | Skin: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | Colore: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h |
+| 8 | Chroma Archive | Skin: Company Supporter Paragon | Experience Booster, 2 h + Void Plate ×1 |
 | 9 | Colore: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | Aura: Gravity Well | Chroma Archive |
 | 11 | Colore: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | Skin: Company Supporter Storm | – |
-| 13 | Colore: Sunset | Chroma Archive | 150.000 crediti |
-| 14 | Chroma Archive | Skin: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | Aura: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | Skin: Company Supporter Storm | Void Plate ×1 |
+| 13 | Colore: Sunset | Chroma Archive + Void Plate ×1 | 150.000 crediti |
+| 14 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | Aura: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | Skin: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | Colore: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
-| 19 | Colore: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | Aura: Event Horizon | Chroma Archive |
-| 21 | Colore: Jade | Chroma Archive | 200.000 crediti |
-| 22 | Chroma Archive | Skin: Nature White Paragon | – |
+| 17 | Colore: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | Skin: Company Supporter Miyuki | Laser Damage Booster I, 1 h |
+| 19 | Colore: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | Aura: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | Colore: Jade | Chroma Archive + Void Plate ×1 | 200.000 crediti |
+| 22 | Chroma Archive + Void Plate ×1 | Skin: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | Colore: Teal | Chroma Archive | Experience Booster, 4 h |
-| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 |
-| 25 | Aura: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | Skin: Nature White Storm | Lancet III ×150 |
-| 27 | Aura: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | Skin: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | Skin: Nature White Miyuki | Ultra Core ×1.500 + Void Plate ×1 |
+| 25 | Aura: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | Skin: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | Aura: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | Skin: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | Scia: Twin | Chroma Archive | 300.000 crediti |
-| 30 | Aura: Singularity | Skin: Nature White Wraith | Experimental Fusion Core ×2.000 + Chroma Archive |
+| 30 | Aura: Singularity + Listener Shard ×1 | Skin: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2.000 + Chroma Archive + Listener Shard ×1 |
+
+## Oggetti Void {#void-items}
+
+Cinque materiali rari dell’equipaggiamento [Void-Forged](/wiki/06-Items/Resources.md#void-plate) arrivano insieme al look o al contenitore di una casella, su ogni corsia. Le corsie a pagamento iniziano al livello 11. In totale, per corsia:
+
+| Oggetto | Corsia gratuita | Corsia Hangar | Corsia Nebulosa | Tutte le corsie |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- Due dei quattro [contratti del Void](/wiki/03-Mechanics/Deep-Void.md) difficili, Leviathan Hunt e False Lights, pagano anche un Void Plate ciascuno.
+- Niente di tutto questo si può vendere all’Asta.
+- Sono risorse: [Il reset](#the-wipe) spiega cosa succede a uno che hai riscosso.
 
 ## Il reset {#the-wipe}
 
 Il pass finisce con la stagione. Ciò che hai raggiunto sulle tue corsie e non riscosso ti viene inviato dopo il reset, e una riga nella chat di Sistema te lo dice.
 
 Ciò che hai riscosso prima del reset si conserva come ogni altra cosa dello stesso tipo: look, contenitori e tempo di booster restano; munizioni, razzi e crediti restano fino ai [limiti](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets) e ai [tetti](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps) del reset. Ciò che viene inviato dopo il reset si aggiunge in più.
+
+**Gli oggetti Void sono risorse.** Uno che hai riscosso prima del reset è sfuso, e il reset elimina le risorse sfuse ([Cosa si azzera](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)) a meno che non sia nel tuo [Deposito di trasporto](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-) o integrato in un equipaggiamento Eterno. Uno che non hai riscosso ti viene inviato dopo il reset, come il resto, e appartiene alla nuova stagione.
 
 La nuova stagione parte dal livello 0 senza corsie comprate.
 
@@ -151,3 +169,4 @@ La nuova stagione parte dal livello 0 senza corsie comprate.
 - **Mi servono entrambe le corsie a pagamento?** No. Ogni corsia si compra a parte.
 - **E se arrivo tardi?** Le missioni settimanali e stagionali aperte prima restano aperte fino alla fine della stagione.
 - **L’Evento invernale ne fa parte?** No. L’Evento invernale ha il suo percorso, il suo prezzo e la sua pagina.
+- **Posso vendere gli oggetti Void all’Asta?** No. Nulla di ciò che dà una casella o un contratto viene mai messo in vendita.

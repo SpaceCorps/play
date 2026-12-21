@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f38290e67391f79 -->
+<!-- wiki-i18n source: 8ac9f19a5c053894 -->
 <!-- wiki-i18n title: Schiffsdesigns -->
 # Schiffsdesigns {#ship-designs}
 
@@ -68,7 +68,7 @@ Das Schiff, das umgebaut wird, ist das, das du von dieser Art besitzt (eine Para
 | **Protos** | 0 | 0 h | 0 | 1 | 10 h | 10 |
 | **Alle fünf** | 38 | 38 h | 380 | 14 | 140 h | 140 |
 
-Zusammen verlangen sie 520 Dark Matter zusätzlich zu den 1.189, die alle anderen Technologien verlangen, und die Modul-Level des Skylab verlangen 115 mehr: 1.824 für jede Technologie des Spiels.
+Zusammen verlangen sie 520 Dark Matter zusätzlich zu den 1.199, die alle anderen Technologien verlangen, und die Modul-Level des Skylab verlangen 115 mehr: 1.834 für jede Technologie des Spiels.
 
 ## Was mit deinem Schiff geschieht {#what-happens-to-your-ship}
 

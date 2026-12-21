@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 7d176f5e53e3c5d6 -->
+<!-- wiki-i18n source: acb87e6ec4c59306 -->
 <!-- wiki-i18n title: Ricettario -->
 # Ricettario e build {#recipe-book-and-builds}
 
@@ -75,6 +75,8 @@ Vedi ciò che entra prima che venga salvato qualcosa, e il gioco ti dice esattam
 Quindici build sono pronti all’uso: tre fasi del gioco, **Inizio**, **Metà** e **Fine**, con cinque generi in ciascuna. **Farming** ottiene più distruzioni per ciò che costa, **Difesa** ha lo scudo più grande e la rigenerazione più veloce, **Attacco** il danno e la penetrazione maggiori, **Situazionale** sceglie i suoi scontri con occultamento, salti e velocità, e **Tank** ha lo scafo e lo scudo più alti insieme. Un build iniziale non si può modificare: **Modifica una copia** lo apre come tua bozza, e **Aggiungi a I miei build** lo tiene così com’è. Ogni riga mostra il suo Valore in pochi caratteri, calcolato dalle ricette mentre guardi; apri un build iniziale per le sue statistiche e i suoi costi.
 
 Quando l’aggiornamento PvP è aperto, alla pagina si aggiungono tre cose. **Equipaggia** monta sulla nave che pilotiamo ciò che possiedi di un build: prima una scheda mostra cosa viene montato, cosa viene tolto, cosa resta fuori e cosa ti manca (il prezzo è nella scheda dei **Costi**), e solo il suo pulsante cambia la tua nave. **Salva come equipaggiamento** conserva come equipaggiamento gli oggetti che possiedi di un build, bloccandoli, e nella barra degli equipaggiamenti dell’hangar **Esporta come build** scrive un equipaggiamento in **I miei build**. In ogni fascia di potenza (iniziale, media e avanzata) un build iniziale porta il segno **Base PvP**: è quello con più Potenza della sua fascia. I file di build hanno una seconda versione che porta anche una modalità, il livello della Forgia, il livello dei droni, i booster, il cucciolo e l’aspetto; i file della prima versione si aprono ancora.
+
+Un build di **I miei build** può anche conservare una **disposizione dei moduli**: dove stanno i moduli della tua nave nella griglia della famiglia di scafo del build. **Prendi dalla mia griglia** legge i moduli che ci sono ora, **Rimuovi disposizione** li scarta e **Equipaggia** li rimette dove stavano, con i moduli che possiedi, sciolti o già in quella griglia. Un modulo che non hai viene elencato come mancante, una cella che non hai ancora aperto viene saltata ed elencata, e i moduli che la disposizione non nomina tornano nell’inventario, così non si perde nulla di ciò che possiedi. La disposizione non cambia le statistiche né la potenza di un build, e l’allenamento si vola con la tua griglia. I build iniziali non ne hanno, e dare a un build una nave di un’altra famiglia di scafo la rimuove.
 
 ### Modifica {#edit}
 

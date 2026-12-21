@@ -43,9 +43,9 @@ I Chroma Archive arrivano anche dal [Pass stagionale](/wiki/03-Mechanics/Season-
 | Contenitore | Cosa contiene | Adatto a | Chiude al reset | Garanzia | Premio più raro |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Caveau dei campioni (Specimen Vault)** | Un po’ di tutto: crediti, Thulium, munizioni, razzi, equipaggiamento, piastre, Dark Matter, booster e colori | Ogni pilota | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 10 aperture | 30 Day Premium Voucher: 0,020% |
-| **Crogiolo della fonderia (Foundry Crucible)** | Munizioni, razzi, laser, amp, celle scudo, propulsori ed equipaggiamento, e 5 navi | Livello 5 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | nave: Wraith; Rocket Launcher II: 0,020% ciascuno |
+| **Crogiolo della fonderia (Foundry Crucible)** | Munizioni, razzi, laser, amp, celle scudo, propulsori, equipaggiamento, Void Alloy e 5 navi | Livello 5 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | nave: Wraith; Rocket Launcher II; 20 × Void Alloy: 0,020% ciascuno |
 | **Archivio cromatico (Chroma Archive)** | Solo look: skin, colori, effetti della scia e aure | Ogni pilota | Resta aperto | Un premio di categoria Epico o migliore entro 12 aperture | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 0,286% ciascuno |
-| **Cilindro di rilevamento (Survey Canister)** | Minerale dello Skylab, piastre, Dark Matter, Cluster Chunks e Thulium | Nucleo 10 dello Skylab e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | 32 × Dark Matter Plate; 50.000 Thulium: 0,150% ciascuno |
+| **Cilindro di rilevamento (Survey Canister)** | Minerale dello Skylab, piastre, Dark Matter, materiali del Deep Void, Cluster Chunks e Thulium | Nucleo 10 dello Skylab e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 8 aperture | 6 × Void Plate: 0,020% |
 | **Rack dei reagenti (Reagent Rack)** | Booster, EMP Charges, Energetic Walls e munizioni | Livello 4 e oltre | Dal giorno 30 della stagione | Un premio di categoria Raro o migliore entro 10 aperture | 30 Day Premium Voucher: 0,020% |
 
 <!-- containers-glance:end -->
@@ -170,8 +170,8 @@ Il **Campione di colore** dà un colore che non possiedi ancora. Se possiedi gi�
 | Non comune | 30,000% | 7 |
 | Raro | 16,000% | 6 |
 | Epico | 6,500% | 7 |
-| Mitico | 2,200% | 7 |
-| Leggendario | 0,300% | 3 |
+| Mitico | 2,200% | 8 |
+| Leggendario | 0,300% | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -208,16 +208,18 @@ Il **Campione di colore** dà un colore che non possiedi ancora. Se possiedi gi�
 | Epico | nave: Storm | 0,050% |
 | Epico | nave: Ironclad | 0,050% |
 | Epico | Laser Optics I | 0,400% |
-| Mitico | Helios Beam | 0,517% |
-| Mitico | **Una cella o un propulsore di grado IV**: uno su 4, stessa probabilità: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,604% |
-| Mitico | **Un amp di grado IV**: uno su 3, stessa probabilità: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,414% |
-| Mitico | Cloaking CPU L | 0,345% |
+| Mitico | Helios Beam | 0,476% |
+| Mitico | **Una cella o un propulsore di grado IV**: uno su 4, stessa probabilità: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0,556% |
+| Mitico | **Un amp di grado IV**: uno su 3, stessa probabilità: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0,381% |
+| Mitico | Cloaking CPU L | 0,317% |
 | Mitico | nave: Wraith | 0,020% |
 | Mitico | Laser Optics II | 0,150% |
 | Mitico | Auto-Rocket CPU | 0,150% |
-| Leggendario | **Arsenale Helios**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,140% |
-| Leggendario | 50.000 Thulium | 0,140% |
+| Mitico | 6 × Void Alloy | 0,150% |
+| Leggendario | **Arsenale Helios**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0,130% |
+| Leggendario | 50.000 Thulium | 0,130% |
 | Leggendario | Rocket Launcher II | 0,020% |
+| Leggendario | 20 × Void Alloy | 0,020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -337,9 +339,9 @@ L’Archivio cromatico estrae prima la categoria e poi un look di quella categor
 | Comune | 45,000% | 8 |
 | Non comune | 30,000% | 7 |
 | Raro | 16,000% | 6 |
-| Epico | 6,500% | 5 |
-| Mitico | 2,200% | 3 |
-| Leggendario | 0,300% | 2 |
+| Epico | 6,500% | 7 |
+| Mitico | 2,200% | 4 |
+| Leggendario | 0,300% | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -371,16 +373,20 @@ L’Archivio cromatico estrae prima la categoria e poi un look di quella categor
 | Raro | 1.230 × Orvium (nello Skylab) | 2,500% |
 | Raro | 2 × Legendary Cluster Chunk | 1,500% |
 | Raro | 3.500 Thulium | 3,000% |
-| Epico | 45 × Dark Matter | 1,500% |
-| Epico | 39 × Orvium Reinforced Plate | 1,200% |
-| Epico | **Cassa di piastre miste**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,200% |
-| Epico | 9.000 Thulium | 1,500% |
-| Epico | 6 × Dark Matter Plate | 1,100% |
-| Mitico | 13 × Dark Matter Plate | 0,900% |
-| Mitico | 20.000 Thulium | 0,800% |
-| Mitico | 100 × Dark Matter | 0,500% |
-| Leggendario | 32 × Dark Matter Plate | 0,150% |
-| Leggendario | 50.000 Thulium | 0,150% |
+| Epico | 45 × Dark Matter | 1,454% |
+| Epico | 39 × Orvium Reinforced Plate | 1,163% |
+| Epico | **Cassa di piastre miste**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1,163% |
+| Epico | 9.000 Thulium | 1,454% |
+| Epico | 6 × Dark Matter Plate | 1,066% |
+| Epico | 20 × Revenant Ash | 0,120% |
+| Epico | 4 × Mite Swarm Core | 0,080% |
+| Mitico | 13 × Dark Matter Plate | 0,839% |
+| Mitico | 20.000 Thulium | 0,745% |
+| Mitico | 100 × Dark Matter | 0,466% |
+| Mitico | Void Plate | 0,150% |
+| Leggendario | 32 × Dark Matter Plate | 0,140% |
+| Leggendario | 50.000 Thulium | 0,140% |
+| Leggendario | 6 × Void Plate | 0,020% |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -610,11 +616,12 @@ Ogni probabilità di questa pagina è la tabella del server del gioco. Quando un
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Versione della tabella**: 4
-- **Hash della tabella (primi 12 caratteri)**: `b73bb815820e`
+- **Versione della tabella**: 5
+- **Hash della tabella (primi 12 caratteri)**: `cded91de37fe`
 
 Cosa è cambiato:
 
+- Versione 5: Materiali del Deep Void in due contenitori. Cilindro di rilevamento: Revenant Ash (20 per 120 parti) e Mite Swarm Core (4 per 80 parti) si aggiungono al grado Epico, un Void Plate (150 parti) al grado Mitico e un tesoro di 6 Void Plate (20 parti) al grado Leggendario. Crogiolo della fonderia: Void Alloy si aggiunge al grado Mitico (6 per 150 parti) e al grado Leggendario (20 per 20 parti). Le parti sono su 100.000. Le altre righe di quei gradi hanno ceduto, in proporzione, le parti prese dalle righe nuove (le navi, Laser Optics I e II, l'Auto-Rocket CPU e il Rocket Launcher II hanno tenuto le loro), quindi nessuna probabilità di grado e nessuna probabilità di nave è cambiata, e ciò che un contenitore paga in media resta entro mezzo punto percentuale di quanto pagava prima. Le tabelle di questa pagina sono l'estrazione di questa versione senza eventi in corso.
 - Versione 4: Archivio cromatico: sette look invernali (le collezioni Santa ed Evergreen, i colori Frost, Holly e Pine, l'effetto della scia Candy e l'aura Flurry) possono uscire solo mentre l'evento invernale è in corso; senza eventi in corso l'estrazione è esattamente quella della versione 3, e ogni tabella di questa pagina descrive quell'estrazione. Mentre l'evento è in corso, il grado Non comune contiene 17 look invece di 14, il grado Raro 10 invece di 8 e il grado Epico 14 invece di 12, quindi ciascuno è un po' più raro; la probabilità dei gradi non cambia. Gli Archivi cromatici delle missioni dell'evento sono gli stessi contenitori di tutti gli altri: qualunque sia la loro origine, i look invernali ci sono dentro finché l'evento è in corso.
 - Versione 3: Nuovi premi. Crogiolo della fonderia: Laser Optics I (400 parti), Laser Optics II (150), Auto-Rocket CPU (150) e Rocket Launcher II (20). Caveau dei campioni e Rack dei reagenti: righe di Echo Shard, Lattice Shard e Heartshard, e gli oggetti 1 Day Premium Voucher, 7 Day Premium Voucher e 30 Day Premium Voucher (250, 60 e 20 parti in ciascuno). Archivio cromatico: le quattro aure del buco nero si uniscono agli aspetti mitici. Le parti sono su 100.000. Le altre righe di una categoria hanno ceduto, in proporzione, le parti prese dalle righe nuove, quindi nessuna probabilità di categoria e nessuna probabilità di nave è cambiata.
 - Versione 2: Cilindro di rilevamento: le quattro scorte comuni sono più piccole. Reinforced Hull Plate da 1.300 a 100, Ship Fragment da 9.000 a 1.000, Power Core da 450 a 20, Regular Cluster Chunk da 4 a 2. Non è cambiata la probabilità di alcun premio né di alcuna categoria.

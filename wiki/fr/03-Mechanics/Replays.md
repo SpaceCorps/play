@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 30884dfe19a595b5 -->
+<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
 <!-- wiki-i18n title: Replays -->
 # Replays
 
@@ -38,4 +38,4 @@ L’équipe peut aussi **retirer un enregistrement** sur demande. Le match reste
 
 ## Tournois {#tournaments}
 
-Les enregistrements des parties d’un tournoi sont aussi **copiés définitivement**, à part des enregistrements ordinaires, afin qu’un événement terminé puisse toujours être revu.
+Les enregistrements des parties d’un tournoi sont aussi **copiés définitivement**, à part des enregistrements ordinaires, afin qu’un événement terminé puisse toujours être revu. Ouvrez le tournoi, appuyez sur **Parties** sur un affrontement terminé puis sur **Voir le replay** ; une partie décidée sans match (une absence) n’a pas d’enregistrement, et un enregistrement encore en cours de sauvegarde dit **Pas encore prêt**.

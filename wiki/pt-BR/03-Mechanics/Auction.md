@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 9c45f1e16ed8f12d -->
+<!-- wiki-i18n source: 8e8fb2568c9172f1 -->
 <!-- wiki-i18n title: Leilão -->
 # Leilão {#auction}
 
@@ -164,6 +164,8 @@ Uma **ordem de compra** é o Mercado de ponta-cabeça. Em vez de esperar que um 
 ## Limites {#limits}
 
 Cada moeda tem o seu próprio limite diário do que você pode vender e do que pode comprar, contado nas últimas 24 horas, e um limite do que passa entre dois pilotos, para que uma segunda conta não seja um jeito rápido de mover uma fortuna. Créditos e Thulium nunca são somados: quem vende por Thulium usa o seu limite de Thulium e mais nada. A folha de venda avisa quando uma venda passaria do seu limite diário de venda, e quando uma compra passaria do seu limite diário de compra, o Mercado avisa e deixa **Comprar por …** desativado. Os limites crescem com o nível, e o Premium não muda nenhum. O que você vence nos Lotes não conta.
+
+O limite de venda é uma **janela móvel**, não um reinício em hora fixa: cada venda conta por 24 horas a partir do momento em que acontece, depois sai do total, e só o seu próprio valor volta. O Leilão mostra quanto você usou: uma pílula no cabeçalho da página, se a página for larga o bastante (o que você vendeu e o seu limite, da moeda da qual usou mais; passe o mouse para ver as duas moedas e quando a sua venda mais antiga deixa de contar) e um cartão no alto da folha de venda e da venda a uma ordem de compra, da moeda em que você vende. Ele fica âmbar a partir de 80 % do limite e vermelho no limite. Um anúncio que vale mais que todo o seu limite é recusado. Um anúncio que passaria do limite é permitido, mas só pode vender quando as vendas mais antigas deixarem de contar, e o botão **Vender** de uma venda a uma ordem de compra espera quando a venda passaria do limite. Alguns tipos, a Laser Optics VI e o Rocket Launcher V, não podem ser vendidos em nível nenhum: o preço mínimo passa do máximo que o nível mais alto pode vender em um dia, ou do máximo que pode passar entre dois pilotos. Eles continuam na lista da folha de venda, em cinza, com o motivo: “Nenhum nível pode vender isto”.
 
 Os foguetes de um anúncio, de um lote que você lidera e do seu porão contam todos para o máximo de um foguete que você pode levar: um anúncio não serve para levar mais do que a pilha da Loja permite.
 

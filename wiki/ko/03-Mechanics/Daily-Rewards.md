@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: c65af1bdfba6d133 -->
+<!-- wiki-i18n source: 758c02ca7d3f150a -->
 <!-- wiki-i18n title: 일일 보상 -->
 # 일일 보상 {#daily-rewards}
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; 일일 보상; 일일 로그인; 출석; 출석 보상; 캘린더; 달력; 상자; 시즌 보상; 기념품; 설계도; 연속 -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; 일일 보상; 일일 로그인; 출석; 출석 보상; 캘린더; 달력; 상자; 시즌 보상; 기념품; 설계도; 연속; level bonus; pilot level -->
 
 시즌마다 **일일 보상 캘린더**가 있습니다. 시즌의 하루하루에 선물이 하나씩 준비되어 있으며, 선물은 늘 탄약이나 로켓입니다. 정거장에서 **수령**을 누르면 그날의 선물이 내 것이 됩니다. 수령한 날이 많을수록 더 많이 받습니다. 수령한 날이 7, 14, 21, 28일이 되면 **상자** 네 개가 도착하고, 시즌의 마지막 사흘 동안에는 **시즌 보상**을 받을 수 있습니다. 놓친 날은 그날의 선물만 잃을 뿐, 그 밖에는 아무것도 잃지 않습니다. 캘린더는 **홈**(**일일 보상** 카드)과 **파일럿 › 시즌 › 캘린더**에 있습니다.
 
@@ -13,6 +13,7 @@
 - **6시간의 유예 시간.** 타일은 그날이 끝난 뒤에도 6시간 동안 열려 있습니다.
 - **연속 기록은 없습니다.** 놓친 날은 그날의 타일만 잃을 뿐입니다. 중요한 것은 수령한 날의 수이고, 연속 여부는 상관없습니다.
 - **상자 4개**는 수령한 날이 7, 14, 21, 28일일 때 도착합니다.
+- **레벨 보너스.** 파일럿 레벨 12부터 수령 일수 7·14·21일의 상자와 Void 계약 3종에 Dark Matter Plate, Void Plate 등 Void-Forged 장비용 재료가 더해집니다([레벨 보너스](#level-bonus)).
 - **시즌 보상**은 시즌의 마지막 사흘 동안 받습니다. 수령한 날이 10일이면 기념품 외형, 20일이면 함선 디자인의 설계도입니다.
 - **초기화마다 새 캘린더.** 시즌의 모든 선물을 1일째부터 볼 수 있습니다.
 - **탄약과 로켓.** 일일 선물은 가장 강력한 레이저 탄약 두 종류 중 하나이거나 영웅 등급 로켓입니다([선물](#the-gifts)). 상자와 시즌 보상은 별개입니다.
@@ -71,6 +72,25 @@
 
 게임이 컨테이너를 줄 수 없을 때(예를 들어 컨테이너가 켜져 있지 않을 때)는 그 대신 크레딧, Thulium, 거의 같은 가치의 부스터로 이루어진 **묶음**이 지급됩니다. 상자가 사라지는 일은 없으며, 둘 다 받는 일도 없습니다.
 
+## 레벨 보너스 {#level-bonus}
+
+**파일럿 레벨 12**부터 일일 보상에 [Void-Forged 장비](/wiki/06-Items/Resources.md#void-plate)용 재료가 더해지며, 레벨이 높을수록 더 많습니다. 레벨 12 미만에서는 달라지는 것이 없습니다. 기준은 **수령하는 순간**의 파일럿 레벨입니다. 나중에 오른 레벨은 다음 수령부터 적용되고, 이미 받은 상자는 다시 지급되지 않습니다.
+
+**상자.** 7·14·21일의 상자는 원래 들어 있던 것에 더해 내 레벨의 한 줄이 붙습니다. 28일 상자와 매일의 타일에는 레벨 보너스가 없습니다.
+
+| 파일럿 레벨 | 7일 | 14일 | 21일 |
+| :--- | :--- | :--- | :--- |
+| 1~11 | 추가 없음 | 추가 없음 | 추가 없음 |
+| 12~13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14~16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17~21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void 계약.** 열네 가지 [Void 계약](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) 중 세 가지는 수령할 때 같은 종류의 보너스를 더해 줍니다. **Revenant 사냥**은 레벨 12부터 [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5, 레벨 14부터 ×10, 레벨 17부터 ×15를 줍니다. **Mite 소탕**은 레벨 12부터 [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1, 레벨 14부터 ×2, 레벨 17부터 ×3을 줍니다. 어려운 계약인 **Leviathan 사냥**은 레벨 14부터 [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1을 줍니다. Void Control은 하루에 계약 셋을 게시하므로, 이 중 어느 것을 수령할 수 있는지는 날마다 달라집니다. 겨울 퀘스트에는 레벨 보너스가 없습니다.
+
+캘린더 탭은 각 상자 아래에, Mission Control은 각 계약에 보너스를 보여 줍니다. 해당 레벨에 이를 때까지는 필요한 레벨과 함께 회색으로 표시됩니다. 마우스를 올리면 모든 레벨이 보입니다.
+
+보너스는 평범한 아이템입니다. **거래 가능** 표시가 붙지 않아 경매장에 올릴 수 없고, [수송 보관함](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)에 넣어 두지 않으면 초기화 때 삭제됩니다.
+
 ## 시즌 보상 {#season-prize}
 
 시즌 보상에는 두 단계가 있습니다. 시즌의 **마지막 사흘**(27일째부터 29일째) 동안, 초기화 카운트다운이 시작될 때까지 수령할 수 있습니다. 27일째 전에는 일수가 충분해도 탭에 **마지막 3일에 열립니다**라고 표시됩니다. 각 단계는 한 번씩, 어느 순서로든 수령합니다.
@@ -98,6 +118,7 @@
 
 - **유지됨:** 캘린더의 탄약과 로켓은 종류별 한도까지 초기화 때 자동으로 이월됩니다([탄약과 로켓](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). 부스터, 크레딧, Thulium, 외형, 기술(설계도), 컨테이너도 유지됩니다.
 - **삭제됨:** 그 밖에 가지고 있는 아이템(이미 아는 설계도 대신 받는 Dark Matter Plate 등)은 [수송 보관함](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)에 넣어 두지 않으면 초기화 때 삭제됩니다.
+- **레벨 보너스:** 그 Dark Matter Plate, Void Plate, Revenant Ash, Mite Swarm Core는 수송 보관함에 넣어 두지 않으면 초기화 때 삭제됩니다([레벨 보너스](#level-bonus)).
 - **마지막 나흘(26일째부터 29일째)에는 유지되는 선물만 나옵니다.** 그래서 마지막 주의 선물이 초기화로 사라지는 일은 없습니다.
 
 ## 늦은 합류와 늦게 시작하는 캘린더 {#late-joiners-and-late-calendars}
@@ -115,7 +136,7 @@
 - **매일 로그인해야 하나요?** 아니요. 연속 기록은 없습니다. 건너뛴 날은 그날의 선물만 잃을 뿐이고, 상자와 시즌 보상은 수령한 날의 수만 셉니다.
 - **프리미엄이면 달라지나요?** 아니요. 프리미엄은 타일을 더 주거나 더 좋은 선물을 주지 않으며, 캘린더도 프리미엄 일수를 주지 않습니다.
 - **클랜이 필요한가요?** 아니요. 캘린더는 클랜의 일일 라인과 같은 날을 쓰지만, 나만의 것입니다.
-- **레벨 제한이 있나요?** 아니요. 모든 파일럿이 레벨 1부터 수령할 수 있습니다.
+- **레벨 제한이 있나요?** 아니요. 모든 파일럿이 레벨 1부터 수령할 수 있습니다. 다만 [레벨 보너스](#level-bonus)만은 레벨 12부터 시작합니다.
 - **초기화 때는 어떻게 되나요?** 새 캘린더를 받고 0일부터 다시 시작합니다. 캘린더의 탄약과 로켓은 한도까지 초기화 때 이월되고, 그 밖의 아이템은 수송 보관함에 있지 않으면 삭제되며, 나머지는 유지됩니다([초기화](#the-wipe)).
 
 ## 알아 두면 좋은 점 {#good-to-know}

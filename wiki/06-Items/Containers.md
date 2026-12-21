@@ -41,9 +41,9 @@ Chroma Archives also come from the [Season Pass](/wiki/03-Mechanics/Season-Pass.
 | Container | What it holds | Suits | Closes at the wipe | Guarantee | Rarest prize |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Specimen Vault** | A little of everything: Credits, Thulium, ammunition, rockets, gear, plates, Dark Matter, boosters and colours | Any pilot | From season day 30 | Prize of grade Rare or better within 10 openings | 30 Day Premium Voucher: 0.020% |
-| **Foundry Crucible** | Ammunition, rockets, lasers, amps, shield cells, thrusters and gear, and 5 ships | Level 5 and up | From season day 30 | Prize of grade Rare or better within 8 openings | the Wraith (a ship); Rocket Launcher II: 0.020% each |
+| **Foundry Crucible** | Ammunition, rockets, lasers, amps, shield cells, thrusters, gear, Void Alloy and 5 ships | Level 5 and up | From season day 30 | Prize of grade Rare or better within 8 openings | the Wraith (a ship); Rocket Launcher II; 20 × Void Alloy: 0.020% each |
 | **Chroma Archive** | Looks only: skins, colours, exhaust effects and auras | Any pilot | It stays open | Prize of grade Epic or better within 12 openings | Crystal Ice; Comet; Halo; Event Horizon; Accretion; Gravity Well; Singularity: 0.286% each |
-| **Survey Canister** | Skylab ore, plates, Dark Matter, Cluster Chunks and Thulium | Skylab Core 10 and up | From season day 30 | Prize of grade Rare or better within 8 openings | 32 × Dark Matter Plate; 50,000 Thulium: 0.150% each |
+| **Survey Canister** | Skylab ore, plates, Dark Matter, Deep Void materials, Cluster Chunks and Thulium | Skylab Core 10 and up | From season day 30 | Prize of grade Rare or better within 8 openings | 6 × Void Plate: 0.020% |
 | **Reagent Rack** | Boosters, EMP Charges, Energetic Walls and ammunition | Level 4 and up | From season day 30 | Prize of grade Rare or better within 10 openings | 30 Day Premium Voucher: 0.020% |
 
 <!-- containers-glance:end -->
@@ -168,8 +168,8 @@ The **Colour sample** gives a colour you do not own yet. If you already own ever
 | Uncommon | 30.000% | 7 |
 | Rare | 16.000% | 6 |
 | Epic | 6.500% | 7 |
-| Mythical | 2.200% | 7 |
-| Legendary | 0.300% | 3 |
+| Mythical | 2.200% | 8 |
+| Legendary | 0.300% | 4 |
 
 <!-- containers-foundry-crucible-grades:end -->
 
@@ -206,16 +206,18 @@ The **Colour sample** gives a colour you do not own yet. If you already own ever
 | Epic | the Storm (a ship) | 0.050% |
 | Epic | the Ironclad (a ship) | 0.050% |
 | Epic | Laser Optics I | 0.400% |
-| Mythical | Helios Beam | 0.517% |
-| Mythical | **A tier IV cell or thruster**: one of 4, equal chance: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.604% |
-| Mythical | **A tier IV amp**: one of 3, equal chance: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.414% |
-| Mythical | Cloaking CPU L | 0.345% |
+| Mythical | Helios Beam | 0.476% |
+| Mythical | **A tier IV cell or thruster**: one of 4, equal chance: Absorption Shield Cell IV, Capacity Shield Cell IV, Impulse Thruster IV, Momentum Thruster IV | 0.556% |
+| Mythical | **A tier IV amp**: one of 3, equal chance: Damage Amp IV, Crit Amp IV, Penetration Amp IV | 0.381% |
+| Mythical | Cloaking CPU L | 0.317% |
 | Mythical | the Wraith (a ship) | 0.020% |
 | Mythical | Laser Optics II | 0.150% |
 | Mythical | Auto-Rocket CPU | 0.150% |
-| Legendary | **Helios Armoury**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.140% |
-| Legendary | 50,000 Thulium | 0.140% |
+| Mythical | 6 × Void Alloy | 0.150% |
+| Legendary | **Helios Armoury**: Helios Beam + Damage Amp IV + Crit Amp IV + Penetration Amp IV | 0.130% |
+| Legendary | 50,000 Thulium | 0.130% |
 | Legendary | Rocket Launcher II | 0.020% |
+| Legendary | 20 × Void Alloy | 0.020% |
 
 <!-- containers-foundry-crucible-prizes:end -->
 
@@ -335,9 +337,9 @@ The Chroma Archive draws the grade first, and then one look of that grade that y
 | Common | 45.000% | 8 |
 | Uncommon | 30.000% | 7 |
 | Rare | 16.000% | 6 |
-| Epic | 6.500% | 5 |
-| Mythical | 2.200% | 3 |
-| Legendary | 0.300% | 2 |
+| Epic | 6.500% | 7 |
+| Mythical | 2.200% | 4 |
+| Legendary | 0.300% | 3 |
 
 <!-- containers-survey-canister-grades:end -->
 
@@ -369,16 +371,20 @@ The Chroma Archive draws the grade first, and then one look of that grade that y
 | Rare | 1,230 × Orvium (to the Skylab) | 2.500% |
 | Rare | 2 × Legendary Cluster Chunk | 1.500% |
 | Rare | 3,500 Thulium | 3.000% |
-| Epic | 45 × Dark Matter | 1.500% |
-| Epic | 39 × Orvium Reinforced Plate | 1.200% |
-| Epic | **Mixed plate crate**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.200% |
-| Epic | 9,000 Thulium | 1.500% |
-| Epic | 6 × Dark Matter Plate | 1.100% |
-| Mythical | 13 × Dark Matter Plate | 0.900% |
-| Mythical | 20,000 Thulium | 0.800% |
-| Mythical | 100 × Dark Matter | 0.500% |
-| Legendary | 32 × Dark Matter Plate | 0.150% |
-| Legendary | 50,000 Thulium | 0.150% |
+| Epic | 45 × Dark Matter | 1.454% |
+| Epic | 39 × Orvium Reinforced Plate | 1.163% |
+| Epic | **Mixed plate crate**: 60 × Velkonite Reinforced Plate + 20 × Orvium Reinforced Plate | 1.163% |
+| Epic | 9,000 Thulium | 1.454% |
+| Epic | 6 × Dark Matter Plate | 1.066% |
+| Epic | 20 × Revenant Ash | 0.120% |
+| Epic | 4 × Mite Swarm Core | 0.080% |
+| Mythical | 13 × Dark Matter Plate | 0.839% |
+| Mythical | 20,000 Thulium | 0.745% |
+| Mythical | 100 × Dark Matter | 0.466% |
+| Mythical | Void Plate | 0.150% |
+| Legendary | 32 × Dark Matter Plate | 0.140% |
+| Legendary | 50,000 Thulium | 0.140% |
+| Legendary | 6 × Void Plate | 0.020% |
 
 <!-- containers-survey-canister-prizes:end -->
 
@@ -608,11 +614,12 @@ Every chance on this page is the table of the game's server. When a chance or an
 <!-- containers-version:begin -->
 <!-- Generated from server/Resources/Containers.json (and Cosmetics.json) by scripts/containers-wiki.sh: don't edit by hand. -->
 
-- **Table version**: 4
-- **Table hash (first 12 characters)**: `b73bb815820e`
+- **Table version**: 5
+- **Table hash (first 12 characters)**: `cded91de37fe`
 
 What changed:
 
+- Version 5: Deep Void materials in two containers. Survey Canister: Revenant Ash (20 for 120 parts) and Mite Swarm Cores (4 for 80 parts) join the Epic grade, a Void Plate (150 parts) joins the Mythical grade and a hoard of 6 Void Plates (20 parts) joins the Legendary grade. Foundry Crucible: Void Alloy joins the Mythical grade (6 for 150 parts) and the Legendary grade (20 for 20 parts). Parts are out of 100,000. The other rows of those grades gave up the parts the new rows take, in proportion (the ships, Laser Optics I and II, the Auto-Rocket CPU and the Rocket Launcher II kept theirs), so no grade chance and no ship chance changed, and what a container pays on average stays within half of one percent of what it paid before. The tables on this page are this version's draw with no event live.
 - Version 4: Chroma Archive: seven Winter looks (the Santa and Evergreen collections, the colours Frost, Holly and Pine, the Candy exhaust effect and the Flurry aura) can drop only while the Winter event is live; with no event live the draw is exactly the draw of version 3, and every table on this page is that draw. While the event is live the Uncommon grade holds 17 looks instead of 14, the Rare grade 10 instead of 8 and the Epic grade 14 instead of 12, so each of them is a little rarer; no grade chance changes. Chroma Archives from the event's quests are the same cases as any other: whatever a case is from, the Winter looks are in it while the event is live.
 - Version 3: New prizes. Foundry Crucible: Laser Optics I (400 parts), Laser Optics II (150), Auto-Rocket CPU (150) and Rocket Launcher II (20). Specimen Vault and Reagent Rack: rows of Echo Shards, Lattice Shards and Heartshards, and the 1 Day, 7 Day and 30 Day Premium Vouchers (250, 60 and 20 parts in each). Chroma Archive: the four black-hole auras join the Mythical looks. Parts are out of 100,000. The other rows of a grade gave up the parts the new rows take, in proportion, so no grade chance and no ship chance changed.
 - Version 2: Survey Canister: the four Common stacks are smaller. Reinforced Hull Plate 1,300 to 100, Ship Fragment 9,000 to 1,000, Power Core 450 to 20, Regular Cluster Chunk 4 to 2. No chance of any prize or grade changed.

@@ -18,6 +18,7 @@ Der Crystalys-Schwarm ist ein **Boss Crystalys** mit seinen **Crystalys Guards**
 - **Heilung**: Jeder Crystalys Guard im Umkreis von 600 Einheiten um den Anführer heilt dessen Hülle, in Alpha 250 HP pro Sekunde
 - **Anführer zerstört**: Die Begleiter verschwinden 30 s nach der Zerstörung des Anführers, sofern sie nicht gerade angreifen
 - **Kehrt zurück**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} nach der Zerstörung des Anführers, im selben Sektor
+- **Zurückrufen**: Scanne ihn 5-mal für den [Reiseführer](/wiki/03-Mechanics/Travelers-Guide.md) (ein Scanner II zählt doppelt) und rufe ihn dann in seinem Eintrag dort zurück, solange er tot ist. Ein Ruf kostet 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core und 750 Experimental Fusion Core aus deinem Hangar sowie 391.500 Credits und 783 Thulium in Alpha (2-mal so viel in Beta, 3-mal so viel in Gamma). Der Boss trifft 1 min nach dem Ruf ein, in der Stufe deiner Welt, und der Sektor kann 5 min lang nicht erneut gerufen werden. Ein Boss, den niemand angreift, verschwindet nach 10 min, und der Ruf wird erstattet. Einer, der getroffen wurde und noch lebt, verschwindet nach 1 h, und der Ruf wird nicht erstattet.
 - **Meldungen**: Die Piloten des Sektors erfahren, wann der Anführer auftaucht und wann er zerstört wird. Das sind Systemzeilen: Sie erscheinen im Tab **System** des Chats, mit Zähler für Ungelesenes, und nicht in **Global** oder **Lokal**. Der Kill-Feed nennt den Piloten, dem der Abschuss gutgeschrieben wird.
 
 <!-- crystalys-glance:end -->

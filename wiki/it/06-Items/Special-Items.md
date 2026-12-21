@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f6ea686aa09340d2 -->
+<!-- wiki-i18n source: e0d621b43b55a4f6 -->
 <!-- wiki-i18n title: Oggetti speciali -->
 # Oggetti speciali {#special-items}
 
@@ -44,7 +44,7 @@ Completa **un potenziamento dello Skylab subito**: scegli il modulo che si sta p
 
 ### Schematics
 
-Toglie **24 ore alla ricerca in corso adesso**. Se ne restano **24 ore o meno**, la ricerca viene **completata** subito; se ne restano di più, perde 24 ore e continua, e puoi usare su di essa un altro Schematics. 220 delle 247 tecnologie del [Centro ricerche](/wiki/03-Mechanics/Research.md) richiedono 24 ore o meno, quindi uno Schematics le completa fin dall’inizio. Le altre 27 richiedono di più, 48 o 72 ore per la maggior parte e 96, 168 e 240 ore per i Rocket Launcher III, IV e V, e servono da 2 a 10 Schematics.
+Toglie **24 ore alla ricerca in corso adesso**. Se ne restano **24 ore o meno**, la ricerca viene **completata** subito; se ne restano di più, perde 24 ore e continua, e puoi usare su di essa un altro Schematics. 220 delle 248 tecnologie del [Centro ricerche](/wiki/03-Mechanics/Research.md) richiedono 24 ore o meno, quindi uno Schematics le completa fin dall’inizio. Le altre 28 richiedono di più, 48 o 72 ore per la maggior parte e 96, 168 e 240 ore per i Rocket Launcher III, IV e V, e servono da 2 a 10 Schematics.
 
 - **Ore della tecnologia, non dell’orologio.** Le 24 ore sono il tempo di ricerca proprio della tecnologia, quello della sua scheda. Il boost di Thulium fa correre una ricerca più in fretta, ma non cambia ciò che toglie un uso; se un boost coprirebbe la fine della ricerca, un uso fa risparmiare meno ore di attesa (a velocità doppia, un giorno di ricerca sono 12 ore di attesa). La conferma dice cosa mostrerà il timer.
 - **La ricerca prosegue com’era.** Una ricerca che perde 24 ore tiene il suo posto: il boost continua, la coda non viene toccata e dietro non parte nulla. Una ricerca che aspetta la scienza continua ad aspettare: Schematics dà tempo, non carburante.
@@ -77,7 +77,7 @@ Fa salire **un pezzo di equipaggiamento di un grado della Forgia**. **Riesce sem
 Salta **fino a 30 minuti** della tua **coda di produzione**: la coda avanza di altrettanto lavoro, il lavoro in corso finisce prima e quelli dietro partono prima. Se in tutta la coda restano meno di 30 minuti, salta quello che c’è.
 
 - **I lavori che finisce non si possono più annullare.** Un lavoro finito non si annulla, si ritira. La scheda elenca quei lavori prima che tu confermi.
-- **I potenziamenti sul posto** (un Master Drone, una nave convertita in un [design](/wiki/03-Mechanics/Ship-Designs.md)) il cui tempo il Seal finisce vengono completati subito.
+- **I potenziamenti sul posto** (un Master Drone o un Abyssal Drone, una nave convertita in un [design](/wiki/03-Mechanics/Ship-Designs.md)) il cui tempo il Seal finisce vengono completati subito.
 - **Annullare rimborsa ancora.** Un lavoro ancora in attesa che annulli riceve tutta la sua ricevuta, come prima; il Seal stesso non torna indietro.
 - **Solo la coda di produzione.** Il Seal non tocca i lavori della Culla dei P.E.T., la ricerca, i potenziamenti dello Skylab né una spedizione.
 - **Viene rifiutato** quando la coda non ha nulla in corso né in attesa.

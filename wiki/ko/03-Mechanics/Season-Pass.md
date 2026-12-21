@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a936f15322c76de -->
+<!-- wiki-i18n source: 481faddd3056d0c3 -->
 <!-- wiki-i18n title: 시즌 패스 -->
 # 시즌 패스 {#season-pass}
 
@@ -72,9 +72,9 @@
 
 | 레인 | 가격 | 보상 |
 | :--- | :--- | :--- |
-| **무료 레인** | 없음 | 탄약, 로켓, 크레딧, 부스터 시간, Chroma Archive 6개 |
-| **격납고 레인** | Thulium 250,000 또는 명예 1,000,000 | 외형 15개와 Chroma Archive 15개 |
-| **성운 레인** | Thulium 250,000 또는 명예 1,000,000 | 외형 16개와 Chroma Archive 14개 |
+| **무료 레인** | 없음 | 탄약, 로켓, 크레딧, 부스터 시간, Chroma Archive 6개, 그리고 Void 아이템 몇 개 |
+| **격납고 레인** | Thulium 250,000 또는 명예 1,000,000 | 외형 15개와 Chroma Archive 15개, 그리고 Void 아이템 몇 개 |
+| **성운 레인** | Thulium 250,000 또는 명예 1,000,000 | 외형 16개와 Chroma Archive 14개, 그리고 Void 아이템 몇 개 |
 
 - 유료 레인은 시즌마다 한 번, 두 재화 중 **하나**로 구매합니다. 실제 돈은 쓰지 않습니다.
 - 사용한 명예는 랭킹 점수를 낮추지 않습니다.
@@ -101,7 +101,7 @@
 
 ## 레벨별 보상 {#rewards}
 
-유료 레인에는 외형과 Chroma Archive만 있습니다. 대시는 빈 칸입니다.
+유료 레인에는 외형과 Chroma Archive, 그리고 레벨 11부터 나오는 소량의 [Void 아이템](#void-items)이 있습니다. 대시는 빈 칸입니다.
 
 | 레벨 | 성운 레인 | 격납고 레인 | 무료 레인 |
 | ---: | :--- | :--- | :--- |
@@ -112,35 +112,53 @@
 | 5 | 색상: Violet | Chroma Archive | Chroma Archive |
 | 6 | Chroma Archive | 스킨: Company Supporter Nomad | Experimental Fusion Core ×250 |
 | 7 | 색상: Magenta | Chroma Archive | – |
-| 8 | Chroma Archive | 스킨: Company Supporter Paragon | Experience Booster, 2시간 |
+| 8 | Chroma Archive | 스킨: Company Supporter Paragon | Experience Booster, 2시간 + Void Plate ×1 |
 | 9 | 색상: Crimson | Chroma Archive | Ember III ×60 |
 | 10 | Chroma Archive | 오라: Gravity Well | Chroma Archive |
 | 11 | 색상: Ember | Chroma Archive | Ultra Core ×750 |
-| 12 | Chroma Archive | 스킨: Company Supporter Storm | – |
-| 13 | 색상: Sunset | Chroma Archive | 150,000 크레딧 |
-| 14 | Chroma Archive | 스킨: Company Supporter Ironclad | Rivet III ×80 |
-| 15 | 오라: Accretion | Chroma Archive | Chroma Archive |
+| 12 | Chroma Archive | 스킨: Company Supporter Storm | Void Plate ×1 |
+| 13 | 색상: Sunset | Chroma Archive + Void Plate ×1 | 150,000 크레딧 |
+| 14 | Chroma Archive + Void Plate ×1 | 스킨: Company Supporter Ironclad | Rivet III ×80 |
+| 15 | 오라: Accretion | Chroma Archive | Chroma Archive + Abyssal Core ×1 |
 | 16 | Chroma Archive | 스킨: Company Supporter Wraith | Experimental Fusion Core ×400 |
-| 17 | 색상: Gold | Chroma Archive | – |
-| 18 | Chroma Archive | 스킨: Company Supporter Miyuki | Laser Damage Booster I, 1시간 |
-| 19 | 색상: Emerald | Chroma Archive | Scatter III ×80 |
-| 20 | Chroma Archive | 오라: Event Horizon | Chroma Archive |
-| 21 | 색상: Jade | Chroma Archive | 200,000 크레딧 |
-| 22 | Chroma Archive | 스킨: Nature White Paragon | – |
+| 17 | 색상: Gold | Chroma Archive + Void Plate ×1 | Void Plate ×1 |
+| 18 | Chroma Archive + Void Plate ×1 | 스킨: Company Supporter Miyuki | Laser Damage Booster I, 1시간 |
+| 19 | 색상: Emerald | Chroma Archive + Angler Lure ×2 | Scatter III ×80 + Angler Lure ×4 |
+| 20 | Chroma Archive + Angler Lure ×2 | 오라: Event Horizon | Chroma Archive + Abyssal Core ×1 |
+| 21 | 색상: Jade | Chroma Archive + Void Plate ×1 | 200,000 크레딧 |
+| 22 | Chroma Archive + Void Plate ×1 | 스킨: Nature White Paragon | Void Plate ×1 + Leviathan Scale ×1 |
 | 23 | 색상: Teal | Chroma Archive | Experience Booster, 4시간 |
-| 24 | Chroma Archive | 스킨: Nature White Miyuki | Ultra Core ×1,500 |
-| 25 | 오라: Glow | Chroma Archive | Chroma Archive |
-| 26 | Chroma Archive | 스킨: Nature White Storm | Lancet III ×150 |
-| 27 | 오라: Breath | Chroma Archive | Rivet III ×150 |
-| 28 | Chroma Archive | 스킨: Nature White Ironclad | Experimental Fusion Core ×750 |
+| 24 | Chroma Archive | 스킨: Nature White Miyuki | Ultra Core ×1,500 + Void Plate ×1 |
+| 25 | 오라: Glow | Chroma Archive + Void Plate ×1 | Chroma Archive + Abyssal Core ×1 |
+| 26 | Chroma Archive + Void Plate ×1 | 스킨: Nature White Storm | Lancet III ×150 + Void Plate ×1 |
+| 27 | 오라: Breath | Chroma Archive + Abyssal Core ×1 | Rivet III ×150 |
+| 28 | Chroma Archive + Abyssal Core ×1 | 스킨: Nature White Ironclad | Experimental Fusion Core ×750 + Void Plate ×1 |
 | 29 | 배기: Twin | Chroma Archive | 300,000 크레딧 |
-| 30 | 오라: Singularity | 스킨: Nature White Wraith | Experimental Fusion Core ×2,000 + Chroma Archive |
+| 30 | 오라: Singularity + Listener Shard ×1 | 스킨: Nature White Wraith + Listener Shard ×1 | Experimental Fusion Core ×2,000 + Chroma Archive + Listener Shard ×1 |
+
+## Void 아이템 {#void-items}
+
+[Void-Forged](/wiki/06-Items/Resources.md#void-plate) 장비에 쓰이는 희귀 재료 5종이 칸의 외형이나 컨테이너와 함께 모든 레인에서 지급됩니다. 유료 레인은 레벨 11부터 시작합니다. 레인별 합계는 다음과 같습니다.
+
+| 아이템 | 무료 레인 | 격납고 레인 | 성운 레인 | 전체 레인 |
+| :--- | ---: | ---: | ---: | ---: |
+| [Void Plate](/wiki/06-Items/Resources.md#void-plate) | 7 | 4 | 4 | 15 |
+| [Abyssal Core](/wiki/06-Items/Resources.md#abyssal-core) | 3 | 1 | 1 | 5 |
+| [Listener Shard](/wiki/06-Items/Resources.md#listener-shard) | 1 | 1 | 1 | 3 |
+| [Leviathan Scale](/wiki/06-Items/Resources.md#leviathan-scale) | 1 | – | – | 1 |
+| [Angler Lure](/wiki/06-Items/Resources.md#angler-lure) | 4 | 2 | 2 | 8 |
+
+- 어려운 [Void 계약](/wiki/03-Mechanics/Deep-Void.md) 4종 중 Leviathan Hunt와 False Lights 두 가지도 Void Plate를 하나씩 지급합니다.
+- 여기 있는 것은 경매장에서 팔 수 없습니다.
+- 이것들은 자원입니다. 받은 것이 어떻게 되는지는 [초기화](#the-wipe)에 있습니다.
 
 ## 초기화 {#the-wipe}
 
 패스는 시즌과 함께 끝납니다. 내 레인에서 도달하고 받지 않은 보상은 초기화 뒤에 지급되며, 시스템 채팅에 알림이 뜹니다.
 
 초기화 전에 받은 것은 같은 종류의 다른 것과 똑같이 처리됩니다. 외형, 컨테이너, 부스터 시간은 남고, 탄약, 로켓, 크레딧은 초기화의 [이월 한도](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)와 [보유 상한](/wiki/03-Mechanics/Wipe-Timeline.md#the-caps)까지 남습니다. 초기화 뒤에 보내는 보상은 그 위에 더해집니다.
+
+**Void 아이템은 자원입니다.** 초기화 전에 받은 것은 그냥 가방에 있는 상태이며, 초기화는 이런 자원을 삭제합니다([초기화되는 것](/wiki/03-Mechanics/Wipe-Timeline.md#what-resets)). 단, [수송 보관함](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-)에 있거나 영원 장비에 들어가 있으면 남습니다. 받지 않은 것은 나머지와 같이 초기화 뒤에 지급되고 새 시즌의 것이 됩니다.
 
 새 시즌은 레벨 0, 구매한 레인 없이 시작합니다.
 
@@ -151,3 +169,4 @@
 - **유료 레인 두 개가 모두 필요한가요?** 아니요. 레인은 각각 따로 구매합니다.
 - **늦게 시작하면요?** 먼저 열린 주간·시즌 임무는 시즌이 끝날 때까지 열려 있습니다.
 - **겨울 이벤트도 포함되나요?** 아니요. 겨울 이벤트는 자체 보상 트랙, 가격, 페이지가 있습니다.
+- **Void 아이템을 경매장에서 팔 수 있나요?** 아니요. 칸이나 계약으로 얻은 것은 등록할 수 없습니다.

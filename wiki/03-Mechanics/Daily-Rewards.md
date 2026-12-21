@@ -1,6 +1,6 @@
 # Daily Rewards
 
-<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak -->
+<!-- wiki-search: daily reward; daily rewards; daily login; login bonus; login reward; calendar; advent calendar; chest; chests; season prize; souvenir; blueprint; streak; level bonus; pilot level -->
 
 Every season has a **Daily Rewards calendar**: one gift for each day of the season, always ammo or rockets. At the station, press **Collect** and the day's gift is yours. The more days you collect, the more you get: four **chests** arrive at 7, 14, 21 and 28 collected days, and in the last three days of the season you can take the **Season prize**. A day you miss costs you that day's gift and nothing else. You find the calendar on **Home** (the **Daily rewards** plate) and under **Pilot › Season › Calendar**.
 
@@ -11,6 +11,7 @@ Every season has a **Daily Rewards calendar**: one gift for each day of the seas
 - **6 hours of grace.** A tile stays open for 6 hours after its day ends.
 - **No streak.** A missed day loses that day's tile and nothing else. What counts is how many days you have collected, not whether they came in a row.
 - **4 chests**, at 7, 14, 21 and 28 days collected.
+- **A level bonus.** From pilot level 12, the chests at 7, 14 and 21 days and three of the Void contracts add Dark Matter Plates, Void Plates and other materials for Void-Forged gear ([Level Bonus](#level-bonus)).
 - **A Season prize** in the last three days of the season: a souvenir look at 10 days collected and a ship design blueprint at 20.
 - **A new calendar every wipe.** You can see every gift of the season from day 1.
 - **Ammo and rockets.** Every daily gift is one of the two strongest laser ammo kinds or an Epic rocket ([The Gifts](#the-gifts)). The chests and the Season prize are separate.
@@ -69,6 +70,25 @@ Every chest holds a **Specimen Vault**, the container that holds a little of eve
 
 If the game can't hand out the container, for example because containers are not switched on, the chest pays a **bundle** of Credits, Thulium and a booster of about the same worth instead. A chest is never lost, and you never get both.
 
+## Level Bonus
+
+From **pilot level 12**, the daily rewards add materials for [Void-Forged gear](/wiki/06-Items/Resources.md#void-plate), and the higher your level, the more. Below level 12 nothing changes. What counts is your pilot level **when you collect**: a level you reach later pays from your next collection on, and a chest you already have is not paid again.
+
+**Chests.** The chests at 7, 14 and 21 days hold what they always held and, on top, the line of your level. The chest at 28 days and the daily tiles have no level bonus.
+
+| Pilot level | 7 days | 14 days | 21 days |
+| :--- | :--- | :--- | :--- |
+| 1 to 11 | nothing extra | nothing extra | nothing extra |
+| 12 to 13 | Dark Matter Plate ×2 | Dark Matter Plate ×2 | Dark Matter Plate ×2, Void Plate ×1 |
+| 14 to 16 | Dark Matter Plate ×3 | Dark Matter Plate ×3 | Dark Matter Plate ×3, Void Plate ×1 |
+| 17 to 21 | Dark Matter Plate ×4, Void Plate ×1 | Dark Matter Plate ×4, Void Plate ×2 | Dark Matter Plate ×4, Void Plate ×2 |
+
+**Void contracts.** Three of the fourteen [Void contracts](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) add a bonus of the same kind when you claim them: **Revenant Hunt** pays [Revenant Ash](/wiki/06-Items/Resources.md#revenant-ash) ×5 from level 12, ×10 from level 14 and ×15 from level 17; **Mite Sweep** pays [Mite Swarm Core](/wiki/06-Items/Resources.md#mite-swarm-core) ×1 from level 12, ×2 from level 14 and ×3 from level 17; the hard **Leviathan Hunt** pays [Void Plate](/wiki/06-Items/Resources.md#void-plate) ×1 from level 14. Void Control posts three contracts a day, so which of these you can claim changes from day to day. The Winter Event's dailies have no level bonus.
+
+The Calendar tab shows the bonus under each chest and Mission Control on each contract: in grey, with the level it needs, until you reach it. A hover shows all the levels.
+
+The bonus is made of plain items: they carry no **Marketable** tag, so they can't be listed on the Auction, and the wipe deletes them unless they are in your [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+
 ## Season Prize
 
 The Season prize has two steps. You collect them in the **last three days** of the season (days 27 to 29), until the Wipe's countdown starts. Before day 27 the tab says **Opens in the last three days**, even if you already have the days. Each step is collected once, in either order.
@@ -96,6 +116,7 @@ A new season is a new calendar. At the [Wipe](/wiki/03-Mechanics/Wipe-Timeline.m
 
 - **Kept:** the ammo and rockets of the calendar are carried over by the wipe by themselves, up to a limit for each kind ([Ammo and rockets](/wiki/03-Mechanics/Wipe-Timeline.md#ammo-and-rockets)). Also kept: boosters, Credits, Thulium, looks, technologies (a blueprint) and containers.
 - **Deleted:** any other item you hold, such as the Dark Matter Plates that stand in for a blueprint you already know, is deleted by the wipe unless it is in your [Transport Cache](/wiki/03-Mechanics/Wipe-Timeline.md#transport-cache-travel-capsule-).
+- **Level bonus:** its Dark Matter Plates, Void Plates, Revenant Ash and Mite Swarm Cores are deleted by the wipe unless they are in the Transport Cache ([Level Bonus](#level-bonus)).
 - **The last four days (26 to 29) give only gifts that are kept**, so a gift of the last week is never lost to the wipe.
 
 ## Late Joiners and Late Calendars
@@ -113,7 +134,7 @@ A new season is a new calendar. At the [Wipe](/wiki/03-Mechanics/Wipe-Timeline.m
 - **Do I have to sign in every day?** No. There is no streak: a day you skip costs you that day's gift, and the chests and the Season prize only count how many days you collected.
 - **Does Premium change it?** No. Premium gives no extra tiles and no better gifts, and the calendar gives no Premium days.
 - **Do I need a clan?** No. The calendar uses the same day as the clans' daily line, but it belongs to you alone.
-- **Is there a level limit?** No. Every pilot can collect, from level 1.
+- **Is there a level limit?** No. Every pilot can collect, from level 1. Only the [level bonus](#level-bonus) starts at level 12.
 - **What happens at the wipe?** You get a new calendar and start again at 0 days. The ammo and rockets of the calendar are carried over by the wipe, up to its limits; any other item is deleted unless it is in the Transport Cache, and the rest is kept ([The Wipe](#the-wipe)).
 
 ## Good to Know

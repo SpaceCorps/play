@@ -1,10 +1,10 @@
-<!-- wiki-i18n source: 91ebd8675b1f7ea3 -->
+<!-- wiki-i18n source: f50f59f1a70ee092 -->
 <!-- wiki-i18n title: Blindage de coque -->
 # Blindage de coque {#hull-plating}
 
 <!-- wiki-search: hull plate; hull plate slot; hull plate slots; plate slot; plate; armour; armor; hpl; blindage; emplacement de blindage; plaque de coque -->
 
-L’étude de l’essaim Dormant a montré des progrès dans la technologie du blindage. Grâce à elle, les vaisseaux peuvent améliorer leur coque : le **blindage de coque** est un blindage qui se monte dans un emplacement de plaque de coque d’un vaisseau et lui ajoute des points de coque. Ce n’est pas le Hull Plating **Booster** de la page [Boosters](/wiki/06-Items/Boosters.md), un bonus temporaire.
+L’étude de l’essaim Dormant a montré des progrès dans la technologie du blindage. Grâce à elle, les vaisseaux peuvent améliorer leur coque : le **blindage de coque** est un blindage qui se monte dans un emplacement de plaque de coque d’un vaisseau (ou d’un Abyssal Drone) et lui ajoute des points de coque. Ce n’est pas le Hull Plating **Booster** de la page [Boosters](/wiki/06-Items/Boosters.md), un bonus temporaire.
 
 ![The Hull plates card of the Hangar: the slots researched hold Hull Plating, the others show a padlock](../../img/wiki-img/shots/hull-plates.jpg)
 
@@ -39,7 +39,7 @@ La [Forge](/wiki/06-Items/Forge.md) accepte tous les blindages, et une améliora
 
 ## Emplacements de blindage {#hull-plate-slots}
 
-Le blindage de coque ne se monte que dans des **emplacements de blindage**, un type d’emplacement à part que tout vaisseau a en plus de ses emplacements de laser, de générateur, d’extra, de compétence et de drone. Les vaisseaux que vous fabriquez dans l’Assemblage en ont le plus : les quatre du tableau et le [Miyuki](/wiki/02-Ships/Miyuki.md), qui en a de 5 à 9, un de plus à chaque niveau :
+Le blindage de coque ne se monte que dans des **emplacements de blindage**, un type d’emplacement à part que tout vaisseau a en plus de ses emplacements de laser, de générateur, d’extra, de compétence et de drone (un Abyssal Drone en a un aussi, voir la liste plus bas). Les vaisseaux que vous fabriquez dans l’Assemblage en ont le plus : les quatre du tableau et le [Miyuki](/wiki/02-Ships/Miyuki.md), qui en a de 5 à 9, un de plus à chaque niveau :
 
 | Vaisseau | Emplacements de blindage | Un jeu complet de Hull Plating III ajoute |
 | :--- | ---: | ---: |
@@ -53,6 +53,7 @@ Le blindage de coque ne se monte que dans des **emplacements de blindage**, un t
 - **Un type de vaisseau, pas un seul vaisseau.** Les emplacements que vous avez ouverts pour le Paragon sont ouverts aussi sur chaque design du Paragon ([Designs de vaisseaux](/wiki/03-Mechanics/Ship-Designs.md)). Une technologie est à vous pour toujours : la réinitialisation la conserve.
 - **Les deux configurations les partagent.** Les blindages appartiennent au vaisseau : changer de configuration les laisse en place, et le hangar montre les mêmes dans les deux.
 - **Tout mélange.** Un emplacement accepte n’importe quel blindage de coque, et deux identiques ne posent aucun problème.
+- **Un drone peut en porter un aussi.** Un [Abyssal Drone](/wiki/03-Mechanics/Drones.md#abyssal-drone) a un troisième emplacement, en plus des deux pour un laser ou un bouclier, qui n’accepte qu’un blindage. Ce n’est pas un des emplacements propres au vaisseau : il n’exige aucune recherche, il marche sur un vaisseau qui n’en a aucun, et le blindage ajoute sa coque au vaisseau sur lequel le drone est équipé.
 - **Votre part de coque reste la même.** Monter ou retirer un blindage conserve la part de coque que vous avez, donc un blindage ne vous soigne jamais et ne vous blesse jamais.
 - **Comme tout équipement**, les blindages se montent et se retirent au hangar, ou dans sa fenêtre depuis une zone sûre, jamais sur le terrain. Un emplacement que vous n’avez pas recherché refuse un blindage.
 
@@ -60,7 +61,7 @@ Au hangar, la carte **Blindage de coque** montre les emplacements. Un emplacemen
 
 ## Comment la coque s’additionne {#how-the-hull-adds-up}
 
-Un blindage ajoute sa coque à celle du vaisseau, et le hangar et la fenêtre du vaisseau affichent le nombre plus grand. La coque du vaisseau plus ses blindages passe ensuite par les mêmes multiplicateurs qu’avant : un [Hull Plating Booster](/wiki/06-Items/Boosters.md) et la [formation de drones](/wiki/03-Mechanics/Formations.md) que vous portez. Un design qui change la coque (le BUCKY en a 25 % de plus) change la coque propre du vaisseau, et les blindages s’y ajoutent.
+Un blindage ajoute sa coque à celle du vaisseau, et le hangar et la fenêtre du vaisseau affichent le nombre plus grand. La coque du vaisseau plus ses blindages passe ensuite par les mêmes multiplicateurs qu’avant : un [Hull Plating Booster](/wiki/06-Items/Boosters.md) et la [formation de drones](/wiki/03-Mechanics/Formations.md) que vous portez. Un design qui change la coque (le BUCKY en a 25 % de plus) change la coque propre du vaisseau, et les blindages s’y ajoutent. Un blindage dans l’emplacement d’un Abyssal Drone ajoute sa coque de la même façon, en plus des blindages propres au vaisseau.
 
 ## Hull Plating ou Hull Plating Booster ? {#hull-plating-or-booster}
 

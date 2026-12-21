@@ -66,7 +66,7 @@ The ship to convert is the one you own of that kind (a Paragon for THUNDER, BUCK
 | **Protos** | 0 | 0 h | 0 | 1 | 10 h | 10 |
 | **All five** | 38 | 38 h | 380 | 14 | 140 h | 140 |
 
-Together they ask 520 Dark Matter on top of the 1,189 that every other technology asks, and the module levels of the Skylab ask 115 more: 1,824 for every technology of the game.
+Together they ask 520 Dark Matter on top of the 1,199 that every other technology asks, and the module levels of the Skylab ask 115 more: 1,834 for every technology of the game.
 
 ## What happens to your ship
 

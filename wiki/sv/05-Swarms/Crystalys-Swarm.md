@@ -18,6 +18,7 @@ Crystalys-svärmen är en **Boss Crystalys** med sina **Crystalys Guards**: den 
 - **Läkning**: Varje Crystalys Guard inom 600 enheter från ledaren läker dess skrov, 250 HP per sekund i Alpha
 - **När ledaren förstörs**: Följeslagarna försvinner 30 s efter att ledaren förstörts, om de inte just attackerar
 - **Kommer tillbaka**: {{guide:vitals.respawn@Boss Crystalys#1;Boss Crystalys#2;Boss Crystalys#3}} efter att ledaren förstörts, i samma sektor
+- **Kalla tillbaka**: Skanna den 5 gånger för [Resenärens guide](/wiki/03-Mechanics/Travelers-Guide.md) (en Scanner II räknas som två) och kalla sedan tillbaka den från dess post där så länge den är död. Ett anrop kostar 30 Cataclysite, 30 Quorvium, 2 Ancient Control Unit, 750 Ultra Core och 750 Experimental Fusion Core från din hangar, samt 391 500 krediter och 783 Thulium i Alpha (2 gånger så mycket i Beta, 3 gånger så mycket i Gamma). Bossen anländer 1 min efter anropet, på din världs nivå, och sektorn kan inte kallas igen på 5 min. En boss som ingen rör går efter 10 min, och anropet ges tillbaka. En som har blivit träffad och fortfarande lever går efter 1 h, och anropet ges inte tillbaka.
 - **Meddelanden**: Piloterna i sektorn får veta när ledaren dyker upp och när den förstörs. Det är systemrader: de syns på chattens flik **System**, med en räknare för olästa rader, och inte i **Global** eller **Lokal**. Dödsloggen nämner piloten som nedskjutningen tillskrivs.
 
 <!-- crystalys-glance:end -->
