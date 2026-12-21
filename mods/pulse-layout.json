@@ -10,7 +10,7 @@
           1000,
           1000
         ],
-        "fill": "#07111F",
+        "fill": "#100F22",
         "radius": 10
       },
       {
@@ -21,7 +21,7 @@
           988,
           78
         ],
-        "fill": "#0C1828",
+        "fill": "#100F22",
         "radius": 10
       },
       {
@@ -33,7 +33,7 @@
           72
         ],
         "text": "PULSE   /   {pilot}",
-        "color": "#94F2DA",
+        "color": "#E4BFFF",
         "size": 19
       },
       {
@@ -46,9 +46,9 @@
         ],
         "text": "Home",
         "action": "dashboard",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -60,9 +60,9 @@
         ],
         "text": "Hangar",
         "action": "hangar",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -74,9 +74,9 @@
         ],
         "text": "Shop",
         "action": "shop",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -88,9 +88,9 @@
         ],
         "text": "Assembly",
         "action": "assembly",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -102,9 +102,9 @@
         ],
         "text": "Settings",
         "action": "settings",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "label",
@@ -115,7 +115,7 @@
           68
         ],
         "text": "{credits} CR",
-        "color": "#94F2DA",
+        "color": "#E4BFFF",
         "size": 16
       },
       {
@@ -128,9 +128,9 @@
         ],
         "text": "Launch",
         "action": "launch",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "page",
@@ -164,7 +164,7 @@
           345,
           1000
         ],
-        "fill": "#0C1828",
+        "fill": "#100F22",
         "radius": 10
       },
       {
@@ -206,10 +206,10 @@
         "rect": [
           12,
           16,
-          165,
+          220,
           116
         ],
-        "color": "#67EDC0",
+        "color": "#CA98FF",
         "text": "HULL",
         "value": 0
       },
@@ -219,10 +219,10 @@
         "rect": [
           12,
           142,
-          165,
+          220,
           116
         ],
-        "color": "#78CFFF",
+        "color": "#58FAEB",
         "text": "SHIELD",
         "value": 1
       },
@@ -236,9 +236,9 @@
         ],
         "text": "Target",
         "action": "target",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -250,9 +250,9 @@
         ],
         "text": "Chat",
         "action": "chat",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -264,9 +264,9 @@
         ],
         "text": "Hangar",
         "action": "hangar",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -278,9 +278,9 @@
         ],
         "text": "Quests",
         "action": "quests",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -292,9 +292,9 @@
         ],
         "text": "Settings",
         "action": "settings",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "hotbar",
@@ -315,9 +315,9 @@
         ],
         "text": "Map",
         "action": "minimap",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       }
     ]
   }

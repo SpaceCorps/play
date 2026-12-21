@@ -1,9 +1,9 @@
 {
   "format": 3,
   "components": {
-    "Gauge": "// Each instrument gets its own mode. Click to see percentages.\nstate percent = 0;\nlet r = min(h * .42, w * .26);\nlet x = w * .32;\nlet y = h / 2;\nlet current = hp;\nlet top = maxHp;\nif (value == 1) { current = shield; top = maxShield; }\nlet ratio = clamp(current / max(1, top), 0, 1);\nif (clicked) { percent = 1 - percent; }\nrect(0,0,w,h,16,\"#081A25\");\nif (hovered) { rect(2,2,w-4,h-4,14,\"#123449\"); }\nlet a = 0;\nrepeat 28 {\n a = 2.45 + index * .164;\n line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,\"#284156\");\n if (index < ratio*28) {\n  line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,\"color\");\n }\n}\ntext(x,y,13,\"{text}\",\"color\");\nif (percent) {\n number(w*.74,y-6,21,ratio*100,\"#F1F7FF\");\n text(w*.74,y+16,11,\"PERCENT\",\"color\");\n} else {\n number(w*.74,y-6,21,current,\"#F1F7FF\");\n text(w*.74,y+16,11,\"POINTS\",\"color\");\n}",
-    "Console": "// A radar sweep, branching navigation and a local tab.\nstate tab = 0;\nlet x=w*.72;\nlet y=h*.48;\nlet r=min(w*.21,h*.35);\nlet angle=time*.82;\nrect(0,0,w,h,18,\"#081822\");\nrepeat 4 {ring(x,y,r*(index+1)/4,1,\"#204257\");}\nline(x-r,y,x+r,y,1,\"#204257\");\nline(x,y-r,x,y+r,1,\"#204257\");\nrepeat 24 {\n angle=index*.261799;\n line(x+cos(angle)*r*.94,y+sin(angle)*r*.94,x+cos(angle)*r,y+sin(angle)*r,2,\"#537689\");\n}\nangle=time*.82;\nline(x,y,x+cos(angle)*r,y+sin(angle)*r,2,\"#63EDD0\");\ncircle(x,y,4,\"#D3F9EF\");\ntext(x,y+r+32,13,\"PULSE    /    STATION\",\"color\");\ntext(w*.24,h*.18,28,\"{pilot}\",\"color\");\ntext(w*.24,h*.25,14,\"SELECT A DESTINATION\",\"#BBD1D8\");\nif(click(w*.08,h*.34,w*.16,h*.08)){tab=0;}\nif(click(w*.24,h*.34,w*.16,h*.08)){tab=1;}\nrect(w*.08,h*.34,w*.32,h*.08,8,\"#132F40\");\nrect(w*(.08+tab*.16),h*.34,w*.16,h*.08,8,\"#27625D\");\ntext(w*.16,h*.38,15,\"SHIP\",\"#FFFFFF\");\ntext(w*.32,h*.38,15,\"PILOT\",\"#FFFFFF\");\nlet row=0;\nrepeat 3 {\n row=h*(.47+index*.13);\n rect(w*.08,row,w*.32,h*.1,8,\"#143040\");\n if (hover(w*.08,row,w*.32,h*.1)) {rect(w*.08,row,w*.32,h*.1,8,\"#235263\");}\n}\nif(tab==0){\n text(w*.24,h*.52,18,\"Outfit ship\",\"#F2FFFF\");\n open(w*.08,h*.47,w*.32,h*.10,\"hangar\");\n text(w*.24,h*.65,18,\"Assembly\",\"#F2FFFF\");\n open(w*.08,h*.60,w*.32,h*.10,\"assembly\");\n text(w*.24,h*.78,18,\"Launch\",\"#F2FFFF\");\n open(w*.08,h*.73,w*.32,h*.10,\"launch\");\n}else{\n text(w*.24,h*.52,18,\"Skills\",\"#F2FFFF\");\n open(w*.08,h*.47,w*.32,h*.10,\"pilot-skills\");\n text(w*.24,h*.65,18,\"Statistics\",\"#F2FFFF\");\n open(w*.08,h*.60,w*.32,h*.10,\"stats\");\n text(w*.24,h*.78,18,\"Settings\",\"#F2FFFF\");\n open(w*.08,h*.73,w*.32,h*.10,\"settings\");\n}",
-    "Cargo": "// Lay out live inventory by row, preserving native drag and equip.\nstate first=0;\nlet rows=clamp(floor((h-110)/66),1,12);\nlet y=0;\nrect(0,0,w,h,12,\"#081822\");\ntext(w*.39,28,16,\"CARGO    /    ITEMS\",\"color\");\nnumber(w*.78,28,16,count,\"#FFFFFF\");\nif (click(0,h-50,w*.5,50)) {first=max(0,first-rows);}\nif (click(w*.5,h-50,w*.5,50) && first+rows<count) {first=first+rows;}\nif (first>=count) {first=0;}\nrepeat 12 {\n if (index<rows && first+index<count) {\n  y=54+index*66;\n  rect(8,y,w-16,60,8,\"#143040\");\n  tile(14,y+3,54,first+index);\n  item(w*.59,y+30,14,first+index,\"#ECFAFF\");\n }\n}\ntext(w*.25,h-24,14,\"PREVIOUS\",\"color\");\ntext(w*.75,h-24,14,\"NEXT\",\"color\");"
+    "Gauge": "// Each instrument gets its own mode. Click to see percentages.\nstate percent = 0;\nlet r = min(h * .42, w * .26);\nlet x = w * .32;\nlet y = h / 2;\nlet current = hp;\nlet top = maxHp;\nif (value == 1) { current = shield; top = maxShield; }\nlet ratio = clamp(current / max(1, top), 0, 1);\nif (clicked) { percent = 1 - percent; }\nrect(0,0,w,h,16,\"#140F26\");\nif (hovered) { rect(2,2,w-4,h-4,14,\"#312049\"); }\nlet a = 0;\nring(x,y,r*.645,1,\"color\");\nline(w*.535,h*.2,w*.535,h*.8,1,\"#685393\");\nrepeat 28 {\n a = 2.45 + index * .164;\n line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,\"#44375F\");\n if (index < ratio*28) {\n  line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,\"color\");\n }\n}\ntext(x,y,13,\"{text}\",\"color\");\nif (percent) {\n number(w*.74,y-6,21,ratio*100,\"#F1F7FF\");\n text(w*.74,y+16,11,\"PERCENT\",\"color\");\n} else {\n number(w*.74,y-6,21,current,\"#F1F7FF\");\n text(w*.74,y+16,11,\"POINTS\",\"color\");\n}",
+    "Console": "// A radar sweep, branching navigation and a local tab.\nstate tab = 0;\nlet x=w*.72;\nlet y=h*.48;\nlet r=min(w*.21,h*.35);\nlet angle=time*.82;\nrect(0,0,w,h,18,\"#110F24\");\nrepeat 4 {ring(x,y,r*(index+1)/4,1,\"#403165\");}\nline(x-r,y,x+r,y,1,\"#403165\");\nline(x,y-r,x,y+r,1,\"#403165\");\nrepeat 24 {\n angle=index*.261799;\n line(x+cos(angle)*r*.94,y+sin(angle)*r*.94,x+cos(angle)*r,y+sin(angle)*r,2,\"#A285DB\");\n}\nangle=time*.82;\nline(x,y,x+cos(angle)*r,y+sin(angle)*r,2,\"#63EDD0\");\ncircle(x,y,4,\"#D3F9EF\");\ntext(x,y+r+32,13,\"PULSE    /    STATION\",\"color\");\ntext(w*.24,h*.18,28,\"{pilot}\",\"color\");\ntext(w*.24,h*.25,14,\"SELECT A DESTINATION\",\"#BBD1D8\");\nif(click(w*.08,h*.34,w*.16,h*.08)){tab=0;}\nif(click(w*.24,h*.34,w*.16,h*.08)){tab=1;}\nrect(w*.08,h*.34,w*.32,h*.08,8,\"#132F40\");\nrect(w*(.08+tab*.16),h*.34,w*.16,h*.08,8,\"#27625D\");\ntext(w*.16,h*.38,15,\"SHIP\",\"#FFFFFF\");\ntext(w*.32,h*.38,15,\"PILOT\",\"#FFFFFF\");\nlet row=0;\nrepeat 3 {\n row=h*(.47+index*.13);\n rect(w*.08,row,w*.32,h*.1,8,\"#282145\");\n if (hover(w*.08,row,w*.32,h*.1)) {rect(w*.08,row,w*.32,h*.1,8,\"#54367A\");}\n}\nif(tab==0){\n text(w*.24,h*.52,18,\"Outfit ship\",\"#F2FFFF\");\n open(w*.08,h*.47,w*.32,h*.10,\"hangar\");\n text(w*.24,h*.65,18,\"Assembly\",\"#F2FFFF\");\n open(w*.08,h*.60,w*.32,h*.10,\"assembly\");\n text(w*.24,h*.78,18,\"Launch\",\"#F2FFFF\");\n open(w*.08,h*.73,w*.32,h*.10,\"launch\");\n}else{\n text(w*.24,h*.52,18,\"Skills\",\"#F2FFFF\");\n open(w*.08,h*.47,w*.32,h*.10,\"pilot-skills\");\n text(w*.24,h*.65,18,\"Statistics\",\"#F2FFFF\");\n open(w*.08,h*.60,w*.32,h*.10,\"stats\");\n text(w*.24,h*.78,18,\"Settings\",\"#F2FFFF\");\n open(w*.08,h*.73,w*.32,h*.10,\"settings\");\n}\nrepeat 16 {\n angle=index*.392699;\n line(x+cos(angle)*r*1.065,y+sin(angle)*r*1.065,x+cos(angle)*r*1.11,y+sin(angle)*r*1.11,2,\"#AE85F7\");\n}\ncircle(x,y,r*.26,\"#271E45\");\nring(x,y,r*.26,1,\"#A17BE4\");\nline(x-r*.08,y+r*.07,x,y-r*.11,3,\"#F5DFFF\");\nline(x,y-r*.11,x+r*.08,y+r*.07,3,\"#F5DFFF\");\nline(x-r*.08,y+r*.07,x,y+r*.025,2,\"#74F8F3\");\nline(x,y+r*.025,x+r*.08,y+r*.07,2,\"#74F8F3\");\ntext(w*.73,h*.055,13,\"P U L S E    /    O R B I T A L\",\"#CDA6FF\");\nline(w*.08,h*.884,w*.40,h*.884,1,\"#54367A\");\ntext(w*.142,h*.92,12,\"CREDITS\",\"#BAA2DB\");\nnumber(w*.33,h*.92,17,credits,\"#FFFFFF\");",
+    "Cargo": "// Lay out live inventory by row, preserving native drag and equip.\nstate first=0;\nlet rows=clamp(floor((h-110)/66),1,12);\nlet y=0;\nrect(0,0,w,h,12,\"#110F24\");\ntext(w*.39,28,16,\"CARGO    /    ITEMS\",\"color\");\nnumber(w*.78,28,16,count,\"#FFFFFF\");\nif (click(0,h-50,w*.5,50)) {first=max(0,first-rows);}\nif (click(w*.5,h-50,w*.5,50) && first+rows<count) {first=first+rows;}\nif (first>=count) {first=0;}\nrepeat 12 {\n if (index<rows && first+index<count) {\n  y=54+index*66;\n  rect(8,y,w-16,60,8,\"#282145\");\n  rect(8,y+12,3,36,1,\"color\");\n  tile(14,y+3,54,first+index);\n  item(w*.59,y+30,14,first+index,\"#ECFAFF\");\n }\n}\ntext(w*.25,h-24,14,\"PREVIOUS\",\"color\");\ntext(w*.75,h-24,14,\"NEXT\",\"color\");"
   },
   "screens": {
     "menu": [
@@ -15,7 +15,7 @@
           1000,
           1000
         ],
-        "fill": "#07111F",
+        "fill": "#100F22",
         "radius": 10
       },
       {
@@ -26,7 +26,7 @@
           988,
           78
         ],
-        "fill": "#0C1828",
+        "fill": "#100F22",
         "radius": 10
       },
       {
@@ -38,7 +38,7 @@
           72
         ],
         "text": "PULSE   /   {pilot}",
-        "color": "#94F2DA",
+        "color": "#E4BFFF",
         "size": 19
       },
       {
@@ -51,9 +51,9 @@
         ],
         "text": "Home",
         "action": "dashboard",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -65,9 +65,9 @@
         ],
         "text": "Hangar",
         "action": "hangar",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -79,9 +79,9 @@
         ],
         "text": "Shop",
         "action": "shop",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -93,9 +93,9 @@
         ],
         "text": "Assembly",
         "action": "assembly",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -107,9 +107,9 @@
         ],
         "text": "Settings",
         "action": "settings",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "label",
@@ -120,7 +120,7 @@
           68
         ],
         "text": "{credits} CR",
-        "color": "#94F2DA",
+        "color": "#E4BFFF",
         "size": 16
       },
       {
@@ -133,9 +133,9 @@
         ],
         "text": "Launch",
         "action": "launch",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "page",
@@ -169,7 +169,7 @@
           345,
           1000
         ],
-        "fill": "#0C1828",
+        "fill": "#100F22",
         "radius": 10
       },
       {
@@ -211,10 +211,10 @@
         "rect": [
           12,
           16,
-          165,
+          220,
           116
         ],
-        "color": "#67EDC0",
+        "color": "#CA98FF",
         "text": "HULL",
         "value": 0
       },
@@ -224,10 +224,10 @@
         "rect": [
           12,
           142,
-          165,
+          220,
           116
         ],
-        "color": "#78CFFF",
+        "color": "#58FAEB",
         "text": "SHIELD",
         "value": 1
       },
@@ -241,9 +241,9 @@
         ],
         "text": "Target",
         "action": "target",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -255,9 +255,9 @@
         ],
         "text": "Chat",
         "action": "chat",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -269,9 +269,9 @@
         ],
         "text": "Hangar",
         "action": "hangar",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -283,9 +283,9 @@
         ],
         "text": "Quests",
         "action": "quests",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "button",
@@ -297,9 +297,9 @@
         ],
         "text": "Settings",
         "action": "settings",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       },
       {
         "kind": "hotbar",
@@ -320,9 +320,9 @@
         ],
         "text": "Map",
         "action": "minimap",
-        "fill": "#20475B",
-        "color": "#D7FFFA",
-        "radius": 6
+        "fill": "#312749",
+        "color": "#F5E8FF",
+        "radius": 14
       }
     ]
   }

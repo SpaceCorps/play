@@ -1,10 +1,113 @@
 {
-  "format": 1,
-  "hud": {
-    "hull": "#80ffbb",
-    "shield": "#beafff",
-    "accent": "#f0ff98",
-    "corners": 0,
-    "script": "12 50 42 50 line.accent\n178 50 208 50 line.accent\n12 14 hull 88 * 5 box.hull\n208 shield 88 * - 14 shield 88 * 5 box.shield\n110 34 hull 18 * 3 + 2 ring.hull\n110 34 shield 6 * 22 + 2 ring.shield"
+  "format": 3,
+  "components": {
+    "Telemetry": "let hullRatio=clamp(hp/max(1,maxHp),0,1);\nlet shieldRatio=clamp(shield/max(1,maxShield),0,1);\nlet s=min(w/360,h/170);\nlet x=w*.225;\nlet y=h*.53;\nlet r=s*52;\n\nrect(0,0,w,h,s*26,\"#10192A\");\nline(w*.36,h*.134,w*.64,h*.134,s*2,\"#395370\");\ntext(w*.5,h*.25,s*13,\"{map}\",\"#97FADF\");\nnumber(w*.5,h*.49,s*30,speed,\"#F5F9FF\");\ntext(w*.5,h*.648,s*11,\"M / S\",\"#9AB8D9\");\nline(w*.36,h*.81,w*.64,h*.81,s*2,\"#395370\");\nlet a=0;\nr=s*50;\ny=h*.48;\nx=w*.19;\ncircle(x,y,r,\"#172F3A\");\nring(x,y,r*.84,1,\"#366563\");\nrepeat 22 {\n a=2.16+index*.242;\n line(x+r*.96*cos(a),y+r*.96*sin(a),x+r*1.1*cos(a),y+r*1.1*sin(a),3*s,\"#395370\");\n if(index<hullRatio*22){line(x+r*.96*cos(a),y+r*.96*sin(a),x+r*1.1*cos(a),y+r*1.1*sin(a),3*s,\"#75FCD5\");}\n}\nnumber(x,y,s*20,hp,\"#EDFFF9\");\ntext(x,h*.85,s*12,\"HULL\",\"#75FCD5\");\nx=w*.81;\ncircle(x,y,r,\"#292444\");\nring(x,y,r*.84,1,\"#564770\");\nrepeat 22 {\n a=2.16+index*.242;\n line(x+r*.96*cos(a),y+r*.96*sin(a),x+r*1.1*cos(a),y+r*1.1*sin(a),3*s,\"#395370\");\n if(index<shieldRatio*22){line(x+r*.96*cos(a),y+r*.96*sin(a),x+r*1.1*cos(a),y+r*1.1*sin(a),3*s,\"#BF9EFF\");}\n}\nnumber(x,y,s*20,shield,\"#F7F1FF\");\ntext(x,h*.85,s*12,\"SHIELD\",\"#BF9EFF\");"
+  },
+  "screens": {
+    "hud": [
+      {
+        "kind": "canvas",
+        "rect": [
+          12,
+          16,
+          277,
+          204
+        ],
+        "component": "Telemetry"
+      },
+      {
+        "kind": "button",
+        "rect": [
+          304,
+          19,
+          92,
+          42
+        ],
+        "text": "Target",
+        "action": "target",
+        "fill": "#122236",
+        "color": "#94FFDB",
+        "radius": 18
+      },
+      {
+        "kind": "button",
+        "rect": [
+          405,
+          19,
+          92,
+          42
+        ],
+        "text": "Chat",
+        "action": "chat",
+        "fill": "#122236",
+        "color": "#94FFDB",
+        "radius": 18
+      },
+      {
+        "kind": "button",
+        "rect": [
+          506,
+          19,
+          92,
+          42
+        ],
+        "text": "Hangar",
+        "action": "hangar",
+        "fill": "#122236",
+        "color": "#94FFDB",
+        "radius": 18
+      },
+      {
+        "kind": "button",
+        "rect": [
+          607,
+          19,
+          92,
+          42
+        ],
+        "text": "Quests",
+        "action": "quests",
+        "fill": "#122236",
+        "color": "#94FFDB",
+        "radius": 18
+      },
+      {
+        "kind": "button",
+        "rect": [
+          708,
+          19,
+          92,
+          42
+        ],
+        "text": "Settings",
+        "action": "settings",
+        "fill": "#122236",
+        "color": "#94FFDB",
+        "radius": 18
+      },
+      {
+        "kind": "hotbar",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "kind": "button",
+        "rect": [
+          809,
+          19,
+          92,
+          42
+        ],
+        "text": "Map",
+        "action": "minimap",
+        "fill": "#122236",
+        "color": "#94FFDB",
+        "radius": 18
+      }
+    ]
   }
 }

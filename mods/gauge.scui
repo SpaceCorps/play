@@ -8,12 +8,14 @@ let top = maxHp;
 if (value == 1) { current = shield; top = maxShield; }
 let ratio = clamp(current / max(1, top), 0, 1);
 if (clicked) { percent = 1 - percent; }
-rect(0,0,w,h,16,"#081A25");
-if (hovered) { rect(2,2,w-4,h-4,14,"#123449"); }
+rect(0,0,w,h,16,"#140F26");
+if (hovered) { rect(2,2,w-4,h-4,14,"#312049"); }
 let a = 0;
+ring(x,y,r*.645,1,"color");
+line(w*.535,h*.2,w*.535,h*.8,1,"#685393");
 repeat 28 {
  a = 2.45 + index * .164;
- line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,"#284156");
+ line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,"#44375F");
  if (index < ratio*28) {
   line(x+cos(a)*r*.76,y+sin(a)*r*.76,x+cos(a)*r,y+sin(a)*r,3,"color");
  }

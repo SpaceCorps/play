@@ -34,10 +34,16 @@
           <a href="../ice-vector.json" download><img src="../ice-vector.png" alt="Ice Vector HUD in flight">Ice Vector ↓</a>
           <a href="../solar-relay.json" download><img src="../solar-relay.png" alt="Solar Relay HUD in flight">Solar Relay ↓</a>
           <a href="../mint-circuit.json" download><img src="../mint-circuit.png" alt="Mint Circuit HUD in flight">Mint Circuit ↓</a>
+          <a href="../pink-kitty.json" download><img src="../pink-kitty-station.png" alt="Pink Kitty dashboard">Pink Kitty ↓</a>
+          <a href="../monochrome.json" download><img src="../monochrome-station.png" alt="Monochrome dashboard">Monochrome ↓</a>
         </div>
+        <h3>Theme the whole interface</h3>
+        <p>Try <a href="../?item=-9">Pink Kitty</a> or <a href="../?item=-10">Monochrome</a>. Their format 3 packages use <code>"palette": "pink"</code> or <code>"palette": "grayscale"</code> at the top level. Include at least one screen. Remove the palette field to keep the original colors.</p>
+        <p>The client recolors interface text, lines and panels, including the native menus. World graphics and artwork keep their colors. Mods never receive the contents of protected prompts. Only one palette can run at a time. Choose Default UI to turn off the theme and custom screens together.</p>
+        <h3>Customize the flight instruments</h3>
         <ol>
-          <li>Download Ice Vector and change <code>hull</code> to <code>#FFCF82</code>. Set <code>corners</code> to <code>4</code> for a squarer frame. Keep the quotes around colors.</li>
-          <li>Save a copy as <code>my-hud.json</code> in UTF-8. Leave the script in place or remove that field for a color-only skin.</li>
+          <li>Download Ice Vector and replace <code>#78DEFF</code> with <code>#FFCF82</code> in <code>components.Telemetry</code> to recolor its hull meter and speed dial. Keep the quotes around colors.</li>
+          <li>Save a copy as <code>my-hud.json</code> in UTF-8. Keep the Telemetry component and its matching HUD canvas together.</li>
           <li>Run the optional <a href="#cli">local checks</a>, then <a href="../?upload=1">upload the file</a> under Interface. Use a distinct title and credit the original. Select Subscribe on the published listing.</li>
         </ol>
         <p class="note">You can subscribe now. In-game support starts with the client update after 0.5.17. Subscriptions install on Home sign-in and sync every minute. To sync right away, open <strong>Settings → Mods</strong> and select <strong>Refresh</strong>. The HUD is visible in flight.</p>
@@ -254,7 +260,7 @@ python scmods.py upload station.json --pilot YourPilot --name "Orbit" --category
       </section>
       <section id="conflicts">
         <h2>Resolve conflicts</h2>
-        <p>Mods claiming the same screen, HUD or audio mix conflict automatically. Format 2 also supports a top-level <code>"incompatible": [42, 75]</code> list for other conflicts. Use up to 32 unique mod numbers from listing links. Either author can declare a conflict. A format 1 HUD and a replacement HUD share a slot.</p>
+        <p>Mods claiming the same screen, palette, HUD or audio mix conflict automatically. Format 2 also supports a top-level <code>"incompatible": [42, 75]</code> list for other conflicts. Use up to 32 unique mod numbers from listing links. Either author can declare a conflict. A format 1 HUD and a replacement HUD share a slot.</p>
         <p>The newest direct subscription wins. Collections follow, newest first, in their saved order. A conflict pauses the whole losing package. Subscriptions shows which mod won. Unsubscribe from the winner to restore the next compatible mod, or follow a collection member directly to give it priority.</p>
       </section>
       <section id="preset">
