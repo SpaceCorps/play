@@ -59,6 +59,19 @@
     '-2':['solar-relay','Solar Relay · Amber speed dial and angled power bars'],
     '-3':['mint-circuit','Mint Circuit · Mint and violet hull and shield dials']
   };
+  // Show the downloadable designs while Home still serves the first starter set.
+  // Never send a subscription or collection mutation for an unpublished item.
+  const upcoming = [
+    {id:-9,name:'Pink Kitty',file:'pink-kitty',description:'Fly with a kitten copilot, paw lights and live hull and shield gauges. Rose and blush colors carry through the station and settings.'},
+    {id:-10,name:'Monochrome',file:'monochrome',description:'A grayscale station dashboard, compact flight strip and quiet menus. The game world and artwork keep their colors.'}
+  ].map(theme=>({...theme,official:true,author:'SpaceCorps',kind:'mod',category:'Interface',format:'preset',preview:true}));
+  let pending = [];
+  function previewDownload(row) {
+    const link=el('a','Download JSON','download');
+    link.href=row.file+'.json';
+    link.download=row.file+'.json';
+    return link;
+  }
   function images(row) {
     if (row.official && (row.id === -9 || row.id === -10)) {
       const file = row.id === -9 ? 'pink-kitty' : 'monochrome';
@@ -161,6 +174,7 @@
     return row.subscribers.toLocaleString('en') + (row.subscribers===1?' subscriber':' subscribers');
   }
   function follow(row) {
+    if(row.preview)return button('Preview',()=>details(row.id),'primary');
     const on = direct.has(row.id);
     const inherited = library.some(i=>i.id===row.id && i.via);
     const b = button(on?'✓ Subscribed':inherited?'+ Follow directly':'+ Subscribe',() => subscribe(row,!on),on?'following':'primary');
@@ -180,8 +194,8 @@
     const row=data[slide];
     const main=el('div',undefined,'feature-copy');
     const actions=el('div',undefined,'actions');
-    actions.append(follow(row),button('View details',()=>details(row.id),'glass'));
-    main.append(el('span','Spotlight  /  '+row.category,'eyebrow'),el('h2',row.name),el('p',row.description || 'By '+row.author),actions);
+    actions.append(follow(row),row.preview?previewDownload(row):button('View details',()=>details(row.id),'glass'));
+    main.append(el('span',row.preview?'Next update  /  Interface':'Spotlight  /  '+row.category,'eyebrow'),el('h2',row.name),el('p',row.description || 'By '+row.author),actions);
     const bg=art(row);
     bg.loading='eager';
     if(bg.classList.contains('no-shot'))bg.hidden=true;
@@ -210,7 +224,7 @@
     const inherited = library.find(r=>r.id===row.id && r.via);
     const parent=inherited && library.find(r=>r.id===inherited.via);
     const winner=blocker(row);
-    actions.append(el('small',winner?'Paused by '+winner.name:parent?'Via '+parent.name:stats(row)),follow(row));
+    actions.append(el('small',row.preview?'Next update':winner?'Paused by '+winner.name:parent?'Via '+parent.name:stats(row)),follow(row));
     card.append(open,actions);
     return card;
   }
@@ -258,7 +272,13 @@
       if(request!==version)return;
       more=!!result.more;
       page=offset+result.items.length;
-      data=append?[...data,...result.items]:result.items;
+      if(tab==='mod' && !append && !q && !category) {
+        const original=result.items.some(r=>r.id===-1 && r.revision===1);
+        pending=original?upcoming.filter(t=>!result.items.some(r=>r.id===t.id)):[];
+      }
+      const previews=tab==='mod' && (!category || category==='Interface')
+        ?pending.filter(r=>[r.name,r.description,r.author].join(' ').toLowerCase().includes(q.toLowerCase())):[];
+      data=append?[...data,...result.items]:[...previews,...result.items];
       render();
     } catch(e) {
       if(request===version)$('message').replaceChildren(el('p',e.message),button('Retry',()=>reload()));
@@ -334,6 +354,16 @@
   async function details(id) {
     const request=modal('Loading…');
     try {
+      const preview=pending.find(r=>r.id===id);
+      if(preview){
+        $('modal-title').textContent=preview.name;
+        const body=$('body');
+        gallery(body,preview);
+        body.append(el('p',preview.description,'description'),
+          el('p','Preview for the next game update. You can download the source now. Subscriptions will open with the update.','notice'),
+          previewDownload(preview));
+        return;
+      }
       const result=await api('mods/'+id);
       if(request!==panelVersion)return;
       const row=result.item;
@@ -350,6 +380,7 @@
         buttons.append(link);
       }
       gallery(body,row);
+      if(row.official && pending.length)body.append(el('p','Screenshots show the upcoming redesign. Subscribe now for the current version and get the redesign automatically with the next update.','notice'));
       if(row.format==='preset'){
         const targets=row.targets||[];
         if(targets.length>5 || targets.some(t=>t.startsWith('flight.'))){
