@@ -45,6 +45,20 @@
 .workshop small {color:var(--text-2);font-size:13px;line-height:1.5}
 .workshop select,.workshop textarea {border:1px solid var(--border);border-radius:8px;padding:10px 12px;color:var(--text);font:14px var(--font);background:var(--surface)}
 .workshop button,.workshop .download {display:inline-flex;align-items:center;justify-content:center;gap:8px}
+/* Leave room for the chevron even when the OS draws its arrow against the edge. */
+.workshop select {cursor:pointer;min-height:40px}
+@media (forced-colors:none) {
+  .workshop select {
+    appearance:none;
+    padding-inline:14px 38px;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d1cec6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-size:16px 16px;
+    background-repeat:no-repeat;
+    background-position:right 12px center;
+  }
+  .workshop select:dir(rtl) {background-position:left 12px center}
+}
+.workshop select:hover {border-color:var(--text-3)}
 .workshop button:focus-visible,.workshop input:focus-visible,.workshop select:focus-visible,.workshop textarea:focus-visible {outline:2px solid var(--accent-hover);outline-offset:3px}
 .workshop svg {width:18px;height:18px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .heading,.navigation,.toolbar,.card-actions,.modal-head {display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -103,7 +117,7 @@
 #panel .danger,#panel #error {color:#ffa18a}
 #panel #error:empty {display:none}
 #panel a {font-size:14px}
-#panel input:not([type=checkbox]),#panel textarea,#panel select {box-sizing:border-box;width:100%;display:block;min-width:0;margin:6px 0;background:var(--bg);resize:vertical}
+#panel input:not([type=checkbox]),#panel textarea,#panel select {box-sizing:border-box;width:100%;display:block;min-width:0;margin:6px 0;background-color:var(--bg);resize:vertical}
 #panel label {display:block;font-size:14px;margin:13px 0}
 #panel label span {float:right;color:var(--text-2)}
 #panel .agree {display:flex;gap:8px;align-items:flex-start;color:var(--text-2)}
@@ -131,13 +145,13 @@
   #tabs button {font-size:14px}
   .feature-copy {padding:24px 20px 44px;min-height:270px}
   .slides {bottom:8px;left:18px}
-  .choices select {min-width:0;max-width:100%;flex:1}
+  .choices select {max-width:100%;flex:auto}
   .toolbar {gap:10px;margin-top:24px}
   .workshop main {padding-inline:16px}
 }
 @media(max-width:650px){
   #gallery {grid-template-columns:1fr}
-  .choices {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);width:100%}
+  .choices {width:100%}
   .heading .actions button {padding:9px;font-size:13px}
   .heading .actions {gap:6px}
   .feature-copy p {font-size:14px;-webkit-line-clamp:3}
