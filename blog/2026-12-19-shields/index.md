@@ -108,9 +108,9 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 ## More from the blog
 
 - [Drones in SpaceCorps 2027: Levels, Slots, Master Drone](https://play.spacecorps.tech/blog/2026-12-08-drones/)
+- [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/)
 - [SpaceCorps hull plating: armour that adds hull](https://play.spacecorps.tech/blog/2026-12-20-hull-plating/)
 - [SpaceCorps drone formations: 16 shapes, 16 trade-offs](https://play.spacecorps.tech/blog/2026-12-20-formations/)
 - [SpaceCorps lasers and ammo: how a shot is built](https://play.spacecorps.tech/blog/2026-12-19-lasers/)
-- [SpaceCorps ship speed: how engines add up](https://play.spacecorps.tech/blog/2026-12-18-speed/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

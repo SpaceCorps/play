@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-21: [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/index.md): How SpaceCorps extra slots work: Repair Drones, Cloaking CPUs, Laser Optics, Jump and Base CPUs, Auto-Rocket, what each costs and how to get more slots.
 - 2026-12-20: [SpaceCorps hull plating: armour that adds hull](https://play.spacecorps.tech/blog/2026-12-20-hull-plating/index.md): How SpaceCorps hull plating works: the three plates, 8,000 to 25,000 hull each, hull plate slots, Skylab research, Forge buffs and the Booster it is not.
 - 2026-12-20: [SpaceCorps drone formations: 16 shapes, 16 trade-offs](https://play.spacecorps.tech/blog/2026-12-20-formations/index.md): How SpaceCorps drone formations work: 16 shapes that trade shield, speed, lasers and rockets, how to research and craft one, and which to wear when.
 - 2026-12-19: [SpaceCorps shields: absorbance, recharge, limits](https://play.spacecorps.tech/blog/2026-12-19-shields/index.md): How SpaceCorps shields work: absorbance, capacity, recharge, slot ranking, shield penetration and the Season Store, Forge and research that push it past 100%.
