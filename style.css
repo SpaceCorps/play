@@ -249,7 +249,7 @@ a.status:focus-visible { border-radius: 999px; }
 .window figcaption { padding: 10px 14px 12px; font-size: 13.5px; color: var(--text-2); border-top: 1px solid var(--separator); }
 .trailer { display: block; position: relative; overflow: hidden; text-decoration: none; background: #100a18; }
 .trailer img { display: block; width: 100%; height: auto; }
-.trailer-cta { position: absolute; top: 37%; left: 55%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .65em; color: white; background: rgb(10 9 15 / 90%); padding: .8em 1.15em; border: 1px solid rgb(255 255 255 / 40%); border-radius: 999px; box-shadow: 0 4px 20px #0006; font-size: clamp(13px, 1.5vw, 18px); font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.trailer-cta { position: absolute; width: max-content; top: 37%; left: 55%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .65em; color: white; background: rgb(10 9 15 / 90%); padding: .8em 1.15em; border: 1px solid rgb(255 255 255 / 40%); border-radius: 999px; box-shadow: 0 4px 20px #0006; font-size: clamp(13px, 1.5vw, 18px); font-weight: 600; line-height: 1.2; white-space: nowrap; }
 .trailer-cta time { font-size: .85em; font-weight: 500; border-left: 1px solid #ffffff50; padding-left: .8em; }
 .trailer:is(:hover, :focus-visible) .trailer-cta { background: white; color: #141216; }
 .trailer:is(:hover, :focus-visible) time { border-color: #0004; }
