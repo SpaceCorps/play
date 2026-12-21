@@ -1,0 +1,127 @@
+{
+  "format": 3,
+  "components": {
+    "Telemetry": "let hullRatio=clamp(hp/max(1,maxHp),0,1);\nlet shieldRatio=clamp(shield/max(1,maxShield),0,1);\nlet s=min(w/360,h/170);\nlet x=w*.225;\nlet y=h*.53;\nlet r=s*52;\n\nrect(0,0,w,h,s*25,\"#fdaacb\");\nrect(2,2,w-4,h-4,s*24,\"#441333\");\nrect(w*.417,h*.08,w*.55,h*.84,s*16,\"#69234d\");\nlet px=w*.90;\nlet py=h*.23;\nlet pr=6*s;\n\ncircle(px,py,pr,\"#ffbbdd\");\ncircle(px-pr,py-pr*1.1,pr*.47,\"#ffbbdd\");\ncircle(px,py-pr*1.56,pr*.47,\"#ffbbdd\");\ncircle(px+pr,py-pr*1.1,pr*.47,\"#ffbbdd\");\n\ny=h*.44;\nr=s*43;\n\n// Helmet, ears, cheeks and whiskers. All geometry scales with the face.\ncircle(x,y,r*1.14,\"#ee94bf\");\ncircle(x,y,r*1.09,\"#4b1641\");\nlet side=1;\nrepeat 2 {\n side=index*2-1;\n line(x+side*r*.71,y-r*1.04,x+side*r*.76,y-r*.30,r*.22,\"#ffe4f2\");\n line(x+side*r*.71,y-r*1.04,x+side*r*.20,y-r*.60,r*.22,\"#ffe4f2\");\n line(x+side*r*.71,y-r*.94,x+side*r*.45,y-r*.48,r*.17,\"#ff76aa\");\n line(x+side*r*.71,y-r*.94,x+side*r*.72,y-r*.40,r*.14,\"#ff76aa\");\n}\nrect(x-r*.95,y-r*.69,r*1.90,r*1.45,r*.63,\"#ffe4f2\");\ncircle(x,y+r*.16,r*.031,\"#401435\");\nrepeat 2 {\n side=index*2-1;\n circle(x+side*r*.37,y-r*.04,r*.105,\"#401435\");\n circle(x+side*r*.4,y-r*.075,r*.032,\"#ffffff\");\n rect(x+side*r*.54-r*.16,y+r*.14,r*.32,r*.12,r*.06,\"#ff76aa\");\n line(x,y+r*.14,x+side*r*.1,y+r*.24,r*.05,\"#401435\");\n line(x+side*r*.1,y+r*.24,x+side*r*.21,y+r*.17,r*.05,\"#401435\");\n line(x+side*r*.82,y+r*.02,x+side*r*1.21,y-r*.07,r*.045,\"#ff76aa\");\n line(x+side*r*.82,y+r*.18,x+side*r*1.18,y+r*.30,r*.045,\"#ff76aa\");\n}\ncircle(x+r*.36,y-r*.73,r*.2,\"#f4529f\");\ncircle(x+r*.77,y-r*.81,r*.2,\"#f4529f\");\ncircle(x+r*.56,y-r*.77,r*.14,\"#ffbade\");\n\nnumber(x-s*14,h*.86,19*s,speed,\"#ffe5f2\");\ntext(x+s*24,h*.86,11*s,\"M/S\",\"#ff9aca\");\ntext(w*.535,h*.23,13*s,\"HULL\",\"#ffe5f2\");\ntext(w*.55,h*.62,13*s,\"SHIELD\",\"#ffe5f2\");\nnumber(w*.737,h*.23,19*s,hp,\"#ffffff\");\nnumber(w*.798,h*.62,19*s,shield,\"#ffffff\");\nrepeat 11 {\n x=w*(.482+index*.042);\n circle(x,h*.38,s*5,\"#381533\");\n circle(x,h*.77,s*5,\"#381533\");\n if(index<hullRatio*11){circle(x,h*.38,s*5,\"#ffa6d7\");}\n if(index<shieldRatio*11){circle(x,h*.77,s*5,\"#ffe4f2\");}\n}",
+    "Station": "let s=min(w/960,h/600);\nlet x=w*.72;\nlet y=h*.447;\nlet r=s*118;\nrect(0,0,w,h,18,\"#41132f\");\nrepeat 3 {ring(x,y,r*(1.55+index*.27),1,\"#743157\");}\nlet a=0;\nlet u=0;\nlet v=0;\nrepeat 14 {\n a=index*2.39+time*.014;\n u=x+cos(a)*r*(1.58+.42*sin(index*3.22));\n v=y+sin(a)*r*(1.66+.36*cos(index*5.15));\n line(u-5*s,v,u+5*s,v,s*2,\"#f399c9\");\n line(u,v-5*s,u,v+5*s,s*2,\"#f399c9\");\n}\n\n// Helmet, ears, cheeks and whiskers. All geometry scales with the face.\ncircle(x,y,r*1.14,\"#ee94bf\");\ncircle(x,y,r*1.09,\"#4b1641\");\nlet side=1;\nrepeat 2 {\n side=index*2-1;\n line(x+side*r*.71,y-r*1.04,x+side*r*.76,y-r*.30,r*.22,\"#ffe4f2\");\n line(x+side*r*.71,y-r*1.04,x+side*r*.20,y-r*.60,r*.22,\"#ffe4f2\");\n line(x+side*r*.71,y-r*.94,x+side*r*.45,y-r*.48,r*.17,\"#ff76aa\");\n line(x+side*r*.71,y-r*.94,x+side*r*.72,y-r*.40,r*.14,\"#ff76aa\");\n}\nrect(x-r*.95,y-r*.69,r*1.90,r*1.45,r*.63,\"#ffe4f2\");\ncircle(x,y+r*.16,r*.031,\"#401435\");\nrepeat 2 {\n side=index*2-1;\n circle(x+side*r*.37,y-r*.04,r*.105,\"#401435\");\n circle(x+side*r*.4,y-r*.075,r*.032,\"#ffffff\");\n rect(x+side*r*.54-r*.16,y+r*.14,r*.32,r*.12,r*.06,\"#ff76aa\");\n line(x,y+r*.14,x+side*r*.1,y+r*.24,r*.05,\"#401435\");\n line(x+side*r*.1,y+r*.24,x+side*r*.21,y+r*.17,r*.05,\"#401435\");\n line(x+side*r*.82,y+r*.02,x+side*r*1.21,y-r*.07,r*.045,\"#ff76aa\");\n line(x+side*r*.82,y+r*.18,x+side*r*1.18,y+r*.30,r*.045,\"#ff76aa\");\n}\ncircle(x+r*.36,y-r*.73,r*.2,\"#f4529f\");\ncircle(x+r*.77,y-r*.81,r*.2,\"#f4529f\");\ncircle(x+r*.56,y-r*.77,r*.14,\"#ffbade\");\n\ntext(x,h*.765,17*s,\"P I N K    K I T T Y\",\"#ffbbdd\");\nlet px=w*.10;\nlet py=h*.184;\nlet pr=10*s;\n\ncircle(px,py,pr,\"#ffbbdd\");\ncircle(px-pr,py-pr*1.1,pr*.47,\"#ffbbdd\");\ncircle(px,py-pr*1.56,pr*.47,\"#ffbbdd\");\ncircle(px+pr,py-pr*1.1,pr*.47,\"#ffbbdd\");\n\ntext(w*.265,h*.18,18*s,\"PILOT    /    {pilot}\",\"#ffe5f2\");\ntext(w*.254,h*.32,34*s,\"Welcome home\",\"#ffffff\");\nrect(w*.08,h*0.425,w*.32,h*.112,26*s,\"#822A55\");\nif(hover(w*.08,h*0.425,w*.32,h*.112)){rect(w*.08,h*0.425,w*.32,h*.112,26*s,\"#AA4077\");}\ntext(w*.24,h*0.481,s*19,\"Hangar\",\"#FFFFFF\");\nopen(w*.08,h*0.425,w*.32,h*.112,\"hangar\");\nrect(w*.08,h*0.565,w*.32,h*.112,26*s,\"#822A55\");\nif(hover(w*.08,h*0.565,w*.32,h*.112)){rect(w*.08,h*0.565,w*.32,h*.112,26*s,\"#AA4077\");}\ntext(w*.24,h*0.621,s*19,\"Shop\",\"#FFFFFF\");\nopen(w*.08,h*0.565,w*.32,h*.112,\"shop\");\nrect(w*.08,h*0.705,w*.32,h*.112,26*s,\"#FFC1DF\");\nif(hover(w*.08,h*0.705,w*.32,h*.112)){rect(w*.08,h*0.705,w*.32,h*.112,26*s,\"#FFFFFF\");}\ntext(w*.24,h*0.761,s*19,\"Launch\",\"#1A1118\");\nopen(w*.08,h*0.705,w*.32,h*.112,\"launch\");"
+  },
+  "screens": {
+    "hud": [
+      {
+        "kind": "canvas",
+        "rect": [
+          12,
+          16,
+          277,
+          204
+        ],
+        "component": "Telemetry"
+      },
+      {
+        "kind": "button",
+        "rect": [
+          304,
+          19,
+          92,
+          42
+        ],
+        "text": "Target",
+        "action": "target",
+        "fill": "#872951",
+        "color": "#FFE9F5",
+        "radius": 22
+      },
+      {
+        "kind": "button",
+        "rect": [
+          405,
+          19,
+          92,
+          42
+        ],
+        "text": "Chat",
+        "action": "chat",
+        "fill": "#872951",
+        "color": "#FFE9F5",
+        "radius": 22
+      },
+      {
+        "kind": "button",
+        "rect": [
+          506,
+          19,
+          92,
+          42
+        ],
+        "text": "Hangar",
+        "action": "hangar",
+        "fill": "#872951",
+        "color": "#FFE9F5",
+        "radius": 22
+      },
+      {
+        "kind": "button",
+        "rect": [
+          607,
+          19,
+          92,
+          42
+        ],
+        "text": "Quests",
+        "action": "quests",
+        "fill": "#872951",
+        "color": "#FFE9F5",
+        "radius": 22
+      },
+      {
+        "kind": "button",
+        "rect": [
+          708,
+          19,
+          92,
+          42
+        ],
+        "text": "Settings",
+        "action": "settings",
+        "fill": "#872951",
+        "color": "#FFE9F5",
+        "radius": 22
+      },
+      {
+        "kind": "hotbar",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "kind": "button",
+        "rect": [
+          809,
+          19,
+          92,
+          42
+        ],
+        "text": "Map",
+        "action": "minimap",
+        "fill": "#872951",
+        "color": "#FFE9F5",
+        "radius": 22
+      }
+    ],
+    "dashboard": [
+      {
+        "kind": "canvas",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "component": "Station"
+      }
+    ]
+  },
+  "palette": "pink"
+}

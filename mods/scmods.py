@@ -42,7 +42,9 @@ def preset(data):
     fields = {"audio", "hud", "format"}
     definitions = obj.get("components", {})
     if obj["format"] == 3:
-        fields.add("components")
+        fields.update(("components", "palette"))
+        if "palette" in obj and (obj["palette"] not in ("pink", "grayscale") or not obj.get("screens")):
+            raise ValueError("Use pink or grayscale with a format 3 screen")
         if not isinstance(definitions, dict) or not all(isinstance(s, str) for s in definitions.values()):
             raise ValueError("Use component names mapped to source strings")
     if obj["format"] >= 2:

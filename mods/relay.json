@@ -11,7 +11,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": "SHOP    /    LIST"
       }
     ],
@@ -25,7 +25,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": "ASSEMBLY"
       }
     ],
@@ -39,7 +39,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": "ASSEMBLY"
       }
     ],
@@ -53,7 +53,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": ""
       }
     ],
@@ -67,7 +67,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": ""
       }
     ],
@@ -81,7 +81,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": ""
       }
     ],
@@ -95,7 +95,7 @@
           1000,
           1000
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": ""
       }
     ],
@@ -109,7 +109,7 @@
           1000,
           570
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": ""
       },
       {
@@ -132,7 +132,7 @@
           1000,
           740
         ],
-        "color": "#62F1D2",
+        "color": "#FFBB81",
         "text": ""
       },
       {
@@ -147,11 +147,11 @@
     ]
   },
   "components": {
-    "Store": "// Local catalog with click-to-review, never an automatic purchase.\nstate first=0;\nstate review=0;\nlet rows=clamp(floor((h-144)/60),1,12);\nlet y=0;\nlet i=0;\nrect(0,0,w,h,12,\"#081721\");\ntext(w*.15,32,18,\"{text}\",\"color\");\nif(review){\n rect(w*.72,12,w*.25,40,9,\"#143B48\");\n text(w*.845,32,14,\"BACK TO LIST\",\"color\");\n if(click(w*.72,12,w*.25,40)){review=0;}\n native(8,62,w-16,h-72);\n}else{\n text(w*.59,32,13,\"CREDITS\",\"#C7DFEB\");\n text(w*.76,32,13,\"THULIUM\",\"#C7DFEB\");\n number(w*.915,32,15,count,\"color\");\n if(first>=count){first=0;}\n repeat 12 {\n  i=first+index;\n  y=64+index*60;\n  if(index<rows && i<count){\n   rect(14,y,w-28,52,10,\"#102936\");\n   if(hover(14,y,w-28,52)){rect(14,y,w-28,52,10,\"#205259\");}\n   item(w*.265,y+26,15,i,\"#F1F8FF\");\n   if(read(i,0)||read(i,1)){\n    number(w*.59,y+26,16,read(i,0),\"#F6C770\");\n    number(w*.76,y+26,16,read(i,1),\"#CAB5FF\");\n   }else{ text(w*.67,y+26,13,\"SEE DETAILS\",\"#C7DFEB\"); }\n   text(w*.915,y+26,13,\"REVIEW\",\"color\");\n   choose(14,y,w-28,52,i);\n   if(click(14,y,w-28,52)){review=1;}\n  }\n }\n if(click(0,h-58,w*.33,55)){first=max(0,first-rows);}\n if(click(w*.67,h-58,w*.33,55)&&first+rows<count){first=first+rows;}\n if(click(w*.33,h-58,w*.34,55)){review=1;}\n text(w*.16,h-34,14,\"PREVIOUS\",\"color\");\n text(w*.50,h-34,14,\"ALL CONTROLS\",\"#F1F8FF\");\n text(w*.84,h-34,14,\"NEXT\",\"color\");\n}",
-    "Workshop": "// Local catalog with click-to-review, never an automatic craft.\nstate first=0;\nstate review=0;\nlet rows=clamp(floor((h-144)/60),1,12);\nlet y=0;\nlet i=0;\nrect(0,0,w,h,12,\"#081721\");\ntext(w*.15,32,18,\"{text}\",\"color\");\nif(review){\n rect(w*.72,12,w*.25,40,9,\"#143B48\");\n text(w*.845,32,14,\"BACK TO LIST\",\"color\");\n if(click(w*.72,12,w*.25,40)){review=0;}\n native(8,62,w-16,h-72);\n}else{\n text(w*.59,32,13,\"CREDITS\",\"#C7DFEB\");\n text(w*.76,32,13,\"THULIUM\",\"#C7DFEB\");\n number(w*.915,32,15,count,\"color\");\n if(first>=count){first=0;}\n repeat 12 {\n  i=first+index;\n  y=64+index*60;\n  if(index<rows && i<count){\n   rect(14,y,w-28,52,10,\"#102936\");\n   if(hover(14,y,w-28,52)){rect(14,y,w-28,52,10,\"#205259\");}\n   item(w*.265,y+26,15,i,\"#F1F8FF\");\n   if(read(i,4)||read(i,5)){\n    number(w*.59,y+26,16,read(i,4),\"#F6C770\");\n    number(w*.76,y+26,16,read(i,5),\"#CAB5FF\");\n   }else{ text(w*.67,y+26,13,\"SEE DETAILS\",\"#C7DFEB\"); }\n   text(w*.915,y+26,13,\"REVIEW\",\"color\");\n   choose(14,y,w-28,52,i);\n   if(click(14,y,w-28,52)){review=1;}\n  }\n }\n if(click(0,h-58,w*.33,55)){first=max(0,first-rows);}\n if(click(w*.67,h-58,w*.33,55)&&first+rows<count){first=first+rows;}\n if(click(w*.33,h-58,w*.34,55)){review=1;}\n text(w*.16,h-34,14,\"PREVIOUS\",\"color\");\n text(w*.50,h-34,14,\"ALL CONTROLS\",\"#F1F8FF\");\n text(w*.84,h-34,14,\"NEXT\",\"color\");\n}",
-    "Settings": "// A custom preference pane. choose() toggles a client setting on release.\nstate advanced=0;\nlet y=0;\nlet row=min(60,(h-100)/7);\nrect(0,0,w,h,12,\"#081721\");\ntext(w*.24,31,16,\"QUICK SETTINGS\",\"color\");\nrect(w*.57,10,w*.41,40,9,\"#143B48\");\nif(advanced){\n text(w*.775,30,14,\"BACK\",\"color\");\n native(10,62,w-20,h-70);\n}else{\n text(w*.775,30,14,\"ALL SETTINGS\",\"color\");\n repeat 7 {\n  y=68+index*row;\n  rect(12,y,w-24,row-6,9,\"#102936\");\n  if(index==0){ text(w*.3,y+row*.45,15,\"Reduce motion\",\"#DBEEF4\"); }\n  if(index==1){ text(w*.3,y+row*.45,15,\"Reduce camera shake\",\"#DBEEF4\"); }\n  if(index==2){ text(w*.3,y+row*.45,15,\"Mute all audio\",\"#DBEEF4\"); }\n  if(index==3){ text(w*.3,y+row*.45,15,\"Mute music\",\"#DBEEF4\"); }\n  if(index==4){ text(w*.3,y+row*.45,15,\"Mute effects\",\"#DBEEF4\"); }\n  if(index==5){ text(w*.3,y+row*.45,15,\"Mute interface\",\"#DBEEF4\"); }\n  if(index==6){ text(w*.3,y+row*.45,15,\"Mute ambience\",\"#DBEEF4\"); }\n  if(index>1){number(w*.65,y+row*.45,14,read(index,1),\"#95BBC9\");}\n  if(read(index,0)){\n   rect(w*.79,y+row*.18,w*.13,row*.52,12,\"color\");\n   text(w*.855,y+row*.45,13,\"ON\",\"#081721\");\n  }else{\n   rect(w*.79,y+row*.18,w*.13,row*.52,12,\"#354D62\");\n   text(w*.855,y+row*.45,13,\"OFF\",\"#DBEEF4\");\n  }\n  choose(12,y,w-24,row-6,index);\n }\n}\nif(click(w*.57,10,w*.41,40)){advanced=1-advanced;}",
-    "Course": "// The ship and destination use sector coordinates.\nlet dx=w-24;\nlet dy=h-48;\nlet sx=max(1,read(0,2));\nlet sy=max(1,read(0,3));\nlet x=12+dx*read(0,0)/sx;\nlet y=12+dy*read(0,1)/sy;\nrect(0,0,w,h,8,\"#071522\");\nrepeat 7 {\n line(12+dx*index/6,12,12+dx*index/6,12+dy,1,\"#164356\");\n line(12,12+dy*index/6,12+dx,12+dy*index/6,1,\"#164356\");\n}\nif(count>1){\n line(x,y,12+dx*read(1,0)/sx,12+dy*read(1,1)/sy,2,\"#FFBC6C\");\n}\nring(x,y,9,1,\"color\");\ncircle(x,y,4,\"#FFFFFF\");\ncourse(12,12,dx,dy);\ntext(w*.5,h-16,13,\"{map}   /   SET COURSE\",\"color\");",
-    "Channel": "// Draw the channel's filtered history. The client owns the composer.\nrect(0,0,w,h,8,\"#091A25\");\ntext(w*.5,14,13,\"CHANNEL    /    LIVE\",\"color\");\nif(!count){text(w*.5,42,13,\"No channel messages\",\"#B6CEDB\");}\nrepeat 12{\n if(index<count && h-24*index>48){\n  item(w*.5,h-16-index*24,13,index,\"#EBF4FB\");\n }\n}",
-    "Sectors": "// Sector index with live dimensions. Open the full chart for route planning.\nstate show=0;\nlet i=0;\nlet x=0;\nlet y=0;\nstate first=0;\nrect(0,0,w,h,14,\"#081721\");\ntext(w*.16,32,18,\"SECTOR INDEX\",\"color\");\ntext(w*.8,32,15,\"CHART   /   INDEX\",\"color\");\nif(click(w*.6,0,w*.4,60)){show=1-show;}\nif(show){\n native(8,62,w-16,h-72);\n}else{\n repeat 24{\n  i=index+first;\n  x=12+(index%4)*(w-24)/4;\n  y=64+floor(index/4)*(h-120)/6;\n  if(i<count){\n   rect(x,y,(w-24)/4-8,(h-120)/6-6,10,\"#153441\");\n   item(x+w*.115,y+(h-120)/18,15,i,\"color\");\n   number(x+w*.07,y+(h-120)/9,12,read(i,0),\"#C7DFEB\");\n   number(x+w*.16,y+(h-120)/9,12,read(i,1),\"#C7DFEB\");\n  }\n }\n text(w*.25,h-30,14,\"PREVIOUS\",\"color\");\n text(w*.75,h-30,14,\"NEXT\",\"color\");\n if(click(0,h-54,w*.5,54)){first=max(0,first-24);}\n if(click(w*.5,h-54,w*.5,54)&&first+24<count){first=first+24;}\n}"
+    "Store": "// Local catalog with click-to-review, never an automatic purchase.\nstate first=0;\nstate review=0;\nlet rows=clamp(floor((h-144)/60),1,12);\nlet y=0;\nlet i=0;\nrect(0,0,w,h,12,\"#16191D\");\ntext(w*.15,32,18,\"{text}\",\"color\");\nline(16,54,w-16,54,1,\"#704831\");\nline(16,54,w*.24,54,3,\"color\");\nif(review){\n rect(w*.72,12,w*.25,40,9,\"#463122\");\n text(w*.845,32,14,\"BACK TO LIST\",\"color\");\n if(click(w*.72,12,w*.25,40)){review=0;}\n native(8,62,w-16,h-72);\n}else{\n text(w*.59,32,13,\"CREDITS\",\"#C7DFEB\");\n text(w*.76,32,13,\"THULIUM\",\"#C7DFEB\");\n number(w*.915,32,15,count,\"color\");\n if(first>=count){first=0;}\n repeat 12 {\n  i=first+index;\n  y=64+index*60;\n  if(index<rows && i<count){\n   rect(14,y,w-28,52,10,\"#262A32\");\n   if(hover(14,y,w-28,52)){rect(14,y,w-28,52,10,\"#704831\");}\n   rect(17,y+10,3,32,1,\"#A5653B\");\n   number(w*.057,y+26,12,i+1,\"#C88B5B\");\n   rect(w*.863,y+9,w*.106,34,4,\"#47332A\");\n   item(w*.265,y+26,15,i,\"#F1F8FF\");\n   if(read(i,0)||read(i,1)){\n    number(w*.59,y+26,16,read(i,0),\"#F6C770\");\n    number(w*.76,y+26,16,read(i,1),\"#CAB5FF\");\n   }else{ text(w*.67,y+26,13,\"SEE DETAILS\",\"#C7DFEB\"); }\n   text(w*.915,y+26,13,\"REVIEW\",\"color\");\n   choose(14,y,w-28,52,i);\n   if(click(14,y,w-28,52)){review=1;}\n  }\n }\n if(click(0,h-58,w*.33,55)){first=max(0,first-rows);}\n if(click(w*.67,h-58,w*.33,55)&&first+rows<count){first=first+rows;}\n if(click(w*.33,h-58,w*.34,55)){review=1;}\n text(w*.16,h-34,14,\"PREVIOUS\",\"color\");\n text(w*.50,h-34,14,\"ALL CONTROLS\",\"#F1F8FF\");\n text(w*.84,h-34,14,\"NEXT\",\"color\");\n}",
+    "Workshop": "// Local catalog with click-to-review, never an automatic craft.\nstate first=0;\nstate review=0;\nlet rows=clamp(floor((h-144)/60),1,12);\nlet y=0;\nlet i=0;\nrect(0,0,w,h,12,\"#16191D\");\ntext(w*.15,32,18,\"{text}\",\"color\");\nline(16,54,w-16,54,1,\"#704831\");\nline(16,54,w*.24,54,3,\"color\");\nif(review){\n rect(w*.72,12,w*.25,40,9,\"#463122\");\n text(w*.845,32,14,\"BACK TO LIST\",\"color\");\n if(click(w*.72,12,w*.25,40)){review=0;}\n native(8,62,w-16,h-72);\n}else{\n text(w*.59,32,13,\"CREDITS\",\"#C7DFEB\");\n text(w*.76,32,13,\"THULIUM\",\"#C7DFEB\");\n number(w*.915,32,15,count,\"color\");\n if(first>=count){first=0;}\n repeat 12 {\n  i=first+index;\n  y=64+index*60;\n  if(index<rows && i<count){\n   rect(14,y,w-28,52,10,\"#262A32\");\n   if(hover(14,y,w-28,52)){rect(14,y,w-28,52,10,\"#704831\");}\n   rect(17,y+10,3,32,1,\"#A5653B\");\n   number(w*.057,y+26,12,i+1,\"#C88B5B\");\n   rect(w*.863,y+9,w*.106,34,4,\"#47332A\");\n   item(w*.265,y+26,15,i,\"#F1F8FF\");\n   if(read(i,4)||read(i,5)){\n    number(w*.59,y+26,16,read(i,4),\"#F6C770\");\n    number(w*.76,y+26,16,read(i,5),\"#CAB5FF\");\n   }else{ text(w*.67,y+26,13,\"SEE DETAILS\",\"#C7DFEB\"); }\n   text(w*.915,y+26,13,\"REVIEW\",\"color\");\n   choose(14,y,w-28,52,i);\n   if(click(14,y,w-28,52)){review=1;}\n  }\n }\n if(click(0,h-58,w*.33,55)){first=max(0,first-rows);}\n if(click(w*.67,h-58,w*.33,55)&&first+rows<count){first=first+rows;}\n if(click(w*.33,h-58,w*.34,55)){review=1;}\n text(w*.16,h-34,14,\"PREVIOUS\",\"color\");\n text(w*.50,h-34,14,\"ALL CONTROLS\",\"#F1F8FF\");\n text(w*.84,h-34,14,\"NEXT\",\"color\");\n}",
+    "Settings": "// A custom preference pane. choose() toggles a client setting on release.\nstate advanced=0;\nlet y=0;\nlet row=min(60,(h-100)/7);\nrect(0,0,w,h,12,\"#16191D\");\ntext(w*.24,31,16,\"QUICK SETTINGS\",\"color\");\nrect(w*.57,10,w*.41,40,9,\"#463122\");\nif(advanced){\n text(w*.775,30,14,\"BACK\",\"color\");\n native(10,62,w-20,h-70);\n}else{\n text(w*.775,30,14,\"ALL SETTINGS\",\"color\");\n repeat 7 {\n  y=68+index*row;\n  rect(12,y,w-24,row-6,9,\"#262A32\");\n  if(index>1){\n   rect(w*.51,y+row*.43,w*.094,4,2,\"#5C4B41\");\n   rect(w*.51,y+row*.43,w*.094*clamp(read(index,1)/100,0,1),4,2,\"color\");\n  }\n  if(index==0){ text(w*.3,y+row*.45,15,\"Reduce motion\",\"#DBEEF4\"); }\n  if(index==1){ text(w*.3,y+row*.45,15,\"Reduce camera shake\",\"#DBEEF4\"); }\n  if(index==2){ text(w*.3,y+row*.45,15,\"Mute all audio\",\"#DBEEF4\"); }\n  if(index==3){ text(w*.3,y+row*.45,15,\"Mute music\",\"#DBEEF4\"); }\n  if(index==4){ text(w*.3,y+row*.45,15,\"Mute effects\",\"#DBEEF4\"); }\n  if(index==5){ text(w*.3,y+row*.45,15,\"Mute interface\",\"#DBEEF4\"); }\n  if(index==6){ text(w*.3,y+row*.45,15,\"Mute ambience\",\"#DBEEF4\"); }\n  if(index>1){number(w*.65,y+row*.45,14,read(index,1),\"#E6BFA9\");}\n  if(read(index,0)){\n   rect(w*.79,y+row*.18,w*.13,row*.52,12,\"color\");\n   text(w*.855,y+row*.45,13,\"ON\",\"#16191D\");\n  }else{\n   rect(w*.79,y+row*.18,w*.13,row*.52,12,\"#354D62\");\n   text(w*.855,y+row*.45,13,\"OFF\",\"#DBEEF4\");\n  }\n  choose(12,y,w-24,row-6,index);\n }\n}\nif(click(w*.57,10,w*.41,40)){advanced=1-advanced;}",
+    "Course": "// The ship and destination use sector coordinates.\nlet dx=w-24;\nlet dy=h-48;\nlet sx=max(1,read(0,2));\nlet sy=max(1,read(0,3));\nlet x=12+dx*read(0,0)/sx;\nlet y=12+dy*read(0,1)/sy;\nrect(0,0,w,h,8,\"#171A20\");\nrepeat 7 {\n line(12+dx*index/6,12,12+dx*index/6,12+dy,1,\"#504037\");\n line(12,12+dy*index/6,12+dx,12+dy*index/6,1,\"#504037\");\n}\nif(count>1){\n line(x,y,12+dx*read(1,0)/sx,12+dy*read(1,1)/sy,2,\"#FFBC6C\");\n}\nline(x,12,x,dy+12,1,\"#925136\");\nline(12,y,dx+12,y,1,\"#925136\");\nring(x,y,15+2*sin(time*2),1,\"#B76639\");\nring(x,y,9,1,\"color\");\ncircle(x,y,4,\"#FFFFFF\");\ncourse(12,12,dx,dy);\ntext(w*.5,h-16,13,\"{map}   /   SET COURSE\",\"color\");",
+    "Channel": "// Draw the channel's filtered history. The client owns the composer.\nrect(0,0,w,h,8,\"#091A25\");\ntext(w*.5,14,13,\"CHANNEL    /    LIVE\",\"color\");\nif(!count){text(w*.5,42,13,\"No channel messages\",\"#B6CEDB\");}\nrepeat 12{\n if(index<count && h-24*index>48){\n  item(w*.5,h-16-index*24,13,index,\"#EBF4FB\");\n }\n}\nline(4,2,w*.28,2,3,\"color\");",
+    "Sectors": "// Sector index with live dimensions. Open the full chart for route planning.\nstate show=0;\nlet i=0;\nlet x=0;\nlet y=0;\nstate first=0;\nrect(0,0,w,h,14,\"#16191D\");\ntext(w*.16,32,18,\"SECTOR INDEX\",\"color\");\ntext(w*.8,32,15,\"CHART   /   INDEX\",\"color\");\nif(click(w*.6,0,w*.4,60)){show=1-show;}\nif(show){\n native(8,62,w-16,h-72);\n}else{\n repeat 24{\n  i=index+first;\n  x=12+(index%4)*(w-24)/4;\n  y=64+floor(index/4)*(h-120)/6;\n  if(i<count){\n   rect(x,y,(w-24)/4-8,(h-120)/6-6,10,\"#153441\");\n   item(x+w*.115,y+(h-120)/18,15,i,\"color\");\n   number(x+w*.07,y+(h-120)/9,12,read(i,0),\"#C7DFEB\");\n   number(x+w*.16,y+(h-120)/9,12,read(i,1),\"#C7DFEB\");\n  }\n }\n text(w*.25,h-30,14,\"PREVIOUS\",\"color\");\n text(w*.75,h-30,14,\"NEXT\",\"color\");\n if(click(0,h-54,w*.5,54)){first=max(0,first-24);}\n if(click(w*.5,h-54,w*.5,54)&&first+24<count){first=first+24;}\n}\nline(4,2,w*.28,2,3,\"color\");"
   }
 }

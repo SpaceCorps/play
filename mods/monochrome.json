@@ -1,0 +1,127 @@
+{
+  "format": 3,
+  "components": {
+    "Telemetry": "let hullRatio=clamp(hp/max(1,maxHp),0,1);\nlet shieldRatio=clamp(shield/max(1,maxShield),0,1);\nlet s=min(w/360,h/170);\nlet x=w*.225;\nlet y=h*.53;\nlet r=s*52;\n\nrect(0,0,w,h,2,\"#121212\");\ntext(w*.17,h*.21,s*14,\"{map}\",\"#ededed\");\ntext(w*.17,h*.81,s*12,\"M / S\",\"#aaaaaa\");\nnumber(w*.17,h*.50,s*36,speed,\"#ffffff\");\nline(w*.33,h*.13,w*.33,h*.87,1,\"#484848\");\ntext(w*.475,h*.24,13*s,\"HULL\",\"#bbbbbb\");\ntext(w*.496,h*.64,13*s,\"SHIELD\",\"#bbbbbb\");\nnumber(w*.804,h*.24,21*s,hp,\"#ffffff\");\nnumber(w*.804,h*.64,21*s,shield,\"#ffffff\");\nrepeat 2 {\n y=h*(.39+index*.40);\n rect(w*.41,y,w*.5,4*s,0,\"#454545\");\n}\nrect(w*.41,h*.39,hullRatio*w*.5,4*s,0,\"#ffffff\");\nrect(w*.41,h*.79,shieldRatio*w*.5,4*s,0,\"#bdbdbd\");",
+    "Station": "let s=min(w/960,h/600);\nrect(0,0,w,h,0,\"#101010\");\ntext(w*.24,h*.178,16*s,\"S T A T I O N\",\"#bfbfbf\");\ntext(w*.24,h*.292,34*s,\"{pilot}\",\"#ffffff\");\nline(w*.48,h*.14,w*.48,h*.86,1,\"#494949\");\ntext(w*.715,h*.195,13*s,\"P I L O T    L E V E L\",\"#bbbbbb\");\nnumber(w*.715,h*.302,56*s,level,\"#ededed\");\nline(w*.55,h*.445,w*.88,h*.445,1,\"#444444\");\ntext(w*.715,h*.57,13*s,\"C R E D I T S\",\"#bbbbbb\");\nnumber(w*.715,h*.688,42*s,credits,\"#ededed\");\nrepeat 24 {rect(w*(.55+index*.014),h*.848,1,h*.012,0,\"#888888\");}\nrect(w*.08,h*0.425,w*.32,h*.112,0,\"#242424\");\nif(hover(w*.08,h*0.425,w*.32,h*.112)){rect(w*.08,h*0.425,w*.32,h*.112,0,\"#444444\");}\ntext(w*.24,h*0.481,s*19,\"Hangar\",\"#FFFFFF\");\nopen(w*.08,h*0.425,w*.32,h*.112,\"hangar\");\nrect(w*.08,h*0.565,w*.32,h*.112,0,\"#242424\");\nif(hover(w*.08,h*0.565,w*.32,h*.112)){rect(w*.08,h*0.565,w*.32,h*.112,0,\"#444444\");}\ntext(w*.24,h*0.621,s*19,\"Shop\",\"#FFFFFF\");\nopen(w*.08,h*0.565,w*.32,h*.112,\"shop\");\nrect(w*.08,h*0.705,w*.32,h*.112,0,\"#EDEDED\");\nif(hover(w*.08,h*0.705,w*.32,h*.112)){rect(w*.08,h*0.705,w*.32,h*.112,0,\"#FFFFFF\");}\ntext(w*.24,h*0.761,s*19,\"Launch\",\"#1A1118\");\nopen(w*.08,h*0.705,w*.32,h*.112,\"launch\");"
+  },
+  "screens": {
+    "hud": [
+      {
+        "kind": "canvas",
+        "rect": [
+          12,
+          16,
+          243,
+          156
+        ],
+        "component": "Telemetry"
+      },
+      {
+        "kind": "button",
+        "rect": [
+          304,
+          19,
+          92,
+          42
+        ],
+        "text": "Target",
+        "action": "target",
+        "fill": "#181818",
+        "color": "#F5F5F5",
+        "radius": 2
+      },
+      {
+        "kind": "button",
+        "rect": [
+          405,
+          19,
+          92,
+          42
+        ],
+        "text": "Chat",
+        "action": "chat",
+        "fill": "#181818",
+        "color": "#F5F5F5",
+        "radius": 2
+      },
+      {
+        "kind": "button",
+        "rect": [
+          506,
+          19,
+          92,
+          42
+        ],
+        "text": "Hangar",
+        "action": "hangar",
+        "fill": "#181818",
+        "color": "#F5F5F5",
+        "radius": 2
+      },
+      {
+        "kind": "button",
+        "rect": [
+          607,
+          19,
+          92,
+          42
+        ],
+        "text": "Quests",
+        "action": "quests",
+        "fill": "#181818",
+        "color": "#F5F5F5",
+        "radius": 2
+      },
+      {
+        "kind": "button",
+        "rect": [
+          708,
+          19,
+          92,
+          42
+        ],
+        "text": "Settings",
+        "action": "settings",
+        "fill": "#181818",
+        "color": "#F5F5F5",
+        "radius": 2
+      },
+      {
+        "kind": "hotbar",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ]
+      },
+      {
+        "kind": "button",
+        "rect": [
+          809,
+          19,
+          92,
+          42
+        ],
+        "text": "Map",
+        "action": "minimap",
+        "fill": "#181818",
+        "color": "#F5F5F5",
+        "radius": 2
+      }
+    ],
+    "dashboard": [
+      {
+        "kind": "canvas",
+        "rect": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "component": "Station"
+      }
+    ]
+  },
+  "palette": "grayscale"
+}

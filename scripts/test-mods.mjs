@@ -190,4 +190,12 @@ try {
   await expr("document.querySelector('#body .previews button:last-child').click()");
   await wait("document.querySelector('#body .screens a')?.href.endsWith('vector-minimap.png') && document.querySelector('#body .screens img')?.naturalWidth===1440");
   console.log("PASS Vector gallery and source download link");
+  for (const [id,file] of [[-9,'pink-kitty'],[-10,'monochrome']]) {
+    await S('Page.navigate',{url:BASE+'/mods/?item='+id});
+    await wait("document.querySelectorAll('#body .previews img').length===3 && document.querySelector('#body .screens a')?.href.endsWith('"+file+"-station.png')");
+    await expr("document.querySelector('#body .previews button:last-child').click()");
+    await wait("document.querySelector('#body .screens a')?.href.endsWith('"+file+"-settings.png') && document.querySelector('#body .screens img')?.naturalWidth===1440");
+    await screenshot(file);
+  }
+  console.log("PASS palette galleries and station covers");
 } finally { chrome.kill(); ws.close(); }

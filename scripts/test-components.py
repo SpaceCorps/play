@@ -21,9 +21,9 @@ with tempfile.TemporaryDirectory() as work:
     for bad in (cmd, cmd[:5] + ["Missing=console.scui", "--out", "bad.json"]):
         assert subprocess.run(bad, cwd=work, capture_output=True).returncode != 0
     assert not Path(work, "bad.json").exists()
-    for path in (packaged, mods / "ice-vector.json", mods / "station.json"):
+    for path in (packaged, *(mods / (name + ".json") for name in ("example", "ice-vector", "mint-circuit", "solar-relay", "pink-kitty", "monochrome", "station"))):
         subprocess.run([sys.executable, "-B", "scmods.py", "check", path], cwd=work, check=True)
-print("PASS source archive, component wiring, existing file protection, formats 1 through 3")
+print("PASS source archive, component wiring, existing file protection, starter packages")
 
 with tempfile.TemporaryDirectory() as work:
     expected = json.loads((mods / "relay.json").read_bytes())

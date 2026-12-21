@@ -55,11 +55,19 @@
     return {preset:'In-game', source:'Source patch', zip:'Client ZIP'}[row.format];
   }
   const starters = {
-    '-1':['ice-vector','Ice Vector · Cyan hull bar and split reticle'],
-    '-2':['solar-relay','Solar Relay · Amber flight gauge with three ticks'],
-    '-3':['mint-circuit','Mint Circuit · Mint hull bar and double ring']
+    '-1':['ice-vector','Ice Vector · Speed dial and cyan hull segments'],
+    '-2':['solar-relay','Solar Relay · Amber speed dial and angled power bars'],
+    '-3':['mint-circuit','Mint Circuit · Mint and violet hull and shield dials']
   };
   function images(row) {
+    if (row.official && (row.id === -9 || row.id === -10)) {
+      const file = row.id === -9 ? 'pink-kitty' : 'monochrome';
+      return [
+        {src:file+'-station.png',label:row.name+' · Station dashboard'},
+        {src:file+'.png',label:row.name+' · Flight instruments'},
+        {src:file+'-settings.png',label:row.name+' · Game settings'}
+      ];
+    }
     if(row.official && row.id===-8)return [
       {src:'vector-shop.png',label:'Vector · Supply depot with a custom quantity selector'},
       {src:'vector-review.png',label:'Vector · An order waiting for the pilot’s confirmation'},

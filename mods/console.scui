@@ -4,13 +4,13 @@ let x=w*.72;
 let y=h*.48;
 let r=min(w*.21,h*.35);
 let angle=time*.82;
-rect(0,0,w,h,18,"#081822");
-repeat 4 {ring(x,y,r*(index+1)/4,1,"#204257");}
-line(x-r,y,x+r,y,1,"#204257");
-line(x,y-r,x,y+r,1,"#204257");
+rect(0,0,w,h,18,"#110F24");
+repeat 4 {ring(x,y,r*(index+1)/4,1,"#403165");}
+line(x-r,y,x+r,y,1,"#403165");
+line(x,y-r,x,y+r,1,"#403165");
 repeat 24 {
  angle=index*.261799;
- line(x+cos(angle)*r*.94,y+sin(angle)*r*.94,x+cos(angle)*r,y+sin(angle)*r,2,"#537689");
+ line(x+cos(angle)*r*.94,y+sin(angle)*r*.94,x+cos(angle)*r,y+sin(angle)*r,2,"#A285DB");
 }
 angle=time*.82;
 line(x,y,x+cos(angle)*r,y+sin(angle)*r,2,"#63EDD0");
@@ -27,8 +27,8 @@ text(w*.32,h*.38,15,"PILOT","#FFFFFF");
 let row=0;
 repeat 3 {
  row=h*(.47+index*.13);
- rect(w*.08,row,w*.32,h*.1,8,"#143040");
- if (hover(w*.08,row,w*.32,h*.1)) {rect(w*.08,row,w*.32,h*.1,8,"#235263");}
+ rect(w*.08,row,w*.32,h*.1,8,"#282145");
+ if (hover(w*.08,row,w*.32,h*.1)) {rect(w*.08,row,w*.32,h*.1,8,"#54367A");}
 }
 if(tab==0){
  text(w*.24,h*.52,18,"Outfit ship","#F2FFFF");
@@ -45,3 +45,17 @@ if(tab==0){
  text(w*.24,h*.78,18,"Settings","#F2FFFF");
  open(w*.08,h*.73,w*.32,h*.10,"settings");
 }
+repeat 16 {
+ angle=index*.392699;
+ line(x+cos(angle)*r*1.065,y+sin(angle)*r*1.065,x+cos(angle)*r*1.11,y+sin(angle)*r*1.11,2,"#AE85F7");
+}
+circle(x,y,r*.26,"#271E45");
+ring(x,y,r*.26,1,"#A17BE4");
+line(x-r*.08,y+r*.07,x,y-r*.11,3,"#F5DFFF");
+line(x,y-r*.11,x+r*.08,y+r*.07,3,"#F5DFFF");
+line(x-r*.08,y+r*.07,x,y+r*.025,2,"#74F8F3");
+line(x,y+r*.025,x+r*.08,y+r*.07,2,"#74F8F3");
+text(w*.73,h*.055,13,"P U L S E    /    O R B I T A L","#CDA6FF");
+line(w*.08,h*.884,w*.40,h*.884,1,"#54367A");
+text(w*.142,h*.92,12,"CREDITS","#BAA2DB");
+number(w*.33,h*.92,17,credits,"#FFFFFF");
