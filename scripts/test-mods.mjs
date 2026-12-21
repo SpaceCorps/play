@@ -65,6 +65,17 @@ try {
   await size(375,1130);
   if(await expr("document.querySelector('#tabs').scrollWidth>document.querySelector('#tabs').clientWidth"))throw Error("hidden tabs");
   await screenshot("market-phone");
+  for (const width of [320,375,430,768,1280]) {
+    await size(width,920);
+    const fits=await expr(`[...document.querySelectorAll('.choices select')].every(field=>{
+      const style=getComputedStyle(field), ctx=document.createElement('canvas').getContext('2d');
+      ctx.font=style.font;
+      const available=field.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+      return field.getBoundingClientRect().right<=innerWidth &&
+        [...field.options].every(o=>ctx.measureText(o.text).width<=available+1);
+    })`);
+    if(!fits)throw Error('Clipped filter at '+width);
+  }
   await size(1280,1080);
   const user='Pilot'+Date.now().toString().slice(-8);
   await expr(`document.querySelector('#pilot button:last-child').click();
