@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 729ca9888658e325 -->
+<!-- wiki-i18n source: 52187091e13a80f2 -->
 <!-- wiki-i18n title: Laser -->
 # Laser & Munition {#lasers-ammo}
 
@@ -123,11 +123,11 @@ Setze sie direkt in den Slot eines Lasers ein, um seine Eigenschaften zu verstä
 
 | Name | Seltenheit | Schilddurchdringung | Kosten |
 | :--- | :--- | :---: | :--- |
-| **Penetration Amp I** | Minderwertig | +7 % | 15.000 Credits |
-| **Penetration Amp II** | Ungewöhnlich | +15 % | Nur herstellbar |
-| **Penetration Amp III** | Selten | +20 % | Nur herstellbar |
-| **Penetration Amp IV** | Episch | +25 % | Nur herstellbar |
-| **Penetration Amp V** | Ewig | +30 % | Nur herstellbar |
+| **Penetration Amp I** | Minderwertig | +5,6 % | 15.000 Credits |
+| **Penetration Amp II** | Ungewöhnlich | +12 % | Nur herstellbar |
+| **Penetration Amp III** | Selten | +16 % | Nur herstellbar |
+| **Penetration Amp IV** | Episch | +20 % | Nur herstellbar |
+| **Penetration Amp V** | Ewig | +24 % | Nur herstellbar |
 
 **Nur die erste Stufe jeder Linie wird verkauft**, im Shop. Die anderen drei stellst du in der [Montage](/wiki/06-Items/Overview.md#upgrading-modules) aus dem Amp eine Stufe darunter her, sobald du ihre Technologie im Skylab erforscht hast ([Forschung](/wiki/03-Mechanics/Research.md)). Jeder Schritt braucht Thulium, Beute der Aliens und Platten (Velkonite Reinforced Plates aus deinem Skylab für die Stufen II und III, 4 Dark Matter Plates und eine Ancient Control Unit für Stufe IV), und der neue Amp behält die Verzauberungsstufe und die Boni des Amps, den er verbraucht ([Modul-Upgrades](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)). Die Penetration-Schritte fügen eine Kristalllinse hinzu. Jeder Amp der Stufe IV braucht 4 [Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) (wie die letzte Stufe der anderen Aufwertungsketten); deshalb verlangt die Technologie eines Amps der Stufe IV zuerst die der Plate.
 
@@ -203,41 +203,41 @@ Die Siphon Battery ist Munition, um Schilde zu rauben, statt Hüllen zu brechen.
 
 Jeder Lasertreffer zieht Punkte von der Absorption deines Ziels ab, aus bis zu drei Quellen, die sich addieren: deine **Munition** (Ultra Core 5 %, Experimental Fusion Core 10 %, Antimatter Battery 20 %), deine **Penetration Amps** und eine **Drohnenformation** (Gemini +12 %; [Drohnenformationen](/wiki/03-Mechanics/Formations.md)). **Nichts begrenzt die Summe** (eine direkte Rakete addiert ihre eigene Durchdringung und die der Formation ebenso: [Raketen](/wiki/06-Items/Rockets.md)). Die Schilde nehmen dann die Absorption des Ziels abzüglich der Durchdringung des Treffers, die Hülle den Rest ([Schildmechanik](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
-- **Deine Amps zählen als Mittelwert deiner Laser.** Eine Salve ist ein Treffer, also addiert das Spiel die Durchdringung der Amps jedes Lasers (die Laser in deinen Drohnen zählen mit) und nimmt den Mittelwert über deine Laser, jeden nach seinem Schaden gewichtet, wie bei der Krit-Chance. Drei Penetration Amp IV in jedem Laser mit drei Slots ergeben 75 % (vier in jedem Helios Beam ergeben 100 %); ein Penetration Amp IV in einem von dreizehn Lasern ergibt etwa 1,9 %. Eine Wraith hat 13 Laser-Slots, also 39 Amp-Slots mit Lasern zu drei und 52 mit Helios Beams, und jeder muss gefüllt sein, um 75 % (100 % mit Helios Beams) zu erreichen.
+- **Deine Amps zählen als Mittelwert deiner Laser.** Eine Salve ist ein Treffer, also addiert das Spiel die Durchdringung der Amps jedes Lasers (die Laser in deinen Drohnen zählen mit) und nimmt den Mittelwert über deine Laser, jeden nach seinem Schaden gewichtet, wie bei der Krit-Chance. Drei Penetration Amp IV in jedem Laser mit drei Slots ergeben 60 % (vier in jedem Helios Beam ergeben 80 %); ein Penetration Amp IV in einem von dreizehn Lasern ergibt etwa 1,5 %. Eine Wraith hat 13 Laser-Slots, also 39 Amp-Slots mit Lasern zu drei und 52 mit Helios Beams, und jeder muss gefüllt sein, um 60 % (80 % mit Helios Beams) zu erreichen.
 - **Der Hangar zeigt es.** Die Kampfwerte des Hangars haben auf jedem Schiff eine Kachel **Durchdringung** mit dem Wert der Laserverstärker der gezeigten Konfiguration (0,0 % ohne Penetration Amp); Munition und Formation sind nicht darin. Das Fenster **Schiff** im Flug hat am Ende seiner unteren Zeile einen Chip **Durchdringung** (die Chips für Konfiguration und Geschwindigkeit zeigen dafür nur ein Symbol und eine Zahl): Er zeigt die Summe eines Lasertreffers, deine Amps, die getragene Formation und die abgefeuerte Munition, zusammengezählt, sobald du etwas wechselst, und sein Tooltip nennt die drei Teile.
-- **Der beste Laser ergibt 97 % mit x4, 107 % mit Antimatter, mit drei Amps in jedem Laser.** Ein Experimental Fusion Core (10 %), ein Gemini (12 %) und drei Penetration Amp IV in jedem Laser (75 %) ergeben 97 %; eine Antimatter Battery (20 %) an dessen Stelle ergibt 107 %, bei x3 statt x4 Schaden. Ein Helios Beam hat einen vierten Slot: Vier Penetration Amp IV in jedem Helios Beam ergeben mit dem Fusion Core und dem Gemini 122 %, mehr, als irgendein Schild herzugeben hat.
-- **Ein Schmiede-Bonus auf einem Penetration Amp IV zählt.** Ein Penetration Amp lässt sich wie die anderen Amps schmieden, und sein einziger Bonus multipliziert die Durchdringung: Ein aufgestiegener Bonus (+9 % bis +15 %) macht einen Penetration Amp IV zu 27,3 bis 28,8 Punkten statt 25. Im besten Aufbau kommen drei aufgestiegene zusammen auf 108 %, und jeder Punkt davon zählt.
+- **Der beste Laser ergibt 82 % mit x4, 92 % mit Antimatter, mit drei Amps in jedem Laser.** Ein Experimental Fusion Core (10 %), ein Gemini (12 %) und drei Penetration Amp IV in jedem Laser (60 %) ergeben 82 %; eine Antimatter Battery (20 %) an dessen Stelle ergibt 92 %, bei x3 statt x4 Schaden. Ein Helios Beam hat einen vierten Slot: Vier Penetration Amp IV in jedem Helios Beam ergeben mit dem Fusion Core und dem Gemini 102 %, mehr, als der beste Schild ab Werk (91 %) herzugeben hat.
+- **Ein Schmiede-Bonus auf einem Penetration Amp IV zählt.** Ein Penetration Amp lässt sich wie die anderen Amps schmieden, und sein einziger Bonus multipliziert die Durchdringung: Ein aufgestiegener Bonus (+9 % bis +15 %) macht einen Penetration Amp IV zu 21,8 bis 23 Punkten statt 20. Im besten Aufbau kommen drei aufgestiegene zusammen auf 91 %, und jeder Punkt davon zählt.
 
 | Lasersalve | Munition | Amps (3 Slots) | Formation | Summe |
 |---|---|---|---|---|
 | Experimental Fusion Core allein | 10 % | – | – | **10 %** |
 | Fusion Core + Gemini (das Beste vor den Penetration Amps) | 10 % | – | 12 % | **22 %** |
-| Fusion Core + 3 Penetration Amp I | 10 % | 21 % | – | **31 %** |
-| Fusion Core + 3 Penetration Amp II | 10 % | 45 % | – | **55 %** |
-| Fusion Core + 3 Penetration Amp III | 10 % | 60 % | – | **70 %** |
-| Fusion Core + 3 Penetration Amp IV | 10 % | 75 % | – | **85 %** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (das Beste für jeden Tag) | 5 % | 75 % | 12 % | **92 %** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (der beste Laser) | 10 % | 75 % | 12 % | **97 %** |
+| Fusion Core + 3 Penetration Amp I | 10 % | 16,8 % | – | **26,8 %** |
+| Fusion Core + 3 Penetration Amp II | 10 % | 36 % | – | **46 %** |
+| Fusion Core + 3 Penetration Amp III | 10 % | 48 % | – | **58 %** |
+| Fusion Core + 3 Penetration Amp IV | 10 % | 60 % | – | **70 %** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (das Beste für jeden Tag) | 5 % | 60 % | 12 % | **77 %** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (der beste Laser) | 10 % | 60 % | 12 % | **82 %** |
 
 Was das mit den Schilden des Ziels macht: Jede Zelle ist der Anteil eines Treffers, den **die Schilde nehmen / die Hülle nimmt**.
 
-| Verteidiger (Absorption) | Ohne Amps | Fusion Core allein (10 %) | Fusion Core + Gemini (22 %) | Fusion Core + 3 Penetration Amp IV (85 %) | Der beste Laser (97 %) |
+| Verteidiger (Absorption) | Ohne Amps | Fusion Core allein (10 %) | Fusion Core + Gemini (22 %) | Fusion Core + 3 Penetration Amp IV (70 %) | Der beste Laser (82 %) |
 |---|---|---|---|---|---|
 | Light Shield Core, keine Zelle (45 %) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
 | Heavy Shield Core, keine Zelle (55 %) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
 | Light Shield Core + Absorption Shield Cell IV (57 %) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73 %) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
-| Der beste Schild ab Werk (91 %) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
-| Der beste Schild, aufgestiegene Schmiede (Höchstwurf) und 44 Saison-Shop-Level (109 %) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
-| Der beste Schild, aufgestiegene Schmiede (Höchstwurf) und der Saison-Shop am Limit (114,7 %) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| Jeder Alien (85 %) | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73 %) | 73 / 27 | 63 / 37 | 51 / 49 | 3 / 97 | 0 / 100 |
+| Der beste Schild ab Werk (91 %) | 91 / 9 | 81 / 19 | 69 / 31 | 21 / 79 | 9 / 91 |
+| Der beste Schild, aufgestiegene Schmiede (Höchstwurf) und 44 Saison-Shop-Level (109 %) | 100 / 0 | 99 / 1 | 87 / 13 | 39 / 61 | 27 / 73 |
+| Der beste Schild, aufgestiegene Schmiede (Höchstwurf) und der Saison-Shop am Limit (114,7 %) | 100 / 0 | 100 / 0 | 93 / 7 | 45 / 55 | 33 / 67 |
+| Jeder Alien (85 %) | 85 / 15 | 75 / 25 | 63 / 37 | 15 / 85 | 3 / 97 |
 
-Der beste Laser leert jeden Schildkern, mit seiner besten Zelle oder ohne, und auch einen Heavy Shield Core mit drei Capacity-Zellen (die Hülle nimmt den ganzen Treffer); der beste Schild behält 0 % jedes Treffers (12 % mit den Buffs). Eine Rakete allein leert nie einen Schild (höchstens 35 %), aber eine Lancet III oder eine Rivet III mit einer Stiletto (60 %) schon.
+Der beste Laser leert jeden Schildkern, mit seiner besten Zelle oder ohne, und auch einen Heavy Shield Core mit drei Capacity-Zellen (die Hülle nimmt den ganzen Treffer); der beste Schild behält 9 % jedes Treffers (27 % mit den Buffs). Eine Rakete allein leert nie einen Schild (höchstens 35 %), aber eine Lancet III oder eine Rivet III mit einer Stiletto (60 %) schon.
 
 ### Wann lohnt sich ein Penetration Amp für einen Slot? {#when-is-a-penetration-amp-worth-a-slot}
 
-**Ein Penetration Amp kontert Absorption, und je höher sie ist, desto mehr: Gegen ein Schiff mit kleiner Hülle bei etwa 108 % (Aufbauten mit Saison-Shop, Schmiede und Rampart) tötet ein Penetration-Aufbau etwa 14-mal schneller als der beste schlichte, und gegen den besten Schild ab Werk (91 %) braucht ein Trio Penetration Amps etwa 53 % weniger Zeit als ein Trio Crit Amps derselben Stufe. Gegen Aliens bringt er bei einem Phantasm oder einem Goombah mit einem Gemini etwa 25–30 % (ohne einen etwa 8–12 %) und bei einem Seeker, einem Bulwark oder einem Crystalys nichts.**
+**Ein Penetration Amp kontert Absorption, und je höher sie ist, desto mehr: Gegen ein Schiff mit kleiner Hülle bei etwa 108 % (Aufbauten mit Saison-Shop, Schmiede und Rampart) tötet ein Penetration-Aufbau etwa 11-mal schneller als der beste schlichte, und gegen den besten Schild ab Werk (91 %) braucht ein Trio Penetration Amps etwa 43 % weniger Zeit als ein Trio Crit Amps derselben Stufe. Gegen Aliens bringt er bei einem Phantasm oder einem Goombah mit einem Gemini etwa 11–15 % (ohne einen nichts) und bei einem Seeker, einem Bulwark oder einem Crystalys nichts.**
 
-- **Er gibt keinen Schaden.** Auf einem Helios Beam machen drei Penetration Amp IV 158 Schaden pro Salve (Munition x1, der Mittelwert aus Wurf und Krits), wo drei Damage Amp IV 342 und drei Crit Amp IV 372 machen: weniger als die Hälfte des Ersten und nicht viel mehr als zwei Fünftel des Zweiten. Was er zurückholt, ist der Anteil des Schilds, er lohnt sich also am meisten dort, wo die Hülle neben dem Schild klein und die Absorption hoch ist; gegen eine Wraith oder einen Ironclad auf dem besten Schild ab Werk, deren große Hülle länger hält, bringt er bis zu 50 %, und einen Ironclad, dessen Schilde über 100 % hinaus gebufft sind, bekämpft man weiterhin am besten mit einem schlichten Crit-Set.
-- **Aliens.** Ihre Schilde nehmen 85 % eines Treffers abzüglich deiner Durchdringung (bei den Kreaturen der Deep Void 95 %), und der beste Laser (97 %) durchschlägt sie ganz, also wirkt es auch bei ihnen: Ein Penetration Amp gehört bei einem Phantasm oder einem Goombah in den besten Aufbau (er bringt etwa 8–12 %, mit einem Gemini etwa 25–30 %). Gegen einen Seeker, einen Bulwark oder einen Crystalys tötet ein Satz Crit Amps der Stufe ebenso schnell oder schneller.
+- **Er gibt keinen Schaden.** Auf einem Helios Beam machen drei Penetration Amp IV 158 Schaden pro Salve (Munition x1, der Mittelwert aus Wurf und Krits), wo drei Damage Amp IV 342 und drei Crit Amp IV 372 machen: weniger als die Hälfte des Ersten und nicht viel mehr als zwei Fünftel des Zweiten. Was er zurückholt, ist der Anteil des Schilds, er lohnt sich also am meisten dort, wo die Hülle neben dem Schild klein und die Absorption hoch ist; gegen eine Wraith oder einen Ironclad auf dem besten Schild ab Werk, deren große Hülle länger hält, bringt er bis zu 32 %, und einen Ironclad, dessen Schilde über 100 % hinaus gebufft sind, bekämpft man weiterhin am besten mit einem schlichten Crit-Set.
+- **Aliens.** Ihre Schilde nehmen 85 % eines Treffers abzüglich deiner Durchdringung (bei den Kreaturen der Deep Void 95 %), und der beste Laser (82 %) lässt ihnen davon 3 % (in der Deep Void 13 %), also wirkt es auch bei ihnen: Mit einem Gemini gehört ein Penetration Amp bei einem Phantasm oder einem Goombah in den besten Aufbau (er bringt etwa 11–15 %). Ohne einen Gemini tötet ein Satz Crit Amps der Stufe diese beiden schneller, und einen Seeker, einen Bulwark oder einen Crystalys mit einem Gemini wie ohne.
 - **Was er kostet.** Jeder Penetration Amp IV braucht 4 Dark Matter Plates (20 Dark Matter), wie jeder Amp der Stufe IV, eine Wraith, die ihre 52 Slots füllt, braucht also 208 Plates, 1.040 Dark Matter.

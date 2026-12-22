@@ -6,65 +6,65 @@ publisher: "SpaceCorps"
 license: "Proprietary client, Free to play"
 engine: "Space3d Engine"
 # release:front
-version: "0.5.18"
-date: "2026-12-21"
+version: "0.5.19"
+date: "2026-12-22"
 server: "https://spacecorps-game.sliplane.app"
 platforms:
   - os: "macOS"
     arch: "universal (Apple Silicon & Intel)"
     format: "dmg"
     filename: "SpaceCorps2027-macos-universal.dmg"
-    size: 219563788
-    sha256: "ceab584bc23497e611274d4d407c78716c0584542f33a8e7ccde71f7a65519f7"
+    size: 219549213
+    sha256: "d6ec3c29fbeb2a2c98c8a9709a49da0f9b28df5ed5693a7bc8b27781130f5dd6"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg"
   - os: "Windows"
     arch: "x86_64"
     format: "zip"
     filename: "SpaceCorps2027-windows-x86_64.zip"
-    size: 207078377
-    sha256: "2bf64e9e9e9ad8868ae2ac16b34dc486ea6be25531590db2cf6bbcbc2c50eb4e"
+    size: 207239684
+    sha256: "2519557bab0d8e286f8acb62d8320f27907b98a8ebc65342c928066d7b06652a"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip"
   - os: "Linux"
     arch: "x86_64"
     format: "appimage"
     filename: "SpaceCorps2027-linux-x86_64.AppImage"
-    size: 200096248
-    sha256: "b6e5b004131f5f5ebf6d9f360f9d349b36e2ea1309a264bf326dbe13cc88b878"
+    size: 200284664
+    sha256: "413d4272227153df66d5221a211fcf08d587023064b630ffb27ab13090dccfcd"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage"
   - os: "Linux"
     arch: "x86_64"
     format: "tar.gz"
     filename: "SpaceCorps2027-linux-x86_64.tar.gz"
-    size: 207943477
-    sha256: "efff2bdb14d3e99883cedb127fb19c38e144582703629d9943854d916b3e1e21"
+    size: 208116069
+    sha256: "b101ead262f82e5bd23d758f48453511aa2be1e5166b65074fedb73f11356137"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz"
   - os: "Windows"
     arch: "aarch64"
     format: "zip"
     filename: "SpaceCorps2027-windows-aarch64.zip"
-    size: 204634493
-    sha256: "785b1c1470a1776839846deb1da93e685df6ff3f008c786e79aa842ceeba5270"
+    size: 204801812
+    sha256: "23b6e0387626c5da4afadbfe19b6724a6217b0829c260a32af8c759806ded65f"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip"
   - os: "Linux"
     arch: "aarch64"
     format: "appimage"
     filename: "SpaceCorps2027-linux-aarch64.AppImage"
-    size: 198048264
-    sha256: "35869095eac7704d809f04ffb48677faf830122f8c99b0b084aba903f7a1e5a9"
+    size: 198167048
+    sha256: "f603a01116d0a35d2382186eef12b7178693f47457017349002c5b2d91545b3e"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage"
   - os: "Linux"
     arch: "aarch64"
     format: "tar.gz"
     filename: "SpaceCorps2027-linux-aarch64.tar.gz"
-    size: 205582272
-    sha256: "a888af08005b5e14c0cfc61a3157955cdac9b0ac5436cdc141c78f0e821e238f"
+    size: 205770138
+    sha256: "52f7b18a070f9948542f8f3fb38016a60358be095fa2689abd2746995a0eb959"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz"
   - os: "Android"
     arch: "64-bit ARM (arm64-v8a)"
     format: "apk"
     filename: "SpaceCorps2027-android-aarch64.apk"
-    size: 234918788
-    sha256: "c496c238acd445beb11f6a30b008de4c98e98a56d80208472ad28993754e4da2"
+    size: 235053956
+    sha256: "ad73a41445d97d5495100638b516dbcca79a51d09790ba60be7f3cf1367dfad2"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk"
 # /release:front
 ---
@@ -85,18 +85,18 @@ SpaceCorps 2027 is a multiplayer space action simulator built on the native Spac
 ---
 
 <!-- release:downloads -->
-## Downloads (Version 0.5.18)
+## Downloads (Version 0.5.19)
 
 | Operating System | Architecture | Package Format | Download Link | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **macOS** | Universal (Apple Silicon & Intel) | `.dmg` (219.6 MB) | [SpaceCorps2027-macos-universal.dmg](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) | `ceab584bc23497e611274d4d407c78716c0584542f33a8e7ccde71f7a65519f7` |
-| **Windows** | x86_64 | `.zip` (207.1 MB) | [SpaceCorps2027-windows-x86_64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip) | `2bf64e9e9e9ad8868ae2ac16b34dc486ea6be25531590db2cf6bbcbc2c50eb4e` |
-| **Linux** | x86_64 | `.AppImage` (200.1 MB) | [SpaceCorps2027-linux-x86_64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) | `b6e5b004131f5f5ebf6d9f360f9d349b36e2ea1309a264bf326dbe13cc88b878` |
-| **Linux** | x86_64 | `.tar.gz` (207.9 MB) | [SpaceCorps2027-linux-x86_64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) | `efff2bdb14d3e99883cedb127fb19c38e144582703629d9943854d916b3e1e21` |
-| **Windows** | aarch64 | `.zip` (204.6 MB) | [SpaceCorps2027-windows-aarch64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip) | `785b1c1470a1776839846deb1da93e685df6ff3f008c786e79aa842ceeba5270` |
-| **Linux** | aarch64 | `.AppImage` (198.0 MB) | [SpaceCorps2027-linux-aarch64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) | `35869095eac7704d809f04ffb48677faf830122f8c99b0b084aba903f7a1e5a9` |
-| **Linux** | aarch64 | `.tar.gz` (205.6 MB) | [SpaceCorps2027-linux-aarch64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz) | `a888af08005b5e14c0cfc61a3157955cdac9b0ac5436cdc141c78f0e821e238f` |
-| **Android** | 64-bit ARM (arm64-v8a) | `.apk` (234.9 MB) | [SpaceCorps2027-android-aarch64.apk](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk) | `c496c238acd445beb11f6a30b008de4c98e98a56d80208472ad28993754e4da2` |
+| **macOS** | Universal (Apple Silicon & Intel) | `.dmg` (219.5 MB) | [SpaceCorps2027-macos-universal.dmg](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) | `d6ec3c29fbeb2a2c98c8a9709a49da0f9b28df5ed5693a7bc8b27781130f5dd6` |
+| **Windows** | x86_64 | `.zip` (207.2 MB) | [SpaceCorps2027-windows-x86_64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip) | `2519557bab0d8e286f8acb62d8320f27907b98a8ebc65342c928066d7b06652a` |
+| **Linux** | x86_64 | `.AppImage` (200.3 MB) | [SpaceCorps2027-linux-x86_64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) | `413d4272227153df66d5221a211fcf08d587023064b630ffb27ab13090dccfcd` |
+| **Linux** | x86_64 | `.tar.gz` (208.1 MB) | [SpaceCorps2027-linux-x86_64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) | `b101ead262f82e5bd23d758f48453511aa2be1e5166b65074fedb73f11356137` |
+| **Windows** | aarch64 | `.zip` (204.8 MB) | [SpaceCorps2027-windows-aarch64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip) | `23b6e0387626c5da4afadbfe19b6724a6217b0829c260a32af8c759806ded65f` |
+| **Linux** | aarch64 | `.AppImage` (198.2 MB) | [SpaceCorps2027-linux-aarch64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) | `f603a01116d0a35d2382186eef12b7178693f47457017349002c5b2d91545b3e` |
+| **Linux** | aarch64 | `.tar.gz` (205.8 MB) | [SpaceCorps2027-linux-aarch64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz) | `52f7b18a070f9948542f8f3fb38016a60358be095fa2689abd2746995a0eb959` |
+| **Android** | 64-bit ARM (arm64-v8a) | `.apk` (235.1 MB) | [SpaceCorps2027-android-aarch64.apk](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk) | `ad73a41445d97d5495100638b516dbcca79a51d09790ba60be7f3cf1367dfad2` |
 <!-- /release:downloads -->
 
 ---
@@ -106,44 +106,40 @@ SpaceCorps 2027 is a multiplayer space action simulator built on the native Spac
 The latest release's patch notes (in English). Every release: [patchnotes.md](https://play.spacecorps.tech/patchnotes.md) · [patchnotes.html](https://play.spacecorps.tech/patchnotes.html)
 
 <!-- patchnotes:latest -->
-### 0.5.18 · 2026-12-21
+### 0.5.19 · 2026-12-22
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.18)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.19)
 
-SpaceCorps 2027 0.5.18 is a patch on top of 0.5.17. Dead bosses can be called back and the Void materials now come as rewards. Also new: an Abyssal Drone, player-made Mods, Multiverse and Hangar screens, and a combat layout for phones. Deep Void aliens take 95 % of a hit on their shield.
+SpaceCorps 2027 0.5.19 repairs what 0.5.18 broke on screen. Text boxes, icons and text are back where they were in 0.5.17, the phone app has its sidebar and its background again, and the joystick no longer selects or fires at things under your thumb.
 
 #### What's new
 
-**Highlights**
-- **Call a dead boss back.** Five scans of a boss, each on a different one, open a paid call in its Traveler's Guide entry: it arrives on your map 60 seconds later. The price is about 90 % of what the whole kill is worth. Can be called: the Crystalys and Tesseract Swarms. Also the Dormant Swarm and the Deep Void's Leviathan, Drowned Flagship and Listener.
-- **Void Plates as rewards.** The Season Pass pays Void Plates, Abyssal Cores, Listener Shards and Angler Lures on all three lanes, and a Leviathan Scale on the free lane. Two hard Deep Void contracts, Leviathan Hunt and False Lights, pay a Void Plate each.
-- **Level bonus.** From pilot level 12, calendar chests 7, 14 and 21, Revenant Hunt and Mite Sweep pay extra; Leviathan Hunt pays a Void Plate from level 14.
-- **Containers** can now hold Revenant Ash, Mite Swarm Cores, Void Plates and Void Alloy. Their average value stays.
-- **Abyssal Drone.** Upgrade a Master Drone, keeping its level and XP. It gains a slot for a hull plate only, and the plate adds its hull to your ship.
-- **Loadouts.** Upgrading a saved piece asks once; on Collect the Loadouts get the new one. Until then they have no piece in that slot.
-- **Mods** (Settings > Interface): subscribe to player-made changes to the HUD, sound levels and screens. Mods are not checked automatically.
-- **Multiverse and Hangar.** One Multiverse tab replaces Timeline and Servers, and the Hangar has a new layout.
-- **Phones and tablets:** a new combat layout, windows that fold, and group and Clan dungeon windows that no longer open by themselves.
-- **In flight:** shield bubbles on ships, and refined skins, auras and engine effects.
-- **Tournaments.** Sign up during check-in, double elimination, finished games open from the bracket, smoother watching.
-- **Builds, Crafting, Auction:** builds save a module layout taken from your grid, search finds item types, and your 24-hour selling limit shows as a meter.
-- **Also:** "Comes back in" times for the three Deep Void bosses in the Traveler's Guide (once researched), an ultra-wide Content width setting, HDR output (computer download, off by default) and a sign-in that lasts 7 days.
+**Fixes on every device**
+- **Text boxes:** chat, search and every other input are back to their normal height, with the text centred. In 0.5.18 the chat line did not fit its box.
+- **Icons and text:** icons, emoji, Chinese and Japanese text, and underlines sat too low or too high, in the station and in flight. They are centred again.
+
+**Fixes on phones**
+- **Sidebar:** the station's pages are always at the left edge again, as a row of icons you can scroll.
+- **Background:** the station shows the sky behind its pages, and Home uses the whole width.
+- **Joystick:** steering over a rock or an alien no longer selects it, and never fires an armed rocket or places an ability. When you let go, the ship keeps facing the way it flew.
+- **Void Gate:** its window fits the screen and scrolls, and Back closes it. Other tall windows scroll too, and a swipe over a number no longer changes the number.
+- **Rockets:** the whole rocket list fits the screen. With nothing tapped, a Mine or an Energetic Wall goes ahead of your ship.
+- **Mods:** a subscribed screen layout no longer replaces the phone's station. Layouts apply on computers only.
+
+**Fixed in the game**
+- **Aura Bar:** it now also refills your own shield when you fly alone. Until now a pilot without a group got nothing from it. Another pilot gets your aura only when they are in your group.
+
+**Balance**
+- **Penetration Amps:** 20% less shield penetration on all five. I: 5.6% (was 7%), II: 12% (15%), III: 16% (20%), IV: 20% (25%), V: 24% (30%). Amps you own change too.
+- **Deep Void, more to hunt:** its aliens come back 1.5 times as fast. A Slumbering Void, Lurker or Revenant returns after 10 minutes instead of 15, the Leviathan after about 5 h 20 min instead of 8 h, the Drowned Flagship after about 2 h 40 min instead of 4 h, and the Listener after about 16 h instead of a day.
+- **Deep Void, less Dark Matter:** its aliens and bosses drop half as much Dark Matter. Dark Matter Plates and all other drops stay the same. Calling a boss back asks for about 40% less Dark Matter and 15 to 24% more cores (the Leviathan and the Drowned Flagship also one more Dark Matter Plate).
 
 **Changed**
-- **Deep Void aliens** take 95 % of a hit on their shield (90 before). Below 6.7 points of penetration nothing changes (4.3 for the Slumbering Void); a kill takes up to 30 % longer (the Slumbering Void 35 %), so an hour of kills pays less.
-- **Solo gate kills** count for PvE ranking points and kill statistics (not retroactive).
-- **Deep Void gate:** you can cross with a quest item on board.
-- **Dormant Force and Dormant Pulse** wear their world's tier letter.
-- **A password change** signs your other devices out at their next request.
-
-**Fixes**
-- **Winter dailies:** Accept was greyed for a pilot with three Void contracts active.
-- **Text fields:** paste (Ctrl+V, Cmd+V) works in the browser, and AltGr characters ($ @ { } [ ] \ ~ euro, š ž ä) type on computers.
-- **Chat** is no longer wiped when the connection drops.
+- **Tournaments:** the page shows the winners' bracket, the losers' bracket, the grand final and its possible second match together.
+- **Esc** also closes the Void Gate window and the Deep Void map on a computer.
 
 **If you already play**
-- Update: server and game change together. No change in this release removes or changes items you own.
-- Void items you have claimed from the pass or a bonus are loose resources: a wipe deletes them unless they are in the Transport Cache or built into Eternal gear. A pass tile you reached on a lane you own and did not claim is sent to you after the wipe.
+- Update: server and game change together. You keep everything you own; only the Penetration Amps get weaker, as above.
 <!-- /patchnotes:latest -->
 
 ---
@@ -156,23 +152,23 @@ Verify the integrity of downloaded binaries prior to execution:
 ### macOS
 ```bash
 shasum -a 256 SpaceCorps2027-macos-universal.dmg
-# Expected: ceab584bc23497e611274d4d407c78716c0584542f33a8e7ccde71f7a65519f7
+# Expected: d6ec3c29fbeb2a2c98c8a9709a49da0f9b28df5ed5693a7bc8b27781130f5dd6
 ```
 
 ### Windows (PowerShell)
 ```powershell
 Get-FileHash SpaceCorps2027-windows-x86_64.zip -Algorithm SHA256
-# Expected: 2bf64e9e9e9ad8868ae2ac16b34dc486ea6be25531590db2cf6bbcbc2c50eb4e
+# Expected: 2519557bab0d8e286f8acb62d8320f27907b98a8ebc65342c928066d7b06652a
 ```
 
 ### Linux
 ```bash
-echo "b6e5b004131f5f5ebf6d9f360f9d349b36e2ea1309a264bf326dbe13cc88b878  SpaceCorps2027-linux-x86_64.AppImage" | sha256sum -c -
+echo "413d4272227153df66d5221a211fcf08d587023064b630ffb27ab13090dccfcd  SpaceCorps2027-linux-x86_64.AppImage" | sha256sum -c -
 ```
 
 ### Android (64-bit ARM, early access)
 ```bash
-echo "c496c238acd445beb11f6a30b008de4c98e98a56d80208472ad28993754e4da2  SpaceCorps2027-android-aarch64.apk" | sha256sum -c -
+echo "ad73a41445d97d5495100638b516dbcca79a51d09790ba60be7f3cf1367dfad2  SpaceCorps2027-android-aarch64.apk" | sha256sum -c -
 ```
 <!-- /release:checksums -->
 

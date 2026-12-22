@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a8f859e7f8deeb7a -->
+<!-- wiki-i18n source: cf19a79a709d51e3 -->
 <!-- wiki-i18n title: Forge -->
 # La Forge {#the-forge}
 
@@ -57,7 +57,7 @@ Le **bonus d’absorption d’un bouclier** (et le Boost d’absorption d’une 
 
 Les moteurs, propulseurs, cœurs adaptatifs et Repair Drones bougent très peu avec un bonus en pourcentage (un Engine II ajoute 7,5 de vitesse, donc +12 % font 0,9 point) : forgez-les si vous voulez le rang, pas pour les stats.
 
-**Le bonus d’un Penetration Amp** multiplie sa pénétration : un bonus Ascendant (+9 % à +15 %) fait d’un Penetration Amp IV 27,3 à 28,8 points par emplacement au lieu de 25. Rien ne plafonne la pénétration d’un tir, donc chaque point compte : dans le meilleur laser (un Fusion Core, un Gemini et trois Penetration Amp IV dans chaque laser), 10 + 12 + 75 font 97 %, et trois bonus Ascendants le portent jusqu’à 108 % ([Lasers et munitions](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
+**Le bonus d’un Penetration Amp** multiplie sa pénétration : un bonus Ascendant (+9 % à +15 %) fait d’un Penetration Amp IV 21,8 à 23 points par emplacement au lieu de 20. Rien ne plafonne la pénétration d’un tir, donc chaque point compte : dans le meilleur laser (un Fusion Core, un Gemini et trois Penetration Amp IV dans chaque laser), 10 + 12 + 60 font 82 %, et trois bonus Ascendants le portent jusqu’à 91 % ([Lasers et munitions](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
 
 ### Où tombent les matériaux {#where-the-materials-drop}
 

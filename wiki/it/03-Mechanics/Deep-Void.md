@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: f10681d48f6033ae -->
+<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -274,9 +274,9 @@ Quando conosci un boss puoi richiamarlo finché è morto, dalla sua scheda nella
 
 | Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Crediti | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Leviathan | 25.270 | 25.270 | 320 | 8 | 33.697.500 | 67.395 |
-| Drowned Flagship | 10.190 | 10.190 | 260 | 3 | 16.880.000 | 33.760 |
-| Listener | 44.860 | 44.860 | 380 | nessuna | 50.436.000 | 100.872 |
+| Leviathan | 29.610 | 29.610 | 190 | 9 | 33.659.000 | 67.318 |
+| Drowned Flagship | 12.640 | 12.630 | 160 | 4 | 16.849.500 | 33.699 |
+| Listener | 51.660 | 51.650 | 220 | nessuna | 50.357.000 | 100.714 |
 
 ## La Spedizione Perduta {#the-lost-expedition}
 

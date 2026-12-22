@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 729ca9888658e325 -->
+<!-- wiki-i18n source: 52187091e13a80f2 -->
 <!-- wiki-i18n title: Lasers -->
 # Lasers e munição {#lasers-ammo}
 
@@ -123,11 +123,11 @@ Encaixe-os diretamente no slot de um laser para reforçar as características de
 
 | Nome | Raridade | Penetração de escudo | Custo |
 | :--- | :--- | :---: | :--- |
-| **Penetration Amp I** | Inferior | +7% | 15.000 créditos |
-| **Penetration Amp II** | Incomum | +15% | Só por criação |
-| **Penetration Amp III** | Raro | +20% | Só por criação |
-| **Penetration Amp IV** | Épico | +25% | Só por criação |
-| **Penetration Amp V** | Eterno | +30% | Só por criação |
+| **Penetration Amp I** | Inferior | +5,6% | 15.000 créditos |
+| **Penetration Amp II** | Incomum | +12% | Só por criação |
+| **Penetration Amp III** | Raro | +16% | Só por criação |
+| **Penetration Amp IV** | Épico | +20% | Só por criação |
+| **Penetration Amp V** | Eterno | +24% | Só por criação |
 
 **Só o primeiro nível de cada linha é vendido**, na Loja. Os outros três são feitos na [Montagem](/wiki/06-Items/Overview.md#upgrading-modules) a partir do amp do nível abaixo, depois que você pesquisou a tecnologia deles no Skylab ([Pesquisa](/wiki/03-Mechanics/Research.md)). Cada etapa exige Thulium, drops de alienígenas e placas (Velkonite Reinforced Plates do seu Skylab para os níveis II e III, 4 Dark Matter Plates e uma Ancient Control Unit para o nível IV), e o novo amp mantém o grau de encantamento e os bônus do amp que consome ([Melhorias de módulos na Montagem](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)). As etapas Penetration acrescentam uma lente de cristal. Todo amp do nível IV exige 4 [Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) (como o último nível das outras cadeias de melhoria), então a tecnologia de um amp do nível IV exige antes a da plate.
 
@@ -203,41 +203,41 @@ A **Dark Matter Ammo II** acerta com **x6**, mas só **uma rajada a cada 1,5 seg
 
 Todo acerto de laser tira pontos da absorção do seu alvo, de até três fontes que se somam: a sua **munição** (Ultra Core 5%, Experimental Fusion Core 10%, Antimatter Battery 20%), os seus **Penetration Amps** e uma **formação de drones** (Gemini +12%; [Formações de drones](/wiki/03-Mechanics/Formations.md)). **Nada limita o total** (um foguete de alvo único soma do mesmo jeito a sua própria penetração e a da formação: [Foguetes](/wiki/06-Items/Rockets.md)). Os escudos recebem então a absorção do alvo menos a penetração do acerto, e o casco o resto ([Mecânica dos escudos](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
-- **Seus amps contam como a média dos seus lasers.** Uma rajada é um único acerto, então o jogo soma a penetração dos amps de cada laser (os lasers dos seus drones contam também) e tira a média dos seus lasers, cada um pesado pelo seu dano, como faz com a chance de crítico. Três Penetration Amp IV em cada laser de três slots dão 75% (quatro em cada Helios Beam dão 100%); um Penetration Amp IV em um de treze lasers dá cerca de 1,9%. Um Wraith tem 13 slots de laser, ou seja, 39 slots de amp com lasers de três e 52 com Helios Beams, e é preciso preencher todos para chegar a 75% (100% com Helios Beams).
+- **Seus amps contam como a média dos seus lasers.** Uma rajada é um único acerto, então o jogo soma a penetração dos amps de cada laser (os lasers dos seus drones contam também) e tira a média dos seus lasers, cada um pesado pelo seu dano, como faz com a chance de crítico. Três Penetration Amp IV em cada laser de três slots dão 60% (quatro em cada Helios Beam dão 80%); um Penetration Amp IV em um de treze lasers dá cerca de 1,5%. Um Wraith tem 13 slots de laser, ou seja, 39 slots de amp com lasers de três e 52 com Helios Beams, e é preciso preencher todos para chegar a 60% (80% com Helios Beams).
 - **O Hangar mostra.** Os atributos de combate do Hangar têm um bloco **Penetração** em toda nave, com o valor dos amps de laser da configuração mostrada (0,0% sem Penetration Amp); a munição e a formação não entram nele. A janela **Nave** em voo tem uma ficha **Penetração** no fim da sua linha de baixo (as fichas de configuração e velocidade mostram só um ícone e um número para dar espaço): ela mostra o total de um acerto de laser, seus amps, a formação que você veste e a munição que você dispara, somados assim que você muda algo, e a dica dela lista as três partes.
-- **O melhor laser dá 97% com x4 e 107% com Antimatter, com três amps em cada laser.** Um Experimental Fusion Core (10%), um Gemini (12%) e três Penetration Amp IV em cada laser (75%) dão 97%; uma Antimatter Battery (20%) no lugar dele dá 107%, com dano x3 em vez de x4. Um Helios Beam tem um quarto slot: quatro Penetration Amp IV em cada Helios Beam, com o Fusion Core e o Gemini, dão 122%, mais do que qualquer escudo tem a dar.
-- **Um bônus da Forja em um Penetration Amp IV conta.** Um Penetration Amp pode ser forjado como os outros amps, e o único bônus dele multiplica a penetração: um bônus Ascendente (+9% a +15%) leva um Penetration Amp IV a 27,3 a 28,8 pontos em vez de 25. Na melhor montagem, três Ascendentes somam 108%, e cada ponto conta.
+- **O melhor laser dá 82% com x4 e 92% com Antimatter, com três amps em cada laser.** Um Experimental Fusion Core (10%), um Gemini (12%) e três Penetration Amp IV em cada laser (60%) dão 82%; uma Antimatter Battery (20%) no lugar dele dá 92%, com dano x3 em vez de x4. Um Helios Beam tem um quarto slot: quatro Penetration Amp IV em cada Helios Beam, com o Fusion Core e o Gemini, dão 102%, mais do que o melhor escudo de fábrica (91%) tem a dar.
+- **Um bônus da Forja em um Penetration Amp IV conta.** Um Penetration Amp pode ser forjado como os outros amps, e o único bônus dele multiplica a penetração: um bônus Ascendente (+9% a +15%) leva um Penetration Amp IV a 21,8 a 23 pontos em vez de 20. Na melhor montagem, três Ascendentes somam 91%, e cada ponto conta.
 
 | Rajada de laser | Munição | Amps (3 slots) | Formação | Total |
 |---|---|---|---|---|
 | Experimental Fusion Core sozinho | 10% | – | – | **10%** |
 | Fusion Core + Gemini (o melhor antes dos Penetration Amps) | 10% | – | 12% | **22%** |
-| Fusion Core + 3 Penetration Amp I | 10% | 21% | – | **31%** |
-| Fusion Core + 3 Penetration Amp II | 10% | 45% | – | **55%** |
-| Fusion Core + 3 Penetration Amp III | 10% | 60% | – | **70%** |
-| Fusion Core + 3 Penetration Amp IV | 10% | 75% | – | **85%** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (o melhor do dia a dia) | 5% | 75% | 12% | **92%** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (o melhor laser) | 10% | 75% | 12% | **97%** |
+| Fusion Core + 3 Penetration Amp I | 10% | 16,8% | – | **26,8%** |
+| Fusion Core + 3 Penetration Amp II | 10% | 36% | – | **46%** |
+| Fusion Core + 3 Penetration Amp III | 10% | 48% | – | **58%** |
+| Fusion Core + 3 Penetration Amp IV | 10% | 60% | – | **70%** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (o melhor do dia a dia) | 5% | 60% | 12% | **77%** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (o melhor laser) | 10% | 60% | 12% | **82%** |
 
 O que isso faz com os escudos do alvo: cada célula é a parte de um acerto que **os escudos recebem / o casco recebe**.
 
-| Defensor (absorção) | Sem amps | Fusion Core sozinho (10%) | Fusion Core + Gemini (22%) | Fusion Core + 3 Penetration Amp IV (85%) | O melhor laser (97%) |
+| Defensor (absorção) | Sem amps | Fusion Core sozinho (10%) | Fusion Core + Gemini (22%) | Fusion Core + 3 Penetration Amp IV (70%) | O melhor laser (82%) |
 |---|---|---|---|---|---|
 | Light Shield Core, sem célula (45%) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
 | Heavy Shield Core, sem célula (55%) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
 | Light Shield Core + Absorption Shield Cell IV (57%) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
-| O melhor escudo de fábrica (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
-| O melhor escudo, Forja Ascendente (melhor sorteio) e 44 níveis da Loja de PR (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
-| O melhor escudo, Forja Ascendente (melhor sorteio) e a Loja de PR no limite (114,7%) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| Qualquer alienígena (85%) | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 51 / 49 | 3 / 97 | 0 / 100 |
+| O melhor escudo de fábrica (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 21 / 79 | 9 / 91 |
+| O melhor escudo, Forja Ascendente (melhor sorteio) e 44 níveis da Loja de PR (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 39 / 61 | 27 / 73 |
+| O melhor escudo, Forja Ascendente (melhor sorteio) e a Loja de PR no limite (114,7%) | 100 / 0 | 100 / 0 | 93 / 7 | 45 / 55 | 33 / 67 |
+| Qualquer alienígena (85%) | 85 / 15 | 75 / 25 | 63 / 37 | 15 / 85 | 3 / 97 |
 
-O melhor laser esvazia todos os núcleos de escudo, com a sua melhor célula ou sem ela, e também um Heavy Shield Core com três células Capacity (o casco recebe o acerto inteiro); o melhor escudo mantém 0% de cada acerto (12% com os bônus). Um foguete sozinho nunca esvazia um escudo (35% no máximo), mas um Lancet III ou um Rivet III com um Stiletto (60%) esvazia.
+O melhor laser esvazia todos os núcleos de escudo, com a sua melhor célula ou sem ela, e também um Heavy Shield Core com três células Capacity (o casco recebe o acerto inteiro); o melhor escudo mantém 9% de cada acerto (27% com os bônus). Um foguete sozinho nunca esvazia um escudo (35% no máximo), mas um Lancet III ou um Rivet III com um Stiletto (60%) esvazia.
 
 ### Quando um Penetration Amp vale um slot? {#when-is-a-penetration-amp-worth-a-slot}
 
-**Um Penetration Amp contrapõe a absorção, e quanto mais alta ela é, mais ele rende: contra uma nave de casco pequeno a cerca de 108% (montagens com Loja de PR, Forja e Rampart), um conjunto de Penetration mata cerca de 14 vezes mais rápido que o melhor conjunto simples, e contra o melhor escudo de fábrica (91%) um trio de Penetration Amps leva cerca de 53% menos tempo que um trio de Crit Amps do mesmo nível. Contra alienígenas ele ganha cerca de 25–30% em um Phantasm ou um Goombah com um Gemini (8–12% sem ele) e nada em um Seeker, um Bulwark ou um Crystalys.**
+**Um Penetration Amp contrapõe a absorção, e quanto mais alta ela é, mais ele rende: contra uma nave de casco pequeno a cerca de 108% (montagens com Loja de PR, Forja e Rampart), um conjunto de Penetration mata cerca de 11 vezes mais rápido que o melhor conjunto simples, e contra o melhor escudo de fábrica (91%) um trio de Penetration Amps leva cerca de 43% menos tempo que um trio de Crit Amps do mesmo nível. Contra alienígenas ele ganha cerca de 11–15% em um Phantasm ou um Goombah com um Gemini (nada sem ele) e nada em um Seeker, um Bulwark ou um Crystalys.**
 
-- **Ele não dá dano.** Em um Helios Beam, três Penetration Amp IV dão 158 de dano por rajada (munição x1, a média do sorteio e dos críticos), onde três Damage Amp IV dão 342 e três Crit Amp IV 372: menos da metade do primeiro e pouco mais de dois quintos do segundo. O que ele recupera é a parte do escudo, então rende mais onde o casco é pequeno perto do escudo e a absorção é alta; contra um Wraith ou um Ironclad com o melhor escudo de fábrica, cujo casco grande aguenta mais, ele ganha até 50%, e um Ironclad cujos escudos foram elevados acima de 100% com bônus se enfrenta melhor com um conjunto simples de Crit.
-- **Alienígenas.** Os escudos deles recebem 85% de um acerto menos a sua penetração (95% para as criaturas da Deep Void), e o melhor laser (97%) os atravessa por inteiro, então funciona neles também: um Penetration Amp entra no melhor conjunto contra um Phantasm ou um Goombah (ganha cerca de 8–12%, e cerca de 25–30% quando você usa um Gemini). Contra um Seeker, um Bulwark ou um Crystalys, um conjunto de Crit Amps do nível mata tão rápido ou mais rápido.
+- **Ele não dá dano.** Em um Helios Beam, três Penetration Amp IV dão 158 de dano por rajada (munição x1, a média do sorteio e dos críticos), onde três Damage Amp IV dão 342 e três Crit Amp IV 372: menos da metade do primeiro e pouco mais de dois quintos do segundo. O que ele recupera é a parte do escudo, então rende mais onde o casco é pequeno perto do escudo e a absorção é alta; contra um Wraith ou um Ironclad com o melhor escudo de fábrica, cujo casco grande aguenta mais, ele ganha até 32%, e um Ironclad cujos escudos foram elevados acima de 100% com bônus se enfrenta melhor com um conjunto simples de Crit.
+- **Alienígenas.** Os escudos deles recebem 85% de um acerto menos a sua penetração (95% para as criaturas da Deep Void), e o melhor laser (82%) deixa para eles 3% do acerto (13% na Deep Void), então funciona neles também: com um Gemini, um Penetration Amp entra no melhor conjunto contra um Phantasm ou um Goombah (ganha cerca de 11–15%). Sem um Gemini, um conjunto de Crit Amps do nível mata esses dois mais rápido, e contra um Seeker, um Bulwark ou um Crystalys isso vale com ou sem Gemini.
 - **Quanto custa.** Cada Penetration Amp IV exige 4 Dark Matter Plates (20 Dark Matter), como todo amp do nível IV, então um Wraith que preencha os 52 slots precisa de 208 plates, 1.040 Dark Matter.

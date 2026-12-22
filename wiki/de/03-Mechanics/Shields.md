@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d0cd8d8df520acfa -->
+<!-- wiki-i18n source: 117be51c68dda6ca -->
 <!-- wiki-i18n title: Schilde -->
 # Schildmechanik {#shield-mechanics}
 
@@ -41,21 +41,21 @@ Manche Angriffe haben eine **Schilddurchdringung**: Punkte, die für diesen Tref
 \[\text{Schildanteil} = \text{Begrenzen}(\text{Absorption} - \text{Durchdringung};\ 0;\ 100\%)\]
 
 - Die Schilde nehmen höchstens `round(damage x share)` des Treffers; die Hülle nimmt den Rest. Ein Schild, der für seinen Anteil zu niedrig ist, gibt die Differenz an die HP weiter, und stehen die Schilde auf 0, trifft der gesamte Schaden direkt die HP.
-- **Woher die Durchdringung kommt**: die *Schilddurchdringung* einer direkten Rakete (Lancet I 10 %, Lancet II 25 %, Lancet III 35 %, Rivet I 5 %, Rivet II 25 %, Rivet III 35 %, N.I.K.E. 35 %; Flächenschaden hat keine, siehe [Raketen](/wiki/06-Items/Rockets.md)) und die der Lasermunition (Ultra Core 5 %, Experimental Fusion Core 10 %; siehe [Laser & Munition](/wiki/06-Items/Lasers.md)). Aliens haben keine, ebenso wenig die Munition x1 und x2. Ein Lasertreffer nimmt außerdem die Penetration Amps der Laser des Schützen (+5 % bis +20 % pro Slot, der Mittelwert über seine Laser) und die Durchdringung einer Drohnenformation (Gemini +12 %; die Stiletto gibt nur einer direkten Rakete +25 %); eine direkte Rakete addiert die der Formation zu ihrer eigenen. **Nichts begrenzt die Summe**: Die Schilde fangen die Absorption abzüglich all dessen ab, bis hinunter zu nichts vom Treffer ([so setzt sich ein Lasertreffer zusammen](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
-- **Beispiele**: 91 % Absorption gegen eine Lancet III (35 %): Die Schilde nehmen 56 % des Treffers, die Hülle 44 %. 100 % dagegen: 65 % und 35 %. 112 % gegen 12 % Durchdringung: der ganze Treffer. 45 % (ein Light Shield Core allein) gegen 35 %: 10 % auf den Schild, der Rest auf die Hülle. Eine Rakete allein durchdringt keinen Kern vollständig, aber eine Lancet III mit einer Stiletto (35 % + 25 % = 60 %) lässt einem Light Shield Core allein (45 %) nichts vom Treffer, und der beste Laser (97 %) ebenso: Gegen diesen Laser nimmt der beste Schild (91 %) 0 % des Treffers und die Hülle 100 %.
+- **Woher die Durchdringung kommt**: die *Schilddurchdringung* einer direkten Rakete (Lancet I 10 %, Lancet II 25 %, Lancet III 35 %, Rivet I 5 %, Rivet II 25 %, Rivet III 35 %, N.I.K.E. 35 %; Flächenschaden hat keine, siehe [Raketen](/wiki/06-Items/Rockets.md)) und die der Lasermunition (Ultra Core 5 %, Experimental Fusion Core 10 %; siehe [Laser & Munition](/wiki/06-Items/Lasers.md)). Aliens haben keine, ebenso wenig die Munition x1 und x2. Ein Lasertreffer nimmt außerdem die Penetration Amps der Laser des Schützen (+5,6 % bis +24 % pro Slot, Stufen I bis V, der Mittelwert über seine Laser) und die Durchdringung einer Drohnenformation (Gemini +12 %; die Stiletto gibt nur einer direkten Rakete +25 %); eine direkte Rakete addiert die der Formation zu ihrer eigenen. **Nichts begrenzt die Summe**: Die Schilde fangen die Absorption abzüglich all dessen ab, bis hinunter zu nichts vom Treffer ([so setzt sich ein Lasertreffer zusammen](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
+- **Beispiele**: 91 % Absorption gegen eine Lancet III (35 %): Die Schilde nehmen 56 % des Treffers, die Hülle 44 %. 100 % dagegen: 65 % und 35 %. 112 % gegen 12 % Durchdringung: der ganze Treffer. 45 % (ein Light Shield Core allein) gegen 35 %: 10 % auf den Schild, der Rest auf die Hülle. Eine Rakete allein durchdringt keinen Kern vollständig, aber eine Lancet III mit einer Stiletto (35 % + 25 % = 60 %) lässt einem Light Shield Core allein (45 %) nichts vom Treffer, und der beste Laser (82 %) ebenso: Gegen diesen Laser nimmt der beste Schild (91 %) 9 % des Treffers und die Hülle 91 %.
 - Aliens haben keinen Absorptionswert: Sie teilen jeden Treffer 85 % / 15 % auf, abzüglich der Durchdringung des Treffers. Die Kreaturen der Deep Void sind die Ausnahme: Sie teilen jeden Treffer 95 % / 5 % auf.
 - Der Schaden einer Siphon Battery geht allein vom Schild ab: Absorption und Durchdringung spielen dabei keine Rolle.
 
-**Wo die Schilde nichts nehmen.** Eine Durchdringung in Höhe der Absorption oder darüber lässt den Schilden nichts vom Treffer: Die Hülle nimmt alles. Die Tabelle zeigt, was die Schilde von einem Treffer des besten Lasers (97 %; ein Antimatter Battery statt des Experimental Fusion Core ergibt 107 % bei x3 Schaden) und der besten direkten Rakete (eine Lancet III oder eine Rivet III mit einer Stiletto, 60 %) nehmen:
+**Wo die Schilde nichts nehmen.** Eine Durchdringung in Höhe der Absorption oder darüber lässt den Schilden nichts vom Treffer: Die Hülle nimmt alles. Die Tabelle zeigt, was die Schilde von einem Treffer des besten Lasers (82 %; ein Antimatter Battery statt des Experimental Fusion Core ergibt 92 % bei x3 Schaden) und der besten direkten Rakete (eine Lancet III oder eine Rivet III mit einer Stiletto, 60 %) nehmen:
 
-| Schild | Absorption | Schilde nehmen, bester Laser (97 %) | Schilde nehmen, beste direkte Rakete (60 %) |
+| Schild | Absorption | Schilde nehmen, bester Laser (82 %) | Schilde nehmen, beste direkte Rakete (60 %) |
 | :--- | ---: | ---: | ---: |
 | Light Shield Core | 45 % | 0 % | 0 % |
 | Basic Shield Core | 50 % | 0 % | 0 % |
 | Heavy Shield Core | 55 % | 0 % | 0 % |
-| Der beste Schild ab Werk | 91 % | 0 % | 31 % |
-| Ein Schild mit 100 % | 100 % | 3 % | 40 % |
-| Ein Schild mit 120 % | 120 % | 23 % | 60 % |
+| Der beste Schild ab Werk | 91 % | 9 % | 31 % |
+| Ein Schild mit 100 % | 100 % | 18 % | 40 % |
+| Ein Schild mit 120 % | 120 % | 38 % | 60 % |
 
 #### 100 % erreichen und überschreiten {#reaching-and-passing-100-}
 

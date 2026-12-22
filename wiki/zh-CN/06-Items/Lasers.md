@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 729ca9888658e325 -->
+<!-- wiki-i18n source: 52187091e13a80f2 -->
 <!-- wiki-i18n title: 激光 -->
 # 激光与弹药 {#lasers-ammo}
 
@@ -123,11 +123,11 @@ Ship Fragment、Cataclysite、Power Core 和 Reinforced Hull Plate 由外星人�
 
 | 名称 | 稀有度 | 护盾穿透 | 费用 |
 | :--- | :--- | :---: | :--- |
-| **Penetration Amp I** | 劣质 | +7% | 15,000 信用点 |
-| **Penetration Amp II** | 优秀 | +15% | 仅可制造 |
-| **Penetration Amp III** | 稀有 | +20% | 仅可制造 |
-| **Penetration Amp IV** | 史诗 | +25% | 仅可制造 |
-| **Penetration Amp V** | 永恒 | +30% | 仅可制造 |
+| **Penetration Amp I** | 劣质 | +5.6% | 15,000 信用点 |
+| **Penetration Amp II** | 优秀 | +12% | 仅可制造 |
+| **Penetration Amp III** | 稀有 | +16% | 仅可制造 |
+| **Penetration Amp IV** | 史诗 | +20% | 仅可制造 |
+| **Penetration Amp V** | 永恒 | +24% | 仅可制造 |
 
 **每个系列只出售第一阶**，在商店购买。其余三阶在[装配站](/wiki/06-Items/Overview.md#upgrading-modules)中用低一阶的增幅器制作，前提是你已在 Skylab 研究了它们的科技（[研究](/wiki/03-Mechanics/Research.md)）。每一步需要 Thulium、外星人的掉落物和板（II、III 阶用来自你 Skylab 的 Velkonite Reinforced Plate，IV 阶用 4 块 Dark Matter Plate 和 1 个 Ancient Control Unit），新增幅器沿用被消耗增幅器的附魔等级和加成（[模块升级](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)）。Penetration 的几步会加入晶体透镜。每个 IV 阶增幅器都需要 4 块 [Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)（其他升级链的最后一阶也一样），所以 IV 阶增幅器的科技要先研究那块板的科技。
 
@@ -203,41 +203,41 @@ Siphon Battery 是用来偷取护盾而不是打穿船体的弹药。它对**目
 
 每一次激光命中都会从目标的吸收率中扣除点数，来源最多三个，彼此相加：你的**弹药**（Ultra Core 5%，Experimental Fusion Core 10%，Antimatter Battery 20%）、你的 **Penetration Amp**，以及**无人机编队**（Gemini +12%；[无人机编队](/wiki/03-Mechanics/Formations.md)）。**总和没有上限**（直接火箭也以同样的方式把自己的穿透和编队的穿透相加：[火箭](/wiki/06-Items/Rockets.md)）。然后护盾承受目标吸收率减去该次命中穿透后的份额，船体承受其余部分（[护盾机制](/wiki/03-Mechanics/Shields.md#shield-penetration)）。
 
-- **你的增幅器按你所有激光的平均值计算。** 一次齐射就是一次命中，所以游戏会把每把激光上增幅器的穿透相加（无人机里的激光也计入），再对你所有的激光取平均，每把按其伤害加权，和暴击率的算法一样。每把三槽激光上三个 Penetration Amp IV 是 75%（每把 Helios Beam 上四个是 100%）；十三把激光里只有一把装一个 Penetration Amp IV 约是 1.9%。Wraith 有 13 个激光槽位，所以三槽激光对应 39 个增幅槽位，Helios Beam 对应 52 个，要凑到 75%（Helios Beam 为 100%）必须把它们全部装满。
+- **你的增幅器按你所有激光的平均值计算。** 一次齐射就是一次命中，所以游戏会把每把激光上增幅器的穿透相加（无人机里的激光也计入），再对你所有的激光取平均，每把按其伤害加权，和暴击率的算法一样。每把三槽激光上三个 Penetration Amp IV 是 60%（每把 Helios Beam 上四个是 80%）；十三把激光里只有一把装一个 Penetration Amp IV 约是 1.5%。Wraith 有 13 个激光槽位，所以三槽激光对应 39 个增幅槽位，Helios Beam 对应 52 个，要凑到 60%（Helios Beam 为 80%）必须把它们全部装满。
 - **机库会显示它。** 机库的战斗属性中，每艘飞船都有一个显示所示配置的激光增幅器数值的**穿透**图块（没有 Penetration Amp 时为 0.0%）；弹药和编队不计入其中。飞行中的**舰船**窗口在下方一行的末尾有一个**穿透**标签（为腾出位置，配置和速度标签只显示一个图标和一个数字），显示激光命中的总穿透：你的增幅器、所穿戴的编队和所用的弹药相加，一换就更新，它的悬停提示会列出这三部分。
-- **最强的激光用 x4 是 97%，用 Antimatter 是 107%（每把激光上装三个增幅器）。** Experimental Fusion Core（10%）、Gemini（12%）和每把激光上三个 Penetration Amp IV（75%）加起来是 97%；换成一块 Antimatter Battery（20%）则是 107%，伤害为 x3 而不是 x4。Helios Beam 有第四个槽位：每把 Helios Beam 上装四个 Penetration Amp IV，加上 Fusion Core 和 Gemini，是 122%，比任何护盾能给出的都多。
-- **Penetration Amp IV 上的锻造加成会计入。** Penetration Amp 和其他增幅器一样可以锻造，它唯一的一条加成会成倍提高穿透：一条升华级加成（+9% 至 +15%）会让 Penetration Amp IV 达到 27.3 至 28.8 点，而不是 25 点。在最强的配置里，三个升华级的加起来是 108%，每一点都会计入。
+- **最强的激光用 x4 是 82%，用 Antimatter 是 92%（每把激光上装三个增幅器）。** Experimental Fusion Core（10%）、Gemini（12%）和每把激光上三个 Penetration Amp IV（60%）加起来是 82%；换成一块 Antimatter Battery（20%）则是 92%，伤害为 x3 而不是 x4。Helios Beam 有第四个槽位：每把 Helios Beam 上装四个 Penetration Amp IV，加上 Fusion Core 和 Gemini，是 102%，比出厂最好的护盾（91%）能给出的还多。
+- **Penetration Amp IV 上的锻造加成会计入。** Penetration Amp 和其他增幅器一样可以锻造，它唯一的一条加成会成倍提高穿透：一条升华级加成（+9% 至 +15%）会让 Penetration Amp IV 达到 21.8 至 23 点，而不是 20 点。在最强的配置里，三个升华级的加起来是 91%，每一点都会计入。
 
 | 激光齐射 | 弹药 | 增幅器（3 个槽位） | 编队 | 合计 |
 |---|---|---|---|---|
 | 仅 Experimental Fusion Core | 10% | – | – | **10%** |
 | Fusion Core + Gemini（Penetration Amp 出现之前的最强） | 10% | – | 12% | **22%** |
-| Fusion Core + 3 Penetration Amp I | 10% | 21% | – | **31%** |
-| Fusion Core + 3 Penetration Amp II | 10% | 45% | – | **55%** |
-| Fusion Core + 3 Penetration Amp III | 10% | 60% | – | **70%** |
-| Fusion Core + 3 Penetration Amp IV | 10% | 75% | – | **85%** |
-| Ultra Core + 3 个 Penetration Amp IV + Gemini（日常最强） | 5% | 75% | 12% | **92%** |
-| Fusion Core + 3 个 Penetration Amp IV + Gemini（最强的激光） | 10% | 75% | 12% | **97%** |
+| Fusion Core + 3 Penetration Amp I | 10% | 16.8% | – | **26.8%** |
+| Fusion Core + 3 Penetration Amp II | 10% | 36% | – | **46%** |
+| Fusion Core + 3 Penetration Amp III | 10% | 48% | – | **58%** |
+| Fusion Core + 3 Penetration Amp IV | 10% | 60% | – | **70%** |
+| Ultra Core + 3 个 Penetration Amp IV + Gemini（日常最强） | 5% | 60% | 12% | **77%** |
+| Fusion Core + 3 个 Penetration Amp IV + Gemini（最强的激光） | 10% | 60% | 12% | **82%** |
 
 这对目标的护盾意味着什么：每个格子是一次命中中**护盾承受的份额 / 船体承受的份额**。
 
-| 防守方（吸收率） | 无增幅器 | 仅 Fusion Core（10%） | Fusion Core + Gemini（22%） | Fusion Core + 3 个 Penetration Amp IV（85%） | 最强的激光（97%） |
+| 防守方（吸收率） | 无增幅器 | 仅 Fusion Core（10%） | Fusion Core + Gemini（22%） | Fusion Core + 3 个 Penetration Amp IV（70%） | 最强的激光（82%） |
 |---|---|---|---|---|---|
 | Light Shield Core，无电池（45%） | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
 | Heavy Shield Core，无电池（55%） | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
 | Light Shield Core + Absorption Shield Cell IV（57%） | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 个 Capacity Shield Cell IV（73%） | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
-| 出厂最好的护盾（91%） | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
-| 最好的护盾，升华锻造（最高掷值）加 44 级赛季商店（109%） | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
-| 最好的护盾，升华锻造（最高掷值）加赛季商店上限（114.7%） | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| 任何外星人（85%） | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 个 Capacity Shield Cell IV（73%） | 73 / 27 | 63 / 37 | 51 / 49 | 3 / 97 | 0 / 100 |
+| 出厂最好的护盾（91%） | 91 / 9 | 81 / 19 | 69 / 31 | 21 / 79 | 9 / 91 |
+| 最好的护盾，升华锻造（最高掷值）加 44 级赛季商店（109%） | 100 / 0 | 99 / 1 | 87 / 13 | 39 / 61 | 27 / 73 |
+| 最好的护盾，升华锻造（最高掷值）加赛季商店上限（114.7%） | 100 / 0 | 100 / 0 | 93 / 7 | 45 / 55 | 33 / 67 |
+| 任何外星人（85%） | 85 / 15 | 75 / 25 | 63 / 37 | 15 / 85 | 3 / 97 |
 
-最强的激光会打空每一种护盾核心，不管配最好的电池还是不配，带三个 Capacity 电池的 Heavy Shield Core 也一样（船体承受整次命中）；最好的护盾保留每次命中的 0%（有加成时是 12%）。单独的火箭永远打不空护盾（最高 35%），但 Lancet III 或 Rivet III 配上 Stiletto（60%）就能打空。
+最强的激光会打空每一种护盾核心，不管配最好的电池还是不配，带三个 Capacity 电池的 Heavy Shield Core 也一样（船体承受整次命中）；最好的护盾保留每次命中的 9%（有加成时是 27%）。单独的火箭永远打不空护盾（最高 35%），但 Lancet III 或 Rivet III 配上 Stiletto（60%）就能打空。
 
 ### 什么时候值得为 Penetration Amp 腾一个槽位？ {#when-is-a-penetration-amp-worth-a-slot}
 
-**Penetration Amp 能克制吸收率，吸收率越高越有用：面对船体较小的舰船，在约 108%（赛季商店、锻造炉和 Rampart 的配置）时，Penetration 配置击杀速度约为最好的普通配置的 14 倍；面对出厂最好的护盾（91%），三个 Penetration Amp 比三个同阶的 Crit Amp 约少用 53% 的时间。面对外星人，装备 Gemini 时对 Phantasm 或 Goombah 约多出 25–30%（不装则为 8–12%），对 Seeker、Bulwark 或 Crystalys 则毫无收益。**
+**Penetration Amp 能克制吸收率，吸收率越高越有用：面对船体较小的舰船，在约 108%（赛季商店、锻造炉和 Rampart 的配置）时，Penetration 配置击杀速度约为最好的普通配置的 11 倍；面对出厂最好的护盾（91%），三个 Penetration Amp 比三个同阶的 Crit Amp 约少用 43% 的时间。面对外星人，装备 Gemini 时对 Phantasm 或 Goombah 约多出 11–15%（不装则毫无收益），对 Seeker、Bulwark 或 Crystalys 则始终毫无收益。**
 
-- **它不提供伤害。** 在 Helios Beam 上，三个 Penetration Amp IV 每次齐射只有 158 点伤害（弹药 x1，随机波动和暴击的平均值），而三个 Damage Amp IV 是 342，三个 Crit Amp IV 是 372：不到前者的一半，后者的五分之二多一点。它夺回的是护盾的份额，所以在船体相对护盾较小、吸收率较高的时候最划算；面对出厂最好护盾的 Wraith 或 Ironclad，它们庞大的船体撑得更久，最多多出 50%，而护盾被加成提到 100% 以上的 Ironclad，仍然最适合用普通的 Crit 组合来对付。
-- **外星人。** 它们的护盾承受命中的 85%（Deep Void 的生物为 95%）减去你的穿透，而最好的激光（97%）能把它们整个穿透，所以对它们也有效：面对 Phantasm 或 Goombah，Penetration Amp 在最佳配置里（收益约 8–12%，装备 Gemini 时约 25–30%）。面对 Seeker、Bulwark 或 Crystalys，同阶的 Crit Amp 组合杀起来一样快或更快。
+- **它不提供伤害。** 在 Helios Beam 上，三个 Penetration Amp IV 每次齐射只有 158 点伤害（弹药 x1，随机波动和暴击的平均值），而三个 Damage Amp IV 是 342，三个 Crit Amp IV 是 372：不到前者的一半，后者的五分之二多一点。它夺回的是护盾的份额，所以在船体相对护盾较小、吸收率较高的时候最划算；面对出厂最好护盾的 Wraith 或 Ironclad，它们庞大的船体撑得更久，最多多出 32%，而护盾被加成提到 100% 以上的 Ironclad，仍然最适合用普通的 Crit 组合来对付。
+- **外星人。** 它们的护盾承受命中的 85%（Deep Void 的生物为 95%）减去你的穿透，而最好的激光（82%）只给它们留下命中的 3%（在 Deep Void 中为 13%），所以对它们也有效：装备 Gemini 时，面对 Phantasm 或 Goombah，Penetration Amp 在最佳配置里（收益约 11–15%）。不装 Gemini 时，同阶的 Crit Amp 组合杀这两种更快；面对 Seeker、Bulwark 或 Crystalys，无论装不装 Gemini，都是 Crit Amp 组合更快。
 - **代价。** 每个 Penetration Amp IV 需要 4 块 Dark Matter Plate（20 个 Dark Matter），每个 IV 阶增幅器都一样，所以装满 52 个槽位的 Wraith 需要 208 块板，共 1,040 个 Dark Matter。

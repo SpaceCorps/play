@@ -16,49 +16,46 @@ The full text of a release (updating, platforms, first launch, known issues, che
 ---
 
 <!-- patchnotes:list -->
-## 0.5.18 · 2026-12-21
+## 0.5.19 · 2026-12-22
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.18)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.19)
 
-SpaceCorps 2027 0.5.18 is a patch on top of 0.5.17. Dead bosses can be called back and the Void materials now come as rewards. Also new: an Abyssal Drone, player-made Mods, Multiverse and Hangar screens, and a combat layout for phones. Deep Void aliens take 95 % of a hit on their shield.
+SpaceCorps 2027 0.5.19 repairs what 0.5.18 broke on screen. Text boxes, icons and text are back where they were in 0.5.17, the phone app has its sidebar and its background again, and the joystick no longer selects or fires at things under your thumb.
 
 ### What's new
 
-**Highlights**
-- **Call a dead boss back.** Five scans of a boss, each on a different one, open a paid call in its Traveler's Guide entry: it arrives on your map 60 seconds later. The price is about 90 % of what the whole kill is worth. Can be called: the Crystalys and Tesseract Swarms. Also the Dormant Swarm and the Deep Void's Leviathan, Drowned Flagship and Listener.
-- **Void Plates as rewards.** The Season Pass pays Void Plates, Abyssal Cores, Listener Shards and Angler Lures on all three lanes, and a Leviathan Scale on the free lane. Two hard Deep Void contracts, Leviathan Hunt and False Lights, pay a Void Plate each.
-- **Level bonus.** From pilot level 12, calendar chests 7, 14 and 21, Revenant Hunt and Mite Sweep pay extra; Leviathan Hunt pays a Void Plate from level 14.
-- **Containers** can now hold Revenant Ash, Mite Swarm Cores, Void Plates and Void Alloy. Their average value stays.
-- **Abyssal Drone.** Upgrade a Master Drone, keeping its level and XP. It gains a slot for a hull plate only, and the plate adds its hull to your ship.
-- **Loadouts.** Upgrading a saved piece asks once; on Collect the Loadouts get the new one. Until then they have no piece in that slot.
-- **Mods** (Settings > Interface): subscribe to player-made changes to the HUD, sound levels and screens. Mods are not checked automatically.
-- **Multiverse and Hangar.** One Multiverse tab replaces Timeline and Servers, and the Hangar has a new layout.
-- **Phones and tablets:** a new combat layout, windows that fold, and group and Clan dungeon windows that no longer open by themselves.
-- **In flight:** shield bubbles on ships, and refined skins, auras and engine effects.
-- **Tournaments.** Sign up during check-in, double elimination, finished games open from the bracket, smoother watching.
-- **Builds, Crafting, Auction:** builds save a module layout taken from your grid, search finds item types, and your 24-hour selling limit shows as a meter.
-- **Also:** "Comes back in" times for the three Deep Void bosses in the Traveler's Guide (once researched), an ultra-wide Content width setting, HDR output (computer download, off by default) and a sign-in that lasts 7 days.
+**Fixes on every device**
+- **Text boxes:** chat, search and every other input are back to their normal height, with the text centred. In 0.5.18 the chat line did not fit its box.
+- **Icons and text:** icons, emoji, Chinese and Japanese text, and underlines sat too low or too high, in the station and in flight. They are centred again.
+
+**Fixes on phones**
+- **Sidebar:** the station's pages are always at the left edge again, as a row of icons you can scroll.
+- **Background:** the station shows the sky behind its pages, and Home uses the whole width.
+- **Joystick:** steering over a rock or an alien no longer selects it, and never fires an armed rocket or places an ability. When you let go, the ship keeps facing the way it flew.
+- **Void Gate:** its window fits the screen and scrolls, and Back closes it. Other tall windows scroll too, and a swipe over a number no longer changes the number.
+- **Rockets:** the whole rocket list fits the screen. With nothing tapped, a Mine or an Energetic Wall goes ahead of your ship.
+- **Mods:** a subscribed screen layout no longer replaces the phone's station. Layouts apply on computers only.
+
+**Fixed in the game**
+- **Aura Bar:** it now also refills your own shield when you fly alone. Until now a pilot without a group got nothing from it. Another pilot gets your aura only when they are in your group.
+
+**Balance**
+- **Penetration Amps:** 20% less shield penetration on all five. I: 5.6% (was 7%), II: 12% (15%), III: 16% (20%), IV: 20% (25%), V: 24% (30%). Amps you own change too.
+- **Deep Void, more to hunt:** its aliens come back 1.5 times as fast. A Slumbering Void, Lurker or Revenant returns after 10 minutes instead of 15, the Leviathan after about 5 h 20 min instead of 8 h, the Drowned Flagship after about 2 h 40 min instead of 4 h, and the Listener after about 16 h instead of a day.
+- **Deep Void, less Dark Matter:** its aliens and bosses drop half as much Dark Matter. Dark Matter Plates and all other drops stay the same. Calling a boss back asks for about 40% less Dark Matter and 15 to 24% more cores (the Leviathan and the Drowned Flagship also one more Dark Matter Plate).
 
 **Changed**
-- **Deep Void aliens** take 95 % of a hit on their shield (90 before). Below 6.7 points of penetration nothing changes (4.3 for the Slumbering Void); a kill takes up to 30 % longer (the Slumbering Void 35 %), so an hour of kills pays less.
-- **Solo gate kills** count for PvE ranking points and kill statistics (not retroactive).
-- **Deep Void gate:** you can cross with a quest item on board.
-- **Dormant Force and Dormant Pulse** wear their world's tier letter.
-- **A password change** signs your other devices out at their next request.
-
-**Fixes**
-- **Winter dailies:** Accept was greyed for a pilot with three Void contracts active.
-- **Text fields:** paste (Ctrl+V, Cmd+V) works in the browser, and AltGr characters ($ @ { } [ ] \ ~ euro, š ž ä) type on computers.
-- **Chat** is no longer wiped when the connection drops.
+- **Tournaments:** the page shows the winners' bracket, the losers' bracket, the grand final and its possible second match together.
+- **Esc** also closes the Void Gate window and the Deep Void map on a computer.
 
 **If you already play**
-- Update: server and game change together. No change in this release removes or changes items you own.
-- Void items you have claimed from the pass or a bonus are loose resources: a wipe deletes them unless they are in the Transport Cache or built into Eternal gear. A pass tile you reached on a lane you own and did not claim is sent to you after the wipe.
+- Update: server and game change together. You keep everything you own; only the Penetration Amps get weaker, as above.
 
 ## All releases
 
 Each line links the full notes of that release as Markdown (patchnotes/v<version>.md); its HTML page is patchnotes-v<version>.html.
 
+- [0.5.19](https://play.spacecorps.tech/patchnotes/v0.5.19.md) · 2026-12-22 · Repairs what 0.5.18 broke on screen.
 - [0.5.18](https://play.spacecorps.tech/patchnotes/v0.5.18.md) · 2026-12-21 · A patch on top of 0.5.17.
 - [0.5.17](https://play.spacecorps.tech/patchnotes/v0.5.17.md) · 2026-12-17 · A patch on top of 0.5.16: every ship kit ability now has an effect you can see, and a round of balance changes and a new top tier of gear…
 - [0.5.16](https://play.spacecorps.tech/patchnotes/v0.5.16.md) · 2026-12-12 · A patch on top of 0.5.15: a Winter Event, a PvP Arena and a new way for pilots and ships to grow.

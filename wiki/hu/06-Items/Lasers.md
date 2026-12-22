@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 729ca9888658e325 -->
+<!-- wiki-i18n source: 52187091e13a80f2 -->
 <!-- wiki-i18n title: Lézerek -->
 # Lézerek és lőszer {#lasers-ammo}
 
@@ -123,11 +123,11 @@ Ezeket közvetlenül a lézer foglalatába szereld, hogy növeld a jellemzőit. 
 
 | Név | Ritkaság | Pajzsáthatolás | Ár |
 | :--- | :--- | :---: | :--- |
-| **Penetration Amp I** | Silány | +7% | 15 000 kredit |
-| **Penetration Amp II** | Szokatlan | +15% | Csak gyártható |
-| **Penetration Amp III** | Ritka | +20% | Csak gyártható |
-| **Penetration Amp IV** | Epikus | +25% | Csak gyártható |
-| **Penetration Amp V** | Örök | +30% | Csak gyártható |
+| **Penetration Amp I** | Silány | +5,6% | 15 000 kredit |
+| **Penetration Amp II** | Szokatlan | +12% | Csak gyártható |
+| **Penetration Amp III** | Ritka | +16% | Csak gyártható |
+| **Penetration Amp IV** | Epikus | +20% | Csak gyártható |
+| **Penetration Amp V** | Örök | +24% | Csak gyártható |
 
 **Csak az egyes vonalak első szintjét árulják**, a Boltban. A másik hármat a [Gyártásban](/wiki/06-Items/Overview.md#upgrading-modules) készíted az eggyel alacsonyabb szintű erősítőből, miután a Skylabban kikutattad a technológiájukat ([Kutatás](/wiki/03-Mechanics/Research.md)). Minden lépés Thuliumot, az idegenek zsákmányát és lemezeket kér (a II. és a III. szinthez a Skylabod Velkonite Reinforced Plate-jeit, a IV. szinthez 4 Dark Matter Plate-et és egy Ancient Control Unitot), az új erősítő pedig megtartja az elhasznált erősítő bűvölési fokozatát és bónuszait ([Modulfejlesztések a Gyártásban](/wiki/06-Items/Forge.md#module-upgrades-in-the-assembly)). A Penetration lépések kristálylencsét tesznek hozzá. Minden IV. szintű erősítő 4 [Dark Matter Plate-et](/wiki/03-Mechanics/Dark-Matter.md) kér (ahogy a többi fejlesztési lánc utolsó szintje is), ezért a IV. szintű erősítők technológiája előbb a plate-ét kéri.
 
@@ -203,41 +203,41 @@ A **Dark Matter Ammo II** **x6**-tal csap le, de csak **1,5 másodpercenként eg
 
 Minden lézertalálat pontokat von le a célpont elnyeléséből, legfeljebb három, összeadódó forrásból: a **lőszeredből** (Ultra Core 5%, Experimental Fusion Core 10%, Antimatter Battery 20%), a **Penetration Amp-jeidből** és egy **drónformációból** (Gemini +12%; [Drónformációk](/wiki/03-Mechanics/Formations.md)). **Semmi sem korlátozza az összeget** (egy egycélpontos rakéta ugyanígy hozzáadja a saját áthatolását és a formációét: [Rakéták](/wiki/06-Items/Rockets.md)). A pajzsok ezután a célpont elnyelésének és a találat áthatolásának a különbségét fogják fel, a hajótest a többit ([Pajzsmechanika](/wiki/03-Mechanics/Shields.md#shield-penetration)).
 
-- **Az erősítőid a lézereid átlagaként számítanak.** Egy sortűz egyetlen találat, ezért a játék összeadja az egyes lézerek erősítőinek áthatolását (a drónjaidban lévő lézerek is számítanak), és átlagot vesz a lézereid fölött, mindegyiket a sebzésével súlyozva, ahogy a kritikus esélynél. Három Penetration Amp IV minden háromfoglalatú lézerben 75% (négy minden Helios Beamben 100%); egy Penetration Amp IV tizenhárom lézerből egyben körülbelül 1,9%. Egy Wraithnek 13 lézerfoglalata van, vagyis 39 erősítőfoglalata a hármas lézerekkel és 52 a Helios Beamekkel, és mindet meg kell tölteni a 75%-hoz (Helios Beamekkel a 100%-hoz).
+- **Az erősítőid a lézereid átlagaként számítanak.** Egy sortűz egyetlen találat, ezért a játék összeadja az egyes lézerek erősítőinek áthatolását (a drónjaidban lévő lézerek is számítanak), és átlagot vesz a lézereid fölött, mindegyiket a sebzésével súlyozva, ahogy a kritikus esélynél. Három Penetration Amp IV minden háromfoglalatú lézerben 60% (négy minden Helios Beamben 80%); egy Penetration Amp IV tizenhárom lézerből egyben körülbelül 1,5%. Egy Wraithnek 13 lézerfoglalata van, vagyis 39 erősítőfoglalata a hármas lézerekkel és 52 a Helios Beamekkel, és mindet meg kell tölteni a 60%-hoz (Helios Beamekkel a 80%-hoz).
 - **A Hangár mutatja.** A Hangár harci értékei között minden hajón megjelenik egy **Áthatolás** csempe a mutatott konfiguráció lézererősítőinek értékével (0,0%, ha nincs Penetration Amp); a lőszer és a formáció nincs benne. A repülés közbeni **Hajó** ablak alsó sorának végén van egy **Áthatolás** chip (a konfiguráció és a sebesség chipje helyet csinálva csak egy ikont és egy számot mutat): egy lézertalálat összegét mutatja, az erősítőidet, a viselt formációt és a kilőtt lőszert, összeadva, amint bármit váltasz, a súgója pedig felsorolja a három részt.
-- **A legjobb lézer x4-gyel 97%-ot, Antimatterrel 107%-ot ad, minden lézerben három erősítővel.** Egy Experimental Fusion Core (10%), egy Gemini (12%) és három Penetration Amp IV minden lézerben (75%) együtt 97%; ha az Experimental Fusion Core helyén egy Antimatter Battery (20%) áll, az 107%, x4 helyett x3 sebzéssel. Egy Helios Beamnek negyedik foglalata is van: négy Penetration Amp IV minden Helios Beamben az Experimental Fusion Core-ral és a Gemini-vel 122%-ot ad, többet, mint amennyit bármelyik pajzs kínál.
-- **Egy kovácsműhelyes buff egy Penetration Amp IV-en számít.** A Penetration Amp is kovácsolható, mint a többi erősítő, és az egyetlen buffja megszorozza az áthatolását: egy Felemelkedett buff (+9%-tól +15%-ig) egy Penetration Amp IV-et 25-ról 27,3–28,8 pontra viszi. A legjobb felállásban három Felemelkedett együtt 108%, és minden pontja számít.
+- **A legjobb lézer x4-gyel 82%-ot, Antimatterrel 92%-ot ad, minden lézerben három erősítővel.** Egy Experimental Fusion Core (10%), egy Gemini (12%) és három Penetration Amp IV minden lézerben (60%) együtt 82%; ha az Experimental Fusion Core helyén egy Antimatter Battery (20%) áll, az 92%, x4 helyett x3 sebzéssel. Egy Helios Beamnek negyedik foglalata is van: négy Penetration Amp IV minden Helios Beamben az Experimental Fusion Core-ral és a Gemini-vel 102%-ot ad, többet, mint amennyit a gyárilag legjobb pajzs (91%) kínál.
+- **Egy kovácsműhelyes buff egy Penetration Amp IV-en számít.** A Penetration Amp is kovácsolható, mint a többi erősítő, és az egyetlen buffja megszorozza az áthatolását: egy Felemelkedett buff (+9%-tól +15%-ig) egy Penetration Amp IV-et 20-ról 21,8–23 pontra viszi. A legjobb felállásban három Felemelkedett együtt 91%, és minden pontja számít.
 
 | Lézersortűz | Lőszer | Erősítők (3 foglalat) | Formáció | Összesen |
 |---|---|---|---|---|
 | Experimental Fusion Core egyedül | 10% | – | – | **10%** |
 | Fusion Core + Gemini (a legjobb a Penetration Amp-ek előtt) | 10% | – | 12% | **22%** |
-| Fusion Core + 3 Penetration Amp I | 10% | 21% | – | **31%** |
-| Fusion Core + 3 Penetration Amp II | 10% | 45% | – | **55%** |
-| Fusion Core + 3 Penetration Amp III | 10% | 60% | – | **70%** |
-| Fusion Core + 3 Penetration Amp IV | 10% | 75% | – | **85%** |
-| Ultra Core + 3 Penetration Amp IV + Gemini (a legjobb mindennapokra) | 5% | 75% | 12% | **92%** |
-| Fusion Core + 3 Penetration Amp IV + Gemini (a legjobb lézer) | 10% | 75% | 12% | **97%** |
+| Fusion Core + 3 Penetration Amp I | 10% | 16,8% | – | **26,8%** |
+| Fusion Core + 3 Penetration Amp II | 10% | 36% | – | **46%** |
+| Fusion Core + 3 Penetration Amp III | 10% | 48% | – | **58%** |
+| Fusion Core + 3 Penetration Amp IV | 10% | 60% | – | **70%** |
+| Ultra Core + 3 Penetration Amp IV + Gemini (a legjobb mindennapokra) | 5% | 60% | 12% | **77%** |
+| Fusion Core + 3 Penetration Amp IV + Gemini (a legjobb lézer) | 10% | 60% | 12% | **82%** |
 
 Mit tesz ez a célpont pajzsaival: minden cella a találatnak az a része, amelyet **a pajzsok fognak fel / a hajótest kap**.
 
-| Védekező (elnyelés) | Erősítők nélkül | Fusion Core egyedül (10%) | Fusion Core + Gemini (22%) | Fusion Core + 3 Penetration Amp IV (85%) | A legjobb lézer (97%) |
+| Védekező (elnyelés) | Erősítők nélkül | Fusion Core egyedül (10%) | Fusion Core + Gemini (22%) | Fusion Core + 3 Penetration Amp IV (70%) | A legjobb lézer (82%) |
 |---|---|---|---|---|---|
 | Light Shield Core, cella nélkül (45%) | 45 / 55 | 35 / 65 | 23 / 77 | 0 / 100 | 0 / 100 |
 | Heavy Shield Core, cella nélkül (55%) | 55 / 45 | 45 / 55 | 33 / 67 | 0 / 100 | 0 / 100 |
 | Light Shield Core + Absorption Shield Cell IV (57%) | 57 / 43 | 47 / 53 | 35 / 65 | 0 / 100 | 0 / 100 |
-| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 51 / 49 | 0 / 100 | 0 / 100 |
-| A gyárilag legjobb pajzs (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 6 / 94 | 0 / 100 |
-| A legjobb pajzs, Felemelkedett kovácsolás (legjobb dobás) és 44 szezonbolti szint (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 24 / 76 | 12 / 88 |
-| A legjobb pajzs, Felemelkedett kovácsolás (legjobb dobás) és a Szezonbolt a határán (114,7%) | 100 / 0 | 100 / 0 | 93 / 7 | 30 / 70 | 18 / 82 |
-| Bármelyik idegen (85%) | 85 / 15 | 75 / 25 | 63 / 37 | 0 / 100 | 0 / 100 |
+| Heavy Shield Core + 3 Capacity Shield Cell IV (73%) | 73 / 27 | 63 / 37 | 51 / 49 | 3 / 97 | 0 / 100 |
+| A gyárilag legjobb pajzs (91%) | 91 / 9 | 81 / 19 | 69 / 31 | 21 / 79 | 9 / 91 |
+| A legjobb pajzs, Felemelkedett kovácsolás (legjobb dobás) és 44 szezonbolti szint (109%) | 100 / 0 | 99 / 1 | 87 / 13 | 39 / 61 | 27 / 73 |
+| A legjobb pajzs, Felemelkedett kovácsolás (legjobb dobás) és a Szezonbolt a határán (114,7%) | 100 / 0 | 100 / 0 | 93 / 7 | 45 / 55 | 33 / 67 |
+| Bármelyik idegen (85%) | 85 / 15 | 75 / 25 | 63 / 37 | 15 / 85 | 3 / 97 |
 
-A legjobb lézer minden pajzsmagot kiürít, a legjobb cellájával vagy anélkül, és egy három Capacity cellás Heavy Shield Core-t is (a hajótest kapja az egész találatot); a legjobb pajzs a találat 0%-át tartja meg (12%-át a buffokkal). Egy rakéta önmagában sosem ürít ki pajzsot (legfeljebb 35%), de egy Lancet III vagy Rivet III Stiletto mellett (60%) igen.
+A legjobb lézer minden pajzsmagot kiürít, a legjobb cellájával vagy anélkül, és egy három Capacity cellás Heavy Shield Core-t is (a hajótest kapja az egész találatot); a legjobb pajzs a találat 9%-át tartja meg (27%-át a buffokkal). Egy rakéta önmagában sosem ürít ki pajzsot (legfeljebb 35%), de egy Lancet III vagy Rivet III Stiletto mellett (60%) igen.
 
 ### Mikor ér meg egy Penetration Amp egy foglalatot? {#when-is-a-penetration-amp-worth-a-slot}
 
-**A Penetration Amp az elnyelést ellensúlyozza, és minél magasabb az, annál többet ér: egy kis hajótestű hajó ellen nagyjából 108%-nál (Szezonbolt-, Kovácsműhely- és Rampart-felállások) egy Penetration-készlet nagyjából 14-szer gyorsabban öl, mint a legjobb sima készlet, a gyárilag legjobb pajzs (91%) ellen pedig három Penetration Amp nagyjából 53%-kal kevesebb időt vesz igénybe, mint három azonos szintű Crit Amp. Idegenek közül egy Phantasm vagy egy Goombah ellen Gemini-vel nagyjából 25–30%-ot nyer (nélküle 8–12%-ot), egy Seeker, Bulwark vagy Crystalys ellen semmit.**
+**A Penetration Amp az elnyelést ellensúlyozza, és minél magasabb az, annál többet ér: egy kis hajótestű hajó ellen nagyjából 108%-nál (Szezonbolt-, Kovácsműhely- és Rampart-felállások) egy Penetration-készlet nagyjából 11-szer gyorsabban öl, mint a legjobb sima készlet, a gyárilag legjobb pajzs (91%) ellen pedig három Penetration Amp nagyjából 43%-kal kevesebb időt vesz igénybe, mint három azonos szintű Crit Amp. Idegenek közül egy Phantasm vagy egy Goombah ellen Gemini-vel nagyjából 11–15%-ot nyer (nélküle semmit), egy Seeker, Bulwark vagy Crystalys ellen semmit.**
 
-- **Nem ad sebzést.** Egy Helios Beamen három Penetration Amp IV 158 sebzést ad sortűzenként (x1 lőszerrel, a dobás és a kritikusok átlaga), ahol három Damage Amp IV 342-et, három Crit Amp IV 372-t: az elsőnek kevesebb mint a felét, a másodiknak alig valamivel több mint a kétötödét. Amit visszahoz, az a pajzs része, ezért ott éri meg a legjobban, ahol a hajótest kicsi a pajzshoz képest és magas az elnyelés; egy Wraith vagy Ironclad ellen a gyárilag legjobb pajzson, amelyek nagy hajótestje tovább kitart, legfeljebb 50%-ot nyer, egy olyan Ironclad ellen pedig, amelynek a pajzsait a buffok 100% fölé emelték, továbbra is egy sima Crit készlet a legjobb.
-- **Idegenek.** A pajzsuk a találat 85%-át fogja fel (a Deep Void lényeié 95%-át), levonva az áthatolásodat, a legjobb lézer (97%) pedig teljesen átüti őket, tehát rajtuk is működik: egy Penetration Amp ott van a legjobb felállásban egy Phantasm vagy egy Goombah ellen (nagyjából 8–12%-ot nyer, Gemini-vel nagyjából 25–30%-ot). Egy Seeker, egy Bulwark vagy egy Crystalys ellen az adott szint Crit Ampjainak készlete ugyanolyan gyorsan vagy gyorsabban öl.
+- **Nem ad sebzést.** Egy Helios Beamen három Penetration Amp IV 158 sebzést ad sortűzenként (x1 lőszerrel, a dobás és a kritikusok átlaga), ahol három Damage Amp IV 342-et, három Crit Amp IV 372-t: az elsőnek kevesebb mint a felét, a másodiknak alig valamivel több mint a kétötödét. Amit visszahoz, az a pajzs része, ezért ott éri meg a legjobban, ahol a hajótest kicsi a pajzshoz képest és magas az elnyelés; egy Wraith vagy Ironclad ellen a gyárilag legjobb pajzson, amelyek nagy hajótestje tovább kitart, legfeljebb 32%-ot nyer, egy olyan Ironclad ellen pedig, amelynek a pajzsait a buffok 100% fölé emelték, továbbra is egy sima Crit készlet a legjobb.
+- **Idegenek.** A pajzsuk a találat 85%-át fogja fel (a Deep Void lényeié 95%-át), levonva az áthatolásodat, a legjobb lézer (82%) pedig a találat 3%-át hagyja meg nekik (a Deep Voidban 13%-át), tehát rajtuk is működik: Gemini-vel egy Penetration Amp ott van a legjobb felállásban egy Phantasm vagy egy Goombah ellen (nagyjából 11–15%-ot nyer). Gemini nélkül az adott szint Crit Ampjainak készlete ezt a kettőt gyorsabban öli meg, egy Seeker, egy Bulwark vagy egy Crystalys ellen pedig Gemini-vel és anélkül is gyorsabb.
 - **Amibe kerül.** Minden Penetration Amp IV 4 Dark Matter Plate-et kér (20 Dark Matter), mint minden IV. szintű erősítő, ezért egy Wraithnek, amely mind az 52 foglalatát megtölti, 208 plate kell, 1 040 Dark Matter.

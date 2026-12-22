@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: d0cd8d8df520acfa -->
+<!-- wiki-i18n source: 117be51c68dda6ca -->
 <!-- wiki-i18n title: Pajzsok -->
 # Pajzsmechanika {#shield-mechanics}
 
@@ -41,21 +41,21 @@ Egyes támadásoknak van **pajzsáthatolásuk**: annyi pontot vonnak le az elnye
 \[\text{Pajzsarány} = \text{korlátozás}(\text{Elnyelés} - \text{Áthatolás};\ 0;\ 100\%)\]
 
 - A pajzsok legfeljebb `round(damage x share)` sebzést vesznek fel a találatból; a többit a hajótest kapja. Ha egy pajzs túl alacsony az arányához, a különbséget az életerőre engedi át, és ha a pajzsok 0-n állnak, az egész sebzés közvetlenül az életerőt éri.
-- **Honnan jön az áthatolás**: az egycélpontos rakéták *pajzsáthatolásából* (Lancet I 10%, Lancet II 25%, Lancet III 35%, Rivet I 5%, Rivet II 25%, Rivet III 35%, N.I.K.E. 35%; a területi robbanásoknak nincs, lásd [Rakéták](/wiki/06-Items/Rockets.md)) és a lézerlőszerből (Ultra Core 5%, Experimental Fusion Core 10%; lásd [Lézerek és lőszer](/wiki/06-Items/Lasers.md)). Az idegeneknek nincs, és az x1 és x2 lőszernek sincs. Egy lézertalálat levonja a lövő lézereinek Penetration Amp-jeit is (+5% és +20% között foglalatonként, a lézerei átlaga) és egy drónformáció áthatolását (Gemini +12%; a Stiletto +25%-ot csak egy közvetlen rakétának ad); egy közvetlen rakéta a formációét a sajátjához adja. **Semmi sem korlátozza az összeget**: a pajzsok az elnyelésből mindezt levonva veszik át a találatot, akár egészen semmiig ([hogyan adódik össze egy lézertalálat](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
-- **Példák**: 91% elnyelés egy Lancet III (35%) ellen: a pajzsok a találat 56%-át fogják fel, a hajótest az 44%-át. 100% elnyelés ellene: 65% és 35%. 112% 12% áthatolás ellen: a teljes találat. 45% (egy Light Shield Core önmagában) 35% ellen: 10% a pajzsra, a többi a hajótestre. Egy rakéta önmagában egyetlen magot sem hatol át teljesen, de egy Lancet III Stiletto-val (35% + 25% = 60%) a találatból semmit sem hagy egy Light Shield Core-nak önmagában (45%), és a legjobb lézer (97%) sem: e lézer ellen a legjobb pajzs (91%) a találat 0%-át, a hajótest 100%-át kapja.
+- **Honnan jön az áthatolás**: az egycélpontos rakéták *pajzsáthatolásából* (Lancet I 10%, Lancet II 25%, Lancet III 35%, Rivet I 5%, Rivet II 25%, Rivet III 35%, N.I.K.E. 35%; a területi robbanásoknak nincs, lásd [Rakéták](/wiki/06-Items/Rockets.md)) és a lézerlőszerből (Ultra Core 5%, Experimental Fusion Core 10%; lásd [Lézerek és lőszer](/wiki/06-Items/Lasers.md)). Az idegeneknek nincs, és az x1 és x2 lőszernek sincs. Egy lézertalálat levonja a lövő lézereinek Penetration Amp-jeit is (+5,6% és +24% között foglalatonként, az I–V. szinten, a lézerei átlaga) és egy drónformáció áthatolását (Gemini +12%; a Stiletto +25%-ot csak egy közvetlen rakétának ad); egy közvetlen rakéta a formációét a sajátjához adja. **Semmi sem korlátozza az összeget**: a pajzsok az elnyelésből mindezt levonva veszik át a találatot, akár egészen semmiig ([hogyan adódik össze egy lézertalálat](/wiki/06-Items/Lasers.md#shield-penetration-of-a-laser-hit)).
+- **Példák**: 91% elnyelés egy Lancet III (35%) ellen: a pajzsok a találat 56%-át fogják fel, a hajótest az 44%-át. 100% elnyelés ellene: 65% és 35%. 112% 12% áthatolás ellen: a teljes találat. 45% (egy Light Shield Core önmagában) 35% ellen: 10% a pajzsra, a többi a hajótestre. Egy rakéta önmagában egyetlen magot sem hatol át teljesen, de egy Lancet III Stiletto-val (35% + 25% = 60%) a találatból semmit sem hagy egy Light Shield Core-nak önmagában (45%), és a legjobb lézer (82%) sem: e lézer ellen a legjobb pajzs (91%) a találat 9%-át, a hajótest 91%-át kapja.
 - Az idegeneknek nincs elnyelés értékük: minden találatot 85% / 15% arányban osztanak meg, a találat áthatolását levonva. A Deep Void lényei kivételek: ők minden találatot 95% / 5% arányban osztanak meg.
 - A Siphon Battery sebzése kizárólag a pajzsból jön: az elnyelés és az áthatolás nem játszik szerepet.
 
-**Hol nem kapnak semmit a pajzsok.** Az elnyeléssel egyenlő vagy annál nagyobb áthatolás semmit sem hagy a találatból a pajzsoknak: a hajótest viseli az egészet. A táblázat azt mutatja, mennyit kapnak a pajzsok a legjobb lézer (97%; ha az Experimental Fusion Core helyén egy Antimatter Battery áll, az 107%, x3 sebzéssel) és a legjobb egycélpontos rakéta (egy Stiletto-val párosított Lancet III vagy Rivet III, 60%) egyetlen találatából:
+**Hol nem kapnak semmit a pajzsok.** Az elnyeléssel egyenlő vagy annál nagyobb áthatolás semmit sem hagy a találatból a pajzsoknak: a hajótest viseli az egészet. A táblázat azt mutatja, mennyit kapnak a pajzsok a legjobb lézer (82%; ha az Experimental Fusion Core helyén egy Antimatter Battery áll, az 92%, x3 sebzéssel) és a legjobb egycélpontos rakéta (egy Stiletto-val párosított Lancet III vagy Rivet III, 60%) egyetlen találatából:
 
-| Pajzs | Elnyelés | A pajzsok része, legjobb lézer (97%) | A pajzsok része, legjobb egycélpontos rakéta (60%) |
+| Pajzs | Elnyelés | A pajzsok része, legjobb lézer (82%) | A pajzsok része, legjobb egycélpontos rakéta (60%) |
 | :--- | ---: | ---: | ---: |
 | Light Shield Core | 45% | 0% | 0% |
 | Basic Shield Core | 50% | 0% | 0% |
 | Heavy Shield Core | 55% | 0% | 0% |
-| A legjobb pajzs gyárilag | 91% | 0% | 31% |
-| Egy 100%-os pajzs | 100% | 3% | 40% |
-| Egy 120%-os pajzs | 120% | 23% | 60% |
+| A legjobb pajzs gyárilag | 91% | 9% | 31% |
+| Egy 100%-os pajzs | 100% | 18% | 40% |
+| Egy 120%-os pajzs | 120% | 38% | 60% |
 
 #### A 100% elérése és túllépése {#reaching-and-passing-100-}
 

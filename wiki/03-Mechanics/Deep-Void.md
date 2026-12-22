@@ -272,9 +272,9 @@ Once you know a boss you can call it back while it is dead, from its entry in th
 
 | Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Credits | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| The Leviathan | 25,270 | 25,270 | 320 | 8 | 33,697,500 | 67,395 |
-| The Drowned Flagship | 10,190 | 10,190 | 260 | 3 | 16,880,000 | 33,760 |
-| The Listener | 44,860 | 44,860 | 380 | none | 50,436,000 | 100,872 |
+| The Leviathan | 29,610 | 29,610 | 190 | 9 | 33,659,000 | 67,318 |
+| The Drowned Flagship | 12,640 | 12,630 | 160 | 4 | 16,849,500 | 33,699 |
+| The Listener | 51,660 | 51,650 | 220 | none | 50,357,000 | 100,714 |
 
 ## The Lost Expedition
 
