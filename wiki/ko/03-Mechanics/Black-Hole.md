@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 5df7eb0cae1a49d4 -->
+<!-- wiki-i18n source: a5d937fb60c81c43 -->
 <!-- wiki-i18n title: 블랙홀 -->
 # 블랙홀 {#the-black-hole}
 

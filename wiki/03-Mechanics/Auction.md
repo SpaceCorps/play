@@ -14,7 +14,7 @@ The Auction is the pilots' market and the game's own hourly lots, on one page of
 - You need **level 5** to use the Auction: to list, to buy and to bid.
 - A listing is priced per lot, in whole Credits or whole Thulium (not both), and never under the kind's least price. There is **no highest price**.
 - A price in Thulium is at least the least price in Credits divided by 1,000, rounded up, and only for kinds whose least price comes to 1 Thulium or more. That is all the rate does: **1 Thulium = 1,000 Credits is a rule for the least price, not an exchange rate.** Nothing is swapped, no worth is shown, and Credits and Thulium are never added together.
-- 121 kinds can be listed, and 120 of them can also be priced in Thulium.
+- 120 kinds can be listed, and 119 of them can also be priced in Thulium.
 - A listing runs for 168 / 336 / 504 hours, as you choose: the choice is the same at every level.
 - The **deposit** is 0.25% of the price for every 24 hours the listing runs, at least 50 Credits or 1 Thulium. You pay it when you list; it is never returned, not even if you cancel.
 - From level 10 the deposit is 0.4%.
@@ -55,7 +55,7 @@ When the Auction came (0.4.12) the gear you already held that the Shop does not 
 | **Laser ammo** | Standard Battery (in lots of 100), Siphon Battery (in lots of 10), Advanced Plasma (in lots of 10), Siphon Battery II (in lots of 10), Antimatter Battery I (in lots of 10), Ultra Core (in lots of 10), Dark Matter Ammo I (in lots of 10), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **Rockets** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **Consumables** | EMP Charge, Energetic Wall II | 2 |
-| **Extras** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **Extras** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **Hull plating** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **Resources** | Cataclysite (in lots of 100), Ship Fragment (in lots of 100), Daraxium (in lots of 100), Nyxite (in lots of 100), Quorvium (in lots of 10), Reinforced Hull Plate (in lots of 10), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -96,24 +96,24 @@ Your **open listings** (and a listing an admin has put on hold) use up slots. As
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| Level | Open listings | Longest listing | A day, Credits | A day, Thulium | Deposit per 24 h |
+| Level | Open listings | Longest listing | A day, Credits (sell / buy) | A day, Thulium (sell / buy) | Deposit per 24 h |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504 h | 18,000,000 | 90,000 | 0.25% |
-| 6 | 40 | 504 h | 24,000,000 | 120,000 | 0.25% |
-| 7 | 70 | 504 h | 30,000,000 | 150,000 | 0.25% |
-| 8 | 100 | 504 h | 34,000,000 | 170,000 | 0.25% |
-| 9 | 100 | 504 h | 40,000,000 | 200,000 | 0.25% |
-| 10 | 100 | 504 h | 60,000,000 | 300,000 | 0.4% |
-| 11 | 100 | 504 h | 60,000,000 | 300,000 | 0.4% |
-| 12 | 100 | 504 h | 60,000,000 | 300,000 | 0.4% |
-| 13 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 14 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 15 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 16 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 17 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 18 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 19 | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
-| 20 and up | 100 | 504 h | 80,000,000 | 400,000 | 0.4% |
+| 5 | 20 | 504 h | 90,000,000 / 18,000,000 | 450,000 / 90,000 | 0.25% |
+| 6 | 40 | 504 h | 120,000,000 / 24,000,000 | 600,000 / 120,000 | 0.25% |
+| 7 | 70 | 504 h | 150,000,000 / 30,000,000 | 750,000 / 150,000 | 0.25% |
+| 8 | 100 | 504 h | 170,000,000 / 34,000,000 | 850,000 / 170,000 | 0.25% |
+| 9 | 100 | 504 h | 200,000,000 / 40,000,000 | 1,000,000 / 200,000 | 0.25% |
+| 10 | 100 | 504 h | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 11 | 100 | 504 h | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 12 | 100 | 504 h | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 13 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 14 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 15 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 16 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 17 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 18 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 19 | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 20 and up | 100 | 504 h | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
 
 <!-- market-limits:end -->
 

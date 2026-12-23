@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Schiffsdesigns -->
 # Schiffsdesigns {#ship-designs}
 
@@ -84,4 +84,4 @@ Jedes Design hat ein eigenes Modell, das seines Schiffs mit ein paar Änderungen
 
 ## Shop, Auktion und Punkte {#shop-auction-and-points}
 
-Ein Design wird nie im Shop verkauft und nie auf der [Auktion](/wiki/03-Mechanics/Auction.md) angeboten: Du machst es aus deinem eigenen Schiff. Im Shop zeigt die Kategorie Schiffe die Designs jedes Schiffs unter seiner Karte (ein Bild, was das Design ändert und den Umwandlungspreis in Thulium), zur Information; die Umwandlung selbst wird in der Montage vorgenommen. Ein Abschuss eines Designs bringt dieselben PvP-Punkte wie ein Abschuss seines Schiffs.
+Ein Design wird nie im Shop verkauft und nie auf der [Auktion](/wiki/03-Mechanics/Auction.md) angeboten: Du machst es aus deinem eigenen Schiff. Im Shop zeigt die Kategorie Schiffe die Designs jedes Schiffs neben seiner Karte (ein Bild, was das Design ändert und den Umwandlungspreis in Thulium), zur Information; die Umwandlung selbst wird in der Montage vorgenommen. Ein Abschuss eines Designs bringt dieselben PvP-Punkte wie ein Abschuss seines Schiffs.

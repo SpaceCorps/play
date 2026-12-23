@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps 2027 0.5.20 · Patch notes</title>
+<meta name="description" content="SpaceCorps 2027 0.5.20: SpaceCorps 2027 0.5.20 is about crafting and the black hole.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/patchnotes-v0.5.20.html">
+<link rel="sitemap" type="application/xml" href="https://play.spacecorps.tech/sitemap.xml">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/patchnotes/v0.5.20.md">
+<link rel="alternate" type="application/json" href="https://play.spacecorps.tech/patchnotes.json">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 patch notes" href="https://play.spacecorps.tech/patchnotes/feed.xml">
+<link rel="help" href="https://play.spacecorps.tech/llms.txt">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SpaceCorps">
+<meta property="og:title" content="SpaceCorps 2027 0.5.20 · Patch notes">
+<meta property="og:description" content="SpaceCorps 2027 0.5.20: SpaceCorps 2027 0.5.20 is about crafting and the black hole.">
+<meta property="og:url" content="https://play.spacecorps.tech/patchnotes-v0.5.20.html">
+<meta property="og:image" content="https://play.spacecorps.tech/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SpaceCorps 2027 0.5.20 · Patch notes">
+<meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SpaceCorps",
+          "item": "https://spacecorps.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SpaceCorps 2027",
+          "item": "https://play.spacecorps.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Patch Notes",
+          "item": "https://play.spacecorps.tech/patchnotes.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "0.5.20",
+          "item": "https://play.spacecorps.tech/patchnotes-v0.5.20.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://play.spacecorps.tech/patchnotes-v0.5.20.html#webpage",
+      "url": "https://play.spacecorps.tech/patchnotes-v0.5.20.html",
+      "name": "SpaceCorps 2027 0.5.20 Patch Notes",
+      "description": "SpaceCorps 2027 0.5.20: SpaceCorps 2027 0.5.20 is about crafting and the black hole.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpaceCorps",
+        "url": "https://spacecorps.github.io/",
+        "logo": "https://play.spacecorps.tech/img/icon-128.png"
+      },
+      "isPartOf": {
+        "@id": "https://play.spacecorps.tech/patchnotes.html#webpage"
+      },
+      "datePublished": "2026-12-23"
+    }
+  ]
+}
+</script>
+<script>
+if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
+  window.location.href = 'patchnotes/v0.5.20.md';
+}
+</script>
+<!-- The releases below are written by the game repository's scripts/release/patchnotes.py at
+     each release (between the patchnotes:list markers), from its docs/releases/v<version>.md;
+     patchnotes.json holds the same, and patchnotes.md is the Markdown mirror. -->
+<script src="i18n.js"></script>
+<script src="app.js" defer></script>
+<!-- patchnotes:head -->
+<style>
+/* patchnotes-site 1: the patch notes page's list of releases and its release pages. Written
+   between the patchnotes:head markers by scripts/release/patchnotes.py from
+   scripts/marketing/patchnotes-site/notes.css in the game repository: edit it there, not on the
+   site. Colours and sizes come from style.css. */
+.note-index { padding: 14px 8px 8px; min-width: 0; }
+.note-index > h2 { font-size: 14px; font-weight: 600; color: var(--text-2); letter-spacing: 0.02em; margin: 0 16px 8px; }
+.note-index-list { list-style: none; margin: 0; padding: 0; }
+.note-index-list > li { border-top: 1px solid var(--separator); }
+.note-index-list > li:first-child { border-top: 0; }
+/* style.css already keeps 72px (scroll-padding-top) clear of the top bar. */
+.note-index-list details[id] { scroll-margin-top: 16px; }
+.note-index-list summary, .note-index-list a.note-row {
+  list-style: none; cursor: pointer; display: grid; grid-template-columns: 14px 4.4em 9.2em minmax(0, 1fr);
+  gap: 2px 12px; align-items: baseline; padding: 11px 16px; border-radius: var(--radius-control);
+  color: var(--text-2); font-size: 14.5px; line-height: 1.45; text-decoration: none;
+}
+.note-index-list summary::-webkit-details-marker { display: none; }
+.note-index-list summary::before { content: ""; width: 7px; height: 7px; justify-self: center; align-self: center; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: rotate(-45deg); transition: transform 150ms ease; }
+.note-index-list details[open] > summary::before { transform: rotate(45deg) translate(-2px, -2px); }
+.note-index-list a.note-row::before { content: "\2191"; justify-self: center; color: var(--text-3); }
+.note-index-list summary:hover, .note-index-list a.note-row:hover { background: rgba(255, 255, 255, 0.04); color: var(--text); }
+.note-index-list details[open] > summary { color: var(--text); }
+/* Once the notes are in, they start with the lead the summary is the first sentence of. */
+.note-index-list details[open][data-state="done"] > summary .note-s { display: none; }
+.note-v { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.note-d { color: var(--text-3); font-size: 13.5px; white-space: nowrap; }
+.note-s { min-width: 0; overflow-wrap: anywhere; }
+.note-old-body { padding: 6px 16px 20px 42px; }
+.note-old-body > a { color: var(--accent); font-weight: 600; font-size: 14.5px; }
+.note-old-body > a:hover { color: var(--accent-hover); }
+.note-old-body .note-lead { font-size: 15.5px; }
+.note-old-body .note-meta { margin-top: 14px; }
+.note-index-list details[data-state="loading"] .note-old-body { opacity: 0.6; transition: opacity 150ms ease; }
+.note-index-list details[data-state="failed"] .note-old-body > a::after { content: " \26A0"; }
+.note-pager { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.note-pager a { color: var(--text-2); }
+.note-pager a:hover { color: var(--text); }
+.note-pager > :nth-child(2) { margin-inline: auto; }
+@media (max-width: 640px) {
+  .note-index { padding: 12px 0 4px; }
+  .note-index-list summary, .note-index-list a.note-row { grid-template-columns: 14px auto minmax(0, 1fr); padding: 12px 16px; }
+  .note-s { grid-column: 2 / -1; }
+  .note-old-body { padding: 4px 16px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .note-index-list summary::before, .note-index-list details[data-state="loading"] .note-old-body { transition: none; }
+}
+</style>
+<!-- /patchnotes:head -->
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./" aria-label="SpaceCorps 2027, back to the top" data-i18n-aria-label="nav.home">
+      <img src="img/icon-128.png" width="28" height="28" alt="">
+      <span class="brand-name">SpaceCorps <span class="brand-year">2027</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections" data-i18n-aria-label="nav.label">
+      <a href="./#screenshots" data-i18n="nav.screenshots">Screenshots</a>
+      <a href="./#features" data-i18n="nav.features">Features</a>
+      <a href="./#download" data-i18n="nav.download">Download</a>
+      <a href="./#help" data-i18n="nav.help">Help</a>
+      <a href="wiki.html" data-i18n="nav.wiki">Wiki</a>
+      <a href="patchnotes.html" aria-current="page" data-i18n="nav.patchnotes">Patch notes</a>
+      <a class="nav-support" href="premium/" data-i18n="nav.support">Support project</a>
+    </nav>
+    <a class="status" href="./#server" data-status="checking" title="Game server status" data-i18n-title="status.title">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text" role="status" aria-live="polite" data-i18n="status.pill.checking">Server</span>
+    </a>
+    <details class="lang" id="lang">
+      <summary class="lang-button" aria-label="Language: English">
+        <svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
+        <span class="lang-name" aria-hidden="true">English</span>
+        <span class="lang-code" aria-hidden="true">EN</span>
+        <svg class="icon lang-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </summary>
+      <ul class="lang-menu" role="list">
+        <li><a href="?lang=en" hreflang="en" lang="en" aria-current="true">English<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=de" hreflang="de" lang="de">Deutsch<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=es" hreflang="es" lang="es">Español<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=fr" hreflang="fr" lang="fr">Français<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=sv" hreflang="sv" lang="sv">Svenska<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=ru" hreflang="ru" lang="ru">Русский<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=ja" hreflang="ja" lang="ja">日本語<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=ko" hreflang="ko" lang="ko">한국어<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section notes-page" aria-labelledby="notes-title">
+    <div class="section-head">
+      <h1 id="notes-title" data-i18n="patchnotes.heading">Patch notes</h1>
+    </div>
+    <p class="notes-cta">
+      <a class="btn btn-secondary" href="./#download">
+        <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="patchnotes.download">Download the latest version</span>
+      </a>
+    </p>
+    <div class="notes">
+    <!-- patchnotes:list -->
+    <article class="card note" id="v0.5.20" aria-labelledby="v0.5.20-title">
+      <header class="note-head">
+        <h2 class="note-title" id="v0.5.20-title">0.5.20 <span class="note-badge" data-i18n="patchnotes.latest">Latest</span></h2>
+        <p class="note-meta"><time datetime="2026-12-23" data-date>23 December 2026</time> <span aria-hidden="true">·</span> <a href="https://github.com/SpaceCorps/play/releases/tag/v0.5.20">GitHub</a></p>
+      </header>
+      <p class="note-lead" lang="en">SpaceCorps 2027 0.5.20 is about crafting and the black hole. You can run up to three crafting jobs at once, save Auto-crafts that start a batch when an item runs low, also while you are away, and use a rocket platform in DS-4 that turns Orvium into Velkonite and back. The Arena, Mods, the in-flight settings and the Shop's ship designs have new screens, each Galaxy Gate has its own 3D frame, Arena matches can be browsed and watched again, and you can sell five times as much a day at the Auction.</p>
+      <div class="note-body" lang="en">
+        <p><strong>Crafting queues</strong> (Skylab &gt; Research &gt; Resources)</p>
+        <ul><li><strong>Crafting Queue II</strong> costs 250,000 Thulium and lets two jobs run at once. <strong>Crafting Queue III</strong> needs Queue II, costs 500,000 Thulium and 5,000 Dark Matter, and lets three run. Each takes 1 hour of research at base speed and 3,600 science.</li><li>All queues share one waiting list. The next job starts in the first free queue, also while you are offline. If the research of a queue ends while you are away, that queue opens when you next open Assembly or Research. The limits stay: 100 jobs in all, 25 copies in a batch.</li><li>With two or three queues, a <strong>Forger's Seal</strong> moves every running job forward, by up to 30 minutes.</li><li>Both technologies stay through a wipe.</li></ul>
+        <p><strong>Auto-crafts</strong> (Assembly &gt; Auto-crafts)</p>
+        <ul><li>Save a rule: when an item falls below a number, craft a batch of 1 to 25 copies, and keep at least so much of each material, Credits and Thulium. A rule costs nothing, each batch costs its normal price. It works with one queue too. One rule per recipe.</li><li>The server checks every 30 seconds, also while you are offline. A rule waits if you lack the research, a place in the queue or the supplies, if the batch is more than you can carry (rockets, mines and Energetic Walls have a limit), or if the same item is already in the queue or waiting for Collect. Then nothing is paid.</li><li>Only loose stock counts, not what is fitted or in the Transport Cache. Boosters are never in stock, because they add hours, so a rule for a booster starts a new batch after every Collect.</li><li>You collect the finished batch yourself. Until you do, the rule makes no new one. Rules do not run while you fly on the US East or Singapore server.</li><li>Ships, Extra Slots CPUs and upgrades cannot be automated.</li><li><strong>Set the Keep numbers.</strong> They start at 0, and then a rule may spend all you have of what the recipe asks for. Rules also stay after a wipe. Pause or Remove stops them.</li></ul>
+        <h3>DS-4: the rocket platform (MLRS)</h3>
+        <ul><li>A fixed platform stands 4,800 units south of the black hole in DS-4, with a blue triangle on the minimap. Fly within 600 units, not cloaked, and click its label.</li><li>One press fires <strong>ten N.I.K.E. rockets</strong> at the black hole in 1.35 seconds. It costs 10 N.I.K.E. rockets, 1 Power Core and half an Ancient Control Unit. The other half stays loaded for your next salvo until the wipe. You can fire again after 5 seconds.</li><li>Each rocket that reaches the hole makes 1 to 3 Dark Matter as before, so about 20 for a full salvo. It still lies in crates near the hole. DS-4 holds 52 of these crates at most and a new one removes the oldest, so collect before your third salvo.</li><li><strong>Ore conversion.</strong> Load a rocket with 10 Orvium and you get 1 Velkonite, or with 10 Velkonite and you get 1 Orvium. You choose how many of the ten carry which ore, and the result goes straight to your inventory. A rocket that hits a ship or misfires loses its ore.</li><li>DS-4 is a PvP sector. A ship between the platform and the hole is hit like by any N.I.K.E., 67,500 to 75,000 a rocket before bonuses.</li><li>In the last days before a wipe the black hole grows. Its radiation reaches the platform about 60 hours before the wipe, and its pull about 36 hours before.</li></ul>
+        <h3>Galaxy Gates</h3>
+        <ul><li>Chrono, Alpha, Beta, Gamma, Delta, Omega and Nightmare each have their own 3D frame and light. In the Materializer it starts as a dim blueprint and lights up part by part as you collect.</li><li>The finished frame stands around your solo gate's portal on your home map. Parts, prices, chances and rewards do not change.</li></ul>
+        <p><strong>Arena</strong> (in the computer game)</p>
+        <ul><li><strong>Replays.</strong> Arena &gt; History now lists <strong>My matches</strong> and <strong>Public matches</strong>, 20 a page, by mode, with the replay code and Watch. A tournament has a Replays button with all its games, or only yours. You watch at the station, not in flight.</li><li><strong>New Overview.</strong> Training and Competitive stand side by side on a wide window. Training shows the team size, the opponents and the map before you start.</li><li><strong>Arcade</strong> has its own tab, and on a wide window a picture of the teams for each mode.</li><li>While you search for a ranked match, the other Arena tabs show how long you have searched, with a Cancel search button.</li><li><strong>In a match:</strong> when two teams fight, the clock stands in the middle between the two scores, each in a box of its team's colour, and it changes colour in the last 5 seconds. In the list of pilots, a bar under each team's name shows how many are ready or alive. The result marks each round won, lost or drawn.</li></ul>
+        <p><strong>Mods</strong> (Settings &gt; Mods)</p>
+        <ul><li>Mods have their own tab, at the station and in flight. They were inside Interface before.</li><li>Mods are picture cards now. Click one for its full description, its pictures and Subscribe, without leaving the game.</li><li><strong>Two new free themes:</strong> Pink Kitty, with a hand-drawn kitten, and Monochrome, in greys. Each brings its own Home page and flight display. Each also tints the menus, the minimap and the names over ships, so red, green and blue marks lose their colours there. Ships and space keep their colours. On a phone only the tint applies.</li><li><strong>The seven older SpaceCorps mods are rebuilt.</strong> Ice Vector, Solar Relay and Mint Circuit used to add small meters. Now they replace the flight display. The hotbar stays, but the top toolbar is gone, and Return to Base with it: press Default UI to get it back. Layouts apply on computers only, as in 0.5.19, so on a phone these three now change nothing.</li><li><strong>To go back:</strong> Default UI at the bottom right, or Ctrl+Shift+F12. Both last until you restart the game or sign in again. Unsubscribe turns a mod off for good, and on a phone it is the only way.</li></ul>
+        <h3>In-flight settings</h3>
+        <ul><li>The window is wider, with its pages in a list on the left, or in a menu at the top on a small screen. Keyboard and Controller are separate pages.</li><li><strong>Controller:</strong> a drawing of a controller shows what each button does. Click a button or its action, then the new button, on the drawing or on your controller. The two actions swap. It also works with the mouse alone. 14 buttons can be changed.</li><li>Resetting the keyboard here no longer resets the controller. Your own keys and buttons are kept.</li></ul>
+        <p><strong>Season timeline</strong> (Season &gt; Multiverse)</p>
+        <ul><li>Your seasons are one line, joined by black holes. Click a black hole, or use the arrow buttons, the mouse wheel or a swipe, to glide to another season. Each past season shows the world you played in.</li></ul>
+        <h3>Market</h3>
+        <ul><li><strong>Ship designs are ship cards.</strong> All 14 designs have their own card in the Shop, right after their base ship, with the model, the abilities, the hull, the speed and the laser slots. The Designs button is gone.</li><li>Click a design to see its base ship, its price in Thulium, the abilities it gains and loses, and its hull, speed and slots before and after. Designs are still made in Assembly, and their prices do not change.</li><li><strong>Auction: sell five times as much.</strong> The 24-hour selling limit is five times the old one, for listings and for filling buy orders. One listing can be worth up to the new limit too. The limits for buying do not change.</li></ul>
+        <div class="note-table"><table><thead><tr><th scope="col">Level</th><th scope="col">Sell in 24 h, Credits</th><th scope="col">Before</th><th scope="col">Sell in 24 h, Thulium</th><th scope="col">Before</th></tr></thead><tbody><tr><th scope="row">5</th><td>90,000,000</td><td>18,000,000</td><td>450,000</td><td>90,000</td></tr><tr><th scope="row">6</th><td>120,000,000</td><td>24,000,000</td><td>600,000</td><td>120,000</td></tr><tr><th scope="row">7</th><td>150,000,000</td><td>30,000,000</td><td>750,000</td><td>150,000</td></tr><tr><th scope="row">8</th><td>170,000,000</td><td>34,000,000</td><td>850,000</td><td>170,000</td></tr><tr><th scope="row">9</th><td>200,000,000</td><td>40,000,000</td><td>1,000,000</td><td>200,000</td></tr><tr><th scope="row">10 to 12</th><td>300,000,000</td><td>60,000,000</td><td>1,500,000</td><td>300,000</td></tr><tr><th scope="row">13 and up</th><td>400,000,000</td><td>80,000,000</td><td>2,000,000</td><td>400,000</td></tr></tbody></table></div>
+        <ul><li>One buyer can still pay one seller at most 32,000,000 Credits and 160,000 Thulium in 24 hours, so you need several buyers to use the whole limit. Slots, deposit and the 5% tax stay the same.</li><li><strong>Laser Optics</strong> I to VI each have their own picture.</li></ul>
+        <h3>Winter Snowmen</h3>
+        <ul><li>Snowmen have their own model that moves in a fight, and they are tougher. They still leave you alone until you shoot, but <strong>one hit brings the whole swarm</strong>. A full swarm destroys a starter ship at once, so bring a strong ship or a group.</li><li>They always drop cargo now, and the cargo is the same in every world. The other values are before each world's multiplier:</li></ul>
+        <div class="note-table"><table><thead><tr><th scope="col">Alien</th><th scope="col">Hull and shield together</th><th scope="col">Credits</th><th scope="col">Thulium</th><th scope="col">XP</th><th scope="col">Honor</th><th scope="col">Cargo</th></tr></thead><tbody><tr><th scope="row">Snowman</th><td>12,800</td><td>3,000</td><td>12</td><td>300</td><td>6</td><td>8 to 16 Advanced Plasma, 25% chance of 1 or 2 Daraxium</td></tr><tr><th scope="row">Great Snowman</th><td>128,000</td><td>60,000</td><td>300</td><td>12,000</td><td>96</td><td>2 to 4 Ship Fragments, 6 to 12 Daraxium, 100 to 200 Advanced Plasma, 10 to 20 Ultra Cores</td></tr></tbody></table></div>
+        <h3>Shields in your aura's colour</h3>
+        <ul><li>If you wear an aura, your ship's shield takes its colour and pattern, in flight, in the Hangar and in the Wardrobe. This is only a look. A low shield still turns violet, and an absorbance above 100% still has a gold edge.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li><strong>Traveler's Guide:</strong> opening the Tesseract or Boss Crystalys while you were in the Deep Void disconnected you.</li><li><strong>Phones:</strong> the Nearest button is on again by default. You can turn it off in the settings. Attack with nothing selected no longer picks a Snowman.</li></ul>
+        <h3>If you already play</h3>
+        <ul><li>Update: server and game change together. No change in this release takes an item from you.</li><li><strong>Update before you research a crafting queue.</strong> A 0.5.19 game does not show its price in Thulium.</li><li><strong>Public matches:</strong> every finished Competitive, Arcade and tournament match can now be found by every signed-in pilot, with the pilots' names, also those played before this update. Until now a pilot needed the replay code, except for tournament games, which the bracket already opened. Training matches are never listed for others.</li><li><strong>Archivist</strong> asks for 250 technologies (248 before), because the two crafting queues count.</li></ul>
+      </div>
+    </article>
+    <nav class="note-pager" aria-label="Patch notes" data-i18n-aria-label="patchnotes.heading">
+      <a href="patchnotes-v0.5.19.html" rel="prev">← 0.5.19</a>
+      <a href="patchnotes.html" data-i18n="patchnotes.all">All patch notes</a>
+      <span></span>
+    </nav>
+    <!-- /patchnotes:list -->
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="img/icon-128.png" width="24" height="24" alt="">
+      <span>SpaceCorps © 2026</span>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere" data-i18n-aria-label="footer.label">
+      <a href="https://discord.gg/VjW67tkrTb">Discord</a>
+      <a href="wiki.html" data-i18n="nav.wiki">Wiki</a>
+      <a href="https://github.com/SpaceCorps/play/releases" data-i18n="footer.releases">Releases</a>
+      <a href="https://github.com/SpaceCorps/play/issues" data-i18n="footer.issues">Report a problem</a>
+      <a href="patchnotes.md">patchnotes.md</a>
+      <a href="patchnotes.json">patchnotes.json</a>
+      <a href="https://spacecorps.github.io/">SpaceCorps Hub</a>
+    </nav>
+    <p class="footer-note" data-i18n="footer.note">Built on Space3d. No cookies or trackers. Your language stays on this device. Your game login lasts for this tab.</p>
+  </div>
+</footer>
+<!-- patchnotes:script -->
+<script>
+/* patchnotes-site 1: opens a release of the patch notes page's list in place. Written between the
+   patchnotes:script markers by scripts/release/patchnotes.py from
+   scripts/marketing/patchnotes-site/notes.js in the game repository: edit it there, not on the site.
+   Every release but the newest is a <details id="v0.4.8"> whose notes are not in the page: the
+   first time it opens, its fragment (v0.4.8.part.html) is fetched and put in. The page opened at
+   #v0.4.8 opens and loads that release. Without JavaScript (or when the fetch fails) the link
+   inside the entry opens the release's own page, v0.4.8.html. Where the fragments are comes from
+   the list (data-parts: the folder of the page itself in the patchnotes/ folder, "patchnotes/"
+   on the older layout, whose lists have no such attribute). */
+(function () {
+  'use strict';
+  var list = document.querySelector('.note-index-list');
+  if (!list || !window.fetch) return;
+
+  function load(d) {
+    var state = d.getAttribute('data-state');
+    var body = d.querySelector('.note-old-body');
+    if (!body || state === 'loading' || state === 'done') return Promise.resolve();
+    d.setAttribute('data-state', 'loading');
+    d.setAttribute('aria-busy', 'true');
+    var base = list.getAttribute('data-parts');
+    if (base === null) base = 'patchnotes/';
+    return fetch(base + d.id + '.part.html')
+      .then(function (r) { return r.ok ? r.text() : Promise.reject(new Error(String(r.status))); })
+      .then(function (html) { body.innerHTML = html; d.setAttribute('data-state', 'done'); })
+      .catch(function () { d.setAttribute('data-state', 'failed'); })
+      .then(function () { d.removeAttribute('aria-busy'); });
+  }
+
+  // The site scrolls smoothly; a visitor who followed a link to a release wants to be there.
+  function jump(d) {
+    try { d.scrollIntoView({ behavior: 'instant' }); } catch (e) { d.scrollIntoView(); }
+  }
+
+  function remember(hash) {
+    try { history.replaceState(null, '', hash || location.pathname + location.search); } catch (e) { /* keep the address */ }
+  }
+
+  // A release opened by the visitor is in the address, so that the link can be shared.
+  list.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d || d.tagName !== 'DETAILS' || !d.id) return;
+    if (d.open) {
+      load(d);
+      remember('#' + d.id);
+    } else if (location.hash === '#' + d.id) {
+      remember('');
+    }
+  }, true);
+
+  // The address names a release: open it, load it and scroll to it (again once its notes are in,
+  // unless the visitor has scrolled meanwhile).
+  function follow() {
+    var id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+    var d = id ? document.getElementById(id) : null;
+    if (!d || d.tagName !== 'DETAILS' || !list.contains(d)) return;
+    var moved = false;
+    function stop() { moved = true; }
+    ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function (name) { addEventListener(name, stop, { once: true, passive: true }); });
+    d.open = true;
+    jump(d);
+    load(d).then(function () { if (!moved) jump(d); });
+  }
+  addEventListener('hashchange', follow);
+  follow();
+
+  // An entry that is open in the page (a newest release too long to be in the page itself).
+  Array.prototype.forEach.call(list.querySelectorAll('details[open][id]'), load);
+})();
+</script>
+<!-- /patchnotes:script -->
+</body>
+</html>

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c2645a296dbe286 -->
+<!-- wiki-i18n source: 1b793e638e0a47b9 -->
 <!-- wiki-i18n title: Obiettivi -->
 # Obiettivi {#achievements}
 
@@ -83,7 +83,7 @@ I 66 obiettivi che non sono nascosti, per gruppo. Dove una meta conta qualcosa, 
 | Costruttore di stazioni | Costruisci 5 moduli diversi dello Skylab. | Comune |
 | Equipaggiamento completo | Costruisci tutti i 16 moduli dello Skylab. | Epico |
 | Studioso | Ricerca 50 tecnologie. | Non comune |
-| Archivista | Ricerca tutte le 248 tecnologie. | Leggendario |
+| Archivista | Ricerca tutte le 250 tecnologie. | Leggendario |
 
 ### Flotta {#group-fleet}
 

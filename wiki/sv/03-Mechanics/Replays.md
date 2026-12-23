@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Repriser -->
 # Repriser {#replays}
 
-Varje match i [Arenan](/wiki/03-Mechanics/Arena.md) **spelas in av servern**: Träning, Tävling, Arkad och turneringar. Du kan spela upp den senare i det riktiga spelet, så många gånger du vill, och det kan varje pilot som har dess kod.
+Varje match i [Arenan](/wiki/03-Mechanics/Arena.md) **spelas in av servern**: Träning, Tävling, Arkad och turneringar. Du kan spela upp den senare i det riktiga spelet, så många gånger du vill, och andra piloter kan också titta på den.
 
 **På en minut**
 
 - Dina senaste matcher finns på fliken **Repriser** på Statistiksidan. Tryck på **Titta**. Resultatbladet för en match har också **Se repris**.
 - En **reprisskod** som `K7M2X-9QD4T` öppnar vilken repris som helst. **Kopiera matchkoden** från ett resultatblad, klistra in den i chatten, och andra kan titta på matchen.
 - Inspelningar **sparas för alltid**: inget löper ut. De enda undantagen är en pilot som raderar sitt konto och en inspelning som personalen tar bort på begäran.
-- En repris är **lika offentlig som sin kod**: vilken inloggad pilot som helst som har koden kan titta på den.
+- Varje avslutad match i Tävling, Arkad och turneringar är **offentlig**: alla inloggade piloter kan hitta den i Arenan under **Historik**, **Offentliga matcher**, och titta på den, med piloternas namn. En match i **Träning** finns inte i den listan: andra piloter behöver dess kod.
 
 ## Att titta {#watching}
 
-Öppna **Statistik** och dess flik **Repriser**. Den listar dina senaste matcher (läget, kartan och om du vann, förlorade eller spelade oavgjort) och har en ruta för en reprisskod. En repris kräver ett dockat skepp: den spelas vid stationen. En match som just har slutat kan säga **Inte klart än**; försök igen om en minut.
+Öppna **Statistik** och dess flik **Repriser**. Den listar dina senaste matcher (läget, kartan och om du vann, förlorade eller spelade oavgjort) och har en ruta för en reprisskod. En repris kräver ett dockat skepp: den spelas vid stationen. En match som just har slutat kan säga **Inte klart än**; försök igen om en minut. Arenans flik **Historik** listar också matcher: **Mina matcher** har dina egna, **Offentliga matcher** har allas, och du kan välja ett läge eller gå tillbaka till äldre.
 
 Repriser spelas upp inne i det riktiga spelet, så skepp, skott, väggar och nedgörningar ser ut som de gjorde. Fältet ovanför bilden har:
 
@@ -38,4 +38,4 @@ Personalen kan också **ta bort en inspelning** på begäran. Matchen stannar i 
 
 ## Turneringar {#tournaments}
 
-Inspelningarna av en turnerings spel **kopieras också för alltid**, vid sidan av de vanliga, så att ett avslutat event alltid kan ses igen. Öppna turneringen, tryck på **Spel** på en avslutad match och sedan på **Se repris**; ett spel som avgjorts utan match (ett uteblivande) har ingen inspelning, och en som fortfarande sparas säger **Inte klart än**.
+Inspelningarna av en turnerings spel **kopieras också för alltid**, vid sidan av de vanliga, så att ett avslutat event alltid kan ses igen. Öppna turneringen, tryck på **Spel** på en avslutad match och sedan på **Se repris**; ett spel som avgjorts utan match (ett uteblivande) har ingen inspelning, och en som fortfarande sparas säger **Inte klart än**. Knappen **Repriser** på en turnering listar alla dess spel på ett ställe.

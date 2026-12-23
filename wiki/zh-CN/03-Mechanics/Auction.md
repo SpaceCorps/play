@@ -16,7 +16,7 @@
 - 要使用拍卖行（挂单、购买和出价），需要 **5 级**。
 - 挂单按每组定价，用整数信用点或整数 Thulium（二选一），且不能低于该物品的最低价。**没有最高价。**
 - Thulium 定价至少是信用点最低价除以汇率（1,000）后向上取整的值，且只适用于最低价达到 1 Thulium 或以上的物品。汇率只起这一个作用：**1 Thulium = 1,000 信用点只是最低价的规则，不是兑换汇率。**不会换算任何东西，也不显示任何价值，信用点和 Thulium 永远不会相加。
-- 共有 121 种物品可以挂单，其中 120 种还可以用 Thulium 定价。
+- 共有 120 种物品可以挂单，其中 119 种还可以用 Thulium 定价。
 - 挂单时长可在 168 / 336 / 504 小时中选择，每个等级的可选时长都一样。
 - **押金**是价格的 0.25%，按挂单每 24 小时计，最低 50 信用点 或 1 Thulium。挂单时支付，永远不退还，取消挂单也不退。
 - 从 10 级起，押金为 0.4%。
@@ -57,7 +57,7 @@
 | **激光弹药** | Standard Battery（每组 100 个）, Siphon Battery（每组 10 个）, Advanced Plasma（每组 10 个）, Siphon Battery II（每组 10 个）, Antimatter Battery I（每组 10 个）, Ultra Core（每组 10 个）, Dark Matter Ammo I（每组 10 个）, Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **火箭** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **消耗品** | EMP Charge, Energetic Wall II | 2 |
-| **附加装置** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **附加装置** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **船体装甲** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **资源** | Cataclysite（每组 100 个）, Ship Fragment（每组 100 个）, Daraxium（每组 100 个）, Nyxite（每组 100 个）, Quorvium（每组 10 个）, Reinforced Hull Plate（每组 10 个）, Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -98,24 +98,24 @@ Thulium 定价只有一条规则：信用点最低价除以汇率，向上取整
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| 等级 | 在挂单数 | 最长挂单时间 | 每日，信用点 | 每日，Thulium | 每 24 小时押金 |
+| 等级 | 在挂单数 | 最长挂单时间 | 每日，信用点 (卖出 / 买入) | 每日，Thulium (卖出 / 买入) | 每 24 小时押金 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504 小时 | 18,000,000 | 90,000 | 0.25% |
-| 6 | 40 | 504 小时 | 24,000,000 | 120,000 | 0.25% |
-| 7 | 70 | 504 小时 | 30,000,000 | 150,000 | 0.25% |
-| 8 | 100 | 504 小时 | 34,000,000 | 170,000 | 0.25% |
-| 9 | 100 | 504 小时 | 40,000,000 | 200,000 | 0.25% |
-| 10 | 100 | 504 小时 | 60,000,000 | 300,000 | 0.4% |
-| 11 | 100 | 504 小时 | 60,000,000 | 300,000 | 0.4% |
-| 12 | 100 | 504 小时 | 60,000,000 | 300,000 | 0.4% |
-| 13 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 14 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 15 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 16 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 17 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 18 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 19 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
-| 20 级及以上 | 100 | 504 小时 | 80,000,000 | 400,000 | 0.4% |
+| 5 | 20 | 504 小时 | 90,000,000 / 18,000,000 | 450,000 / 90,000 | 0.25% |
+| 6 | 40 | 504 小时 | 120,000,000 / 24,000,000 | 600,000 / 120,000 | 0.25% |
+| 7 | 70 | 504 小时 | 150,000,000 / 30,000,000 | 750,000 / 150,000 | 0.25% |
+| 8 | 100 | 504 小时 | 170,000,000 / 34,000,000 | 850,000 / 170,000 | 0.25% |
+| 9 | 100 | 504 小时 | 200,000,000 / 40,000,000 | 1,000,000 / 200,000 | 0.25% |
+| 10 | 100 | 504 小时 | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 11 | 100 | 504 小时 | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 12 | 100 | 504 小时 | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 13 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 14 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 15 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 16 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 17 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 18 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 19 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 20 级及以上 | 100 | 504 小时 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
 
 <!-- market-limits:end -->
 

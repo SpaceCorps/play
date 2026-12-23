@@ -149,6 +149,23 @@ Settings help where the hole is heavy or hard on the eyes: **Reduce Motion** sto
 
 Drones fly with their ship. Cargo is never laid down inside the ring: a crate that would land there is put on its edge. Dark Matter crates are the one exception.
 
+## Multiple rocket launch system (MLRS) {#mlrs}
+
+Find the **MLRS** platform 4,800 units due south of the DS-4 black hole, 800 units beyond the radiation ring. Look for its blue triangle on the minimap. Click the label above the platform to open the controls. Fly within **600 units** and decloak to operate it.
+
+At the end of a season the hole [grows](#growing-before-the-wipe) and the platform stays where it is. The radiation reaches it about **60 hours** before the wipe and the pull about **36 hours** before, so a ship that stops at the platform loses hull, and in the last day and a half it is pulled toward the hole as well.
+
+**Fire 10 N.I.K.E.** fires one rocket immediately, then another every **150 ms** until all ten are away. The last rocket leaves the platform 1.35 seconds after the first. Each salvo uses **10 rockets, 1 Power Core and half an Ancient Control Unit** and starts the five-second special rocket timer. The first salvo loads a whole control unit. The second uses its remaining half, even if you logged out in between. Any unused half expires at the season wipe.
+
+Use **+** and **−** to choose how many rockets carry each ore. Leave both at zero to fire without ore. Each rocket that reaches the horizon still produces Dark Matter crates. A loaded rocket also sends the opposite ore straight to your inventory.
+
+| Payload per rocket | Returned on impact |
+| --- | --- |
+| 10 Orvium | 1 Velkonite |
+| 10 Velkonite | 1 Orvium |
+
+For example, load three rockets with Orvium and five with Velkonite. Two fly empty. If all ten reach the hole, you spend 30 Orvium and 50 Velkonite and get back 3 Velkonite and 5 Orvium. A misfire or a rocket that hits a ship loses its payload.
+
 ## Farming Dark Matter {#dark-matter}
 
 New to Dark Matter? [Dark Matter and Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md) has the whole path, from the research to the plate. This section is the black hole's side of it.

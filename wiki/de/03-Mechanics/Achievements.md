@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c2645a296dbe286 -->
+<!-- wiki-i18n source: 1b793e638e0a47b9 -->
 <!-- wiki-i18n title: Erfolge -->
 # Erfolge {#achievements}
 
@@ -83,7 +83,7 @@ Die 66 Erfolge, die nicht versteckt sind, nach Gruppen. Wo ein Ziel etwas zählt
 | Stationsbauer | Baue 5 verschiedene Skylab-Module. | Gewöhnlich |
 | Voll ausgestattet | Baue alle 16 Skylab-Module. | Episch |
 | Gelehrter | Erforsche 50 Technologien. | Ungewöhnlich |
-| Archivar | Erforsche alle 248 Technologien. | Legendär |
+| Archivar | Erforsche alle 250 Technologien. | Legendär |
 
 ### Flotte {#group-fleet}
 

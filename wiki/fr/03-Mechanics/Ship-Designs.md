@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Designs de vaisseaux -->
 # Designs de vaisseaux {#ship-designs}
 
@@ -84,4 +84,4 @@ Chaque design a son propre modèle, celui de son vaisseau avec quelques changeme
 
 ## Boutique, Enchères et points {#shop-auction-and-points}
 
-Un design n’est jamais vendu à la boutique ni proposé aux [Enchères](/wiki/03-Mechanics/Auction.md) : vous le faites à partir de votre propre vaisseau. La catégorie Vaisseaux de la boutique montre bien les designs de chaque vaisseau sous sa carte (une image, ce que le design change et le prix de conversion en Thulium), à titre d’information ; la conversion elle-même se fait dans l’Assemblage. Une élimination d’un design rapporte les mêmes points PvP qu’une élimination de son vaisseau.
+Un design n’est jamais vendu à la boutique ni proposé aux [Enchères](/wiki/03-Mechanics/Auction.md) : vous le faites à partir de votre propre vaisseau. La catégorie Vaisseaux de la boutique montre bien les designs de chaque vaisseau à côté de sa carte (une image, ce que le design change et le prix de conversion en Thulium), à titre d’information ; la conversion elle-même se fait dans l’Assemblage. Une élimination d’un design rapporte les mêmes points PvP qu’une élimination de son vaisseau.

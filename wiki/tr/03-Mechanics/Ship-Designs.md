@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Gemi tasarımları -->
 # Gemi tasarımları {#ship-designs}
 
@@ -84,4 +84,4 @@ Her tasarımın kendi modeli vardır: geminin modeli, ne işe yaradığını gö
 
 ## Mağaza, Açık Artırma ve puanlar {#shop-auction-and-points}
 
-Bir tasarım Mağaza’da asla satılmaz ve [pazarda](/wiki/03-Mechanics/Auction.md) asla ilanla sunulmaz: onu kendi geminden yaparsın. Mağaza’nın Gemiler kategorisi, her geminin tasarımlarını kartının altında gösterir (bir resim, tasarımın ne değiştirdiği ve Thulium cinsinden dönüşüm fiyatı), yalnızca bilgi için; dönüşümün kendisi Montaj’da yapılır. Bir tasarımı öldürmek, geminin öldürülmesiyle aynı PvP puanını verir.
+Bir tasarım Mağaza’da asla satılmaz ve [pazarda](/wiki/03-Mechanics/Auction.md) asla ilanla sunulmaz: onu kendi geminden yaparsın. Mağaza’nın Gemiler kategorisi, her geminin tasarımlarını kartının yanında gösterir (bir resim, tasarımın ne değiştirdiği ve Thulium cinsinden dönüşüm fiyatı), yalnızca bilgi için; dönüşümün kendisi Montaj’da yapılır. Bir tasarımı öldürmek, geminin öldürülmesiyle aynı PvP puanını verir.

@@ -16,7 +16,7 @@ Az aukció a pilóták piaca és egyben a játék saját óránkénti tételei, 
 - Az aukció használatához **5. szint** kell: hirdetéshez, vásárláshoz és licitáláshoz.
 - A hirdetés ára csomagonként értendő, egész kreditben vagy egész Thuliumban (nem mindkettőben), és sosem lehet a tárgy legkisebb ára alatt. **Legmagasabb ár nincs.**
 - A Thulium-ár legalább a kreditben megadott legkisebb ár osztva az árfolyammal (1 000 kredit Thuliumonként), felfelé kerekítve, és csak azoknál a tárgyaknál, amelyeknél a legkisebb ár legalább 1 Thulium. Az árfolyam csak ennyit csinál: **az 1 Thulium = 1 000 kredit a legkisebb ár szabálya, nem átváltási árfolyam.** Semmi nem cserélődik, értéket sem mutat a játék, és a kreditet meg a Thuliumot soha nem adja össze.
-- 121 tárgy hirdethető meg, és 120 közülük Thuliumban is árazható.
+- 120 tárgy hirdethető meg, és 119 közülük Thuliumban is árazható.
 - Egy hirdetés 168 / 336 / 504 órán át fut, ahogy te választod: a lehetőségek minden szinten ugyanazok.
 - A **letét**: az ár 0,25%, a hirdetés minden 24 órájára, legalább 50 kredit vagy 1 Thulium. Hirdetéskor fizeted ki; soha nem jár vissza, akkor sem, ha visszavonod a hirdetést.
 - 10. szinttől a letét 0,4%.
@@ -57,7 +57,7 @@ Amikor az Aukció megérkezett (0.4.12), a már meglévő felszerelésedet, amel
 | **Lézerlőszer** | Standard Battery (100 darabos csomagokban), Siphon Battery (10 darabos csomagokban), Advanced Plasma (10 darabos csomagokban), Siphon Battery II (10 darabos csomagokban), Antimatter Battery I (10 darabos csomagokban), Ultra Core (10 darabos csomagokban), Dark Matter Ammo I (10 darabos csomagokban), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **Rakéták** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **Fogyóeszközök** | EMP Charge, Energetic Wall II | 2 |
-| **Extrák** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **Extrák** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **Hajótest-páncélzat** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **Erőforrások** | Cataclysite (100 darabos csomagokban), Ship Fragment (100 darabos csomagokban), Daraxium (100 darabos csomagokban), Nyxite (100 darabos csomagokban), Quorvium (10 darabos csomagokban), Reinforced Hull Plate (10 darabos csomagokban), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -98,24 +98,24 @@ A **nyitott hirdetéseid** (és az a hirdetés, amelyet egy admin felfüggesztet
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| Szint | Nyitott hirdetések | Leghosszabb futamidő | Naponta, kredit | Naponta, Thulium | Letét 24 óránként |
+| Szint | Nyitott hirdetések | Leghosszabb futamidő | Naponta, kredit (eladás / vétel) | Naponta, Thulium (eladás / vétel) | Letét 24 óránként |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504 óra | 18 000 000 | 90 000 | 0,25% |
-| 6 | 40 | 504 óra | 24 000 000 | 120 000 | 0,25% |
-| 7 | 70 | 504 óra | 30 000 000 | 150 000 | 0,25% |
-| 8 | 100 | 504 óra | 34 000 000 | 170 000 | 0,25% |
-| 9 | 100 | 504 óra | 40 000 000 | 200 000 | 0,25% |
-| 10 | 100 | 504 óra | 60 000 000 | 300 000 | 0,4% |
-| 11 | 100 | 504 óra | 60 000 000 | 300 000 | 0,4% |
-| 12 | 100 | 504 óra | 60 000 000 | 300 000 | 0,4% |
-| 13 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 14 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 15 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 16 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 17 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 18 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 19 | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
-| 20. szinttől | 100 | 504 óra | 80 000 000 | 400 000 | 0,4% |
+| 5 | 20 | 504 óra | 90 000 000 / 18 000 000 | 450 000 / 90 000 | 0,25% |
+| 6 | 40 | 504 óra | 120 000 000 / 24 000 000 | 600 000 / 120 000 | 0,25% |
+| 7 | 70 | 504 óra | 150 000 000 / 30 000 000 | 750 000 / 150 000 | 0,25% |
+| 8 | 100 | 504 óra | 170 000 000 / 34 000 000 | 850 000 / 170 000 | 0,25% |
+| 9 | 100 | 504 óra | 200 000 000 / 40 000 000 | 1 000 000 / 200 000 | 0,25% |
+| 10 | 100 | 504 óra | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4% |
+| 11 | 100 | 504 óra | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4% |
+| 12 | 100 | 504 óra | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4% |
+| 13 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 14 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 15 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 16 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 17 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 18 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 19 | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 20. szinttől | 100 | 504 óra | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
 
 <!-- market-limits:end -->
 

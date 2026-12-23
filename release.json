@@ -1,15 +1,15 @@
 {
-  "version": "0.5.19",
-  "date": "2026-12-22",
+  "version": "0.5.20",
+  "date": "2026-12-23",
   "server": "https://spacecorps-game.sliplane.app",
   "assets": [
-    {"name": "SpaceCorps2027-macos-universal.dmg", "os": "macos", "arch": "universal", "kind": "dmg", "size": 219549213, "sha256": "d6ec3c29fbeb2a2c98c8a9709a49da0f9b28df5ed5693a7bc8b27781130f5dd6"},
-    {"name": "SpaceCorps2027-windows-x86_64.zip", "os": "windows", "arch": "x86_64", "kind": "zip", "size": 207239684, "sha256": "2519557bab0d8e286f8acb62d8320f27907b98a8ebc65342c928066d7b06652a"},
-    {"name": "SpaceCorps2027-linux-x86_64.AppImage", "os": "linux", "arch": "x86_64", "kind": "appimage", "size": 200284664, "sha256": "413d4272227153df66d5221a211fcf08d587023064b630ffb27ab13090dccfcd"},
-    {"name": "SpaceCorps2027-linux-x86_64.tar.gz", "os": "linux", "arch": "x86_64", "kind": "tar.gz", "size": 208116069, "sha256": "b101ead262f82e5bd23d758f48453511aa2be1e5166b65074fedb73f11356137"},
-    {"name": "SpaceCorps2027-windows-aarch64.zip", "os": "windows", "arch": "aarch64", "kind": "zip", "size": 204801812, "sha256": "23b6e0387626c5da4afadbfe19b6724a6217b0829c260a32af8c759806ded65f"},
-    {"name": "SpaceCorps2027-linux-aarch64.AppImage", "os": "linux", "arch": "aarch64", "kind": "appimage", "size": 198167048, "sha256": "f603a01116d0a35d2382186eef12b7178693f47457017349002c5b2d91545b3e"},
-    {"name": "SpaceCorps2027-linux-aarch64.tar.gz", "os": "linux", "arch": "aarch64", "kind": "tar.gz", "size": 205770138, "sha256": "52f7b18a070f9948542f8f3fb38016a60358be095fa2689abd2746995a0eb959"},
-    {"name": "SpaceCorps2027-android-aarch64.apk", "os": "android", "arch": "aarch64", "kind": "apk", "size": 235053956, "sha256": "ad73a41445d97d5495100638b516dbcca79a51d09790ba60be7f3cf1367dfad2"}
+    {"name": "SpaceCorps2027-macos-universal.dmg", "os": "macos", "arch": "universal", "kind": "dmg", "size": 224301892, "sha256": "7eb0f2c2caa6074ae884081ed97b22c43b9329d456d2374ba97b61f1c4664e71"},
+    {"name": "SpaceCorps2027-windows-x86_64.zip", "os": "windows", "arch": "x86_64", "kind": "zip", "size": 211289083, "sha256": "d3747e2b086a38edc0aabd19db47ea84ebb244f06d7c2fdf11b527a52bab6b3d"},
+    {"name": "SpaceCorps2027-linux-x86_64.AppImage", "os": "linux", "arch": "x86_64", "kind": "appimage", "size": 203975160, "sha256": "9a8a00c0729836db43f7f56206bee9e8497e2db9036c4d71b88e94525a8e3ee6"},
+    {"name": "SpaceCorps2027-linux-x86_64.tar.gz", "os": "linux", "arch": "x86_64", "kind": "tar.gz", "size": 212154361, "sha256": "f8ac9ad9d5f3ded62a4e0921bb65833a3bc823852e75c4bf05b35a0290c8bf4e"},
+    {"name": "SpaceCorps2027-windows-aarch64.zip", "os": "windows", "arch": "aarch64", "kind": "zip", "size": 208570163, "sha256": "901c6379baa8307aae965456ce7576505ecdeb4a4745576bc9f58075c7aadc83"},
+    {"name": "SpaceCorps2027-linux-aarch64.AppImage", "os": "linux", "arch": "aarch64", "kind": "appimage", "size": 201677320, "sha256": "768139abcffcc1a5712944b45fcbd731d13948f39468700626fef28959b8b0fc"},
+    {"name": "SpaceCorps2027-linux-aarch64.tar.gz", "os": "linux", "arch": "aarch64", "kind": "tar.gz", "size": 209542688, "sha256": "1951fb4087a95448f1bd6b106842b39316782fdc53516e507343378ee7ef79ec"},
+    {"name": "SpaceCorps2027-android-aarch64.apk", "os": "android", "arch": "aarch64", "kind": "apk", "size": 240857988, "sha256": "fc56e1d770fa311506cac929ba5b7bfe0eafcd987259499e0788c79d3e8bfc1c"}
   ]
 }

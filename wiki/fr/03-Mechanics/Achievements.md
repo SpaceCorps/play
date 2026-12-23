@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c2645a296dbe286 -->
+<!-- wiki-i18n source: 1b793e638e0a47b9 -->
 <!-- wiki-i18n title: Succès -->
 # Succès {#achievements}
 
@@ -83,7 +83,7 @@ Les 66 succès qui ne sont pas cachés, par groupe. Quand un objectif compte que
 | Bâtisseur de station | Construisez 5 modules différents du Skylab. | Commun |
 | Pleinement équipé | Construisez les 16 modules du Skylab. | Épique |
 | Érudit | Recherchez 50 technologies. | Peu commun |
-| Archiviste | Recherchez les 248 technologies. | Légendaire |
+| Archiviste | Recherchez les 250 technologies. | Légendaire |
 
 ### Flotte {#group-fleet}
 

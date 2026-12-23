@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Designs de naves -->
 # Designs de naves {#ship-designs}
 
@@ -84,4 +84,4 @@ Cada design tem um modelo próprio, o da sua nave com algumas mudanças que most
 
 ## Loja, Leilão e pontos {#shop-auction-and-points}
 
-Um design nunca é vendido na Loja nem listado no [Leilão](/wiki/03-Mechanics/Auction.md): você o faz a partir da sua própria nave. A categoria Naves da Loja mostra, sim, os designs de cada nave sob o card dela (uma imagem, o que o design muda e o preço da conversão em Thulium), a título de informação; a conversão em si é feita na Montagem. Uma baixa de um design dá os mesmos pontos de PvP que uma baixa da nave dele.
+Um design nunca é vendido na Loja nem listado no [Leilão](/wiki/03-Mechanics/Auction.md): você o faz a partir da sua própria nave. A categoria Naves da Loja mostra, sim, os designs de cada nave ao lado do card dela (uma imagem, o que o design muda e o preço da conversão em Thulium), a título de informação; a conversão em si é feita na Montagem. Uma baixa de um design dá os mesmos pontos de PvP que uma baixa da nave dele.

@@ -16,7 +16,7 @@ Auktionen är piloternas marknad och samtidigt spelets egna lotter varje timme, 
 - Du behöver **nivå 5** för att använda auktionen: för att lägga ut, köpa och buda.
 - En annons prissätts per parti, i hela krediter eller hela Thulium (inte båda), och aldrig under föremålets lägsta pris. Det finns **inget högsta pris**.
 - Ett pris i Thulium är minst det lägsta priset i krediter delat med kursen (1 000), avrundat uppåt, och bara för föremål vars lägsta pris kommer upp i 1 Thulium eller mer. Det är allt kursen gör: **1 Thulium = 1 000 krediter är en regel för det lägsta priset, inte en växelkurs.** Inget byts, inget värde visas, och krediter och Thulium läggs aldrig ihop.
-- 121 föremål kan läggas ut, och 120 av dem kan även prissättas i Thulium.
+- 120 föremål kan läggas ut, och 119 av dem kan även prissättas i Thulium.
 - En annons löper 168 / 336 / 504 timmar, som du väljer: valen är desamma på alla nivåer.
 - **Depositionen** är 0,25 % av priset för varje 24 timmar annonsen löper, minst 50 krediter eller 1 Thulium. Du betalar den när du lägger ut annonsen; den betalas aldrig tillbaka, inte ens om du avbryter.
 - Från nivå 10 är depositionen 0,4 %.
@@ -57,7 +57,7 @@ När Auktionen kom (0.4.12) märktes den utrustning du redan hade och som Butike
 | **Laseramunition** | Standard Battery (i partier om 100), Siphon Battery (i partier om 10), Advanced Plasma (i partier om 10), Siphon Battery II (i partier om 10), Antimatter Battery I (i partier om 10), Ultra Core (i partier om 10), Dark Matter Ammo I (i partier om 10), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **Raketer** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **Förbrukningsvaror** | EMP Charge, Energetic Wall II | 2 |
-| **Extrautrustning** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **Extrautrustning** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **Skrovpansar** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **Resurser** | Cataclysite (i partier om 100), Ship Fragment (i partier om 100), Daraxium (i partier om 100), Nyxite (i partier om 100), Quorvium (i partier om 10), Reinforced Hull Plate (i partier om 10), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -98,24 +98,24 @@ Dina **öppna annonser** (och en annons som en admin har pausat) tar upp platser
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| Nivå | Öppna annonser | Längsta tid | Per dygn, krediter | Per dygn, Thulium | Deposition per 24 h |
+| Nivå | Öppna annonser | Längsta tid | Per dygn, krediter (sälj / köp) | Per dygn, Thulium (sälj / köp) | Deposition per 24 h |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504 h | 18 000 000 | 90 000 | 0,25 % |
-| 6 | 40 | 504 h | 24 000 000 | 120 000 | 0,25 % |
-| 7 | 70 | 504 h | 30 000 000 | 150 000 | 0,25 % |
-| 8 | 100 | 504 h | 34 000 000 | 170 000 | 0,25 % |
-| 9 | 100 | 504 h | 40 000 000 | 200 000 | 0,25 % |
-| 10 | 100 | 504 h | 60 000 000 | 300 000 | 0,4 % |
-| 11 | 100 | 504 h | 60 000 000 | 300 000 | 0,4 % |
-| 12 | 100 | 504 h | 60 000 000 | 300 000 | 0,4 % |
-| 13 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 14 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 15 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 16 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 17 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 18 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 19 | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
-| 20 och uppåt | 100 | 504 h | 80 000 000 | 400 000 | 0,4 % |
+| 5 | 20 | 504 h | 90 000 000 / 18 000 000 | 450 000 / 90 000 | 0,25 % |
+| 6 | 40 | 504 h | 120 000 000 / 24 000 000 | 600 000 / 120 000 | 0,25 % |
+| 7 | 70 | 504 h | 150 000 000 / 30 000 000 | 750 000 / 150 000 | 0,25 % |
+| 8 | 100 | 504 h | 170 000 000 / 34 000 000 | 850 000 / 170 000 | 0,25 % |
+| 9 | 100 | 504 h | 200 000 000 / 40 000 000 | 1 000 000 / 200 000 | 0,25 % |
+| 10 | 100 | 504 h | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4 % |
+| 11 | 100 | 504 h | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4 % |
+| 12 | 100 | 504 h | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4 % |
+| 13 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 14 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 15 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 16 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 17 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 18 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 19 | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
+| 20 och uppåt | 100 | 504 h | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4 % |
 
 <!-- market-limits:end -->
 

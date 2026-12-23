@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Tekrarlar -->
 # Tekrarlar {#replays}
 
-[Arena](/wiki/03-Mechanics/Arena.md)'nın her maçı **sunucu tarafından kaydedilir**: Antrenman, Rekabetçi, Arcade ve turnuvalar. Sonradan gerçek oyunda istediğin kadar oynatabilirsin ve kodu olan her pilot da öyle yapabilir.
+[Arena](/wiki/03-Mechanics/Arena.md)'nın her maçı **sunucu tarafından kaydedilir**: Antrenman, Rekabetçi, Arcade ve turnuvalar. Sonradan gerçek oyunda istediğin kadar oynatabilirsin ve başka pilotlar da izleyebilir.
 
 **Bir dakikada**
 
 - Son maçların İstatistik sayfasının **Tekrarlar** sekmesinde. **İzle**'ye bas. Bir maçın sonuç sayfasında da **Tekrarı izle** var.
 - `K7M2X-9QD4T` gibi bir **tekrar kodu** her tekrarı açar. Bir sonuç sayfasından **maç kodunu kopyala**, sohbete yapıştır ve başkaları maçı izleyebilsin.
 - Kayıtlar **sonsuza dek saklanır**: hiçbir şey süresi dolmaz. Tek istisnalar hesabını silen bir pilot ve ekibin istek üzerine kaldırdığı bir kayıttır.
-- Bir tekrar **kodu kadar herkese açıktır**: giriş yapmış ve kodu bilen her pilot izleyebilir.
+- Biten her Rekabetçi, Arcade ve turnuva maçı **herkese açıktır**: giriş yapmış her pilot onu Arena'da **Geçmiş**, **Herkese açık maçlar** altında bulabilir ve pilotların adlarıyla birlikte izleyebilir. **Antrenman** maçları bu listede yoktur: başka pilotların koda ihtiyacı vardır.
 
 ## İzlemek {#watching}
 
-**İstatistik**'i ve **Tekrarlar** sekmesini aç. Son maçlarını (modu, haritayı ve kazanıp kazanmadığını, kaybedip kaybetmediğini ya da berabere kalıp kalmadığını) listeler ve bir tekrar kodu için bir kutusu vardır. Bir tekrar kenetlenmiş bir gemi ister: istasyonda oynar. Yeni bitmiş bir maç **Henüz hazır değil** diyebilir; bir dakika sonra yeniden dene.
+**İstatistik**'i ve **Tekrarlar** sekmesini aç. Son maçlarını (modu, haritayı ve kazanıp kazanmadığını, kaybedip kaybetmediğini ya da berabere kalıp kalmadığını) listeler ve bir tekrar kodu için bir kutusu vardır. Bir tekrar kenetlenmiş bir gemi ister: istasyonda oynar. Yeni bitmiş bir maç **Henüz hazır değil** diyebilir; bir dakika sonra yeniden dene. Arena'nın **Geçmiş** sekmesi de maçları listeler: **Maçlarım** kendi maçlarını, **Herkese açık maçlar** herkesinkini gösterir; bir mod seçebilir ya da daha eskilere dönebilirsin.
 
 Tekrar gerçek oyunun içinde oynar, bu yüzden gemiler, atışlar, duvarlar ve imhalar o zamanki gibi görünür. Görüntünün üstündeki çubukta şunlar var:
 
@@ -38,4 +38,4 @@ Ekip ayrıca istek üzerine **bir kaydı kaldırabilir**. Maç listelerde kalır
 
 ## Turnuvalar {#tournaments}
 
-Bir turnuvanın oyunlarının kayıtları, sıradan olanlardan ayrı olarak **sonsuza dek de kopyalanır**, böylece bitmiş bir etkinlik her zaman yeniden izlenebilir. Turnuvayı aç, biten bir eşleşmede **Oyunlar**'a, sonra **Tekrarı izle**'ye bas; maç yapılmadan karara bağlanan bir oyunun (gelmeme) kaydı yoktur, hâlâ kaydedilen bir kayıt ise **Henüz hazır değil** der.
+Bir turnuvanın oyunlarının kayıtları, sıradan olanlardan ayrı olarak **sonsuza dek de kopyalanır**, böylece bitmiş bir etkinlik her zaman yeniden izlenebilir. Turnuvayı aç, biten bir eşleşmede **Oyunlar**'a, sonra **Tekrarı izle**'ye bas; maç yapılmadan karara bağlanan bir oyunun (gelmeme) kaydı yoktur, hâlâ kaydedilen bir kayıt ise **Henüz hazır değil** der. Bir turnuvanın **Tekrarlar** düğmesi, bütün oyunlarını tek bir yerde listeler.

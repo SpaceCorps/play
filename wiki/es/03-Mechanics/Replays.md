@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Repeticiones -->
 # Repeticiones {#replays}
 
-Cada partida de la [Arena](/wiki/03-Mechanics/Arena.md) **la graba el servidor**: Entrenamiento, Competitivo, el Arcade y los torneos. Puedes reproducirla más tarde en el juego real, tantas veces como quieras, y también cualquier piloto que tenga su código.
+Cada partida de la [Arena](/wiki/03-Mechanics/Arena.md) **la graba el servidor**: Entrenamiento, Competitivo, el Arcade y los torneos. Puedes reproducirla más tarde en el juego real, tantas veces como quieras, y otros pilotos también pueden verla.
 
 **En un minuto**
 
 - Tus partidas recientes están en la pestaña **Repeticiones** de la página de Estadísticas. Pulsa **Mirar**. La hoja de resultado de una partida también tiene **Ver repetición**.
 - Un **código de repetición** como `K7M2X-9QD4T` abre cualquier repetición. Pulsa **Copiar el código de partida** en una hoja de resultado, pégalo en el chat y otros podrán ver la partida.
 - Las grabaciones se **guardan para siempre**: nada caduca. Las únicas excepciones son un piloto que borra su cuenta y una grabación que el personal retira a petición.
-- Una repetición es **tan pública como su código**: cualquier piloto con sesión iniciada que tenga el código puede verla.
+- Toda partida terminada de Competitivo, Arcade o torneo es **pública**: cualquier piloto con sesión iniciada puede encontrarla en la Arena, en **Historial**, **Partidas públicas**, y verla, con los nombres de los pilotos. Una partida de **Entrenamiento** no está en esa lista: los demás pilotos necesitan su código.
 
 ## Mirar {#watching}
 
-Abre **Estadísticas** y su pestaña **Repeticiones**. Lista tus partidas recientes (el modo, el mapa y si ganaste, perdiste o empataste) y tiene una casilla para un código de repetición. Una repetición necesita una nave atracada: se reproduce en la estación. Una partida que acaba de terminar puede decir **Aún no está lista**; inténtalo de nuevo en un minuto.
+Abre **Estadísticas** y su pestaña **Repeticiones**. Lista tus partidas recientes (el modo, el mapa y si ganaste, perdiste o empataste) y tiene una casilla para un código de repetición. Una repetición necesita una nave atracada: se reproduce en la estación. Una partida que acaba de terminar puede decir **Aún no está lista**; inténtalo de nuevo en un minuto. La pestaña **Historial** de la Arena también lista partidas: **Mis partidas** tiene las tuyas, **Partidas públicas** las de todos, y puedes elegir un modo o volver a las más antiguas.
 
 La repetición se reproduce dentro del juego real, así que las naves, los disparos, los muros y los derribos se ven como eran. La barra sobre la imagen tiene:
 
@@ -38,4 +38,4 @@ El personal también puede **retirar una grabación** a petición. La partida si
 
 ## Torneos {#tournaments}
 
-Las grabaciones de las partidas de un torneo se **copian además para siempre**, aparte de las normales, para que un evento terminado pueda volver a verse siempre. Abre el torneo, pulsa **Partidas** en un emparejamiento terminado y luego **Ver repetición**; una partida decidida sin jugar (una incomparecencia) no tiene grabación, y una que aún se guarda dice **Aún no está lista**.
+Las grabaciones de las partidas de un torneo se **copian además para siempre**, aparte de las normales, para que un evento terminado pueda volver a verse siempre. Abre el torneo, pulsa **Partidas** en un emparejamiento terminado y luego **Ver repetición**; una partida decidida sin jugar (una incomparecencia) no tiene grabación, y una que aún se guarda dice **Aún no está lista**. El botón **Repeticiones** de un torneo lista todas sus partidas en un solo lugar.

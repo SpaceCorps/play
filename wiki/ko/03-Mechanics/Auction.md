@@ -16,7 +16,7 @@
 - 경매장에서 등록, 구매, 입찰을 하려면 **레벨 5** 이상이어야 합니다.
 - 등록 가격은 묶음 하나당, 정수 크레딧이나 정수 Thulium 중 하나로 정하며(둘 다는 안 됩니다), 그 아이템의 최저 가격 아래로는 내려갈 수 없습니다. **최고 가격은 없습니다.**
 - Thulium 가격은 크레딧 최저 가격을 환율(1,000 크레딧당 1 Thulium)로 나누어 올림한 값 이상이어야 하며, 최저 가격이 1 Thulium 이상이 되는 아이템에만 적용됩니다. 환율이 하는 일은 그것뿐입니다. **1 Thulium = 1,000 크레딧은 최저 가격을 정하는 규칙일 뿐 환율이 아닙니다.** 아무것도 교환되지 않고, 가치도 표시되지 않으며, 크레딧과 Thulium은 절대 합산되지 않습니다.
-- 121종류를 등록할 수 있고, 그중 120종류는 Thulium으로도 가격을 정할 수 있습니다.
+- 120종류를 등록할 수 있고, 그중 119종류는 Thulium으로도 가격을 정할 수 있습니다.
 - 등록 기간은 168 / 336 / 504시간 중에서 고를 수 있으며, 선택지는 모든 레벨에서 같습니다.
 - **보증금**은 등록이 진행되는 24시간마다 가격의 0.25%이며, 최소 50 크레딧 또는 1 Thulium입니다. 등록할 때 내며, 등록을 취소해도 돌려받지 못합니다.
 - 레벨 10부터는 보증금이 0.4%입니다.
@@ -57,7 +57,7 @@
 | **레이저 탄약** | Standard Battery (100개 묶음), Siphon Battery (10개 묶음), Advanced Plasma (10개 묶음), Siphon Battery II (10개 묶음), Antimatter Battery I (10개 묶음), Ultra Core (10개 묶음), Dark Matter Ammo I (10개 묶음), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **로켓** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **소모품** | EMP Charge, Energetic Wall II | 2 |
-| **부가 장비** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **부가 장비** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **선체 장갑** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **자원** | Cataclysite (100개 묶음), Ship Fragment (100개 묶음), Daraxium (100개 묶음), Nyxite (100개 묶음), Quorvium (10개 묶음), Reinforced Hull Plate (10개 묶음), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -98,24 +98,24 @@ Thulium 가격에는 규칙이 하나뿐입니다. 크레딧 최저 가격을 �
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| 레벨 | 열린 등록 | 가장 긴 등록 기간 | 하루, 크레딧 | 하루, Thulium | 24시간당 보증금 |
+| 레벨 | 열린 등록 | 가장 긴 등록 기간 | 하루, 크레딧 (판매 / 구매) | 하루, Thulium (판매 / 구매) | 24시간당 보증금 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504시간 | 18,000,000 | 90,000 | 0.25% |
-| 6 | 40 | 504시간 | 24,000,000 | 120,000 | 0.25% |
-| 7 | 70 | 504시간 | 30,000,000 | 150,000 | 0.25% |
-| 8 | 100 | 504시간 | 34,000,000 | 170,000 | 0.25% |
-| 9 | 100 | 504시간 | 40,000,000 | 200,000 | 0.25% |
-| 10 | 100 | 504시간 | 60,000,000 | 300,000 | 0.4% |
-| 11 | 100 | 504시간 | 60,000,000 | 300,000 | 0.4% |
-| 12 | 100 | 504시간 | 60,000,000 | 300,000 | 0.4% |
-| 13 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 14 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 15 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 16 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 17 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 18 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 19 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
-| 20 이상 | 100 | 504시간 | 80,000,000 | 400,000 | 0.4% |
+| 5 | 20 | 504시간 | 90,000,000 / 18,000,000 | 450,000 / 90,000 | 0.25% |
+| 6 | 40 | 504시간 | 120,000,000 / 24,000,000 | 600,000 / 120,000 | 0.25% |
+| 7 | 70 | 504시간 | 150,000,000 / 30,000,000 | 750,000 / 150,000 | 0.25% |
+| 8 | 100 | 504시간 | 170,000,000 / 34,000,000 | 850,000 / 170,000 | 0.25% |
+| 9 | 100 | 504시간 | 200,000,000 / 40,000,000 | 1,000,000 / 200,000 | 0.25% |
+| 10 | 100 | 504시간 | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 11 | 100 | 504시간 | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 12 | 100 | 504시간 | 300,000,000 / 60,000,000 | 1,500,000 / 300,000 | 0.4% |
+| 13 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 14 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 15 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 16 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 17 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 18 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 19 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
+| 20 이상 | 100 | 504시간 | 400,000,000 / 80,000,000 | 2,000,000 / 400,000 | 0.4% |
 
 <!-- market-limits:end -->
 

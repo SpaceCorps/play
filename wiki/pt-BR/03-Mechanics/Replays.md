@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Replays -->
 # Replays
 
-Toda partida da [Arena](/wiki/03-Mechanics/Arena.md) é **gravada pelo servidor**: Treino, Competitivo, Arcade e torneios. Você pode reproduzi-la depois no jogo de verdade, quantas vezes quiser, e qualquer piloto que tenha o código também pode.
+Toda partida da [Arena](/wiki/03-Mechanics/Arena.md) é **gravada pelo servidor**: Treino, Competitivo, Arcade e torneios. Você pode reproduzi-la depois no jogo de verdade, quantas vezes quiser, e outros pilotos também podem assistir.
 
 **Em um minuto**
 
 - Suas partidas recentes estão na aba **Replays** da página de Estatísticas. Aperte **Assistir**. A folha de resultado de uma partida também tem **Assistir ao replay**.
 - Um **código de replay** como `K7M2X-9QD4T` abre qualquer replay. Use **Copiar o código da partida** em uma folha de resultado, cole no chat, e outros podem assistir à partida.
 - As gravações são **guardadas para sempre**: nada expira. As únicas exceções são um piloto que exclui a conta e uma gravação que a equipe remove a pedido.
-- Um replay é **tão público quanto o seu código**: qualquer piloto conectado que tenha o código pode assisti-lo.
+- Toda partida encerrada do Competitivo, do Arcade ou de um torneio é **pública**: qualquer piloto conectado pode encontrá-la na Arena, em **Histórico**, **Partidas públicas**, e assistir a ela, com os nomes dos pilotos. Uma partida de **Treino** não está nessa lista: os outros pilotos precisam do código.
 
 ## Assistir {#watching}
 
-Abra **Estatísticas** e a aba **Replays**. Ela lista suas partidas recentes (o modo, o mapa e se você ganhou, perdeu ou empatou) e tem um campo para um código de replay. Um replay precisa de uma nave atracada: ele roda na estação. Uma partida que acabou de terminar pode dizer **Ainda não está pronto**; tente de novo daqui a um minuto.
+Abra **Estatísticas** e a aba **Replays**. Ela lista suas partidas recentes (o modo, o mapa e se você ganhou, perdeu ou empatou) e tem um campo para um código de replay. Um replay precisa de uma nave atracada: ele roda na estação. Uma partida que acabou de terminar pode dizer **Ainda não está pronto**; tente de novo daqui a um minuto. A aba **Histórico** da Arena também lista partidas: **Minhas partidas** tem as suas, **Partidas públicas** tem as de todos, e você pode escolher um modo ou voltar às mais antigas.
 
 O replay roda dentro do jogo de verdade, então as naves, os tiros, as paredes e os abates ficam como eram. A barra sobre a imagem tem:
 
@@ -38,4 +38,4 @@ A equipe também pode **remover uma gravação** a pedido. A partida continua na
 
 ## Torneios {#tournaments}
 
-As gravações das partidas de um torneio também são **copiadas para sempre**, à parte das comuns, para que um evento encerrado possa sempre ser visto de novo. Abra o torneio, toque em **Partidas** em um confronto terminado e depois em **Assistir ao replay**; uma partida decidida sem jogar (uma ausência) não tem gravação, e uma ainda sendo salva diz **Ainda não está pronto**.
+As gravações das partidas de um torneio também são **copiadas para sempre**, à parte das comuns, para que um evento encerrado possa sempre ser visto de novo. Abra o torneio, toque em **Partidas** em um confronto terminado e depois em **Assistir ao replay**; uma partida decidida sem jogar (uma ausência) não tem gravação, e uma ainda sendo salva diz **Ainda não está pronto**. O botão **Replays** de um torneio lista todas as partidas dele em um só lugar.

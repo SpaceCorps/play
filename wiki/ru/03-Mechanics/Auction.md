@@ -16,7 +16,7 @@
 - Чтобы пользоваться аукционом (выставлять, покупать и делать ставки), нужен **уровень 5**.
 - Объявление оценивается за партию, в целых кредитах или в целых Thulium (не в обоих сразу), и никогда не ниже минимальной цены предмета. **Максимальной цены нет.**
 - Цена в Thulium не меньше минимальной цены в кредитах, делённой на курс (1 000), с округлением вверх, и только для предметов, у которых минимальная цена достигает 1 Thulium или больше. Это всё, что делает курс: **1 Thulium = 1 000 кредитов — правило для минимальной цены, а не обменный курс.** Ничего не обменивается, никакая стоимость не показывается, а кредиты и Thulium никогда не складываются.
-- Выставить можно 121 видов предметов, и 120 из них можно оценить ещё и в Thulium.
+- Выставить можно 120 видов предметов, и 119 из них можно оценить ещё и в Thulium.
 - Объявление идёт 168 / 336 / 504 ч — на ваш выбор; варианты одинаковы на любом уровне.
 - **Взнос** — 0,25% цены за каждые 24 часа объявления, но не меньше 50 кредитов или 1 Thulium. Его платят при выставлении; он никогда не возвращается, даже если вы снимете объявление.
 - С уровня 10 взнос составляет 0,4%.
@@ -57,7 +57,7 @@
 | **Лазерные боеприпасы** | Standard Battery (партиями по 100), Siphon Battery (партиями по 10), Advanced Plasma (партиями по 10), Siphon Battery II (партиями по 10), Antimatter Battery I (партиями по 10), Ultra Core (партиями по 10), Dark Matter Ammo I (партиями по 10), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **Ракеты** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **Расходники** | EMP Charge, Energetic Wall II | 2 |
-| **Устройства** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **Устройства** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **Броня корпуса** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **Ресурсы** | Cataclysite (партиями по 100), Ship Fragment (партиями по 100), Daraxium (партиями по 100), Nyxite (партиями по 100), Quorvium (партиями по 10), Reinforced Hull Plate (партиями по 10), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -98,24 +98,24 @@
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| Уровень | Открытые объявления | Самый долгий срок | В день, кредиты | В день, Thulium | Взнос за 24 ч |
+| Уровень | Открытые объявления | Самый долгий срок | В день, кредиты (продажа / покупка) | В день, Thulium (продажа / покупка) | Взнос за 24 ч |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504 ч | 18 000 000 | 90 000 | 0,25% |
-| 6 | 40 | 504 ч | 24 000 000 | 120 000 | 0,25% |
-| 7 | 70 | 504 ч | 30 000 000 | 150 000 | 0,25% |
-| 8 | 100 | 504 ч | 34 000 000 | 170 000 | 0,25% |
-| 9 | 100 | 504 ч | 40 000 000 | 200 000 | 0,25% |
-| 10 | 100 | 504 ч | 60 000 000 | 300 000 | 0,4% |
-| 11 | 100 | 504 ч | 60 000 000 | 300 000 | 0,4% |
-| 12 | 100 | 504 ч | 60 000 000 | 300 000 | 0,4% |
-| 13 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 14 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 15 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 16 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 17 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 18 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 19 | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
-| 20 и выше | 100 | 504 ч | 80 000 000 | 400 000 | 0,4% |
+| 5 | 20 | 504 ч | 90 000 000 / 18 000 000 | 450 000 / 90 000 | 0,25% |
+| 6 | 40 | 504 ч | 120 000 000 / 24 000 000 | 600 000 / 120 000 | 0,25% |
+| 7 | 70 | 504 ч | 150 000 000 / 30 000 000 | 750 000 / 150 000 | 0,25% |
+| 8 | 100 | 504 ч | 170 000 000 / 34 000 000 | 850 000 / 170 000 | 0,25% |
+| 9 | 100 | 504 ч | 200 000 000 / 40 000 000 | 1 000 000 / 200 000 | 0,25% |
+| 10 | 100 | 504 ч | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4% |
+| 11 | 100 | 504 ч | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4% |
+| 12 | 100 | 504 ч | 300 000 000 / 60 000 000 | 1 500 000 / 300 000 | 0,4% |
+| 13 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 14 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 15 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 16 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 17 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 18 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 19 | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
+| 20 и выше | 100 | 504 ч | 400 000 000 / 80 000 000 | 2 000 000 / 400 000 | 0,4% |
 
 <!-- market-limits:end -->
 

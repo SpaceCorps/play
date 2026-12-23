@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Replay -->
 # Replay {#replays}
 
-Ogni partita dell’[Arena](/wiki/03-Mechanics/Arena.md) viene **registrata dal server**: Addestramento, Competitivo, Arcade e tornei. Puoi rivederla più tardi nel gioco vero, quante volte vuoi, e così può fare ogni pilota che ne ha il codice.
+Ogni partita dell’[Arena](/wiki/03-Mechanics/Arena.md) viene **registrata dal server**: Addestramento, Competitivo, Arcade e tornei. Puoi rivederla più tardi nel gioco vero, quante volte vuoi, e anche altri piloti possono guardarla.
 
 **In un minuto**
 
 - Le tue partite recenti sono nella scheda **Replay** della pagina Statistiche. Premi **Guarda**. Anche il foglio dei risultati di una partita ha **Guarda il replay**.
 - Un **codice replay** come `K7M2X-9QD4T` apre qualsiasi replay. **Copia il codice partita** da un foglio dei risultati, incollalo nella chat, e altri potranno guardare la partita.
 - Le registrazioni sono **conservate per sempre**: nulla scade. Le uniche eccezioni sono un pilota che elimina il suo account e una registrazione che lo staff rimuove su richiesta.
-- Un replay è **pubblico quanto il suo codice**: qualsiasi pilota che ha effettuato l’accesso e ha il codice può guardarlo.
+- Ogni partita conclusa di Competitivo, Arcade o torneo è **pubblica**: qualsiasi pilota che ha effettuato l’accesso può trovarla nell’Arena in **Cronologia**, **Partite pubbliche**, e guardarla, con i nomi dei piloti. Una partita di **Addestramento** non è in quell’elenco: agli altri piloti serve il suo codice.
 
 ## Guardare {#watching}
 
-Apri **Statistiche** e la sua scheda **Replay**. Elenca le tue partite recenti (la modalità, la mappa e se hai vinto, perso o pareggiato) e ha una casella per un codice replay. Un replay richiede una nave attraccata: si guarda alla stazione. Una partita appena finita può dire **Non ancora pronto**; riprova fra un minuto.
+Apri **Statistiche** e la sua scheda **Replay**. Elenca le tue partite recenti (la modalità, la mappa e se hai vinto, perso o pareggiato) e ha una casella per un codice replay. Un replay richiede una nave attraccata: si guarda alla stazione. Una partita appena finita può dire **Non ancora pronto**; riprova fra un minuto. Anche la scheda **Cronologia** dell’Arena elenca le partite: **Le mie partite** ha le tue, **Partite pubbliche** quelle di tutti, e puoi scegliere una modalità o tornare a quelle più vecchie.
 
 Il replay si svolge dentro il gioco vero, quindi navi, colpi, muri e uccisioni sembrano com’erano. La barra sopra l’immagine ha:
 
@@ -38,4 +38,4 @@ Lo staff può anche **rimuovere una registrazione** su richiesta. La partita res
 
 ## Tornei {#tournaments}
 
-Le registrazioni delle partite di un torneo vengono anche **copiate per sempre**, a parte da quelle ordinarie, così un evento concluso può sempre essere rivisto. Apri il torneo, premi **Partite** su un incontro concluso e poi **Guarda il replay**; una partita decisa senza giocare (un’assenza) non ha registrazione, e una ancora in salvataggio dice **Non ancora pronto**.
+Le registrazioni delle partite di un torneo vengono anche **copiate per sempre**, a parte da quelle ordinarie, così un evento concluso può sempre essere rivisto. Apri il torneo, premi **Partite** su un incontro concluso e poi **Guarda il replay**; una partita decisa senza giocare (un’assenza) non ha registrazione, e una ancora in salvataggio dice **Non ancora pronto**. Il pulsante **Replay** di un torneo elenca tutte le sue partite in un solo posto.

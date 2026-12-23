@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Wiederholungen -->
 # Wiederholungen {#replays}
 
-Jeder Kampf der [Arena](/wiki/03-Mechanics/Arena.md) wird **vom Server aufgezeichnet**: Training, Wettkampf, Arcade und Turniere. Du kannst ihn später im echten Spiel abspielen, so oft du willst, und das kann jeder Pilot, der seinen Code hat.
+Jeder Kampf der [Arena](/wiki/03-Mechanics/Arena.md) wird **vom Server aufgezeichnet**: Training, Wettkampf, Arcade und Turniere. Du kannst ihn später im echten Spiel abspielen, so oft du willst, und andere Piloten können ihn auch ansehen.
 
 **In einer Minute**
 
 - Deine letzten Kämpfe stehen im Reiter **Wiederholungen** der Statistikseite. Drücke **Zuschauen**. Auch das Ergebnisblatt eines Kampfs hat **Wiederholung ansehen**.
 - Ein **Wiederholungscode** wie `K7M2X-9QD4T` öffnet jede Wiederholung. Drücke auf einem Ergebnisblatt **Kampfcode kopieren**, füge ihn im Chat ein, und andere können den Kampf ansehen.
 - Aufzeichnungen werden **für immer aufbewahrt**: Nichts läuft ab. Ausnahmen sind nur ein Pilot, der sein Konto löscht, und eine Aufzeichnung, die das Team auf Wunsch entfernt.
-- Eine Wiederholung ist **so öffentlich wie ihr Code**: Jeder angemeldete Pilot, der den Code hat, kann sie ansehen.
+- Jeder beendete Kampf in Wettkampf, Arcade und Turnieren ist **öffentlich**: Jeder angemeldete Pilot findet ihn in der Arena unter **Verlauf**, **Öffentliche Spiele**, und kann ihn ansehen, mit den Namen der Piloten. Ein Kampf im **Training** steht nicht in dieser Liste: Andere Piloten brauchen seinen Code.
 
 ## Ansehen {#watching}
 
-Öffne **Statistik** und ihren Reiter **Wiederholungen**. Er listet deine letzten Kämpfe (den Modus, die Karte und ob du gewonnen, verloren oder unentschieden gespielt hast) und hat ein Feld für einen Wiederholungscode. Eine Wiederholung braucht ein angedocktes Schiff: Sie läuft an der Station. Ein Kampf, der gerade erst endete, kann **Noch nicht bereit** sagen; versuche es in einer Minute noch einmal.
+Öffne **Statistik** und ihren Reiter **Wiederholungen**. Er listet deine letzten Kämpfe (den Modus, die Karte und ob du gewonnen, verloren oder unentschieden gespielt hast) und hat ein Feld für einen Wiederholungscode. Eine Wiederholung braucht ein angedocktes Schiff: Sie läuft an der Station. Ein Kampf, der gerade erst endete, kann **Noch nicht bereit** sagen; versuche es in einer Minute noch einmal. Auch der Reiter **Verlauf** der Arena listet Kämpfe: **Meine Spiele** zeigt deine eigenen, **Öffentliche Spiele** die von allen, und du kannst einen Modus wählen oder zu älteren zurückgehen.
 
 Die Wiederholung läuft im echten Spiel, also sehen Schiffe, Schüsse, Wände und Abschüsse aus wie damals. Die Leiste über dem Bild hat:
 
@@ -38,4 +38,4 @@ Das Team kann auf Wunsch auch **eine Aufzeichnung entfernen**. Der Kampf bleibt 
 
 ## Turniere {#tournaments}
 
-Aufzeichnungen der Spiele eines Turniers werden außerdem **dauerhaft kopiert**, getrennt von den gewöhnlichen, damit ein beendetes Event immer wieder angesehen werden kann. Öffne das Turnier, drücke bei einer beendeten Paarung auf **Spiele** und dann auf **Wiederholung ansehen**; ein Spiel, das ohne Match entschieden wurde (ein Nichterscheinen), hat keine Aufzeichnung, und eine, die noch gespeichert wird, sagt **Noch nicht bereit**.
+Aufzeichnungen der Spiele eines Turniers werden außerdem **dauerhaft kopiert**, getrennt von den gewöhnlichen, damit ein beendetes Event immer wieder angesehen werden kann. Öffne das Turnier, drücke bei einer beendeten Paarung auf **Spiele** und dann auf **Wiederholung ansehen**; ein Spiel, das ohne Match entschieden wurde (ein Nichterscheinen), hat keine Aufzeichnung, und eine, die noch gespeichert wird, sagt **Noch nicht bereit**. Der Knopf **Wiederholungen** eines Turniers listet alle seine Spiele an einem Ort.

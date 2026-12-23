@@ -82,4 +82,4 @@ Each design has a model of its own, its ship's with a few changes that show what
 
 ## Shop, Auction and points
 
-A design is never sold in the Shop and never listed on the [Auction](/wiki/03-Mechanics/Auction.md): you make it from your own ship. The Shop's Ships category does show the designs of each ship under its card (a picture, what the design changes and the conversion price in Thulium), for information; the conversion itself is made in Assembly. A kill of a design pays the same PvP points as a kill of its ship.
+A design is never sold in the Shop and never listed on the [Auction](/wiki/03-Mechanics/Auction.md): you make it from your own ship. The Shop's Ships category does show the designs of each ship next to its card (a picture, what the design changes and the conversion price in Thulium), for information; the conversion itself is made in Assembly. A kill of a design pays the same PvP points as a kill of its ship.

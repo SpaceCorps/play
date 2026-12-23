@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Hajódizájnok -->
 # Hajódizájnok {#ship-designs}
 
@@ -84,4 +84,4 @@ Minden dizájnnak saját modellje van, a hajójáé néhány változtatással, a
 
 ## Bolt, Aukció és pontok {#shop-auction-and-points}
 
-Dizájnt soha nem árulnak a Boltban, és soha nem kerül az [Aukcióra](/wiki/03-Mechanics/Auction.md): a saját hajódból készíted. A Bolt Hajók kategóriája megmutatja minden hajó dizájnjait a kártyája alatt (egy képet, hogy mit változtat a dizájn, és az átalakítás árát Thuliumban), tájékoztatásul; magát az átalakítást a Gyártásban végzed. Egy dizájn leküzdése ugyanannyi PvP-pontot ad, mint a hajójáé.
+Dizájnt soha nem árulnak a Boltban, és soha nem kerül az [Aukcióra](/wiki/03-Mechanics/Auction.md): a saját hajódból készíted. A Bolt Hajók kategóriája megmutatja minden hajó dizájnjait a kártyája mellett (egy képet, hogy mit változtat a dizájn, és az átalakítás árát Thuliumban), tájékoztatásul; magát az átalakítást a Gyártásban végzed. Egy dizájn leküzdése ugyanannyi PvP-pontot ad, mint a hajójáé.

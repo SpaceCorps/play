@@ -16,7 +16,7 @@ O leilão é o mercado dos pilotos e, ao mesmo tempo, os lotes de cada hora do p
 - Você precisa do **nível 5** para usar o leilão: para anunciar, comprar e dar lances.
 - Um anúncio tem preço por lote, em créditos inteiros ou em Thulium inteiro (não os dois), e nunca abaixo do preço mínimo do item. **Não existe preço máximo.**
 - Um preço em Thulium é, no mínimo, o preço mínimo em créditos dividido pela taxa (1.000), arredondado para cima, e só para os itens cujo preço mínimo chega a 1 Thulium ou mais. É só isso que a taxa faz: **1 Thulium = 1.000 créditos é uma regra para o preço mínimo, não uma taxa de câmbio.** Nada é trocado, nenhum valor é mostrado, e créditos e Thulium nunca são somados.
-- 121 itens podem ser anunciados, e 120 deles também podem ter preço em Thulium.
+- 120 itens podem ser anunciados, e 119 deles também podem ter preço em Thulium.
 - Um anúncio dura 168 / 336 / 504 horas, à sua escolha: as opções são as mesmas em todos os níveis.
 - O **depósito** é de 0,25% do preço para cada 24 horas de duração do anúncio, com mínimo de 50 créditos ou 1 Thulium. Você paga ao anunciar; ele nunca é devolvido, nem se você cancelar o anúncio.
 - A partir do nível 10, o depósito é de 0,4%.
@@ -57,7 +57,7 @@ Quando o Leilão chegou (0.4.12), o equipamento que você já tinha e que a Loja
 | **Munição de laser** | Standard Battery (em lotes de 100), Siphon Battery (em lotes de 10), Advanced Plasma (em lotes de 10), Siphon Battery II (em lotes de 10), Antimatter Battery I (em lotes de 10), Ultra Core (em lotes de 10), Dark Matter Ammo I (em lotes de 10), Antimatter Battery II, Experimental Fusion Core, Dark Matter Ammo II | 10 |
 | **Foguetes** | Ember I, Lancet I, Rivet I, Scatter I, Ember II, Lancet II, Rivet II, Scatter II, Ricochet, Ember III, Lancet III, Rivet III, Scatter III, Flares, Marking Rocket, Freeze Rocket, Toxic Rocket, EMP Rocket, Shield Breaker, Support Rocket, Cooldown Rocket | 21 |
 | **Consumíveis** | EMP Charge, Energetic Wall II | 2 |
-| **Extras** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV, Rocket Launcher V | 21 |
+| **Extras** | Repair Drone I, Repair Drone II, Repair Drone III, Repair Drone IV, Cloaking CPU S, Base CPU I, Laser Optics I, Cloaking CPU M, Auto-Repair CPU, Cloaking CPU L, Auto-Rocket CPU, Laser Optics II, Base CPU II, Laser Optics III, Laser Optics IV, Rocket Launcher II, Laser Optics V, Repair Drone V, Rocket Launcher III, Rocket Launcher IV | 20 |
 | **Blindagem de casco** | Hull Plating II, Hull Plating III, Hull Plating IV | 3 |
 | **Recursos** | Cataclysite (em lotes de 100), Ship Fragment (em lotes de 100), Daraxium (em lotes de 100), Nyxite (em lotes de 100), Quorvium (em lotes de 10), Reinforced Hull Plate (em lotes de 10), Power Core, Velkonite Reinforced Plate, Dark Matter, Orvium Reinforced Plate, Void Alloy | 11 |
 
@@ -98,24 +98,24 @@ Os seus **anúncios abertos** (e um anúncio que um admin deixou em espera) ocup
 <!-- market-limits:begin -->
 <!-- Generated from server/Resources/Market.json and Auction.json (and the item seeds, Rockets.json) by scripts/market-wiki.sh: don't edit by hand. -->
 
-| Nível | Anúncios abertos | Maior duração | Por dia, créditos | Por dia, Thulium | Depósito por 24 h |
+| Nível | Anúncios abertos | Maior duração | Por dia, créditos (venda / compra) | Por dia, Thulium (venda / compra) | Depósito por 24 h |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| 5 | 20 | 504 h | 18.000.000 | 90.000 | 0,25% |
-| 6 | 40 | 504 h | 24.000.000 | 120.000 | 0,25% |
-| 7 | 70 | 504 h | 30.000.000 | 150.000 | 0,25% |
-| 8 | 100 | 504 h | 34.000.000 | 170.000 | 0,25% |
-| 9 | 100 | 504 h | 40.000.000 | 200.000 | 0,25% |
-| 10 | 100 | 504 h | 60.000.000 | 300.000 | 0,4% |
-| 11 | 100 | 504 h | 60.000.000 | 300.000 | 0,4% |
-| 12 | 100 | 504 h | 60.000.000 | 300.000 | 0,4% |
-| 13 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 14 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 15 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 16 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 17 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 18 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 19 | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
-| 20 ou mais | 100 | 504 h | 80.000.000 | 400.000 | 0,4% |
+| 5 | 20 | 504 h | 90.000.000 / 18.000.000 | 450.000 / 90.000 | 0,25% |
+| 6 | 40 | 504 h | 120.000.000 / 24.000.000 | 600.000 / 120.000 | 0,25% |
+| 7 | 70 | 504 h | 150.000.000 / 30.000.000 | 750.000 / 150.000 | 0,25% |
+| 8 | 100 | 504 h | 170.000.000 / 34.000.000 | 850.000 / 170.000 | 0,25% |
+| 9 | 100 | 504 h | 200.000.000 / 40.000.000 | 1.000.000 / 200.000 | 0,25% |
+| 10 | 100 | 504 h | 300.000.000 / 60.000.000 | 1.500.000 / 300.000 | 0,4% |
+| 11 | 100 | 504 h | 300.000.000 / 60.000.000 | 1.500.000 / 300.000 | 0,4% |
+| 12 | 100 | 504 h | 300.000.000 / 60.000.000 | 1.500.000 / 300.000 | 0,4% |
+| 13 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 14 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 15 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 16 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 17 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 18 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 19 | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
+| 20 ou mais | 100 | 504 h | 400.000.000 / 80.000.000 | 2.000.000 / 400.000 | 0,4% |
 
 <!-- market-limits:end -->
 

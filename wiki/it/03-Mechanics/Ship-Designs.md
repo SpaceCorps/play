@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Design delle navi -->
 # Design delle navi {#ship-designs}
 
@@ -84,4 +84,4 @@ Ogni design ha un modello proprio, quello della sua nave con qualche modifica ch
 
 ## Negozio, Asta e punti {#shop-auction-and-points}
 
-Un design non si vende mai nel Negozio e non si mette mai all’[Asta](/wiki/03-Mechanics/Auction.md): lo ricavi dalla tua nave. La categoria Navi del Negozio mostra invece i design di ogni nave sotto la sua scheda (un’immagine, ciò che il design cambia e il prezzo di conversione in Thulium), a titolo informativo; la conversione vera e propria si fa nell’Assemblaggio. Un’eliminazione di un design dà gli stessi punti PvP di un’eliminazione della sua nave.
+Un design non si vende mai nel Negozio e non si mette mai all’[Asta](/wiki/03-Mechanics/Auction.md): lo ricavi dalla tua nave. La categoria Navi del Negozio mostra invece i design di ogni nave accanto alla sua scheda (un’immagine, ciò che il design cambia e il prezzo di conversione in Thulium), a titolo informativo; la conversione vera e propria si fa nell’Assemblaggio. Un’eliminazione di un design dà gli stessi punti PvP di un’eliminazione della sua nave.

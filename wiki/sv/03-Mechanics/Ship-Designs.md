@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8ac9f19a5c053894 -->
+<!-- wiki-i18n source: 42473babe435a4bf -->
 <!-- wiki-i18n title: Skeppsdesigner -->
 # Skeppsdesigner {#ship-designs}
 
@@ -84,4 +84,4 @@ Varje design har en egen modell, skeppets med några ändringar som visar vad de
 
 ## Butik, Auktion och poäng {#shop-auction-and-points}
 
-En design säljs aldrig i butiken och läggs aldrig ut på [Auktionen](/wiki/03-Mechanics/Auction.md): du gör den av ditt eget skepp. Butikens kategori Skepp visar däremot designerna för varje skepp under dess kort (en bild, vad designen ändrar och omvandlingspriset i Thulium), som information; själva omvandlingen görs i Monteringen. Ett dödande av en design ger samma PvP-poäng som ett dödande av dess skepp.
+En design säljs aldrig i butiken och läggs aldrig ut på [Auktionen](/wiki/03-Mechanics/Auction.md): du gör den av ditt eget skepp. Butikens kategori Skepp visar däremot designerna för varje skepp bredvid dess kort (en bild, vad designen ändrar och omvandlingspriset i Thulium), som information; själva omvandlingen görs i Monteringen. Ett dödande av en design ger samma PvP-poäng som ett dödande av dess skepp.

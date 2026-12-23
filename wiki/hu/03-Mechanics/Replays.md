@@ -1,19 +1,19 @@
-<!-- wiki-i18n source: a443d0ed0e0eeba2 -->
+<!-- wiki-i18n source: 1624ad51048e6759 -->
 <!-- wiki-i18n title: Visszajátszások -->
 # Visszajátszások {#replays}
 
-Az [Aréna](/wiki/03-Mechanics/Arena.md) minden meccsét **a szerver rögzíti**: a Gyakorlást, a Versenymódot, az Arcade-ot és a tornákat. Később lejátszhatod a valódi játékban, ahányszor csak akarod, és bármelyik pilóta is, akinek megvan a kódja.
+Az [Aréna](/wiki/03-Mechanics/Arena.md) minden meccsét **a szerver rögzíti**: a Gyakorlást, a Versenymódot, az Arcade-ot és a tornákat. Később lejátszhatod a valódi játékban, ahányszor csak akarod, és más pilóták is megnézhetik.
 
 **Egy percben**
 
 - A legutóbbi meccseid a Statisztika oldal **Visszajátszások** fülén vannak. Nyomd meg a **Nézés** gombot. Egy meccs eredménylapján is van **Visszajátszás megtekintése**.
 - Egy `K7M2X-9QD4T` formájú **visszajátszási kód** bármelyik visszajátszást megnyitja. Egy eredménylapon nyomd meg a **Meccskód másolása** gombot, illeszd be a chatbe, és mások megnézhetik a meccset.
 - A felvételeket **örökre megőrzik**: semmi sem jár le. Az egyetlen kivétel az a pilóta, aki törli a fiókját, és az a felvétel, amelyet a csapat kérésre eltávolít.
-- A visszajátszás **annyira nyilvános, mint a kódja**: bármelyik bejelentkezett pilóta megnézheti, akinek megvan a kód.
+- Minden befejezett Versenymód-, Arcade- és tornameccs **nyilvános**: bármelyik bejelentkezett pilóta megtalálja az Arénában az **Előzmények**, **Nyilvános meccsek** alatt, és megnézheti, a pilóták nevével együtt. A **Gyakorlás** meccsei nincsenek ebben a listában: más pilótáknak kell hozzájuk a kód.
 
 ## Nézés {#watching}
 
-Nyisd meg a **Statisztikát** és a **Visszajátszások** fülét. Felsorolja a legutóbbi meccseidet (a módot, a térképet, és hogy nyertél, vesztettél vagy döntetlent játszottál), és van egy mezője a visszajátszási kódnak. A visszajátszáshoz dokkolt hajó kell: az állomáson játszódik le. Egy éppen véget ért meccs azt mondhatja: **Még nem kész**; próbáld újra egy perc múlva.
+Nyisd meg a **Statisztikát** és a **Visszajátszások** fülét. Felsorolja a legutóbbi meccseidet (a módot, a térképet, és hogy nyertél, vesztettél vagy döntetlent játszottál), és van egy mezője a visszajátszási kódnak. A visszajátszáshoz dokkolt hajó kell: az állomáson játszódik le. Egy éppen véget ért meccs azt mondhatja: **Még nem kész**; próbáld újra egy perc múlva. Az Aréna **Előzmények** füle is felsorol meccseket: a **Meccseim** a sajátjaidat, a **Nyilvános meccsek** mindenkiét, és választhatsz egy módot, vagy visszamehetsz a régebbiekhez.
 
 A visszajátszás a valódi játékban fut, így a hajók, a lövések, a falak és a kilövések úgy néznek ki, ahogy akkor. A kép feletti sáv tartalma:
 
@@ -38,4 +38,4 @@ A csapat kérésre **eltávolíthat egy felvételt** is. A meccs a listákban ma
 
 ## Tornák {#tournaments}
 
-Egy torna játszmáinak felvételeit a rendes felvételektől külön **végleg is lemásolják**, hogy a lezárult eseményt mindig újra meg lehessen nézni. Nyisd meg a tornát, nyomd meg a **Játszmák** gombot egy lezárult párosításnál, majd a **Visszajátszás megtekintése** gombot; a meccs nélkül eldőlt játszmának (meg nem jelenésnek) nincs felvétele, a még mentés alatt álló pedig ezt mondja: **Még nem kész**.
+Egy torna játszmáinak felvételeit a rendes felvételektől külön **végleg is lemásolják**, hogy a lezárult eseményt mindig újra meg lehessen nézni. Nyisd meg a tornát, nyomd meg a **Játszmák** gombot egy lezárult párosításnál, majd a **Visszajátszás megtekintése** gombot; a meccs nélkül eldőlt játszmának (meg nem jelenésnek) nincs felvétele, a még mentés alatt álló pedig ezt mondja: **Még nem kész**. Egy torna **Visszajátszások** gombja egy helyen sorolja fel a torna összes játszmáját.

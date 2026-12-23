@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8c2645a296dbe286 -->
+<!-- wiki-i18n source: 1b793e638e0a47b9 -->
 <!-- wiki-i18n title: Conquistas -->
 # Conquistas {#achievements}
 
@@ -83,7 +83,7 @@ As 66 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, e
 | Construtor de estações | Construa 5 módulos diferentes do Skylab. | Comum |
 | Totalmente equipado | Construa os 16 módulos do Skylab. | Épico |
 | Erudito | Pesquise 50 tecnologias. | Incomum |
-| Arquivista | Pesquise as 248 tecnologias. | Lendário |
+| Arquivista | Pesquise as 250 tecnologias. | Lendário |
 
 ### Frota {#group-fleet}
 

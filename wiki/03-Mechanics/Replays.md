@@ -1,19 +1,19 @@
 # Replays
 
-<!-- wiki-search: replay; replays; recording; recorded; watch again; replay code; match code; share; viewer; deleted pilot; kept forever; privacy -->
+<!-- wiki-search: replay; replays; recording; recorded; watch again; replay code; match code; share; viewer; deleted pilot; kept forever; privacy; public matches; history -->
 
-Every match of the [Arena](/wiki/03-Mechanics/Arena.md) is **recorded by the server**: Training, Competitive, the Arcade and tournaments. You can play it back later through the real game, as many times as you like, and so can any pilot who has its code.
+Every match of the [Arena](/wiki/03-Mechanics/Arena.md) is **recorded by the server**: Training, Competitive, the Arcade and tournaments. You can play it back later through the real game, as many times as you like, and other pilots can watch it too.
 
 **In one minute**
 
 - Your recent matches are on the **Replays** tab of the Stats page. Press **Watch**. The result sheet of a match has **Watch replay** too.
 - A **replay code** such as `K7M2X-9QD4T` opens any replay. **Copy the match code** from a result sheet, paste it in the chat, and others can watch the match.
 - Recordings are **kept for good**: nothing expires. The only exceptions are a pilot who deletes his account and a recording the staff removes on request.
-- A replay is **as public as its code**: any pilot who is signed in and has the code can watch it.
+- Every finished Competitive, Arcade and tournament match is **public**: any pilot who is signed in can find it in the Arena under **History**, **Public matches**, and watch it, with the pilots' names. A **Training** match is not in that list: other pilots need its code.
 
 ## Watching
 
-Open **Stats** and its **Replays** tab. It lists your recent matches (the mode, the map and whether you won, lost or drew) and has a box for a replay code. A replay needs a docked ship: it plays at the station. A match that has just ended can say **Not ready yet**; try again in a minute.
+Open **Stats** and its **Replays** tab. It lists your recent matches (the mode, the map and whether you won, lost or drew) and has a box for a replay code. A replay needs a docked ship: it plays at the station. A match that has just ended can say **Not ready yet**; try again in a minute. The **History** tab of the Arena lists matches too: **My matches** has your own, **Public matches** has everybody's, and you can pick one mode or go back to older ones.
 
 The replay plays inside the real game, so the ships, shots, walls and kills look as they did. The bar over the picture has:
 
@@ -38,4 +38,4 @@ The staff can also **remove a recording** on request. The match stays in the lis
 
 ## Tournaments
 
-Recordings of a tournament's games are also **copied for keeps**, apart from the ordinary ones, so that a finished event can always be looked at again. Open the tournament, press **Games** on a finished pairing and then **Watch replay**; a game decided without a match (a no-show) has no recording, and one that is still being saved says **Not ready yet**.
+Recordings of a tournament's games are also **copied for keeps**, apart from the ordinary ones, so that a finished event can always be looked at again. Open the tournament, press **Games** on a finished pairing and then **Watch replay**; a game decided without a match (a no-show) has no recording, and one that is still being saved says **Not ready yet**. The **Replays** button of a tournament lists all its games in one place.
