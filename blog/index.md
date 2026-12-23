@@ -3,6 +3,7 @@
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
 - 2026-12-23: [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/index.md): SpaceCorps engines and thrusters explained: Engine I to IV, Impulse and Momentum thrusters, what they cost, which goes where and how speed is counted.
+- 2026-12-23: [SpaceCorps boosters: prices, effects, stacking](https://play.spacecorps.tech/blog/2026-12-23-boosters/index.md): All 11 SpaceCorps boosters: what each one raises, its Thulium price, which three you craft, how timers and bonuses stack and where to see what is active.
 - 2026-12-21: [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/index.md): How SpaceCorps extra slots work: Repair Drones, Cloaking CPUs, Laser Optics, Jump and Base CPUs, Auto-Rocket, what each costs and how to get more slots.
 - 2026-12-21: [SpaceCorps ship abilities: Surge, Afterburner, Repair](https://play.spacecorps.tech/blog/2026-12-21-abilities/index.md): How SpaceCorps ship abilities work: Shield Surge, Afterburner and Emergency Repair, which items make them, their cooldowns, and the design abilities.
 - 2026-12-20: [SpaceCorps hull plating: armour that adds hull](https://play.spacecorps.tech/blog/2026-12-20-hull-plating/index.md): How SpaceCorps hull plating works: the three plates, 8,000 to 25,000 hull each, hull plate slots, Skylab research, Forge buffs and the Booster it is not.
