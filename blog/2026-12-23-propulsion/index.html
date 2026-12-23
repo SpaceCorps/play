@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps engines and thrusters: how speed works | SpaceCorps 2027</title>
+<meta name="description" content="SpaceCorps engines and thrusters explained: Engine I to IV, Impulse and Momentum thrusters, what they cost, which goes where and how speed is counted."><meta name="keywords" content="SpaceCorps engines, engines and thrusters, Impulse Thruster, Momentum Thruster, ship speed, Afterburner, SpaceCorps 2027, space MMORPG, Early Access">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/blog/2026-12-23-propulsion/">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/blog/2026-12-23-propulsion/index.md">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 · Blog" href="https://play.spacecorps.tech/blog/feed.xml">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="../../img/apple-touch-icon.png">
+<meta property="og:site_name" content="SpaceCorps 2027"><meta property="og:title" content="SpaceCorps engines and thrusters: how speed works | SpaceCorps 2027"><meta property="og:description" content="SpaceCorps engines and thrusters explained: Engine I to IV, Impulse and Momentum thrusters, what they cost, which goes where and how speed is counted.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://play.spacecorps.tech/blog/2026-12-23-propulsion/"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2026-12-23">
+<meta property="og:image" content="https://play.spacecorps.tech/img/blog/2026-12-23-propulsion-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A white Paragon seen from behind, its SpaceCorps engines and thrusters leaving two long blue trails as it flies toward an orange blast over red nebula clouds"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://play.spacecorps.tech/img/blog/2026-12-23-propulsion-og.jpg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SpaceCorps engines and thrusters: how speed works", "description": "SpaceCorps engines and thrusters explained: Engine I to IV, Impulse and Momentum thrusters, what they cost, which goes where and how speed is counted.", "image": ["https://play.spacecorps.tech/img/blog/2026-12-23-propulsion.webp"], "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "publisher": {"@type": "Organization", "name": "SpaceCorps", "url": "https://spacecorps.tech", "logo": {"@type": "ImageObject", "url": "https://play.spacecorps.tech/img/apple-touch-icon.png"}}, "mainEntityOfPage": "https://play.spacecorps.tech/blog/2026-12-23-propulsion/", "wordCount": 1376, "inLanguage": "en", "keywords": "SpaceCorps engines, engines and thrusters, Impulse Thruster, Momentum Thruster, ship speed, Afterburner, SpaceCorps 2027, space MMORPG, Early Access", "about": {"@type": "VideoGame", "name": "SpaceCorps 2027", "url": "https://play.spacecorps.tech/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SpaceCorps 2027", "item": "https://play.spacecorps.tech/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://play.spacecorps.tech/blog/"}, {"@type": "ListItem", "position": 3, "name": "SpaceCorps engines and thrusters: how speed works", "item": "https://play.spacecorps.tech/blog/2026-12-23-propulsion/"}]}</script>
+<style>
+  :root { --bg:#141312; --fg:#e8e4de; --muted:#9c9689; --card:#1d1b19; --border:#332f2b; --accent:#e5a93c; --accent-hover:#f3be5d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; padding:24px; line-height:1.7; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1000px; margin:0 auto; }
+  article { max-width:760px; margin:0 auto; }
+  .back { display:inline-block; margin-bottom:20px; font-size:.95rem; }
+  h1 { font-size:2rem; line-height:1.25; font-weight:700; margin:20px 0 12px; }
+  h2 { font-size:1.4rem; line-height:1.3; margin:40px 0 12px; color:var(--accent); }
+  h3 { font-size:1.12rem; margin:28px 0 8px; }
+  p, li, blockquote { color:#c9c4bb; margin-bottom:14px; }
+  ul, ol { padding-left:24px; margin-bottom:14px; } strong { color:var(--fg); }
+  blockquote { border-left:3px solid var(--accent); padding-left:14px; }
+  code { background:var(--card); border:1px solid var(--border); border-radius:4px; padding:1px 5px; font-size:.92em; }
+  a { color:var(--accent); text-decoration:none; } a:hover { color:var(--accent-hover); text-decoration:underline; }
+  figure { margin:0 0 32px; } figcaption { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  .hero { width:100%; border-radius:12px; border:1px solid var(--border); background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
+  .toc { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin:0 0 32px; }
+  .toc strong { display:block; margin-bottom:6px; } .toc ol { margin:0; } .toc li { margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; margin-top:20px; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; overflow:hidden; color:var(--fg); }
+  .card:hover { border-color:var(--accent); text-decoration:none; } .card img { width:100%; }
+  .card div { padding:12px 14px; } .card small { color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .tags span { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--muted); }
+  figure.inline { margin:0 0 32px; }
+  figure.inline .yt { position:relative; aspect-ratio:16/9; }
+  figure.inline .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:8px; }
+  figure.inline img, figure.inline video { display:block; max-width:100%; height:auto; border-radius:8px; }
+  figcaption { color:#a8a29e; font-size:14px; margin-top:8px; }
+  .tbl { overflow-x:auto; margin:0 0 24px; } table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #2d2a26; font-size:15px; }
+  .related { margin:36px 0 0; padding-top:8px; border-top:1px solid #2d2a26; }
+  .related ul { padding-left:20px; }
+  .cta { display:flex; gap:10px; flex-wrap:wrap; margin:28px 0; }
+  .btn { background:var(--accent); color:#1a1306; padding:9px 18px; border-radius:8px; font-weight:600; } .btn:hover { background:var(--accent-hover); text-decoration:none; color:#1a1306; }
+  .btn.alt { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  footer p { font-size:.85rem; margin-top:32px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main class="container">
+  <a class="back" href="https://play.spacecorps.tech/">&larr; SpaceCorps 2027</a>
+<article itemscope itemtype="https://schema.org/Article"><h1 itemprop="headline">SpaceCorps engines and thrusters: how speed works</h1><div class="meta"><time datetime="2026-12-23">2026-12-23</time> · 6 min read</div><div class="tags"><span>ships</span><span>items</span></div><figure><img class="hero" src="https://play.spacecorps.tech/img/blog/2026-12-23-propulsion.webp" width="1600" height="900" alt="A white Paragon seen from behind, its SpaceCorps engines and thrusters leaving two long blue trails as it flies toward an orange blast over red nebula clouds" fetchpriority="high"><figcaption>A white Paragon seen from behind, its SpaceCorps engines and thrusters leaving two long blue trails as it flies toward an orange blast over red nebula clouds</figcaption></figure><nav class="toc" aria-label="Contents"><strong>In this post</strong><ol><li><a href="#how-do-spacecorps-engines-and-thrusters-work-together">How do SpaceCorps engines and thrusters work together?</a></li><li><a href="#impulse-or-momentum-which-thruster-family">Impulse or Momentum: which thruster family?</a></li><li><a href="#how-do-i-get-better-engines-and-thrusters">How do I get better engines and thrusters?</a></li><li><a href="#why-does-a-fifth-engine-add-less-speed">Why does a fifth engine add less speed?</a></li><li><a href="#can-i-outrun-aliens-with-cheap-parts">Can I outrun aliens with cheap parts?</a></li><li><a href="#what-does-an-engine-in-an-ability-slot-do">What does an engine in an ability slot do?</a></li><li><a href="#questions-pilots-ask">Questions pilots ask</a></li><li><a href="#watch-it">Watch it</a></li><li><a href="#see-it-yourself">See it yourself</a></li></ol></nav><p>SpaceCorps engines and thrusters decide how fast your ship crosses a sector: engines make the speed, and thrusters sit inside them to add more. The screenshot shows a white Paragon in flight, two long blue trails behind it, heading into an orange blast above red clouds. This guide covers what to buy, what to craft and where each thruster belongs.</p>
+<p>The numbers come from the <a href="https://play.spacecorps.tech/wiki/06-Items/Propulsion.md">Propulsion wiki article</a> as it stands today, with the <a href="https://play.spacecorps.tech/patchnotes-v0.5.17.html">patch notes of version 0.5.17</a>, which added the top tier of propulsion gear. SpaceCorps 2027 is in Early Access, so they can change again.</p>
+<h2 id="how-do-spacecorps-engines-and-thrusters-work-together">How do SpaceCorps engines and thrusters work together?</h2>
+<p>An engine has a base speed and one to three thruster sockets. An Engine I holds one thruster, an Engine II two, and Engines III and IV three. Adaptive Cores take thrusters too, one for each socket their tier gives them, but have no base speed of their own.</p>
+<p>The sum inside one engine is simple. Add the engine&#x27;s base speed to the flat boost of every thruster in it, then multiply that by each thruster&#x27;s multiplier. A thruster you only carry does nothing.</p>
+<ul><li><strong>Engine I:</strong> +3.75 speed, sold for 20,000 Credits.</li><li><strong>Engine II:</strong> +7.5 speed, crafted.</li><li><strong>Engine III:</strong> +11.25 speed, crafted.</li><li><strong>Engine IV:</strong> +15 speed, the Void-Forged top tier.</li></ul>
+<p>Each engine also adds a percentage bonus to the whole ship, from 1.6% on the first to 4% on the last.</p>
+<h2 id="impulse-or-momentum-which-thruster-family">Impulse or Momentum: which thruster family?</h2>
+<p>Impulse Thrusters add more flat speed. Momentum Thrusters add less of it but multiply harder. Each family has five tiers, and every tier is better than the one below in both numbers. You choose the family when you buy tier I, and a thruster never changes family afterwards.</p>
+<p>The rule of thumb is short. Put Momentum in a full Engine III or IV, with all three sockets taken, because there is a lot of speed there to multiply. Put Impulse in an Adaptive Core, which has little to multiply. With tier IV thrusters, three Momentum in an Engine III make 54.3 against 53.8 for three Impulse. An Adaptive Core II goes the other way: 27.1 with Impulse against 24.8 with Momentum.</p>
+<p>In the smaller engines the two families stay close at tiers I and II, and Impulse leads from tier III on.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-23-propulsion-2.webp" alt="The Paragon banking with two blue engine trails behind it, an alien ship ahead and red nebula below" loading="lazy"><figcaption>The Paragon banking with two blue engine trails behind it, an alien ship ahead and red nebula below</figcaption></figure>
+<h2 id="how-do-i-get-better-engines-and-thrusters">How do I get better engines and thrusters?</h2>
+<p>Tier I of each thruster family is sold for 20,000 Credits, like the Engine I. Everything above that is researched in your <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Skylab.md">Skylab</a> and made in Assembly from the piece one tier down.</p>
+<ul><li>An Engine II needs an Engine I, 2,000 Thulium, Ship Fragments, a Power Core and Velkonite Reinforced Plates.</li><li>An Engine III and a tier IV thruster ask for an Ancient Control Unit and Dark Matter Plates, see <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Dark-Matter.md">Dark Matter</a>.</li><li>The Engine IV costs 18,000,000 Credits and 180,000 Thulium, and a tier V thruster 9,000,000 Credits and 90,000 Thulium, both with Deep Void materials.</li></ul>
+<p>Research for the second tier takes half an hour. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Research.md">Research wiki article</a> explains the queue, and the <a href="https://play.spacecorps.tech/blog/2026-12-05-research-centre/">Research Centre post</a> shows it in the game. A crafted part keeps the enchant tier and buffs of the part it uses up, but you must take that part off your ship first. An engine that still holds thrusters is not used up.</p>
+<h2 id="why-does-a-fifth-engine-add-less-speed">Why does a fifth engine add less speed?</h2>
+<p>The server ranks your engines by what they contribute and applies diminishing returns, an idea you also meet in <a href="https://en.wikipedia.org/wiki/Diminishing_returns">economics</a>. The first four count in full. The fifth counts 85%, the sixth 70%, the seventh 55% and every one after that 25%.</p>
+<p>Where you fit the engine matters as well. A core slot gives the full value, a support slot 75% and an auxiliary slot 50%. Adaptive Cores are ranked in a group of their own, so a mixed ship gets a first four of each.</p>
+<p>The finished engine speed is added to the hull&#x27;s base speed, and the percentage bonuses are applied on top. Heavy shields subtract: a Heavy Shield Core takes 5%. The <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Speed.md">Speed wiki article</a> has the full formula, and the <a href="https://play.spacecorps.tech/blog/2026-12-18-speed/">speed post</a> walks through the wider picture.</p>
+<figure class="inline"><img src="https://play.spacecorps.tech/img/blog/2026-12-23-propulsion-3.webp" alt="The Paragon seen at an angle with short blue thruster flames while pink and red laser beams cross the sector" loading="lazy"><figcaption>The Paragon seen at an angle with short blue thruster flames while pink and red laser beams cross the sector</figcaption></figure>
+<h2 id="can-i-outrun-aliens-with-cheap-parts">Can I outrun aliens with cheap parts?</h2>
+<p>Yes, in the right hull. The fastest of the five aliens the wiki lists for this comparison, the Crystalys, flies at 230. An Ostirion with one Engine II and two Impulse Thruster I flies at 282.4, and that thruster is the one you can buy. Climbing to tier V raises the same ship to 304.8, a real gain but not what decides the escape.</p>
+<p>See the <a href="https://play.spacecorps.tech/wiki/02-Ships/Ostirion.md">Ostirion article</a> for the hull, or the <a href="https://play.spacecorps.tech/wiki/02-Ships/Paragon.md">Paragon article</a> for the ship in the picture, which has a base speed of 270.</p>
+<h2 id="what-does-an-engine-in-an-ability-slot-do">What does an engine in an ability slot do?</h2>
+<p>It stops adding speed and gives you the Afterburner instead, on the <code>W</code> key by default. An Engine I gives a 20% burst and an Engine IV 50%. It lasts 15 seconds with one engine and longer with more, up to 37.5 seconds with four. The <a href="https://play.spacecorps.tech/blog/2026-12-21-abilities/">abilities post</a> and the <a href="https://play.spacecorps.tech/wiki/03-Mechanics/Abilities.md">Abilities article</a> cover cooldowns. An <a href="https://en.wikipedia.org/wiki/Afterburner">afterburner</a> on a jet is a different machine, but the trade is familiar: a short sprint, then a wait.</p>
+<p>The <a href="https://play.spacecorps.tech/wiki/06-Items/Forge.md">Forge</a> can buff a thruster. On a multiplier, the buff grows only the part above 1, and no buff is rolled on a multiplier of 1.04 or less.</p>
+<h2 id="questions-pilots-ask">Questions pilots ask</h2>
+<h3 id="should-i-buy-tier-i-impulse-or-momentum">Should I buy tier I Impulse or Momentum?</h3>
+<p>In an Engine I or II, Impulse is the safe pick. Choose Momentum if you plan to fill an Engine III or IV with all three.</p>
+<h3 id="do-engines-weaken-my-shields">Do engines weaken my shields?</h3>
+<p>No. The item data lists a shield figure for engines, but the wiki says the game has never applied it.</p>
+<h3 id="did-0-5-17-slow-ships-down">Did 0.5.17 slow ships down?</h3>
+<p>The patch notes say the best build of every ship lost 9.4 to 14.1% of its speed until its pilot makes Void-Forged engine parts, which bring it back to the earlier figure.</p>
+<h2 id="watch-it">Watch it</h2>
+<figure class="inline video"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Mbr-jYsxyNI" title="SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=Mbr-jYsxyNI">SpaceCorps 2027 Trailer | Free Space MMO (Early Alpha)</a></figcaption></figure>
+<p>For the real thing, Wikimedia Commons hosts footage of <a href="https://commons.wikimedia.org/wiki/File:NASA_Tests_Space_Launch_System_Rocket_Booster_for_Artemis_Missions.webm">NASA testing a Space Launch System rocket booster</a>. Gentler drives, such as the <a href="https://en.wikipedia.org/wiki/Ion_thruster">ion thruster</a>, push softly for a long time. NASA&#x27;s <a href="https://science.nasa.gov/mission/dawn/">Dawn mission</a> used them.</p>
+<h2 id="see-it-yourself">See it yourself</h2>
+<p>SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS and Linux today, with Android and iOS in testing. Download it from the <a href="https://play.spacecorps.tech/">play site</a>, buy your first thruster and compare the speed on the Hangar card before and after. Then tell us your build on <a href="https://discord.gg/VjW67tkrTb">Discord</a>. The <a href="https://space3d.dev/">Space3d engine</a> draws the trails, and the <a href="https://play.spacecorps.tech/blog/">blog index</a> has more guides.</p><aside class="related"><h2>More from the blog</h2><ul><li><a href="https://play.spacecorps.tech/blog/2026-12-21-extras/">SpaceCorps extra slots: cloaks, repair and CPUs</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-20-hull-plating/">SpaceCorps hull plating: armour that adds hull</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-21-abilities/">SpaceCorps ship abilities: Surge, Afterburner, Repair</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-19-shields/">SpaceCorps shields: absorbance, recharge, limits</a></li><li><a href="https://play.spacecorps.tech/blog/2026-12-19-lasers/">SpaceCorps lasers and ammo: how a shot is built</a></li></ul></aside><div class="cta"><a class="btn" href="https://play.spacecorps.tech/">Play SpaceCorps 2027 free</a><a class="btn alt" href="https://discord.gg/VjW67tkrTb">Join the Discord</a></div><p><a href="https://play.spacecorps.tech/blog/2026-12-21-extras/">&larr; Older</a> &nbsp; <a href="https://play.spacecorps.tech/blog/">All posts</a></p></article>
+  <footer><p>Every picture is a real frame from the game, rendered headless by the game's own client. SpaceCorps 2027 is in Early Access.</p></footer>
+</main>
+</body>
+</html>
