@@ -83,8 +83,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
 - [The SpaceCorps Black Hole: A Ray-Traced Gravity Well](https://play.spacecorps.tech/blog/2026-12-04-black-hole/)
+- [SpaceCorps Phantasm: the alien that attacks first](https://play.spacecorps.tech/blog/2026-12-24-phantasm/)
 - [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/)
 - [SpaceCorps boosters: prices, effects, stacking](https://play.spacecorps.tech/blog/2026-12-23-boosters/)
-- [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
