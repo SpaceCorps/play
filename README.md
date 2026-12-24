@@ -1,9 +1,34 @@
-# SpaceCorps 2027: downloads
+# SpaceCorps 2027: free space MMO for Windows, macOS and Linux
 
-The download page of **SpaceCorps 2027**, a space MMO for macOS, Windows and Linux:
-**https://play.spacecorps.tech/**
+[![A SpaceCorps 2027 ship in combat](img/og.jpg)](https://play.spacecorps.tech/)
 
-Get the game from the page, or straight from the [latest release](https://github.com/SpaceCorps/play/releases/latest).
+[![Latest release](https://img.shields.io/github/v/release/SpaceCorps/play?label=version)](https://github.com/SpaceCorps/play/releases/latest)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/VjW67tkrTb)
+![Platforms: Windows, macOS, Linux, Android](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-blue)
+
+**SpaceCorps 2027 is a multiplayer space action game.** Choose a corporation, build and customize your ship,
+fight with your clan, hunt aliens and climb the seasonal leaderboards. It is free to play and built on
+SpaceCorps' own Rust engine, [Space3d](https://github.com/SpaceCorps/Space3d).
+
+**[Download the game](https://play.spacecorps.tech/)** · [Play in the browser](https://web.spacecorps.xyz/) (early version) · [Patch notes](https://play.spacecorps.tech/patchnotes.html) · [Wiki](https://play.spacecorps.tech/wiki.html) · [Discord](https://discord.gg/VjW67tkrTb)
+
+## Download
+
+| System | Latest version |
+|---|---|
+| Windows | [x86_64](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip) · [ARM64](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip) |
+| macOS (Apple silicon and Intel) | [Universal .dmg](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) |
+| Linux x86_64 | [AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) · [.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) |
+| Linux ARM64 | [AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) · [.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz) |
+| Android (early access) | [APK, installed by hand](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk), not on Google Play |
+
+Checksums for every package are in [release.json](release.json). There is no iOS version yet.
+
+![A ship docked at a station in SpaceCorps 2027](img/station-1600.webp)
+
+Found a problem with a download? [Open an issue](https://github.com/SpaceCorps/play/issues).
+
+## About this repository
 
 This repository holds only the static site (`main` branch; the only build step is in the
 Docker image) and the release packages. The site is served by Caddy in a Docker image on Sliplane (`Dockerfile`,
@@ -32,5 +57,3 @@ After a release adds a `patchnotes-vX.Y.Z.html` page and its entry in `patchnote
 | `img/` | screenshots taken headless from the game (WebP) and icons |
 | `wiki.html`, `wiki.json`, `wiki/` | the game's own wiki: every article as HTML in the page and the catalog, as Markdown in `wiki/<NN-Category>/`, its pictures in `wiki/img/`, and the languages it is translated into (`wiki/i18n/<language>.json`, `wiki/<language>/`; an article a language lacks shows in English). Rebuilt at every release by `scripts/build-wiki.py` from the game's `assets/wiki` (the game repository's `scripts/marketing/sitedocs.py` runs it): edit the articles in the game, not here. `python3 scripts/test-build-wiki.py` tests the script |
 | `llms.txt`, `llms-full.txt`, `index.md` | what agents and crawlers read: the blocks between `<!-- release:NAME -->` markers (`# release:front` in `index.md`'s front matter) are written at release time by `sitedocs.py` (packages, checksums, languages, the wiki's list); the text around them is hand-written |
-
-Found a problem with a download? [Open an issue](https://github.com/SpaceCorps/play/issues).
