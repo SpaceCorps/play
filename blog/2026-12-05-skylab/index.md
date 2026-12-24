@@ -91,8 +91,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [Research Centre: How SpaceCorps Tech Research Works](https://play.spacecorps.tech/blog/2026-12-05-research-centre/)
 - [SpaceCorps Phantasm: the alien that attacks first](https://play.spacecorps.tech/blog/2026-12-24-phantasm/)
+- [SpaceCorps Crystalys: the hardest ordinary alien](https://play.spacecorps.tech/blog/2026-12-24-crystalys/)
 - [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/)
 - [SpaceCorps boosters: prices, effects, stacking](https://play.spacecorps.tech/blog/2026-12-23-boosters/)
-- [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

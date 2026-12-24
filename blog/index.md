@@ -3,6 +3,7 @@
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
 - 2026-12-24: [SpaceCorps Phantasm: the alien that attacks first](https://play.spacecorps.tech/blog/2026-12-24-phantasm/index.md): The SpaceCorps Phantasm explained: its hull, shield and damage, where it lives, how its chase ends, what it pays and drops, and how tiers change it.
+- 2026-12-24: [SpaceCorps Crystalys: the hardest ordinary alien](https://play.spacecorps.tech/blog/2026-12-24-crystalys/index.md): SpaceCorps Crystalys guide: its hull, shield and damage, where it lives, how its chase works, what a kill pays and drops, and how to survive one.
 - 2026-12-23: [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/index.md): SpaceCorps engines and thrusters explained: Engine I to IV, Impulse and Momentum thrusters, what they cost, which goes where and how speed is counted.
 - 2026-12-23: [SpaceCorps boosters: prices, effects, stacking](https://play.spacecorps.tech/blog/2026-12-23-boosters/index.md): All 11 SpaceCorps boosters: what each one raises, its Thulium price, which three you craft, how timers and bonuses stack and where to see what is active.
 - 2026-12-21: [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/index.md): How SpaceCorps extra slots work: Repair Drones, Cloaking CPUs, Laser Optics, Jump and Base CPUs, Auto-Rocket, what each costs and how to get more slots.
