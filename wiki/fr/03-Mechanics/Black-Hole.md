@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Trou noir -->
 # Le trou noir {#the-black-hole}
 
@@ -7,6 +7,8 @@
 Au centre exact du Secteur dangereux 4 (`DS-4`, le cœur de la zone PvP), un trou noir est suspendu dans l’obscurité. Il est le même dans chaque monde (Alpha, Beta et Gamma), chaque jour de la saison, Protocole de paix compris. Il prend tout ce qui s’approche trop près, et ne rend qu’une chose : de la [Dark Matter](#dark-matter), contre une roquette N.I.K.E. tirée dedans. Le chemin complet, de la recherche à la plate, est dans [Dark Matter et Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). Dans les 72 dernières heures avant la [réinitialisation de l’univers](/wiki/03-Mechanics/Wipe-Timeline.md) de chaque saison, il grandit jusqu’à 1,8 fois sa taille ([Il grandit avant la réinitialisation](#growing-before-the-wipe)) ; tout le reste de cette page décrit sa taille normale.
 
 Pendant l’événement d’hiver, le trou noir est dessiné comme une boule de neige géante. Seule son image change : l’attraction, la radiation, les anneaux, les avertissements et le point de non-retour sont ceux du trou noir, exactement comme décrit sur cette page.
+
+`DV-2`, dans le Deep Void, a son propre trou noir : tout le bord sud de cette carte est un horizon des événements. Il attire et brûle comme celui-ci, mais il ne grandit pas avant la réinitialisation et ne produit pas de Dark Matter. Voir [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ Des paramètres aident là où le trou est lourd ou fatigant pour les yeux : **
 - Une version plus ancienne du jeu n’affiche pas le trou noir. Elle reçoit quand même les avertissements et le guidage, et peut toujours entrer dans l’anneau sur ordre.
 
 Les drones volent avec leur vaisseau. Aucune cargaison n’est jamais déposée dans l’anneau : une caisse qui y tomberait est placée sur son bord. Les caisses de Dark Matter sont la seule exception.
+
+## Lance-roquettes multiple (MLRS) {#mlrs}
+
+La plateforme **MLRS** se trouve à 4 800 unités plein sud du trou noir de DS-4, 800 unités au-delà de l’anneau de radiation. Cherchez son triangle bleu sur la mini-carte. Cliquez sur l’étiquette au-dessus de la plateforme pour ouvrir les commandes. Pour l’utiliser, approchez-vous à moins de **600 unités** et désactivez votre camouflage.
+
+À la fin d’une saison, le trou [grandit](#growing-before-the-wipe) et la plateforme reste où elle est. La radiation l’atteint environ **60 heures** avant la réinitialisation et l’attraction environ **36 heures** avant : un vaisseau qui s’arrête à la plateforme perd donc de la coque et, pendant le dernier jour et demi, il est aussi attiré vers le trou.
+
+**Tirer 10 N.I.K.E.** lance une roquette tout de suite, puis une autre toutes les **150 ms** jusqu’à la dixième. La dernière quitte la plateforme 1,35 seconde après la première. Chaque salve utilise **10 roquettes, 1 Power Core et une demi-Ancient Control Unit** et lance le minuteur de cinq secondes des roquettes spéciales. La première salve charge une Ancient Control Unit entière. La deuxième utilise la moitié restante, même si vous vous êtes déconnecté entre les deux. Une moitié non utilisée est perdue à la réinitialisation de la saison.
+
+Avec **+** et **−**, choisissez combien de roquettes portent chaque type de Reinforced Plate. Laissez les deux à zéro pour tirer des roquettes vides. Chaque roquette qui atteint l’horizon produit des caisses de Dark Matter. Une roquette chargée envoie aussi une Reinforced Plate de l’autre matériau directement dans votre inventaire.
+
+| Charge par roquette | Ce que l’horizon rend |
+| --- | --- |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
+
+Par exemple, charger trois roquettes d’Orvium Reinforced Plates et cinq de Velkonite Reinforced Plates coûte 30 et 50 plaques. Deux roquettes volent à vide. Si les dix atteignent le trou, vous récupérez 3 Velkonite Reinforced Plates et 5 Orvium Reinforced Plates. Une roquette dont le tir échoue ou qui touche un vaisseau perd sa charge.
 
 ## Récolter la Dark Matter {#dark-matter}
 

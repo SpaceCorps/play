@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: 모듈 격납칸 -->
 # 모듈 격납칸 {#module-bay}
 
@@ -74,7 +74,7 @@ Heartshard는 [던전](/wiki/03-Mechanics/Dungeons.md)과 [솔로 게이트](/wi
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | 선체 | I (4) | 1.25 | 최대 선체 +2% |
 | Shield Block | 선체 | O (4) | 1.25 | 실드 용량 +2% |
-| Absorber T | 선체 | T (4) | 1.4 | 실드 흡수율 +1% |
+| Absorber T | 선체 | T (4) | 1.4 | 실드 자체 흡수율의 +1% |
 | Shield Pip | 선체 | 단일 (1) | 1.0 | 실드 용량 +2% |
 | Focus Lens | 무기 | L (4) | 1.35 | 레이저 피해 +1.5% |
 | Crit Coil | 무기 | S (4) | 1.5 | 치명타 확률 +1% |

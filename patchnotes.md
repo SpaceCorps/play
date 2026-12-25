@@ -16,106 +16,86 @@ The full text of a release (updating, platforms, first launch, known issues, che
 ---
 
 <!-- patchnotes:list -->
-## 0.5.20 · 2026-12-23
+## 0.5.21 · 2026-12-25
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.20)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.21)
 
-SpaceCorps 2027 0.5.20 is about crafting and the black hole. You can run up to three crafting jobs at once, save Auto-crafts that start a batch when an item runs low, also while you are away, and use a rocket platform in DS-4 that turns Orvium into Velkonite and back. The Arena, Mods, the in-flight settings and the Shop's ship designs have new screens, each Galaxy Gate has its own 3D frame, Arena matches can be browsed and watched again, and you can sell five times as much a day at the Auction.
+SpaceCorps 2027 0.5.21 opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole, where asteroids fall all the time. The rocket platform in DS-4 now takes reinforced plates, not ore. The HUD Opacity slider is back. On phones, tabs and the Play button are bigger, the menu can show the names of the pages, and Home has your 3D Skylab. You can upgrade an Organic Scanner I that is in your Loadouts.
 
 ### What's new
 
-**Crafting queues** (Skylab > Research > Resources)
-- **Crafting Queue II** costs 250,000 Thulium and lets two jobs run at once. **Crafting Queue III** needs Queue II, costs 500,000 Thulium and 5,000 Dark Matter, and lets three run. Each takes 1 hour of research at base speed and 3,600 science.
-- All queues share one waiting list. The next job starts in the first free queue, also while you are offline. If the research of a queue ends while you are away, that queue opens when you next open Assembly or Research. The limits stay: 100 jobs in all, 25 copies in a batch.
-- With two or three queues, a **Forger's Seal** moves every running job forward, by up to 30 minutes.
-- Both technologies stay through a wipe.
-
-**Auto-crafts** (Assembly > Auto-crafts)
-- Save a rule: when an item falls below a number, craft a batch of 1 to 25 copies, and keep at least so much of each material, Credits and Thulium. A rule costs nothing, each batch costs its normal price. It works with one queue too. One rule per recipe.
-- The server checks every 30 seconds, also while you are offline. A rule waits if you lack the research, a place in the queue or the supplies, if the batch is more than you can carry (rockets, mines and Energetic Walls have a limit), or if the same item is already in the queue or waiting for Collect. Then nothing is paid.
-- Only loose stock counts, not what is fitted or in the Transport Cache. Boosters are never in stock, because they add hours, so a rule for a booster starts a new batch after every Collect.
-- You collect the finished batch yourself. Until you do, the rule makes no new one. Rules do not run while you fly on the US East or Singapore server.
-- Ships, Extra Slots CPUs and upgrades cannot be automated.
-- **Set the Keep numbers.** They start at 0, and then a rule may spend all you have of what the recipe asks for. Rules also stay after a wipe. Pause or Remove stops them.
+**DV-2 · Event Horizon** (Deep Void)
+- A second map behind DV-1, for mining. It is small and bright: no darkness, no Fear, no aliens, no missions and no stations. Fly in, break what pays, and leave before your hull runs out.
+- **The way in.** Complete the mission **The Last Log**, the last one of the Lost Expedition. Then fly to the gate on DV-1, 900 units north of the middle of Last Light. The Void Coordinates open nothing, only the mission counts. Once you have done it, the Galaxy Map shows DV-2 by its name.
+- **The way back.** The gate you arrive at takes you back at any time. Return to Base works from anywhere too, but Play then puts your ship back at the same spot in DV-2. If you are destroyed, you wake up at your base.
+- **One map for the whole server.** Pilots of Alpha, Beta and Gamma share it. PvP is on everywhere except in the ring of 450 units round the gate. In the ring there is also no pull, no radiation and no asteroid hits, until you fire.
+- **The south edge destroys every ship that touches it.** Everything is pulled south: 65 units a second in the far north, 120 at 1,500 units from the edge and 220 at 1,000. A red line on the ground and on the minimap shows your ship's point of no return. A faster ship can go farther south.
+- **Radiation burns your hull** everywhere outside the ring, and your shield does not help. A full hull lasts about 7 minutes just outside the ring, 2 minutes at 2,700 units from the edge and 9 seconds at 400.
+- **Falling asteroids.** Four fall every second, each for about 37 seconds. Nearly all are grey Cinders, which hold nothing. Four kinds pay: a Quorvium Boulder falls every 30 seconds, a Rich Lode every 40, a Prism Cluster every 50 and an Ancient Husk every 90. Their hull and pay are those of Gamma for everyone.
+- With Rivet III rockets, one pilot can break a Quorvium Boulder in time. The other three need a Rocket Launcher or a second pilot.
+- An asteroid that hits your ship takes 20% of your maximum hull, from your shield first, and pays nobody. Chunks and crates drift south too and are lost at the edge.
 
 **DS-4: the rocket platform (MLRS)**
-- A fixed platform stands 4,800 units south of the black hole in DS-4, with a blue triangle on the minimap. Fly within 600 units, not cloaked, and click its label.
-- One press fires **ten N.I.K.E. rockets** at the black hole in 1.35 seconds. It costs 10 N.I.K.E. rockets, 1 Power Core and half an Ancient Control Unit. The other half stays loaded for your next salvo until the wipe. You can fire again after 5 seconds.
-- Each rocket that reaches the hole makes 1 to 3 Dark Matter as before, so about 20 for a full salvo. It still lies in crates near the hole. DS-4 holds 52 of these crates at most and a new one removes the oldest, so collect before your third salvo.
-- **Ore conversion.** Load a rocket with 10 Orvium and you get 1 Velkonite, or with 10 Velkonite and you get 1 Orvium. You choose how many of the ten carry which ore, and the result goes straight to your inventory. A rocket that hits a ship or misfires loses its ore.
-- DS-4 is a PvP sector. A ship between the platform and the hole is hit like by any N.I.K.E., 67,500 to 75,000 a rocket before bonuses.
-- In the last days before a wipe the black hole grows. Its radiation reaches the platform about 60 hours before the wipe, and its pull about 36 hours before.
+- **It takes reinforced plates now, not ore.** Load a rocket with 10 Orvium Reinforced Plates and you get 1 Velkonite Reinforced Plate, or with 10 Velkonite Reinforced Plates and you get 1 Orvium Reinforced Plate. The Forgery in your Skylab makes both. A rocket that hits a ship or misfires loses its plates.
+- The price of a salvo, the reload time and the Dark Matter do not change.
+- If the platform is busy, your press is tried again before you read "MLRS busy. Try again." A salvo that is refused costs nothing.
+- The answer to your press now shows as a message on your screen, also when the chat is closed. What your rockets bring back is told in the chat.
+- **Update before you use it.** A 0.5.20 game still says Orvium and Velkonite, but the platform takes the reinforced plates.
 
-**Galaxy Gates**
-- Chrono, Alpha, Beta, Gamma, Delta, Omega and Nightmare each have their own 3D frame and light. In the Materializer it starts as a dim blueprint and lights up part by part as you collect.
-- The finished frame stands around your solo gate's portal on your home map. Parts, prices, chances and rewards do not change.
+**Clan Warden levels**
+- A clan officer now picks the Warden's level, 1 to 10, when summoning it (Clan > Operations, from flight). Compare the levels there first. Levels 11 and 12 stay locked.
+- **The Warden is hard now, on purpose.** Bring end-game gear: without it even level 1 will likely beat you. Level 1 has about 25 million hull and shield together, level 10 about 265 million, and more with over 15 pilots, up to double with 40.
+- Five pilots of your clan must be outside the safe zones on the Warden's map to call it, and again when it arms, or it leaves and that summon is used up. It withdraws 15 minutes after it arms.
+- **The pay and the loot of the kill follow the level:** 1 to 3 pay like a Warden I, 4 to 6 like a Warden II, 7 to 10 like a Warden III, whatever your clan's tier. Clan points and the line's own reward do not change. **Update first:** a 0.5.20 game cannot summon the Warden any more.
 
-**Arena** (in the computer game)
-- **Replays.** Arena > History now lists **My matches** and **Public matches**, 20 a page, by mode, with the replay code and Watch. A tournament has a Replays button with all its games, or only yours. You watch at the station, not in flight.
-- **New Overview.** Training and Competitive stand side by side on a wide window. Training shows the team size, the opponents and the map before you start.
-- **Arcade** has its own tab, and on a wide window a picture of the teams for each mode.
-- While you search for a ranked match, the other Arena tabs show how long you have searched, with a Cancel search button.
-- **In a match:** when two teams fight, the clock stands in the middle between the two scores, each in a box of its team's colour, and it changes colour in the last 5 seconds. In the list of pilots, a bar under each team's name shows how many are ready or alive. The result marks each round won, lost or drawn.
+**Assembly**
+- **Organic Scanner II** is now an upgrade of your Organic Scanner I, like the Rocket Launchers and the Laser Optics. You can upgrade a Scanner I that is in your Loadouts: the game asks once, and your Loadouts get the Scanner II when you collect it.
+- You make Scanner II one at a time. As with every upgrade, the double craft chance of Fabrication does not count for it.
+- **An Auto-craft for Organic Scanner II stops working,** and the game does not tell you. You can remove the rule.
+- An item with a padlock no longer counts in a recipe, and the card tells you to take the padlock off. Drones with a padlock are never offered for a Master Drone or an Abyssal Drone.
 
-**Mods** (Settings > Mods)
-- Mods have their own tab, at the station and in flight. They were inside Interface before.
-- Mods are picture cards now. Click one for its full description, its pictures and Subscribe, without leaving the game.
-- **Two new free themes:** Pink Kitty, with a hand-drawn kitten, and Monochrome, in greys. Each brings its own Home page and flight display. Each also tints the menus, the minimap and the names over ships, so red, green and blue marks lose their colours there. Ships and space keep their colours. On a phone only the tint applies.
-- **The seven older SpaceCorps mods are rebuilt.** Ice Vector, Solar Relay and Mint Circuit used to add small meters. Now they replace the flight display. The hotbar stays, but the top toolbar is gone, and Return to Base with it: press Default UI to get it back. Layouts apply on computers only, as in 0.5.19, so on a phone these three now change nothing.
-- **To go back:** Default UI at the bottom right, or Ctrl+Shift+F12. Both last until you restart the game or sign in again. Unsubscribe turns a mod off for good, and on a phone it is the only way.
+**HUD Opacity** (Settings > Interface)
+- The slider is back, from 0% to 100%. It fades the backgrounds of the flight windows, the map and the overlays, so you see more of space.
+- Text, icons and bars never fade. The hotbar, the toolbars, buttons, warnings, menus, Settings, Mission Control and the Season Pass stay solid.
+- Below about 35%, a window fills in while your pointer is over it. The chat also fills in while you type.
+- It starts at 100%, which looks as before. **If you saved a lower value before 0.5.14, it counts again,** so your windows can be see-through after the update. Set the slider to 100% to make them solid.
 
-**In-flight settings**
-- The window is wider, with its pages in a list on the left, or in a menu at the top on a small screen. Keyboard and Controller are separate pages.
-- **Controller:** a drawing of a controller shows what each button does. Click a button or its action, then the new button, on the drawing or on your controller. The two actions swap. It also works with the mouse alone. 14 buttons can be changed.
-- Resetting the keyboard here no longer resets the controller. Your own keys and buttons are kept.
+**Phones**
+- **Bigger to touch:** the tabs of the pages, the switches inside them, Play, Launch and Log In. Tabs and Play share one row at the top, and the open tab is always in view.
+- **The menu opens.** A new button at the top of the icon bar shows the list with the names of the pages. A dot on it tells you that something is waiting.
+- **Home shows your Skylab in 3D,** with the launch and the way home, and a big Play button. Tap to skip the show.
+- **No empty strip beside the camera.** The background runs to the edge of the screen, and in flight so do the rocket warning, the N.U.K.E. flash, radiation and the darkness of the Deep Void. Damage numbers stand on their ships.
+- **Android:** at the station, a swipe from the edge of the screen now goes back. When nothing is left to close, the game asks: Log out, Quit or Stay. In flight nothing changes. On an iPhone, Sign out is in the menu.
 
-**Season timeline** (Season > Multiverse)
-- Your seasons are one line, joined by black holes. Click a black hole, or use the arrow buttons, the mouse wheel or a swipe, to glide to another season. Each past season shows the world you played in.
+**US East and Singapore servers**
+- A finished Winter mission or Void contract now says **Claim at your station**, with a Return to Base button. Return to base, press Play, choose Helsinki and claim it in Mission Control there. Your reward waits for you.
+- The Winter Event ends on 28 December at 12:00 UTC. If you have not claimed a finished Winter mission by then, the game pays it to you.
 
-**Market**
-- **Ship designs are ship cards.** All 14 designs have their own card in the Shop, right after their base ship, with the model, the abilities, the hull, the speed and the laser slots. The Designs button is gone.
-- Click a design to see its base ship, its price in Thulium, the abilities it gains and loses, and its hull, speed and slots before and after. Designs are still made in Assembly, and their prices do not change.
-- **Auction: sell five times as much.** The 24-hour selling limit is five times the old one, for listings and for filling buy orders. One listing can be worth up to the new limit too. The limits for buying do not change.
+**Mods**
+- Flight displays that hide the top toolbar now have a **Return to Base** button at the top right. It works like the normal one. This is for Ice Vector, Solar Relay, Mint Circuit, Orbit, Pulse, Pink Kitty, Monochrome and Vector, on computers.
 
-| Level | Sell in 24 h, Credits | Before | Sell in 24 h, Thulium | Before |
-|---|---|---|---|---|
-| 5 | 90,000,000 | 18,000,000 | 450,000 | 90,000 |
-| 6 | 120,000,000 | 24,000,000 | 600,000 | 120,000 |
-| 7 | 150,000,000 | 30,000,000 | 750,000 | 150,000 |
-| 8 | 170,000,000 | 34,000,000 | 850,000 | 170,000 |
-| 9 | 200,000,000 | 40,000,000 | 1,000,000 | 200,000 |
-| 10 to 12 | 300,000,000 | 60,000,000 | 1,500,000 | 300,000 |
-| 13 and up | 400,000,000 | 80,000,000 | 2,000,000 | 400,000 |
-
-- One buyer can still pay one seller at most 32,000,000 Credits and 160,000 Thulium in 24 hours, so you need several buyers to use the whole limit. Slots, deposit and the 5% tax stay the same.
-- **Laser Optics** I to VI each have their own picture.
-
-**Winter Snowmen**
-- Snowmen have their own model that moves in a fight, and they are tougher. They still leave you alone until you shoot, but **one hit brings the whole swarm**. A full swarm destroys a starter ship at once, so bring a strong ship or a group.
-- They always drop cargo now, and the cargo is the same in every world. The other values are before each world's multiplier:
-
-| Alien | Hull and shield together | Credits | Thulium | XP | Honor | Cargo |
-|---|---|---|---|---|---|---|
-| Snowman | 12,800 | 3,000 | 12 | 300 | 6 | 8 to 16 Advanced Plasma, 25% chance of 1 or 2 Daraxium |
-| Great Snowman | 128,000 | 60,000 | 300 | 12,000 | 96 | 2 to 4 Ship Fragments, 6 to 12 Daraxium, 100 to 200 Advanced Plasma, 10 to 20 Ultra Cores |
-
-**Shields in your aura's colour**
-- If you wear an aura, your ship's shield takes its colour and pattern, in flight, in the Hangar and in the Wardrobe. This is only a look. A low shield still turns violet, and an absorbance above 100% still has a gold edge.
+**Clearer texts** (no number changes)
+- **Absorber T:** the +5.6% on its card is a share of your shields' own absorbance. On a 50% shield it is +2.8 points. The old text did not say that it is a share.
+- **Flux Cell and Regen Coil:** the texts now tell you how far several of one kind count together: in full up to 20% of your ship's own base value, and for at most 30%.
+- The help card of the Production Queue explains Crafting Queue II and III. The wiki's Dark Matter page now counts Crafting Queue III too: 156 technologies need 6,834 Dark Matter in all.
+- The wiki describes DV-2 and the MLRS in all 13 languages.
 
 **Fixed**
-- **Traveler's Guide:** opening the Tesseract or Boss Crystalys while you were in the Deep Void disconnected you.
-- **Phones:** the Nearest button is on again by default. You can turn it off in the settings. Attack with nothing selected no longer picks a Snowman.
+- When our staff hide a pilot's name, "Hidden pilot" now also shows in replays, the list of live matches, the Arena lobby, invitations and Arcade rooms.
+- A hotbar key with Ctrl, Alt and Shift together stays readable.
+- Recipe texts, names in the group list and distances fit their space better, also in languages with wide letters.
+- When a Lantern lights up around a creature of the Deep Void, the creature keeps moving out of the light.
+- The game's log file on computers now notes how a run ended. That helps us find a crash when you send us the file.
 
 **If you already play**
 - Update: server and game change together. No change in this release takes an item from you.
-- **Update before you research a crafting queue.** A 0.5.19 game does not show its price in Thulium.
-- **Public matches:** every finished Competitive, Arcade and tournament match can now be found by every signed-in pilot, with the pilots' names, also those played before this update. Until now a pilot needed the replay code, except for tournament games, which the bracket already opened. Training matches are never listed for others.
-- **Archivist** asks for 250 technologies (248 before), because the two crafting queues count.
+- DV-2 needs this update, on every device you play on.
 
 ## All releases
 
 Each line links the full notes of that release as Markdown (patchnotes/v<version>.md); its HTML page is patchnotes-v<version>.html.
 
+- [0.5.21](https://play.spacecorps.tech/patchnotes/v0.5.21.md) · 2026-12-25 · Opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole…
 - [0.5.20](https://play.spacecorps.tech/patchnotes/v0.5.20.md) · 2026-12-23 · SpaceCorps 2027 0.5.20 is about crafting and the black hole.
 - [0.5.19](https://play.spacecorps.tech/patchnotes/v0.5.19.md) · 2026-12-22 · Repairs what 0.5.18 broke on screen.
 - [0.5.18](https://play.spacecorps.tech/patchnotes/v0.5.18.md) · 2026-12-21 · A patch on top of 0.5.17.

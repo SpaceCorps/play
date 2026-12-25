@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 59b8612f00176da0 -->
+<!-- wiki-i18n source: 0d9a3361dc8c3592 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter と Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -12,7 +12,7 @@
 ## 1分でわかる要点 {#in-one-minute}
 
 - **Dark Matter は資源で、どこでも単に Dark Matter と呼ばれます。** 危険セクター 4（`DS-4`）の中心にあるブラックホールが作ります。ブラックホールに届いた N.I.K.E. ロケット1発につき Dark Matter が1～3個（平均2個）、その領域の縁にある小さなコンテナに入って返ってきます。
-- **何に使うか。** 研究センターの155の技術が要求し、1つにつき5～60個、合計1,834個です。また、アセンブリがこれを圧縮して Dark Matter Plate にします。シーズン11日目からは、[巨大掘削機](/wiki/03-Mechanics/Giant-Excavator.md)も燃料として燃やします。タンク1つ分は数個の Dark Matter で、掘削機が破壊されると失われます。Beta と Gamma では、巨大掘削機はシーズン初日から立っています。
+- **何に使うか。** 研究センターの156の技術が要求し、1つにつき5～5,000個、合計6,834個です（Crafting Queue III だけで5,000個）。また、アセンブリがこれを圧縮して Dark Matter Plate にします。シーズン11日目からは、[巨大掘削機](/wiki/03-Mechanics/Giant-Excavator.md)も燃料として燃やします。タンク1つ分は数個の Dark Matter で、掘削機が破壊されると失われます。Beta と Gamma では、巨大掘削機はシーズン初日から立っています。
 - **研究センターでは**、開始を押す前に、貨物から Dark Matter を追加します（艦を着陸させた状態で）。研究は開始時にそれを受け取ります。
 - **Dark Matter Plate は別のアイテムです。** まずそのレシピを研究し（ツリーの資源グループ：1日と Dark Matter 10個）、そのあとアセンブリで、Dark Matter 5個、Velkonite Reinforced Plate 1枚、Orvium Reinforced Plate 1枚、250 Thulium から製作します。
 - **プレートの使い道。** 各強化系統の最終ティアは **4枚** と Ancient Control Unit 1個以上を要求します。ティアIVのアンプ、セル、スラスター、Heavy Shield Core、Engine III、Adaptive Core III、Helios Beam、Extra Slots CPU III、Base CPU II です（13個）。鍛冶場は、アイテムを共鳴から光輝に上げるのに2枚、光輝から昇華にさらに2枚を要求します。Skylab のエンジンモジュール、防衛モジュール、レーダーモジュールも、建設とアップグレードにプレートを必要とします（[資源](/wiki/06-Items/Resources.md#dark-matter-plate)）。
@@ -27,7 +27,7 @@
 | **何か** | エピックの資源 | ミシカルの資源 |
 | **入手元** | 危険セクター4のブラックホール（撃ち込んだ N.I.K.E. ロケットに対して）。Dormant の群れと、Dormant Swamp の Inert Mass からも少し。危険セクター4の Tesseract からはずっと多く | アセンブリで、Dark Matter 5個、Velkonite Reinforced Plate 1枚、Orvium Reinforced Plate 1枚、250 Thulium から圧縮 |
 | **先にやること** | N.I.K.E. を研究し（3時間、Dark Matter は不要）、いくつか製作する | プレートのレシピを研究する（1日、Dark Matter 10個） |
-| **使い道** | 研究のコスト（155の技術、合計1,834個）とプレート | 各強化系統の最終ティア：13個の部品それぞれに4枚；Master Drone の強化：10枚；鍛冶場：最上位の2段階それぞれに2枚 |
+| **使い道** | 研究のコスト（156の技術、合計6,834個、うち5,000個は Crafting Queue III）とプレート | 各強化系統の最終ティア：13個の部品それぞれに4枚；Master Drone の強化：10枚；鍛冶場：最上位の2段階それぞれに2枚 |
 
 ## Dark Matter の入手方法 {#how-to-get-dark-matter}
 
@@ -107,7 +107,8 @@ Paragon の58個は、レーザー10基、そのアンプ40個、ジェネレー
 | Dark Matter Plate 1枚 | 5 | 2.5 |
 | 鍛冶場の1段階ぶんの2枚 | 10 | 5 |
 | 最終ティアの部品1つの4枚のプレート | 20 | 10 |
-| Dark Matter を要求するすべての技術 | 1,834 | 917 |
+| Crafting Queue III の研究 | 5,000 | 2,500 |
+| Dark Matter を要求するすべての技術 | 6,834 | 3,417 |
 
 何もない状態からの最初の強化は、レシピ（10個）とプレート2枚（10個）で、Dark Matter 20個、N.I.K.E. ロケット約10発、つまり2回の製作です。何もない状態からの最初のティアIVのアンプは、プレートのレシピ（10個）、アンプ自身の技術（10個）、プレート4枚（20個）で、Dark Matter 40個、N.I.K.E. ロケット約20発です。
 

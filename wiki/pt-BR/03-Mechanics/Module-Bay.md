@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Baía de módulos -->
 # Baía de módulos {#module-bay}
 
@@ -74,7 +74,7 @@ Há quatro tipos de módulo: **Casco**, **Arma**, **Propulsor** e **Relé**. Cad
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Casco | I (4) | 1,25 | +2 % de casco máximo |
 | Shield Block | Casco | O (4) | 1,25 | +2 % de capacidade de escudo |
-| Absorber T | Casco | T (4) | 1,4 | +1 % de absorção do escudo |
+| Absorber T | Casco | T (4) | 1,4 | +1 % da absorção própria dos escudos |
 | Shield Pip | Casco | Única (1) | 1,0 | +2 % de capacidade de escudo |
 | Focus Lens | Arma | L (4) | 1,35 | +1,5 % de dano de laser |
 | Crit Coil | Arma | S (4) | 1,5 | +1 % de chance de crítico |

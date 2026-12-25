@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: da0d6b34db13c112 -->
+<!-- wiki-i18n source: a038c547db7f7f49 -->
 <!-- wiki-i18n title: 小行星采矿 -->
 # 小行星采矿 {#asteroid-mining}
 
-**小行星**是躺在企业星区和危险星区飞行平面上的大块岩石。它们从不移动，也从不开火。用**火箭**或**激光**击碎一颗，它就会炸成含有信用点、Thulium 和矿石的小**碎块**，你可以像拾取[货物](/wiki/03-Mechanics/Cargo.md)一样捡起它们。火箭才是干这件事的工具：激光也能伤害小行星，但只有对飞船伤害的 5%，无人机则对它毫无作用。还有一样东西能替你击碎小行星：已对接的 **Mole** P.E.T.（见[下文](#the-mole-pet)）。
+**小行星**是躺在企业星区和危险星区飞行平面上的大块岩石。它们停在原地，也从不开火。只有在 Deep Void 的 [`DV-2`](/wiki/03-Mechanics/Deep-Void.md#the-falling-asteroids)，小行星才会坠落。用**火箭**或**激光**击碎一颗，它就会炸成含有信用点、Thulium 和矿石的小**碎块**，你可以像拾取[货物](/wiki/03-Mechanics/Cargo.md)一样捡起它们。火箭才是干这件事的工具：激光也能伤害小行星，但只有对飞船伤害的 5%，无人机则对它毫无作用。还有一样东西能替你击碎小行星：已对接的 **Mole** P.E.T.（见[下文](#the-mole-pet)）。
 
 采矿和狩猎是两种不同的工作，前者替代不了后者：它不给经验值、荣誉或排名点数，而且你发射的火箭要花费信用点或 Thulium。它给你的是信用点和 Thulium、不用战斗就能得到的[锻造炉](/wiki/06-Items/Forge.md)和制造所需的矿石，以及一份[小队](/wiki/03-Mechanics/Groups.md)可以分着做的工作。它报酬丰厚：按游戏自己的模型，在合适的小行星上用合适的火箭采一小时，扣除火箭成本后，大约相当于你等级上最佳狩猎一小时的 2.6 到 6.8 倍。它没有每日上限：你拾取的每一块碎块都会全额支付，所以限制你一天收入的是星区里有多少小行星，以及它们多快重新长出来。
 
@@ -99,6 +99,8 @@
 ## 它们在哪里 {#where-they-are}
 
 三个企业的所有母星区和危险星区都有小行星，各有自己的组合：主要是它所在环的种类，再加上一两种来自上一环或下一环的“客人”。没有传送门通往的中立星区没有小行星。危险星区的小行星从表中的赛季日开始出现：在 Alpha 是 PvP 开启的那一天（[初次接触](/wiki/03-Mechanics/Wipe-Timeline.md)），在 Beta 和 Gamma 是第一天；其余的从第一天起就有。击碎之后，同种类的新小行星会在该星区那一行所写的时间后重新长出来。从赛季第一天起闪耀的脉冲星附近没有小行星；从赛季第 11 天起，巨型挖掘机和 Dormant Swamp 中心附近也没有小行星（[危险星区](/wiki/01-General/Danger-Sectors.md#where-everything-is)），活动 2 开始时在那里的岩石会消失。在 Beta 和 Gamma，巨型挖掘机周围的圈子同样从第一天起就保持空旷。
+
+**Deep Void 的 `DV-2` 不一样。** 那里的小行星日夜不停地从北边落入黑洞，也没有会重新长出的小行星带。大多数是灰色的 Cinder，里面什么也没有；少数几种有报酬，船体和报酬对所有人都按 Gamma 计算。你的舰船不会绕开它们：被撞上会损失船体或护盾，而且谁也拿不到报酬。见 [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon)。
 
 <!-- asteroids-maps:begin -->
 <!-- Generated from server/Resources/Asteroids.json (and Rockets.json, Pets.json) by scripts/asteroids-wiki.sh: don't edit by hand. -->

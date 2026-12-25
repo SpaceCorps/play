@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; ランタン; 恐怖; モンスター; フレア; 暗闇; ダークマター; 失われた遠征隊; 渡航; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; 結晶; ブラックアウト; 重力の穴; 壁の影; ささやき; 契約; 騒音 -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; 落ちてくる小惑星; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; ランタン; 恐怖; モンスター; フレア; 暗闇; ダークマター; 失われた遠征隊; 渡航; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; 結晶; ブラックアウト; 重力の穴; 壁の影; ささやき; 契約; 騒音 -->
 
 **Deep Void** は Dormant Swamp の向こうに広がる闇です。その最初のマップ **`DV-1`「The Hollow Reach」** はゲームで最も大きなマップで、暗闇に包まれています。見えるのは光が照らすものだけです。各ワールドは Unwakened を倒し、`DS-4` に **Void Gate** を建造することで道を開きます。その後、キーカードの持ち主がゲートを開くと、近くにいる全員が向こう側へ渡ります。中では光があなたを生かします。ランタンと中央の Last Light です。持ち込んだフレアは行く手を照らし、誘導ロケットをそらしますが、何も締め出しません。闇に長くいるほど **恐怖** がたまり、恐怖が満ちると、殺すことのできない何かがやって来ます。
 
@@ -13,6 +13,7 @@
 - **Dormant Keycard**（最後の [シグナル](/wiki/03-Mechanics/Signals.md) の報酬）を持つパイロットが **5,000 Thulium** でゲートを開きます。**120 秒** 後、リングの中にいる全員がそろって **Breach** へ渡ります。
 - `DV-1` では船の前方の円錐だけが見えます。**真の光**（灯ったランタン、Last Light、Breach）は Void のエイリアンを寄せつけず、恐怖を下げます。フレアは真の光ではありません。何も寄せつけませんが、その中では恐怖が増えなくなり、半分の速さで下がります。
 - Deep Void で死ぬと基地に戻されます。安全地帯の外はどこでも PvP です。 **基地に戻る**は、ほかのマップでは安全地帯が必要ですが（安全地帯の外では 10 秒のカウントダウンがすぐに始まります。**キャンセル**で中止でき、**それでも終了**を押すとすぐにハンガーへ移りますが、艦はカウントダウンが終わるまでそのマップに残り、破壊される可能性があります）、Deep Void ではどこからでも使えます。その後に**プレイ**を押すと、船は離れた場所に戻ります。
+- `DV-1` の奥には [**`DV-2`「Event Horizon」**](#dv-2-event-horizon)があります。ブラックホールの縁にある小さな採掘マップです。失われた遠征隊を完了すると入れるようになります。
 
 ## Threshold と Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Deep Void のエイリアンはどれも、闇の中では単独のパイロッ�
 - **Void Mite** は 10〜30 体の群れで飛び、主に Glow にいます。光に引き寄せられ、狩れる中で最も明るいパイロットへ向かいます（フレアは彼らをどこにも引き寄せず、何からも遠ざけません）。ライトを消して飛ぶと見失い（撃つと 5 秒間ライトがつきます）、Void のエイリアンが入れない真の光でも見失います。船に触れた Mite はシールドを、シールドがなくなれば船体を吸い取ります。群れ全体なら無防備な船を破壊でき、Mite に食われた船は撃破者も報酬もなく沈みます。1 体では弱く、大きな爆発や貫通する射撃で群れを一掃できます。 **爆発で散らせます**：範囲ロケット（Ember、Scatter、N.U.K.E.）がその中で炸裂すると、届いた Mite は 3 秒間あなたの船を離れて飛び去り、戻ってくると噛みつきは最初の弱い数秒からやり直しになります。群れに取りつかれた状態で自分に向けて撃っても、自分の船は爆発の半分のダメージを受けます。ライトに映る群れが 1,500 ユニット以内に入ると、ライトを消すキーとともに一度だけ警告が出ます。
 - **Shade** はパイロットのふりをします。本物の船の見た目、ミニマップ上の点、ノイズの名前（`%`、`#`、`@`、`&`、`?` から 3〜6 文字）を持ち、ライトをつけた船と同じように光ります。パイロットの名前は英数字とアンダースコアで、ノイズになることはありません。それが見分け方です。Shade は、あなたが近づいたときや、あなたを狩っているときに正体を現し、攻撃が当たると 20 秒間、全員に正体が見えます。真の光には決して入りません。Shade への招待やプライベートメッセージは、そんなパイロットはいないかのように返されます。Shade は Graveyard と Hollows に出没します。
 - **Snuffer** はランタンを食べます（上記参照）。**モンスター** は恐怖が満杯になると来ます（上記参照）。
-- 新しい種類には **6 つのドロップ**があります。Revenant Ash、Mite Swarm Core、Shade Mask、Flagship Log、Listener Shard、Void Coordinates です。オークションでは売れません。Void-Forged のレシピはそのうち5つを必要とし（たとえば Flagship Log は Abyssal Drone 用）、レシピがなく記念品のままなのは Void Coordinates だけです。[リソース](/wiki/06-Items/Resources.md)を参照してください。
+- 新しい種類には **6 つのドロップ**があります。Revenant Ash、Mite Swarm Core、Shade Mask、Flagship Log、Listener Shard、Void Coordinates です。オークションでは売れません。Void-Forged のレシピはそのうち5つを必要とし（たとえば Flagship Log は Abyssal Drone 用）、レシピがなく記念品のままなのは Void Coordinates だけで、これでポータルが開くこともありません。[リソース](/wiki/06-Items/Resources.md)を参照してください。
 
 ガイドに載っている彼らの行は、あなたのガイドのとおりに表示されます：
 
@@ -256,7 +257,7 @@ Static の源：**Throat** にある巨大な結晶の耳で、生きた結晶�
 - **騒音が {{guide:behaviour.ability:noise.stacks@The Listener}} になると、あなたが選ばれることがあります。** 一度に 1 人のパイロットだけです。短い予告のあと、重いビームが来ます。真の光、安全な場所、クロークに入る、自分とそれの間に壁を置く、その射程から出る、ライトを消して飛ぶ、のどれかでビームは途切れます。すでにライトを消して飛んでいるパイロットは選ばれません。選ばれたあとは数秒待ってから次を選び、選ばれたパイロットの騒音は 0 から始まります。
 - **静かにすると消えます。** 撃たずに {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} 秒間ライトを消して飛ぶと、騒音が消えます。クルーは交代で音を立てます。
 - その体は大きく、レーザーの射程は中心ではなく体の縁までで数えられます。
-- 撃破から {{guide:vitals.respawn@The Listener}} 後に戻ります。箱は一度だけ抽選され、撃破で報酬を受け取るパイロットで分けられます。その中に **Void Coordinates** が 1 つ入っています。撃破への参加は、失われた遠征隊のステップ 10 です。
+- 撃破から {{guide:vitals.respawn@The Listener}} 後に戻ります。箱は一度だけ抽選され、撃破で報酬を受け取るパイロットで分けられます。その中に **Void Coordinates** が 1 つ入っています。撃破への参加は、失われた遠征隊のステップ 10 です。これで [`DV-2`](#dv-2-event-horizon) へのポータルが開きます。
 
 ### Dormant の群れの訪問 {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ Deep Void のクエストチェーンです。一度に 1 段階ずつ進み、�
 
 **Void 契約。** *First Light* を受け取ると、Void Control は毎日 3 つの契約も掲示します。全パイロットに同じもので、易しい契約、中くらいの契約、難しい契約が、14 種類の中から選ばれます（Void、Lurker、Snuffer、Revenant、Mite、Shade、Angler、Deep Mass を一定数狩る、ランタンに火を灯す、長いパトロールを飛ぶ、Leviathan の撃破に参加する、など）。クエストと同じように受けて、こなして、受け取ります。終わっていないものは、日付が 00:00 UTC に切り替わるときに消えます。連続ボーナスはありません。それぞれがステップの 4 分の 1 を支払い、Deep Void での作業の受け取りには**あなた自身のワールド**の倍率が適用されます（Alpha ×1、Beta ×2、Gamma ×3）。その日の 3 つで、ブースト前に Alpha では 1,192,500 Credits と 8,925 Thulium、Beta ではその 2 倍、Gamma では 3 倍、さらにダークマター 38 です。難しい契約だけが Dark Matter Plate を 1 枚加えます。難しい契約の 4 種のうち、Leviathan Hunt と False Lights は Void Plate も 1 個追加します（オークションでは売れません）。
 
+## DV-2, Event Horizon
+
+Deep Void の 2 番目のマップは採掘マップです。小さくて明るく、南端の全体がブラックホールの事象の地平線です。北からは小惑星が絶えずそこへ落ちてきます。ここには闇も恐怖もありませんが、エイリアンもミッションもステーションもありません。入って、報酬になるものを壊し、船体が尽きる前に出るマップです。
+
+- **入り方。** 失われた遠征隊の最後のステップ、*最後のログ*を完了してください。ポータルは `DV-1` にあり、Last Light の中心から 900 ユニット北です。ミッションを完了していないか、ゲームが古いバージョンの場合、ジャンプは始まらず、理由が表示されます。Void Coordinates では何も開きません。必要なのはミッションだけです。
+- **戻り方。** マップの北にある、`DV-1` へのポータルに到着します。いつでもそこから戻れます。**基地に戻る**は `DV-1` と同じくどこからでも使えます。
+- **サーバー全体で 1 つのマップ。** 大きさは 16,000 × 9,000 ユニットで、Alpha、Beta、Gamma のパイロットが共有します。
+- **安全な場所は 1 つだけ。** ポータルの周り 450 ユニットのリングは安全です。PvP も引力も放射線もなく、小惑星も当たりません。どの安全地帯とも同じく、攻撃すると保護は終わります。それ以外の場所はすべて PvP です。
+- **死ぬと** `DV-1` と同じく基地に送られ、道のりを最初からやり直すことになります。
+
+### 死の縁 {#the-deadly-edge}
+
+- **南端に触れると終わりです。** 触れた艦は、船体やシールドがどれだけあっても破壊されます。ミニマップに南端が表示されます。
+- **引力**は、リングの外のどこでも艦を南へ引きます。北の端では毎秒 65 ユニット、南端から 1,500 ユニットで 120、1,000 で 220 です。飛んでいない艦は流されるので、飛び続けてください。
+- **帰還不能点**は、引力があなたの速度と等しくなる場所です。地面とミニマップに赤い線で表示されます。艦が遅いほど、線は北に寄ります。南端からの距離は、標準構成の Ironclad で約 2,450 ユニット、Wraith で 950、Storm で 470 です。毎秒 65 ユニットより遅い艦は、ここではまったく北へ進めません。
+- **放射線**は、リングの外のどこでも船体を焼き、シールドでは防げません。満タンの船体は、ポータルの近くで約 7 分、南端から 2,700 ユニットで 2 分、400 ユニットで 9 秒もちます。[Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) で線量を下げられます。
+- **流されたものは失われます。** 破片やコンテナも南へ流され、南端に達すると消えます。南端に撃ち込んだ N.I.K.E. から Dark Matter はできません。できるのは `DS-4` の[ブラックホール](/wiki/03-Mechanics/Black-Hole.md)だけです。
+
+### 落ちてくる小惑星 {#the-falling-asteroids}
+
+毎秒 4 つの小惑星が落ち、それぞれ約 37 秒かけて落ちます。ほとんどは灰色の **Cinder** で、中身はありません。報酬があるのは次の 4 種類です。
+
+| 小惑星 | 落ちてくる間隔 |
+| :--- | ---: |
+| Quorvium Boulder | 30秒 |
+| Rich Lode | 40秒 |
+| Prism Cluster | 50秒 |
+| Ancient Husk | 90秒 |
+
+- **全員に Gamma の数値。** どのワールドのパイロットでも、船体と報酬は [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds) のものです。破片を受け取る人は、[すべての小惑星と同じルール](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks)で決まります。
+- **間に合ううちに壊しましょう。** 南端に達した小惑星は失われます。Quorvium Boulder は **Rivet III** ロケットがあれば 1 人でも間に合います。残りの 3 種類には、Rocket Launcher か 2 人目のパイロットが必要です。
+- **よけてください。** 小惑星が艦に当たると、最大船体の 20% 分のダメージを受け、まずシールドから減ります。その小惑星は艦に当たって砕け、誰にも報酬を払いません。
+
 ## 知っておきたいこと {#good-to-know}
 
 - **燃料を持っていきましょう。** ランタン用のダークマター、そして長い横断のための空の恐怖バー。フレアは数秒間だけ明るく照らし、誘導ロケットをそらしますが、何も遠ざけません。
@@ -300,4 +334,5 @@ Deep Void のクエストチェーンです。一度に 1 段階ずつ進み、�
 - [宇宙マップでの移動](/wiki/01-General/Spacemap%20Travel.md)：銀河マップの Deep Void ページ。
 - [実績](/wiki/03-Mechanics/Achievements.md)：点灯夫、地図製作者、異星生物学者、門の建造者。
 - [Dormant の群れ](/wiki/05-Swarms/Dormant-Swarm.md)：Silent Expanse を訪れる群れ。
-- [ブラックホール](/wiki/03-Mechanics/Black-Hole.md)：Maw の穴が共有する引力、放射線、事象の地平面。
+- [ブラックホール](/wiki/03-Mechanics/Black-Hole.md)：Maw の穴と `DV-2` の南端が共有する引力、放射線、事象の地平面。
+- [小惑星採掘](/wiki/03-Mechanics/Asteroid-Mining.md)：小惑星の壊し方と、破片を受け取る人。

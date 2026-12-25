@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: da0d6b34db13c112 -->
+<!-- wiki-i18n source: a038c547db7f7f49 -->
 <!-- wiki-i18n title: Mineração de asteroides -->
 # Mineração de asteroides {#asteroid-mining}
 
-**Asteroides** são grandes rochas que ficam no plano de voo dos setores das corporações e dos setores de perigo. Eles nunca se movem e nunca atiram. Quebre um com **foguetes** ou **lasers** e ele se despedaça em pequenos **fragmentos** de créditos, Thulium e minério, que você pega como [carga](/wiki/03-Mechanics/Cargo.md). Os foguetes são a ferramenta para o trabalho: seus lasers também danificam um asteroide, mas só com 5% do que fazem a uma nave, e os drones não fazem nada com ele. Mais uma coisa quebra asteroides por você: um P.E.T. **Mole** acoplado ([abaixo](#the-mole-pet)).
+**Asteroides** são grandes rochas que ficam no plano de voo dos setores das corporações e dos setores de perigo. Eles ficam onde estão e nunca atiram. Só em [`DV-2`](/wiki/03-Mechanics/Deep-Void.md#the-falling-asteroids), no Deep Void, os asteroides caem. Quebre um com **foguetes** ou **lasers** e ele se despedaça em pequenos **fragmentos** de créditos, Thulium e minério, que você pega como [carga](/wiki/03-Mechanics/Cargo.md). Os foguetes são a ferramenta para o trabalho: seus lasers também danificam um asteroide, mas só com 5% do que fazem a uma nave, e os drones não fazem nada com ele. Mais uma coisa quebra asteroides por você: um P.E.T. **Mole** acoplado ([abaixo](#the-mole-pet)).
 
 A mineração é um trabalho diferente da caça, não um substituto dela: não dá XP, honra nem pontos de ranking, e os foguetes que você dispara custam créditos ou Thulium. O que ela dá são créditos e Thulium, minério para a [Forja](/wiki/06-Items/Forge.md) e para fabricar sem lutar, e um trabalho que um [grupo](/wiki/03-Mechanics/Groups.md) pode dividir. Ela paga bem: pelo modelo do próprio jogo, uma hora nos asteroides certos com o foguete certo rende de 2,6 a 6,8 vezes a melhor hora de caça do seu nível, depois de pagos os foguetes. Ela não tem limite diário: cada fragmento que você coleta paga por inteiro, então o que limita o seu dia são os asteroides que o setor tem e a rapidez com que eles voltam a crescer.
 
@@ -99,6 +99,8 @@ As tabelas abaixo trazem os números de um asteroide de Alpha. **Casco** é o fa
 ## Onde ficam {#where-they-are}
 
 Cada setor de origem das três corporações e dos setores de perigo tem asteroides, numa mistura própria: principalmente os tipos do seu anel, com um ou dois convidados do anel de cima ou de baixo. Os setores neutros, aos quais nenhum portal leva, não têm nenhum. Os asteroides dos setores de perigo aparecem a partir do dia da temporada da tabela (no Alpha, o dia em que o PvP abre, [Primeiro Contato](/wiki/03-Mechanics/Wipe-Timeline.md); no Beta e no Gamma, desde o primeiro dia), e os outros desde o primeiro dia. Depois de uma quebra, um novo asteroide do mesmo tipo cresce de novo após o tempo da linha do setor. Nenhum asteroide fica perto de um pulsar, que brilha desde o primeiro dia da temporada; a partir do dia 11 nenhum fica também perto de uma escavadeira gigante ou do meio do Dormant Swamp ([Setores de perigo](/wiki/01-General/Danger-Sectors.md#where-everything-is)), e uma rocha que estava lá quando o evento 2 começou some. No Beta e no Gamma, o anel ao redor de uma escavadeira gigante também fica livre desde o primeiro dia.
+
+**`DV-2`, no Deep Void, é diferente.** Lá, asteroides caem dia e noite do norte em um buraco negro, e nenhum campo volta a crescer. A maioria é de Cinder cinzentos, que não contêm nada; alguns tipos pagam, com o casco e o pagamento de Gamma para todos. A sua nave não desvia deles: um que a atinge custa casco ou escudo e não paga ninguém. Veja [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 <!-- asteroids-maps:begin -->
 <!-- Generated from server/Resources/Asteroids.json (and Rockets.json, Pets.json) by scripts/asteroids-wiki.sh: don't edit by hand. -->

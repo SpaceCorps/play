@@ -9,11 +9,11 @@ Chaque match de l’[Arène](/wiki/03-Mechanics/Arena.md) est **enregistré par 
 - Vos matchs récents sont dans l’onglet **Replays** de la page Statistiques. Appuyez sur **Regarder**. La feuille de résultat d’un match a aussi **Voir le replay**.
 - Un **code de replay** comme `K7M2X-9QD4T` ouvre n’importe quel replay. Appuyez sur **Copier le code du match** sur une feuille de résultat, collez-le dans le chat, et d’autres pourront regarder le match.
 - Les enregistrements sont **conservés définitivement** : rien n’expire. Les seules exceptions sont un pilote qui supprime son compte et un enregistrement que l’équipe retire sur demande.
-- Tout match terminé en Compétitif, en Arcade ou en tournoi est **public** : tout pilote connecté peut le trouver dans l’Arène sous **Historique**, **Matchs publics**, et le regarder, avec les noms des pilotes. Un match d’**Entraînement** n’est pas dans cette liste : les autres pilotes ont besoin de son code.
+- Tout match terminé en Compétitif, en Arcade ou en tournoi est **public** : tout pilote connecté peut le trouver dans l’Arène sous **Historique**, **Matchs publics**, et le regarder, avec les noms des pilotes. Un match d’**Entraînement** n’est pas dans cette liste : les autres pilotes ont besoin de son code.
 
 ## Regarder {#watching}
 
-Ouvrez **Statistiques** et son onglet **Replays**. Il liste vos matchs récents (le mode, la carte et si vous avez gagné, perdu ou fait match nul) et contient une case pour un code de replay. Un replay demande un vaisseau amarré : il se joue à la station. Un match tout juste terminé peut afficher **Pas encore prêt** ; réessayez dans une minute. L’onglet **Historique** de l’Arène liste aussi des matchs : **Mes matchs** contient les vôtres, **Matchs publics** ceux de tout le monde, et vous pouvez choisir un mode ou remonter aux plus anciens.
+Ouvrez **Statistiques** et son onglet **Replays**. Il liste vos matchs récents (le mode, la carte et si vous avez gagné, perdu ou fait match nul) et contient une case pour un code de replay. Un replay demande un vaisseau amarré : il se joue à la station. Un match tout juste terminé peut afficher **Pas encore prêt** ; réessayez dans une minute. L’onglet **Historique** de l’Arène liste aussi des matchs : **Mes matchs** contient les vôtres, **Matchs publics** ceux de tout le monde, et vous pouvez choisir un mode ou remonter aux plus anciens.
 
 Le replay se joue dans le vrai jeu, donc les vaisseaux, tirs, murs et éliminations ont l’air de ce qu’ils étaient. La barre au-dessus de l’image comporte :
 

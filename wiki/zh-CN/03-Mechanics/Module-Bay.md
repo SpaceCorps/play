@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: 模块舱 -->
 # 模块舱 {#module-bay}
 
@@ -74,7 +74,7 @@ Heartshard 可在[地下城](/wiki/03-Mechanics/Dungeons.md)和[单人星门](/w
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | 船体 | I（4） | 1.25 | 船体上限 +2% |
 | Shield Block | 船体 | O（4） | 1.25 | 护盾容量 +2% |
-| Absorber T | 船体 | T（4） | 1.4 | 护盾吸收率 +1% |
+| Absorber T | 船体 | T（4） | 1.4 | 护盾自身吸收率的 +1% |
 | Shield Pip | 船体 | 单格（1） | 1.0 | 护盾容量 +2% |
 | Focus Lens | 武器 | L（4） | 1.35 | 激光伤害 +1.5% |
 | Crit Coil | 武器 | S（4） | 1.5 | 暴击几率 +1% |

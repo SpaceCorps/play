@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Svart hål -->
 # Det svarta hålet {#the-black-hole}
 
@@ -7,6 +7,8 @@
 Mitt i Farosektor 4 (`DS-4`, mitten av PvP-zonen) hänger ett svart hål i mörkret. Det är likadant i alla världar (Alpha, Beta och Gamma), varje dag under säsongen, Fredsprotokollet inräknat. Det tar det som kommer för nära, och det ger tillbaka en enda sak: [Dark Matter](#dark-matter), för en N.I.K.E.-raket som avfyras in i det. Hela vägen, från forskningen till plattan, finns i [Dark Matter och Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). Under de sista 72 timmarna före varje säsongs [universumåterställning](/wiki/03-Mechanics/Wipe-Timeline.md) växer det till 1,8 gånger sin storlek ([Tillväxt före återställningen](#growing-before-the-wipe)); allt annat på den här sidan gäller dess normala storlek.
 
 Under vinterhändelsen ritas det svarta hålet som en gigantisk snöboll. Det är bara bilden som ändras: dragningen, strålningen, ringarna, varningarna och punkten utan återvändo är det svarta hålets egna, precis som de beskrivs på den här sidan.
+
+`DV-2` i Deep Void har ett eget svart hål: hela den kartans södra kant är en händelsehorisont. Det drar och bränner som det här, men det växer inte före återställningen och ger ingen Dark Matter. Se [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ Inställningar hjälper där hålet är tungt eller jobbigt för ögonen: **Mins
 - En äldre version av spelet visar inte det svarta hålet. Den får ändå varningarna och styrningen, och kan fortfarande flyga in i ringen om du beordrar det.
 
 Drönare flyger med sitt skepp. Last läggs aldrig ut innanför ringen: en låda som skulle hamna där läggs på dess kant. Lådor med Dark Matter är det enda undantaget.
+
+## Raketramp för salvor (MLRS) {#mlrs}
+
+**MLRS**-plattformen ligger 4 800 enheter rakt söder om det svarta hålet på DS-4, 800 enheter utanför strålningsringen. Leta efter dess blå triangel på minikartan. Klicka på skylten ovanför plattformen för att öppna kontrollerna. För att använda den, flyg inom **600 enheter** och stäng av kamouflaget.
+
+I slutet av en säsong [växer](#growing-before-the-wipe) hålet, och plattformen ligger kvar där den är. Strålningen når den ungefär **60 timmar** före återställningen och dragningen ungefär **36 timmar** före, så ett skepp som stannar vid plattformen förlorar skrov och dras under det sista ett och ett halvt dygnet också mot hålet.
+
+**Avfyra 10 N.I.K.E.** skjuter en raket direkt och sedan en till var **150:e millisekund** tills alla tio är iväg. Den sista lämnar plattformen 1,35 sekunder efter den första. Varje salva använder **10 raketer, 1 Power Core och en halv Ancient Control Unit** och startar specialraketernas timer på fem sekunder. Den första salvan laddar en hel Ancient Control Unit. Den andra använder den halva som är kvar, även om du har loggat ut däremellan. En oanvänd halva går förlorad vid säsongens återställning.
+
+Använd **+** och **−** för att välja hur många raketer som bär varje sorts Reinforced Plate. Lämna båda på noll för att skjuta tomma raketer. Varje raket som når horisonten ger lådor med Dark Matter. En lastad raket skickar också en Reinforced Plate av det andra materialet direkt till ditt förråd.
+
+| Last per raket | Det som kommer tillbaka från horisonten |
+| --- | --- |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
+
+Ett exempel: att lasta tre raketer med Orvium Reinforced Plates och fem med Velkonite Reinforced Plates kostar 30 och 50 plåtar. Två raketer flyger tomma. Om alla tio når hålet får du tillbaka 3 Velkonite Reinforced Plates och 5 Orvium Reinforced Plates. En raket som misslyckas eller som träffar ett skepp förlorar sin last.
 
 ## Skaffa Dark Matter {#dark-matter}
 

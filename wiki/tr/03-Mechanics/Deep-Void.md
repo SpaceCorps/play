@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; fener; fenerler; korku; canavar; işaret fişeği; karanlık; karanlık madde; kayıp keşif ekibi; geçiş; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; kristal; karartma; yerçekimi çukuru; duvar gölgeleri; fısıltılar; kontratlar; gürültü -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; düşen asteroitler; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; fener; fenerler; korku; canavar; işaret fişeği; karanlık; karanlık madde; kayıp keşif ekibi; geçiş; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; kristal; karartma; yerçekimi çukuru; duvar gölgeleri; fısıltılar; kontratlar; gürültü -->
 
 **Deep Void**, Dormant Swamp'ın ötesindeki karanlıktır. İlk haritası **`DV-1` "The Hollow Reach"**, oyunun en büyük haritasıdır ve karanlıktır: yalnızca bir ışığın gösterdiğini görürsün. Her dünya içeri giden yolu Unwakened'ı öldürüp `DS-4`'te bir **Void Gate** inşa ederek açar; sonra anahtar kartı olan biri kapıyı açar ve yakındaki herkes karşıya geçer. İçeride seni hayatta tutan ışıktır: Fenerler ve ortadaki Last Light. Yanında taşıdığın işaret fişekleri yolunu aydınlatır ve güdümlü roketleri senden uzaklaştırır, ama hiçbir şeyi dışarıda tutmaz. Karanlıkta ne kadar uzun kalırsan o kadar çok **Korku** biriktirirsin ve dolu Korku öldürülemeyen bir şeyi çağırır.
 
@@ -13,6 +13,7 @@
 - **Dormant Keycard**'ı olan bir pilot (son [Sinyal](/wiki/03-Mechanics/Signals.md)'in ödülü) kapıyı **5.000 Thulium** karşılığında açar: **120 saniye** sonra halkasının içindeki herkes birlikte **Breach**'e geçer.
 - `DV-1`'de geminin önünde bir koni görürsün. **Gerçek ışık** (yanan Fenerler, Last Light, Breach) Void'in uzaylılarını uzak tutar ve Korkunu azaltır. Bir işaret fişeği gerçek ışık değildir: kimseyi uzak tutmaz, ama Korkun içinde artmaz ve yarı hızla azalır.
 - Deep Void'de ölmek seni üssüne gönderir. Güvenli bölgelerin dışında her yerde PvP vardır. **Üsse dön**, diğer tüm haritalarda güvenli bölge ister (bunun dışında hemen 10 saniyelik bir geri sayım başlar: **İptal** onu durdurur, **Yine de çık** seni doğrudan hangara götürür, gemin de geri sayım bitene kadar haritada kalır ve yok edilebilir); ama Deep Void'de her yerden kullanılabilir: **Oyna** sonra geminizi ayrıldığınız noktaya geri koyar.
+- `DV-1`'in ötesinde [**`DV-2` "Event Horizon"**](#dv-2-event-horizon) vardır: bir kara deliğin kenarında küçük bir madencilik haritası. Kayıp Keşif Ekibi'ni tamamladığında sana açılır.
 
 ## Threshold ve Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Deep Void'in her uzaylısı karanlıkta yalnız bir pilot için tehlikelidir ve 
 - **Void Mite'lar** on ila otuzluk bulutlar hâlinde uçar, çoğunlukla Glow'dadır ve ışığa çekilirler: avlayabilecekleri en parlak pilota (bir işaret fişeği onları hiçbir yere çekmez ve hiçbir şeyden alıkoymaz). Karanlıkta uçmak seni kaybettirir (bir atış ışığını 5 saniyeliğine yeniden yakar), gerçek ışık da öyle; Void'in hiçbir uzaylısı oraya girmez. Geminize değen her Mite kalkanını, kalkan bitince de gövdeni emer; koca bir bulut korumasız bir gemiyi yok eder ve Mite'ların yediği gemi katilsiz ve puansız ölür. Tek başlarına zayıftırlar: büyük bir patlama ya da delici ateş bir bulutu temizler. **Bir patlama onları dağıtır**: aralarında patlayan bir alan roketi (bir Ember, bir Scatter ya da bir N.U.K.E.), eriştiği her Mite'ın 3 saniyeliğine geminizi bırakıp uçup gitmesini sağlar; geri döndüklerinde ısırık ilk, daha zayıf saniyelerinden yeniden başlar. Üzerinizde bir bulut varken kendinize ateşlenirse yine de kendi geminize patlamanın yarısına mal olur. Işığınızın gösterdiği bir bulut 1.500 birimin içine girdiğinde, karanlıkta uçma tuşuyla birlikte bir uyarı bunu size bir kez söyler.
 - **Shade'ler** pilot gibi görünür: gerçek bir geminin görünümü, mini haritada bir nokta ve gürültüden bir isim (`%`, `#`, `@`, `&` ve `?` arasından üç ila altı karakter), ve ışığı açık bir gemi gibi parlarlar. Bir pilotun adı harflerden, rakamlardan ve alt çizgilerden oluşur, asla gürültüden değil: onları böyle ayırt edersin. Bir Shade yaklaştığında ya da seni avladığında ne olduğunu gösterir, bir isabet de onu 20 saniyeliğine herkese gösterir; gerçek ışığa asla girmez. Ona gönderilen davetlere ve özel mesajlara, öyle bir pilot yokmuş gibi cevap verilir. Shade'ler Graveyard'ı ve Hollows'u dolaşır.
 - **Snuffer**'lar Fenerleri yer (yukarıya bak). **Canavar** dolu Korkuya gelir (yukarıya bak).
-- Yeni türlere ait **altı ganimet** vardır: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard ve Void Coordinates. Müzayede'de satılamazlar. Void-Forged tarifleri bunlardan beşini ister (örneğin Flagship Log, Abyssal Drone için); tarifi olmayan tek hatıra eşya Void Coordinates'tir. Bkz. [Kaynaklar](/wiki/06-Items/Resources.md).
+- Yeni türlere ait **altı ganimet** vardır: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard ve Void Coordinates. Müzayede'de satılamazlar. Void-Forged tarifleri bunlardan beşini ister (örneğin Flagship Log, Abyssal Drone için); tarifi olmayan tek hatıra eşya Void Coordinates'tir ve hiçbir portalı açmaz. Bkz. [Kaynaklar](/wiki/06-Items/Resources.md).
 
 Rehberin onlar hakkındaki satırları, senin rehberinde olduğu haliyle:
 
@@ -256,7 +257,7 @@ Static'in kaynağı: **Throat**'ta, yaşayan kristalin arkasında devasa bir kri
 - **{{guide:behaviour.ability:noise.stacks@The Listener}} Gürültüde seni seçebilir.** Aynı anda tek bir pilotu: kısa bir uyarı, sonra ağır bir ışın. Işın, gerçek ışığa, güvenli bir yere ya da gizlenmeye ulaştığında, seninle onun arasına bir duvar koyduğunda, menzilinden çıktığında ya da karanlıkta uçtuğunda kesilir; zaten karanlıkta uçan bir pilot seçilmez. Bir seçimden sonra bir sonrakine kadar birkaç saniye bekler ve seçilen pilot sıfırdan başlar.
 - **Sessizlik onu siler.** Ateş etmeden {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} saniye karanlıkta uçmak Gürültünü siler. Bir mürettebat sırayla gürültü yapar.
 - Gövdesi geniştir: lazerlerinin menzili orta noktasına değil, kenarına kadar sayılır.
-- Ölümünden {{guide:vitals.respawn@The Listener}} sonra geri döner. Kutusu bir kez atılır ve yok edilişinin ödediği pilotlar arasında paylaştırılır; içinde bir **Void Coordinates** vardır. Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 10. adımıdır.
+- Ölümünden {{guide:vitals.respawn@The Listener}} sonra geri döner. Kutusu bir kez atılır ve yok edilişinin ödediği pilotlar arasında paylaştırılır; içinde bir **Void Coordinates** vardır. Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 10. adımıdır; bu adım [`DV-2`](#dv-2-event-horizon) portalını açar.
 
 ### Dormant sürüsünün ziyareti {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ Deep Void'in görev zinciri; her seferinde bir adım ve her biri hayatında bir 
 
 **Void kontratları.** *First Light*'ı teslim aldıktan sonra Void Control her gün üç kontrat daha asar, bütün pilotlar için aynı: biri kolay, biri orta, biri zor, on dörtten seçilir (belli sayıda Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler ya da Deep Mass avlamak, Fenerler yakmak, uzun bir devriye uçuşu yapmak ya da bir Leviathan yok edişine katılmak). Görevler gibi al, yap ve teslim al; bitirmediğin şey gün 00:00 UTC'de dönünce kaybolur. Seri yoktur. Her biri bir adımın dörtte birini öder ve Deep Void'de yapılan iş için teslim, **kendi dünyanın** çarpanıyla ödenir (Alpha ×1, Beta ×2, Gamma ×3): günün üçü, güçlendiriciler öncesi, Alpha'da 1.192.500 Credits ve 8.925 Thulium öder, Beta'da bunun iki katını, Gamma'da üç katını, artı 38 Karanlık Madde. Yalnızca zor kontrat bir Dark Matter Plate ekler. Zor kontratın dört satırından ikisi, Leviathan Hunt ve False Lights, ayrıca bir Void Plate ekler (Açık Artırma’da asla satılmaz).
 
+## DV-2, Event Horizon
+
+Deep Void'in ikinci haritası bir madencilik haritasıdır. Küçük ve aydınlıktır; güney kenarının tamamı bir kara deliğin olay ufkudur. Kuzeyden oraya durmadan asteroitler düşer. Burada karanlık ve Korku yoktur; uzaylı, görev ya da istasyon da yoktur: içeri uçar, kazandıranları kırar ve gövden bitmeden ayrılırsın.
+
+- **Giriş yolu.** Kayıp Keşif Ekibi'nin son adımı olan *Son Kayıt* görevini tamamla. Portal `DV-1`'dedir, Last Light'ın ortasının 900 birim kuzeyinde. Görev tamamlanmadıysa ya da oyunun sürümü eskiyse sıçrama başlamaz ve oyun nedenini söyler. Void Coordinates hiçbir şeyi açmaz: yalnızca görev sayılır.
+- **Dönüş yolu.** Haritanın kuzeyinde, `DV-1`'e giden portala varırsın. Seni istediğin an geri götürür. **Üsse dön**, `DV-1`'deki gibi her yerden kullanılabilir.
+- **Bütün sunucu için tek harita.** Boyutu 16.000 × 9.000 birimdir; Alpha, Beta ve Gamma pilotları onu paylaşır.
+- **Tek güvenli yer.** Portalın çevresindeki 450 birimlik halka güvenlidir: PvP yoktur, çekim yoktur, radyasyon yoktur ve orada sana asteroit çarpmaz. Her güvenli bölgede olduğu gibi ateş etmek korumayı bitirir. Başka her yerde PvP vardır.
+- **Ölüm** seni `DV-1`'deki gibi üssüne gönderir ve bütün yolu baştan gitmen gerekir.
+
+### Ölümcül kenar {#the-deadly-edge}
+
+- **Güney kenarı öldürür.** Ona değen her gemi, gövdesi ve kalkanı ne olursa olsun yok edilir. Mini harita kenarı gösterir.
+- **Çekim**, halkanın dışında her yerde gemini güneye çeker: en kuzeyde saniyede 65 birim, kenara 1.500 birim kala 120, 1.000 birim kala 220 birim. Uçmayan bir gemi sürüklenir, bu yüzden uçmaya devam et.
+- **Dönüşü olmayan noktan**, çekimin hızına eşit olduğu yerdir. Kırmızı bir çizgi onu yerde ve mini haritada gösterir. Gemin ne kadar yavaşsa çizgi o kadar kuzeydedir: standart donanımlı bir Ironclad için kenardan yaklaşık 2.450 birim, bir Wraith için 950, bir Storm için 470. Saniyede 65 birimden yavaş bir gemi burada kuzeye hiç gidemez.
+- **Radyasyon**, halkanın dışında her yerde gövdeni yakar ve kalkanın onu emmez. Dolu bir gövde portalda yaklaşık 7 dakika, kenara 2.700 birim kala 2 dakika, 400 birim kala 9 saniye dayanır. [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) dozu düşürür.
+- **Sürüklenen kaybolur.** Parçalar ve sandıklar da güneye sürüklenir; kenara ulaşan yok olur. Kenara atılan bir N.I.K.E. Dark Matter üretmez: bunu yalnızca `DS-4`'ün [kara deliği](/wiki/03-Mechanics/Black-Hole.md) yapar.
+
+### Düşen asteroitler {#the-falling-asteroids}
+
+Her saniye dört asteroit düşer; her biri yaklaşık 37 saniye boyunca düşer. Neredeyse hepsi, içinde hiçbir şey olmayan gri **Cinder** asteroitleridir. Dört tür kazandırır:
+
+| Asteroit | Kaç saniyede bir düşer |
+| :--- | ---: |
+| Quorvium Boulder | 30 sn |
+| Rich Lode | 40 sn |
+| Prism Cluster | 50 sn |
+| Ancient Husk | 90 sn |
+
+- **Herkes için Gamma'nın sayıları.** Hangi dünyadan olursan ol, gövde ve ödeme [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds)'nınkilerdir. Parçaları kimin alacağını [her asteroitteki kurallar](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks) belirler.
+- **Zamanında kır.** Kenara ulaşan bir asteroit kaybolur. **Rivet III** roketleri olan tek bir pilot, bir Quorvium Boulder'ı zamanında kırabilir. Diğer üçü için bir Rocket Launcher ya da ikinci bir pilot gerekir.
+- **Yolundan çekil.** Gemine çarpan bir asteroit, azami gövdenin %20 kadarını götürür; önce kalkanından düşer. Geminde parçalanır ve kimseye ödeme yapmaz.
+
 ## Bilmekte fayda var {#good-to-know}
 
 - **Yakıt al.** Fenerler için Karanlık Madde ve uzun bir geçiş için boş bir Korku çubuğu. Bir işaret fişeği birkaç saniye aydınlatır ve güdümlü roketleri senden uzaklaştırır, ama hiçbir şeyi uzak tutmaz.
@@ -300,4 +334,5 @@ Deep Void'in görev zinciri; her seferinde bir adım ve her biri hayatında bir 
 - [Uzay haritasında seyahat](/wiki/01-General/Spacemap%20Travel.md): galaksi haritasının Deep Void sayfası.
 - [Başarımlar](/wiki/03-Mechanics/Achievements.md): Fenerci, Haritacı, Ksenolog ve Geçit Ustası.
 - [Dormant sürüsü](/wiki/05-Swarms/Dormant-Swarm.md): Silent Expanse'i ziyaret eden sürü.
-- [Kara delik](/wiki/03-Mechanics/Black-Hole.md): Maw'ın çukurlarının paylaştığı çekim, radyasyon ve ufuk.
+- [Kara delik](/wiki/03-Mechanics/Black-Hole.md): Maw'ın çukurlarının ve `DV-2`'nin güney kenarının paylaştığı çekim, radyasyon ve ufuk.
+- [Asteroit madenciliği](/wiki/03-Mechanics/Asteroid-Mining.md): bir asteroit nasıl kırılır ve parçaları kim alır.

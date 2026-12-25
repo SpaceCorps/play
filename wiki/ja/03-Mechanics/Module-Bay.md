@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: モジュールベイ -->
 # モジュールベイ {#module-bay}
 
@@ -74,7 +74,7 @@ Heartshard は[ダンジョン](/wiki/03-Mechanics/Dungeons.md)や[ソロゲー�
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | 船体 | I（4） | 1.25 | 最大船体 +2% |
 | Shield Block | 船体 | O（4） | 1.25 | シールド容量 +2% |
-| Absorber T | 船体 | T（4） | 1.4 | シールド吸収率 +1% |
+| Absorber T | 船体 | T（4） | 1.4 | シールド自体の吸収率の +1% |
 | Shield Pip | 船体 | 単体（1） | 1.0 | シールド容量 +2% |
 | Focus Lens | 兵器 | L（4） | 1.35 | レーザーダメージ +1.5% |
 | Crit Coil | 兵器 | S（4） | 1.5 | クリティカル率 +1% |

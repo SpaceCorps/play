@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: 서버 -->
 # 서버 {#servers}
 
@@ -28,7 +28,7 @@ SpaceCorps는 세 개의 게임 서버에서 운영됩니다. **Helsinki**(유�
 | 항목 | 지역 서버에서는 |
 | :--- | :--- |
 | 비행, 전투, 전리품, 드론, 펫, 로켓, 핫바 | Helsinki와 같음 |
-| [임무](/wiki/03-Mechanics/Quests.md) | 평소처럼 수락, 추적, 보상 수령이 가능하며, 보상은 Helsinki에서 한 번 지급됨 |
+| [임무](/wiki/03-Mechanics/Quests.md) | 평소처럼 수락, 추적, 보상 수령이 가능하며, 보상은 Helsinki에서 한 번 지급됨. 겨울 미션과 [Void 계약](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition)도 여기서 집계되지만, 보상은 홈 서버에서 받음: **기지로 귀환** 후 ‘플레이’를 누르고 Helsinki를 선택해 그곳의 Mission Control에서 받기 |
 | 사망 | 사망 화면이 Helsinki와 같은 선택지를 제공함 |
 | 채팅 | **전체**는 모든 서버가 공유하는 하나의 채팅이고, **클랜**은 멤버가 어디서 비행하든 클랜에 닿음. 지역, 그룹, 귓속말, 킬 피드, 시스템 줄은 지금 있는 서버에 머묾 ([채팅 채널](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | 그룹 | 같은 서버의 파일럿과 |

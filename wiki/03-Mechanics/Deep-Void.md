@@ -1,6 +1,6 @@
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; call; call back; summon -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; falling asteroids; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; call; call back; summon -->
 
 The **Deep Void** is the dark beyond the Dormant Swamp. Its first map, **`DV-1` "The Hollow Reach"**, is the biggest map in the game, and it is dark: you see only what a light shows. Each world opens its way in by killing the Unwakened and building a **Void Gate** in `DS-4`; a keycard holder then opens the gate and everyone near it crosses. Inside, light keeps you alive: the Lanterns and Last Light in the middle. The flares you carry light your way and pull guided rockets off you, but they keep nothing out. The longer you stay in the dark, the more **Fear** you gather, and full Fear brings something that cannot be killed.
 
@@ -11,6 +11,7 @@ The **Deep Void** is the dark beyond the Dormant Swamp. Its first map, **`DV-1` 
 - A pilot with the **Dormant Keycard** (the last [Signal](/wiki/03-Mechanics/Signals.md)'s reward) opens the gate for **5,000 Thulium**: after **120 seconds** everyone inside its ring crosses to the **Breach**, together.
 - In `DV-1` you see a cone in front of your ship. **True light** (lit Lanterns, Last Light, the Breach) keeps the Void's aliens out and drains your Fear. A flare is not true light: it keeps nothing out, but your Fear stops growing in it and drains at half the speed.
 - Dying in the Deep Void sends you to your base. PvP is on everywhere outside the safe zones. **Return to Base** needs a safe zone on every other map (outside one, a countdown of 10 seconds starts at once: **Cancel** calls it off, **Quit anyway** takes you to the Hangar right away, and your ship stays on the map and can be destroyed until the countdown ends), but on the Deep Void it works from anywhere: **Play** then puts your ship back at the spot you left.
+- Behind `DV-1` lies [**`DV-2` "Event Horizon"**](#dv-2-event-horizon), a small mining map at the edge of a black hole. It opens for you when you complete the Lost Expedition.
 
 ## The Threshold and the Void Gate
 
@@ -198,7 +199,7 @@ Every alien of the Deep Void is a threat to a lone pilot in the dark, and none o
 - **Void Mites** fly in clouds of ten to thirty, mostly in the Glow, and are drawn to light: to the brightest pilot they may hunt (a flare draws them nowhere and holds them off nothing). Running dark loses them (a shot lights you again for 5 seconds), and so does true light, which no Void alien enters. Each Mite that touches your ship drains your shield, and your hull once the shield is gone; a whole cloud kills an unprotected ship, and a ship the Mites eat dies with no killer and no credit. Weak alone: a big blast or penetrating fire clears a cloud. **A blast scatters them**: an area rocket (an Ember, a Scatter or a N.U.K.E.) that bursts among them makes each Mite it reaches let go of your ship and fly off for 3 seconds, and when they come back the bite starts again from its first, weaker seconds. Fired at yourself with a cloud on you it still costs your own ship half of its blast. A warning tells you once, with the key to run dark, when a cloud your light shows comes within 1,500 units.
 - **Shades** look like pilots: a real ship's look, a dot on the minimap and a name of noise (three to six of `%`, `#`, `@`, `&` and `?`), and they shine as a ship with its light on does. A pilot's name is letters, digits and underscores, never noise: that is how you tell them. A Shade shows what it is when you come close or when it hunts you, and a hit shows it to everyone for 20 seconds; it never enters true light. Invitations and private messages to it are answered as if no such pilot were there. Shades haunt the Graveyard and the Hollows.
 - **Snuffers** eat the Lanterns (see above). **The Monster** comes for full Fear (see above).
-- **Six drops** belong to the new kinds: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard and Void Coordinates. They cannot be sold at the Auction. Void-Forged recipes ask for five of them (the Flagship Log, for one, for the Abyssal Drone); only the Void Coordinates is a keepsake with no recipe yet. See [Resources](/wiki/06-Items/Resources.md).
+- **Six drops** belong to the new kinds: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard and Void Coordinates. They cannot be sold at the Auction. Void-Forged recipes ask for five of them (the Flagship Log, for one, for the Abyssal Drone); only the Void Coordinates is a keepsake with no recipe yet, and it opens no gate. See [Resources](/wiki/06-Items/Resources.md).
 
 The guide's lines for them, as your guide has them:
 
@@ -254,7 +255,7 @@ The source of the Static: a huge crystal ear in the **Throat**, behind the livin
 - **At {{guide:behaviour.ability:noise.stacks@The Listener}} Noise it may pick you.** One pilot at a time: a short tell, then a heavy beam. The beam breaks when you reach true light, a safe place or a cloak, put a wall between you and it, fly out of its reach or go dark; a pilot already dark is not picked. After a pick it waits a few seconds before the next, and the pilot it picked starts again at zero.
 - **Quiet clears it.** Running dark for {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} seconds without a shot clears your Noise. A crew takes turns to be loud.
 - Its body is wide: your lasers' range is counted to its edge, not to its middle.
-- It comes back {{guide:vitals.respawn@The Listener}} after its death. Its box is rolled once and shared among the pilots its kill pays; one **Void Coordinates** is in it. Taking part in its kill is step 10 of the Lost Expedition.
+- It comes back {{guide:vitals.respawn@The Listener}} after its death. Its box is rolled once and shared among the pilots its kill pays; one **Void Coordinates** is in it. Taking part in its kill is step 10 of the Lost Expedition, which opens the gate to [`DV-2`](#dv-2-event-horizon).
 
 ### The Dormant Swarm's visit {#the-dormant-swarms-visit}
 
@@ -282,6 +283,39 @@ The Deep Void's quest chain, one step at a time and each once in your life (a wi
 
 **Void contracts.** Once you have claimed *First Light*, Void Control also posts three contracts a day, the same for every pilot: an easy one, a middle one and a hard one, out of fourteen (hunt a number of Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers or Deep Masses, kindle Lanterns, fly a long patrol, or take part in a Leviathan kill). Take, do and claim them like quests; what you have not finished is gone when the day rolls at 00:00 UTC. There are no streaks. Each pays a quarter of a step, and a claim for work done in the Deep Void is paid by **your own world's** multiplier (Alpha ×1, Beta ×2, Gamma ×3): the day's three pay, before boosts, 1,192,500 Credits and 8,925 Thulium in Alpha, twice that in Beta and three times that in Gamma, plus 38 Dark Matter. The hard contract alone adds one Dark Matter Plate. Two of the hard contract's four rows, Leviathan Hunt and False Lights, add one Void Plate as well (never sold on the Auction).
 
+## DV-2, Event Horizon
+
+The second map of the Deep Void is a mining map. It is small and bright, and its whole south edge is the event horizon of a black hole. Asteroids fall into it from the north all the time. There is no darkness and no Fear here, and there are no aliens, missions or stations: you fly in, break what pays, and leave before your hull runs out.
+
+- **The way in.** Complete *The Last Log*, the last step of the Lost Expedition. The gate is on `DV-1`, 900 units north of the middle of Last Light. Without the mission, or with an older version of the game, the jump does not start and the game tells you why. The Void Coordinates open nothing: only the mission counts.
+- **The way back.** You arrive at the gate to `DV-1`, in the north of the map. It takes you back at any time. **Return to Base** works from anywhere, as on `DV-1`.
+- **One map for the whole server.** It measures 16,000 × 9,000 units, and the pilots of Alpha, Beta and Gamma share it.
+- **One safe place.** The ring of 450 units round the gate is safe: no PvP, no pull, no radiation, and no asteroid hits you there. Firing ends the protection, as in every safe zone. PvP is on everywhere else.
+- **Death** sends you to your base, as on `DV-1`, and you have to make the whole journey again.
+
+### The deadly edge
+
+- **The south edge kills.** Every ship that touches it is destroyed, whatever its hull and shield. The minimap marks the edge.
+- **The pull** draws your ship south everywhere outside the ring: with 65 units a second in the far north, 120 at 1,500 units from the edge and 220 at 1,000. A ship that does not fly is carried along, so keep flying.
+- **Your point of no return** is where the pull equals your speed. A red line shows it on the ground and on the minimap. The slower your ship, the farther north the line lies: about 2,450 units from the edge for a stock Ironclad, 950 for a stock Wraith and 470 for a stock Storm. A ship slower than 65 units a second cannot fly north here at all.
+- **The radiation** burns your hull everywhere outside the ring, and your shield does not soak it. A full hull lasts about 7 minutes at the gate, 2 minutes at 2,700 units from the edge and 9 seconds at 400. [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) lowers the dose.
+- **What drifts is lost.** Chunks and crates drift south too, and what reaches the edge is gone. A N.I.K.E. fired into the edge makes no Dark Matter: only the [black hole](/wiki/03-Mechanics/Black-Hole.md) of `DS-4` does.
+
+### The falling asteroids
+
+Four asteroids fall every second, each for about 37 seconds. Nearly all of them are grey **Cinders**, which hold nothing. Four kinds pay:
+
+| Asteroid | One falls every |
+| :--- | ---: |
+| Quorvium Boulder | 30 s |
+| Rich Lode | 40 s |
+| Prism Cluster | 50 s |
+| Ancient Husk | 90 s |
+
+- **Gamma's numbers for everyone.** Hull and pay are those of [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds), whatever your world is. Who gets the chunks follows the [rules of every asteroid](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks).
+- **Break it in time.** An asteroid that reaches the edge is lost. One pilot with **Rivet III** rockets can break a Quorvium Boulder in time. The other three need a Rocket Launcher or a second pilot.
+- **Get out of the way.** An asteroid that hits your ship takes 20 % of your maximum hull, from your shield first. It shatters on your ship and pays nobody.
+
 ## Good to know
 
 - **Bring fuel.** Dark Matter for the Lanterns and an empty Fear bar for a long crossing. A flare lights a few seconds and pulls guided rockets off you, but it keeps nothing away.
@@ -298,4 +332,5 @@ The Deep Void's quest chain, one step at a time and each once in your life (a wi
 - [Spacemap Travel](/wiki/01-General/Spacemap%20Travel.md): the galaxy map's Deep Void page.
 - [Achievements](/wiki/03-Mechanics/Achievements.md): Lamplighter, Cartographer, Xenologist and Gatewright.
 - [Dormant Swarm](/wiki/05-Swarms/Dormant-Swarm.md): the swarm that visits the Silent Expanse.
-- [Black Hole](/wiki/03-Mechanics/Black-Hole.md): the pull, the radiation and the horizon that the Maw's sinks share.
+- [Black Hole](/wiki/03-Mechanics/Black-Hole.md): the pull, the radiation and the horizon that the Maw's sinks and the south edge of `DV-2` share.
+- [Asteroid Mining](/wiki/03-Mechanics/Asteroid-Mining.md): how to break an asteroid and who gets its chunks.

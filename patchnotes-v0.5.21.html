@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceCorps 2027 0.5.21 · Patch notes</title>
+<meta name="description" content="SpaceCorps 2027 0.5.21: Opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole, where asteroids fall all the time.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141312">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="SpaceCorps">
+<link rel="canonical" href="https://play.spacecorps.tech/patchnotes-v0.5.21.html">
+<link rel="sitemap" type="application/xml" href="https://play.spacecorps.tech/sitemap.xml">
+<link rel="alternate" type="text/markdown" href="https://play.spacecorps.tech/patchnotes/v0.5.21.md">
+<link rel="alternate" type="application/json" href="https://play.spacecorps.tech/patchnotes.json">
+<link rel="alternate" type="application/rss+xml" title="SpaceCorps 2027 patch notes" href="https://play.spacecorps.tech/patchnotes/feed.xml">
+<link rel="help" href="https://play.spacecorps.tech/llms.txt">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SpaceCorps">
+<meta property="og:title" content="SpaceCorps 2027 0.5.21 · Patch notes">
+<meta property="og:description" content="SpaceCorps 2027 0.5.21: Opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole, where asteroids fall all the time.">
+<meta property="og:url" content="https://play.spacecorps.tech/patchnotes-v0.5.21.html">
+<meta property="og:image" content="https://play.spacecorps.tech/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SpaceCorps 2027 0.5.21 · Patch notes">
+<meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SpaceCorps",
+          "item": "https://spacecorps.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SpaceCorps 2027",
+          "item": "https://play.spacecorps.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Patch Notes",
+          "item": "https://play.spacecorps.tech/patchnotes.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "0.5.21",
+          "item": "https://play.spacecorps.tech/patchnotes-v0.5.21.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://play.spacecorps.tech/patchnotes-v0.5.21.html#webpage",
+      "url": "https://play.spacecorps.tech/patchnotes-v0.5.21.html",
+      "name": "SpaceCorps 2027 0.5.21 Patch Notes",
+      "description": "SpaceCorps 2027 0.5.21: Opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole, where asteroids fall all the time.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "SpaceCorps",
+        "url": "https://spacecorps.github.io/",
+        "logo": "https://play.spacecorps.tech/img/icon-128.png"
+      },
+      "isPartOf": {
+        "@id": "https://play.spacecorps.tech/patchnotes.html#webpage"
+      },
+      "datePublished": "2026-12-25"
+    }
+  ]
+}
+</script>
+<script>
+if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
+  window.location.href = 'patchnotes/v0.5.21.md';
+}
+</script>
+<!-- The releases below are written by the game repository's scripts/release/patchnotes.py at
+     each release (between the patchnotes:list markers), from its docs/releases/v<version>.md;
+     patchnotes.json holds the same, and patchnotes.md is the Markdown mirror. -->
+<script src="i18n.js"></script>
+<script src="app.js" defer></script>
+<!-- patchnotes:head -->
+<style>
+/* patchnotes-site 1: the patch notes page's list of releases and its release pages. Written
+   between the patchnotes:head markers by scripts/release/patchnotes.py from
+   scripts/marketing/patchnotes-site/notes.css in the game repository: edit it there, not on the
+   site. Colours and sizes come from style.css. */
+.note-index { padding: 14px 8px 8px; min-width: 0; }
+.note-index > h2 { font-size: 14px; font-weight: 600; color: var(--text-2); letter-spacing: 0.02em; margin: 0 16px 8px; }
+.note-index-list { list-style: none; margin: 0; padding: 0; }
+.note-index-list > li { border-top: 1px solid var(--separator); }
+.note-index-list > li:first-child { border-top: 0; }
+/* style.css already keeps 72px (scroll-padding-top) clear of the top bar. */
+.note-index-list details[id] { scroll-margin-top: 16px; }
+.note-index-list summary, .note-index-list a.note-row {
+  list-style: none; cursor: pointer; display: grid; grid-template-columns: 14px 4.4em 9.2em minmax(0, 1fr);
+  gap: 2px 12px; align-items: baseline; padding: 11px 16px; border-radius: var(--radius-control);
+  color: var(--text-2); font-size: 14.5px; line-height: 1.45; text-decoration: none;
+}
+.note-index-list summary::-webkit-details-marker { display: none; }
+.note-index-list summary::before { content: ""; width: 7px; height: 7px; justify-self: center; align-self: center; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: rotate(-45deg); transition: transform 150ms ease; }
+.note-index-list details[open] > summary::before { transform: rotate(45deg) translate(-2px, -2px); }
+.note-index-list a.note-row::before { content: "\2191"; justify-self: center; color: var(--text-3); }
+.note-index-list summary:hover, .note-index-list a.note-row:hover { background: rgba(255, 255, 255, 0.04); color: var(--text); }
+.note-index-list details[open] > summary { color: var(--text); }
+/* Once the notes are in, they start with the lead the summary is the first sentence of. */
+.note-index-list details[open][data-state="done"] > summary .note-s { display: none; }
+.note-v { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.note-d { color: var(--text-3); font-size: 13.5px; white-space: nowrap; }
+.note-s { min-width: 0; overflow-wrap: anywhere; }
+.note-old-body { padding: 6px 16px 20px 42px; }
+.note-old-body > a { color: var(--accent); font-weight: 600; font-size: 14.5px; }
+.note-old-body > a:hover { color: var(--accent-hover); }
+.note-old-body .note-lead { font-size: 15.5px; }
+.note-old-body .note-meta { margin-top: 14px; }
+.note-index-list details[data-state="loading"] .note-old-body { opacity: 0.6; transition: opacity 150ms ease; }
+.note-index-list details[data-state="failed"] .note-old-body > a::after { content: " \26A0"; }
+.note-pager { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.note-pager a { color: var(--text-2); }
+.note-pager a:hover { color: var(--text); }
+.note-pager > :nth-child(2) { margin-inline: auto; }
+@media (max-width: 640px) {
+  .note-index { padding: 12px 0 4px; }
+  .note-index-list summary, .note-index-list a.note-row { grid-template-columns: 14px auto minmax(0, 1fr); padding: 12px 16px; }
+  .note-s { grid-column: 2 / -1; }
+  .note-old-body { padding: 4px 16px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .note-index-list summary::before, .note-index-list details[data-state="loading"] .note-old-body { transition: none; }
+}
+</style>
+<!-- /patchnotes:head -->
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./" aria-label="SpaceCorps 2027, back to the top" data-i18n-aria-label="nav.home">
+      <img src="img/icon-128.png" width="28" height="28" alt="">
+      <span class="brand-name">SpaceCorps <span class="brand-year">2027</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections" data-i18n-aria-label="nav.label">
+      <a href="./#screenshots" data-i18n="nav.screenshots">Screenshots</a>
+      <a href="./#features" data-i18n="nav.features">Features</a>
+      <a href="./#download" data-i18n="nav.download">Download</a>
+      <a href="./#help" data-i18n="nav.help">Help</a>
+      <a href="wiki.html" data-i18n="nav.wiki">Wiki</a>
+      <a href="patchnotes.html" aria-current="page" data-i18n="nav.patchnotes">Patch notes</a>
+      <a class="nav-support" href="premium/" data-i18n="nav.support">Support project</a>
+    </nav>
+    <a class="status" href="./#server" data-status="checking" title="Game server status" data-i18n-title="status.title">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text" role="status" aria-live="polite" data-i18n="status.pill.checking">Server</span>
+    </a>
+    <details class="lang" id="lang">
+      <summary class="lang-button" aria-label="Language: English">
+        <svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
+        <span class="lang-name" aria-hidden="true">English</span>
+        <span class="lang-code" aria-hidden="true">EN</span>
+        <svg class="icon lang-chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </summary>
+      <ul class="lang-menu" role="list">
+        <li><a href="?lang=en" hreflang="en" lang="en" aria-current="true">English<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=de" hreflang="de" lang="de">Deutsch<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=es" hreflang="es" lang="es">Español<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=fr" hreflang="fr" lang="fr">Français<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=pt-BR" hreflang="pt-BR" lang="pt-BR">Português (Brasil)<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=sv" hreflang="sv" lang="sv">Svenska<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=ru" hreflang="ru" lang="ru">Русский<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=ja" hreflang="ja" lang="ja">日本語<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=ko" hreflang="ko" lang="ko">한국어<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+        <li><a href="?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">简体中文<svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section notes-page" aria-labelledby="notes-title">
+    <div class="section-head">
+      <h1 id="notes-title" data-i18n="patchnotes.heading">Patch notes</h1>
+    </div>
+    <p class="notes-cta">
+      <a class="btn btn-secondary" href="./#download">
+        <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="patchnotes.download">Download the latest version</span>
+      </a>
+    </p>
+    <div class="notes">
+    <!-- patchnotes:list -->
+    <article class="card note" id="v0.5.21" aria-labelledby="v0.5.21-title">
+      <header class="note-head">
+        <h2 class="note-title" id="v0.5.21-title">0.5.21 <span class="note-badge" data-i18n="patchnotes.latest">Latest</span></h2>
+        <p class="note-meta"><time datetime="2026-12-25" data-date>25 December 2026</time> <span aria-hidden="true">·</span> <a href="https://github.com/SpaceCorps/play/releases/tag/v0.5.21">GitHub</a></p>
+      </header>
+      <p class="note-lead" lang="en">SpaceCorps 2027 0.5.21 opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole, where asteroids fall all the time. The rocket platform in DS-4 now takes reinforced plates, not ore. The HUD Opacity slider is back. On phones, tabs and the Play button are bigger, the menu can show the names of the pages, and Home has your 3D Skylab. You can upgrade an Organic Scanner I that is in your Loadouts.</p>
+      <div class="note-body" lang="en">
+        <p><strong>DV-2 · Event Horizon</strong> (Deep Void)</p>
+        <ul><li>A second map behind DV-1, for mining. It is small and bright: no darkness, no Fear, no aliens, no missions and no stations. Fly in, break what pays, and leave before your hull runs out.</li><li><strong>The way in.</strong> Complete the mission <strong>The Last Log</strong>, the last one of the Lost Expedition. Then fly to the gate on DV-1, 900 units north of the middle of Last Light. The Void Coordinates open nothing, only the mission counts. Once you have done it, the Galaxy Map shows DV-2 by its name.</li><li><strong>The way back.</strong> The gate you arrive at takes you back at any time. Return to Base works from anywhere too, but Play then puts your ship back at the same spot in DV-2. If you are destroyed, you wake up at your base.</li><li><strong>One map for the whole server.</strong> Pilots of Alpha, Beta and Gamma share it. PvP is on everywhere except in the ring of 450 units round the gate. In the ring there is also no pull, no radiation and no asteroid hits, until you fire.</li><li><strong>The south edge destroys every ship that touches it.</strong> Everything is pulled south: 65 units a second in the far north, 120 at 1,500 units from the edge and 220 at 1,000. A red line on the ground and on the minimap shows your ship's point of no return. A faster ship can go farther south.</li><li><strong>Radiation burns your hull</strong> everywhere outside the ring, and your shield does not help. A full hull lasts about 7 minutes just outside the ring, 2 minutes at 2,700 units from the edge and 9 seconds at 400.</li><li><strong>Falling asteroids.</strong> Four fall every second, each for about 37 seconds. Nearly all are grey Cinders, which hold nothing. Four kinds pay: a Quorvium Boulder falls every 30 seconds, a Rich Lode every 40, a Prism Cluster every 50 and an Ancient Husk every 90. Their hull and pay are those of Gamma for everyone.</li><li>With Rivet III rockets, one pilot can break a Quorvium Boulder in time. The other three need a Rocket Launcher or a second pilot.</li><li>An asteroid that hits your ship takes 20% of your maximum hull, from your shield first, and pays nobody. Chunks and crates drift south too and are lost at the edge.</li></ul>
+        <h3>DS-4: the rocket platform (MLRS)</h3>
+        <ul><li><strong>It takes reinforced plates now, not ore.</strong> Load a rocket with 10 Orvium Reinforced Plates and you get 1 Velkonite Reinforced Plate, or with 10 Velkonite Reinforced Plates and you get 1 Orvium Reinforced Plate. The Forgery in your Skylab makes both. A rocket that hits a ship or misfires loses its plates.</li><li>The price of a salvo, the reload time and the Dark Matter do not change.</li><li>If the platform is busy, your press is tried again before you read "MLRS busy. Try again." A salvo that is refused costs nothing.</li><li>The answer to your press now shows as a message on your screen, also when the chat is closed. What your rockets bring back is told in the chat.</li><li><strong>Update before you use it.</strong> A 0.5.20 game still says Orvium and Velkonite, but the platform takes the reinforced plates.</li></ul>
+        <h3>Clan Warden levels</h3>
+        <ul><li>A clan officer now picks the Warden's level, 1 to 10, when summoning it (Clan &gt; Operations, from flight). Compare the levels there first. Levels 11 and 12 stay locked.</li><li><strong>The Warden is hard now, on purpose.</strong> Bring end-game gear: without it even level 1 will likely beat you. Level 1 has about 25 million hull and shield together, level 10 about 265 million, and more with over 15 pilots, up to double with 40.</li><li>Five pilots of your clan must be outside the safe zones on the Warden's map to call it, and again when it arms, or it leaves and that summon is used up. It withdraws 15 minutes after it arms.</li><li><strong>The pay and the loot of the kill follow the level:</strong> 1 to 3 pay like a Warden I, 4 to 6 like a Warden II, 7 to 10 like a Warden III, whatever your clan's tier. Clan points and the line's own reward do not change. <strong>Update first:</strong> a 0.5.20 game cannot summon the Warden any more.</li></ul>
+        <h3>Assembly</h3>
+        <ul><li><strong>Organic Scanner II</strong> is now an upgrade of your Organic Scanner I, like the Rocket Launchers and the Laser Optics. You can upgrade a Scanner I that is in your Loadouts: the game asks once, and your Loadouts get the Scanner II when you collect it.</li><li>You make Scanner II one at a time. As with every upgrade, the double craft chance of Fabrication does not count for it.</li><li><strong>An Auto-craft for Organic Scanner II stops working,</strong> and the game does not tell you. You can remove the rule.</li><li>An item with a padlock no longer counts in a recipe, and the card tells you to take the padlock off. Drones with a padlock are never offered for a Master Drone or an Abyssal Drone.</li></ul>
+        <p><strong>HUD Opacity</strong> (Settings &gt; Interface)</p>
+        <ul><li>The slider is back, from 0% to 100%. It fades the backgrounds of the flight windows, the map and the overlays, so you see more of space.</li><li>Text, icons and bars never fade. The hotbar, the toolbars, buttons, warnings, menus, Settings, Mission Control and the Season Pass stay solid.</li><li>Below about 35%, a window fills in while your pointer is over it. The chat also fills in while you type.</li><li>It starts at 100%, which looks as before. <strong>If you saved a lower value before 0.5.14, it counts again,</strong> so your windows can be see-through after the update. Set the slider to 100% to make them solid.</li></ul>
+        <h3>Phones</h3>
+        <ul><li><strong>Bigger to touch:</strong> the tabs of the pages, the switches inside them, Play, Launch and Log In. Tabs and Play share one row at the top, and the open tab is always in view.</li><li><strong>The menu opens.</strong> A new button at the top of the icon bar shows the list with the names of the pages. A dot on it tells you that something is waiting.</li><li><strong>Home shows your Skylab in 3D,</strong> with the launch and the way home, and a big Play button. Tap to skip the show.</li><li><strong>No empty strip beside the camera.</strong> The background runs to the edge of the screen, and in flight so do the rocket warning, the N.U.K.E. flash, radiation and the darkness of the Deep Void. Damage numbers stand on their ships.</li><li><strong>Android:</strong> at the station, a swipe from the edge of the screen now goes back. When nothing is left to close, the game asks: Log out, Quit or Stay. In flight nothing changes. On an iPhone, Sign out is in the menu.</li></ul>
+        <h3>US East and Singapore servers</h3>
+        <ul><li>A finished Winter mission or Void contract now says <strong>Claim at your station</strong>, with a Return to Base button. Return to base, press Play, choose Helsinki and claim it in Mission Control there. Your reward waits for you.</li><li>The Winter Event ends on 28 December at 12:00 UTC. If you have not claimed a finished Winter mission by then, the game pays it to you.</li></ul>
+        <h3>Mods</h3>
+        <ul><li>Flight displays that hide the top toolbar now have a <strong>Return to Base</strong> button at the top right. It works like the normal one. This is for Ice Vector, Solar Relay, Mint Circuit, Orbit, Pulse, Pink Kitty, Monochrome and Vector, on computers.</li></ul>
+        <p><strong>Clearer texts</strong> (no number changes)</p>
+        <ul><li><strong>Absorber T:</strong> the +5.6% on its card is a share of your shields' own absorbance. On a 50% shield it is +2.8 points. The old text did not say that it is a share.</li><li><strong>Flux Cell and Regen Coil:</strong> the texts now tell you how far several of one kind count together: in full up to 20% of your ship's own base value, and for at most 30%.</li><li>The help card of the Production Queue explains Crafting Queue II and III. The wiki's Dark Matter page now counts Crafting Queue III too: 156 technologies need 6,834 Dark Matter in all.</li><li>The wiki describes DV-2 and the MLRS in all 13 languages.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>When our staff hide a pilot's name, "Hidden pilot" now also shows in replays, the list of live matches, the Arena lobby, invitations and Arcade rooms.</li><li>A hotbar key with Ctrl, Alt and Shift together stays readable.</li><li>Recipe texts, names in the group list and distances fit their space better, also in languages with wide letters.</li><li>When a Lantern lights up around a creature of the Deep Void, the creature keeps moving out of the light.</li><li>The game's log file on computers now notes how a run ended. That helps us find a crash when you send us the file.</li></ul>
+        <h3>If you already play</h3>
+        <ul><li>Update: server and game change together. No change in this release takes an item from you.</li><li>DV-2 needs this update, on every device you play on.</li></ul>
+      </div>
+    </article>
+    <nav class="note-pager" aria-label="Patch notes" data-i18n-aria-label="patchnotes.heading">
+      <a href="patchnotes-v0.5.20.html" rel="prev">← 0.5.20</a>
+      <a href="patchnotes.html" data-i18n="patchnotes.all">All patch notes</a>
+      <span></span>
+    </nav>
+    <!-- /patchnotes:list -->
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="img/icon-128.png" width="24" height="24" alt="">
+      <span>SpaceCorps © 2026</span>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere" data-i18n-aria-label="footer.label">
+      <a href="https://discord.gg/VjW67tkrTb">Discord</a>
+      <a href="wiki.html" data-i18n="nav.wiki">Wiki</a>
+      <a href="https://github.com/SpaceCorps/play/releases" data-i18n="footer.releases">Releases</a>
+      <a href="https://github.com/SpaceCorps/play/issues" data-i18n="footer.issues">Report a problem</a>
+      <a href="patchnotes.md">patchnotes.md</a>
+      <a href="patchnotes.json">patchnotes.json</a>
+      <a href="https://spacecorps.github.io/">SpaceCorps Hub</a>
+    </nav>
+    <p class="footer-note" data-i18n="footer.note">Built on Space3d. No cookies or trackers. Your language stays on this device. Your game login lasts for this tab.</p>
+  </div>
+</footer>
+<!-- patchnotes:script -->
+<script>
+/* patchnotes-site 1: opens a release of the patch notes page's list in place. Written between the
+   patchnotes:script markers by scripts/release/patchnotes.py from
+   scripts/marketing/patchnotes-site/notes.js in the game repository: edit it there, not on the site.
+   Every release but the newest is a <details id="v0.4.8"> whose notes are not in the page: the
+   first time it opens, its fragment (v0.4.8.part.html) is fetched and put in. The page opened at
+   #v0.4.8 opens and loads that release. Without JavaScript (or when the fetch fails) the link
+   inside the entry opens the release's own page, v0.4.8.html. Where the fragments are comes from
+   the list (data-parts: the folder of the page itself in the patchnotes/ folder, "patchnotes/"
+   on the older layout, whose lists have no such attribute). */
+(function () {
+  'use strict';
+  var list = document.querySelector('.note-index-list');
+  if (!list || !window.fetch) return;
+
+  function load(d) {
+    var state = d.getAttribute('data-state');
+    var body = d.querySelector('.note-old-body');
+    if (!body || state === 'loading' || state === 'done') return Promise.resolve();
+    d.setAttribute('data-state', 'loading');
+    d.setAttribute('aria-busy', 'true');
+    var base = list.getAttribute('data-parts');
+    if (base === null) base = 'patchnotes/';
+    return fetch(base + d.id + '.part.html')
+      .then(function (r) { return r.ok ? r.text() : Promise.reject(new Error(String(r.status))); })
+      .then(function (html) { body.innerHTML = html; d.setAttribute('data-state', 'done'); })
+      .catch(function () { d.setAttribute('data-state', 'failed'); })
+      .then(function () { d.removeAttribute('aria-busy'); });
+  }
+
+  // The site scrolls smoothly; a visitor who followed a link to a release wants to be there.
+  function jump(d) {
+    try { d.scrollIntoView({ behavior: 'instant' }); } catch (e) { d.scrollIntoView(); }
+  }
+
+  function remember(hash) {
+    try { history.replaceState(null, '', hash || location.pathname + location.search); } catch (e) { /* keep the address */ }
+  }
+
+  // A release opened by the visitor is in the address, so that the link can be shared.
+  list.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d || d.tagName !== 'DETAILS' || !d.id) return;
+    if (d.open) {
+      load(d);
+      remember('#' + d.id);
+    } else if (location.hash === '#' + d.id) {
+      remember('');
+    }
+  }, true);
+
+  // The address names a release: open it, load it and scroll to it (again once its notes are in,
+  // unless the visitor has scrolled meanwhile).
+  function follow() {
+    var id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+    var d = id ? document.getElementById(id) : null;
+    if (!d || d.tagName !== 'DETAILS' || !list.contains(d)) return;
+    var moved = false;
+    function stop() { moved = true; }
+    ['wheel', 'touchmove', 'keydown', 'mousedown'].forEach(function (name) { addEventListener(name, stop, { once: true, passive: true }); });
+    d.open = true;
+    jump(d);
+    load(d).then(function () { if (!moved) jump(d); });
+  }
+  addEventListener('hashchange', follow);
+  follow();
+
+  // An entry that is open in the page (a newest release too long to be in the page itself).
+  Array.prototype.forEach.call(list.querySelectorAll('details[open][id]'), load);
+})();
+</script>
+<!-- /patchnotes:script -->
+</body>
+</html>

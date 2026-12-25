@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Baie de modules -->
 # Baie de modules {#module-bay}
 
@@ -74,7 +74,7 @@ Il y a quatre sortes de modules : **Coque**, **Arme**, **Propulseur** et **Rela
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Coque | I (4) | 1,25 | +2 % de coque maximale |
 | Shield Block | Coque | O (4) | 1,25 | +2 % de capacité de bouclier |
-| Absorber T | Coque | T (4) | 1,4 | +1 % d’absorption du bouclier |
+| Absorber T | Coque | T (4) | 1,4 | +1 % de l’absorption propre des boucliers |
 | Shield Pip | Coque | Simple (1) | 1,0 | +2 % de capacité de bouclier |
 | Focus Lens | Arme | L (4) | 1,35 | +1,5 % de dégâts laser |
 | Crit Coil | Arme | S (4) | 1,5 | +1 % de chance de critique |

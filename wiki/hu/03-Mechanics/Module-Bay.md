@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Modultér -->
 # Modultér {#module-bay}
 
@@ -74,7 +74,7 @@ Négyféle modul van: **Hajótest**, **Fegyver**, **Hajtómű** és **Relé**. M
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Hajótest | I (4) | 1,25 | +2 % legnagyobb hajótest |
 | Shield Block | Hajótest | O (4) | 1,25 | +2 % pajzskapacitás |
-| Absorber T | Hajótest | T (4) | 1,4 | +1 % pajzselnyelés |
+| Absorber T | Hajótest | T (4) | 1,4 | a pajzsok saját elnyelésének +1 %-a |
 | Shield Pip | Hajótest | Egyes (1) | 1,0 | +2 % pajzskapacitás |
 | Focus Lens | Fegyver | L (4) | 1,35 | +1,5 % lézersebzés |
 | Crit Coil | Fegyver | S (4) | 1,5 | +1 % kritikus esély |

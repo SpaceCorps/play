@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: 블랙홀 -->
 # 블랙홀 {#the-black-hole}
 
@@ -7,6 +7,8 @@
 위험 섹터 4(`DS-4`, PvP 구역의 중심) 한가운데에는 어둠 속에 블랙홀이 떠 있습니다. 모든 월드(Alpha, Beta, Gamma)에서, 평화 프로토콜 기간을 포함해 시즌의 모든 날에 똑같이 존재합니다. 블랙홀은 너무 가까이 다가온 것을 모두 삼키지만, 단 하나는 돌려줍니다. 바로 블랙홀에 N.I.K.E. 로켓을 쏘았을 때 나오는 [Dark Matter](#dark-matter)입니다. 연구에서 플레이트까지의 전체 과정은 [Dark Matter와 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)에 있습니다. 각 시즌의 [우주 초기화](/wiki/03-Mechanics/Wipe-Timeline.md) 72시간 전부터 블랙홀은 원래 크기의 1.8배까지 커집니다([초기화 전의 성장](#growing-before-the-wipe)). 이 문서의 나머지 내용은 모두 평소 크기 기준입니다.
 
 겨울 이벤트 동안 블랙홀은 거대한 눈덩이로 그려집니다. 바뀌는 것은 모습뿐입니다. 인력, 방사선, 고리, 경고, 귀환 불능 지점은 모두 블랙홀 그대로이며 이 페이지에 설명된 것과 같습니다.
+
+Deep Void의 `DV-2`에는 다른 블랙홀이 있습니다. 그 맵의 남쪽 끝 전체가 사건의 지평선입니다. 이 블랙홀처럼 끌어당기고 태우지만, 초기화 전에 커지지 않고 Dark Matter도 만들지 않습니다. [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon)을 참고하세요.
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@
 - 이전 버전의 게임은 블랙홀을 표시하지 않습니다. 그래도 경고와 항로 조정은 받으며, 직접 명령하면 여전히 링 안으로 날아 들어갈 수 있습니다.
 
 드론은 함선과 함께 날아갑니다. 화물은 링 안쪽에는 절대 놓이지 않습니다. 링 안에 떨어질 화물 상자는 링 가장자리에 놓입니다. Dark Matter 상자만 유일한 예외입니다.
+
+## 다연장 로켓 발사기(MLRS) {#mlrs}
+
+**MLRS** 플랫폼은 DS-4 블랙홀에서 정남쪽으로 4,800 유닛, 방사선 링에서 800 유닛 바깥에 있습니다. 미니맵에서 파란 삼각형을 찾으세요. 플랫폼 위의 이름표를 클릭하면 조작 창이 열립니다. 사용하려면 **600 유닛** 안으로 다가가 은폐를 해제하세요.
+
+시즌이 끝날 무렵 블랙홀은 [커지고](#growing-before-the-wipe) 플랫폼은 그 자리에 머뭅니다. 방사선은 초기화 약 **60시간** 전에, 인력은 약 **36시간** 전에 플랫폼에 닿습니다. 그래서 플랫폼에 멈춘 함선은 선체를 잃고, 마지막 하루 반 동안은 블랙홀 쪽으로도 끌려갑니다.
+
+**N.I.K.E. 10발 발사**를 누르면 로켓 한 발이 바로 나가고, 이어서 **150밀리초**마다 한 발씩 열 발이 모두 나갑니다. 마지막 로켓은 첫 로켓보다 1.35초 뒤에 플랫폼을 떠납니다. 한 번의 일제 사격에 **로켓 10발, Power Core 1개, Ancient Control Unit 반 개**가 들고, 5초짜리 특수 로켓 타이머가 시작됩니다. 첫 일제 사격은 Ancient Control Unit 한 개를 통째로 장전합니다. 두 번째는 남은 반 개를 쓰며, 그 사이에 로그아웃했어도 쓸 수 있습니다. 쓰지 않은 반 개는 시즌 초기화 때 사라집니다.
+
+**+**와 **−**로 각 종류의 Reinforced Plate를 실을 로켓 수를 정합니다. 둘 다 0으로 두면 빈 로켓을 쏩니다. 지평선에 닿은 로켓은 한 발마다 Dark Matter 상자를 만듭니다. 플레이트를 실은 로켓은 다른 재료의 Reinforced Plate 1개도 인벤토리로 바로 보내 줍니다.
+
+| 로켓 한 발의 적재물 | 지평선에서 돌아오는 것 |
+| --- | --- |
+| Orvium Reinforced Plate 10개 | Velkonite Reinforced Plate 1개 |
+| Velkonite Reinforced Plate 10개 | Orvium Reinforced Plate 1개 |
+
+예를 들어 세 발에 Orvium Reinforced Plate를, 다섯 발에 Velkonite Reinforced Plate를 실으면 각각 30개와 50개가 듭니다. 두 발은 빈 채로 날아갑니다. 열 발이 모두 블랙홀에 닿으면 Velkonite Reinforced Plate 3개와 Orvium Reinforced Plate 5개를 돌려받습니다. 불발되거나 함선에 맞은 로켓은 실은 것을 잃습니다.
 
 ## Dark Matter 얻기 {#dark-matter}
 

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: 黑洞 -->
 # 黑洞 {#the-black-hole}
 
@@ -7,6 +7,8 @@
 在危险星区 4（`DS-4`，PvP 区域的中心）的正中央，一个黑洞悬在黑暗之中。它在每个世界（Alpha、Beta 和 Gamma）里都一样，赛季的每一天也都一样，和平协议期间同样如此。它会吞噬一切靠得太近的东西，只归还一样东西：向它射入 N.I.K.E. 火箭所换来的 [Dark Matter](#dark-matter)。从研究到板的完整流程见 [Dark Matter 与 Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)。每个赛季[宇宙重置](/wiki/03-Mechanics/Wipe-Timeline.md)前的最后 72 小时，它会长到原来的 1.8 倍（见[重置前会变大](#growing-before-the-wipe)）；本页其余内容都是按它的正常大小来写的。
 
 冬季活动期间，黑洞会被画成一个巨大的雪球。只有外观会变：引力、辐射、圆环、警告和不归点仍是黑洞本身的，与本页所述完全一致。
+
+Deep Void 的 `DV-2` 有自己的黑洞：那张地图的整个南缘就是事件视界。它的吸引和灼烧与这个黑洞一样，但在重置前不会变大，也不会产生 Dark Matter。见 [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon)。
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@
 - 旧版本的游戏不会显示黑洞。它仍然会收到警告和导航，并且仍然可以通过下达指令飞进环内。
 
 无人机随它们的舰船一起飞行。货物绝不会放置在环内：本来会落在环内的货箱，会被放在它的边缘。Dark Matter 货箱是唯一的例外。
+
+## 多管火箭发射系统（MLRS） {#mlrs}
+
+**MLRS** 平台位于 DS-4 黑洞正南 4,800 单位处，在辐射环外 800 单位。在小地图上找它的蓝色三角形。点击平台上方的标签即可打开操作面板。要使用它，请飞到 **600 单位**以内并解除隐形。
+
+赛季末期黑洞会[变大](#growing-before-the-wipe)，而平台仍在原地。辐射在重置前约 **60 小时**到达平台，引力在重置前约 **36 小时**到达，所以停在平台旁的舰船会损失船体，最后一天半里还会被拉向黑洞。
+
+**发射 10 枚 N.I.K.E.** 会立即发射一枚火箭，随后每 **150 毫秒**再发射一枚，直到十枚全部射出。最后一枚在第一枚之后 1.35 秒离开平台。每次齐射消耗 **10 枚火箭、1 个 Power Core 和半个 Ancient Control Unit**，并开始特殊火箭的五秒计时。第一次齐射会装入一整个 Ancient Control Unit。第二次使用剩下的一半，即使你中途退出过游戏也一样。没用掉的一半会在赛季重置时失效。
+
+用 **+** 和 **−** 选择有多少枚火箭携带每种 Reinforced Plate。两项都保持为零就会发射空火箭。每枚到达视界的火箭都会产生 Dark Matter 货箱。装了货的火箭还会把一块另一种材料的 Reinforced Plate 直接送进你的库存。
+
+| 每枚火箭的装载 | 从视界返回的物品 |
+| --- | --- |
+| 10 块 Orvium Reinforced Plate | 1 块 Velkonite Reinforced Plate |
+| 10 块 Velkonite Reinforced Plate | 1 块 Orvium Reinforced Plate |
+
+例如，给三枚火箭装 Orvium Reinforced Plate，给五枚装 Velkonite Reinforced Plate，分别需要 30 块和 50 块。另外两枚空着飞。如果十枚都到达黑洞，你会拿回 3 块 Velkonite Reinforced Plate 和 5 块 Orvium Reinforced Plate。哑火或撞上舰船的火箭会失去它的装载。
 
 ## 获取 Dark Matter {#dark-matter}
 

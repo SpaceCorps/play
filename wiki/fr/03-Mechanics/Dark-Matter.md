@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 59b8612f00176da0 -->
+<!-- wiki-i18n source: 0d9a3361dc8c3592 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter et Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -12,7 +12,7 @@ La **Dark Matter** est la ressource qui se cache derrière le haut de l’arbre 
 ## En une minute {#in-one-minute}
 
 - **La Dark Matter est une ressource, et elle s’appelle simplement Dark Matter partout.** Le trou noir au centre du Secteur dangereux 4 (`DS-4`) la fabrique : chaque roquette N.I.K.E. qui atteint le trou rend de 1 à 3 Dark Matter (2 en moyenne), dans de petites caisses au bord de sa zone.
-- **À quoi elle sert.** 155 technologies du Centre de recherche en demandent, de 5 à 60 chacune et 1 834 en tout, et l’Assemblage la presse pour faire la Dark Matter Plate. Dès le jour 11 de la saison, une [excavatrice géante](/wiki/03-Mechanics/Giant-Excavator.md) en brûle aussi, comme carburant : un réservoir, c’est quelques Dark Matter, et il est perdu si l’excavatrice est détruite. Dans Beta et Gamma, les excavatrices géantes se dressent dès le premier jour de la saison.
+- **À quoi elle sert.** 156 technologies du Centre de recherche en demandent, de 5 à 5 000 chacune et 6 834 en tout (Crafting Queue III en demande 5 000 à elle seule), et l’Assemblage la presse pour faire la Dark Matter Plate. Dès le jour 11 de la saison, une [excavatrice géante](/wiki/03-Mechanics/Giant-Excavator.md) en brûle aussi, comme carburant : un réservoir, c’est quelques Dark Matter, et il est perdu si l’excavatrice est détruite. Dans Beta et Gamma, les excavatrices géantes se dressent dès le premier jour de la saison.
 - **Dans le Centre de recherche**, vous ajoutez de la Dark Matter depuis votre soute (vaisseau posé) avant d’appuyer sur Lancer. La recherche la prend à son début.
 - **Une Dark Matter Plate est un autre objet.** Recherchez d’abord sa recette (le groupe Ressources de l’arbre : 1 jour et 10 Dark Matter), puis fabriquez-la à l’Assemblage avec 5 Dark Matter, une Velkonite Reinforced Plate, une Orvium Reinforced Plate et 250 Thulium.
 - **À quoi sert une plate.** Le dernier palier de chaque chaîne d’amélioration en demande **4** et au moins une Ancient Control Unit : les amps, cellules de bouclier et propulseurs du palier IV, le Heavy Shield Core, l’Engine III, l’Adaptive Core III, le Helios Beam, l’Extra Slots CPU III et le Base CPU II (13 pièces). La Forge en demande 2 pour faire passer un objet de Résonant à Radieux, et 2 de plus de Radieux à Ascendant. Les modules Moteurs, Défense et Radar du Skylab demandent aussi des plaques, pour être construits et améliorés ([Ressources](/wiki/06-Items/Resources.md#dark-matter-plate)).
@@ -27,7 +27,7 @@ La **Dark Matter** est la ressource qui se cache derrière le haut de l’arbre 
 | **Ce que c’est** | Une ressource Épique | Une ressource Mythique |
 | **D’où elle vient** | Le trou noir du secteur dangereux 4, pour les roquettes N.I.K.E. tirées dedans ; un peu de l’Essaim Dormant et des Inert Masses du Dormant Swamp, beaucoup plus du Tesseract du secteur dangereux 4 | L’Assemblage, pressée avec 5 Dark Matter, une Velkonite Reinforced Plate, une Orvium Reinforced Plate et 250 Thulium |
 | **Ce qu’on fait d’abord** | Rechercher la N.I.K.E. (3 h, sans Dark Matter) et en fabriquer | Rechercher la recette de la plate (1 j, 10 Dark Matter) |
-| **À quoi elle sert** | Les coûts de recherche (155 technologies, 1 834 en tout) et la plate | Le dernier palier de chaque chaîne d’amélioration : 4 pour chacune des 13 pièces ; l’amélioration du Master Drone : 10 ; la Forge : 2 pour chacun de ses deux paliers les plus hauts |
+| **À quoi elle sert** | Les coûts de recherche (156 technologies, 6 834 en tout, dont 5 000 pour Crafting Queue III) et la plate | Le dernier palier de chaque chaîne d’amélioration : 4 pour chacune des 13 pièces ; l’amélioration du Master Drone : 10 ; la Forge : 2 pour chacun de ses deux paliers les plus hauts |
 
 ## Comment obtenir de la Dark Matter {#how-to-get-dark-matter}
 
@@ -107,7 +107,8 @@ Les 58 pièces d’un Paragon sont ses 10 lasers, leurs 40 amps et ses 8 emplace
 | Une Dark Matter Plate | 5 | 2,5 |
 | Les deux plates d’une étape de la Forge | 10 | 5 |
 | Les quatre plates d’une pièce du dernier palier | 20 | 10 |
-| Toute technologie qui demande de la Dark Matter | 1 834 | 917 |
+| Rechercher Crafting Queue III | 5 000 | 2 500 |
+| Toute technologie qui demande de la Dark Matter | 6 834 | 3 417 |
 
 Une première amélioration à partir de rien, c’est la recette (10) et deux plates (10) : 20 Dark Matter, environ 10 roquettes N.I.K.E., soit deux fabrications. Un premier ampli de palier IV à partir de rien, c’est la recette de la plate (10), la technologie propre de l’ampli (10) et 4 plates (20) : 40 Dark Matter, environ 20 roquettes N.I.K.E.
 

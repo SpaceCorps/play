@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 59b8612f00176da0 -->
+<!-- wiki-i18n source: 0d9a3361dc8c3592 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter és Dark Matter Plate-ek {#dark-matter-and-dark-matter-plates}
 
@@ -12,7 +12,7 @@ A **Dark Matter** az az erőforrás, amely a technológiafa csúcsa, a Kovácsm�
 ## Egy percben {#in-one-minute}
 
 - **A Dark Matter erőforrás, és mindenhol egyszerűen Dark Matternek hívják.** A Veszélyes szektor 4 (`DS-4`) közepén lévő feketelyuk állítja elő: minden N.I.K.E. rakéta, amely eléri a lyukat, 1–3 Dark Mattert ad vissza (átlagosan 2-t), kis ládákban a zónája szélén.
-- **Mire jó.** A Kutatóközpont 155 technológiája kéri, egyenként 5–60-at, összesen 1 834-et, és a Gyártás ebből sajtolja a Dark Matter Plate-et. A szezon 11. napjától egy [óriás kotrógép](/wiki/03-Mechanics/Giant-Excavator.md) is égeti, üzemanyagként: egy tartály néhány Dark Matter, és elvész, ha a kotrógép megsemmisül. A Betában és a Gammában az óriás kotrógépek a szezon első napjától állnak.
+- **Mire jó.** A Kutatóközpont 156 technológiája kéri, egyenként 5–5 000-at, összesen 6 834-et (a Crafting Queue III egymaga 5 000-et), és a Gyártás ebből sajtolja a Dark Matter Plate-et. A szezon 11. napjától egy [óriás kotrógép](/wiki/03-Mechanics/Giant-Excavator.md) is égeti, üzemanyagként: egy tartály néhány Dark Matter, és elvész, ha a kotrógép megsemmisül. A Betában és a Gammában az óriás kotrógépek a szezon első napjától állnak.
 - **A Kutatóközpontban** a raktérből adsz hozzá Dark Mattert (leszállt hajóval), mielőtt az Indítás gombra nyomnál. A kutatás induláskor elveszi.
 - **A Dark Matter Plate más tárgy.** Előbb kutasd ki a receptjét (a fa Erőforrások csoportja: 1 nap és 10 Dark Matter), aztán gyárts belőle a Gyártásban 5 Dark Matterből, egy Velkonite Reinforced Plate-ből, egy Orvium Reinforced Plate-ből és 250 Thuliumból.
 - **Mire jó egy plate.** Minden fejlesztési lánc utolsó szintje **4-et** kér, és legalább egy Ancient Control Unitot. Ezek a IV. szintű amp-ok, pajzscellák és fúvókák, a Heavy Shield Core, az Engine III, az Adaptive Core III, a Helios Beam, az Extra Slots CPU III és a Base CPU II (13 darab). A Kovácsműhely 2-t kér belőle ahhoz, hogy egy tárgy a Rezonáns fokozatról a Sugárzóra lépjen, és újabb 2-t a Sugárzóról a Felemelkedettre. A Skylab hajtómű-, védelmi és radarmodulja is kér lemezeket az építéshez és a fejlesztéshez ([Erőforrások](/wiki/06-Items/Resources.md#dark-matter-plate)).
@@ -27,7 +27,7 @@ A **Dark Matter** az az erőforrás, amely a technológiafa csúcsa, a Kovácsm�
 | **Mi ez** | Egy Epikus erőforrás | Egy Mitikus erőforrás |
 | **Honnan jön** | A feketelyuk a 4. veszélyes szektorban, a belelőtt N.I.K.E. rakétákért; egy kevés a Dormant-rajtól és a Dormant Swamp Inert Masseitől, sokkal több a 4. veszélyes szektor Tesseractjától | A Gyártás, 5 Dark Matterből, egy Velkonite Reinforced Plate-ből, egy Orvium Reinforced Plate-ből és 250 Thuliumból sajtolva |
 | **Mit teszel előbb** | Kikutatod a N.I.K.E.-t (3 óra, Dark Matter nélkül), és gyártasz belőle | Kikutatod a plate receptjét (1 nap, 10 Dark Matter) |
-| **Mire jó** | A kutatások költsége (155 technológia, összesen 1 834) és a plate | Minden fejlesztési lánc utolsó szintje: 4 a 13 darab mindegyikéhez; a Master Drone fejlesztése: 10; a Kovácsműhely: 2 a két legfelső lépcsője mindegyikéhez |
+| **Mire jó** | A kutatások költsége (156 technológia, összesen 6 834, ebből 5 000 a Crafting Queue III) és a plate | Minden fejlesztési lánc utolsó szintje: 4 a 13 darab mindegyikéhez; a Master Drone fejlesztése: 10; a Kovácsműhely: 2 a két legfelső lépcsője mindegyikéhez |
 
 ## Hogyan szerezz Dark Mattert {#how-to-get-dark-matter}
 
@@ -107,7 +107,8 @@ Egy Paragon 58 darabja a 10 lézere, azok 40 erősítője és a 8 generátor- é
 | Egy Dark Matter Plate | 5 | 2,5 |
 | Egy Kovácsműhely-lépés két plate-je | 10 | 5 |
 | Egy utolsó szintű darab négy plate-je | 20 | 10 |
-| Minden technológia, amely Dark Mattert kér | 1 834 | 917 |
+| A Crafting Queue III kikutatása | 5 000 | 2 500 |
+| Minden technológia, amely Dark Mattert kér | 6 834 | 3 417 |
 
 Egy első fejlesztés a semmiből a recept (10) és két plate (10): 20 Dark Matter, nagyjából 10 N.I.K.E. rakéta, vagyis két gyártás. Egy első IV. szintű erősítő a semmiből a plate receptje (10), az erősítő saját technológiája (10) és 4 plate (20): 40 Dark Matter, nagyjából 20 N.I.K.E. rakéta.
 

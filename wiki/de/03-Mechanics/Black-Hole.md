@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Schwarzes Loch -->
 # Das Schwarze Loch {#the-black-hole}
 
@@ -7,6 +7,8 @@
 Genau in der Mitte von Gefahrensektor 4 (`DS-4`, dem Zentrum der PvP-Zone) hängt ein Schwarzes Loch im Dunkel. Es ist in jeder Welt (Alpha, Beta und Gamma) dasselbe, an jedem Tag der Saison, auch während des Friedensprotokolls. Es nimmt sich, was ihm zu nahe kommt, und gibt nur eines zurück: [Dark Matter](#dark-matter), für eine N.I.K.E.-Rakete, die hineingeschossen wird. Den ganzen Weg, von der Forschung bis zur Plate, beschreibt [Dark Matter und Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). In den letzten 72 Stunden vor dem [Universums-Wipe](/wiki/03-Mechanics/Wipe-Timeline.md) jeder Saison wächst es auf das 1,8-Fache seiner Größe ([Vor dem Wipe wächst es](#growing-before-the-wipe)); alles andere auf dieser Seite gilt für seine normale Größe.
 
 Während des Winter-Events wird das Schwarze Loch als riesiger Schneeball dargestellt. Nur sein Bild ändert sich: Sog, Strahlung, Ringe, Warnungen und der Punkt ohne Wiederkehr sind die des Schwarzen Lochs, genau wie auf dieser Seite beschrieben.
+
+`DV-2` in der Deep Void hat ein eigenes Schwarzes Loch: Der ganze Südrand jener Karte ist ein Ereignishorizont. Es zieht und brennt wie dieses, wächst aber nicht vor dem Wipe und ergibt kein Dark Matter. Siehe [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ Einstellungen helfen, wo das Loch den Rechner stark fordert oder die Augen anstr
 - Eine ältere Version des Spiels zeigt das Schwarze Loch nicht. Sie bekommt trotzdem die Warnungen und die Lenkung und kann per Befehl trotzdem in den Ring fliegen.
 
 Drohnen fliegen mit ihrem Schiff. Fracht wird nie innerhalb des Rings abgelegt: Eine Kiste, die dort landen würde, wird auf seinen Rand gesetzt. Dark-Matter-Kisten sind die einzige Ausnahme.
+
+## Mehrfachraketenwerfer (MLRS) {#mlrs}
+
+Die **MLRS**-Plattform steht 4.800 Einheiten genau südlich des Schwarzen Lochs von DS-4, 800 Einheiten außerhalb des Strahlungsrings. Achte auf ihr blaues Dreieck auf der Minikarte. Klicke auf das Schild über der Plattform, um die Bedienung zu öffnen. Um sie zu benutzen, flieg auf **600 Einheiten** heran und enttarne dich.
+
+Am Ende einer Saison [wächst](#growing-before-the-wipe) das Loch, und die Plattform bleibt, wo sie ist. Die Strahlung erreicht sie etwa **60 Stunden** vor dem Wipe und der Sog etwa **36 Stunden** davor. Ein Schiff, das an der Plattform anhält, verliert dann also Hülle und wird in den letzten anderthalb Tagen auch zum Loch gezogen.
+
+**10 N.I.K.E. abfeuern** schießt sofort eine Rakete ab und dann alle **150 ms** eine weitere, bis alle zehn unterwegs sind. Die letzte verlässt die Plattform 1,35 Sekunden nach der ersten. Jede Salve verbraucht **10 Raketen, 1 Power Core und eine halbe Ancient Control Unit** und startet den Timer für Spezialraketen von fünf Sekunden. Die erste Salve lädt eine ganze Ancient Control Unit. Die zweite verbraucht die übrige Hälfte, auch wenn du dich dazwischen ausgeloggt hast. Eine ungenutzte Hälfte verfällt beim Wipe der Saison.
+
+Mit **+** und **−** wählst du, wie viele Raketen welche Art von Reinforced Plate tragen. Lass beide auf null, um leere Raketen zu schießen. Jede Rakete, die den Horizont erreicht, ergibt Kisten mit Dark Matter. Eine beladene Rakete schickt außerdem eine Reinforced Plate des jeweils anderen Materials direkt in dein Inventar.
+
+| Ladung je Rakete | Zurück vom Horizont |
+| --- | --- |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
+
+Ein Beispiel: Drei Raketen mit Orvium Reinforced Plates und fünf mit Velkonite Reinforced Plates kosten 30 und 50 Platten. Zwei Raketen fliegen leer. Erreichen alle zehn das Loch, bekommst du 3 Velkonite Reinforced Plates und 5 Orvium Reinforced Plates zurück. Eine Rakete, die nicht zündet oder ein Schiff trifft, verliert ihre Ladung.
 
 ## Dark Matter gewinnen {#dark-matter}
 

@@ -26,7 +26,7 @@ If the game closes or the connection is lost, the regional server waits for you 
 | What | On a regional server |
 | :--- | :--- |
 | Flying, fighting, loot, drones, pets, rockets, the hotbar | the same as at Helsinki |
-| [Missions](/wiki/03-Mechanics/Quests.md) | taken, tracked and claimed as usual; a claim is paid at Helsinki, once |
+| [Missions](/wiki/03-Mechanics/Quests.md) | taken, tracked and claimed as usual; a claim is paid at Helsinki, once. Winter missions and [Void contracts](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) count here too, but you claim them on the home server: **Return to Base**, press Play, choose Helsinki, and claim them in Mission Control there |
 | Dying | the death screen offers the same choices as at Helsinki |
 | Chat | **Global** is one chat for all servers and **Clan** reaches your clan wherever its members fly; Local, Group and private messages, the kill feed and the System lines stay on the server you are on ([Chat Channels](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | Groups | with pilots on the same server |

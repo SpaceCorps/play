@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 59b8612f00176da0 -->
+<!-- wiki-i18n source: 0d9a3361dc8c3592 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter y Dark Matter Plates {#dark-matter-and-dark-matter-plates}
 
@@ -12,7 +12,7 @@
 ## En un minuto {#in-one-minute}
 
 - **Dark Matter es un recurso y se llama simplemente Dark Matter en todas partes.** El agujero negro del centro del Sector de peligro 4 (`DS-4`) la produce: cada cohete N.I.K.E. que llega al agujero devuelve de 1 a 3 Dark Matter (2 de media), en cajas pequeñas en el borde de su zona.
-- **Para qué sirve.** 155 tecnologías del Centro de investigación la piden, de 5 a 60 cada una y 1.834 en total, y el Ensamblaje la prensa para hacer la Dark Matter Plate. Desde el día 11 de la temporada una [excavadora gigante](/wiki/03-Mechanics/Giant-Excavator.md) también la quema, como combustible: un depósito son unos pocos Dark Matter, y se pierde si la excavadora es destruida. En Beta y Gamma, las excavadoras gigantes están desde el primer día de la temporada.
+- **Para qué sirve.** 156 tecnologías del Centro de investigación la piden, de 5 a 5.000 cada una y 6.834 en total (solo Crafting Queue III pide 5.000), y el Ensamblaje la prensa para hacer la Dark Matter Plate. Desde el día 11 de la temporada una [excavadora gigante](/wiki/03-Mechanics/Giant-Excavator.md) también la quema, como combustible: un depósito son unos pocos Dark Matter, y se pierde si la excavadora es destruida. En Beta y Gamma, las excavadoras gigantes están desde el primer día de la temporada.
 - **En el Centro de investigación** añades Dark Matter desde tu bodega (con la nave aterrizada) antes de pulsar Iniciar. La investigación la toma al empezar.
 - **Una Dark Matter Plate es otro objeto.** Investiga primero su receta (el grupo Recursos del árbol: 1 día y 10 Dark Matter) y luego fabrícala en el Ensamblaje con 5 Dark Matter, una Velkonite Reinforced Plate, una Orvium Reinforced Plate y 250 Thulium.
 - **Para qué sirve una plate.** El último nivel de cada cadena de mejora pide **4** y al menos una Ancient Control Unit: los amps, las células de escudo y los propulsores del nivel IV, el Heavy Shield Core, el Engine III, el Adaptive Core III, el Helios Beam, el Extra Slots CPU III y el Base CPU II (13 piezas). La Forja pide 2 para subir un objeto de Resonante a Radiante, y otras 2 de Radiante a Ascendido. Los módulos de motores, de defensa y de radar del Skylab también piden placas, para construirse y para mejorarse ([Recursos](/wiki/06-Items/Resources.md#dark-matter-plate)).
@@ -27,7 +27,7 @@
 | **Qué es** | Un recurso Épico | Un recurso Mítico |
 | **De dónde viene** | El agujero negro del sector de peligro 4, por los cohetes N.I.K.E. disparados contra él; un poco del Enjambre Dormant y de las Inert Masses del Dormant Swamp, mucho más del Tesseract del sector de peligro 4 | El Ensamblaje, prensada con 5 Dark Matter, una Velkonite Reinforced Plate, una Orvium Reinforced Plate y 250 Thulium |
 | **Qué haces antes** | Investigar la N.I.K.E. (3 h, sin Dark Matter) y fabricar algunos | Investigar la receta de la plate (1 d, 10 Dark Matter) |
-| **Para qué sirve** | Los costes de investigación (155 tecnologías, 1.834 en total) y la plate | El último nivel de cada cadena de mejora: 4 para cada una de 13 piezas; la mejora del Master Drone: 10; la Forja: 2 para cada uno de sus dos pasos más altos |
+| **Para qué sirve** | Los costes de investigación (156 tecnologías, 6.834 en total, 5.000 de ellas para Crafting Queue III) y la plate | El último nivel de cada cadena de mejora: 4 para cada una de 13 piezas; la mejora del Master Drone: 10; la Forja: 2 para cada uno de sus dos pasos más altos |
 
 ## Cómo conseguir Dark Matter {#how-to-get-dark-matter}
 
@@ -107,7 +107,8 @@ Las 58 piezas de un Paragon son sus 10 láseres, sus 40 amps y sus 8 ranuras de 
 | Una Dark Matter Plate | 5 | 2,5 |
 | Las dos plates de un paso de la Forja | 10 | 5 |
 | Las cuatro plates de una pieza del último nivel | 20 | 10 |
-| Toda tecnología que pide Dark Matter | 1.834 | 917 |
+| Investigar Crafting Queue III | 5.000 | 2.500 |
+| Toda tecnología que pide Dark Matter | 6.834 | 3.417 |
 
 Una primera mejora desde cero es la receta (10) y dos plates (10): 20 Dark Matter, unos 10 cohetes N.I.K.E., es decir, dos fabricaciones. Un primer amp de nivel IV desde cero es la receta de la plate (10), la tecnología propia del amp (10) y 4 plates (20): 40 Dark Matter, unos 20 cohetes N.I.K.E.
 

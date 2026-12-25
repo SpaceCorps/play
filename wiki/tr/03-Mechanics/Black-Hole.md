@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Kara delik -->
 # Kara delik {#the-black-hole}
 
@@ -7,6 +7,8 @@
 Tehlike Sektörü 4’ün (`DS-4`, PvP bölgesinin merkezi) tam ortasında, karanlıkta bir kara delik asılı durur. Her dünyada (Alpha, Beta ve Gamma) ve sezonun her gününde, Barış Protokolü dahil, aynıdır. Fazla yaklaşan her şeyi yutar ve yalnızca tek bir şey geri verir: içine ateşlenen bir N.I.K.E. roketi karşılığında [Dark Matter](#dark-matter). Araştırmadan plakaya kadar tüm yol için bkz. [Dark Matter ve Dark Matter plakaları](/wiki/03-Mechanics/Dark-Matter.md). Her sezonun [evren sıfırlamasından](/wiki/03-Mechanics/Wipe-Timeline.md) önceki son 72 saatte boyutunun 1,8 katına büyür ([Sıfırlamadan önce büyür](#growing-before-the-wipe)); bu sayfadaki diğer her şey normal boyutu içindir.
 
 Kış etkinliği sürerken kara delik dev bir kartopu olarak çizilir. Yalnızca görüntüsü değişir: çekim, radyasyon, halkalar, uyarılar ve dönüşü olmayan nokta kara deliğin kendisininkiyle aynıdır; bu sayfada anlatıldığı gibi.
+
+Deep Void’deki `DV-2` haritasının kendi kara deliği vardır: o haritanın güney kenarının tamamı bir olay ufkudur. Bunun gibi çeker ve yakar, ama sıfırlamadan önce büyümez ve Dark Matter üretmez. Bkz. [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ Delik ağır geldiğinde ya da gözleri yorduğunda ayarlar yardım eder: **Hare
 - Oyunun eski bir sürümü kara deliği göstermez. Uyarıları ve yönlendirmeyi yine alır ve emir vererek halkanın içine yine uçabilir.
 
 Dronlar gemileriyle birlikte uçar. Kargo asla halkanın içine bırakılmaz: oraya düşecek bir kutu kenarına konur. Tek istisna Dark Matter kutularıdır.
+
+## Çok namlulu roketatar (MLRS) {#mlrs}
+
+**MLRS** platformu, DS-4 kara deliğinin 4.800 birim tam güneyinde, radyasyon halkasının 800 birim dışındadır. Mini haritada mavi üçgenini ara. Kontrolleri açmak için platformun üstündeki etikete tıkla. Kullanmak için **600 birim** yakınına uç ve gizlenmeyi kapat.
+
+Sezon sonunda delik [büyür](#growing-before-the-wipe), platform ise olduğu yerde kalır. Radyasyon ona sıfırlamadan yaklaşık **60 saat**, çekim ise yaklaşık **36 saat** önce ulaşır; bu yüzden platformda duran bir gemi gövde kaybeder ve son bir buçuk günde deliğe doğru da çekilir.
+
+**10 N.I.K.E. ateşle** hemen bir roket, sonra on roketin hepsi çıkana kadar her **150 milisaniyede** bir roket daha ateşler. Son roket platformdan ilkinden 1,35 saniye sonra ayrılır. Her salvo **10 roket, 1 Power Core ve yarım Ancient Control Unit** harcar ve özel roketlerin beş saniyelik sayacını başlatır. İlk salvo bütün bir Ancient Control Unit yükler. İkincisi, arada oyundan çıkmış olsan bile kalan yarısını kullanır. Kullanılmayan yarım, sezon sıfırlamasında yok olur.
+
+Her Reinforced Plate türünü kaç roketin taşıyacağını **+** ve **−** ile seç. Boş roket atmak için ikisini de sıfırda bırak. Ufka ulaşan her roket Dark Matter sandıkları üretir. Yüklü bir roket ayrıca diğer malzemeden bir Reinforced Plate’i doğrudan envanterine gönderir.
+
+| Roket başına yük | Ufuktan dönen |
+| --- | --- |
+| 10 Orvium Reinforced Plate | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plate | 1 Orvium Reinforced Plate |
+
+Örneğin üç rokete Orvium Reinforced Plate, beş rokete Velkonite Reinforced Plate yüklemek 30 ve 50 plakaya mal olur. İki roket boş uçar. On roketin hepsi deliğe ulaşırsa 3 Velkonite Reinforced Plate ve 5 Orvium Reinforced Plate geri alırsın. Ateşlenemeyen ya da bir gemiye çarpan roket yükünü kaybeder.
 
 ## Dark Matter elde etme {#dark-matter}
 

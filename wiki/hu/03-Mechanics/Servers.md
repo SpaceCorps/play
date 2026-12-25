@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: Szerverek -->
 # Szerverek {#servers}
 
@@ -28,7 +28,7 @@ Ha a játék bezárul vagy megszakad a kapcsolat, a regionális szerver egy röv
 | Mi | Regionális szerveren |
 | :--- | :--- |
 | Repülés, harc, zsákmány, drónok, kedvencek, rakéták, a gyorssáv | ugyanúgy, mint Helsinkiben |
-| [Küldetések](/wiki/03-Mechanics/Quests.md) | a szokásos módon vállalhatók, követhetők és vehetők át; a jutalmat Helsinkiben fizetik ki, egyszer |
+| [Küldetések](/wiki/03-Mechanics/Quests.md) | a szokásos módon vállalhatók, követhetők és vehetők át; a jutalmat Helsinkiben fizetik ki, egyszer. A téli küldetések és a [Void-szerződések](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) itt is számítanak, de a jutalmukat a fő szerveren veheted át: **Vissza a bázisra**, nyomd meg a „Játék” gombot, válaszd Helsinkit, és vedd át ott, a Küldetésirányításban |
 | Halál | a halálképernyő ugyanazokat a lehetőségeket kínálja, mint Helsinkiben |
 | Chat | a **Globális** egy chat az összes szervernek, a **Klán** pedig eléri a klánodat, bárhol repülnek is a tagjai; a Helyi, a Csoport és a privát üzenetek, a kill feed és a Rendszer-sorok azon a szerveren maradnak, ahol vagy ([Chatcsatornák](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | Csoportok | az ugyanazon a szerveren lévő pilótákkal |

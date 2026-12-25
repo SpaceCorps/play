@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 59b8612f00176da0 -->
+<!-- wiki-i18n source: 0d9a3361dc8c3592 -->
 <!-- wiki-i18n title: Dark Matter -->
 # Dark Matter e Dark Matter Plate {#dark-matter-and-dark-matter-plates}
 
@@ -12,7 +12,7 @@ La **Dark Matter** è la risorsa che sta dietro la cima dell’albero delle tecn
 ## In un minuto {#in-one-minute}
 
 - **La Dark Matter è una risorsa e si chiama semplicemente Dark Matter ovunque.** Il buco nero al centro del Settore pericoloso 4 (`DS-4`) la produce: ogni razzo N.I.K.E. che raggiunge il buco restituisce da 1 a 3 Dark Matter (2 in media), in piccole casse sul bordo della sua zona.
-- **A cosa serve.** 155 tecnologie del Centro ricerche la richiedono, da 5 a 60 ciascuna e 1.834 in tutto, e l’Assemblaggio la pressa nella Dark Matter Plate. Dal giorno 11 della stagione la brucia anche un [escavatore gigante](/wiki/03-Mechanics/Giant-Excavator.md), come carburante: un serbatoio sono poche Dark Matter, e va perso se l’escavatore viene distrutto. In Beta e Gamma gli escavatori giganti sorgono dal primo giorno della stagione.
+- **A cosa serve.** 156 tecnologie del Centro ricerche la richiedono, da 5 a 5.000 ciascuna e 6.834 in tutto (la sola Crafting Queue III ne richiede 5.000), e l’Assemblaggio la pressa nella Dark Matter Plate. Dal giorno 11 della stagione la brucia anche un [escavatore gigante](/wiki/03-Mechanics/Giant-Excavator.md), come carburante: un serbatoio sono poche Dark Matter, e va perso se l’escavatore viene distrutto. In Beta e Gamma gli escavatori giganti sorgono dal primo giorno della stagione.
 - **Nel Centro ricerche** aggiungi Dark Matter dalla tua stiva (con la nave atterrata) prima di premere Avvia. La ricerca la preleva all’inizio.
 - **Una Dark Matter Plate è un oggetto diverso.** Ricerca prima la sua ricetta (il gruppo Risorse dell’albero: 1 giorno e 10 Dark Matter), poi creala all’Assemblaggio con 5 Dark Matter, una Velkonite Reinforced Plate, una Orvium Reinforced Plate e 250 Thulium.
 - **A cosa serve una plate.** L’ultimo tier di ogni catena di potenziamento ne chiede **4** e almeno una Ancient Control Unit: gli amp, le celle di scudo e i propulsori del tier IV, l’Heavy Shield Core, l’Engine III, l’Adaptive Core III, l’Helios Beam, l’Extra Slots CPU III e il Base CPU II (13 pezzi). La Forgia ne chiede 2 per portare un oggetto da Risonante a Radioso, e altre 2 da Radioso a Ascendente. Anche i moduli Motori, Difesa e Radar dello Skylab chiedono piastre, per essere costruiti e migliorati ([Risorse](/wiki/06-Items/Resources.md#dark-matter-plate)).
@@ -27,7 +27,7 @@ La **Dark Matter** è la risorsa che sta dietro la cima dell’albero delle tecn
 | **Cos’è** | Una risorsa Epica | Una risorsa Mitica |
 | **Da dove viene** | Il buco nero nel settore pericoloso 4, per i razzi N.I.K.E. sparati dentro; un poco dallo Sciame Dormant e dalle Inert Mass del Dormant Swamp, molto di più dal Tesseract del settore pericoloso 4 | L’Assemblaggio, pressata con 5 Dark Matter, una Velkonite Reinforced Plate, una Orvium Reinforced Plate e 250 Thulium |
 | **Cosa fai prima** | Ricercare il N.I.K.E. (3 h, senza Dark Matter) e crearne qualcuno | Ricercare la ricetta della plate (1 g, 10 Dark Matter) |
-| **A cosa serve** | I costi di ricerca (155 tecnologie, 1.834 in tutto) e la plate | L’ultimo tier di ogni catena di potenziamento: 4 per ciascuno dei 13 pezzi; il potenziamento del Master Drone: 10; la Forgia: 2 per ciascuno dei suoi due gradini più alti |
+| **A cosa serve** | I costi di ricerca (156 tecnologie, 6.834 in tutto, di cui 5.000 per Crafting Queue III) e la plate | L’ultimo tier di ogni catena di potenziamento: 4 per ciascuno dei 13 pezzi; il potenziamento del Master Drone: 10; la Forgia: 2 per ciascuno dei suoi due gradini più alti |
 
 ## Come ottenere la Dark Matter {#how-to-get-dark-matter}
 
@@ -107,7 +107,8 @@ I 58 pezzi di un Paragon sono i suoi 10 laser, i loro 40 amp e i suoi 8 slot dei
 | Una Dark Matter Plate | 5 | 2,5 |
 | Le due plate di un passaggio della Forgia | 10 | 5 |
 | Le quattro plate di un pezzo dell’ultimo tier | 20 | 10 |
-| Ogni tecnologia che richiede Dark Matter | 1.834 | 917 |
+| Ricercare Crafting Queue III | 5.000 | 2.500 |
+| Ogni tecnologia che richiede Dark Matter | 6.834 | 3.417 |
 
 Un primo potenziamento da zero è la ricetta (10) e due plate (10): 20 Dark Matter, circa 10 razzi N.I.K.E., cioè due creazioni. Un primo amp di tier IV da zero è la ricetta della plate (10), la tecnologia dell’amp stesso (10) e 4 plate (20): 40 Dark Matter, circa 20 razzi N.I.K.E.
 

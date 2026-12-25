@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 32d7a4458cae6a04 -->
+<!-- wiki-i18n source: e47ac2bfd2c3b6af -->
 <!-- wiki-i18n title: Spacemap-resor -->
 # Spacemap-resor {#spacemap-travel}
 
@@ -46,7 +46,7 @@ Galaxkartan nedan visar det kända universums layout i realtid. I spelet är sam
 
 Med en [Jump CPU](/wiki/06-Items/Extras.md#jump-cpu) monterad väljer kartan också ditt mål: tryck på CPU:ns plats i snabbfältet (**JMP**) så öppnas fönstret Stjärnsystem i valläge. De sektorer som CPU:n kan ta dig till lyses upp; din egen sektor och farosektorerna gör det inte. Peka på en upplyst sektor för att läsa priset, klicka på den och bekräfta hoppet när kartan frågar (500 Thulium).
 
-**Deep Void.** Ett reglage högst upp i stjärnsystemets fönster visar de **vanliga** kartorna eller **Deep Voids** kartor. `DV-1` visar `???` tills du har varit där, med en ledtråd om vägen in: Signalerna, din världs Void Gate i `DS-4` och, när du väl har flugit där, hur mycket du har utforskat. Ingen portal på den här kartan leder dit: den enda vägen in är en Void Gate ([Deep Void](/wiki/03-Mechanics/Deep-Void.md)).
+**Deep Void.** Ett reglage högst upp i stjärnsystemets fönster visar de **vanliga** kartorna eller **Deep Voids** kartor. `DV-1` visar `???` tills du har varit där, med en ledtråd om vägen in: Signalerna, din världs Void Gate i `DS-4` och, när du väl har flugit där, hur mycket du har utforskat. Ingen portal på den här kartan leder dit: den enda vägen in är en Void Gate ([Deep Void](/wiki/03-Mechanics/Deep-Void.md)). `DV-2` visar `???` tills du har slutfört *Den sista loggen*, det sista steget i den försvunna expeditionen; dess portal ligger på `DV-1`.
 
 ## Så reser du {#how-to-travel}
 

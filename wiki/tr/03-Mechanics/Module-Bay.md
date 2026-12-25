@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Modül bölmesi -->
 # Modül bölmesi {#module-bay}
 
@@ -74,7 +74,7 @@ Dört tür modül vardır: **Gövde**, **Silah**, **İtici** ve **Röle**. Her m
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Gövde | I (4) | 1,25 | +%2 azami gövde |
 | Shield Block | Gövde | O (4) | 1,25 | +%2 kalkan kapasitesi |
-| Absorber T | Gövde | T (4) | 1,4 | +%1 kalkan emilimi |
+| Absorber T | Gövde | T (4) | 1,4 | kalkanların kendi soğurmasına göre +%1 |
 | Shield Pip | Gövde | Tekli (1) | 1,0 | +%2 kalkan kapasitesi |
 | Focus Lens | Silah | L (4) | 1,35 | +%1,5 lazer hasarı |
 | Crit Coil | Silah | S (4) | 1,5 | +%1 kritik vuruş şansı |

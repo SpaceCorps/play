@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 0ef2d1b428f5e368 -->
+<!-- wiki-i18n source: 54c317e3515d7146 -->
 <!-- wiki-i18n title: Uppdrag -->
 # Uppdrag {#quests}
 
@@ -28,7 +28,7 @@ De flesta uppdrag är inte längre ”förstör så här många av dessa”: de 
 
 
 
-- Öppna **Mission Control** från verktygsfältet inom **1 600 enheter** från en Mission Control-station, eller klicka på bubblan **Mission Control** ovanför stationen (den följer stationen på kartan, så flyg eller zooma ut tills stationen syns). Det finns en station i varje koncerns bassektor `x-1`, inne i dess säkra zon, och en mitt i varje koncerns gränssektor `x-4`, **utan säker zon**: en pilot där kan fortfarande bli attackerad. Den är en liten utpost av en enda ruta, inte basens stad. **Att anta uppdrag och hämta belöningar fungerar bara där.** Flyger du längre bort gör ett fönster du lämnat öppet ingenting: servern avvisar med ”Flyg till en Mission Control-station för att anta uppdrag eller hämta belöningen”. Att **avbryta** och **följa** ett uppdrag fungerar var som helst, och från stationsmenyn, där ditt skepp inte flyger, öppnas Mission Control som förut. Fliken **Vanliga uppdrag** listar dina uppdrag per nivå, fliken **Utmaningar** innehåller [Utmaningslinjen](#challenge-line) och **Slutförda uppdrag** innehåller de som väntar på att du ska hämta deras belöning.
+- Öppna **Mission Control** från verktygsfältet inom **1 600 enheter** från en Mission Control-station, eller klicka på bubblan **Mission Control** ovanför stationen (den följer stationen på kartan, så flyg eller zooma ut tills stationen syns). Det finns en station i varje koncerns bassektor `x-1`, inne i dess säkra zon, och en mitt i varje koncerns gränssektor `x-4`, **utan säker zon**: en pilot där kan fortfarande bli attackerad. Den är en liten utpost av en enda ruta, inte basens stad. **Att anta uppdrag och hämta belöningar fungerar bara där.** Flyger du längre bort gör ett fönster du lämnat öppet ingenting: servern avvisar med ”Flyg till en Mission Control-station för att anta uppdrag eller hämta belöningen”. Att **avbryta** och **följa** ett uppdrag fungerar var som helst. Fliken **Vanliga uppdrag** listar dina uppdrag per nivå, fliken **Utmaningar** innehåller [Utmaningslinjen](#challenge-line) och **Slutförda uppdrag** innehåller de som väntar på att du ska hämta deras belöning.
 - **Anta** ett uppdrag för att starta det. Du kan ha **5 uppdrag igång samtidigt**; [Station-uppdragen](#station-missions) har 3 platser för sig och [Utmaningarna](#challenge-line) 3 till. Uppdraget du antog senast är det du **följer** (ett Station-uppdrag bara när du inte följer något och inget av dina uppdrag är ett som flygning kan föra framåt): det visas i fönstret **Aktiva uppdrag**. En nedskjutning eller en flygning räknas för **ett** nivåuppdrag, först för det följda; [Utmaningarna](#challenge-line) och [signalerna](/wiki/03-Mechanics/Signals.md) deltar inte i det valet, de räknar samma nedskjutning eller flygning **dessutom**, följda eller inte (se [Var det räknas](#where-it-counts)). Välj ett annat med prickarna i fönstrets titelrad.
 - En **bricka** med en siffra sitter på Mission Control-knappen och på flikarna **Vanliga uppdrag** och **Utmaningar** (när du är på en annan flik) så länge ett uppdrag eller en utmaning kan accepteras. Varje nytt kommer med ett meddelande och ett lågmält ljud.
 - **Portlinjen** har en egen flik med 3 platser vid sidan av dina 5 nivåuppdrag, 3 Station-uppdrag och 3 Utmaningar. Den visar hur många som är aktiva (”1 av 3 aktiva”) och listar alla åtta uppdrag; de du ännu inte kan ta visas som låsta förhandsvisningar som anger nivån de öppnas på. Uppdragen på nivå 11 till 14 och Portlinjen kräver spelet från den här uppdateringen: ett äldre spel säger ”Uppdatera spelet för att använda den här funktionen.”
@@ -36,6 +36,7 @@ De flesta uppdrag är inte längre ”förstör så här många av dessa”: de 
 - Ett uppdrag med uppdragsföremål, vistelse eller villkor visar sitt läge live i Aktiva uppdrag: **Ombord** med avståndet till Mission Control, tiden du har stannat, de skrovpoäng du har förlorat (**Skrovskada: 1 240 / 3 000**), **Dö inte**. På uppdragets kort visas samma regler som små märken: **Skrovgräns 3 000 HP**, **Inga dödsfall**, **I ordning** och klockan för ett tidsbegränsat uppdrag.
 - **Överge** ett uppdrag för att släppa det och dess framsteg. Det är tillbaka i listan direkt, och du kan anta det igen. Ett föremål du bar för det är borta.
 - Ett avklarat uppdrag väntar under **Slutförda uppdrag** tills du **hämtar** belöningen. Hämta den när du vill: belöningen går inte ut.
+- På en [regional server](/wiki/03-Mechanics/Servers.md) räknas uppdrag som överallt, och de flesta belöningar hämtar du också där. Ett avklarat **vinteruppdrag** eller [Void-kontrakt](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) hämtas på hemservern: på kortet står **Hämta vid din station** och knappen är **Tillbaka till basen**. Tryck sedan på ”Spela”, välj **Helsinki** och hämta belöningen där i Mission Control. Den väntar på dig.
 - Varje uppdrag kan göras **en gång per pilot**, utom de nivåuppdrag som gjordes om i 0.4.10, som erbjuds en gång till ([se nedan](#reworked-missions)). Dina uppdrag, gjorda och pågående, överlever säsongens wipe, och efteråt kan du [upprepa](#repeating-missions) de avklarade.
 
 ## Nivåer {#levels}
@@ -664,7 +665,7 @@ Tio uppdrag i valfri ordning. Det här är sista steget.
 
 ### Den försvunna expeditionen {#lost-expedition-table}
 
-12 steg i Deep Void, sammanlagt 3 885 000 XP, ett i taget och vart och ett en gång i en pilots liv. Davidski ger de två första vid Breach; Void Control på Last Light ger resten. Varje steg efter Davidskis ger en Dark Matter Plate, och de tre som slutar med att en boss dör ger två.
+12 steg i Deep Void, sammanlagt 3 885 000 XP, ett i taget och vart och ett en gång i en pilots liv. Davidski ger de två första vid Breach; Void Control på Last Light ger resten. Varje steg efter Davidskis ger en Dark Matter Plate, och de tre som slutar med att en boss dör ger två. Det sista steget, Den sista loggen, öppnar portalen till DV-2.
 
 | Steg | Uppdrag | Uppgifter | XP | Krediter | Thulium | Heder | Föremål |
 | :--- | :--- | :--- | --: | --: | --: | --: | :--- |

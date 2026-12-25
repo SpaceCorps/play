@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Modulraum -->
 # Modulraum {#module-bay}
 
@@ -74,7 +74,7 @@ Es gibt vier Arten von Modulen: **Hülle**, **Waffe**, **Antrieb** und **Relais*
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Hülle | I (4) | 1,25 | +2 % maximale Hülle |
 | Shield Block | Hülle | O (4) | 1,25 | +2 % Schildkapazität |
-| Absorber T | Hülle | T (4) | 1,4 | +1 % Schildabsorption |
+| Absorber T | Hülle | T (4) | 1,4 | +1 % der eigenen Absorption der Schilde |
 | Shield Pip | Hülle | Einzeln (1) | 1,0 | +2 % Schildkapazität |
 | Focus Lens | Waffe | L (4) | 1,35 | +1,5 % Laserschaden |
 | Crit Coil | Waffe | S (4) | 1,5 | +1 % kritische Trefferchance |

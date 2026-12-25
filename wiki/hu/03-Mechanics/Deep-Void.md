@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lámpás; lámpások; félelem; szörny; fényrakéta; sötétség; sötét anyag; elveszett expedíció; átkelés; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; kristály; elsötétedés; gravitációs nyelő; falak árnyéka; suttogások; szerződések; lárma -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; hulló aszteroidák; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lámpás; lámpások; félelem; szörny; fényrakéta; sötétség; sötét anyag; elveszett expedíció; átkelés; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; kristály; elsötétedés; gravitációs nyelő; falak árnyéka; suttogások; szerződések; lárma -->
 
 A **Deep Void** a sötétség a Dormant Swampon túl. Első térképe, a **`DV-1` „The Hollow Reach”**, a játék legnagyobb térképe, és sötét: csak azt látod, amit egy fény megmutat. Minden világ úgy nyitja meg az utat, hogy megöli az Unwakenedet, és felépít egy **Void Gate**-et a `DS-4`-ben; ezután egy kulcskártya-tulajdonos kinyitja a kaput, és mindenki átkel, aki a közelében van. Odabent a fény tart életben: a Lámpások és a középen álló Last Light. A magaddal vitt fényrakéták megvilágítják az utadat, és elcsalják rólad az irányított rakétákat, de semmit sem tartanak távol. Minél tovább maradsz a sötétben, annál több **Félelmet** gyűjtesz, és a teli Félelem olyasmit hív elő, amit nem lehet megölni.
 
@@ -13,6 +13,7 @@ A **Deep Void** a sötétség a Dormant Swampon túl. Első térképe, a **`DV-1
 - Egy **Dormant Keycard**-dal rendelkező pilóta (az utolsó [Jel](/wiki/03-Mechanics/Signals.md) jutalma) **5 000 Thuliumért** nyitja ki a kaput: **120 másodperc** után mindenki, aki a gyűrűjén belül van, együtt kel át a **Breachre**.
 - A `DV-1`-ben egy kúpot látsz a hajód előtt. Az **igazi fény** (égő Lámpások, Last Light, a Breach) távol tartja a Void idegenjeit, és csökkenti a Félelmedet. A fényrakéta nem igazi fény: senkit sem tart távol, de a Félelmed nem nő benne, és fele olyan gyorsan csökken.
 - Aki a Deep Voidban hal meg, a bázisára kerül vissza. A biztonságos zónákon kívül mindenhol PvP van. A **Vissza a bázisra** minden más térképen biztonságos zónát kér (azon kívül azonnal elindul egy 10 másodperces visszaszámlálás: a **Mégse** leállítja, a **Kilépés mégis** rögtön a hangárba visz, a hajód pedig a visszaszámlálás végéig a térképen marad, és megsemmisülhet), a Deep Voidban viszont bárhonnan használható: a **Játék** ezután ugyanoda teszi vissza a hajódat, ahol elhagytad.
+- A `DV-1` mögött van a [**`DV-2` „Event Horizon”**](#dv-2-event-horizon), egy kis bányásztérkép egy feketelyuk szélén. Akkor nyílik meg előtted, amikor befejezed az Elveszett Expedíciót.
 
 ## A Threshold és a Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ A Deep Void minden idegene veszélyes egy magányos pilótára a sötétben, és
 - A **Void Mite-ok** tízes–harmincas felhőkben repülnek, többnyire a Glow-ban, és a fény vonzza őket: a legfényesebb pilóta, akire vadászhatnak (a fényrakéta sehová nem vonzza őket, és semmitől nem tartja vissza őket). A sötét repülés elveszíti őket (egy lövés 5 másodpercre újra bekapcsolja a fényed), és az igazi fény is, amelybe a Void idegenei nem lépnek be. Minden Mite, amely hozzáér a hajódhoz, szívja a pajzsodat, és ha a pajzs elfogyott, a hajótestedet is; egy egész felhő elpusztít egy védtelen hajót, és a hajó, amelyet a Mite-ok felfalnak, gyilkos és jóváírás nélkül hal meg. Egyenként gyengék: egy nagy robbanás vagy áthatoló tűz kitisztít egy felhőt. **A robbanás szétszórja őket**: egy területi rakéta (egy Ember, egy Scatter vagy egy N.U.K.E.), amely közöttük robban, minden Mite-ot, amelyet eléri, 3 másodpercre elengedi a hajódat, és az elrepül; amikor visszatérnek, a harapás újra az első, gyengébb másodperceivel indul. Magadra lőve, felhővel a nyakadon, ez is a robbanás felébe kerül a saját hajódnak. Egy figyelmeztetés egyszer szól, a sötétben repülés billentyűjével, ha a fényed által mutatott felhő 1 500 egységen belülre ér.
 - A **Shade-ek** pilótának látszanak: valódi hajó külseje, egy pont a minitérképen és zajnév (a `%`, `#`, `@`, `&` és `?` közül három–hat), és úgy világítanak, mint egy bekapcsolt fényű hajó. Egy pilóta neve betűkből, számjegyekből és alulvonásokból áll, soha nem zajból: ebből ismered fel őket. A Shade megmutatja, mi ő, ha közel kerülsz, vagy ha rád vadászik, egy találat pedig 20 másodpercre mindenkinek megmutatja; soha nem lép be az igazi fénybe. A neki szóló meghívásokra és privát üzenetekre úgy válaszol a játék, mintha nem lenne ilyen pilóta. A Shade-ek a Graveyardot és a Hollowst kísértik.
 - A **Snufferek** megeszik a Lámpásokat (lásd fent). **A Szörny** teli Félelemre jön (lásd fent).
-- **Hat zsákmány** tartozik az új fajokhoz: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard és Void Coordinates. Nem adhatók el az Aukción. A Void-Forged receptek ötöt kérnek belőlük (például a Flagship Logot az Abyssal Drone), csak a Void Coordinates maradt recept nélküli emléktárgy. Lásd: [Nyersanyagok](/wiki/06-Items/Resources.md).
+- **Hat zsákmány** tartozik az új fajokhoz: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard és Void Coordinates. Nem adhatók el az Aukción. A Void-Forged receptek ötöt kérnek belőlük (például a Flagship Logot az Abyssal Drone), csak a Void Coordinates maradt recept nélküli emléktárgy, és semmilyen portált nem nyit meg. Lásd: [Nyersanyagok](/wiki/06-Items/Resources.md).
 
 A kalauz soraik, ahogy a te kalauzodban állnak:
 
@@ -256,7 +257,7 @@ A Static forrása: egy hatalmas kristályfül a **Throat**-ban, az élő kristá
 - **{{guide:behaviour.ability:noise.stacks@The Listener}} Lármánál kiválaszthat.** Egyszerre egy pilótát: egy rövid jelzés, aztán egy nehéz sugár. A sugár megszakad, ha igazi fényt, biztonságos helyet vagy álcát érsz el, fal kerül közéd és közé, kirepülsz a hatótávjából, vagy sötéten repülsz; az már sötéten repülő pilótát nem választja ki. Egy választás után néhány másodpercet vár a következőig, a kiválasztott pilóta pedig nulláról kezdi újra.
 - **A csend törli.** {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} másodpercig sötéten repülni lövés nélkül törli a Lármádat. A legénység felváltva lármázik.
 - A teste széles: a lézereid hatótávját a széléig számítják, nem a közepéig.
-- {{guide:vitals.respawn@The Listener}} múlva tér vissza a halála után. A ládáját egyszer dobják, és elosztják azok közt a pilóták közt, akiknek a lelövése fizet; egy **Void Coordinates** van benne. A lelövésében való részvétel az Elveszett Expedíció 10. lépése.
+- {{guide:vitals.respawn@The Listener}} múlva tér vissza a halála után. A ládáját egyszer dobják, és elosztják azok közt a pilóták közt, akiknek a lelövése fizet; egy **Void Coordinates** van benne. A lelövésében való részvétel az Elveszett Expedíció 10. lépése, amely megnyitja a [`DV-2`](#dv-2-event-horizon) portálját.
 
 ### A Dormant-raj látogatása {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ A Deep Void küldetéslánca, egyszerre egy lépés, és mindegyik egyszer az é
 
 **Void-szerződések.** Ha beváltottad a *First Light*-ot, a Void Control naponta három szerződést is kiír, minden pilótának ugyanazt: egy könnyűt, egy közepeset és egy nehezet, tizennégyből (adott számú Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler vagy Deep Mass levadászása, Lámpások meggyújtása, egy hosszú járőrrepülés, vagy részvétel egy Leviathan-lelövésben). Vedd fel, teljesítsd és váltsd be őket, mint a küldetéseket; ami nincs kész, az eltűnik, amikor a nap 00:00 UTC-kor átfordul. Sorozatok nincsenek. Mindegyik egy lépés negyedét fizeti, és a Deep Voidban végzett munka beváltását a **saját világod** szorzója fizeti (Alpha ×1, Beta ×2, Gamma ×3): a nap három szerződése erősítők nélkül 1 192 500 Creditset és 8 925 Thuliumot fizet Alphában, Betában a duplájának, Gammában a háromszorosának, plusz 38 Sötét Anyagot. Csak a nehéz szerződés ad hozzá egy Dark Matter Plate-et. A nehéz szerződés négy változatából kettő, a Leviathan Hunt és a False Lights, egy Void Plate-et is ad (az Aukción soha nem adható el).
 
+## DV-2, Event Horizon
+
+A Deep Void második térképe bányásztérkép. Kicsi és világos, a teljes déli széle pedig egy feketelyuk eseményhorizontja. Északról folyamatosan aszteroidák hullanak bele. Itt nincs sötétség és nincs Félelem, de idegenek, küldetések és állomások sincsenek: berepülsz, szétlövöd, ami fizet, és elmész, mielőtt elfogy a hajótested.
+
+- **Hogyan juthatsz be.** Teljesítsd *Az utolsó napló* küldetést, az Elveszett Expedíció utolsó lépését. A portál a `DV-1`-en van, 900 egységgel északra Last Light közepétől. A küldetés nélkül vagy a játék régebbi verziójával az ugrás nem indul el, és a játék megmondja, miért. A Void Coordinates semmit sem nyit meg: csak a küldetés számít.
+- **Hogyan juthatsz vissza.** A `DV-1`-re vezető portálnál érkezel meg, a térkép északi részén. Bármikor visszavisz. A **Vissza a bázisra** bárhonnan használható, mint a `DV-1`-en.
+- **Egy térkép az egész szervernek.** 16 000 × 9 000 egység a mérete, és az Alpha, a Beta és a Gamma pilótái közösen használják.
+- **Egyetlen biztonságos hely.** A portál körüli 450 egységes gyűrű biztonságos: nincs PvP, nincs vonzás, nincs sugárzás, és aszteroida sem talál el. Ha lősz, a védelem megszűnik, mint minden biztonságos zónában. Mindenhol máshol PvP van.
+- **A halál** a bázisodra küld, mint a `DV-1`-en, és az egész utat újra meg kell tenned.
+
+### A halálos szél {#the-deadly-edge}
+
+- **A déli szél megöl.** Minden hajó, amely hozzáér, megsemmisül, bármekkora is a hajóteste és a pajzsa. A minitérkép jelöli a szélét.
+- **A vonzás** a gyűrűn kívül mindenhol dél felé húzza a hajódat: a legészakibb részen másodpercenként 65 egységgel, a széltől 1 500 egységre 120, 1 000 egységre 220 egységgel. A nem repülő hajót magával sodorja, ezért ne állj meg.
+- **A nincs visszaút pontod** ott van, ahol a vonzás egyenlő a sebességeddel. Piros vonal mutatja a talajon és a minitérképen. Minél lassabb a hajód, annál északabbra van a vonal: a széltől kb. 2 450 egységre egy alap felszerelésű Ironcladnál, 950 egységre egy Wraithnél és 470 egységre egy Stormnál. A másodpercenként 65 egységnél lassabb hajó itt egyáltalán nem tud észak felé haladni.
+- **A sugárzás** a gyűrűn kívül mindenhol égeti a hajótestedet, és a pajzsod nem fogja fel. A teli hajótest a portálnál kb. 7 percig bírja, a széltől 2 700 egységre 2 percig, 400 egységre 9 másodpercig. A [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) csökkenti az adagot.
+- **Ami sodródik, elveszik.** A darabok és a ládák is dél felé sodródnak, és ami eléri a szélét, az eltűnik. A szélbe lőtt N.I.K.E. nem ad Dark Mattert: azt csak a `DS-4` [feketelyuka](/wiki/03-Mechanics/Black-Hole.md) ad.
+
+### A hulló aszteroidák {#the-falling-asteroids}
+
+Másodpercenként négy aszteroida hullik, mindegyik kb. 37 másodpercig. Szinte mind szürke **Cinder**, amelyben nincs semmi. Négy fajta fizet:
+
+| Aszteroida | Ennyi időnként hullik egy |
+| :--- | ---: |
+| Quorvium Boulder | 30 mp |
+| Rich Lode | 40 mp |
+| Prism Cluster | 50 mp |
+| Ancient Husk | 90 mp |
+
+- **Mindenkinek a Gamma számai járnak.** A hajótest és a fizetség a [Gammáé](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds), bármelyik világból jössz is. Hogy kié a darab, arról a [minden aszteroidára érvényes szabályok](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks) döntenek.
+- **Törd szét időben.** Az az aszteroida, amely eléri a szélét, elveszett. Egy Quorvium Bouldert egyetlen pilóta is szét tud törni időben **Rivet III** rakétákkal. A másik háromhoz Rocket Launcher vagy egy második pilóta kell.
+- **Térj ki előle.** Az az aszteroida, amely eltalálja a hajódat, a maximális hajótested 20%-át veszi el, előbb a pajzsodból. Szétrobban a hajódon, és senkinek sem fizet.
+
 ## Jó tudni {#good-to-know}
 
 - **Vigyél üzemanyagot.** Sötét Anyagot a Lámpásokhoz és üres Félelem-sávot egy hosszú átkeléshez. A fényrakéta néhány másodpercig világít, és elcsalja rólad az irányított rakétákat, de semmit sem tart távol.
@@ -300,4 +334,5 @@ A Deep Void küldetéslánca, egyszerre egy lépés, és mindegyik egyszer az é
 - [Utazás az űrtérképen](/wiki/01-General/Spacemap%20Travel.md): a galaxistérkép Deep Void oldala.
 - [Eredmények](/wiki/03-Mechanics/Achievements.md): Lámpagyújtó, Térképész, Xenológus és Kapuépítő.
 - [Dormant-raj](/wiki/05-Swarms/Dormant-Swarm.md): a raj, amely a Silent Expanse-t látogatja.
-- [Fekete lyuk](/wiki/03-Mechanics/Black-Hole.md): a húzás, a sugárzás és a horizont, amelyen a Maw nyelői osztoznak.
+- [Fekete lyuk](/wiki/03-Mechanics/Black-Hole.md): a húzás, a sugárzás és a horizont, amelyen a Maw nyelői és a `DV-2` déli széle osztoznak.
+- [Aszteroidabányászat](/wiki/03-Mechanics/Asteroid-Mining.md): hogyan törhetsz szét egy aszteroidát, és kié a darab.

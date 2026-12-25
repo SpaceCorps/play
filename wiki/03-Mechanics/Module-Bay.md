@@ -72,7 +72,7 @@ There are four kinds of module: **Hull**, **Weapon**, **Thruster** and **Relay**
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Hull | I (4) | 1.25 | +2 % max hull |
 | Shield Block | Hull | O (4) | 1.25 | +2 % shield capacity |
-| Absorber T | Hull | T (4) | 1.4 | +1 % shield absorbance |
+| Absorber T | Hull | T (4) | 1.4 | +1 % of your shields' own absorbance |
 | Shield Pip | Hull | Single (1) | 1.0 | +2 % shield capacity |
 | Focus Lens | Weapon | L (4) | 1.35 | +1.5 % laser damage |
 | Crit Coil | Weapon | S (4) | 1.5 | +1 % critical chance |

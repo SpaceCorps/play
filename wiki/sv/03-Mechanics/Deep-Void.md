@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lykta; lyktor; rädsla; monstret; lysraket; mörker; mörk materia; den försvunna expeditionen; överfart; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; kristall; blackout; gravitationssänka; väggskuggor; viskningar; kontrakt; oväsen -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; fallande asteroider; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lykta; lyktor; rädsla; monstret; lysraket; mörker; mörk materia; den försvunna expeditionen; överfart; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; kristall; blackout; gravitationssänka; väggskuggor; viskningar; kontrakt; oväsen -->
 
 **Deep Void** är mörkret bortom Dormant Swamp. Dess första karta, **`DV-1` ”The Hollow Reach”**, är spelets största karta, och den är mörk: du ser bara det ett ljus visar. Varje värld öppnar sin väg in genom att döda Unwakened och bygga en **Void Gate** i `DS-4`; sedan öppnar en kortinnehavare porten och alla nära den far över. Där inne håller ljuset dig vid liv: Lyktorna och Last Light i mitten. Lysraketerna du har med dig lyser upp din väg och drar målsökande raketer bort från dig, men håller ingenting borta. Ju längre du stannar i mörkret, desto mer **Rädsla** samlar du på dig, och full Rädsla kallar på något som inte kan dödas.
 
@@ -13,6 +13,7 @@
 - En pilot med **Dormant Keycard** (belöningen för den sista [Signalen](/wiki/03-Mechanics/Signals.md)) öppnar porten för **5 000 Thulium**: efter **120 sekunder** far alla inom dess ring över tillsammans till **Breach**.
 - I `DV-1` ser du en kon framför ditt skepp. **Äkta ljus** (tända Lyktor, Last Light, Breach) håller Voidens utomjordingar borta och sänker din Rädsla. En lysraket är inte äkta ljus: den håller ingen borta, men din Rädsla växer inte i den och sjunker i halva farten.
 - Den som dör i Deep Void skickas till sin bas. PvP gäller överallt utanför de säkra zonerna. **Tillbaka till basen** kräver en säker zon på alla andra kartor (utanför en börjar en nedräkning på 10 sekunder direkt: **Avbryt** stoppar den, **Avsluta ändå** tar dig genast till hangaren, och ditt skepp finns kvar på kartan och kan förstöras tills nedräkningen är slut), men i Deep Void fungerar den var som helst: **Spela** sätter sedan tillbaka ditt skepp på platsen du lämnade.
+- Bakom `DV-1` ligger [**`DV-2` ”Event Horizon”**](#dv-2-event-horizon), en liten brytningskarta vid kanten av ett svart hål. Den öppnas för dig när du slutför den försvunna expeditionen.
 
 ## Threshold och Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Varje utomjording i Deep Void är ett hot mot en ensam pilot i mörkret, och ing
 - **Void Mites** flyger i moln om tio till trettio, mest i Glow, och dras till ljus: till den ljusaste piloten de får jaga (en lysraket drar dem ingenstans och håller dem inte tillbaka). Att flyga mörkt får dem att tappa dig (ett skott tänder ditt ljus igen i 5 sekunder), och det gör äkta ljus också, dit ingen Void-utomjording går in. Varje Mite som rör ditt skepp tömmer din sköld och, när skölden är slut, ditt skrov; ett helt moln förstör ett oskyddat skepp, och ett skepp som Mites äter dör utan mördare och utan poäng. Svaga var för sig: en stor explosion eller genomträngande eld rensar ett moln. **En explosion skingrar dem**: en områdesraket (en Ember, en Scatter eller en N.U.K.E.) som brister bland dem får varje Mite den når att släppa ditt skepp och flyga iväg i 3 sekunder; när de kommer tillbaka börjar bettet om från sina första, svagare sekunder. Avfyrad mot dig själv med ett moln på dig kostar den ändå ditt eget skepp hälften av sin explosion. En varning säger det en enda gång, med tangenten för att flyga mörkt, när ett moln som ditt ljus visar kommer närmare än 1 500 enheter.
 - **Shades** ser ut som piloter: ett riktigt skepps utseende, en prick på minikartan och ett namn av brus (tre till sex av `%`, `#`, `@`, `&` och `?`), och de lyser som ett skepp med ljuset på. En pilots namn består av bokstäver, siffror och understreck, aldrig av brus: så känner du igen dem. En Shade visar vad den är när du kommer nära eller när den jagar dig, och en träff visar den för alla i 20 sekunder; den går aldrig in i äkta ljus. Inbjudningar och privata meddelanden till den besvaras som om ingen sådan pilot fanns. Shades hemsöker Graveyard och Hollows.
 - **Snuffers** äter Lyktorna (se ovan). **Monstret** kommer vid full Rädsla (se ovan).
-- **Sex byten** hör till de nya sorterna: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard och Void Coordinates. De kan inte säljas på Auktionen. Void-Forged-recepten kräver fem av dem (Flagship Log till exempel för Abyssal Drone); bara Void Coordinates är kvar som ett minnesföremål utan recept. Se [Resurser](/wiki/06-Items/Resources.md).
+- **Sex byten** hör till de nya sorterna: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard och Void Coordinates. De kan inte säljas på Auktionen. Void-Forged-recepten kräver fem av dem (Flagship Log till exempel för Abyssal Drone); bara Void Coordinates är kvar som ett minnesföremål utan recept, och de öppnar ingen portal. Se [Resurser](/wiki/06-Items/Resources.md).
 
 Guidens rader om dem, så som din guide har dem:
 
@@ -256,7 +257,7 @@ Källan till Static: ett enormt kristallöra i **Throat**, bakom den levande kri
 - **Vid {{guide:behaviour.ability:noise.stacks@The Listener}} Oväsen kan den välja dig.** En pilot åt gången: en kort förvarning, sedan en tung stråle. Strålen bryts när du når äkta ljus, en säker plats eller ett kamouflage, sätter en vägg mellan dig och den, flyger utom dess räckvidd eller flyger mörkt; en pilot som redan flyger mörkt väljs inte. Efter ett val väntar den några sekunder till nästa, och den valda piloten börjar om från noll.
 - **Tystnad rensar det.** Att flyga mörkt i {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} sekunder utan att skjuta rensar ditt Oväsen. En besättning turas om att vara högljudd.
 - Dess kropp är bred: räckvidden för dina lasrar räknas till dess kant, inte till dess mitt.
-- Den kommer tillbaka {{guide:vitals.respawn@The Listener}} efter sin död. Dess låda slås en gång och delas mellan de piloter dess nedkämpning betalar; en **Void Coordinates** ligger i den. Att delta i dess nedkämpning är steg 10 i den försvunna expeditionen.
+- Den kommer tillbaka {{guide:vitals.respawn@The Listener}} efter sin död. Dess låda slås en gång och delas mellan de piloter dess nedkämpning betalar; en **Void Coordinates** ligger i den. Att delta i dess nedkämpning är steg 10 i den försvunna expeditionen, som öppnar portalen till [`DV-2`](#dv-2-event-horizon).
 
 ### Dormant-svärmens besök {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ Deep Voids uppdragskedja, ett steg i taget och vart och ett en gång i ditt liv 
 
 **Void-kontrakt.** När du har hämtat *First Light* sätter Void Control också upp tre kontrakt om dagen, lika för alla piloter: ett lätt, ett medelsvårt och ett svårt, bland fjorton (jaga ett visst antal Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers eller Deep Masses, tända Lyktor, flyga en lång patrull eller delta i en Leviathan-nedkämpning). Ta, gör och hämta dem som uppdrag; det du inte hunnit klart försvinner när dagen byter klockan 00:00 UTC. Det finns inga serier. Vart och ett betalar en fjärdedel av ett steg, och en hämtning för arbete i Deep Void betalas med **din egen världs** multiplikator (Alpha ×1, Beta ×2, Gamma ×3): dagens tre betalar, före boostar, 1 192 500 Credits och 8 925 Thulium i Alpha, dubbelt så mycket i Beta och tre gånger så mycket i Gamma, plus 38 Mörk materia. Bara det svåra kontraktet lägger till en Dark Matter Plate. Två av det svåra kontraktets fyra rader, Leviathan Hunt och False Lights, lägger också till en Void Plate (säljs aldrig på Auktionen).
 
+## DV-2, Event Horizon
+
+Deep Voids andra karta är en brytningskarta. Den är liten och ljus, och hela dess södra kant är händelsehorisonten hos ett svart hål. Asteroider faller hela tiden in i den från norr. Här finns inget mörker och ingen Rädsla, men inte heller några utomjordingar, uppdrag eller stationer: du flyger in, spränger det som ger lön och ger dig av innan skrovet tar slut.
+
+- **Vägen in.** Slutför *Den sista loggen*, det sista steget i den försvunna expeditionen. Portalen ligger på `DV-1`, 900 enheter norr om mitten av Last Light. Utan uppdraget, eller med en äldre version av spelet, börjar hoppet inte och spelet säger varför. Void Coordinates öppnar ingenting: bara uppdraget räknas.
+- **Vägen tillbaka.** Du kommer fram vid portalen till `DV-1`, i kartans norra del. Den tar dig tillbaka när som helst. **Tillbaka till basen** fungerar var som helst, som på `DV-1`.
+- **En karta för hela servern.** Den mäter 16 000 × 9 000 enheter, och piloterna i Alpha, Beta och Gamma delar den.
+- **En enda säker plats.** Ringen på 450 enheter runt portalen är säker: ingen PvP, ingen dragning, ingen strålning, och ingen asteroid träffar dig där. Om du skjuter upphör skyddet, som i alla säkra zoner. Överallt annars gäller PvP.
+- **Döden** skickar dig till din bas, som på `DV-1`, och du måste göra hela resan igen.
+
+### Den dödliga kanten {#the-deadly-edge}
+
+- **Den södra kanten dödar.** Varje skepp som rör vid den förstörs, vilket skrov och vilken sköld det än har. Minikartan visar kanten.
+- **Dragningen** drar ditt skepp söderut överallt utanför ringen: med 65 enheter i sekunden längst i norr, 120 vid 1 500 enheter från kanten och 220 vid 1 000. Ett skepp som inte flyger förs med, så fortsätt flyga.
+- **Din punkt utan återvändo** är där dragningen är lika stark som din fart. En röd linje visar den på marken och på minikartan. Ju långsammare skeppet är, desto längre norrut ligger linjen: ungefär 2 450 enheter från kanten för en Ironclad med grundutrustning, 950 för en Wraith och 470 för en Storm. Ett skepp som är långsammare än 65 enheter i sekunden kan inte flyga norrut här alls.
+- **Strålningen** bränner ditt skrov överallt utanför ringen, och skölden tar inte emot den. Ett fullt skrov räcker ungefär 7 minuter vid portalen, 2 minuter vid 2 700 enheter från kanten och 9 sekunder vid 400. [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) sänker dosen.
+- **Det som driver går förlorat.** Bitar och lådor driver också söderut, och det som når kanten är borta. En N.I.K.E. som skjuts in i kanten ger ingen Dark Matter: det gör bara det [svarta hålet](/wiki/03-Mechanics/Black-Hole.md) på `DS-4`.
+
+### De fallande asteroiderna {#the-falling-asteroids}
+
+Varje sekund faller fyra asteroider, var och en i ungefär 37 sekunder. Nästan alla är grå **Cinder**, som inte innehåller något. Fyra sorter ger lön:
+
+| Asteroid | En faller var |
+| :--- | ---: |
+| Quorvium Boulder | 30 s |
+| Rich Lode | 40 s |
+| Prism Cluster | 50 s |
+| Ancient Husk | 90 s |
+
+- **Gammas siffror för alla.** Skrov och lön är de som gäller i [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds), vilken värld du än kommer från. Vem som får bitarna följer [reglerna för alla asteroider](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks).
+- **Spräng den i tid.** En asteroid som når kanten är förlorad. En ensam pilot med **Rivet III** hinner spränga en Quorvium Boulder. För de tre andra behövs en Rocket Launcher eller en andra pilot.
+- **Flytta på dig.** En asteroid som träffar ditt skepp tar 20 % av ditt maximala skrov, först från skölden. Den krossas mot skeppet och ger ingen något.
+
 ## Bra att veta {#good-to-know}
 
 - **Ta med bränsle.** Mörk materia till Lyktorna och en tom Rädslestapel för en lång överfart. En lysraket lyser några sekunder och drar målsökande raketer bort från dig, men håller ingenting borta.
@@ -300,4 +334,5 @@ Deep Voids uppdragskedja, ett steg i taget och vart och ett en gång i ditt liv 
 - [Resor på rymdkartan](/wiki/01-General/Spacemap%20Travel.md): galaxkartans sida för Deep Void.
 - [Prestationer](/wiki/03-Mechanics/Achievements.md): Lykttändare, Kartograf, Xenolog och Portbyggare.
 - [Dormant-svärmen](/wiki/05-Swarms/Dormant-Swarm.md): svärmen som besöker Silent Expanse.
-- [Svart hål](/wiki/03-Mechanics/Black-Hole.md): dragningen, strålningen och horisonten som Maws sänkor delar.
+- [Svart hål](/wiki/03-Mechanics/Black-Hole.md): dragningen, strålningen och horisonten som Maws sänkor och den södra kanten av `DV-2` delar.
+- [Asteroidbrytning](/wiki/03-Mechanics/Asteroid-Mining.md): hur du spränger en asteroid och vem som får bitarna.

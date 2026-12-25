@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Buco nero -->
 # Il buco nero {#the-black-hole}
 
@@ -7,6 +7,8 @@
 Esattamente al centro del Settore pericoloso 4 (`DS-4`, il cuore della zona PvP), un buco nero incombe nel buio. È lo stesso in ogni mondo (Alpha, Beta e Gamma), in ogni giorno della stagione, Protocollo di pace compreso. Prende ciò che si avvicina troppo e restituisce una sola cosa: [Dark Matter](#dark-matter), in cambio di un razzo N.I.K.E. lanciato al suo interno. Il percorso completo, dalla ricerca alla plate, è in [Dark Matter e Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md). Nelle ultime 72 ore prima del [reset dell’universo](/wiki/03-Mechanics/Wipe-Timeline.md) di ogni stagione cresce fino a 1,8 volte la sua dimensione ([Crescita prima del reset](#growing-before-the-wipe)); tutto il resto di questa pagina vale per la sua dimensione normale.
 
 Durante l’evento invernale il buco nero è disegnato come una gigantesca palla di neve. Cambia solo il suo aspetto: l’attrazione, le radiazioni, gli anelli, gli avvisi e il punto di non ritorno sono quelli del buco nero, esattamente come descritto in questa pagina.
+
+`DV-2`, nel Deep Void, ha un buco nero tutto suo: l’intero bordo sud di quella mappa è un orizzonte degli eventi. Attira e brucia come questo, ma non cresce prima del reset e non produce Dark Matter. Vedi [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ Le impostazioni aiutano dove il buco pesa sulle prestazioni o affatica la vista:
 - Una versione precedente del gioco non mostra il buco nero. Riceve comunque gli avvisi e la guida, e può comunque entrare nell’anello con un ordine.
 
 I droni volano con la loro nave. Il carico non viene mai lasciato dentro l’anello: una cassa che finirebbe lì viene posata sul suo bordo. Le casse di Dark Matter sono l’unica eccezione.
+
+## Lanciarazzi multiplo (MLRS) {#mlrs}
+
+La piattaforma **MLRS** si trova 4.800 unità esattamente a sud del buco nero di DS-4, 800 unità oltre l’anello di radiazioni. Cerca il suo triangolo blu sulla minimappa. Clicca sull’etichetta sopra la piattaforma per aprire i comandi. Per usarla, avvicinati entro **600 unità** e disattiva l’occultamento.
+
+Alla fine di una stagione il buco [cresce](#growing-before-the-wipe) e la piattaforma resta dov’è. Le radiazioni la raggiungono circa **60 ore** prima del reset e l’attrazione circa **36 ore** prima, quindi una nave che si ferma alla piattaforma perde scafo e, nell’ultimo giorno e mezzo, viene anche attirata verso il buco.
+
+**Lancia 10 N.I.K.E.** lancia subito un razzo, poi un altro ogni **150 ms** finché non sono partiti tutti e dieci. L’ultimo lascia la piattaforma 1,35 secondi dopo il primo. Ogni salva usa **10 razzi, 1 Power Core e mezza Ancient Control Unit** e avvia il timer di cinque secondi dei razzi speciali. La prima salva carica una Ancient Control Unit intera. La seconda usa la metà rimasta, anche se nel frattempo ti sei disconnesso. Una metà non usata scade con il reset della stagione.
+
+Usa **+** e **−** per scegliere quanti razzi portano ciascun tipo di Reinforced Plate. Lascia entrambi a zero per lanciare razzi vuoti. Ogni razzo che raggiunge l’orizzonte produce casse di Dark Matter. Un razzo carico manda anche una Reinforced Plate dell’altro materiale direttamente nel tuo inventario.
+
+| Carico per razzo | Cosa torna dall’orizzonte |
+| --- | --- |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
+
+Per esempio, caricare tre razzi con Orvium Reinforced Plates e cinque con Velkonite Reinforced Plates costa 30 e 50 piastre. Due razzi volano vuoti. Se tutti e dieci raggiungono il buco, ricevi 3 Velkonite Reinforced Plates e 5 Orvium Reinforced Plates. Un razzo che fallisce il lancio o che colpisce una nave perde il suo carico.
 
 ## Ottenere la Dark Matter {#dark-matter}
 

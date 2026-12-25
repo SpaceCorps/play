@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Agujero negro -->
 # El agujero negro {#the-black-hole}
 
@@ -7,6 +7,8 @@
 En el centro exacto del sector de peligro 4 (`DS-4`, el centro de la zona PvP), un agujero negro cuelga en la oscuridad. Es el mismo en todos los mundos (Alpha, Beta y Gamma), todos los días de la temporada, incluido el Protocolo de paz. Se lleva lo que se acerca demasiado y devuelve una sola cosa: [Dark Matter](#dark-matter), por un cohete N.I.K.E. disparado contra él. El camino entero, de la investigación a la plate, está en [Dark Matter y Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). En las últimas 72 horas antes del [reinicio del universo](/wiki/03-Mechanics/Wipe-Timeline.md) de cada temporada crece hasta 1,8 veces su tamaño ([Crecimiento antes del reinicio](#growing-before-the-wipe)); todo lo demás de esta página es su tamaño normal.
 
 Durante el evento de invierno, el agujero negro se dibuja como una bola de nieve gigante. Solo cambia su aspecto: la atracción, la radiación, los anillos, los avisos y el punto de no retorno son los del agujero negro, tal como se describe en esta página.
+
+`DV-2`, en el Deep Void, tiene su propio agujero negro: todo el borde sur de ese mapa es un horizonte de sucesos. Atrae y quema como este, pero no crece antes del reinicio y no produce Dark Matter. Mira [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ La configuración ayuda donde el agujero resulta pesado o cansa la vista: **Redu
 - Una versión más antigua del juego no muestra el agujero negro. Aun así recibe los avisos y la guía, y todavía puede entrar volando en el anillo si se le ordena.
 
 Los drones vuelan con su nave. Nunca se deja carga dentro del anillo: una caja que fuera a caer allí se coloca en su borde. Las cajas de Dark Matter son la única excepción.
+
+## Lanzacohetes múltiple (MLRS) {#mlrs}
+
+La plataforma **MLRS** está 4.800 unidades justo al sur del agujero negro de DS-4, 800 unidades más allá del anillo de radiación. Busca su triángulo azul en el minimapa. Haz clic en la etiqueta sobre la plataforma para abrir los controles. Para usarla, acércate a menos de **600 unidades** y desactiva el camuflaje.
+
+Al final de una temporada el agujero [crece](#growing-before-the-wipe) y la plataforma se queda donde está. La radiación la alcanza unas **60 horas** antes del reinicio y la atracción unas **36 horas** antes, así que una nave que se para en la plataforma pierde casco y, en el último día y medio, también es arrastrada hacia el agujero.
+
+**Disparar 10 N.I.K.E.** lanza un cohete de inmediato y luego otro cada **150 ms** hasta que salen los diez. El último deja la plataforma 1,35 segundos después del primero. Cada salva gasta **10 cohetes, 1 Power Core y media Ancient Control Unit** e inicia el temporizador de cinco segundos de los cohetes especiales. La primera salva carga una Ancient Control Unit entera. La segunda usa la mitad que queda, aunque hayas cerrado sesión entre una y otra. La mitad que no uses caduca con el reinicio de la temporada.
+
+Usa **+** y **−** para elegir cuántos cohetes llevan cada tipo de Reinforced Plate. Deja ambos a cero para lanzar cohetes vacíos. Cada cohete que llega al horizonte produce cajas de Dark Matter. Un cohete cargado también envía una Reinforced Plate del otro material directamente a tu inventario.
+
+| Carga por cohete | Lo que vuelve del horizonte |
+| --- | --- |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
+
+Por ejemplo, cargar tres cohetes con Orvium Reinforced Plates y cinco con Velkonite Reinforced Plates cuesta 30 y 50 placas. Dos cohetes vuelan vacíos. Si los diez llegan al agujero, recibes 3 Velkonite Reinforced Plates y 5 Orvium Reinforced Plates. Un cohete que falla el lanzamiento o que golpea una nave pierde su carga.
 
 ## Obtener Dark Matter {#dark-matter}
 

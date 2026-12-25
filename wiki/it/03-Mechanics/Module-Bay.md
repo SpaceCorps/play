@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Baia moduli -->
 # Baia moduli {#module-bay}
 
@@ -74,7 +74,7 @@ Ci sono quattro tipi di modulo: **Scafo**, **Arma**, **Propulsore** e **Relè**.
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Scafo | I (4) | 1,25 | +2% scafo massimo |
 | Shield Block | Scafo | O (4) | 1,25 | +2% capacità dello scudo |
-| Absorber T | Scafo | T (4) | 1,4 | +1% assorbimento dello scudo |
+| Absorber T | Scafo | T (4) | 1,4 | +1% dell’assorbimento proprio degli scudi |
 | Shield Pip | Scafo | Singola (1) | 1,0 | +2% capacità dello scudo |
 | Focus Lens | Arma | L (4) | 1,35 | +1,5% danno laser |
 | Crit Coil | Arma | S (4) | 1,5 | +1% probabilità di critico |

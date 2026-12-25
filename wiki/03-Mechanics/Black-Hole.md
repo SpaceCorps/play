@@ -4,6 +4,8 @@ In the exact middle of Danger Sector 4 (`DS-4`, the centre of the PvP zone), a b
 
 During the Winter event the black hole is drawn as a giant snowball. Only its picture changes: the pull, the radiation, the rings, the warnings and the point of no return are the black hole's own, exactly as described on this page.
 
+`DV-2` in the Deep Void has a black hole of its own: the whole south edge of that map is an event horizon. It pulls and burns as this one does, but it does not grow before the wipe and makes no Dark Matter. See [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
+
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../img/wiki-img/shots/black-hole-closeup.jpg)
 
@@ -157,14 +159,14 @@ At the end of a season the hole [grows](#growing-before-the-wipe) and the platfo
 
 **Fire 10 N.I.K.E.** fires one rocket immediately, then another every **150 ms** until all ten are away. The last rocket leaves the platform 1.35 seconds after the first. Each salvo uses **10 rockets, 1 Power Core and half an Ancient Control Unit** and starts the five-second special rocket timer. The first salvo loads a whole control unit. The second uses its remaining half, even if you logged out in between. Any unused half expires at the season wipe.
 
-Use **+** and **−** to choose how many rockets carry each ore. Leave both at zero to fire without ore. Each rocket that reaches the horizon still produces Dark Matter crates. A loaded rocket also sends the opposite ore straight to your inventory.
+Use **+** and **−** to choose how many rockets carry each type of reinforced plate. Leave both at zero to fire empty rockets. Each rocket that reaches the horizon produces Dark Matter crates. A loaded rocket also sends one reinforced plate of the opposite material straight to your inventory.
 
-| Payload per rocket | Returned on impact |
+| Payload per rocket | Returned at the horizon |
 | --- | --- |
-| 10 Orvium | 1 Velkonite |
-| 10 Velkonite | 1 Orvium |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
 
-For example, load three rockets with Orvium and five with Velkonite. Two fly empty. If all ten reach the hole, you spend 30 Orvium and 50 Velkonite and get back 3 Velkonite and 5 Orvium. A misfire or a rocket that hits a ship loses its payload.
+For example, loading three rockets with Orvium Reinforced Plates and five with Velkonite Reinforced Plates costs 30 and 50 plates respectively. Two rockets fly empty. If all ten reach the hole, you get back 3 Velkonite Reinforced Plates and 5 Orvium Reinforced Plates. A misfire or a rocket that hits a ship loses its payload.
 
 ## Farming Dark Matter {#dark-matter}
 

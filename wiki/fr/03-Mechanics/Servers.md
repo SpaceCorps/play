@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: Serveurs -->
 # Serveurs {#servers}
 
@@ -28,7 +28,7 @@ Si le jeu se ferme ou si la connexion est perdue, le serveur régional vous atte
 | Quoi | Sur un serveur régional |
 | :--- | :--- |
 | Voler, combattre, butin, drones, familiers, roquettes, la barre rapide | comme à Helsinki |
-| [Missions](/wiki/03-Mechanics/Quests.md) | acceptées, suivies et réclamées comme d’habitude ; une récompense est payée à Helsinki, une seule fois |
+| [Missions](/wiki/03-Mechanics/Quests.md) | acceptées, suivies et réclamées comme d’habitude ; une récompense est payée à Helsinki, une seule fois. Les missions d’hiver et les [contrats du Void](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) comptent aussi ici, mais leur récompense se réclame sur le serveur d’origine : **Retour à la base**, appuyez sur « Jouer », choisissez Helsinki et réclamez-la là-bas dans Mission Control |
 | Mourir | l’écran de mort propose les mêmes choix qu’à Helsinki |
 | Chat | **Global** est un seul chat pour tous les serveurs et **Clan** atteint votre clan où que volent ses membres ; Local, Groupe et les messages privés, le fil des éliminations et les lignes Système restent sur le serveur où vous êtes ([Canaux de chat](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | Groupes | avec les pilotes du même serveur |

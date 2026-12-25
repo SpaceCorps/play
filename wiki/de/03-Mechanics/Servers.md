@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: Server -->
 # Server {#servers}
 
@@ -28,7 +28,7 @@ Wenn das Spiel sich schließt oder die Verbindung abbricht, wartet der Regionals
 | Was | Auf einem Regionalserver |
 | :--- | :--- |
 | Fliegen, Kämpfen, Loot, Drohnen, Haustiere, Raketen, die Schnellleiste | wie in Helsinki |
-| [Missionen](/wiki/03-Mechanics/Quests.md) | werden wie gewohnt angenommen, verfolgt und abgeschlossen; eine Abgabe wird in Helsinki bezahlt, einmal |
+| [Missionen](/wiki/03-Mechanics/Quests.md) | werden wie gewohnt angenommen, verfolgt und abgeschlossen; eine Abgabe wird in Helsinki bezahlt, einmal. Winter-Missionen und [Void-Aufträge](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) zählen hier auch, aber die Belohnung holst du auf dem Heimatserver ab: **Zurück zur Basis**, auf „Spielen“ drücken, Helsinki wählen und sie dort in Mission Control abholen |
 | Sterben | der Todesbildschirm bietet dieselben Möglichkeiten wie in Helsinki |
 | Chat | **Global** ist ein Chat für alle Server, und **Clan** erreicht deinen Clan, wo auch immer seine Mitglieder fliegen; Lokal, Gruppe und Privatnachrichten, der Abschuss-Feed und die Systemzeilen bleiben auf dem Server, auf dem du bist ([Chatkanäle](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | Gruppen | mit Piloten auf demselben Server |

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: fb13dd0a1d304d11 -->
+<!-- wiki-i18n source: 2fd2ae37d0a1a10c -->
 <!-- wiki-i18n title: Modulutrymmet -->
 # Modulutrymmet {#module-bay}
 
@@ -74,7 +74,7 @@ Det finns fyra slags moduler: **Skrov**, **Vapen**, **Drivkraft** och **Relä**.
 | :--- | :--- | :--- | ---: | :--- |
 | Plating Bar | Skrov | I (4) | 1,25 | +2 % maximalt skrov |
 | Shield Block | Skrov | O (4) | 1,25 | +2 % sköldkapacitet |
-| Absorber T | Skrov | T (4) | 1,4 | +1 % sköldabsorption |
+| Absorber T | Skrov | T (4) | 1,4 | +1 % av sköldarnas egen absorption |
 | Shield Pip | Skrov | Enkel (1) | 1,0 | +2 % sköldkapacitet |
 | Focus Lens | Vapen | L (4) | 1,35 | +1,5 % laserskada |
 | Crit Coil | Vapen | S (4) | 1,5 | +1 % chans till kritisk träff |

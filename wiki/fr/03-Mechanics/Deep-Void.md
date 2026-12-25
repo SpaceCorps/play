@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lanterne; lanternes; peur; monstre; fusée éclairante; obscurité; matière noire; expédition perdue; traversée; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; cristal; blackout; puits gravitationnel; ombres des murs; murmures; contrats; bruit -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; astéroïdes qui tombent; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lanterne; lanternes; peur; monstre; fusée éclairante; obscurité; matière noire; expédition perdue; traversée; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; cristal; blackout; puits gravitationnel; ombres des murs; murmures; contrats; bruit -->
 
 Le **Deep Void** est le noir au-delà du Dormant Swamp. Sa première carte, **`DV-1` « The Hollow Reach »**, est la plus grande carte du jeu, et elle est plongée dans le noir : vous ne voyez que ce qu’une lumière montre. Chaque monde s’ouvre le chemin en tuant l’Unwakened et en construisant un **Void Gate** dans `DS-4` ; un porteur de la carte ouvre ensuite la porte, et tous ceux qui sont près d’elle traversent. À l’intérieur, la lumière vous garde en vie : les Lanternes et Last Light au centre. Les fusées éclairantes que vous emportez éclairent votre route et détournent de vous les roquettes guidées, mais ne tiennent rien à l’écart. Plus vous restez dans le noir, plus vous accumulez de **Peur**, et une Peur pleine attire quelque chose qu’on ne peut pas tuer.
 
@@ -13,6 +13,7 @@ Le **Deep Void** est le noir au-delà du Dormant Swamp. Sa première carte, **`D
 - Un pilote qui possède la **Dormant Keycard** (la récompense du dernier [Signal](/wiki/03-Mechanics/Signals.md)) ouvre la porte pour **5 000 Thulium** : après **120 secondes**, tous ceux qui sont dans son anneau traversent ensemble jusqu’au **Breach**.
 - Dans `DV-1`, vous voyez un cône devant votre vaisseau. La **vraie lumière** (Lanternes allumées, Last Light, le Breach) tient les aliens du Void à l’écart et fait baisser votre Peur. Une fusée éclairante n’est pas de la vraie lumière : elle ne tient personne à l’écart, mais votre Peur n’y monte plus et y baisse deux fois plus lentement.
 - Mourir dans le Deep Void vous renvoie à votre base. Le PvP est actif partout hors des zones sûres. **Retour à la base** exige une zone sûre sur toutes les autres cartes (hors d’une zone sûre, un compte à rebours de 10 secondes commence aussitôt, **Annuler** l’arrête et **Quitter quand même** vous amène tout de suite au hangar, votre vaisseau restant sur la carte et pouvant être détruit jusqu’à la fin du compte à rebours), mais dans le Deep Void on peut l’utiliser de n’importe où : **Jouer** remet ensuite votre vaisseau à l’endroit que vous avez quitté.
+- Derrière `DV-1` se trouve [**`DV-2` « Event Horizon »**](#dv-2-event-horizon), une petite carte de minage au bord d’un trou noir. Elle s’ouvre à vous quand vous terminez l’Expédition perdue.
 
 ## Le Threshold et le Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Chaque alien du Deep Void est une menace pour un pilote seul dans le noir, et au
 - Les **Void Mites** volent en nuées de dix à trente, surtout dans le Glow, et sont attirées par la lumière : par le pilote le plus brillant qu’elles peuvent chasser (une fusée éclairante ne les attire nulle part et ne les retient pas). Voler dans le noir leur fait vous perdre (un tir rallume votre lumière pendant 5 secondes), et la vraie lumière aussi, où aucun alien du Void n’entre. Chaque Mite qui touche votre vaisseau draine votre bouclier puis, quand le bouclier a disparu, votre coque ; une nuée entière détruit un vaisseau non protégé, et un vaisseau que les Mites dévorent meurt sans tueur ni crédit. Faibles seules : une grosse explosion ou un tir pénétrant dégage une nuée. **Une explosion les disperse** : une roquette de zone (une Ember, une Scatter ou une N.U.K.E.) qui éclate parmi eux fait lâcher votre vaisseau à chaque Mite qu’elle atteint, et il s’éloigne en volant pendant 3 secondes ; quand ils reviennent, la morsure repart de ses premières secondes, plus faibles. Tirée sur vous-même avec un nuage sur vous, elle coûte quand même à votre propre vaisseau la moitié de son explosion. Un avertissement vous le dit une seule fois, avec la touche pour voler dans le noir, quand un nuage que votre lumière montre passe à moins de 1 500 unités.
 - Les **Shades** ressemblent à des pilotes : l’aspect d’un vrai vaisseau, un point sur la minicarte et un nom de bruit (trois à six de `%`, `#`, `@`, `&` et `?`), et ils brillent comme un vaisseau dont la lumière est allumée. Le nom d’un pilote se compose de lettres, de chiffres et de tirets bas, jamais de bruit : c’est ainsi que vous les reconnaissez. Un Shade montre ce qu’il est quand vous approchez ou quand il vous chasse, et un coup le montre à tous pendant 20 secondes ; il n’entre jamais dans la vraie lumière. Les invitations et les messages privés qui lui sont adressés reçoivent la réponse que recevrait un pilote qui n’existe pas. Les Shades hantent le Graveyard et les Hollows.
 - Les **Snuffers** dévorent les Lanternes (voir plus haut). **Le Monstre** vient quand la Peur est pleine (voir plus haut).
-- **Six butins** appartiennent aux nouvelles espèces : Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard et Void Coordinates. Ils ne se vendent pas à l’Hôtel des ventes. Les recettes Void-Forged en demandent cinq (le Flagship Log, par exemple, pour l’Abyssal Drone) ; seules les Void Coordinates restent un souvenir sans recette. Voir [Ressources](/wiki/06-Items/Resources.md).
+- **Six butins** appartiennent aux nouvelles espèces : Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard et Void Coordinates. Ils ne se vendent pas à l’Hôtel des ventes. Les recettes Void-Forged en demandent cinq (le Flagship Log, par exemple, pour l’Abyssal Drone) ; seules les Void Coordinates restent un souvenir sans recette, et elles n’ouvrent aucun portail. Voir [Ressources](/wiki/06-Items/Resources.md).
 
 Les lignes du guide à leur sujet, telles que votre guide les a :
 
@@ -256,7 +257,7 @@ La source du Static : une immense oreille de cristal dans la **Throat**, derri�
 - **À {{guide:behaviour.ability:noise.stacks@The Listener}} de Bruit, il peut vous choisir.** Un pilote à la fois : un bref avertissement, puis un lourd rayon. Le rayon se rompt quand vous atteignez la vraie lumière, un lieu sûr ou un camouflage, mettez un mur entre vous et lui, sortez de sa portée ou volez dans le noir ; un pilote déjà dans le noir n’est pas choisi. Après un choix, il attend quelques secondes avant le suivant, et le pilote choisi repart de zéro.
 - **Le silence l’efface.** Voler dans le noir {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} secondes sans tirer efface votre Bruit. Un équipage fait du bruit chacun son tour.
 - Son corps est large : la portée de vos lasers se compte jusqu’à son bord, pas jusqu’à son centre.
-- Il revient {{guide:vitals.respawn@The Listener}} après sa mort. Son coffre est tiré une fois et partagé entre les pilotes que sa destruction paie ; une **Void Coordinates** s’y trouve. Participer à sa destruction est l’étape 10 de l’Expédition perdue.
+- Il revient {{guide:vitals.respawn@The Listener}} après sa mort. Son coffre est tiré une fois et partagé entre les pilotes que sa destruction paie ; une **Void Coordinates** s’y trouve. Participer à sa destruction est l’étape 10 de l’Expédition perdue, qui ouvre le portail vers [`DV-2`](#dv-2-event-horizon).
 
 ### La visite de l’essaim Dormant {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ La chaîne de quêtes du Deep Void, une étape à la fois et chacune une seule f
 
 **Contrats du Void.** Une fois *First Light* réclamé, Void Control affiche aussi trois contrats par jour, les mêmes pour tous les pilotes : un facile, un moyen et un difficile, parmi quatorze (chasser un nombre de Voids, de Lurkers, de Snuffers, de Revenants, de Mites, de Shades, d’Anglers ou de Deep Masses, allumer des Lanternes, voler une longue patrouille, ou participer à la destruction du Leviathan). Prenez-les, faites-les et réclamez-les comme des quêtes ; ce que vous n’avez pas fini disparaît au changement de jour à 00:00 UTC. Il n’y a pas de séries. Chacun paie le quart d’une étape, et une réclamation pour un travail fait dans le Deep Void est payée avec le multiplicateur de **votre propre monde** (Alpha ×1, Beta ×2, Gamma ×3) : les trois du jour paient, avant boosters, 1 192 500 Credits et 8 925 Thulium en Alpha, le double en Beta et le triple en Gamma, plus 38 de Matière Noire. Le contrat difficile seul ajoute une Dark Matter Plate. Deux des quatre lignes du contrat difficile, Leviathan Hunt et False Lights, ajoutent aussi un Void Plate (jamais vendu aux Enchères).
 
+## DV-2, Event Horizon
+
+La deuxième carte du Deep Void est une carte de minage. Elle est petite et lumineuse, et tout son bord sud est l’horizon des événements d’un trou noir. Des astéroïdes y tombent sans cesse depuis le nord. Il n’y a ici ni obscurité ni Peur, et pas non plus d’aliens, de missions ou de stations : vous entrez, vous brisez ce qui rapporte et vous partez avant de ne plus avoir de coque.
+
+- **Pour entrer.** Terminez *Le dernier journal*, la dernière étape de l’Expédition perdue. Le portail se trouve sur `DV-1`, à 900 unités au nord du centre de Last Light. Sans la mission, ou avec une ancienne version du jeu, le saut ne commence pas et le jeu vous dit pourquoi. Les Void Coordinates n’ouvrent rien : seule la mission compte.
+- **Pour revenir.** Vous arrivez au portail vers `DV-1`, au nord de la carte. Il vous ramène à tout moment. **Retour à la base** fonctionne de n’importe où, comme sur `DV-1`.
+- **Une carte pour tout le serveur.** Elle mesure 16 000 × 9 000 unités, et les pilotes d’Alpha, de Beta et de Gamma la partagent.
+- **Un seul endroit sûr.** L’anneau de 450 unités autour du portail est sûr : pas de PvP, pas d’attraction, pas de radiation, et aucun astéroïde ne vous y touche. Tirer met fin à la protection, comme dans toute zone sûre. Partout ailleurs, le PvP est actif.
+- **La mort** vous renvoie à votre base, comme sur `DV-1`, et il faut refaire tout le voyage.
+
+### Le bord mortel {#the-deadly-edge}
+
+- **Le bord sud tue.** Tout vaisseau qui le touche est détruit, quels que soient sa coque et son bouclier. La mini-carte indique le bord.
+- **L’attraction** entraîne votre vaisseau vers le sud partout hors de l’anneau : 65 unités par seconde tout au nord, 120 à 1 500 unités du bord et 220 à 1 000. Un vaisseau qui ne vole pas est emporté, alors ne vous arrêtez pas.
+- **Votre point de non-retour** est là où l’attraction égale votre vitesse. Une ligne rouge le montre au sol et sur la mini-carte. Plus votre vaisseau est lent, plus la ligne est au nord : à environ 2 450 unités du bord pour un Ironclad de série, 950 pour un Wraith et 470 pour un Storm. Un vaisseau qui vole à moins de 65 unités par seconde ne peut pas du tout avancer vers le nord ici.
+- **La radiation** brûle votre coque partout hors de l’anneau, et votre bouclier ne l’absorbe pas. Une coque pleine tient environ 7 minutes au portail, 2 minutes à 2 700 unités du bord et 9 secondes à 400. [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) réduit la dose.
+- **Ce qui dérive est perdu.** Les fragments et les caisses dérivent aussi vers le sud, et ce qui atteint le bord disparaît. Une N.I.K.E. tirée dans le bord ne produit pas de Dark Matter : seul le [trou noir](/wiki/03-Mechanics/Black-Hole.md) de `DS-4` en produit.
+
+### Les astéroïdes qui tombent {#the-falling-asteroids}
+
+Quatre astéroïdes tombent chaque seconde, chacun pendant environ 37 secondes. Presque tous sont des **Cinder** gris, qui ne contiennent rien. Quatre types rapportent :
+
+| Astéroïde | Il en tombe un toutes les |
+| :--- | ---: |
+| Quorvium Boulder | 30 s |
+| Rich Lode | 40 s |
+| Prism Cluster | 50 s |
+| Ancient Husk | 90 s |
+
+- **Les chiffres de Gamma pour tous.** La coque et la paie sont celles de [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds), quel que soit votre monde. Qui reçoit les fragments suit les [règles de tous les astéroïdes](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks).
+- **Brisez-le à temps.** Un astéroïde qui atteint le bord est perdu. Un pilote seul avec des roquettes **Rivet III** peut briser un Quorvium Boulder à temps. Les trois autres demandent un Rocket Launcher ou un deuxième pilote.
+- **Écartez-vous.** Un astéroïde qui heurte votre vaisseau enlève 20 % de votre coque maximale, d’abord sur le bouclier. Il se brise sur votre vaisseau et ne paie personne.
+
 ## Bon à savoir {#good-to-know}
 
 - **Emportez du carburant.** De la Matière Noire pour les Lanternes et une barre de Peur vide pour une longue traversée. Une fusée éclairante éclaire quelques secondes et détourne de vous les roquettes guidées, mais ne tient rien à l’écart.
@@ -300,4 +334,5 @@ La chaîne de quêtes du Deep Void, une étape à la fois et chacune une seule f
 - [Voyager sur la carte spatiale](/wiki/01-General/Spacemap%20Travel.md) : la page Deep Void de la carte de la galaxie.
 - [Succès](/wiki/03-Mechanics/Achievements.md) : Allumeur de lanternes, Cartographe, Xénologue et Bâtisseur de portails.
 - [Essaim Dormant](/wiki/05-Swarms/Dormant-Swarm.md) : l’essaim qui visite la Silent Expanse.
-- [Trou noir](/wiki/03-Mechanics/Black-Hole.md) : l’attraction, la radiation et l’horizon que partagent les puits du Maw.
+- [Trou noir](/wiki/03-Mechanics/Black-Hole.md) : l’attraction, la radiation et l’horizon que partagent les puits du Maw et le bord sud de `DV-2`.
+- [Extraction d’astéroïdes](/wiki/03-Mechanics/Asteroid-Mining.md) : comment briser un astéroïde et qui reçoit les fragments.

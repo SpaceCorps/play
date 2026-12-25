@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Buraco negro -->
 # O buraco negro {#the-black-hole}
 
@@ -7,6 +7,8 @@
 No exato centro do Setor de perigo 4 (`DS-4`, o centro da zona PvP), um buraco negro paira na escuridão. Ele é o mesmo em todos os mundos (Alpha, Beta e Gamma), em todos os dias da temporada, inclusive durante o Protocolo de Paz. Ele leva o que chega perto demais e devolve uma única coisa: [Dark Matter](#dark-matter), por um foguete N.I.K.E. disparado nele. O caminho inteiro, da pesquisa à plate, está em [Dark Matter e Dark Matter Plates](/wiki/03-Mechanics/Dark-Matter.md). Nas últimas 72 horas antes do [reset do universo](/wiki/03-Mechanics/Wipe-Timeline.md) de cada temporada, ele cresce até 1,8 vez o seu tamanho ([Crescimento antes do reset](#growing-before-the-wipe)); todo o resto desta página vale para o seu tamanho normal.
 
 Durante o evento de inverno, o buraco negro é desenhado como uma bola de neve gigante. Só a aparência muda: a atração, a radiação, os anéis, os avisos e o ponto sem retorno são os do buraco negro, exatamente como descrito nesta página.
+
+`DV-2`, no Deep Void, tem um buraco negro próprio: toda a borda sul daquele mapa é um horizonte de eventos. Ele puxa e queima como este, mas não cresce antes do reset e não produz Dark Matter. Veja [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ As configurações ajudam quando o buraco negro pesa no desempenho do computador
 - Uma versão mais antiga do jogo não mostra o buraco negro. Ela ainda recebe os avisos e a condução, e ainda pode voar para dentro do anel se você der essa ordem.
 
 Os drones voam com a sua nave. A carga nunca é deixada dentro do anel: uma caixa que cairia ali é colocada na borda. As caixas de Dark Matter são a única exceção.
+
+## Lançador múltiplo de foguetes (MLRS) {#mlrs}
+
+A plataforma **MLRS** fica 4.800 unidades exatamente ao sul do buraco negro de DS-4, 800 unidades além do anel de radiação. Procure o triângulo azul dela no minimapa. Clique na etiqueta acima da plataforma para abrir os controles. Para usá-la, chegue a menos de **600 unidades** e desative a camuflagem.
+
+No fim de uma temporada o buraco [cresce](#growing-before-the-wipe) e a plataforma fica onde está. A radiação chega a ela cerca de **60 horas** antes do reset e a atração cerca de **36 horas** antes, então uma nave que para na plataforma perde casco e, no último dia e meio, também é puxada para o buraco.
+
+**Disparar 10 N.I.K.E.** lança um foguete na hora e depois outro a cada **150 ms**, até os dez saírem. O último deixa a plataforma 1,35 segundo depois do primeiro. Cada salva usa **10 foguetes, 1 Power Core e meia Ancient Control Unit** e inicia o temporizador de cinco segundos dos foguetes especiais. A primeira salva carrega uma Ancient Control Unit inteira. A segunda usa a metade que sobrou, mesmo que você tenha saído do jogo entre uma e outra. A metade não usada expira no reset da temporada.
+
+Use **+** e **−** para escolher quantos foguetes levam cada tipo de Reinforced Plate. Deixe os dois em zero para disparar foguetes vazios. Cada foguete que chega ao horizonte produz caixas de Dark Matter. Um foguete carregado também manda uma Reinforced Plate do outro material direto para o seu inventário.
+
+| Carga por foguete | O que volta do horizonte |
+| --- | --- |
+| 10 Orvium Reinforced Plates | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plates | 1 Orvium Reinforced Plate |
+
+Por exemplo, carregar três foguetes com Orvium Reinforced Plates e cinco com Velkonite Reinforced Plates custa 30 e 50 placas. Dois foguetes voam vazios. Se os dez chegarem ao buraco, você recebe 3 Velkonite Reinforced Plates e 5 Orvium Reinforced Plates. Um foguete que falha no lançamento ou que atinge uma nave perde a carga.
 
 ## Conseguindo Dark Matter {#dark-matter}
 

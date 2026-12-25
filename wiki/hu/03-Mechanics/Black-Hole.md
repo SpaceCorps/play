@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: Feketelyuk -->
 # A feketelyuk {#the-black-hole}
 
@@ -7,6 +7,8 @@
 A Veszélyes szektor 4 (`DS-4`, a PvP-zóna központja) pontos közepén egy feketelyuk lebeg a sötétben. Minden világban ugyanolyan (Alpha, Beta és Gamma), a szezon minden napján, a Békeprotokoll idején is. Elnyel mindent, ami túl közel kerül, és egyetlen dolgot ad vissza cserébe: [Dark Mattert](#dark-matter), a beléje lőtt N.I.K.E. rakétáért. A teljes utat a kutatástól a plate-ig a [Dark Matter és Dark Matter Plate-ek](/wiki/03-Mechanics/Dark-Matter.md) írja le. Minden szezon [univerzum-wipe-ja](/wiki/03-Mechanics/Wipe-Timeline.md) előtti utolsó 72 órában az 1,8-szeresére nő ([A wipe előtt nő](#growing-before-the-wipe)); ezen az oldalon minden más a normál méretére vonatkozik.
 
 A téli esemény alatt a feketelyuk óriási hógolyóként jelenik meg. Csak a képe változik: a vonzás, a sugárzás, a gyűrűk, a figyelmeztetések és a nincs visszaút pontja a feketelyuké, pontosan úgy, ahogy ezen az oldalon le van írva.
+
+A Deep Void `DV-2` térképének saját feketelyuka van: annak a térképnek a teljes déli széle eseményhorizont. Ugyanúgy húz és éget, mint ez, de a wipe előtt nem nő meg, és nem ad Dark Mattert. Lásd: [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@ A beállítások segítenek, ha a lyuk megterheli a gépet vagy a szemet: a **Ke
 - A játék régebbi verziója nem mutatja a feketelyukat. A figyelmeztetéseket és az irányítást így is megkapja, és a gyűrűbe parancsra még mindig be lehet repülni.
 
 A drónok a hajójukkal együtt repülnek. Rakományt sosem raknak le a gyűrűn belül: az a láda, amely oda esne, a gyűrű szélére kerül. A Dark Matter-ládák az egyetlen kivétel.
+
+## Rakéta-sorozatvető (MLRS) {#mlrs}
+
+Az **MLRS** platformja 4 800 egységre, pontosan délre van a DS-4 feketelyukától, 800 egységgel a sugárzási gyűrűn kívül. Keresd a kék háromszögét a minitérképen. A kezelőfelülethez kattints a platform fölötti feliratra. A használatához repülj **600 egységen** belülre, és kapcsold ki az álcázást.
+
+Egy szezon végén a lyuk [megnő](#growing-before-the-wipe), a platform pedig a helyén marad. A sugárzás kb. **60 órával**, a vonzás kb. **36 órával** a wipe előtt éri el, így a platformnál megálló hajó hajótestet veszít, és az utolsó másfél napban a lyuk felé is húzza a vonzás.
+
+A **10 N.I.K.E. kilövése** azonnal kilő egy rakétát, majd **150 ezredmásodpercenként** egy újabbat, amíg mind a tíz úton nincs. Az utolsó 1,35 másodperccel az első után hagyja el a platformot. Minden sorozat **10 rakétát, 1 Power Core-t és fél Ancient Control Unitot** használ el, és elindítja a különleges rakéták öt másodperces időzítőjét. Az első sorozat egy egész Ancient Control Unitot tölt be. A második a megmaradt felét használja, akkor is, ha közben kiléptél. A fel nem használt fél a szezon wipe-jánál elvész.
+
+A **+** és a **−** gombbal választhatod ki, hány rakéta vigyen egy-egy fajta Reinforced Plate-et. Ha mindkettőt nullán hagyod, üres rakétákat lősz ki. Minden rakéta, amely eléri a horizontot, Dark Matter-ládákat ad. A megrakott rakéta ezen felül a másik anyagból egy Reinforced Plate-et is küld egyenesen a készletedbe.
+
+| Rakomány rakétánként | Ami a horizontról visszajön |
+| --- | --- |
+| 10 Orvium Reinforced Plate | 1 Velkonite Reinforced Plate |
+| 10 Velkonite Reinforced Plate | 1 Orvium Reinforced Plate |
+
+Például ha három rakétát Orvium Reinforced Plate-tel, ötöt pedig Velkonite Reinforced Plate-tel raksz meg, az 30, illetve 50 lemezbe kerül. Két rakéta üresen repül. Ha mind a tíz eléri a lyukat, 3 Velkonite Reinforced Plate-et és 5 Orvium Reinforced Plate-et kapsz vissza. Az a rakéta, amely nem indul el rendesen vagy hajót talál el, elveszíti a rakományát.
 
 ## Dark Matter szerzése {#dark-matter}
 

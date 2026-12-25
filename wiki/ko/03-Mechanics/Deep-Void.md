@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; 랜턴; 공포; 괴물; 조명탄; 어둠; 다크 매터; 잃어버린 원정대; 건너가기; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; 수정; 블랙아웃; 중력 함정; 벽 그림자; 속삭임; 계약; 소음 -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; 떨어지는 소행성; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; 랜턴; 공포; 괴물; 조명탄; 어둠; 다크 매터; 잃어버린 원정대; 건너가기; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; 수정; 블랙아웃; 중력 함정; 벽 그림자; 속삭임; 계약; 소음 -->
 
 **Deep Void**는 Dormant Swamp 너머의 어둠입니다. 첫 번째 맵 **`DV-1` "The Hollow Reach"**는 게임에서 가장 큰 맵이며, 어둡습니다. 빛이 비추는 것만 보입니다. 각 월드는 Unwakened를 처치하고 `DS-4`에 **Void Gate**를 지어 들어가는 길을 엽니다. 그다음 키카드를 가진 파일럿이 관문을 열면 근처에 있는 모두가 건너갑니다. 안에서는 빛이 당신을 살립니다. 랜턴과 한가운데의 Last Light입니다. 가지고 다니는 조명탄은 길을 밝히고 유도 로켓을 따돌려 주지만, 아무것도 막지 못합니다. 어둠 속에 오래 머물수록 **공포**가 쌓이고, 공포가 가득 차면 죽일 수 없는 무언가가 찾아옵니다.
 
@@ -13,6 +13,7 @@
 - **Dormant Keycard**(마지막 [신호](/wiki/03-Mechanics/Signals.md)의 보상)를 가진 파일럿이 **5,000 Thulium**으로 관문을 엽니다. **120초** 후, 고리 안에 있는 모두가 함께 **Breach**로 건너갑니다.
 - `DV-1`에서는 함선 앞의 원뿔만 보입니다. **진짜 빛**(켜진 랜턴, Last Light, Breach)은 Void의 외계인을 막아 주고 공포를 낮춥니다. 조명탄은 진짜 빛이 아닙니다. 아무것도 막지 못하지만, 그 안에서는 공포가 더 이상 늘지 않고 절반 속도로 내려갑니다.
 - Deep Void에서 죽으면 기지로 돌아갑니다. 안전 지대 밖은 어디서나 PvP입니다. **기지로 귀환**은 다른 모든 맵에서는 안전 지대가 필요하지만(안전 지대 밖에서는 10초 카운트다운이 바로 시작됩니다. **취소**를 누르면 중지되고, **그래도 나가기**를 누르면 곧바로 격납고로 이동하지만, 함선은 카운트다운이 끝날 때까지 맵에 남아 파괴될 수 있습니다), Deep Void에서는 어디서든 쓸 수 있습니다. 그 뒤에 **플레이**를 누르면 함선이 떠났던 자리에 다시 놓입니다.
+- `DV-1` 너머에는 [**`DV-2` "Event Horizon"**](#dv-2-event-horizon)이 있습니다. 블랙홀 가장자리에 있는 작은 채굴 맵입니다. 잃어버린 원정대를 완료하면 들어갈 수 있습니다.
 
 ## Threshold와 Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Deep Void의 모든 외계인은 어둠 속에서 혼자인 파일럿에게 위�
 - **Void Mite**는 열에서 서른 마리의 무리로 날며, 주로 Glow에 있고, 빛에 이끌립니다. 사냥할 수 있는 가장 밝은 파일럿에게 향합니다(조명탄은 이들을 어디로도 끌지 못하고 막지도 못합니다). 불을 끄고 날면 당신을 놓치고(사격하면 5초 동안 빛이 다시 켜집니다), Void의 외계인이 들어가지 못하는 진짜 빛 속에서도 놓칩니다. 함선에 닿은 Mite는 실드를, 실드가 바닥나면 선체를 빨아들입니다. 한 무리 전체는 무방비한 함선을 파괴하며, Mite에게 먹힌 함선은 처치자도 보상도 없이 사라집니다. 한 마리는 약하고, 큰 폭발이나 관통 사격이 무리를 쓸어냅니다. **폭발이 흩어 놓습니다**: 범위 로켓(Ember, Scatter, N.U.K.E.)이 그 사이에서 터지면 폭발이 닿은 Mite마다 3초 동안 함선을 놓고 날아가며, 돌아오면 물어뜯기는 약한 처음 몇 초부터 다시 시작됩니다. 무리가 붙은 채 자신에게 쏘면 자기 함선도 폭발의 절반만큼 피해를 입습니다. 조명에 보이는 무리가 1,500 유닛 안으로 들어오면 조명을 끄는 키와 함께 경고가 한 번 나옵니다.
 - **Shade**는 파일럿처럼 보입니다. 진짜 함선의 외형, 미니맵의 점, 노이즈 이름(`%`, `#`, `@`, `&`, `?` 중 3~6개)을 가지며, 불을 켠 함선처럼 빛납니다. 파일럿의 이름은 글자, 숫자, 밑줄로 이루어지며 노이즈가 되는 일은 없습니다. 이것이 구별법입니다. Shade는 당신이 가까이 가거나 당신을 사냥할 때 정체를 드러내며, 공격이 맞으면 20초 동안 모두에게 정체가 보입니다. 진짜 빛에는 절대 들어가지 않습니다. 이에게 보낸 초대와 개인 메시지는 그런 파일럿이 없는 것처럼 응답됩니다. Shade는 Graveyard와 Hollows를 떠돕니다.
 - **Snuffer**는 랜턴을 먹습니다(위 참고). **괴물**은 공포가 가득 차면 옵니다(위 참고).
-- 새로운 종류에는 **여섯 가지 전리품**이 있습니다. Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard, Void Coordinates입니다. 경매에서 팔 수 없습니다. Void-Forged 제작법은 그중 다섯 가지를 요구하며(예를 들어 Flagship Log는 Abyssal Drone에 쓰입니다), 아직 제작법이 없는 수집품은 Void Coordinates뿐입니다. [자원](/wiki/06-Items/Resources.md)을 참고하세요.
+- 새로운 종류에는 **여섯 가지 전리품**이 있습니다. Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard, Void Coordinates입니다. 경매에서 팔 수 없습니다. Void-Forged 제작법은 그중 다섯 가지를 요구하며(예를 들어 Flagship Log는 Abyssal Drone에 쓰입니다), 아직 제작법이 없는 수집품은 Void Coordinates뿐이고, 이것으로 열리는 포털도 없습니다. [자원](/wiki/06-Items/Resources.md)을 참고하세요.
 
 안내서에 실린 이들의 항목은 당신의 안내서에 있는 그대로 표시됩니다:
 
@@ -256,7 +257,7 @@ Static의 근원: **Throat**에 있는 거대한 수정 귀로, 살아 있는 �
 - **소음이 {{guide:behaviour.ability:noise.stacks@The Listener}}이 되면 당신이 선택될 수 있습니다.** 한 번에 한 명의 파일럿만입니다. 짧은 예고 뒤에 무거운 광선이 옵니다. 진짜 빛, 안전한 곳, 은폐에 들어가거나, 당신과 그 사이에 벽을 두거나, 그 사거리 밖으로 나가거나, 불을 끄고 날면 광선이 끊깁니다. 이미 불을 끄고 나는 파일럿은 선택되지 않습니다. 선택 뒤에는 다음까지 몇 초를 기다리며, 선택된 파일럿은 0부터 다시 시작합니다.
 - **조용하면 사라집니다.** 사격 없이 {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}}초 동안 불을 끄고 날면 소음이 사라집니다. 승무원은 번갈아 소리를 냅니다.
 - 몸이 커서 레이저 사거리는 중심이 아니라 몸의 가장자리까지로 계산됩니다.
-- 처치 후 {{guide:vitals.respawn@The Listener}} 뒤에 돌아옵니다. 상자는 한 번만 굴려서 처치로 보상을 받는 파일럿들이 나눠 가지며, 그중 하나에 **Void Coordinates**가 들어 있습니다. 처치에 참여하는 것은 잃어버린 원정대의 10단계입니다.
+- 처치 후 {{guide:vitals.respawn@The Listener}} 뒤에 돌아옵니다. 상자는 한 번만 굴려서 처치로 보상을 받는 파일럿들이 나눠 가지며, 그중 하나에 **Void Coordinates**가 들어 있습니다. 처치에 참여하는 것은 잃어버린 원정대의 10단계이며, 이 단계가 [`DV-2`](#dv-2-event-horizon)로 가는 포털을 엽니다.
 
 ### Dormant 무리의 방문 {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ Deep Void의 퀘스트 연계입니다. 한 번에 한 단계씩, 각 단계는 
 
 **Void 계약.** *First Light*를 수령하고 나면 Void Control은 매일 계약 셋도 게시합니다. 모든 파일럿에게 같은 것이며, 쉬운 것, 중간 것, 어려운 것이 열네 가지 중에서 정해집니다(Void, Lurker, Snuffer, Revenant, Mite, Shade, Angler, Deep Mass를 일정 수 사냥하기, 랜턴에 불 붙이기, 긴 순찰 비행하기, Leviathan 처치에 참여하기). 퀘스트처럼 받고, 수행하고, 수령하세요. 끝내지 못한 것은 날짜가 00:00 UTC에 바뀔 때 사라집니다. 연속 보너스는 없습니다. 각각 한 단계의 4분의 1을 지급하며, Deep Void에서 한 일의 수령에는 **당신 자신의 월드**의 배율이 적용됩니다(Alpha ×1, Beta ×2, Gamma ×3). 하루 셋은 부스트 전에 Alpha에서 1,192,500 Credits와 8,925 Thulium, Beta에서는 그 두 배, Gamma에서는 세 배이며, 다크 매터 38이 더해집니다. 어려운 계약만 Dark Matter Plate 1개를 더합니다. 어려운 계약 4종 중 Leviathan Hunt와 False Lights는 Void Plate도 하나 더 줍니다(경매장에서는 팔 수 없습니다).
 
+## DV-2, Event Horizon
+
+Deep Void의 두 번째 맵은 채굴 맵입니다. 작고 밝으며, 남쪽 끝 전체가 블랙홀의 사건의 지평선입니다. 북쪽에서 소행성이 끊임없이 그곳으로 떨어집니다. 여기에는 어둠도 공포도 없고, 외계인, 임무, 정거장도 없습니다. 들어가서 보상이 있는 것을 부수고, 선체가 바닥나기 전에 나오면 됩니다.
+
+- **들어가는 길.** 잃어버린 원정대의 마지막 단계인 *마지막 기록*을 완료하세요. 포털은 `DV-1`에 있으며, Last Light 중심에서 북쪽으로 900 유닛 떨어져 있습니다. 임무를 완료하지 않았거나 게임이 이전 버전이면 점프가 시작되지 않고, 게임이 이유를 알려 줍니다. Void Coordinates로는 아무것도 열리지 않습니다. 임무만 중요합니다.
+- **돌아오는 길.** 맵 북쪽에 있는 `DV-1`행 포털에 도착합니다. 그 포털로 언제든지 돌아갈 수 있습니다. **기지로 귀환**은 `DV-1`에서처럼 어디서든 쓸 수 있습니다.
+- **서버 전체에 맵 하나.** 크기는 16,000 × 9,000 유닛이며, Alpha, Beta, Gamma의 파일럿이 함께 씁니다.
+- **안전한 곳은 하나뿐.** 포털 주위 450 유닛의 고리는 안전합니다. PvP도, 인력도, 방사선도 없고 소행성도 맞지 않습니다. 모든 안전 지대처럼 공격하면 보호가 끝납니다. 그 밖에서는 어디서나 PvP입니다.
+- **죽으면** `DV-1`에서처럼 기지로 보내지며, 길 전체를 처음부터 다시 가야 합니다.
+
+### 죽음의 끝 {#the-deadly-edge}
+
+- **남쪽 끝은 치명적입니다.** 닿은 함선은 선체와 실드가 얼마이든 파괴됩니다. 미니맵에 그 끝이 표시됩니다.
+- **인력**은 고리 밖 어디서나 함선을 남쪽으로 끌어당깁니다. 가장 북쪽에서는 초당 65 유닛, 끝에서 1,500 유닛 떨어진 곳에서는 120, 1,000에서는 220입니다. 비행하지 않는 함선은 끌려가므로 계속 비행하세요.
+- **귀환 불능 지점**은 인력이 내 속도와 같아지는 곳입니다. 바닥과 미니맵에 빨간 선으로 표시됩니다. 함선이 느릴수록 선은 더 북쪽에 있습니다. 끝에서의 거리는 기본 구성의 Ironclad가 약 2,450 유닛, Wraith가 950, Storm이 470입니다. 초당 65 유닛보다 느린 함선은 여기서 북쪽으로 전혀 갈 수 없습니다.
+- **방사선**은 고리 밖 어디서나 선체를 태우며, 실드가 막아 주지 못합니다. 가득 찬 선체는 포털 근처에서 약 7분, 끝에서 2,700 유닛 떨어진 곳에서 2분, 400에서 9초를 버팁니다. [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md)가 피폭량을 줄입니다.
+- **떠내려간 것은 사라집니다.** 조각과 상자도 남쪽으로 떠내려가며, 끝에 닿으면 없어집니다. 끝을 향해 쏜 N.I.K.E.는 Dark Matter를 만들지 않습니다. `DS-4`의 [블랙홀](/wiki/03-Mechanics/Black-Hole.md)만 만듭니다.
+
+### 떨어지는 소행성 {#the-falling-asteroids}
+
+매초 소행성 네 개가 떨어지며, 하나가 떨어지는 데 약 37초가 걸립니다. 거의 모두 회색 **Cinder**이고, 안에 아무것도 없습니다. 보상이 있는 종류는 네 가지입니다.
+
+| 소행성 | 떨어지는 간격 |
+| :--- | ---: |
+| Quorvium Boulder | 30초 |
+| Rich Lode | 40초 |
+| Prism Cluster | 50초 |
+| Ancient Husk | 90초 |
+
+- **모두에게 Gamma의 수치.** 어느 월드에서 왔든 선체와 보상은 [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds)의 것입니다. 조각을 받는 사람은 [모든 소행성과 같은 규칙](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks)으로 정해집니다.
+- **늦기 전에 부수세요.** 끝에 닿은 소행성은 사라집니다. **Rivet III** 로켓이 있으면 파일럿 한 명이 Quorvium Boulder를 제때 부술 수 있습니다. 나머지 세 종류에는 Rocket Launcher나 두 번째 파일럿이 필요합니다.
+- **피하세요.** 소행성이 함선에 부딪히면 최대 선체의 20%만큼 피해를 주며, 실드가 먼저 깎입니다. 그 소행성은 함선에 부딪혀 부서지고 아무에게도 보상을 주지 않습니다.
+
 ## 알아 두면 좋은 점 {#good-to-know}
 
 - **연료를 챙기세요.** 랜턴용 다크 매터, 그리고 긴 횡단을 위한 빈 공포 바. 조명탄은 몇 초 동안 밝히고 유도 로켓을 따돌리지만, 아무것도 막아 주지 않습니다.
@@ -300,4 +334,5 @@ Deep Void의 퀘스트 연계입니다. 한 번에 한 단계씩, 각 단계는 
 - [우주 지도 이동](/wiki/01-General/Spacemap%20Travel.md): 은하 지도의 Deep Void 페이지.
 - [도전 과제](/wiki/03-Mechanics/Achievements.md): 점등원, 지도 제작자, 외계 생물학자, 관문 건설자.
 - [Dormant 무리](/wiki/05-Swarms/Dormant-Swarm.md): Silent Expanse를 찾아오는 무리.
-- [블랙홀](/wiki/03-Mechanics/Black-Hole.md): Maw의 함정들이 공유하는 인력, 방사선, 사건의 지평선.
+- [블랙홀](/wiki/03-Mechanics/Black-Hole.md): Maw의 함정들과 `DV-2`의 남쪽 끝이 공유하는 인력, 방사선, 사건의 지평선.
+- [소행성 채굴](/wiki/03-Mechanics/Asteroid-Mining.md): 소행성을 부수는 방법과 조각을 받는 사람.

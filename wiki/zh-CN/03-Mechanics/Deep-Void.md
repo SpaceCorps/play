@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; 提灯; 恐惧; 怪物; 照明弹; 黑暗; 暗物质; 失落的远征队; 穿越; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; 水晶; 大停电; 重力陷阱; 墙壁阴影; 低语; 合约; 噪音 -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; 坠落的小行星; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; 提灯; 恐惧; 怪物; 照明弹; 黑暗; 暗物质; 失落的远征队; 穿越; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; 水晶; 大停电; 重力陷阱; 墙壁阴影; 低语; 合约; 噪音 -->
 
 **Deep Void** 是 Dormant Swamp 之外的黑暗。它的第一张地图 **`DV-1`“The Hollow Reach”** 是游戏中最大的地图，而且一片漆黑：你只能看到光照亮的东西。每个世界都要先击杀 Unwakened，再在 `DS-4` 建造一座 **Void Gate**，才能打开进入的路；之后由持有钥匙卡的飞行员开启大门，附近所有人一起穿越过去。在里面，光让你活下去：提灯和中央的 Last Light。你随身携带的照明弹能照亮前路、引开制导火箭，却挡不住任何东西。你在黑暗中待得越久，积累的**恐惧**就越多，而恐惧满格会招来一样无法被杀死的东西。
 
@@ -13,6 +13,7 @@
 - 持有 **Dormant Keycard**（最后一个[信号](/wiki/03-Mechanics/Signals.md)的奖励）的飞行员花 **5,000 Thulium** 开启大门：**120 秒**后，环内的所有人一起穿越到 **Breach**。
 - 在 `DV-1` 中你只能看到船前方的一个锥形。**真正的光**（点亮的提灯、Last Light、Breach）能挡住 Void 的外星人，并让你的恐惧下降。照明弹不是真正的光：它挡不住任何东西，但你的恐惧在其中不再增长，并以一半的速度下降。
 - 在 Deep Void 中死亡会把你送回基地。安全区以外处处都是 PvP。 **返回基地**在其他所有地图上都需要处于安全区内（在安全区外，会立即开始 10 秒倒计时：**取消**可中止，**仍然退出**会让你马上进入机库，在倒计时结束前你的舰船仍留在地图上，可能被摧毁），但在 Deep Void 中任何地方都可以使用：之后点击**开始游戏**会把你的飞船放回你离开的位置。
+- `DV-1` 之后是 [**`DV-2`“Event Horizon”**](#dv-2-event-horizon)，一张位于黑洞边缘的小型采矿地图。完成失落的远征队后，它就会对你开放。
 
 ## Threshold 与 Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Deep Void 的每一种外星人在黑暗中对独行的飞行员都是威胁，�
 - **Void Mite** 以十到三十只为一群飞行，主要在 Glow，被光吸引：它们可以猎杀的最亮的飞行员（照明弹不会把它们引向任何地方，也拦不住它们）。关灯飞行会让它们丢失你（开火会让你的光重新亮起 5 秒），进入真正的光也一样，没有 Void 外星人会进入那里。每只碰到你飞船的 Mite 会吸走你的护盾，护盾耗尽后吸走你的船体；整群能摧毁一艘没有防护的飞船，被 Mite 吃掉的飞船会在没有击杀者、没有记功的情况下死亡。单只很弱：一次大爆炸或穿透火力就能清掉一群。 **爆炸能把它们打散**：范围火箭（Ember、Scatter 或 N.U.K.E.）在它们之间爆炸时，被波及的每只 Mite 会松开你的飞船并飞开 3 秒；它们回来后，啃咬会从最初较弱的几秒重新开始。云团缠着你时朝自己发射，你自己的飞船仍会承受一半的爆炸伤害。当你的光照出的云团进入 1,500 单位以内时，会提醒你一次，并带上关灯的按键。
 - **Shade** 看起来像飞行员：真实飞船的外观、小地图上的一个点，以及由噪声组成的名字（`%`、`#`、`@`、`&` 和 `?` 中的三到六个），并且像开着灯的飞船一样发光。飞行员的名字由字母、数字和下划线组成，绝不会是噪声：你就是这样分辨它们的。Shade 在你靠近或它猎杀你时会显出原形，一次命中会让所有人看到它 20 秒；它从不进入真正的光。发给它的邀请和私信，得到的回应就像没有这个飞行员一样。Shade 在 Graveyard 和 Hollows 出没。
 - **Snuffer** 会吃掉提灯（见上文）。**怪物**会在恐惧满格时到来（见上文）。
-- 新的种类有**六种掉落物**：Revenant Ash、Mite Swarm Core、Shade Mask、Flagship Log、Listener Shard 和 Void Coordinates。它们不能在拍卖行出售。Void-Forged 配方需要其中五种（例如 Flagship Log 用于 Abyssal Drone）；只有 Void Coordinates 仍是没有配方的纪念品。见[资源](/wiki/06-Items/Resources.md)。
+- 新的种类有**六种掉落物**：Revenant Ash、Mite Swarm Core、Shade Mask、Flagship Log、Listener Shard 和 Void Coordinates。它们不能在拍卖行出售。Void-Forged 配方需要其中五种（例如 Flagship Log 用于 Abyssal Drone）；只有 Void Coordinates 仍是没有配方的纪念品，它也打不开任何传送门。见[资源](/wiki/06-Items/Resources.md)。
 
 指南中关于它们的条目，按你的指南所记录的显示：
 
@@ -256,7 +257,7 @@ Static 的源头：**Throat** 里一只巨大的水晶耳朵，藏在活水晶�
 - **噪音满 {{guide:behaviour.ability:noise.stacks@The Listener}} 层时，它可能选中你。** 一次只选一名飞行员：先是一个简短的预兆，然后是一道沉重的光束。你到达真正的光、安全的地方或隐形，在你与它之间隔上一堵墙，飞出它的射程，或关灯飞行时，光束就会中断；已经关灯飞行的飞行员不会被选中。一次选择之后它要等几秒才选下一个，被选中的飞行员从零重新开始。
 - **安静会清除它。** 不开火地关灯飞行 {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} 秒，会清除你的噪音。小队轮流制造噪音。
 - 它的身体很宽：你激光的射程是算到它边缘的，而不是中心。
-- 它死后 {{guide:vitals.respawn@The Listener}} 会回来。它的箱子只掷一次，在击杀所报酬的飞行员之间分配；其中有一个 **Void Coordinates**。参与击杀它是失落的远征队的第 10 步。
+- 它死后 {{guide:vitals.respawn@The Listener}} 会回来。它的箱子只掷一次，在击杀所报酬的飞行员之间分配；其中有一个 **Void Coordinates**。参与击杀它是失落的远征队的第 10 步，这一步会打开通往 [`DV-2`](#dv-2-event-horizon) 的传送门。
 
 ### Dormant 虫群的来访 {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ Deep Void 的任务链，一次一步，每一步一生只有一次（重置不�
 
 **Void 合约。** 领取了 *First Light* 之后，Void Control 每天还会张贴三份合约，所有飞行员都一样：一份简单、一份中等、一份困难，从十四份中选出（猎杀一定数量的 Void、Lurker、Snuffer、Revenant、Mite、Shade、Angler 或 Deep Mass，点亮提灯，飞一段长巡逻，或参与击杀 Leviathan）。像任务一样接取、完成和领取；没完成的会在每天 00:00 UTC 换日时消失。没有连续奖励。每份支付一个步骤的四分之一，在 Deep Void 完成的工作按**你自己世界**的倍率支付（Alpha ×1，Beta ×2，Gamma ×3）：一天的三份在加成之前，在 Alpha 支付 1,192,500 Credits 和 8,925 Thulium，在 Beta 是两倍，在 Gamma 是三倍，另加 38 暗物质。只有困难合约会额外加一块 Dark Matter Plate。高难度合约的四种之中，Leviathan Hunt 和 False Lights 还会再给 1 个 Void Plate（不能在拍卖行出售）。
 
+## DV-2, Event Horizon
+
+Deep Void 的第二张地图是采矿地图。它又小又亮，整个南缘就是一个黑洞的事件视界。小行星不断从北边落入其中。这里没有黑暗，也没有恐惧，但也没有外星人、任务或空间站：飞进去，击碎有报酬的小行星，在船体耗尽之前离开。
+
+- **怎么进去。** 完成失落的远征队的最后一步*最后的日志*。传送门在 `DV-1`，位于 Last Light 中心以北 900 单位处。如果没有完成任务，或者游戏版本过旧，跳跃就不会开始，游戏会告诉你原因。Void Coordinates 打不开任何东西：只看任务。
+- **怎么回来。** 你会到达地图北部通往 `DV-1` 的传送门。它随时可以带你回去。**返回基地**和在 `DV-1` 一样，在任何地方都可以使用。
+- **整个服务器一张地图。** 大小为 16,000 × 9,000 单位，由 Alpha、Beta 和 Gamma 的飞行员共享。
+- **唯一的安全处。** 传送门周围 450 单位的环是安全的：没有 PvP，没有引力，没有辐射，小行星也不会撞到你。和所有安全区一样，开火会使保护失效。其他任何地方都是 PvP。
+- **死亡**会像在 `DV-1` 一样把你送回基地，整段路程都得重走一遍。
+
+### 致命的边缘 {#the-deadly-edge}
+
+- **南缘会致命。** 任何碰到它的舰船都会被摧毁，无论船体和护盾有多少。小地图会标出这条边缘。
+- **引力**在环外任何地方都会把你的舰船往南拉：最北端每秒 65 单位，距边缘 1,500 单位处为 120，1,000 处为 220。不在飞行的舰船会被带着走，所以要一直飞。
+- **你的不归点**是引力等于你速度的位置。地面和小地图上有一条红线标出它。舰船越慢，这条线就越靠北：标准配置的 Ironclad 距边缘约 2,450 单位，Wraith 为 950，Storm 为 470。速度低于每秒 65 单位的舰船在这里根本无法向北飞。
+- **辐射**在环外任何地方都会灼烧你的船体，护盾无法抵挡。满船体在传送门处约可撑 7 分钟，距边缘 2,700 单位处 2 分钟，400 单位处 9 秒。[Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) 能降低剂量。
+- **漂走的东西就没了。** 碎块和货箱也会向南漂，到达边缘就会消失。射入边缘的 N.I.K.E. 不会产生 Dark Matter：只有 `DS-4` 的[黑洞](/wiki/03-Mechanics/Black-Hole.md)才会。
+
+### 坠落的小行星 {#the-falling-asteroids}
+
+每秒落下四颗小行星，每颗大约下落 37 秒。几乎全都是灰色的 **Cinder**，里面什么也没有。有报酬的有四种：
+
+| 小行星 | 多久落下一颗 |
+| :--- | ---: |
+| Quorvium Boulder | 30 秒 |
+| Rich Lode | 40 秒 |
+| Prism Cluster | 50 秒 |
+| Ancient Husk | 90 秒 |
+
+- **所有人都按 Gamma 的数值。** 无论你来自哪个世界，船体和报酬都是 [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds) 的。谁拿到碎块，遵循[所有小行星的规则](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks)。
+- **及时击碎它。** 到达边缘的小行星就没了。一名飞行员用 **Rivet III** 火箭就能及时击碎 Quorvium Boulder。另外三种需要 Rocket Launcher 或第二名飞行员。
+- **躲开它。** 撞上你舰船的小行星会造成相当于最大船体 20% 的伤害，先扣护盾。它会在你的舰船上撞碎，不给任何人报酬。
+
 ## 小贴士 {#good-to-know}
 
 - **带上燃料。** 给提灯用的暗物质，以及长途穿行前清空的恐惧条。照明弹只亮几秒，能引开制导火箭，但挡不住任何东西。
@@ -300,4 +334,5 @@ Deep Void 的任务链，一次一步，每一步一生只有一次（重置不�
 - [星图航行](/wiki/01-General/Spacemap%20Travel.md)：星系地图上的 Deep Void 页面。
 - [成就](/wiki/03-Mechanics/Achievements.md)：点灯人、制图师、异星学家和筑门者。
 - [Dormant 虫群](/wiki/05-Swarms/Dormant-Swarm.md)：来访 Silent Expanse 的虫群。
-- [黑洞](/wiki/03-Mechanics/Black-Hole.md)：Maw 的陷阱共用的引力、辐射和视界。
+- [黑洞](/wiki/03-Mechanics/Black-Hole.md)：Maw 的陷阱和 `DV-2` 南缘共用的引力、辐射和视界。
+- [小行星采矿](/wiki/03-Mechanics/Asteroid-Mining.md)：如何击碎小行星，以及谁拿到碎块。

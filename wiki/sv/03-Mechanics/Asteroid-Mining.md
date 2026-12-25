@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: da0d6b34db13c112 -->
+<!-- wiki-i18n source: a038c547db7f7f49 -->
 <!-- wiki-i18n title: Asteroidbrytning -->
 # Asteroidbrytning {#asteroid-mining}
 
-**Asteroider** är stora stenar som ligger i flygplanet i koncernernas sektorer och i farosektorerna. De rör sig aldrig och skjuter aldrig. Spräng en med **raketer** eller **lasrar** så brister den i små **bitar** av krediter, Thulium och malm, som du plockar upp som [last](/wiki/03-Mechanics/Cargo.md). Raketer är rätt verktyg för jobbet: dina lasrar skadar också en asteroid, men bara med 5 % av vad de gör mot ett skepp, och drönare gör ingenting med den. En sak till spränger asteroider åt dig: en dockad **Mole**-P.E.T. ([nedan](#the-mole-pet)).
+**Asteroider** är stora stenar som ligger i flygplanet i koncernernas sektorer och i farosektorerna. De ligger stilla och skjuter aldrig. Bara på [`DV-2`](/wiki/03-Mechanics/Deep-Void.md#the-falling-asteroids) i Deep Void faller asteroider. Spräng en med **raketer** eller **lasrar** så brister den i små **bitar** av krediter, Thulium och malm, som du plockar upp som [last](/wiki/03-Mechanics/Cargo.md). Raketer är rätt verktyg för jobbet: dina lasrar skadar också en asteroid, men bara med 5 % av vad de gör mot ett skepp, och drönare gör ingenting med den. En sak till spränger asteroider åt dig: en dockad **Mole**-P.E.T. ([nedan](#the-mole-pet)).
 
 Brytning är ett annat jobb än jakt, inte en ersättning för den: det ger ingen XP, ingen heder och inga rankningspoäng, och raketerna du skjuter kostar krediter eller Thulium. Det du får är krediter och Thulium, malm till [Smedjan](/wiki/06-Items/Forge.md) och till tillverkning utan strid, och ett jobb som en [grupp](/wiki/03-Mechanics/Groups.md) kan dela. Det betalar bra: enligt spelets egen modell ger en timme vid rätt asteroider med rätt raket ungefär 2,6 till 6,8 gånger så mycket som den bästa jakttimmen på din nivå, när raketerna är betalda. Det finns ingen daglig gräns: varje bit du plockar upp betalar fullt ut, så det som sätter gränsen för din dag är de asteroider som sektorn håller och hur fort de växer tillbaka.
 
@@ -99,6 +99,8 @@ Tabellerna nedan ger siffrorna för en Alpha-asteroid. **Skrov** är världens f
 ## Var de finns {#where-they-are}
 
 Varje hemsektor för de tre koncernerna och farosektorerna har asteroider, i en egen blandning: mest sorterna i dess ring, med en eller två gäster från ringen ovanför eller under. De neutrala sektorerna, dit ingen port leder, har inga. Farosektorernas asteroider dyker upp från säsongsdagen i tabellen (i Alpha dagen då PvP öppnas, [Första kontakten](/wiki/03-Mechanics/Wipe-Timeline.md); i Beta och Gamma från första dagen), de andra från första dagen. Efter en sprängning växer en ny asteroid av samma sort fram igen efter tiden på sektorns rad. Ingen asteroid ligger nära en pulsar, som lyser från säsongens första dag; från säsongsdag 11 ligger ingen heller nära en jättegrävmaskin eller Dormant Swamps mitt ([Farosektorer](/wiki/01-General/Danger-Sectors.md#where-everything-is)), och en sten som stod där när event 2 började är borta. I Beta och Gamma hålls ringen runt en jättegrävmaskin fri redan från första dagen.
+
+**`DV-2` i Deep Void är annorlunda.** Där faller asteroider dag och natt från norr in i ett svart hål, och inget fält växer tillbaka. De flesta är grå Cinder, som inte innehåller något; några få sorter ger lön, med Gammas skrov och lön för alla. Ditt skepp flyger inte runt dem: en som träffar det kostar dig skrov eller sköld och ger ingen något. Se [DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon).
 
 <!-- asteroids-maps:begin -->
 <!-- Generated from server/Resources/Asteroids.json (and Rockets.json, Pets.json) by scripts/asteroids-wiki.sh: don't edit by hand. -->

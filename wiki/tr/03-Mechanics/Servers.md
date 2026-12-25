@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: Sunucular -->
 # Sunucular {#servers}
 
@@ -28,7 +28,7 @@ Oyun kapanırsa ya da bağlantı kesilirse bölgesel sunucu seni kısa bir süre
 | Ne | Bölgesel bir sunucuda |
 | :--- | :--- |
 | Uçmak, savaşmak, ganimet, droneler, evcil hayvanlar, roketler, kısayol çubuğu | Helsinki’dekiyle aynı |
-| [Görevler](/wiki/03-Mechanics/Quests.md) | her zamanki gibi alınır, izlenir ve teslim edilir; ödül Helsinki’de, bir kez ödenir |
+| [Görevler](/wiki/03-Mechanics/Quests.md) | her zamanki gibi alınır, izlenir ve teslim edilir; ödül Helsinki’de, bir kez ödenir. Kış görevleri ve [Void kontratları](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) burada da sayılır, ama ödülleri ana sunucuda alınır: **Üsse dön**, “Oyna” düğmesine bas, Helsinki’yi seç ve ödülü orada Mission Control’den al |
 | Ölmek | ölüm ekranı Helsinki’dekiyle aynı seçenekleri sunar |
 | Sohbet | **Genel** tüm sunucular için tek bir sohbettir ve **Klan** üyeleri nerede uçarsa uçsun klanına ulaşır; Yerel, Grup ve özel mesajlar, öldürme akışı ve Sistem satırları bulunduğun sunucuda kalır ([Sohbet kanalları](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | Gruplar | aynı sunucudaki pilotlarla |

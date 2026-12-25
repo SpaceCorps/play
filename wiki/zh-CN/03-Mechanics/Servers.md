@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: 服务器 -->
 # 服务器 {#servers}
 
@@ -28,7 +28,7 @@ SpaceCorps 运行在三台游戏服务器上：**Helsinki**（欧洲）、**Sing
 | 内容 | 在区域服务器上 |
 | :--- | :--- |
 | 飞行、战斗、战利品、无人机、宠物、火箭、快捷栏 | 与 Helsinki 相同 |
-| [任务](/wiki/03-Mechanics/Quests.md) | 照常接取、追踪和领取；奖励在 Helsinki 发放，只发一次 |
+| [任务](/wiki/03-Mechanics/Quests.md) | 照常接取、追踪和领取；奖励在 Helsinki 发放，只发一次。冬季任务和 [Void 合约](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition)在这里同样计数，但奖励要在主服务器领取：**返回基地**，点击“开始游戏”，选择 Helsinki，然后在那里的 Mission Control 领取 |
 | 阵亡 | 阵亡界面提供与 Helsinki 相同的选择 |
 | 聊天 | **全球**是所有服务器共用的一个聊天，**战队**无论成员在哪里飞行都能传达到你的战队；本地、小队和私聊消息、击杀播报以及系统行留在你所在的服务器上（[聊天频道](/wiki/03-Mechanics/Groups.md#chat-channels)） |
 | 小队 | 与同一服务器上的飞行员 |

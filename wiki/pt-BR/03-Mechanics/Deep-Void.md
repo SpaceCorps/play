@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 22ef5cdadb6ab996 -->
+<!-- wiki-i18n source: e6459eda350fadba -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
-<!-- wiki-search: deep void; dv-1; the hollow reach; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lanterna; lanternas; medo; monstro; sinalizador; escuridão; matéria escura; expedição perdida; travessia; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; cristal; apagão; poço gravitacional; sombras das paredes; sussurros; contratos; ruído -->
+<!-- wiki-search: deep void; dv-1; the hollow reach; dv-2; event horizon; asteroides que caem; cinder; void gate; threshold; seed; unwakened; crossing; breach; last light; lantern; lanterns; snuffer; fear; monster; flare; flares; davidski; leviathan; lost expedition; darkness; running dark; void bloom; static storm; dark matter; lanterna; lanternas; medo; monstro; sinalizador; escuridão; matéria escura; expedição perdida; travessia; graveyard; maw; lattice; throat; drowned flagship; listener; revenant; void mite; shade; blackout; gravity sink; crystal; wall shadows; quartermaster; contract; whisper; dormant swarm; cristal; apagão; poço gravitacional; sombras das paredes; sussurros; contratos; ruído -->
 
 O **Deep Void** é o escuro além do Dormant Swamp. Seu primeiro mapa, **`DV-1` "The Hollow Reach"**, é o maior mapa do jogo, e é escuro: você só vê o que uma luz mostra. Cada mundo abre o caminho matando o Unwakened e construindo um **Void Gate** em `DS-4`; depois, quem tem o cartão abre o portão e todos perto dele atravessam. Lá dentro, a luz mantém você vivo: as Lanternas e Last Light no centro. Os sinalizadores que você carrega iluminam o seu caminho e desviam de você os foguetes guiados, mas não mantêm nada do lado de fora. Quanto mais tempo você fica no escuro, mais **Medo** acumula, e o Medo cheio traz algo que não pode ser morto.
 
@@ -13,6 +13,7 @@ O **Deep Void** é o escuro além do Dormant Swamp. Seu primeiro mapa, **`DV-1` 
 - Um piloto com o **Dormant Keycard** (a recompensa do último [Sinal](/wiki/03-Mechanics/Signals.md)) abre o portão por **5.000 de Thulium**: após **120 segundos**, todos dentro do seu anel atravessam juntos até o **Breach**.
 - Em `DV-1` você vê um cone à frente da sua nave. A **luz verdadeira** (Lanternas acesas, Last Light, o Breach) mantém os alienígenas do Void longe e faz o seu Medo baixar. Um sinalizador não é luz verdadeira: ele não mantém ninguém longe, mas o seu Medo deixa de crescer nele e baixa pela metade da velocidade.
 - Morrer no Deep Void manda você para a sua base. Há PvP em todo lugar fora das zonas seguras. **Voltar à base** exige uma zona segura em qualquer outro mapa (fora de uma, começa na hora uma contagem regressiva de 10 segundos: **Cancelar** a interrompe, **Sair mesmo assim** leva você imediatamente ao hangar, e a sua nave continua no mapa e pode ser destruída até o fim da contagem), mas no Deep Void pode ser usado de qualquer lugar: **Jogar** coloca depois a sua nave de volta no ponto onde você saiu.
+- Atrás de `DV-1` fica [**`DV-2` "Event Horizon"**](#dv-2-event-horizon), um pequeno mapa de mineração na borda de um buraco negro. Ele se abre para você quando você conclui a Expedição Perdida.
 
 ## O Threshold e o Void Gate {#the-threshold-and-the-void-gate}
 
@@ -200,7 +201,7 @@ Todo alienígena do Deep Void é uma ameaça a um piloto sozinho no escuro, e ne
 - Os **Void Mites** voam em nuvens de dez a trinta, principalmente no Glow, e são atraídos pela luz: pelo piloto mais brilhante que eles podem caçar (um sinalizador não os atrai para lugar nenhum e não os segura). Voar no escuro faz com que percam você (um tiro acende a sua luz de novo por 5 segundos), e a luz verdadeira também, na qual nenhum alienígena do Void entra. Cada Mite que toca a sua nave drena o seu escudo e, quando o escudo acaba, o seu casco; uma nuvem inteira destrói uma nave desprotegida, e uma nave que os Mites devoram morre sem assassino nem crédito. Fracos sozinhos: uma explosão grande ou fogo penetrante limpa uma nuvem. **Uma explosão os dispersa**: um foguete de área (um Ember, um Scatter ou uma N.U.K.E.) que estoura no meio deles faz cada Mite que ele alcança soltar a sua nave e voar para longe por 3 segundos; quando voltam, a mordida recomeça pelos primeiros segundos, mais fracos. Disparado contra você mesmo com uma nuvem em cima, ainda custa à sua própria nave metade da explosão. Um aviso diz isso uma única vez, com a tecla para voar no escuro, quando uma nuvem que a sua luz mostra chega a menos de 1.500 unidades.
 - Os **Shades** parecem pilotos: o visual de uma nave de verdade, um ponto no minimapa e um nome de ruído (de três a seis entre `%`, `#`, `@`, `&` e `?`), e brilham como uma nave com a luz ligada. O nome de um piloto é feito de letras, dígitos e sublinhados, nunca de ruído: é assim que você os reconhece. Um Shade mostra o que é quando você se aproxima ou quando ele caça você, e um golpe o mostra a todos por 20 segundos; ele nunca entra na luz verdadeira. Convites e mensagens privadas para ele são respondidos como se não existisse tal piloto. Os Shades assombram o Graveyard e os Hollows.
 - **Snuffers** devoram as Lanternas (veja acima). **O Monstro** vem com o Medo cheio (veja acima).
-- **Seis espólios** pertencem aos novos tipos: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard e Void Coordinates. Não podem ser vendidos no Leilão. As receitas Void-Forged pedem cinco deles (o Flagship Log, por exemplo, para o Abyssal Drone); só as Void Coordinates continuam sendo uma lembrança sem receita. Veja [Recursos](/wiki/06-Items/Resources.md).
+- **Seis espólios** pertencem aos novos tipos: Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard e Void Coordinates. Não podem ser vendidos no Leilão. As receitas Void-Forged pedem cinco deles (o Flagship Log, por exemplo, para o Abyssal Drone); só as Void Coordinates continuam sendo uma lembrança sem receita, e elas não abrem nenhum portal. Veja [Recursos](/wiki/06-Items/Resources.md).
 
 As linhas do guia sobre eles, do jeito que o seu guia as tem:
 
@@ -256,7 +257,7 @@ A fonte do Static: uma enorme orelha de cristal na **Throat**, atrás do cristal
 - **Com {{guide:behaviour.ability:noise.stacks@The Listener}} de Ruído ele pode escolher você.** Um piloto por vez: um aviso curto, depois um raio pesado. O raio se rompe quando você chega à luz verdadeira, a um lugar seguro ou a uma camuflagem, põe uma parede entre você e ele, sai do alcance dele ou voa no escuro; um piloto que já voa no escuro não é escolhido. Depois de uma escolha ele espera alguns segundos até a próxima, e o piloto escolhido recomeça do zero.
 - **O silêncio o apaga.** Voar no escuro por {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} segundos sem atirar apaga o seu Ruído. Uma tripulação se reveza para fazer barulho.
 - O corpo dele é largo: o alcance dos seus lasers é contado até a borda dele, não até o meio.
-- Ele volta {{guide:vitals.respawn@The Listener}} depois de morrer. A caixa dele é sorteada uma vez e dividida entre os pilotos que a destruição dele paga; uma **Void Coordinates** está nela. Participar da destruição dele é a etapa 10 da Expedição Perdida.
+- Ele volta {{guide:vitals.respawn@The Listener}} depois de morrer. A caixa dele é sorteada uma vez e dividida entre os pilotos que a destruição dele paga; uma **Void Coordinates** está nela. Participar da destruição dele é a etapa 10 da Expedição Perdida, que abre o portal para [`DV-2`](#dv-2-event-horizon).
 
 ### A visita do enxame Dormant {#the-dormant-swarms-visit}
 
@@ -284,6 +285,39 @@ A cadeia de missões do Deep Void, uma etapa por vez e cada uma só uma vez na v
 
 **Contratos do Void.** Depois de resgatar *First Light*, o Void Control também afixa três contratos por dia, iguais para todos os pilotos: um fácil, um médio e um difícil, entre catorze (caçar um número de Voids, Lurkers, Snuffers, Revenants, Mites, Shades, Anglers ou Deep Masses, acender Lanternas, voar uma patrulha longa ou participar da destruição do Leviathan). Aceite, cumpra e resgate como missões; o que você não terminou some quando o dia vira, às 00:00 UTC. Não há sequências. Cada um paga um quarto de uma etapa, e um resgate por trabalho feito no Deep Void é pago com o multiplicador do **seu próprio mundo** (Alpha ×1, Beta ×2, Gamma ×3): os três do dia pagam, antes dos bônus, 1.192.500 Credits e 8.925 Thulium em Alpha, o dobro em Beta e o triplo em Gamma, mais 38 de Matéria Escura. Só o contrato difícil acrescenta uma Dark Matter Plate. Duas das quatro linhas do contrato difícil, Leviathan Hunt e False Lights, somam também um Void Plate (nunca vendido no Leilão).
 
+## DV-2, Event Horizon
+
+O segundo mapa do Deep Void é um mapa de mineração. Ele é pequeno e claro, e toda a sua borda sul é o horizonte de eventos de um buraco negro. Asteroides caem nele do norte o tempo todo. Aqui não há escuridão nem Medo, e também não há alienígenas, missões ou estações: você entra, quebra o que paga e sai antes que o seu casco acabe.
+
+- **Como entrar.** Conclua *O último registro*, a última etapa da Expedição Perdida. O portal fica em `DV-1`, 900 unidades ao norte do centro de Last Light. Sem a missão, ou com uma versão antiga do jogo, o salto não começa e o jogo diz por quê. As Void Coordinates não abrem nada: só a missão conta.
+- **Como voltar.** Você chega ao portal para `DV-1`, no norte do mapa. Ele leva você de volta a qualquer momento. **Voltar à base** funciona de qualquer lugar, como em `DV-1`.
+- **Um mapa para o servidor inteiro.** Ele mede 16.000 × 9.000 unidades, e os pilotos de Alpha, Beta e Gamma o compartilham.
+- **Um só lugar seguro.** O anel de 450 unidades ao redor do portal é seguro: sem PvP, sem atração, sem radiação, e nenhum asteroide atinge você ali. Atirar encerra a proteção, como em toda zona segura. Em todo o resto do mapa há PvP.
+- **A morte** manda você para a sua base, como em `DV-1`, e você tem que fazer a viagem inteira de novo.
+
+### A borda mortal {#the-deadly-edge}
+
+- **A borda sul mata.** Toda nave que toca nela é destruída, não importa o casco e o escudo. O minimapa marca a borda.
+- **A atração** puxa a sua nave para o sul em todo lugar fora do anel: 65 unidades por segundo no extremo norte, 120 a 1.500 unidades da borda e 220 a 1.000. Uma nave que não voa é arrastada, então continue voando.
+- **O seu ponto sem retorno** fica onde a atração se iguala à sua velocidade. Uma linha vermelha o mostra no chão e no minimapa. Quanto mais lenta a sua nave, mais ao norte fica a linha: a cerca de 2.450 unidades da borda para uma Ironclad original, 950 para uma Wraith e 470 para uma Storm. Uma nave que voa a menos de 65 unidades por segundo não consegue avançar para o norte aqui.
+- **A radiação** queima o seu casco em todo lugar fora do anel, e o seu escudo não a absorve. Um casco cheio dura cerca de 7 minutos no portal, 2 minutos a 2.700 unidades da borda e 9 segundos a 400. [Radiation tech](/wiki/03-Mechanics/Pilot-Skills.md) reduz a dose.
+- **O que fica à deriva se perde.** Fragmentos e caixas também vão à deriva para o sul, e o que chega à borda some. Um N.I.K.E. disparado contra a borda não produz Dark Matter: só o [buraco negro](/wiki/03-Mechanics/Black-Hole.md) de `DS-4` produz.
+
+### Os asteroides que caem {#the-falling-asteroids}
+
+Quatro asteroides caem a cada segundo, cada um por cerca de 37 segundos. Quase todos são **Cinder** cinzentos, que não contêm nada. Quatro tipos pagam:
+
+| Asteroide | Cai um a cada |
+| :--- | ---: |
+| Quorvium Boulder | 30 s |
+| Rich Lode | 40 s |
+| Prism Cluster | 50 s |
+| Ancient Husk | 90 s |
+
+- **Os números de Gamma para todos.** O casco e o pagamento são os de [Gamma](/wiki/03-Mechanics/Asteroid-Mining.md#the-worlds), seja qual for o seu mundo. Quem fica com os fragmentos segue as [regras de todo asteroide](/wiki/03-Mechanics/Asteroid-Mining.md#who-gets-the-chunks).
+- **Quebre a tempo.** Um asteroide que chega à borda está perdido. Um piloto sozinho com foguetes **Rivet III** consegue quebrar um Quorvium Boulder a tempo. Os outros três pedem um Rocket Launcher ou um segundo piloto.
+- **Saia da frente.** Um asteroide que atinge a sua nave tira 20% do seu casco máximo, primeiro do escudo. Ele se despedaça na sua nave e não paga ninguém.
+
 ## Bom saber {#good-to-know}
 
 - **Leve combustível.** Matéria Escura para as Lanternas e a barra de Medo vazia para uma travessia longa. Um sinalizador ilumina por alguns segundos e desvia de você os foguetes guiados, mas não mantém nada afastado.
@@ -300,4 +334,5 @@ A cadeia de missões do Deep Void, uma etapa por vez e cada uma só uma vez na v
 - [Viagem no mapa espacial](/wiki/01-General/Spacemap%20Travel.md): a página do Deep Void no mapa da galáxia.
 - [Conquistas](/wiki/03-Mechanics/Achievements.md): Acendedor de Lanternas, Cartógrafo, Xenólogo e Construtor de portais.
 - [Enxame Dormant](/wiki/05-Swarms/Dormant-Swarm.md): o enxame que visita a Silent Expanse.
-- [Buraco negro](/wiki/03-Mechanics/Black-Hole.md): a atração, a radiação e o horizonte que os poços do Maw compartilham.
+- [Buraco negro](/wiki/03-Mechanics/Black-Hole.md): a atração, a radiação e o horizonte que os poços do Maw e a borda sul de `DV-2` compartilham.
+- [Mineração de asteroides](/wiki/03-Mechanics/Asteroid-Mining.md): como quebrar um asteroide e quem fica com os fragmentos.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36f074030a153dcb -->
+<!-- wiki-i18n source: 936166be87266299 -->
 <!-- wiki-i18n title: Servrar -->
 # Servrar {#servers}
 
@@ -28,7 +28,7 @@ Om spelet stängs eller anslutningen bryts väntar den regionala servern på dig
 | Vad | På en regional server |
 | :--- | :--- |
 | Flyga, strida, byte, drönare, husdjur, raketer, snabbfältet | som i Helsinki |
-| [Uppdrag](/wiki/03-Mechanics/Quests.md) | tas, följs och hämtas ut som vanligt; en utbetalning görs i Helsinki, en gång |
+| [Uppdrag](/wiki/03-Mechanics/Quests.md) | tas, följs och hämtas ut som vanligt; en utbetalning görs i Helsinki, en gång. Vinteruppdrag och [Void-kontrakt](/wiki/03-Mechanics/Deep-Void.md#the-lost-expedition) räknas här också, men belöningen hämtas på hemservern: **Tillbaka till basen**, tryck på ”Spela”, välj Helsinki och hämta den där i Mission Control |
 | Dö | dödsskärmen erbjuder samma val som i Helsinki |
 | Chatt | **Global** är en enda chatt för alla servrar och **Klan** når din klan var dess medlemmar än flyger; Lokal, Grupp och privata meddelanden, dödsloggen och Systemraderna stannar på servern du är på ([Chattkanaler](/wiki/03-Mechanics/Groups.md#chat-channels)) |
 | Grupper | med piloter på samma server |

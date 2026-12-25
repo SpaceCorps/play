@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a5d937fb60c81c43 -->
+<!-- wiki-i18n source: 6ad2b2cc69aeeaa0 -->
 <!-- wiki-i18n title: ブラックホール -->
 # ブラックホール {#the-black-hole}
 
@@ -7,6 +7,8 @@
 危険セクター 4（`DS-4`、PvP ゾーンの中心）のちょうど真ん中に、ブラックホールが闇の中に浮かんでいます。どのワールド（Alpha、Beta、Gamma）でも、シーズンのどの日でも、平和プロトコル中でも、同じです。近づきすぎたものは飲み込み、返すのはただ1つ、N.I.K.E. ロケットを撃ち込んだときの [Dark Matter](#dark-matter) だけです。研究からプレートまでの全体の流れは [Dark Matter と Dark Matter Plate](/wiki/03-Mechanics/Dark-Matter.md)にあります。各シーズンの[宇宙のワイプ](/wiki/03-Mechanics/Wipe-Timeline.md)の72時間前から、ブラックホールは元の1.8倍の大きさまで成長します（[ワイプ前の成長](#growing-before-the-wipe)）。このページのそれ以外の記述は、すべて通常の大きさでの値です。
 
 冬のイベント中、ブラックホールは巨大な雪玉として描かれます。変わるのは見た目だけです。引力、放射線、リング、警告、帰還不能点はブラックホールそのもので、このページの説明どおりです。
+
+Deep Void の `DV-2` には別のブラックホールがあり、マップの南端全体が事象の地平線です。引力と放射線はこのブラックホールと同じように働きますが、ワイプ前に大きくなることはなく、Dark Matter もできません。[DV-2, Event Horizon](/wiki/03-Mechanics/Deep-Void.md#dv-2-event-horizon) を参照してください。
 
 ![A Wraith approaches the black hole from 3,500 units: the radiation and pull rings lie around it like a gravity well](../../img/wiki-img/shots/black-hole-approach.jpg)
 ![Looking down on the black hole from 1,300 units: the shadow, the photon ring and the spiral of the accretion disk, with the starfield bent around it](../../img/wiki-img/shots/black-hole-closeup.jpg)
@@ -152,6 +154,23 @@
 - 古いバージョンのゲームには、ブラックホールが表示されません。警告と誘導は受けられ、命令すれば、それでもリングの中へ飛び込めます。
 
 ドローンは艦とともに飛びます。積荷がリングの内側に置かれることはなく、そこに落ちるはずのコンテナはその縁に置かれます。例外は Dark Matter のコンテナだけです。
+
+## 多連装ロケット発射機（MLRS） {#mlrs}
+
+**MLRS** のプラットフォームは、DS-4 のブラックホールの真南 4,800 ユニット、放射線のリングから 800 ユニット外側にあります。ミニマップの青い三角形が目印です。プラットフォームの上のラベルをクリックすると、操作画面が開きます。使うには **600 ユニット**以内に近づき、クロークを解除してください。
+
+シーズンの終わりにはブラックホールが[大きくなり](#growing-before-the-wipe)ますが、プラットフォームの場所は変わりません。放射線はワイプの約 **60 時間**前、引力は約 **36 時間**前にそこへ届きます。そのため、プラットフォームで止まった艦は船体を失い、最後の 1 日半は穴のほうへも引かれます。
+
+**N.I.K.E.を10発発射**を押すと、すぐに 1 発、その後 **150 ミリ秒**ごとに 1 発ずつ、10 発すべてを撃ちます。最後のロケットは、最初の 1.35 秒後に発射されます。1 回の斉射で**ロケット 10 発、Power Core 1 個、Ancient Control Unit 半分**を使い、特殊ロケットの 5 秒のタイマーが始まります。最初の斉射で Ancient Control Unit を 1 個まるごと装填します。2 回目は残りの半分を使い、その間にログアウトしていても使えます。使わなかった半分は、シーズンのワイプで失われます。
+
+**+** と **−** で、それぞれの種類の Reinforced Plate を積むロケットの数を選びます。両方を 0 にすると、空のロケットを撃ちます。地平線に達したロケットは、1 発ごとに Dark Matter のコンテナを生みます。プレートを積んだロケットは、もう一方の素材の Reinforced Plate も 1 枚、直接インベントリに届けます。
+
+| ロケット 1 発の積載 | 地平線から戻るもの |
+| --- | --- |
+| Orvium Reinforced Plate 10枚 | Velkonite Reinforced Plate 1枚 |
+| Velkonite Reinforced Plate 10枚 | Orvium Reinforced Plate 1枚 |
+
+たとえば、3 発に Orvium Reinforced Plate、5 発に Velkonite Reinforced Plate を積むと、それぞれ 30 枚と 50 枚を使います。2 発は空で飛びます。10 発すべてが穴に達すると、Velkonite Reinforced Plate 3 枚と Orvium Reinforced Plate 5 枚が戻ります。不発のロケットや艦に当たったロケットは、積んだものを失います。
 
 ## Dark Matter の入手 {#dark-matter}
 
