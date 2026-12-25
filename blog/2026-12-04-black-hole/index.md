@@ -108,8 +108,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [SpaceCorps Danger Sectors: the PvP core](https://play.spacecorps.tech/blog/2026-12-17-danger-sectors/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
+- [SpaceCorps ship skins, auras and exhaust looks](https://play.spacecorps.tech/blog/2026-12-25-cosmetics/)
+- [SpaceCorps asteroid mining: rockets, chunks, pay](https://play.spacecorps.tech/blog/2026-12-25-asteroid-mining/)
 - [SpaceCorps Phantasm: the alien that attacks first](https://play.spacecorps.tech/blog/2026-12-24-phantasm/)
-- [SpaceCorps Crystalys: the hardest ordinary alien](https://play.spacecorps.tech/blog/2026-12-24-crystalys/)
-- [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

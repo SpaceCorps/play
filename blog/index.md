@@ -2,6 +2,8 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-25: [SpaceCorps ship skins, auras and exhaust looks](https://play.spacecorps.tech/blog/2026-12-25-cosmetics/index.md): SpaceCorps ship skins explained: what a look changes, the skin collections, 24 colours, aura and exhaust effects, the Wardrobe and how to get new looks.
+- 2026-12-25: [SpaceCorps asteroid mining: rockets, chunks, pay](https://play.spacecorps.tech/blog/2026-12-25-asteroid-mining/index.md): SpaceCorps asteroid mining explained: which rockets break which rocks, what the chunks pay, where the asteroids are, who gets the loot and the Mole P.E.T.
 - 2026-12-24: [SpaceCorps Phantasm: the alien that attacks first](https://play.spacecorps.tech/blog/2026-12-24-phantasm/index.md): The SpaceCorps Phantasm explained: its hull, shield and damage, where it lives, how its chase ends, what it pays and drops, and how tiers change it.
 - 2026-12-24: [SpaceCorps Crystalys: the hardest ordinary alien](https://play.spacecorps.tech/blog/2026-12-24-crystalys/index.md): SpaceCorps Crystalys guide: its hull, shield and damage, where it lives, how its chase works, what a kill pays and drops, and how to survive one.
 - 2026-12-23: [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/index.md): SpaceCorps engines and thrusters explained: Engine I to IV, Impulse and Momentum thrusters, what they cost, which goes where and how speed is counted.
