@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Wipe-idővonal -->
 # Wipe-idővonal és szezonok {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Az alkatrészeket az Energiamaterializáló felületén szerzed, amely a helyi e
 
 Amint minden alkatrész megvan, és a Chrono-Gate teljesen stabilizálva van, a portál megnyitja a hozzáférést a személyes **tranzittárolódhoz** (átviteli kocsi vagy utazókapszula néven is ismert). Ez a zsebdimenzió megvédi a holmidat attól, hogy törlődjön a wipe alatt. Az [Aukción](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) meghirdetett tárgyaid a wipe-kor laza tárgyként visszajönnek hozzád, amelyeket a wipe a többihez hasonlóan töröl, ha nem teszed őket a Tranzittárolóba; a tételekben tartott licitjeidet visszatérítik.
 
-### A tárolóhajó {#the-cache-ship}
+### Hajók és felszerelés {#the-cache-ship}
 
-A tárolóban **egy hajót** zárolhatsz. A zárolt hajó **megtart mindent, ami rá van szerelve**, mindkét konfigurációban, a darabokba szerelt erősítőkkel, cellákkal és fúvókákkal együtt: tedd rá a legjobb felszerelésed. A wipe után ez lesz az aktív hajód.
+Minden hajó megmarad. Az aktív és a kutatással kiválasztott hajók mindkét konfiguráció felszerelését megtartják. A hajókkal továbbra is repülhetsz, és át is szerelheted őket.
 
-* **Újra feloldhatod.** A zárolt hajóval amíg zárolva van, nem lehet repülni, felszerelni, leszerelni, átalakítani vagy páncélozni. Nyomd meg a **Hajó feloldása** gombot a tárolóhajó kártyáján (dokkolva kell lenned), és újra közönséges hajó: a felszerelése rajta marad. A wipe előtt annyiszor zárolhatod újra, vagy zárolhatsz másik hajót, ahányszor csak akarod; az a hajó, amely a wipe érkezésekor nincs zárolva, mint bármelyik másik, lecsupaszodik, és helyette az aktív hajód tartja meg a felszerelését.
-* **Kell egy másik hajó, amivel repülsz.** A hajónak dokkolva kell lennie, nem lehet megsemmisült, és nem állhat sorban rajta átalakítás, neked pedig kell még egy hajó, amellyel tudsz repülni. Ha az aktív hajódat zárolod, a többi hajód közül a legjobb lesz az aktív, és a játék megmondja, melyik.
-* **A skinek, a drónok és a P.E.T.-ek nincsenek zárolva.** A kinézet zárolt hajón is megváltoztatható.
-* A Hangár egy lakattal jelöli a zárolt hajót, a szezon 26. napjától pedig minden hajókártya megmondja, hogy a hajó megtartja-e a felszerelését a wipe-nál, vagy lecsupaszítják.
+Válassz további hajókat. A szabad helyeket a legtöbb felszerelt tárggyal rendelkező hajók kapják.
 
-### Három rekesz és a rakomány {#bays-and-cargo}
+* **A(z) 2. hely kutatása** — Végleg megőrzöd egy további hajó felszerelését 2 500 000 Thulium és 100 sötétanyag-lemezért?
+* **A(z) 3. hely kutatása** — Végleg megőrzöd egy további hajó felszerelését 10 000 000 Thulium és 250 sötétanyag-lemezért?
 
-* **Három, egyenként 10 helyes rekesz**: egy a lézereknek, egy a pajzsoknak és egy a hajtóműveknek. Egy laza lézer, pajzs vagy hajtómű a rekeszébe kerül, amíg van benne hely, a beléje szerelt erősítőkkel, cellákkal és fúvókákkal együtt. A rekeszekben lévő tárgyak **nem nyomnak semmit**.
-* **A rakomány 100 tonnát (100 000 kg) bír** minden másból, ami laza: nyersanyag, lőszer, boosterek, extrák, és azok a lézerek, pajzsok és hajtóművek, amelyek nem férnek a rekeszükbe. [Tárgyanként mérik](#item-weight).
-* A tárgyakat a hangárleltáradból adod hozzá a Galaxiskapuk oldal Tranzittároló fülén. Felszerelt tárgyak nem kerülhetnek bele, hajók, drónok, formációk és P.E.T. Stationök sem: ezek enélkül is megmaradnak.
+### Raktér {#bays-and-cargo}
 
-### Nincs tárolóhajó {#without-a-cache-ship}
+A lézereknek, pajzsmagoknak, hajtóműveknek és hajótestlemezeknek típusonként 10 súlytalan hely jut. A többi a 250 t (250 000 kg) kapacitású raktérbe kerül. Az azonos halmozható tárgyak összeadódnak. A felszerelések külön maradnak. [⚖](#item-weight)
 
-Nem kell hajót zárolnod. Ha egy sincs zárolva, az **aktív hajód megtartja, ami rá van szerelve**, mindkét konfigurációban, ahogy mindig is, Chrono-Gate nélkül is. A rekeszek és a rakomány működnek, amint a kapu kész.
+### Automatikus átvitel {#without-a-cache-ship}
+
+Az aktív hajó automatikusan megtartja minden felszerelését.
 
 ### Lőszer és rakéták {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Más ilyen magától nem marad meg: a N.I.K.E., a N.U.K.E., az EMP Charge és mi
 
 A wipe sosem viszi el a legjobb Rocket Launchereidet és Extra CPU-idat. Azok közül, amelyeket a fenti szabályok még nem őriznek meg, megmarad a **3 legjobb Rocket Launcher**, bármelyik szintű (a Rocket Launcher V megelőzi a IV-et, és így tovább), és típusonként a **3 legjobb Extra CPU**. A típus a CPU-k családja: a Cloaking CPU S, M és L egy típus (az L a legjobb), a Base CPU I és II egy másik, a Jump CPU, az Auto-Repair CPU és az Auto-Rocket CPU pedig egy-egy külön típus. Két egyforma darab közül az megy előre, amelyikből több használat maradt.
 
-Ami már megmarad, azt nem számoljuk: az a Rocket Launcher vagy CPU, amely azon a hajón van, amelyik megtartja a felszerelését (a tárolóhajód, vagy az aktív hajód, ha egyik sincs lezárva), felszerelve marad, és a 3 legjobb szabad darabod emellett szintén megmarad. Ugyanez igaz arra, ami a tárolóban van. Az a darab, amely olyan hajón van, amelyik nem tartja meg a felszerelését, úgy versenyez, mint egy szabad, és a megmaradók lekerülnek arról a hajóról. Az [Aukció](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) felületen kínált Rocket Launcherek és CPU-k a wipe előtt hazatérnek hozzád, és szabad darabként számítanak. Nem használnak a tároló kapacitásából.
+Ami már megmarad, azt nem számoljuk: az a Rocket Launcher vagy CPU, amely azon a hajón van, amelyik megtartja a felszerelését, felszerelve marad, és a 3 legjobb szabad darabod emellett szintén megmarad. Ugyanez igaz arra, ami a tárolóban van. Az a darab, amely olyan hajón van, amelyik nem tartja meg a felszerelését, úgy versenyez, mint egy szabad, és a megmaradók lekerülnek arról a hajóról. Az [Aukció](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) felületen kínált Rocket Launcherek és CPU-k a wipe előtt hazatérnek hozzád, és szabad darabként számítanak. Nem használnak a tároló kapacitásából.
 
 A Laser Optics, az Organic Scanner és a Repair Drone nem CPU, és a tárolón kívül a korábbiak szerint elvész; az Extra Slots CPU-k telepítve vannak, nem hordozva, és úgyis megmaradnak. A wipe-előnézet minden birtokolt típusnál kiírja, hány marad meg és hány veszne el.
 
@@ -141,11 +139,11 @@ Minden tárgynak rögzített súlya van. Egy halom ennek a súlynak és a mennyi
 * *Harci rakéták* (lásd: [Rakéták](/wiki/06-Items/Rockets.md)): darabonként 1 kg
 * *N.I.K.E. és N.U.K.E.*: darabonként 250 kg
 
-* **Példa**: ha a lézerrekesz tele van, további 40 lézer 40 × 2 500 kg = 100 000 kg, és pontosan megtölti a rakományt; a 41.-et elutasítják. Ha a hajtóműrekesz tele van, egy további Engine III a beleszerelt három fúvókájával 2 500 + 3 × 1 000 = 5 500 kg-ot nyom. Az erőforrások könnyűek: egy 1 000 darab ércből álló halom 1 000 kg-ot nyom, 100 lemez pedig 500 kg-ot.
+* **Példa**: ha a lézerrekesz tele van, további 100 lézer 100 × 2 500 kg = 250 000 kg, és pontosan megtölti a rakományt; a 101.-et elutasítják. Ha a hajtóműrekesz tele van, egy további Engine III a beleszerelt három fúvókájával 2 500 + 3 × 1 000 = 5 500 kg-ot nyom. Az erőforrások könnyűek: egy 1 000 darab ércből álló halom 1 000 kg-ot nyom, 100 lemez pedig 500 kg-ot.
 
 ### A tároló befagyasztása {#confirm-lock}
 
-A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a rekeszeknek és a rakománynak: amíg be vannak fagyasztva, semmit sem lehet beletenni vagy kivenni, amíg fel nem oldod őket. Ez nem feltétel: ami a tárolóban van, befagyasztva vagy sem, átmegy a wipe-on. Semmi köze a tárolóhajó zárolásához, amelyet a **Hajó feloldása** gombbal oldhatsz fel.
+A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a rekeszeknek és a rakománynak: amíg be vannak fagyasztva, semmit sem lehet beletenni vagy kivenni, amíg fel nem oldod őket. Ez nem feltétel: ami a tárolóban van, befagyasztva vagy sem, átmegy a wipe-on. A hajókkal továbbra is repülhetsz, és át is szerelheted őket.
 
 **FIGYELMEZTETÉS**: minden tárgy, amelyet a fenti szabályok nem tartanak meg (azon a hajón van felszerelve, amely megtartja a felszerelését, a Skylabodba van beszerelve, a tranzittárolóban van, drón, drónformáció, P.E.T. Station vagy a határokon belüli lőszer és harci rakéta), **véglegesen megsemmisül** a feketelyuk-kitörés során.
 

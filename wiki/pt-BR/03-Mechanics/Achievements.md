@@ -1,16 +1,16 @@
-<!-- wiki-i18n source: 1b793e638e0a47b9 -->
+<!-- wiki-i18n source: bdd2013aa0776202 -->
 <!-- wiki-i18n title: Conquistas -->
 # Conquistas {#achievements}
 
-As conquistas são as metas de toda a carreira de um piloto: destruir seu primeiro alienígena, alcançar o nível 21, ter um bilhão de créditos, sobreviver a um reset. O jogo conta tudo por você. Existem **71** delas, em **8** grupos e **5** categorias. Cada uma paga **uma vez por conta, para sempre**: créditos por todas e, na maioria, um **título** para usar ao lado do seu nome. Um reset nunca tira de você uma conquista, a recompensa dela ou o título dela.
+As conquistas são as metas de toda a carreira de um piloto: destruir seu primeiro alienígena, alcançar o nível 21, ter um bilhão de créditos, sobreviver a um reset. O jogo conta tudo por você. Existem **72** delas, em **8** grupos e **5** categorias. Cada uma paga **uma vez por conta, para sempre**: créditos por todas e, na maioria, um **título** para usar ao lado do seu nome. Um reset nunca tira de você uma conquista, a recompensa dela ou o título dela.
 
 **Em um minuto**
 
 - Abra **Piloto › Conquistas** na estação para ver cada meta, até onde você chegou e quanto ela paga.
 - A categoria (Comum, Incomum, Raro, Épico ou Lendário) define os créditos: quanto mais difícil a meta, mais alta a categoria.
 - O pagamento vem no instante em que você alcança uma meta, em voo ou na estação. Um cartão mostra a conquista e a recompensa, e o Registro do jogo guarda uma linha.
-- **5** das 71 são ocultas: a página as mostra como cartões fechados até você desbloqueá-las. Elas contam entre as 71 e não são nomeadas aqui.
-- Na versão da Steam, suas conquistas também aparecem no seu perfil da Steam, depois que você vincular sua conta (veja abaixo). As três conquistas da Arena (**Estreia na Arena**, **Escalador do ranking** e **Entre os quatro melhores**) são a exceção: aparecem só no jogo, não na Steam.
+- **5** das 72 são ocultas: a página as mostra como cartões fechados até você desbloqueá-las. Elas contam entre as 72 e não são nomeadas aqui.
+- Na versão da Steam, suas conquistas também aparecem no seu perfil da Steam, depois que você vincular sua conta (veja abaixo). Quatro conquistas (**Estreia na Arena**, **Escalador do ranking**, **Entre os quatro melhores** e **Ele olhou de volta**) são a exceção: aparecem só no jogo, não na Steam.
 
 ## Categorias e recompensas {#tiers-and-rewards}
 
@@ -20,15 +20,15 @@ As cinco categorias pagam o mesmo por cada conquista que contêm, uma única vez
 | :--- | ---: | ---: |
 | Comum | 13 | 50.000 |
 | Incomum | 15 | 150.000 |
-| Raro | 22 | 500.000 |
+| Raro | 23 | 500.000 |
 | Épico | 12 | 2.000.000 |
 | Lendário | 9 | 5.000.000 |
 
-As 71 juntas pagam **82.900.000** créditos, uma vez na vida de um piloto.
+As 72 juntas pagam **83.400.000** créditos, uma vez na vida de um piloto.
 
 ## As conquistas {#the-achievements}
 
-As 66 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, ela conta ao longo de toda a sua carreira.
+As 67 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, ela conta ao longo de toda a sua carreira.
 
 ### Combate {#group-combat}
 
@@ -118,6 +118,7 @@ As 66 conquistas que não são ocultas, por grupo. Quando uma meta conta algo, e
 | Construtor de portais II | Coloque 250.000 de Thulium em Void Gates (uma Dark Matter Plate conta como 10.000). | Raro |
 | Construtor de portais III | Coloque 1.000.000 de Thulium em Void Gates (uma Dark Matter Plate conta como 10.000). | Épico |
 | Construtor de portais IV | Coloque 5.000.000 de Thulium em Void Gates (uma Dark Matter Plate conta como 10.000). | Lendário |
+| Ele olhou de volta | Escaneie o Monstro 5 vezes. | Raro |
 
 ### Clã {#group-clan}
 
@@ -144,7 +145,7 @@ Uma conquista oculta ainda bloqueada é um cartão fechado, sem objetivo e sem b
 
 ## Títulos {#titles}
 
-Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 71 conquistas dão um, seu para sempre quando você desbloqueia a conquista. Títulos também vêm do fim de uma temporada (a sua patente, o melhor piloto de cada corporação e o piloto com mais pontos PvE) e da equipe do jogo, como o título **Pioneer** para toda conta que existia no dia em que o jogo foi lançado na Steam.
+Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 72 conquistas dão um, seu para sempre quando você desbloqueia a conquista. Títulos também vêm do fim de uma temporada (a sua patente, o melhor piloto de cada corporação e o piloto com mais pontos PvE) e da equipe do jogo, como o título **Pioneer** para toda conta que existia no dia em que o jogo foi lançado na Steam.
 
 - Você pode ter muitos títulos e **usa um** de cada vez. Você o escolhe no seu **perfil de piloto** e pode tirá-lo de novo.
 - Seu título aparece no seu **perfil**, nos **Rankings**, na janela do **Grupo** e quando você aponta para o seu nome no **chat**. Desde a 0.4.27 ele também aparece no mapa: uma linha pequena e discreta, na cor de raridade do título, **acima do nome da nave de cada piloto**, a sua inclusive. Um título longo é cortado com reticências. Em meio a uma multidão (mais de oito pilotos na tela), só os seus amigos, o seu alvo e a nave que você selecionou mantêm o deles, para que a tela continue legível. Ele não aparece na janela do alvo nem no minimapa.
@@ -152,7 +153,7 @@ Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 
 
 ## Steam
 
-Na **versão da Steam** você pode vincular sua conta do jogo à sua conta da Steam, e então suas conquistas também são registradas na Steam (exceto as três da Arena). Os downloads diretos não têm Steam, então não têm vínculo; as conquistas, recompensas e títulos do próprio jogo funcionam igual em todas as versões.
+Na **versão da Steam** você pode vincular sua conta do jogo à sua conta da Steam, e então suas conquistas também são registradas na Steam (exceto quatro conquistas). Os downloads diretos não têm Steam, então não têm vínculo; as conquistas, recompensas e títulos do próprio jogo funcionam igual em todas as versões.
 
 - **Vincule** em **Configurações › Conta**, no cartão da Steam. Você digita de novo a senha do jogo para iniciar o vínculo. Depois o jogo pede à Steam que confirme quem você é, e o servidor confia apenas na resposta da Steam: nada que você digite pode indicar uma conta da Steam.
 - **Uma conta nova se vincula sozinha.** Quando você se cadastra na versão da Steam, o formulário tem um interruptor **Vincular à minha conta Steam**, ligado por padrão. A conta é vinculada no seu primeiro login, com a senha que você acabou de digitar, e valem as mesmas verificações (a Steam confirma quem você é; um para um). Contas que já existem nunca são vinculadas sozinhas.
@@ -160,7 +161,7 @@ Na **versão da Steam** você pode vincular sua conta do jogo à sua conta da St
 - **O que o servidor guarda** é o seu ID da Steam, o número público da sua conta da Steam, e o momento do vínculo. Ele não guarda mais nada da Steam: nem o seu nome na Steam, nem amigos, jogos ou senha. Só você e os administradores do jogo podem ver o ID; outros pilotos, nunca.
 - **Desvincule** no mesmo cartão, com a sua senha: o ID da Steam guardado é apagado imediatamente. Depois de desvincular, você só pode vincular outra conta da Steam após 24 horas; vincular a mesma de novo funciona na hora. Durante essas 24 horas o servidor guarda uma nota curta da desvinculação (o momento e um código embaralhado feito a partir do ID, só para saber se você vincula a mesma conta de novo) e depois a apaga.
 - **As conquistas chegam à Steam assim que você as consegue**, desde que a conta da Steam em uso seja a que você vinculou: a Steam mostra o próprio aviso alguns segundos depois do aviso do jogo. A cada login o jogo também confere o que falta à Steam e registra, então uma conquista obtida em um download direto, ou com a Steam fechada, chega nessa hora, e uma tentativa que falha é repetida sozinha. Enquanto você voa em outro servidor (um nó regional), nada é desbloqueado nem enviado à Steam lá; os inimigos que você destrói lá contam para as conquistas de destruição quando o servidor de origem salva o voo (uma destruição compartilhada com o seu grupo conta lá só para o piloto que a faz, não para os colegas de grupo, ao contrário do servidor de origem), e de volta à estação o jogo se atualiza com o resto. Offline, nada se perde: o jogo guarda o registro e a Steam fica sabendo depois. O que mais funciona em um servidor regional está em [Servidores](/wiki/03-Mechanics/Servers.md).
-- **Nem toda conquista vai para a Steam.** As três conquistas da Arena (Estreia na Arena, Escalador do ranking e Entre os quatro melhores) ficam só no jogo: nunca são enviadas à Steam e não aparecem no seu perfil da Steam.
+- **Nem toda conquista vai para a Steam.** Quatro conquistas (Estreia na Arena, Escalador do ranking, Entre os quatro melhores e Ele olhou de volta) ficam só no jogo: nunca são enviadas à Steam e não aparecem no seu perfil da Steam.
 - Os créditos e os títulos de uma conquista saem do registro do próprio servidor do jogo, nunca da Steam.
 
 ## Desde quando se conta {#when-counting-began}

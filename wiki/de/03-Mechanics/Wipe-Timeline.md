@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Wipe-Zeitleiste -->
 # Wipe-Zeitleiste & Saisons {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Teile bekommst du über die Oberfläche des Energie-Materialisators, der lokale 
 
 Sobald alle Teile gesammelt sind und das Chrono-Gate vollständig stabilisiert ist, öffnet das Portal den Zugang zu deinem persönlichen **Transport-Cache** (auch Mitnahmewagen oder Reisekapsel genannt). Diese Taschendimension schützt deinen Besitz davor, beim Wipe gelöscht zu werden. Gegenstände, die du in der [Auktion](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) eingestellt hast, kommen beim Wipe als lose Gegenstände zu dir zurück und werden vom Wipe wie alles andere gelöscht, wenn du sie nicht in den Cache legst; die Gebote, die du in Losen hältst, werden erstattet.
 
-### Das Cache-Schiff {#the-cache-ship}
+### Schiffe und Ausrüstung {#the-cache-ship}
 
-Du kannst im Cache **ein Schiff** sperren. Ein gesperrtes Schiff **behält alles, was daran ausgerüstet ist**, in beiden Konfigurationen, samt den Amps, Zellen und Schubdüsen in den Teilen: Rüste es mit deiner besten Ausrüstung. Nach dem Wipe ist es dein aktives Schiff.
+Alle Schiffe bleiben erhalten. Das aktive Schiff und die durch Forschung gewählten Schiffe behalten beide Ausrüstungen. Schiffe bleiben flugbereit und können umgerüstet werden.
 
-* **Du kannst es wieder entsperren.** Ein gesperrtes Schiff lässt sich, solange es gesperrt ist, nicht fliegen, ausrüsten, entrüsten, umbauen oder panzern. Klicke auf der Karte des Cache-Schiffs auf **Schiff entsperren** (du musst angedockt sein), und es ist wieder ein gewöhnliches Schiff: Seine Ausrüstung bleibt darauf. Du kannst es vor dem Wipe so oft erneut sperren oder ein anderes Schiff sperren, wie du willst; ein Schiff, das beim Wipe nicht gesperrt ist, wird wie jedes andere abgerüstet, und stattdessen behält dein aktives Schiff seine Ausrüstung.
-* **Du brauchst ein anderes Schiff zum Fliegen.** Das Schiff muss angedockt, nicht zerstört und ohne wartenden Umbau sein, und du musst ein weiteres flugfähiges Schiff besitzen. Sperrst du dein aktives Schiff, wird das beste deiner anderen Schiffe das aktive, und das Spiel sagt dir, welches.
-* **Skins, Drohnen und P.E.T.s sind nicht gesperrt.** Ein Look lässt sich auch auf einem gesperrten Schiff noch ändern.
-* Der Hangar markiert das gesperrte Schiff mit einem Schloss, und ab Saisontag 26 sagt jede Schiffskarte, ob das Schiff beim Wipe seine Ausrüstung behält oder abgerüstet wird.
+Wähle weitere Schiffe aus. Freie Plätze gehen an die Schiffe mit den meisten eingebauten Teilen.
 
-### Drei Fächer und die Fracht {#bays-and-cargo}
+* **Schiffsplatz 2 erforschen** — Für 2.500.000 Thulium und 100 Dunkle-Materie-Platten die Ausrüstung eines weiteren Schiffs dauerhaft sichern?
+* **Schiffsplatz 3 erforschen** — Für 10.000.000 Thulium und 250 Dunkle-Materie-Platten die Ausrüstung eines weiteren Schiffs dauerhaft sichern?
 
-* **Drei Fächer mit je 10 Plätzen**: eines für Laser, eines für Schilde und eines für Triebwerke. Ein loser Laser, Schild oder Antrieb kommt in sein Fach, solange darin Platz ist, samt den Amps, Zellen und Schubdüsen darin. Gegenstände in Fächern **wiegen nichts**.
-* **Die Fracht fasst 100 Tonnen (100.000 kg)** von allem anderen, was lose ist: Ressourcen, Munition, Booster, Extras und die Laser, Schilde und Triebwerke, die nicht in ihr Fach passen. Sie wird [Gegenstand für Gegenstand gewogen](#item-weight).
-* Du fügst Gegenstände aus dem Inventar deines Hangars auf dem Reiter Transport-Cache der Seite Galaxietore hinzu. Ausgerüstete Gegenstände können nicht hinein, ebenso wenig Schiffe, Drohnen, Formationen oder P.E.T. Stationen: Sie bleiben auch so erhalten.
+### Fracht {#bays-and-cargo}
 
-### Kein Cache-Schiff {#without-a-cache-ship}
+Je 10 gewichtsfreie Plätze für Laser, Schildkerne, Triebwerke und Rumpfplatten. Alles Weitere zählt zur Fracht von 250 t (250.000 kg). Gleiche stapelbare Gegenstände bilden einen Stapel. Ausrüstung bleibt einzeln. [⚖](#item-weight)
 
-Du musst kein Schiff sperren. Ist keines gesperrt, **behält dein aktives Schiff, was daran ausgerüstet ist**, in beiden Konfigurationen, wie es das immer tat, auch ohne Chrono-Gate. Die Fächer und die Fracht funktionieren, sobald das Tor vollständig ist.
+### Automatischer Transfer {#without-a-cache-ship}
+
+Das aktive Schiff behält automatisch seine gesamte Ausrüstung.
 
 ### Munition und Raketen {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Sonst wird nichts dieser Art von selbst übernommen: die N.I.K.E., die N.U.K.E.,
 
 Der Wipe nimmt dir nie deine besten Rocket Launcher und Extra CPUs. Von denen, die die obigen Regeln nicht schon bewahren, bleiben die **3 besten Rocket Launcher** erhalten, die du besitzt, egal welcher Stufe (ein Rocket Launcher V kommt vor einem IV und so weiter), und die **3 besten Extra CPUs jedes Typs**. Ein Typ ist eine CPU-Familie: Die Cloaking CPUs S, M und L sind ein Typ (die L ist die beste), die Base CPUs I und II ein weiterer, und die Jump CPU, die Auto-Repair CPU und die Auto-Rocket CPU sind je ein eigener Typ. Von zwei gleichen Stücken kommt das mit mehr verbleibenden Einsätzen zuerst.
 
-Was schon bewahrt wird, zählt nicht mit: Ein Rocket Launcher oder eine CPU, die am Schiff montiert ist, das seine Ausrüstung behält (dein Cache-Schiff, oder dein aktives Schiff, wenn keines gesperrt ist), bleibt montiert, und deine 3 besten losen werden zusätzlich behalten. Dasselbe gilt für das, was im Cache liegt. Ein Stück an einem Schiff, das seine Ausrüstung nicht behält, konkurriert wie ein loses, und die behaltenen kommen von diesem Schiff herunter. Rocket Launcher und CPUs, die du in der [Auktion](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) eingestellt hast, kommen vor dem Wipe zu dir zurück und zählen als lose Stücke. Sie belegen keine Kapazität im Cache.
+Was schon bewahrt wird, zählt nicht mit: Ein Rocket Launcher oder eine CPU, die am Schiff montiert ist, das seine Ausrüstung behält, bleibt montiert, und deine 3 besten losen werden zusätzlich behalten. Dasselbe gilt für das, was im Cache liegt. Ein Stück an einem Schiff, das seine Ausrüstung nicht behält, konkurriert wie ein loses, und die behaltenen kommen von diesem Schiff herunter. Rocket Launcher und CPUs, die du in der [Auktion](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) eingestellt hast, kommen vor dem Wipe zu dir zurück und zählen als lose Stücke. Sie belegen keine Kapazität im Cache.
 
 Die Laser Optics, die Organic Scanner und die Repair Drones sind keine CPUs und gehen wie bisher verloren, wenn sie nicht im Cache liegen; die Extra Slots CPUs sind installiert, nicht getragen, und bleiben ohnehin. Die Wipe-Vorschau listet für jeden Typ, den du hast, wie viele bleiben und wie viele verloren gingen.
 
@@ -141,11 +139,11 @@ Jeder Gegenstand hat ein festes Gewicht. Ein Stapel wiegt dieses Gewicht mal sei
 * *Kampfraketen* (siehe [Raketen](/wiki/06-Items/Rockets.md)): je 1 kg
 * *N.I.K.E. und N.U.K.E.*: je 250 kg
 
-* **Beispiel**: Bei vollem Laserfach wiegen 40 weitere Laser 40 × 2.500 kg = 100.000 kg und füllen die Fracht genau; ein 41. wird abgelehnt. Bei vollem Triebwerksfach wiegt ein weiterer Engine III mit seinen drei eingesetzten Schubdüsen 2.500 + 3 × 1.000 = 5.500 kg. Ressourcen sind leicht: Ein Stapel mit 1.000 Erz wiegt 1.000 kg, und 100 Platten wiegen 500 kg.
+* **Beispiel**: Bei vollem Laserfach wiegen 100 weitere Laser 100 × 2.500 kg = 250.000 kg und füllen die Fracht genau; ein 101. wird abgelehnt. Bei vollem Triebwerksfach wiegt ein weiterer Engine III mit seinen drei eingesetzten Schubdüsen 2.500 + 3 × 1.000 = 5.500 kg. Ressourcen sind leicht: Ein Stapel mit 1.000 Erz wiegt 1.000 kg, und 100 Platten wiegen 500 kg.
 
 ### Den Cache einfrieren {#confirm-lock}
 
-Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine Sicherung für die Fächer und die Fracht: Solange sie eingefroren sind, lässt sich nichts hinzufügen oder entnehmen, bis du sie wieder auftaust. Es ist keine Bedingung: Was im Cache liegt, geht eingefroren oder nicht durch den Wipe. Mit der Sperre des Cache-Schiffs, die du mit **Schiff entsperren** aufhebst, hat es nichts zu tun.
+Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine Sicherung für die Fächer und die Fracht: Solange sie eingefroren sind, lässt sich nichts hinzufügen oder entnehmen, bis du sie wieder auftaust. Es ist keine Bedingung: Was im Cache liegt, geht eingefroren oder nicht durch den Wipe. Schiffe bleiben flugbereit und können umgerüstet werden.
 
 **WARNUNG**: Jeder Gegenstand, der nach den Regeln oben nicht erhalten bleibt (ausgerüstet auf dem Schiff, das seine Ausrüstung behält, eingebaut in deinem Skylab, im Transport-Cache, eine Drohne, eine Drohnenformation, eine P.E.T. Station oder Munition und Kampfraketen innerhalb der Grenzen), wird bei der Schwarzloch-Eruption **endgültig zerstört**.
 

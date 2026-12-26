@@ -1,34 +1,34 @@
-<!-- wiki-i18n source: 1b793e638e0a47b9 -->
+<!-- wiki-i18n source: bdd2013aa0776202 -->
 <!-- wiki-i18n title: Başarımlar -->
 # Başarımlar {#achievements}
 
-Başarımlar, bir pilotun tüm kariyerinin hedefleridir: ilk uzaylını yok et, 21. seviyeye ulaş, bir milyar krediye sahip ol, bir sıfırlamadan sağ çık. Oyun bunları senin için sayar. Bunlardan **71** tane var; **8** grupta ve **5** kademede. Her biri **hesap başına bir kez, ömür boyu** ödeme yapar: hepsi için kredi, çoğu için de adının yanında taşıyabileceğin bir **unvan**. Sıfırlama bir başarımı, ödülünü veya unvanını asla senden geri almaz.
+Başarımlar, bir pilotun tüm kariyerinin hedefleridir: ilk uzaylını yok et, 21. seviyeye ulaş, bir milyar krediye sahip ol, bir sıfırlamadan sağ çık. Oyun bunları senin için sayar. Bunlardan **72** tane var; **8** grupta ve **5** kademede. Her biri **hesap başına bir kez, ömür boyu** ödeme yapar: hepsi için kredi, çoğu için de adının yanında taşıyabileceğin bir **unvan**. Sıfırlama bir başarımı, ödülünü veya unvanını asla senden geri almaz.
 
 **Bir dakikada**
 
 - İstasyonda **Pilot › Başarımlar** sayfasını aç: her hedefi, ne kadar ilerlediğini ve ne ödediğini görürsün.
 - Kademe (Sıradan, Seyrek, Nadir, Destansı ya da Efsanevi) kredi miktarını belirler: hedef ne kadar zorsa kademe o kadar yüksektir.
 - Bir hedefe ulaştığın anda, uçuşta da istasyonda da ödeme yapılır. Bir kart başarımı ve ödülünü gösterir, Oyun Günlüğü de bir satır tutar.
-- 71 başarımdan **5** tanesi gizlidir: sayfa onları, sen açana kadar kapalı kartlar olarak gösterir. Bu 71 başarımın içinde sayılırlar ve burada adlarıyla anılmazlar.
-- Steam sürümünde, hesabını bağladıktan sonra başarımların Steam profilinde de görünür (aşağıya bak). Arena’nın üç başarımı (**Arena’da İlk Adım**, **Sıralama Tırmanıcısı** ve **İlk Dörtte**) bunun dışındadır: yalnızca oyunda görünür, Steam’de görünmez.
+- 72 başarımdan **5** tanesi gizlidir: sayfa onları, sen açana kadar kapalı kartlar olarak gösterir. Bu 72 başarımın içinde sayılırlar ve burada adlarıyla anılmazlar.
+- Steam sürümünde, hesabını bağladıktan sonra başarımların Steam profilinde de görünür (aşağıya bak). Dört başarım (**Arena’da İlk Adım**, **Sıralama Tırmanıcısı**, **İlk Dörtte** ve **O da bana baktı**) bunun dışındadır: yalnızca oyunda görünür, Steam’de görünmez.
 
 ## Kademeler ve ödüller {#tiers-and-rewards}
 
-Beş kademe, içindeki her başarım için aynı ödemeyi yapar, bir kez. Tablo, gizli olanlar dahil 71 başarımın hepsini sayar.
+Beş kademe, içindeki her başarım için aynı ödemeyi yapar, bir kez. Tablo, gizli olanlar dahil 72 başarımın hepsini sayar.
 
 | Kademe | Başarımlar | Başarım başına kredi |
 | :--- | ---: | ---: |
 | Sıradan | 13 | 50.000 |
 | Seyrek | 15 | 150.000 |
-| Nadir | 22 | 500.000 |
+| Nadir | 23 | 500.000 |
 | Destansı | 12 | 2.000.000 |
 | Efsanevi | 9 | 5.000.000 |
 
-71 başarımın hepsi birlikte **82.900.000** kredi öder; bu, bir pilotun hayatında bir kez olur.
+72 başarımın hepsi birlikte **83.400.000** kredi öder; bu, bir pilotun hayatında bir kez olur.
 
 ## Başarım listesi {#the-achievements}
 
-Gizli olmayan 66 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm kariyerin boyunca sayar.
+Gizli olmayan 67 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm kariyerin boyunca sayar.
 
 ### Savaş {#group-combat}
 
@@ -118,6 +118,7 @@ Gizli olmayan 66 başarım, gruplara göre. Bir hedef bir şey sayıyorsa, tüm 
 | Geçit Ustası II | Void Gate'lere 250.000 Thulium koy (bir Dark Matter Plate 10.000 sayılır). | Nadir |
 | Geçit Ustası III | Void Gate'lere 1.000.000 Thulium koy (bir Dark Matter Plate 10.000 sayılır). | Destansı |
 | Geçit Ustası IV | Void Gate'lere 5.000.000 Thulium koy (bir Dark Matter Plate 10.000 sayılır). | Efsanevi |
+| O da bana baktı | Canavarı 5 kez tara. | Nadir |
 
 ### Klan {#group-clan}
 
@@ -144,7 +145,7 @@ Hâlâ kilitli gizli bir başarım, hedefi ve çubuğu olmayan kapalı bir kartt
 
 ## Unvanlar {#titles}
 
-**Unvan**, bir pilotun adının yanındaki kısa bir yazı satırıdır. 71 başarımın 32 tanesi bir unvan verir; başarımı açtığın anda ömür boyu senindir. Unvanlar ayrıca bir sezonun sonundan (rütben, her şirketin en iyi pilotu ve en çok PvE puanı olan pilot) ve oyunun ekibinden gelir; örneğin oyunun Steam’de çıktığı gün var olan her hesaba verilen **Pioneer** unvanı.
+**Unvan**, bir pilotun adının yanındaki kısa bir yazı satırıdır. 72 başarımın 32 tanesi bir unvan verir; başarımı açtığın anda ömür boyu senindir. Unvanlar ayrıca bir sezonun sonundan (rütben, her şirketin en iyi pilotu ve en çok PvE puanı olan pilot) ve oyunun ekibinden gelir; örneğin oyunun Steam’de çıktığı gün var olan her hesaba verilen **Pioneer** unvanı.
 
 - Çok sayıda unvanın olabilir ama aynı anda **birini taşırsın**. Onu **pilot profilinde** seçersin ve yeniden çıkarabilirsin.
 - Unvanın **profilinde**, **Sıralamalar** sayfasında, **Grup** penceresinde ve **sohbette** adının üzerine geldiğinde görünür. 0.4.27’den beri haritada da görünür: unvanın nadirlik renginde küçük, soluk bir satır olarak **her pilotun gemisinin adının üstünde**, seninkinde de. Uzun bir unvan üç noktayla (…) kısaltılır. Kalabalıkta (ekranda sekizden fazla pilot varsa) ekran okunur kalsın diye yalnızca arkadaşlarının, hedefinin ve seçtiğin geminin unvanı kalır. Hedef penceresinde ve mini haritada görünmez.
@@ -152,7 +153,7 @@ Hâlâ kilitli gizli bir başarım, hedefi ve çubuğu olmayan kapalı bir kartt
 
 ## Steam
 
-**Steam sürümünde** oyun hesabını Steam hesabına bağlayabilirsin; bağladığında başarımların Steam’de de işaretlenir (Arena’nın üç başarımı hariç). Doğrudan indirmelerde Steam yoktur, bu yüzden bağlantı da yoktur; oyunun kendi başarımları, ödülleri ve unvanları her sürümde aynı çalışır.
+**Steam sürümünde** oyun hesabını Steam hesabına bağlayabilirsin; bağladığında başarımların Steam’de de işaretlenir (dört başarım hariç). Doğrudan indirmelerde Steam yoktur, bu yüzden bağlantı da yoktur; oyunun kendi başarımları, ödülleri ve unvanları her sürümde aynı çalışır.
 
 - **Bağlamak için** **Ayarlar › Hesap** altındaki Steam kartını kullan. Bağlantıyı başlatmak için oyun parolanı yeniden yazarsın. Ardından oyun, Steam’den kim olduğunu doğrulamasını ister ve sunucu yalnızca Steam’in yanıtına güvenir: yazdığın hiçbir şey bir Steam hesabını belirleyemez.
 - **Yeni bir hesap kendiliğinden bağlanır.** Steam sürümünde kayıt olduğunda formda varsayılan olarak açık bir **Steam hesabıma bağla** anahtarı vardır. Hesap ilk girişinde, az önce yazdığın parolayla bağlanır ve aynı kontroller geçerlidir (Steam kim olduğunu doğrular; bire bir). Zaten var olan hesaplar asla kendiliğinden bağlanmaz.
@@ -160,7 +161,7 @@ Hâlâ kilitli gizli bir başarım, hedefi ve çubuğu olmayan kapalı bir kartt
 - **Sunucunun sakladığı**, Steam hesabının herkese açık numarası olan Steam kimliğin ve bağlantıyı kurduğun zamandır. Steam’den başka hiçbir şey saklamaz: Steam adını, arkadaşlarını, oyunlarını ve parolanı da saklamaz. Kimliği yalnızca sen ve oyunun yöneticileri görebilir, diğer pilotlar asla göremez.
 - **Bağlantıyı kaldırmak için** aynı kartta parolanı gir; saklanan Steam kimliği derhal silinir. Kaldırdıktan sonra başka bir Steam hesabını ancak 24 saat sonra bağlayabilirsin; aynı hesabı yeniden bağlamak hemen çalışır. Bu 24 saat boyunca sunucu, bağlantının kaldırıldığına dair kısa bir not tutar (zamanı ve kimlikten üretilmiş karıştırılmış bir kod; yalnızca aynı hesabı yeniden bağlayıp bağlamadığını anlamak için) ve sonra siler.
 - **Başarımlar, kazandığın anda Steam’e ulaşır**; yeter ki çalışan Steam hesabı senin bağladığın olsun: Steam kendi açılır penceresini oyunun penceresinden birkaç saniye sonra gösterir. Oyun her girişte ayrıca Steam’de eksik olanı kontrol eder ve işaretler; bu yüzden doğrudan indirmede ya da Steam kapalıyken kazandığın bir başarım o zaman gelir, başarısız bir deneme de kendiliğinden yinelenir. Başka bir sunucuda (bölgesel bir düğümde) uçarken orada hiçbir başarım açılmaz ve Steam’e hiçbir şey gönderilmez; orada yok ettiklerin, ana sunucu uçuşu kaydettiğinde yok etme başarımlarına sayılır (grubunla paylaştığın bir yok etme orada yalnızca onu yapan pilot için sayılır, grup arkadaşları için sayılmaz; ana sunucuda onlar için de sayılır) ve istasyona dönünce oyun gerisini yakalar. Çevrimdışıyken hiçbir şey kaybolmaz: oyun kaydı tutar, Steam’e sonra haber verilir. Bölgesel bir sunucuda başka nelerin çalıştığı [Sunucular](/wiki/03-Mechanics/Servers.md) sayfasında.
-- **Her başarım Steam’e gitmez.** Arena’nın üç başarımı (Arena’da İlk Adım, Sıralama Tırmanıcısı ve İlk Dörtte) yalnızca oyunda kalır: Steam’e hiç gönderilmez ve Steam profilinde görünmez.
+- **Her başarım Steam’e gitmez.** Dört başarım (Arena’da İlk Adım, Sıralama Tırmanıcısı, İlk Dörtte ve O da bana baktı) yalnızca oyunda kalır: Steam’e hiç gönderilmez ve Steam profilinde görünmez.
 - Bir başarımın kredisi ve unvanı, oyun sunucusunun kendi kaydından gelir; asla Steam’den gelmez.
 
 ## Sayım ne zaman başladı {#when-counting-began}

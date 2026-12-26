@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Cronologia del reset -->
 # Cronologia del reset e stagioni {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ I pezzi si ottengono usando l’interfaccia del Materializzatore di energia, che
 
 Una volta raccolti tutti i pezzi e stabilizzato completamente il Chrono-Gate, il portale apre l’accesso al tuo **Deposito di trasporto** personale (noto anche come carrello di trasferimento o capsula di viaggio). Questa dimensione tascabile protegge i tuoi averi dalla cancellazione durante il reset. Gli oggetti che hai messo all’[Asta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) tornano a te al reset come oggetti sfusi, che il reset cancella come il resto se non li metti nel Deposito di trasporto; le offerte che tieni nei lotti vengono restituite.
 
-### La nave del deposito {#the-cache-ship}
+### Navi ed equipaggiamento {#the-cache-ship}
 
-Puoi bloccare **una nave** nel Deposito. Una nave bloccata **conserva tutto ciò che vi è montato**, in entrambe le configurazioni, con gli amplificatori, le celle e i propulsori montati nei pezzi: mettici il tuo equipaggiamento migliore. Dopo il reset è la tua nave attiva.
+Tutte le navi vengono conservate. La nave attiva e quelle scelte con la ricerca mantengono l’equipaggiamento di entrambe le configurazioni. Puoi continuare a pilotare ed equipaggiare le navi.
 
-* **Puoi sbloccarla di nuovo.** Finché è bloccata, una nave non si può pilotare, equipaggiare, svuotare, convertire né corazzare. Premi **Sblocca nave** sulla scheda della nave del deposito (devi essere attraccato) e torna una nave normale: il suo equipaggiamento resta montato. Puoi bloccarla di nuovo, o bloccare un’altra nave, quante volte vuoi prima del reset; una nave che non è bloccata quando arriva il reset viene spogliata come le altre, e conserva l’equipaggiamento la tua nave attiva.
-* **Ti serve un’altra nave per volare.** La nave deve essere attraccata, non distrutta e senza conversioni in coda, e devi possedere un’altra nave che puoi pilotare. Se blocchi la tua nave attiva, la migliore delle altre tue navi diventa quella attiva e il gioco ti dice quale.
-* **Skin, droni e P.E.T. non sono bloccati.** Un look si può cambiare anche su una nave bloccata.
-* L’Hangar segna la nave bloccata con un lucchetto e, dal giorno 26 della stagione, ogni scheda nave dice se la nave conserva l’equipaggiamento al reset o ne viene spogliata.
+Scegli altre navi. I posti liberi vanno alle navi con più oggetti equipaggiati.
 
-### Tre baie e il carico {#bays-and-cargo}
+* **Ricerca posto 2** — Conservare per sempre l’equipaggiamento di un’altra nave per 2.500.000 di Thulium e 100 piastre di materia oscura?
+* **Ricerca posto 3** — Conservare per sempre l’equipaggiamento di un’altra nave per 10.000.000 di Thulium e 250 piastre di materia oscura?
 
-* **Tre baie da 10 posti ciascuna**: uno per i laser, uno per gli scudi e uno per i motori. Un laser, uno scudo o un motore sfuso va nella sua baia finché c’è posto, con gli amplificatori, le celle e i propulsori montati al suo interno. Gli oggetti nelle baie **non pesano nulla**.
-* **Il carico contiene 100 tonnellate (100.000 kg)** di tutto il resto che è sfuso: risorse, munizioni, booster, extra, e i laser, gli scudi e i motori che non entrano nella loro baia. Viene [pesato oggetto per oggetto](#item-weight).
-* Aggiungi gli oggetti dall’inventario del tuo hangar nella scheda Deposito di trasporto della pagina Porte galattiche. Gli oggetti equipaggiati non possono entrare, né le navi, i droni, le formazioni o le P.E.T. Station: restano comunque.
+### Carico {#bays-and-cargo}
 
-### Nessuna nave del deposito {#without-a-cache-ship}
+Ci sono 10 posti senza peso per ciascun tipo (laser, nuclei scudo, motori e piastre dello scafo). Il resto occupa la stiva da 250 t (250.000 kg). Gli oggetti impilabili uguali si sommano. Gli equipaggiamenti restano separati. [⚖](#item-weight)
 
-Non sei obbligato a bloccare una nave. Se non ne hai bloccata nessuna, la tua **nave attiva conserva ciò che vi è montato**, in entrambe le configurazioni, come ha sempre fatto, anche senza il Chrono-Gate. Le baie e il carico funzionano appena il portale è completo.
+### Trasferimento automatico {#without-a-cache-ship}
+
+La nave attiva conserva automaticamente tutto l’equipaggiamento.
 
 ### Munizioni e razzi {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Nient’altro del genere passa da solo: i N.I.K.E., i N.U.K.E., l’EMP Charge e
 
 Il reset non si prende mai i tuoi migliori Rocket Launcher ed Extra CPU. Tra quelli che le regole qui sopra non conservano già, si conservano i **3 migliori Rocket Launcher** che possiedi, di qualsiasi livello (un Rocket Launcher V viene prima di un IV, e così via), e le **3 migliori Extra CPU per tipo**. Un tipo è una famiglia di CPU: le Cloaking CPU S, M e L sono un tipo (la L è la migliore), le Base CPU I e II un altro, e la Jump CPU, l’Auto-Repair CPU e l’Auto-Rocket CPU sono un tipo ciascuna. Tra due pezzi uguali viene prima quello con più usi rimasti.
 
-Ciò che è già conservato non conta: un Rocket Launcher o una CPU montati sulla nave che mantiene il suo equipaggiamento (la nave del Deposito, o la nave attiva se nessuna è bloccata) restano montati, e in più si conservano i tuoi 3 migliori liberi. Lo stesso vale per ciò che è nel Deposito. Un pezzo montato su una nave che non mantiene il suo equipaggiamento concorre come uno libero, e quelli conservati scendono da quella nave. I Rocket Launcher e le CPU che hai messo all’[Asta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) tornano da te prima del reset e contano come pezzi liberi. Non usano capacità del Deposito.
+Ciò che è già conservato non conta: un Rocket Launcher o una CPU montati sulla nave che mantiene il suo equipaggiamento restano montati, e in più si conservano i tuoi 3 migliori liberi. Lo stesso vale per ciò che è nel Deposito. Un pezzo montato su una nave che non mantiene il suo equipaggiamento concorre come uno libero, e quelli conservati scendono da quella nave. I Rocket Launcher e le CPU che hai messo all’[Asta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) tornano da te prima del reset e contano come pezzi liberi. Non usano capacità del Deposito.
 
 I Laser Optics, gli Organic Scanner e i Repair Drone non sono CPU e si perdono come prima se non sono nel Deposito; le Extra Slots CPU sono installate, non trasportate, e restano comunque. L’anteprima del reset elenca, per ogni tipo che hai, quanti si conservano e quanti andrebbero persi.
 
@@ -141,11 +139,11 @@ Ogni oggetto ha un peso fisso. Una pila pesa quel peso per la sua quantità, e u
 * *Razzi da combattimento* (vedi [Razzi](/wiki/06-Items/Rockets.md)): 1 kg a pezzo
 * *N.I.K.E. e N.U.K.E.*: 250 kg a pezzo
 
-* **Esempio**: con la baia dei laser piena, altri 40 laser pesano 40 × 2.500 kg = 100.000 kg e riempiono il carico esattamente; un 41º viene rifiutato. Con la baia dei motori piena, un altro Engine III con i suoi tre propulsori montati pesa 2.500 + 3 × 1.000 = 5.500 kg. Le risorse sono leggere: una pila di 1.000 di minerale pesa 1.000 kg, e 100 piastre pesano 500 kg.
+* **Esempio**: con la baia dei laser piena, altri 100 laser pesano 100 × 2.500 kg = 250.000 kg e riempiono il carico esattamente; un 101º viene rifiutato. Con la baia dei motori piena, un altro Engine III con i suoi tre propulsori montati pesa 2.500 + 3 × 1.000 = 5.500 kg. Le risorse sono leggere: una pila di 1.000 di minerale pesa 1.000 kg, e 100 piastre pesano 500 kg.
 
 ### Congelare il deposito {#confirm-lock}
 
-Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicura per le baie e il carico: finché sono congelati non si può aggiungere né togliere nulla finché non li scongeli. Non è una condizione: ciò che sta nel Deposito attraversa il reset congelato o no. Non c’entra niente con il blocco della nave del deposito, che si toglie con **Sblocca nave**.
+Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicura per le baie e il carico: finché sono congelati non si può aggiungere né togliere nulla finché non li scongeli. Non è una condizione: ciò che sta nel Deposito attraversa il reset congelato o no. Puoi continuare a pilotare ed equipaggiare le navi.
 
 **AVVISO**: qualsiasi oggetto che non viene conservato dalle regole qui sopra (montato sulla nave che conserva l’equipaggiamento, montato nel tuo Skylab, nel Deposito di trasporto, un drone, una formazione di droni, una P.E.T. Station o munizioni e razzi da combattimento entro i limiti) verrà **distrutto definitivamente** durante l’Eruzione del buco nero.
 

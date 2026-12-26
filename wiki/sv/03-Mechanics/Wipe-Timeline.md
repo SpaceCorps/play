@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Wipe-tidslinje -->
 # Wipe-tidslinje och säsonger {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Du får delar genom att använda gränssnittet Energimaterialiserare, som snurra
 
 När alla delar är samlade och Chrono-Gate är helt stabiliserad öppnar portalen åtkomst till ditt personliga **transportförråd** (kallas också överföringsvagnen eller reskapseln). Den här fickdimensionen skyddar dina tillhörigheter från att raderas under wipen. Föremål du har lagt ut i [Auktionen](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) kommer tillbaka till dig vid wipen som lösa föremål, som wipen raderar som allt annat om du inte lägger dem i Transportförrådet; buden du håller i lotter betalas tillbaka.
 
-### Förrådsskeppet {#the-cache-ship}
+### Skepp och utrustning {#the-cache-ship}
 
-Du kan låsa **ett skepp** i förrådet. Ett låst skepp **behåller allt som sitter på det**, i båda konfigurationerna, med förstärkarna, cellerna och styrraketerna som sitter i delarna: sätt din bästa utrustning på det. Efter wipen är det ditt aktiva skepp.
+Alla skepp följer med. Det aktiva skeppet och de du valt genom forskning behåller utrustningen i båda konfigurationerna. Du kan fortfarande flyga och utrusta dina skepp.
 
-* **Du kan låsa upp det igen.** Ett låst skepp kan inte flygas, utrustas, utrustas av, byggas om eller pansras så länge det är låst. Tryck på **Lås upp skeppet** på förrådsskeppets kort (du måste vara dockad) så är det ett vanligt skepp igen: dess utrustning sitter kvar. Du kan låsa det igen, eller låsa ett annat skepp, hur många gånger du vill före wipen; ett skepp som inte är låst när wipen kommer töms som alla andra, och det är ditt aktiva skepp som behåller sin utrustning i stället.
-* **Du behöver ett annat skepp att flyga.** Skeppet måste vara dockat, inte förstört och utan ombyggnad i kön, och du måste äga ett annat skepp som du kan flyga. Om du låser ditt aktiva skepp blir det bästa av dina andra skepp det aktiva, och spelet talar om vilket.
-* **Skinn, drönare och P.E.T.s är inte låsta.** Ett utseende kan fortfarande ändras på ett låst skepp.
-* Hangaren märker det låsta skeppet med ett lås, och från säsongens dag 26 säger varje skeppskort om skeppet behåller sin utrustning vid wipen eller töms.
+Välj fler skepp. Lediga platser går till skeppen med flest monterade föremål.
 
-### Tre fack och lasten {#bays-and-cargo}
+* **Forska fram plats 2** — Behåll utrustningen på ytterligare ett skepp permanent för 2 500 000 Thulium och 100 plattor av mörk materia?
+* **Forska fram plats 3** — Behåll utrustningen på ytterligare ett skepp permanent för 10 000 000 Thulium och 250 plattor av mörk materia?
 
-* **Tre fack med 10 platser vardera**: ett för lasrar, ett för sköldar och ett för motorer. En lös laser, sköld eller motor hamnar i sitt fack så länge det finns plats, tillsammans med förstärkarna, cellerna och styrraketerna som sitter i den. Föremål i facken **väger ingenting**.
-* **Lasten rymmer 100 ton (100 000 kg)** av allt annat som ligger löst: resurser, ammunition, boosters, extrautrustning och de lasrar, sköldar och motorer som inte får plats i sitt fack. Den [vägs föremål för föremål](#item-weight).
-* Du lägger till föremål från hangarens inventarie på fliken Transportförråd på sidan Galaxportar. Utrustade föremål kan inte läggas in, inte heller skepp, drönare, formationer eller P.E.T. Station: de behålls ändå.
+### Last {#bays-and-cargo}
 
-### Inget förrådsskepp {#without-a-cache-ship}
+Lasrar, sköldkärnor, motorer och skrovplattor får vardera 10 viktfria platser. Resten tar plats i lastrummet på 250 ton (250 000 kg). Likadana stapelbara föremål slås ihop. Utrustning förvaras separat. [⚖](#item-weight)
 
-Du behöver inte låsa något skepp. Om inget är låst **behåller ditt aktiva skepp det som sitter på det**, i båda konfigurationerna, som det alltid har gjort, även utan Chrono-Gate. Facken och lasten fungerar så snart porten är komplett.
+### Automatisk överföring {#without-a-cache-ship}
+
+Ditt aktiva skepp behåller automatiskt all utrustning.
 
 ### Ammunition och raketer {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Inget annat av det slaget följer med av sig självt: N.I.K.E., N.U.K.E., EMP Ch
 
 Wipen tar aldrig dina bästa Rocket Launcher och Extra CPU. Av dem som reglerna ovan inte redan behåller behålls de **3 bästa Rocket Launcher** du äger, oavsett nivå (en Rocket Launcher V kommer före en IV, och så vidare), och de **3 bästa Extra CPU av varje typ**. En typ är en familj av CPU: Cloaking CPU S, M och L är en typ (L är bäst), Base CPU I och II en annan, och Jump CPU, Auto-Repair CPU och Auto-Rocket CPU är en typ var. Av två lika delar kommer den med flest användningar kvar först.
 
-Det som redan behålls räknas inte: en Rocket Launcher eller CPU som sitter på det skepp som behåller sin utrustning (ditt förrådsskepp, eller ditt aktiva skepp när inget är låst) sitter kvar, och dina 3 bästa lösa behålls dessutom. Detsamma gäller det som ligger i förrådet. En del som sitter på ett skepp som inte behåller sin utrustning tävlar som en lös, och de som behålls kommer av det skeppet. Rocket Launcher och CPU som du lagt ut på [Auktionen](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) kommer hem till dig före wipen och räknas som lösa delar. De tar ingen kapacitet i förrådet.
+Det som redan behålls räknas inte: en Rocket Launcher eller CPU som sitter på det skepp som behåller sin utrustning sitter kvar, och dina 3 bästa lösa behålls dessutom. Detsamma gäller det som ligger i förrådet. En del som sitter på ett skepp som inte behåller sin utrustning tävlar som en lös, och de som behålls kommer av det skeppet. Rocket Launcher och CPU som du lagt ut på [Auktionen](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) kommer hem till dig före wipen och räknas som lösa delar. De tar ingen kapacitet i förrådet.
 
 Laser Optics, Organic Scanner och Repair Drone är inga CPU och går förlorade som förut om de inte ligger i förrådet; Extra Slots CPU installeras, de bärs inte, och finns kvar i alla fall. Wipe-förhandsgranskningen listar för varje typ du har hur många som behålls och hur många som skulle gå förlorade.
 
@@ -141,11 +139,11 @@ Varje föremål har en fast vikt. En hög väger den vikten gånger sitt antal, 
 * *Stridsraketer* (se [Raketer](/wiki/06-Items/Rockets.md)): 1 kg styck
 * *N.I.K.E. och N.U.K.E.*: 250 kg styck
 
-* **Exempel**: när lasersfacket är fullt väger 40 lasrar till 40 × 2 500 kg = 100 000 kg och fyller lasten exakt; en 41:a avvisas. När motorfacket är fullt väger en Engine III till, med sina tre inmonterade styrraketer, 2 500 + 3 × 1 000 = 5 500 kg. Resurser är lätta: en stapel med 1 000 malm väger 1 000 kg, och 100 plåtar väger 500 kg.
+* **Exempel**: när lasersfacket är fullt väger 100 lasrar till 100 × 2 500 kg = 250 000 kg och fyller lasten exakt; en 101:a avvisas. När motorfacket är fullt väger en Engine III till, med sina tre inmonterade styrraketer, 2 500 + 3 × 1 000 = 5 500 kg. Resurser är lätta: en stapel med 1 000 malm väger 1 000 kg, och 100 plåtar väger 500 kg.
 
 ### Frysa förrådet {#confirm-lock}
 
-Knappen **Frys innehållet** på fliken Transportförråd är en säkring för facken och lasten: medan de är frysta kan inget läggas till eller tas ut förrän du tinar dem. Det är inget villkor: det som ligger i förrådet går igenom wipen fryst eller inte. Det har ingenting med förrådsskeppets lås att göra, som du häver med **Lås upp skeppet**.
+Knappen **Frys innehållet** på fliken Transportförråd är en säkring för facken och lasten: medan de är frysta kan inget läggas till eller tas ut förrän du tinar dem. Det är inget villkor: det som ligger i förrådet går igenom wipen fryst eller inte. Du kan fortfarande flyga och utrusta dina skepp.
 
 **VARNING**: Varje föremål som inte behålls enligt reglerna ovan (monterat på skeppet som behåller sin utrustning, monterat i din Skylab, i transportförrådet, en drönare, en drönarformation, en P.E.T. Station eller ammunition och stridsraketer inom gränserna) **förstörs för alltid** under Det svarta hålets utbrott.
 

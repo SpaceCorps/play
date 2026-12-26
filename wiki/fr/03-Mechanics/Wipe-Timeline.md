@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Chronologie des réinitialisations -->
 # Chronologie des réinitialisations et saisons {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Vous obtenez des pièces avec l’interface du Matérialiseur d’énergie, qui 
 
 Une fois toutes les pièces rassemblées et le Chrono-Gate entièrement stabilisé, le portail ouvre l’accès à votre **cache de transport** personnelle (aussi appelée chariot de transfert ou capsule de voyage). Cette dimension de poche empêche vos possessions d’être effacées lors de la réinitialisation. Les objets que vous avez mis aux [Enchères](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vous reviennent à la réinitialisation comme objets en vrac, que la réinitialisation supprime comme le reste si vous ne les mettez pas dans le Cache ; les enchères que vous détenez dans des lots sont remboursées.
 
-### Le vaisseau de la cache {#the-cache-ship}
+### Vaisseaux et équipement {#the-cache-ship}
 
-Vous pouvez verrouiller **un vaisseau** dans la cache. Un vaisseau verrouillé **garde tout ce qui y est monté**, dans les deux configurations, avec les amplificateurs, cellules et propulseurs montés dans les pièces : équipez-le de votre meilleur matériel. Après la réinitialisation, c’est votre vaisseau actif.
+Tous les vaisseaux sont conservés. Le vaisseau actif et ceux choisis grâce à la recherche gardent leurs deux configurations et leur équipement. Vous pouvez toujours piloter et équiper vos vaisseaux.
 
-* **Vous pouvez le déverrouiller.** Un vaisseau verrouillé ne peut pas être piloté, équipé, déséquipé, converti ni blindé tant qu’il est verrouillé. Appuyez sur **Déverrouiller** sur la carte du vaisseau de la cache (vous devez être arrimé) et il redevient un vaisseau ordinaire : son équipement reste monté dessus. Vous pouvez le verrouiller de nouveau, ou en verrouiller un autre, autant de fois que vous voulez avant la réinitialisation ; un vaisseau qui n’est pas verrouillé quand la réinitialisation arrive est dépouillé comme les autres, et c’est votre vaisseau actif qui garde son équipement.
-* **Il vous faut un autre vaisseau pour voler.** Le vaisseau doit être arrimé, non détruit et sans conversion en attente, et vous devez posséder un autre vaisseau que vous pouvez piloter. Si vous verrouillez votre vaisseau actif, le meilleur de vos autres vaisseaux devient le vaisseau actif et le jeu vous dit lequel.
-* **Les skins, les drones et les P.E.T.s ne sont pas verrouillés.** Un look peut encore être changé sur un vaisseau verrouillé.
-* Le Hangar marque le vaisseau verrouillé d’un cadenas et, à partir du jour 26 de la saison, chaque carte de vaisseau indique s’il garde son équipement à la réinitialisation ou s’il en est dépouillé.
+Choisissez d’autres vaisseaux. Les places libres vont aux vaisseaux qui ont le plus de pièces équipées.
 
-### Trois baies et la soute {#bays-and-cargo}
+* **Rechercher la place 2** — Conserver définitivement l’équipement d’un vaisseau de plus pour 2 500 000 de Thulium et 100 plaques de matière noire ?
+* **Rechercher la place 3** — Conserver définitivement l’équipement d’un vaisseau de plus pour 10 000 000 de Thulium et 250 plaques de matière noire ?
 
-* **Trois baies de 10 emplacements chacune** : une pour les lasers, une pour les boucliers et une pour les moteurs. Un laser, un bouclier ou un moteur en vrac va dans sa baie tant qu’il y a de la place, avec les amplificateurs, cellules et propulseurs qui y sont montés. Ce qui est dans une baie **ne pèse rien**.
-* **La soute contient 100 tonnes (100 000 kg)** de tout le reste de ce qui est en vrac : ressources, munitions, boosters, extras, ainsi que les lasers, boucliers et moteurs qui ne tiennent pas dans leur baie. Elle se [pèse objet par objet](#item-weight).
-* Vous ajoutez des objets de l’inventaire de votre hangar sur l’onglet Cache de transport de la page Portes galactiques. Les objets équipés ne peuvent pas y entrer, ni les vaisseaux, les drones, les formations ou les P.E.T. Stations : ils sont conservés sans cela.
+### Fret {#bays-and-cargo}
 
-### Pas de vaisseau de la cache {#without-a-cache-ship}
+Chaque type dispose de 10 places sans poids (lasers, noyaux de bouclier, moteurs et plaques de coque). Le reste va en soute, limitée à 250 t (250 000 kg). Les objets empilables identiques se regroupent. Les équipements restent séparés. [⚖](#item-weight)
 
-Vous n’êtes pas obligé de verrouiller un vaisseau. Si aucun ne l’est, votre **vaisseau actif garde ce qui y est monté**, dans les deux configurations, comme il l’a toujours fait, même sans le Chrono-Gate. Les baies et la soute fonctionnent dès que la porte est complète.
+### Transfert automatique {#without-a-cache-ship}
+
+Le vaisseau actif conserve automatiquement tout son équipement.
 
 ### Munitions et roquettes {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Rien d’autre de ce genre n’est conservé d’office : les N.I.K.E., les N.U
 
 La réinitialisation ne prend jamais vos meilleurs Rocket Launcher et Extra CPU. Parmi ceux que les règles ci-dessus ne conservent pas déjà, elle conserve vos **3 meilleurs Rocket Launcher**, de n’importe quel niveau (un Rocket Launcher V passe avant un IV, et ainsi de suite), et vos **3 meilleurs Extra CPU de chaque type**. Un type est une famille de CPU : les Cloaking CPU S, M et L forment un type (la L est la meilleure), les Base CPU I et II en forment un autre, et la Jump CPU, l’Auto-Repair CPU et l’Auto-Rocket CPU forment chacune un type. À égalité, la pièce qui a le plus d’utilisations restantes passe en premier.
 
-Ce qui est déjà conservé ne compte pas : un Rocket Launcher ou un CPU monté sur le vaisseau qui garde son équipement (votre vaisseau de la cache, ou votre vaisseau actif si aucun n’est verrouillé) reste monté, et vos 3 meilleures pièces libres sont conservées en plus. Il en va de même de ce qui est dans la cache. Une pièce montée sur un vaisseau qui ne garde pas son équipement concourt comme une pièce libre, et celles qui sont conservées quittent ce vaisseau. Les Rocket Launcher et les CPU que vous avez mis aux [Enchères](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vous reviennent avant la réinitialisation et comptent comme des pièces libres. Ils n’utilisent aucune capacité de la cache.
+Ce qui est déjà conservé ne compte pas : un Rocket Launcher ou un CPU monté sur le vaisseau qui garde son équipement reste monté, et vos 3 meilleures pièces libres sont conservées en plus. Il en va de même de ce qui est dans la cache. Une pièce montée sur un vaisseau qui ne garde pas son équipement concourt comme une pièce libre, et celles qui sont conservées quittent ce vaisseau. Les Rocket Launcher et les CPU que vous avez mis aux [Enchères](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vous reviennent avant la réinitialisation et comptent comme des pièces libres. Ils n’utilisent aucune capacité de la cache.
 
 Les Laser Optics, les Organic Scanner et les Repair Drone ne sont pas des CPU et sont perdus comme avant s’ils ne sont pas dans la cache ; les Extra Slots CPU sont installés, pas transportés, et restent de toute façon. L’aperçu de la réinitialisation indique, pour chaque type que vous avez, combien sont conservés et combien seraient perdus.
 
@@ -141,11 +139,11 @@ Chaque objet a un poids fixe. Une pile pèse ce poids multiplié par sa quantit�
 * *Roquettes de combat* (voir [Roquettes](/wiki/06-Items/Rockets.md)) : 1 kg l’unité
 * *N.I.K.E. et N.U.K.E.* : 250 kg l’unité
 
-* **Exemple** : la baie des lasers étant pleine, 40 lasers de plus pèsent 40 × 2 500 kg = 100 000 kg et remplissent exactement la soute ; un 41e est refusé. La baie des moteurs étant pleine, un Engine III de plus avec ses trois propulseurs montés pèse 2 500 + 3 × 1 000 = 5 500 kg. Les ressources sont légères : une pile de 1 000 minerai pèse 1 000 kg, et 100 plaques pèsent 500 kg.
+* **Exemple** : la baie des lasers étant pleine, 100 lasers de plus pèsent 100 × 2 500 kg = 250 000 kg et remplissent exactement la soute ; un 101e est refusé. La baie des moteurs étant pleine, un Engine III de plus avec ses trois propulseurs montés pèse 2 500 + 3 × 1 000 = 5 500 kg. Les ressources sont légères : une pile de 1 000 minerai pèse 1 000 kg, et 100 plaques pèsent 500 kg.
 
 ### Figer la cache {#confirm-lock}
 
-Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurité pour les baies et la soute : tant qu’elles sont figées, rien ne peut y être ajouté ni retiré jusqu’à ce que vous les débloquiez. Ce n’est pas une condition : ce qui se trouve dans la cache traverse la réinitialisation figé ou non. Cela n’a rien à voir avec le verrouillage du vaisseau de la cache, que vous levez avec **Déverrouiller**.
+Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurité pour les baies et la soute : tant qu’elles sont figées, rien ne peut y être ajouté ni retiré jusqu’à ce que vous les débloquiez. Ce n’est pas une condition : ce qui se trouve dans la cache traverse la réinitialisation figé ou non. Vous pouvez toujours piloter et équiper vos vaisseaux.
 
 **AVERTISSEMENT** : tout objet qui n’est pas conservé selon les règles ci-dessus (monté sur le vaisseau qui garde son équipement, monté dans votre Skylab, dans la cache de transport, un drone, une formation de drones, une P.E.T. Station ou des munitions et roquettes de combat dans les limites) sera **définitivement détruit** lors de l’éruption du trou noir.
 

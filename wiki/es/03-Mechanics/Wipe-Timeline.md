@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Cronología del reinicio -->
 # Cronología del reinicio y temporadas {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Las piezas se consiguen con la interfaz del Materializador de Energía, que hace
 
 Una vez reunidas todas las piezas y estabilizado por completo el Chrono-Gate, el portal da acceso a tu **Alijo de Transporte** personal (también conocido como carro de traspaso o cápsula de viaje). Esta dimensión de bolsillo protege tus pertenencias para que no se borren durante el reinicio. Los objetos que has puesto en la [Subasta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vuelven a ti con el reinicio como objetos sueltos, que el reinicio borra como el resto si no los guardas en el Alijo; las pujas que tienes en lotes se devuelven.
 
-### La nave del alijo {#the-cache-ship}
+### Naves y equipo {#the-cache-ship}
 
-Puedes bloquear **una nave** en el Alijo. Una nave bloqueada **conserva todo lo que lleva montado**, en las dos configuraciones, con los amplificadores, las células y los propulsores montados en las piezas: ponle tu mejor equipo. Tras el reinicio es tu nave activa.
+Se conservan todas las naves. La activa y las elegidas mediante investigación mantienen ambas configuraciones de equipo. Puedes seguir pilotando y equipando tus naves.
 
-* **Puedes volver a desbloquearla.** Una nave bloqueada no se puede pilotar, equipar, desequipar, convertir ni blindar mientras esté bloqueada. Pulsa **Desbloquear nave** en la tarjeta de la nave del alijo (debes estar atracado) y vuelve a ser una nave normal: su equipo sigue montado. Puedes bloquearla de nuevo, o bloquear otra nave, tantas veces como quieras antes del reinicio; una nave que no esté bloqueada cuando llegue el reinicio se queda sin equipo como cualquier otra, y es tu nave activa la que conserva el suyo.
-* **Necesitas otra nave para volar.** La nave debe estar atracada, no destruida y sin ninguna conversión en cola, y debes tener otra nave que puedas pilotar. Si bloqueas tu nave activa, la mejor de tus otras naves pasa a ser la activa y el juego te dice cuál.
-* **Los skins, los drones y los P.E.T.s no se bloquean.** Un aspecto se puede cambiar incluso en una nave bloqueada.
-* El Hangar marca la nave bloqueada con un candado y, desde el día 26 de la temporada, cada tarjeta de nave dice si la nave conserva su equipo en el reinicio o se queda sin él.
+Elige otras naves. Las plazas libres se asignan a las naves con más objetos equipados.
 
-### Tres bahías y la carga {#bays-and-cargo}
+* **Investigar plaza 2** — ¿Conservar para siempre el equipo de otra nave por 2.500.000 de Thulium y 100 placas de materia oscura?
+* **Investigar plaza 3** — ¿Conservar para siempre el equipo de otra nave por 10.000.000 de Thulium y 250 placas de materia oscura?
 
-* **Tres bahías de 10 huecos cada una**: uno para láseres, otro para escudos y otro para motores. Un láser, un escudo o un motor suelto va a su bahía mientras haya sitio, con los amplificadores, células y propulsores montados en él. Lo que va en las bahías **no pesa nada**.
-* **La carga admite 100 toneladas (100.000 kg)** de todo lo demás que esté suelto: recursos, munición, potenciadores, extras, y los láseres, escudos y motores que no caben en su bahía. Se [pesa objeto por objeto](#item-weight).
-* Añades objetos desde el inventario de tu hangar en la pestaña Alijo de Transporte de la página Puertas Galácticas. Los objetos equipados no entran, ni tampoco las naves, los drones, las formaciones ni las P.E.T. Station: esos se conservan sin ello.
+### Carga {#bays-and-cargo}
 
-### Sin nave del alijo {#without-a-cache-ship}
+Hay 10 espacios sin peso para cada tipo de equipo (láseres, núcleos de escudo, motores y placas de casco). El resto ocupa la bodega de 250 t (250.000 kg). Los objetos apilables iguales se suman. Las piezas de equipo se guardan por separado. [⚖](#item-weight)
 
-No tienes que bloquear ninguna nave. Si no hay ninguna bloqueada, tu **nave activa conserva lo que lleva montado**, en las dos configuraciones, como siempre, sin necesitar el Chrono-Gate. Las bahías y la carga funcionan en cuanto la puerta está completa.
+### Transferencia automática {#without-a-cache-ship}
+
+La nave activa conserva automáticamente todo su equipo.
 
 ### Munición y cohetes {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Nada más de este tipo pasa por sí solo: los N.I.K.E., los N.U.K.E., la EMP Cha
 
 El reinicio nunca se lleva tus mejores Rocket Launcher y Extra CPU. De los que las reglas anteriores no conservan ya, se conservan los **3 mejores Rocket Launcher** que tengas, de cualquier nivel (un Rocket Launcher V va antes que un IV, y así sucesivamente), y las **3 mejores Extra CPU de cada tipo**. Un tipo es una familia de CPU: las Cloaking CPU S, M y L son un tipo (la L es la mejor), las Base CPU I y II son otro, y la Jump CPU, la Auto-Repair CPU y la Auto-Rocket CPU son un tipo cada una. De dos piezas iguales va primero la que tiene más usos restantes.
 
-Lo que ya se conserva no cuenta: un Rocket Launcher o una CPU montados en la nave que conserva su equipo (tu nave del alijo, o tu nave activa si no hay ninguna bloqueada) siguen montados, y además se conservan tus 3 mejores sueltos. Lo mismo vale para lo que está en el Alijo. Una pieza montada en una nave que no conserva su equipo compite como una suelta, y las que se conservan salen de esa nave. Los Rocket Launcher y las CPU que pusiste en la [Subasta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vuelven a ti antes del reinicio y cuentan como piezas sueltas. No usan capacidad del Alijo.
+Lo que ya se conserva no cuenta: un Rocket Launcher o una CPU montados en la nave que conserva su equipo siguen montados, y además se conservan tus 3 mejores sueltos. Lo mismo vale para lo que está en el Alijo. Una pieza montada en una nave que no conserva su equipo compite como una suelta, y las que se conservan salen de esa nave. Los Rocket Launcher y las CPU que pusiste en la [Subasta](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) vuelven a ti antes del reinicio y cuentan como piezas sueltas. No usan capacidad del Alijo.
 
 Los Laser Optics, los Organic Scanner y los Repair Drone no son CPU y se pierden como antes si no están en el Alijo; las Extra Slots CPU se instalan, no se llevan, y se quedan de todos modos. La vista previa del reinicio lista, de cada tipo que tengas, cuántas se conservan y cuántas se perderían.
 
@@ -141,11 +139,11 @@ Cada objeto tiene un peso fijo. Una pila pesa ese peso por su cantidad, y un obj
 * *Cohetes de combate* (consulta [Cohetes](/wiki/06-Items/Rockets.md)): 1 kg cada uno
 * *N.I.K.E. y N.U.K.E.*: 250 kg cada uno
 
-* **Ejemplo**: con la bahía de láseres llena, 40 láseres más pesan 40 × 2.500 kg = 100.000 kg y llenan la carga exactamente; el 41.º se rechaza. Con la bahía de motores llena, un Engine III más con sus tres propulsores montados pesa 2.500 + 3 × 1.000 = 5.500 kg. Los recursos son ligeros: una pila de 1.000 de mineral pesa 1.000 kg, y 100 placas pesan 500 kg.
+* **Ejemplo**: con la bahía de láseres llena, 100 láseres más pesan 100 × 2.500 kg = 250.000 kg y llenan la carga exactamente; el 101.º se rechaza. Con la bahía de motores llena, un Engine III más con sus tres propulsores montados pesa 2.500 + 3 × 1.000 = 5.500 kg. Los recursos son ligeros: una pila de 1.000 de mineral pesa 1.000 kg, y 100 placas pesan 500 kg.
 
 ### Congelar el alijo {#confirm-lock}
 
-El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro para las bahías y la carga: mientras están congeladas no se puede añadir ni sacar nada hasta que las descongeles. No es una condición: lo que hay en el Alijo pasa por el reinicio congelado o no. No tiene nada que ver con el bloqueo de la nave del alijo, que se quita con **Desbloquear nave**.
+El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro para las bahías y la carga: mientras están congeladas no se puede añadir ni sacar nada hasta que las descongeles. No es una condición: lo que hay en el Alijo pasa por el reinicio congelado o no. Puedes seguir pilotando y equipando tus naves.
 
 **ADVERTENCIA**: cualquier objeto que no se conserve según las reglas anteriores (montado en la nave que conserva su equipo, montado en tu Skylab, en el Alijo de Transporte, un dron, una formación de drones, una P.E.T. Station o munición y cohetes de combate dentro de los límites) se **destruirá para siempre** durante la Erupción del agujero negro.
 

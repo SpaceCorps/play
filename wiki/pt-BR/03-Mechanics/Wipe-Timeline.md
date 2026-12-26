@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Linha do tempo do reset -->
 # Linha do tempo do reset e temporadas {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Você obtém peças usando a interface do Materializador de Energia, que gira se
 
 Quando todas as peças são coletadas e o Chrono-Gate está totalmente estabilizado, o portal abre o acesso ao seu **Cache de Transporte** pessoal (também conhecido como carrinho de transferência ou cápsula de viagem). Essa dimensão de bolso protege os seus pertences de serem apagados durante o reset. Os itens que você anunciou no [Leilão](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) voltam para você no reset como itens soltos, que o reset apaga como o resto se você não os puser no Cache; os lances que você mantém em lotes são devolvidos.
 
-### A nave do cache {#the-cache-ship}
+### Naves e equipamentos {#the-cache-ship}
 
-Você pode travar **uma nave** no Cache. Uma nave travada **mantém tudo o que está montado nela**, nas duas configurações, com os amplificadores, as células e os propulsores montados nas peças: ponha o seu melhor equipamento nela. Depois do reset, ela é a sua nave ativa.
+Todas as naves são mantidas. A nave ativa e as escolhidas pela pesquisa mantêm o equipamento das duas configurações. Você pode continuar pilotando e equipando as naves.
 
-* **Você pode destravá-la.** Uma nave travada não pode ser pilotada, equipada, desequipada, convertida nem blindada enquanto estiver travada. Clique em **Desbloquear nave** no cartão da nave do cache (você precisa estar atracado) e ela volta a ser uma nave comum: o equipamento continua montado nela. Você pode travá-la de novo, ou travar outra nave, quantas vezes quiser antes do reset; uma nave que não esteja travada quando o reset chegar fica sem equipamento como qualquer outra, e é a sua nave ativa que mantém o dela.
-* **Você precisa de outra nave para voar.** A nave deve estar acoplada, não destruída e sem conversão na fila, e você deve ter outra nave que possa pilotar. Se você travar a sua nave ativa, a melhor das suas outras naves passa a ser a ativa, e o jogo diz qual.
-* **Skins, drones e P.E.T.s não são travados.** Um visual ainda pode ser trocado numa nave travada.
-* O Hangar marca a nave travada com um cadeado e, a partir do dia 26 da temporada, cada cartão de nave diz se a nave mantém o equipamento no reset ou fica sem ele.
+Escolha outras naves. As vagas livres vão para as naves com mais itens equipados.
 
-### Três baías e a carga {#bays-and-cargo}
+* **Pesquisar vaga 2** — Manter para sempre o equipamento de mais uma nave por 2.500.000 de Thulium e 100 placas de matéria escura?
+* **Pesquisar vaga 3** — Manter para sempre o equipamento de mais uma nave por 10.000.000 de Thulium e 250 placas de matéria escura?
 
-* **Três baías de 10 vagas cada**: um para lasers, um para escudos e um para motores. Um laser, escudo ou motor solto vai para a sua baía enquanto houver espaço, com os amplificadores, as células e os propulsores montados nele. Os itens nas baías **não pesam nada**.
-* **A carga comporta 100 toneladas (100.000 kg)** de tudo o mais que está solto: recursos, munição, boosters, extras, e os lasers, escudos e motores que não cabem na baía deles. Ela é [pesada item por item](#item-weight).
-* Você adiciona itens do inventário do seu hangar na aba Cache de Transporte da página Portões Galácticos. Itens equipados não entram, e nem naves, drones, formações ou P.E.T. Station: eles ficam mesmo sem isso.
+### Carga {#bays-and-cargo}
 
-### Sem nave do cache {#without-a-cache-ship}
+Há 10 espaços sem peso para cada tipo (lasers, núcleos de escudo, motores e placas de casco). O restante ocupa o porão de 250 t (250.000 kg). Itens empilháveis iguais se somam. Os equipamentos ficam separados. [⚖](#item-weight)
 
-Você não precisa travar nave nenhuma. Sem nenhuma travada, a sua **nave ativa mantém o que está montado nela**, nas duas configurações, como sempre fez, mesmo sem o Chrono-Gate. As baías e a carga funcionam quando o portão está completo.
+### Transferência automática {#without-a-cache-ship}
+
+A nave ativa mantém automaticamente todo o equipamento.
 
 ### Munição e foguetes {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Nada mais desse tipo passa por conta própria: os N.I.K.E., os N.U.K.E., a EMP C
 
 O reset nunca leva seus melhores Rocket Launchers e Extra CPUs. Dos que as regras acima ainda não mantêm, ele mantém os **3 melhores Rocket Launchers** que você tem, de qualquer nível (um Rocket Launcher V vem antes de um IV, e assim por diante), e as **3 melhores Extra CPUs de cada tipo**. Um tipo é uma família de CPUs: as Cloaking CPUs S, M e L são um tipo (a L é a melhor), as Base CPUs I e II são outro, e a Jump CPU, a Auto-Repair CPU e a Auto-Rocket CPU são um tipo cada. Entre duas peças iguais, vem primeiro a que tem mais usos restantes.
 
-O que já é mantido não conta: um Rocket Launcher ou uma CPU montados na nave que mantém seu equipamento (a nave do cache, ou sua nave ativa quando nenhuma está bloqueada) continuam montados, e suas 3 melhores soltas são mantidas além disso. O mesmo vale para o que está no Cache. Uma peça montada em uma nave que não mantém seu equipamento concorre como uma solta, e as que são mantidas saem dessa nave. Os Rocket Launchers e as CPUs que você listou no [Leilão](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) voltam para você antes do reset e contam como peças soltas. Elas não usam capacidade do Cache.
+O que já é mantido não conta: um Rocket Launcher ou uma CPU montados na nave que mantém seu equipamento continuam montados, e suas 3 melhores soltas são mantidas além disso. O mesmo vale para o que está no Cache. Uma peça montada em uma nave que não mantém seu equipamento concorre como uma solta, e as que são mantidas saem dessa nave. Os Rocket Launchers e as CPUs que você listou no [Leilão](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) voltam para você antes do reset e contam como peças soltas. Elas não usam capacidade do Cache.
 
 Os Laser Optics, os Organic Scanners e os Repair Drones não são CPUs e se perdem como antes, a menos que estejam no Cache; as Extra Slots CPUs são instaladas, não carregadas, e ficam de qualquer forma. A prévia do reset lista, para cada tipo que você tem, quantas são mantidas e quantas seriam perdidas.
 
@@ -141,11 +139,11 @@ Cada item tem um peso fixo. Uma pilha pesa esse peso vezes a quantidade, e um it
 * *Foguetes de combate* (veja [Foguetes](/wiki/06-Items/Rockets.md)): 1 kg cada
 * *N.I.K.E. e N.U.K.E.*: 250 kg cada
 
-* **Exemplo**: com a baía de lasers cheia, mais 40 lasers pesam 40 × 2.500 kg = 100.000 kg e enchem a carga exatamente; o 41º é recusado. Com a baía de motores cheia, mais um Engine III com os seus três propulsores montados pesa 2.500 + 3 × 1.000 = 5.500 kg. Os recursos são leves: uma pilha de 1.000 de minério pesa 1.000 kg, e 100 placas pesam 500 kg.
+* **Exemplo**: com a baía de lasers cheia, mais 100 lasers pesam 100 × 2.500 kg = 250.000 kg e enchem a carga exatamente; o 101º é recusado. Com a baía de motores cheia, mais um Engine III com os seus três propulsores montados pesa 2.500 + 3 × 1.000 = 5.500 kg. Os recursos são leves: uma pilha de 1.000 de minério pesa 1.000 kg, e 100 placas pesam 500 kg.
 
 ### Congelar o cache {#confirm-lock}
 
-O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segurança para as baías e a carga: enquanto estão congeladas, nada pode ser adicionado nem retirado até você descongelá-las. Não é uma condição: o que está no Cache atravessa o reset congelado ou não. Não tem nada a ver com a trava da nave do cache, que você tira com **Desbloquear nave**.
+O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segurança para as baías e a carga: enquanto estão congeladas, nada pode ser adicionado nem retirado até você descongelá-las. Não é uma condição: o que está no Cache atravessa o reset congelado ou não. Você pode continuar pilotando e equipando as naves.
 
 **AVISO**: qualquer item que não seja mantido pelas regras acima (montado na nave que mantém o equipamento, montado no seu Skylab, no Cache de Transporte, um drone, uma formação de drones, uma P.E.T. Station ou munição e foguetes de combate dentro dos limites) será **destruído para sempre** durante a Erupção do Buraco Negro.
 

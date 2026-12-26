@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: dc8b88ec33fc6eab -->
+<!-- wiki-i18n source: 85446ae779bee513 -->
 <!-- wiki-i18n title: Rakéták -->
 # Rakéták {#rockets}
 

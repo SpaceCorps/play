@@ -92,24 +92,26 @@ You obtain parts by using the Energy Materializer interface, which spins local e
 
 Once all the parts are collected and the Chrono-Gate is fully stabilized, the portal opens access to your personal **Transport Cache** (also known as the carry-over cart or travel capsule). This pocket dimension shields your belongings from being deleted during the wipe. Items you have listed on the [Auction](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) come back to you at the wipe as loose items, which the wipe deletes like the rest unless you put them in the Cache; the bids you hold in lots are refunded.
 
-### The cache ship
+### Ships and equipment {#the-cache-ship}
 
-You can lock **one ship** in the Cache. A locked ship **keeps everything fitted to it**, in both configurations, with the amps, cells and thrusters fitted into the pieces: put your best gear on it. After the wipe it is your active ship.
+Your **active ship** keeps all its equipment automatically, even without the Chrono-Gate. Both configurations survive, including every fitted module. You can fly and refit any ship until the wipe. The ship active at the wipe stays active.
 
-* **You can unlock it again.** A locked ship can't be flown, fitted, unfitted, converted or plated while it is locked. Press **Unlock ship** on the cache ship card (you must be docked) and it is an ordinary ship again: its gear stays on it. You can lock it again, or lock another ship, as often as you like before the wipe; a ship that is not locked when the wipe comes is stripped like any other, and your active ship keeps its gear instead.
-* **You need another ship to fly.** The ship must be docked, not wrecked and with no conversion queued, and you must own another ship you can fly. If you lock your active ship, the best of your other ships becomes the active one and the game tells you which.
-* **Skins, drones and P.E.T.s are not locked.** A look can still be changed on a locked ship.
-* The Hangar marks the locked ship with a lock, and from season day 26 every ship card says whether the ship keeps its gear at the wipe or is stripped.
+Once the gate opens, research permanent extra ship slots in the **Transport Cache**.
 
-### Three bays and the cargo {#bays-and-cargo}
+* The second ship costs **2,500,000 Thulium and 100 Dark Matter Plates**.
+* The third ship costs **10,000,000 Thulium and 250 Dark Matter Plates** after the second.
 
-* **Three bays of 10 slots each**: one for lasers, one for shield cores and one for engines. A loose laser, shield or engine goes into its bay while the bay has room, with the amps, cells and thrusters fitted into it. Bay items **weigh nothing**.
-* **The cargo holds 100 tons (100,000 kg)** of anything else that is loose: resources, ammo, boosters, extras, and the lasers, shields and engines that do not fit their bay. It is [weighed item by item](#item-weight).
-* You add items from your hangar inventory on the Transport Cache tab of the Galaxy Gates page. Equipped items can't go in, and neither can ships, drones, formations or P.E.T. Stations: those are kept without it.
+Choose the other ships in the cache. If a choice becomes active or unavailable, the open slot goes to the remaining ship with the most fitted items. Every hull carries over. Check the wipe preview to see which ships will keep their gear.
 
-### No cache ship {#without-a-cache-ship}
+### Four bays and the cargo {#bays-and-cargo}
 
-You don't have to lock a ship. With none locked, your **active ship keeps what is fitted to it**, in both configurations, as it always has, without the Chrono-Gate. The bays and the cargo still work once the gate is complete.
+* Each bay has **10 weight-free slots** for one equipment type. The four types are lasers, shield cores, engines and hull plating. Fitted modules travel with their equipment.
+* **Cargo holds 250 tonnes (250,000 kg)** of other loose items and overflow from the bays. [Item weight](#item-weight) includes fitted modules.
+* Add loose items from the hangar inventory on the Transport Cache tab. Adding more of a stackable item increases its existing stack. Individual equipment pieces stay separate.
+
+### Automatic transfers {#without-a-cache-ship}
+
+Ships and their retained equipment use no cargo capacity. Drones, formations and P.E.T. Stations also carry over on their own.
 
 ### Ammo and rockets
 
@@ -121,7 +123,7 @@ Nothing else of the kind is carried over by itself: the N.I.K.E., the N.U.K.E., 
 
 The wipe never takes your best Rocket Launchers and Extra CPUs. Of the ones that the rules above do not already keep, it keeps the **3 best Rocket Launchers** you own, of any level (a Rocket Launcher V comes before a IV, and so on), and the **3 best Extra CPUs of each type**. A type is a family of CPUs: the Cloaking CPUs S, M and L are one type (the L is the best), the Base CPUs I and II are another, and the Jump CPU, the Auto-Repair CPU and the Auto-Rocket CPU are one type each. Of two equal pieces the one with more uses left comes first.
 
-What is already kept is not counted: a Rocket Launcher or a CPU fitted to the ship that keeps its equipment (your cache ship, or your active ship when none is locked) stays fitted, and your 3 best loose ones are kept as well. The same goes for what is in the Cache. A piece fitted to a ship that does not keep its equipment competes like a loose one, and the ones that are kept come off that ship. Rocket Launchers and CPUs you listed on the [Auction](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) come home before the wipe and count as loose pieces. They use no Cache capacity.
+What is already kept is not counted: a Rocket Launcher or a CPU fitted to any ship that keeps its equipment stays fitted, and your 3 best loose ones are kept as well. The same goes for what is in the Cache. A piece fitted to a ship that does not keep its equipment competes like a loose one, and the ones that are kept come off that ship. Rocket Launchers and CPUs you listed on the [Auction](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe) come home before the wipe and count as loose pieces. They use no Cache capacity.
 
 The Laser Optics, the Organic Scanners and the Repair Drones are not CPUs and are lost as before unless they are in the Cache; the Extra Slots CPUs are installed, not carried, and stay anyway. The Wipe preview lists, for each type you have, how many are kept and how many would be lost.
 
@@ -139,11 +141,11 @@ Every item has one fixed weight. A stack weighs that weight times its quantity, 
 * *Combat rockets* (see [Rockets](/wiki/06-Items/Rockets.md)): 1 kg each
 * *N.I.K.E. and N.U.K.E.*: 250 kg each
 
-* **Example**: with the laser bay full, 40 more lasers weigh 40 × 2,500 kg = 100,000 kg and fill the cargo exactly; a 41st is refused. With the engine bay full, one more Engine III with its three thrusters fitted weighs 2,500 + 3 × 1,000 = 5,500 kg. Resources are light: a stack of 1,000 ore weighs 1,000 kg, and 100 plates weigh 500 kg.
+* **Example**: with the laser bay full, 100 more lasers weigh 250,000 kg and fill the cargo exactly. A 101st is refused. With the engine bay full, one more Engine III with its three thrusters fitted weighs 2,500 + 3 × 1,000 = 5,500 kg. Resources are light: a stack of 1,000 ore weighs 1,000 kg, and 100 plates weigh 500 kg.
 
 ### Freezing the cache {#confirm-lock}
 
-The **Freeze contents** button on the Transport Cache tab is a safety catch for the bays and the cargo: while they are frozen nothing can be added or taken out until you unfreeze them. It is not a condition: what is in the Cache goes through the wipe frozen or not. It has nothing to do with the cache ship's lock, which you take off with **Unlock ship**.
+The **Freeze contents** button on the Transport Cache tab is a safety catch for the bays and the cargo: while they are frozen nothing can be added or taken out until you unfreeze them. It is not a condition: what is in the Cache goes through the wipe frozen or not. Ships can still fly and change equipment.
 
 **WARNING**: Any item that is not kept by the rules above (fitted to the ship that keeps its gear, fitted in your Skylab, in the Transport Cache, a drone, a drone formation, a P.E.T. Station, or ammo and combat rockets within the limits) is **permanently destroyed** during the Blackhole Eruption.
 

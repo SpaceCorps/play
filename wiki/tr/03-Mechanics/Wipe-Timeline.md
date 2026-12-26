@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 78ec31b60c572a92 -->
+<!-- wiki-i18n source: 7b63384e1017abca -->
 <!-- wiki-i18n title: Sıfırlama zaman çizelgesi -->
 # Sıfırlama zaman çizelgesi ve sezonlar {#wipe-timeline-seasons}
 
@@ -94,24 +94,22 @@ Parçaları, yerel enerji sektörlerini çevirerek geçit parçalarını bulan E
 
 Tüm parçalar toplandığında ve Chrono-Gate geçidi tamamen dengelendiğinde portal, kişisel **Nakliye Deposu**’na erişimi açar (taşıma arabası ya da seyahat kapsülü olarak da bilinir). Bu cep boyutu, eşyalarını sıfırlama sırasında silinmekten korur. [Açık Artırma](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe)’da ilana koyduğun eşyalar sıfırlamada sana boşta duran eşyalar olarak geri döner; sıfırlama bunları, depoya koymadıysan, diğerleri gibi siler; lotlarda tuttuğun teklifler iade edilir.
 
-### Depo gemisi {#the-cache-ship}
+### Gemiler ve donanım {#the-cache-ship}
 
-Depoda **bir gemiyi** kilitleyebilirsin. Kilitli gemi, **üzerindeki her şeyi korur**, iki konfigürasyonda da, parçalara takılı yükselticiler, hücreler ve iticilerle birlikte: en iyi teçhizatını ona tak. Sıfırlamadan sonra aktif geminin olur.
+Tüm gemiler korunur. Etkin gemi ve araştırmayla seçilen gemiler her iki yapılandırmanın donanımını da korur. Gemileri uçurmaya ve donanımlarını değiştirmeye devam edebilirsin.
 
-* **Kilidi yeniden açabilirsin.** Kilitli bir gemi, kilitliyken uçurulamaz, donatılamaz, söküp alınamaz, dönüştürülemez ya da zırhlanamaz. Depo gemisi kartındaki **Gemi kilidini aç** düğmesine bas (kenetlenmiş olman gerekir), gemi yeniden sıradan bir gemi olur: teçhizatı üzerinde kalır. Sıfırlamadan önce istediğin kadar yeniden kilitleyebilir ya da başka bir gemiyi kilitleyebilirsin; sıfırlama geldiğinde kilitli olmayan gemi diğerleri gibi boşaltılır, teçhizatı bunun yerine aktif geminin korur.
-* **Uçmak için başka bir gemiye ihtiyacın var.** Gemi yanaşmış olmalı, yok edilmemiş olmalı ve sırada bekleyen bir dönüşümü olmamalı; ayrıca uçurabileceğin başka bir gemin olmalı. Aktif gemini kilitlersen, diğer gemilerinin en iyisi aktif gemi olur ve oyun hangisi olduğunu söyler.
-* **Skinler, dronlar ve P.E.T.’ler kilitlenmez.** Bir görünüm, kilitli bir gemide de değiştirilebilir.
-* Hangar kilitli gemiyi bir kilitle işaretler ve sezonun 26. gününden itibaren her gemi kartı, geminin sıfırlamada teçhizatını koruyup korumadığını ya da boşaltılıp boşaltılmadığını söyler.
+Ek gemileri seç. Boş yuvalara en çok eşya takılı olan gemiler yerleşir.
 
-### Üç bölme ve kargo {#bays-and-cargo}
+* **Gemi yuvası 2 araştır** — 2.500.000 Thulium ve 100 Karanlık Madde Plakası karşılığında bir geminin daha donanımı kalıcı olarak korunsun mu?
+* **Gemi yuvası 3 araştır** — 10.000.000 Thulium ve 250 Karanlık Madde Plakası karşılığında bir geminin daha donanımı kalıcı olarak korunsun mu?
 
-* **Her biri 10 yuvalı üç bölme**: biri lazerler, biri kalkanlar, biri motorlar için. Boşta duran bir lazer, kalkan ya da motor, yer olduğu sürece kendi bölmesine girer; içine takılı yükselticiler, hücreler ve iticilerle birlikte. Bölmelerdeki eşyalar **hiçbir ağırlık taşımaz**.
-* **Kargo 100 ton (100.000 kg)** alır; boşta duran her şeyi: kaynaklar, mühimmat, güçlendiriciler, ekstralar ve bölmesine sığmayan lazerler, kalkanlar ve motorlar. [Eşya eşya tartılır](#item-weight).
-* Eşyaları, Galaksi Geçitleri sayfasının Nakliye Deposu sekmesinde hangar envanterinden eklersin. Donatılmış eşyalar giremez; gemiler, dronlar, formasyonlar ve P.E.T. Station eşyaları da giremez: onlar buna gerek olmadan korunur.
+### Kargo {#bays-and-cargo}
 
-### Depo gemisi yoksa {#without-a-cache-ship}
+Lazerler, kalkan çekirdekleri, motorlar ve gövde plakalarının her biri için 10 ağırlıksız yuva vardır. Kalanlar 250 tonluk (250.000 kg) kargo bölümüne gider. Aynı türden istiflenebilir eşyalar birleştirilir. Donanımlar ayrı saklanır. [⚖](#item-weight)
 
-Bir gemiyi kilitlemek zorunda değilsin. Hiçbiri kilitli değilse **aktif geminin üzerindekileri korur**, iki konfigürasyonda da, her zaman olduğu gibi, Chrono-Gate olmadan bile. Bölmeler ve kargo, geçit tamamlanır tamamlanmaz çalışır.
+### Otomatik aktarım {#without-a-cache-ship}
+
+Etkin geminin tüm donanımı otomatik olarak korunur.
 
 ### Cephane ve roketler {#ammo-and-rockets}
 
@@ -123,7 +121,7 @@ Bu türden başka hiçbir şey kendiliğinden aktarılmaz: N.I.K.E., N.U.K.E., E
 
 Sıfırlama, en iyi Rocket Launcher ve Extra CPU’larını asla almaz. Yukarıdaki kuralların zaten korumadıkları arasından, sahip olduğun **en iyi 3 Rocket Launcher** (seviyesi ne olursa olsun; Rocket Launcher V, IV’ten önce gelir) ve **her türden en iyi 3 Extra CPU** korunur. Tür, bir CPU ailesidir: Cloaking CPU S, M ve L tek bir türdür (en iyisi L), Base CPU I ve II bir başkasıdır; Jump CPU, Auto-Repair CPU ve Auto-Rocket CPU ise ayrı birer türdür. Eşit iki parçadan, kalan kullanımı fazla olan önce gelir.
 
-Zaten korunan sayılmaz: ekipmanını koruyan gemiye (depo geminize, kilitli gemi yoksa aktif geminize) takılı bir Rocket Launcher veya CPU takılı kalır ve boştaki en iyi 3 parçan ayrıca korunur. Depodakiler için de aynısı geçerlidir. Ekipmanını korumayan bir gemiye takılı parça, boştaki gibi yarışır ve korunanlar o gemiden çıkarılır. [Açık Artırma](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe)’ya koyduğun Rocket Launcher ve CPU’lar sıfırlamadan önce sana döner ve boştaki parça sayılır. Depo kapasitesi kullanmazlar.
+Zaten korunan sayılmaz: ekipmanını koruyan gemiye takılı bir Rocket Launcher veya CPU takılı kalır ve boştaki en iyi 3 parçan ayrıca korunur. Depodakiler için de aynısı geçerlidir. Ekipmanını korumayan bir gemiye takılı parça, boştaki gibi yarışır ve korunanlar o gemiden çıkarılır. [Açık Artırma](/wiki/03-Mechanics/Auction.md#the-season-and-the-wipe)’ya koyduğun Rocket Launcher ve CPU’lar sıfırlamadan önce sana döner ve boştaki parça sayılır. Depo kapasitesi kullanmazlar.
 
 Laser Optics, Organic Scanner ve Repair Drone CPU değildir ve depoda değilse eskisi gibi kaybolur; Extra Slots CPU’lar taşınmaz, kurulur ve zaten kalır. Sıfırlama önizlemesi, sahip olduğun her tür için kaç tanesinin korunduğunu ve kaç tanesinin kaybolacağını listeler.
 
@@ -141,11 +139,11 @@ Her eşyanın sabit bir ağırlığı vardır. Bir yığın, o ağırlığın mi
 * *Savaş roketleri* (bkz. [Roketler](/wiki/06-Items/Rockets.md)): tanesi 1 kg
 * *N.I.K.E. ve N.U.K.E.*: tanesi 250 kg
 
-* **Örnek**: lazer bölmesi doluyken 40 lazer daha 40 × 2.500 kg = 100.000 kg tartar ve kargoyu tam doldurur; 41.’si reddedilir. Motor bölmesi doluyken üç iticisi takılı bir Engine III daha 2.500 + 3 × 1.000 = 5.500 kg tartar. Kaynaklar hafiftir: 1.000 cevherlik bir yığın 1.000 kg, 100 plaka ise 500 kg eder.
+* **Örnek**: lazer bölmesi doluyken 100 lazer daha 100 × 2.500 kg = 250.000 kg tartar ve kargoyu tam doldurur; 101.’si reddedilir. Motor bölmesi doluyken üç iticisi takılı bir Engine III daha 2.500 + 3 × 1.000 = 5.500 kg tartar. Kaynaklar hafiftir: 1.000 cevherlik bir yığın 1.000 kg, 100 plaka ise 500 kg eder.
 
 ### Depoyu dondurma {#confirm-lock}
 
-Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo için bir emniyettir: donuk olduğu sürece sen çözene kadar hiçbir şey eklenemez ya da çıkarılamaz. Bu bir koşul değildir: depodakiler, dondurulmuş olsun olmasın sıfırlamadan geçer. **Gemi kilidini aç** ile kaldırabildiğin depo gemisi kilidiyle bir ilgisi yoktur.
+Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo için bir emniyettir: donuk olduğu sürece sen çözene kadar hiçbir şey eklenemez ya da çıkarılamaz. Bu bir koşul değildir: depodakiler, dondurulmuş olsun olmasın sıfırlamadan geçer. Gemileri uçurmaya ve donanımlarını değiştirmeye devam edebilirsin.
 
 **UYARI**: Yukarıdaki kurallarla korunmayan her eşya (teçhizatını koruyan gemiye takılı olmayan, Skylab’ına takılı olmayan, Nakliye Deposu’nda olmayan, dron, dron formasyonu, P.E.T. Station ya da sınırlar içindeki cephane ve savaş roketi olmayan) Kara Delik Patlaması sırasında **kalıcı olarak yok edilir**.
 
