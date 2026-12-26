@@ -85,6 +85,6 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 - [The SpaceCorps Black Hole: A Ray-Traced Gravity Well](https://play.spacecorps.tech/blog/2026-12-04-black-hole/)
 - [SpaceCorps Seeker: the passive alien scout](https://play.spacecorps.tech/blog/2026-12-26-seeker/)
 - [SpaceCorps safe zones: where you cannot be hit](https://play.spacecorps.tech/blog/2026-12-26-safe-zones/)
-- [SpaceCorps ship skins, auras and exhaust looks](https://play.spacecorps.tech/blog/2026-12-25-cosmetics/)
+- [SpaceCorps missions: how Mission Control works](https://play.spacecorps.tech/blog/2026-12-26-quests/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

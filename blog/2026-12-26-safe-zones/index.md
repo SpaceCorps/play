@@ -85,10 +85,10 @@ SpaceCorps 2027 is a space MMORPG in Early Access for Windows, macOS and Linux, 
 
 ## More from the blog
 
+- [SpaceCorps missions: how Mission Control works](https://play.spacecorps.tech/blog/2026-12-26-quests/)
 - [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/)
 - [Company pilots: your allies and the Company page](https://play.spacecorps.tech/blog/2026-12-15-company-pilots/)
 - [SpaceCorps Achievements: 50 Goals, Rewards and Titles](https://play.spacecorps.tech/blog/2026-12-13-achievements/)
 - [SpaceCorps Combat: Damage, Crits and Shields Explained](https://play.spacecorps.tech/blog/2026-12-12-combat/)
-- [Galaxy Map: How to Travel Between SpaceCorps Sectors](https://play.spacecorps.tech/blog/2026-12-05-galaxy-map/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
