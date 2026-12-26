@@ -88,8 +88,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [SpaceCorps ship abilities: Surge, Afterburner, Repair](https://play.spacecorps.tech/blog/2026-12-21-abilities/)
 - [SpaceCorps shields: absorbance, recharge, limits](https://play.spacecorps.tech/blog/2026-12-19-shields/)
+- [SpaceCorps Seeker: the passive alien scout](https://play.spacecorps.tech/blog/2026-12-26-seeker/)
 - [SpaceCorps ship skins, auras and exhaust looks](https://play.spacecorps.tech/blog/2026-12-25-cosmetics/)
 - [SpaceCorps Phantasm: the alien that attacks first](https://play.spacecorps.tech/blog/2026-12-24-phantasm/)
-- [SpaceCorps Crystalys: the hardest ordinary alien](https://play.spacecorps.tech/blog/2026-12-24-crystalys/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

@@ -102,10 +102,10 @@ SpaceCorps 2027 is a space MMORPG in Early Access for Windows, macOS and Linux, 
 
 ## More from the blog
 
+- [SpaceCorps Seeker: the passive alien scout](https://play.spacecorps.tech/blog/2026-12-26-seeker/)
 - [SpaceCorps Crystalys: the hardest ordinary alien](https://play.spacecorps.tech/blog/2026-12-24-crystalys/)
 - [Swarms in SpaceCorps 2027: Bosses and Followers](https://play.spacecorps.tech/blog/2026-12-10-swarms/)
 - [Goombah Alien Guide: Stats, Behaviour, Loot, Rewards](https://play.spacecorps.tech/blog/2026-12-09-goombah/)
 - [SpaceCorps ship abilities: Surge, Afterburner, Repair](https://play.spacecorps.tech/blog/2026-12-21-abilities/)
-- [SpaceCorps drone formations: 16 shapes, 16 trade-offs](https://play.spacecorps.tech/blog/2026-12-20-formations/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
