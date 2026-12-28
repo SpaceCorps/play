@@ -2,6 +2,8 @@
 
 Extras are the gadgets in a ship's **extra slots** (two on the Protos, Kitefin, Ostirion and Nomad, the ships you start with or buy, and three on the Paragon, Ironclad, Wraith and Storm, the ships you craft, per configuration, and 3, 5 or 7 more with the Extra Slots CPUs). You switch one on from the hotbar's Extras picker or from a hotbar slot you gave it. They only work from the configuration you fly: fit one in the other configuration and it waits until you swap.
 
+The **Rocket Launchers** are in the item tree below, but they take none of your extra slots: each ship has its own [launcher slot](/wiki/06-Items/Rockets.md#firing), two on the Protosaur and the Ironclads.
+
 | Extra | What it does | Uses | Price |
 | :---- | :----------- | :--- | :---- |
 | **Repair Drone I to IV** | Repairs your hull, 2%, 3%, 4% and 5% of the maximum a second | endless | 5,000 / 15,000 / 35,000 credits, 2,000 Thulium |

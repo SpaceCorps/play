@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extra -->
 # Extra {#extras}
 
 Gli extra sono i gadget negli **slot extra** di una nave (due su Protos, Kitefin, Ostirion e Nomad, le navi con cui inizi o che compri, e tre su Paragon, Ironclad, Wraith e Storm, le navi che costruisci, per configurazione, e 3, 5 o 7 in più con le Extra Slots CPU). Ne attivi uno dal selettore Extra della barra rapida o da uno slot della barra rapida a cui l’hai assegnato. Funzionano solo dalla configurazione che stai usando: se ne monti uno nell’altra configurazione, resta in attesa finché non cambi configurazione.
+
+I **lanciarazzi** compaiono più sotto nell’albero degli oggetti, ma non occupano nessuno dei tuoi slot extra: ogni nave ha il proprio [slot lanciarazzi](/wiki/06-Items/Rockets.md#firing), la Protosaur e le Ironclad ne hanno due.
 
 | Extra | Che cosa fa | Usi | Prezzo |
 | :---- | :----------- | :--- | :---- |

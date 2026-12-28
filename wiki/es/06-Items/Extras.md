@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
 Los extras son los dispositivos que van en las **ranuras de extra** de una nave (dos en la Protos, la Kitefin, la Ostirion y la Nomad, las naves con las que empiezas o que compras, y tres en la Paragon, la Ironclad, la Wraith y la Storm, las naves que fabricas, por configuración, y 3, 5 o 7 más con las Extra Slots CPU). Los activas desde el selector de Extras de la barra rápida o desde una ranura de la barra que les hayas asignado. Solo funcionan desde la configuración que pilotas: si instalas uno en la otra configuración, espera hasta que cambies de configuración.
+
+Los **lanzacohetes** están abajo en el árbol de objetos, pero no ocupan ninguna de tus ranuras extra: cada nave tiene su propia [ranura de lanzador](/wiki/06-Items/Rockets.md#firing), y la Protosaur y las Ironclad, dos.
 
 | Extra | Qué hace | Usos | Precio |
 | :---- | :----------- | :--- | :---- |

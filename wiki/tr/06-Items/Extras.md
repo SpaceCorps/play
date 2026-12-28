@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Ekstralar -->
 # Ekstralar {#extras}
 
 Ekstralar, geminin **ekstra yuvalarındaki** aletlerdir (başladığın ya da satın aldığın Protos, Kitefin, Ostirion ve Nomad gemilerinde iki; ürettiğin Paragon, Ironclad, Wraith ve Storm gemilerinde konfigürasyon başına üç; Extra Slots CPU ile 3, 5 ya da 7 tane daha). Birini kısayol çubuğunun Ekstralar bölümünden ya da ona verdiğin bir kısayol yuvasından açarsın. Yalnızca uçtuğun konfigürasyondan çalışırlar: birini diğer konfigürasyona takarsan, sen konfigürasyonu değiştirene kadar bekler.
+
+**Roket fırlatıcılar** aşağıdaki eşya ağacında yer alır ama ekstra yuvalarını kullanmaz: her geminin kendi [fırlatıcı yuvası](/wiki/06-Items/Rockets.md#firing) vardır, Protosaur ve Ironclad’larda iki tane.
 
 | Ekstra | Ne yapar | Kullanım | Fiyat |
 | :---- | :----------- | :--- | :---- |

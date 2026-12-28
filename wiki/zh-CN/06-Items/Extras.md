@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: 附加装置 -->
 # 附加装置 {#extras}
 
 附加装置是装在舰船**附加槽位**中的各种小工具（Protos、Kitefin、Ostirion 和 Nomad，也就是你一开始拥有或购买的舰船，每套配置各有两个；Paragon、Ironclad、Wraith 和 Storm，也就是你自己制造的舰船，各有三个；装上 Extra Slots CPU 后再多 3、5 或 7 个）。你可以从快捷栏的“附加装置”选择器中启用它，或者通过你为它设置的快捷栏槽位启用。它们只在你当前驾驶的配置中生效：装在另一套配置里的，会等到你切换配置后才开始工作。
+
+**火箭发射器**列在下面的物品树中，但不占用你的附加槽位：每艘飞船有自己的[发射器槽位](/wiki/06-Items/Rockets.md#firing)，Protosaur 和 Ironclad 有两个。
 
 | 附加装置 | 效果 | 次数 | 价格 |
 | :---- | :----------- | :--- | :---- |

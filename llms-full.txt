@@ -48,7 +48,7 @@ AI agents, automated test suites, and scripting environments should invoke this 
 ---
 
 <!-- release:packages -->
-## 3. Package Inventory & Release Artifacts (v0.5.22)
+## 3. Package Inventory & Release Artifacts (v0.5.23)
 
 Every release published to `https://github.com/SpaceCorps/play/releases` updates `release.json` with cryptographic digests:
 
@@ -57,57 +57,57 @@ Every release published to `https://github.com/SpaceCorps/play/releases` updates
 1. **macOS Universal:**
    - Filename: `SpaceCorps2027-macos-universal.dmg`
    - Target Architectures: `aarch64` (Apple Silicon M1/M2/M3/M4) + `x86_64` (Intel)
-   - Size: 420,799,072 bytes (420.8 MB)
-   - SHA-256: `4d52661f6bdd19a9359bab61ec9652aa2f9ef2aa5d1aa3efde467376e91ea9dd`
+   - Size: 424,152,658 bytes (424.2 MB)
+   - SHA-256: `c8b8d1b4a0c0c01daa16242c2296757375ecc1c15e1f15f3e365017c46cfb603`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg`
 
 2. **Windows x86_64:**
    - Filename: `SpaceCorps2027-windows-x86_64.zip`
    - Target Architectures: `x86_64` (AMD64 / Intel 64)
-   - Size: 407,157,521 bytes (407.2 MB)
-   - SHA-256: `b454e0ab9def000da9e8abaac9067094527e943d64c11eaa46d1b99bb87f52f5`
+   - Size: 410,271,606 bytes (410.3 MB)
+   - SHA-256: `dcc0d0a1201af47be6522514ef5a641de3ecfbd1e50afbbb9c532d8d9c1780fd`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip`
 
 3. **Linux AppImage:**
    - Filename: `SpaceCorps2027-linux-x86_64.AppImage`
    - Target Architectures: `x86_64`
-   - Size: 399,370,744 bytes (399.4 MB)
-   - SHA-256: `510206d34b32e862137155c4877b35d2455e31031a2829ef3fdb98de22b370d6`
+   - Size: 402,340,344 bytes (402.3 MB)
+   - SHA-256: `f52469dfe4414b30abcee65a57d2a86bfc6636078cecac9eb991d7f754789a8b`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage`
 
 4. **Linux Tarball:**
    - Filename: `SpaceCorps2027-linux-x86_64.tar.gz`
    - Target Architectures: `x86_64`
-   - Size: 407,971,937 bytes (408.0 MB)
-   - SHA-256: `6bc5f2de6070eb06049036032f63e5a231d7b035be7ec512c569d828d8f80649`
+   - Size: 411,086,876 bytes (411.1 MB)
+   - SHA-256: `8196456c14e26055d94a75bc9a843e0c007d04d1ae50dc72d3c90b621d58cd25`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz`
 
 5. **Windows x86_64:**
    - Filename: `SpaceCorps2027-windows-aarch64.zip`
    - Target Architectures: `aarch64`
-   - Size: 404,316,563 bytes (404.3 MB)
-   - SHA-256: `389669f1f47d315e3210932eb066c0a479bd1f47445e6a50ca5f5f1984279524`
+   - Size: 407,398,822 bytes (407.4 MB)
+   - SHA-256: `093ae4fc34df506b0bb7af6ec45fe381561792784f272ab741f4009abbe836ed`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip`
 
 6. **Linux AppImage:**
    - Filename: `SpaceCorps2027-linux-aarch64.AppImage`
    - Target Architectures: `aarch64`
-   - Size: 396,941,832 bytes (396.9 MB)
-   - SHA-256: `b417948124cfe065f9f5c9c4befe78bf08e20d11ebd6041f05400855c51fec02`
+   - Size: 399,862,280 bytes (399.9 MB)
+   - SHA-256: `863f0190c98084d9e6933154caf5ba1dfa6ce27b587896b62c81b5e196128c5f`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage`
 
 7. **Linux Tarball:**
    - Filename: `SpaceCorps2027-linux-aarch64.tar.gz`
    - Target Architectures: `aarch64`
-   - Size: 405,229,999 bytes (405.2 MB)
-   - SHA-256: `608b14ddf1b4ded3930570118372672000a34b31b43526d5854e512bde67b64e`
+   - Size: 408,330,319 bytes (408.3 MB)
+   - SHA-256: `c985121a20f06c452937f694dd63e616644649cc497a299e3c18ccc397676550`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz`
 
 8. **Android APK (early access):**
    - Filename: `SpaceCorps2027-android-aarch64.apk`
    - Target Architectures: `aarch64` (`arm64-v8a`: 64-bit ARM phones and tablets, Android 9 or later)
-   - Size: 275,936,132 bytes (275.9 MB)
-   - SHA-256: `e00e7decab7ad8a9f59f3a0ec319dd403e3c8ea7d62270fa1a6630b09bab6bc9`
+   - Size: 277,144,452 bytes (277.1 MB)
+   - SHA-256: `eaec862c6d73d88dc9f0c3b213e1f0a5470a0be82e75805cbcd3ab04fb51baca`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk`
 
 Signed checksums: each release also carries `SHA256SUMS` (the SHA-256 of every package above,

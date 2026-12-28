@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
 Les extras sont les gadgets installés dans les **emplacements extras** d’un vaisseau (deux sur le Protos, le Kitefin, l’Ostirion et le Nomad, les vaisseaux avec lesquels vous commencez ou que vous achetez, et trois sur le Paragon, l’Ironclad, le Wraith et le Storm, les vaisseaux que vous fabriquez, par configuration, et 3, 5 ou 7 de plus avec les Extra Slots CPU). Vous en activez un depuis le sélecteur d’extras de la barre rapide, ou depuis un emplacement de la barre rapide où vous l’avez placé. Ils ne fonctionnent que dans la configuration que vous pilotez : installé dans l’autre configuration, un extra attend que vous changiez de configuration.
+
+Les **lance-roquettes** figurent plus bas dans l’arbre d’objets, mais ne prennent aucun de vos emplacements d’extras : chaque vaisseau a son propre [emplacement de lance-roquettes](/wiki/06-Items/Rockets.md#firing), le Protosaur et les Ironclad en ont deux.
 
 | Extra | Effet | Utilisations | Prix |
 | :---- | :----------- | :--- | :---- |

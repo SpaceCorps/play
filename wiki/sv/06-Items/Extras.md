@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extrautrustning -->
 # Extrautrustning {#extras}
 
 Extrautrustning är de prylar som sitter i ett skepps **extraplatser** (två på Protos, Kitefin, Ostirion och Nomad, skeppen du börjar med eller köper, och tre på Paragon, Ironclad, Wraith och Storm, skeppen du tillverkar, per konfiguration, och 3, 5 eller 7 fler med Extra Slots CPU). Du slår på en från väljaren Extra i snabbfältet eller från en snabbfältsplats du lagt den på. De fungerar bara från den konfiguration du flyger: monterar du en i den andra konfigurationen väntar den tills du byter.
+
+**Raketkastarna** finns i föremålsträdet nedan men tar ingen av dina extraplatser: varje skepp har en egen [raketkastarplats](/wiki/06-Items/Rockets.md#firing), Protosaur och Ironclads har två.
 
 | Extra | Vad den gör | Användningar | Pris |
 | :---- | :---------- | :----------- | :--- |

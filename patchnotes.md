@@ -16,120 +16,101 @@ The full text of a release (updating, platforms, first launch, known issues, che
 ---
 
 <!-- patchnotes:list -->
-## 0.5.22 · 2026-12-26
+## 0.5.23 · 2026-12-28
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.22)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.23)
 
-SpaceCorps 2027 0.5.22 gives all 18 maps a new, moving sky. A Clan Warden you call at a level now brings waves, a shield and new moves. Each ship has its own rocket and recovery settings, the Transport Cache can keep up to three equipped ships, and Galaxy Gates have records.
+SpaceCorps 2027 0.5.23 gives every ship and alien a more detailed model and DV-1 a new look, where the three bosses now come back much sooner. Redshift gets Deep Void waves, you now fit your Rocket Launchers yourself, and faults with laser beams and turned skies are fixed. Skylab2, a test of planet colonies, opens next to Skylab.
 
 ### What's new
 
-**New skies on all 18 maps**
-- Every map is now one place seen from above, with one huge landmark and its own colour. Planets, clouds and structures move slowly, and as you fly the layers move at different speeds, so the sky has depth.
-- The middle of the screen stays darker and calmer, so ships, aliens and loot stay easy to see.
-- On High and Ultra on a computer the clouds have real depth. Lower settings, phones and the browser draw a lighter sky. With Reduce Motion on, the sky holds still.
-- The new pictures make the download bigger.
+**New detail on every ship and alien**
+- All ships, their skins and all aliens have more detailed models, with raised plates and patterns. Ship colours and stats are the same.
+- The Dormant turrets and the giant excavator have more detail too.
+- The Deep Void aliens have new icons.
 
-**Mars**
-- **M-1 · New Dawn:** morning creeps over a red world with a lit city of domes.
-- **M-2 · The Red Foundries:** a red planet cut open by one enormous mine, with its furnaces still burning.
-- **M-3 · The Straight Scars:** a brown land crossed by long straight scars, and above it the broken platform that made them.
-- **M-4 · Olympus and the Silent Gun:** a huge volcano, a dark gun platform in front of it, and a white star laid out near the summit.
+**DV-1: a new look**
+- The Breach, Last Light, the landing pad, the camp, the wrecks and the ridges are rebuilt.
+- Crystal, wreck steel, outpost panels and alien shell now have textured surfaces. Last Light stands on tiled basalt.
+- The Breach, Lanterns, Blooms and storms each have their own light effect.
+- Ships and aliens catch a cooler blue light from the side.
+- The moving sky over DV-1 is bluer, with finer clouds. Its violet glow is fainter.
+- DV-1 and DV-2 have a new, more detailed far background.
+- Sight range, hit areas and where you can fly are the same as before.
 
-**Terra**
-- **T-1 · The Cradle:** a blue ocean world inside a shield. One plate is missing.
-- **T-2 · The Listening Fields:** a grey moon covered in rows of dishes, in front of a violet giant.
-- **T-3 · The Night Watch:** an enormous winged platform over a dim city. One square of it is red.
-- **T-4 · Prometheus Again:** a great wheel station, half built, above a teal sea and a sand-coloured land.
+**You fit your Rocket Launchers yourself**
+- Every ship has one Rocket Launcher slot. The Protosaur and the Ironclads have two. Until now your best launchers filled these slots by themselves. Now you fit them in the Hangar.
+- A Rocket Launcher II to V works only while it is in a slot. An empty slot fires like a Rocket Launcher I.
+- One launcher sits in one slot, on one ship and one configuration. Config 1 and Config 2 each have their own.
+- Drag a launcher to the slot or click it. "Unequip all" takes launchers off too.
+- A newly built launcher goes to your inventory, so fit it yourself. Take a launcher off before you use it to build the next level.
+- With the update your launchers are fitted for you once: first your active ship (both configurations), then the ships the Transport Cache keeps, then your other ships, best launchers first. No copies are made. **Check your other ships and Config 2.**
+- Loadouts you saved before the update leave your launchers as they are. Save them again to include launchers.
+- At a wipe, a launcher fitted on a ship that keeps its gear stays fitted, and your 3 best other launchers are kept too.
 
-**Galactic**
-- **G-1 · Second Haven:** an ice world split by blue-green cracks, with the gold lamps of a free port and plumes of water.
-- **G-2 · The Big Job:** a broken laboratory station over a green storm planet.
-- **G-3 · The Golden Sails:** three huge gold and violet sails over an emerald cloud world.
-- **G-4 · The Slipway:** a very long launch rail over violet cloud, and one fading wake.
+**Deep Void bosses come back sooner**
+- **The Leviathan:** 30 minutes after its death, not 5 hours 20 minutes.
+- **The Drowned Flagship:** 30 minutes, not 2 hours 40 minutes.
+- **The Listener:** 1 hour, not 16 hours.
+- These times are now exact. Before, a boss could come back up to 20% sooner or later.
+- The "Comes back in" countdown in the Traveler's Guide now gives the return to within a minute. You see it if you have unlocked "Comes back after".
+- A boss that is already waiting when the update arrives waits no longer than its new time.
 
-**Danger Sectors**
-- **DS-1 · The Dead Roads:** straight dark roads across a dead world, lit by a pulsar.
-- **DS-2 · The Frozen City:** black towers standing out of a frozen sea.
-- **DS-3 · The Broken Shell:** a shell built round a world, burst open round a violet heart.
-- **DS-4 · The Last Day:** the snapped towers of a great city and a moon with one straight cut. DS-4 no longer shares the sky of DS-3.
+**Deep Void bosses fight harder near the end**
+- **The Listener below half strength:** each laser volley or rocket you fire within its hearing adds 2 Noise, not 1.
+- **The Drowned Flagship below a third:** its sides fire every 3.75 seconds, not every 5. Each salvo does 75,000 damage, not 100,000, so the damage over time is the same.
+- **The Leviathan below 30%:** it charges every 15 seconds, not 25, and dives every 30 seconds, not 45. The warnings are as long as before.
 
-**Deep Void**
-- **DV-1 · The Hollow Reach:** almost black. Something larger than a world lies under you.
-- **DV-2 · Event Horizon:** a vast disc of falling matter to the south, pouring over the edge of the black hole.
+**Redshift: Deep Void waves**
+- Redshift, the endless gate on the home server, now has rounds of 17 waves instead of 10. Waves 1 to 10 are as before, with the Harvester at wave 10. Waves 11 to 17 are Deep Void aliens, with no darkness and no Fear.
+- Waves 5, 8, 13 and 16 are elite waves.
+- With each new round, aliens have double the hull, shields and damage of the round before, and 50 more attack range. This replaces the 18% added every ten waves.
+- Deep Void aliens in Redshift give no pay or drops. They do not count for missions, achievements, hunts, season kills or the Traveler's Guide.
+- You can dock after wave 10 and after wave 17 of each round.
+- The weekly Ultra Core prizes stay at the same wave numbers, so the later ones are now much harder.
+- A run you docked before this update can still be resumed.
+- Fixed: the Goombahs that the Harvester calls in Redshift were far too strong.
 
-**Clan Wardens: the new phases** (every Warden called at a level)
-- **Waves and a shield.** A wave arrives as the Warden arms, then at 75%, 50% and 25% of its hull and shield together. The Warden is shielded until the wave is destroyed or 40 to 70 seconds pass. You cannot hit past a line, and healing does not take a line back.
-- **The waves grow with the level.** With five pilots on an x-3 or x-4 map, a wave has 20 aliens at level 1 and 54 at level 10. At most 70 are alive at once.
-- **One new move for each Warden,** with a warning on your screen. Brood, **Acid Bloom:** get out of the circles and destroy the Acid Egg in time. Siege, **Starbreaker:** take cover behind the Siege Pylon. Wrath, **Afterimage:** get out of the circles. Once it is down to a third of its hull it marks a pilot first: bring the Mirror Shard between them.
-- **Beat the move** and the Warden takes 35% to 50% more damage for 10 to 12 seconds.
-- **From level 4, Overclocked:** the moves come faster and the aliens fly faster. **From level 7, Scorched Field:** stay out of the red zones.
-- The Warden's name and achievement follow the level you call, not your clan's tier.
+**Skylab2, a test**
+- Choose **Skylab2**, marked TEST, next to Skylab in the menu. With the menu folded or on a narrow screen it is a tab between Skylab and Assembly.
+- Fly to planets and found colonies. Build mines and refineries, send cargo to your station by rocket and hold off alien raids. Later you can build at a black hole and a pulsar.
+- It has its own progress. Your Skylab does not change, and nothing from Skylab2 goes into your inventory or wallet.
+- It is an early test, in English only. Expect changes.
 
-**Rocket launchers and ship settings**
-- Protosaur and every Ironclad have **two launcher slots**. All other ships have one. Your best launchers outside the Transport Cache fill them by themselves. Each slot needs its own launcher, or it works as a Rocket Launcher I.
-- **Ship settings** (in the Hangar, or the Rockets menu in flight): choose the rockets for each launcher and their order. **Volley** fires them together and is what you start with. **Rapid** spreads them over the reload time.
-- Each launcher reloads on its own.
-- **Save as** copies your settings into a named preset. You can switch presets in flight. Every ship keeps its own, for Config 1 and Config 2.
+**DV-1: a clearer map**
+- Walls are coloured by kind: Lantern Walls amber, wrecks blue, breakable walls pale violet, seals purple.
+- The Breach has its own mark, a gold ring with a violet dot. Other fixed lights are gold squares. Fixed lights and burning Lanterns show how far they reach.
+- Region names stay inside the map and are easier to read.
+- Your ship is now a clear arrow, and the full map opens in front of other windows.
 
-**Repair, shields and auras**
-- For each ship, set how far your Repair Drone repairs your hull and how far your shield recharges. Both start at 100%.
-- With an Auto-Repair CPU, choose when repairing starts and stops. With an Auto-Rocket CPU, keep a reserve of each rocket type.
-- You can ask for a warning when your shield runs low.
-- Keep your Aura Bar to yourself or share it with your group, and choose whether you receive other pilots' auras.
+**Davidski's speakers**
+- Davidski's ship now carries two speakers at the back. They pulse with the bass of the songs.
+- With Reduce Motion on they stay still.
 
-**Paragon and Protosaur**
+**HDR on phones**
+- Android and iOS: on a phone with an HDR screen you can now turn on HDR under Settings › Graphics (Post-Processing on) and set its brightness with the calibration strip. iPhones need iOS 16 or later.
+- It is off until you turn it on.
 
-- **Paragon Thunder:** Arc Bolt damage 6,000 to 12,000. Bolt Dash distance 800 to 1,600. Thundercall radius 2,000 to 4,000.
-- **Paragon Bucky:** every 200,000 damage you take now fires a free Quill Burst.
-- **Paragon Lich:** Frost Shell shield 15,000 to 100,000. Mist Coil damage or healing 8,000 to 20,000. Chain Chill 7,000 to 15,000 damage a hit, and up to 35 hits instead of 8.
-- **Protosaur:** when Rocket Rack splits a rocket into three, each of the three deals 80% damage, not 100%.
-- **Protosaur:** in Ship settings you can choose the rockets of **Rocket Barrage**. It then uses your ammunition. Leave the list empty for the barrage as before.
+**Fixed: lasers**
+- Laser beams could end beside the target. They now end on the ship or alien that is shot, or on its shield.
+- A dodged volley now passes closer to the target.
 
-**Transport Cache**
-- Your **active ship keeps everything fitted on it** at the wipe, in both configurations. You can fly and refit any ship until then. All your ships still carry over.
-- **Ship locks are gone.** With the Chrono-Gate complete you can research, for good, a second equipped ship (2,500,000 Thulium and 100 Dark Matter Plates) and then a third (10,000,000 Thulium and 250 Dark Matter Plates).
-- A new bay with 10 weight-free slots for hull plates.
-- Cargo holds **250 tonnes**, up from 100.
-- Items that stack are added to the stack you already have there.
-
-**Deep Void: the Monster**
-- It is twice as big, a mass of worms that drags itself along the crystal walls with long arms.
-- It still comes when your Fear is full. Now it **charges at 1,250** when you pull away, or when you catch it in the light ahead of your ship.
-- Lure it across true light. It backs up to the edge of the dark and waits, and it flees only when your Fear drops below 50%.
-- New achievement, **It Looked Back:** complete five scans of the Monster (Rare, 500,000 credits). Scans count from this update.
-
-**Galaxy Gates: Records**
-- A new Records page, at the station and in flight: most clears and fastest times for the solo gates.
-- All gates or one gate, this wipe or all time, deathless runs only if you like. The top 50 and your own place.
-
-**Containers**
-- New reward cards, and a meter for your guarantee. Point at a prize to see every rocket it can be, or every item in the bundle.
-- Open several and watch the reels side by side. Results and History show what you actually got.
-- The chances did not change.
-
-**Emotes**
-- The emote wheel and the bubbles in flight are animated. Aliens react too.
-- There are new sounds. Turn them on in Settings > Audio > **Emote Sounds**: they are off at first.
-
-**Looks**
-- Lasers and rockets have a new look, and beams stop where they hit.
-- Shields are now half as solid on screen, and you can give them a colour of their own in the Wardrobe.
-- The status bar shows the auras you receive, also when your shield is full. Command and Aegis Link have their own icons.
+**Fixed: skies when you turn the camera**
+- Turning or tilting the camera no longer cuts off parts of the sky, squashes planets into ovals or shows blank blocks and smears.
+- When you turn the camera, planets now stay round. They look smaller nearer the middle of the screen, and slide out of view when you turn far or look straight down.
+- On screens wider than 16:9, hard picture edges at the sides of the sky now fade.
 
 **Fixed**
-- Flame Breath and Rail Line fired up the screen now start at your ship.
-- We updated the engine to stop the picture freezing on some Snapdragon laptops with Windows.
+- On Android, pressing Back and opening the game again right away could make it quit. It now starts again.
 
 **If you already play**
 - Restart the game to update: server and game change together.
-- **Had you locked a ship in the Transport Cache?** The lock is removed. Make it your active ship before the wipe, or research a second ship slot and choose it.
-- **Rocket Launcher II to V** now fire their rockets all at once (Volley). Choose Rapid in Ship settings if you want them spread out.
 
 ## All releases
 
 Each line links the full notes of that release as Markdown (patchnotes/v<version>.md); its HTML page is patchnotes-v<version>.html.
 
+- [0.5.23](https://play.spacecorps.tech/patchnotes/v0.5.23.md) · 2026-12-28 · Gives every ship and alien a more detailed model and DV-1 a new look, where the three bosses now come back much sooner.
 - [0.5.22](https://play.spacecorps.tech/patchnotes/v0.5.22.md) · 2026-12-26 · Gives all 18 maps a new, moving sky.
 - [0.5.21](https://play.spacecorps.tech/patchnotes/v0.5.21.md) · 2026-12-25 · Opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole…
 - [0.5.20](https://play.spacecorps.tech/patchnotes/v0.5.20.md) · 2026-12-23 · SpaceCorps 2027 0.5.20 is about crafting and the black hole.

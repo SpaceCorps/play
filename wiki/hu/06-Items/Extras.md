@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extrák -->
 # Extrák {#extras}
 
 Az extrák a hajó **extrafoglalataiban** lévő kütyük (a Protoson, a Kitefinen, az Ostirionon és a Nomadon, azaz azokon a hajókon, amelyekkel kezdesz vagy amelyeket megveszel, kettő, a Paragonon, az Ironcladen, a Wraithen és a Stormon, azaz azokon a hajókon, amelyeket gyártasz, három van, konfigurációnként, és 3, 5 vagy 7-tel több az Extra Slots CPU-kkal). A gyorssáv Extrák menüjéből vagy egy általad hozzájuk rendelt gyorssáv-helyről kapcsolhatod be őket. Csak abban a konfigurációban működnek, amellyel repülsz: ha a másik konfigurációba szerelsz fel egyet, az megvárja, amíg váltasz.
+
+A **rakétavetők** lent szerepelnek a tárgyfában, de nem foglalnak el extra helyet: minden hajónak saját [rakétavetőhelye](/wiki/06-Items/Rockets.md#firing) van, a Protosaurnak és az Ironcladeknek kettő.
 
 | Extra | Mit csinál | Használatok | Ár |
 | :---- | :----------- | :--- | :---- |

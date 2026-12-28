@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
 Os extras são os equipamentos utilitários dos **slots extras** de uma nave (dois na Protos, na Kitefin, na Ostirion e na Nomad, as naves com que você começa ou que compra, e três na Paragon, na Ironclad, na Wraith e na Storm, as naves que você fabrica, por configuração, e 3, 5 ou 7 a mais com as Extra Slots CPUs). Você ativa um pelo seletor de Extras da barra de atalhos ou por um slot da barra de atalhos que você tenha dado a ele. Eles só funcionam na configuração que você pilota: equipe um na outra configuração e ele espera até você trocar.
+
+Os **lançadores de foguetes** aparecem abaixo na árvore de itens, mas não ocupam nenhum dos seus slots extras: cada nave tem o próprio [slot de lançador](/wiki/06-Items/Rockets.md#firing), e a Protosaur e as Ironclad têm dois.
 
 | Extra | O que faz | Usos | Preço |
 | :---- | :----------- | :--- | :---- |

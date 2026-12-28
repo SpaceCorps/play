@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: 부가 장비 -->
 # 부가 장비 {#extras}
 
 부가 장비는 함선의 **부가 슬롯**(Protos, Kitefin, Ostirion, Nomad(처음부터 가지고 있거나 구매하는 함선)는 구성당 2개, Paragon, Ironclad, Wraith, Storm(제작하는 함선)은 구성당 3개이며, Extra Slots CPU로 3, 5 또는 7개 더 늘어납니다)에 장착하는 장치입니다. 퀵슬롯의 부가 장비 선택창이나 부가 장비를 지정해 둔 퀵슬롯에서 켭니다. 비행 중인 구성에서만 작동하며, 다른 구성에 장착하면 구성을 전환할 때까지 대기합니다.
+
+**로켓 발사기**는 아래 아이템 트리에 있지만 부가 장비 슬롯은 쓰지 않습니다. 함선마다 전용 [발사기 슬롯](/wiki/06-Items/Rockets.md#firing)이 있고, Protosaur와 Ironclad에는 2개 있습니다.
 
 | 부가 장비 | 효과 | 사용 횟수 | 가격 |
 | :---- | :----------- | :--- | :---- |

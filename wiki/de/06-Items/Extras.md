@@ -1,8 +1,10 @@
-<!-- wiki-i18n source: ac6b03d9563baec7 -->
+<!-- wiki-i18n source: 9e89dbaa77c73087 -->
 <!-- wiki-i18n title: Extras -->
 # Extras
 
 Extras sind die Gadgets in den **Extra-Slots** eines Schiffs (zwei auf Protos, Kitefin, Ostirion und Nomad, den Schiffen, mit denen du startest oder die du kaufst, und drei auf Paragon, Ironclad, Wraith und Storm, den Schiffen, die du baust, pro Konfiguration, und 3, 5 oder 7 mehr mit den Extra Slots CPUs). Du schaltest eines über die Extras-Auswahl der Aktionsleiste ein oder über einen Slot der Aktionsleiste, dem du es zugewiesen hast. Sie wirken nur in der Konfiguration, die du fliegst: Setzt du eines in die andere Konfiguration ein, wartet es, bis du wechselst.
+
+Die **Raketenwerfer** stehen unten im Gegenstandsbaum, belegen aber keinen deiner Extra-Slots: Jedes Schiff hat seinen eigenen [Werfer-Slot](/wiki/06-Items/Rockets.md#firing), die Protosaur und die Ironclads zwei.
 
 | Extra | Wirkung | Nutzungen | Preis |
 | :---- | :------ | :-------- | :---- |
