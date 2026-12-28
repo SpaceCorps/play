@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Roquettes -->
 # Roquettes {#rockets}
 
@@ -179,7 +179,7 @@ Survolez un emplacement de roquette pour voir ses chiffres (ses dégâts les plu
 
 **Lance-roquettes.** Le Protosaur et tous les Ironclad ont deux emplacements de lance-roquettes, les autres vaisseaux un seul. Un Lance-roquettes II à V ne fonctionne que monté dans l’un d’eux : faites-le glisser sur l’emplacement de la carte **Lance-roquettes** du [Hangar](/wiki/03-Mechanics/Hangar.md#what-you-can-change), ou cliquez dessus, comme tout autre équipement. Chaque configuration a ses propres emplacements, et un lance-roquettes n’occupe qu’un emplacement d’un seul vaisseau à la fois : un vaisseau ou une configuration que vous n’avez pas équipé tire donc comme le RL1 intégré. Un emplacement vide fait de même. Un lance-roquettes tout juste fabriqué va dans votre inventaire et ne se monte pas de lui-même.
 
-Ouvrez **Réglages du vaisseau** depuis le Hangar ou le menu **Roquettes** de l’interface. Choisissez dans l’ordre les munitions de chaque lanceur. **Roquette choisie** utilise la roquette normale que vous tirez depuis la barre rapide. Chaque lanceur prêt tire sa propre séquence. **Salve** tire toutes les munitions ensemble. **Rapide** les répartit également sur le temps de rechargement. Par exemple, un RL5 peut en tirer cinq à la fois toutes les cinq secondes, ou une par seconde.
+Ouvrez **Réglages du vaisseau** depuis le Hangar ou le menu **Roquettes** de l’interface. Choisissez dans l’ordre les munitions de chaque lanceur. **Roquette choisie** utilise la roquette normale que vous tirez depuis la barre rapide. Chaque lanceur prêt tire sa propre séquence. **Salve** les tire en rafale rapide, une toutes les 0,1 seconde. **Rapide** les répartit également sur le temps de rechargement. Par exemple, avec un RL5, Salve envoie les cinq en moins d’une demi-seconde, une fois toutes les cinq secondes, et Rapide en tire une par seconde. Le rechargement compte à partir de l’appui sur la touche, et chaque roquette est retirée de votre stock à son départ. Si vous êtes détruit, si vous vous amarrez ou changez de carte, les roquettes restantes ne partent pas.
 
 Utilisez **Enregistrer sous** pour copier les réglages actuels du vaisseau dans un profil nommé. Sélectionnez un profil pour en changer aussitôt, même en vol. Les modifications sont enregistrées dans le profil sélectionné. Chaque vaisseau garde des profils distincts pour la Configuration 1 et la 2. Changer de profil conserve votre équipement et les minuteurs en cours des lanceurs.
 

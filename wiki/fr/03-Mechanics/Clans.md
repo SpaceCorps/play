@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -297,6 +297,7 @@ Depuis la 0.4.22, **chaque Gardien fonce sur le pilote qui l’a touché**, comm
 - **Quand.** Une fois l’étape 4 terminée. Un clan a **deux invocations par jour**, un seul Gardien dehors à la fois, et il doit rester **au moins 30 minutes** de jour.
 - **Qui.** Le chef ou un chef adjoint.
 - **Comment.** En vol : le bouton **Invoquer ici** apparaît sur l’écran de vol dès que l’étape 4 est terminée, et vous demande de confirmer. Soyez hors des zones sûres, dans un secteur de corporation **x-2, x-3 ou x-4** (de n’importe quelle corporation) de votre monde. L’onglet Opérations (sur la page du clan à la station, ou dans la fenêtre du clan en vol) montre le Gardien du jour, les invocations restantes et pourquoi le bouton est grisé. À la station, il est toujours grisé, car un Gardien s’invoque depuis le vaisseau ; dans la fenêtre du clan, c’est le bouton lui-même, grisé dans une zone sûre et hors des secteurs x-2 à x-4 d’une corporation, avec la raison donnée par le serveur.
+- **Équipage.** Au moins **trois pilotes de votre clan** doivent être en vol hors des zones sûres sur la carte du Gardien, au moment de l’invocation puis de nouveau quand il s’active : s’ils sont alors moins nombreux, il se retire et l’invocation est perdue.
 - **Où il apparaît.** À 3 000 à 4 500 unités de votre vaisseau, dans votre monde : seuls les pilotes de ce monde peuvent l’atteindre. L’onglet recommande **x-2 pour un clan Recrue, x-3 pour Vétéran et x-4 pour Élite**. Les [règles de PvP](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) habituelles du secteur choisi s’appliquent toujours.
 - **Montée en charge.** Il reste **90 secondes** protégé et passif (« montée en charge »), et chaque pilote du clan en ligne est informé de l’endroit. Volez vers lui pendant qu’il se charge : passé les 90 secondes, il est actif. Une capsule sous le badge de zone sûre de l’écran de vol le suit : son nom, « montée en charge » avec le temps restant, puis « actif » avec son secteur et le temps avant son retrait, et « enragé » quand un Wrath Warden passe sous le tiers de sa coque.
 - **Seulement votre clan.** Les tirs des pilotes de tout autre clan sont ignorés et ne le font pas riposter.

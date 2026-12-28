@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Roketler -->
 # Roketler {#rockets}
 
@@ -179,7 +179,7 @@ Sayılarını görmek için bir roket yuvasının üzerine gel (en düşük ve e
 
 **Roket Fırlatıcılar.** Protosaur ve tüm Ironclad’larda iki fırlatıcı yuvası, diğer gemilerde bir yuva vardır. Roket Fırlatıcı II–V yalnızca bu yuvalardan birine takılıyken çalışır: [Hangar](/wiki/03-Mechanics/Hangar.md#what-you-can-change)’daki **Roket fırlatıcılar** kartının yuvasına sürükle ya da diğer teçhizatlar gibi üzerine tıkla. Her yapılandırmanın kendi yuvaları vardır ve bir fırlatıcı aynı anda yalnızca bir geminin bir yuvasında durur; bu yüzden donatmadığın bir gemi ya da yapılandırma yerleşik RL1 gibi ateşler. Boş yuva da aynısını yapar. Yeni üretilen fırlatıcı envanterine gider ve kendiliğinden takılmaz.
 
-Hangarda ya da HUD’daki **Roketler** menüsünden **Gemi ayarları**nı aç. Her fırlatıcının atacağı roketleri sırayla seç. **Seçili roket**, kısayol çubuğundan ateşlediğin normal roketi kullanır. Hazır olan her fırlatıcı kendi sırasını ateşler. **Salvo** tüm roketleri birlikte ateşler. **Seri atış** onları dolum süresine eşit olarak yayar. Örneğin RL5, beş saniyede bir beşini birden ya da her saniye birini ateşleyebilir.
+Hangarda ya da HUD’daki **Roketler** menüsünden **Gemi ayarları**nı aç. Her fırlatıcının atacağı roketleri sırayla seç. **Seçili roket**, kısayol çubuğundan ateşlediğin normal roketi kullanır. Hazır olan her fırlatıcı kendi sırasını ateşler. **Salvo** onları 0,1 saniye arayla art arda ateşler. **Seri atış** onları dolum süresine eşit olarak yayar. Örneğin RL5 ile Salvo beşinin hepsini yarım saniye içinde, beş saniyede bir kez ateşler; Seri atış ise her saniye birini ateşler. Dolum süresi tuşa bastığın andan itibaren sayılır ve her roket fırlatıldığı anda stoğundan düşer. Yok edilirsen, yanaşırsan ya da harita değiştirirsen kalanlar ateşlenmez.
 
 Geçerli gemi ayarlarını adlı bir profile kopyalamak için **Farklı kaydet**’i kullan. Bir profil seçince uçuşta bile hemen geçiş yapılır. Değişiklikler seçili profile kaydedilir. Her gemi, Yapılandırma 1 ve 2 için ayrı profiller tutar. Profil değiştirmek teçhizatını ve fırlatıcıların süren sayaçlarını korur.
 

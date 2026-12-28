@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Clãs -->
 # Clãs {#clans}
 
@@ -297,6 +297,7 @@ Desde a 0.4.22, **todo Guardião vai atrás do piloto que o acertou**, como o Wr
 - **Quando.** Depois que a etapa 4 termina. Um clã tem **duas invocações por dia**, só um Guardião fora por vez, e o dia precisa ter **pelo menos 30 minutos** restantes.
 - **Quem.** O Líder ou um Vice-líder.
 - **Como.** Em voo: o botão **Invocar aqui** aparece na tela de voo assim que a etapa 4 termina e pede a sua confirmação. Fique fora das zonas seguras, em um setor de corporação **x-2, x-3 ou x-4** (de qualquer corporação) do seu mundo. A aba Operações (na página do clã da estação ou na janela do clã em voo) mostra o Guardião do dia, as invocações restantes e por que o botão está esmaecido. Na estação ele está sempre esmaecido, porque um Guardião é invocado a partir da nave; na janela do clã ele é o próprio botão, esmaecido dentro de uma zona segura e fora dos setores x-2 a x-4 de uma corporação, com o motivo dado pelo servidor.
+- **Tripulação.** Pelo menos **três pilotos do seu clã** precisam estar em voo fora das zonas seguras no mapa do Guardião, na hora da invocação e de novo quando ele é ativado: se então forem menos, ele se retira e essa invocação é gasta.
 - **Onde ele aparece.** De 3.000 a 4.500 unidades da sua nave, no seu mundo: só os pilotos desse mundo conseguem chegar até ele. A aba recomenda **x-2 para um clã Recruta, x-3 para Veterano e x-4 para Elite**. As [regras de PvP](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) de sempre do setor escolhido continuam valendo.
 - **Aquecimento.** Ele fica **90 segundos** blindado e passivo («carregando») e todo piloto do clã que está online é avisado de onde. Voe até lá enquanto ele carrega: passados os 90 segundos, ele está ativo. Uma cápsula sob o selo de zona segura na tela de voo o acompanha: o nome dele, «carregando» com o tempo que falta, depois «ativo» com o setor e o tempo até ele se retirar, e «furioso» quando um Wrath Warden fica abaixo de um terço do casco.
 - **Só o seu clã.** Os tiros de pilotos de qualquer outro clã são ignorados e não o fazem reagir.

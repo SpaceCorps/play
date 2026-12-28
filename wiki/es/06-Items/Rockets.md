@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Cohetes -->
 # Cohetes {#rockets}
 
@@ -179,7 +179,7 @@ Pasa el cursor por una ranura de cohete para ver sus cifras (su daño más bajo 
 
 **Lanzacohetes.** La Protosaur y todas las Ironclad tienen dos ranuras de lanzador; las demás naves, una. Un lanzacohetes II a V solo funciona mientras está en una de ellas: arrástralo a la ranura de la tarjeta **Lanzacohetes** del [Hangar](/wiki/03-Mechanics/Hangar.md#what-you-can-change) o haz clic en él, como con cualquier otro equipo. Cada configuración tiene sus propias ranuras, y un lanzacohetes ocupa una sola ranura de una sola nave a la vez, así que una nave o configuración que no hayas equipado dispara como el RL1 integrado. Una ranura vacía hace lo mismo. Un lanzacohetes recién fabricado va a tu inventario y no se equipa solo.
 
-Abre **Ajustes de nave** en el Hangar o en el menú **Cohetes** de la interfaz. Elige en orden los proyectiles de cada lanzador. **Cohete elegido** usa el cohete normal que disparas desde la barra rápida. Cada lanzador listo dispara su propia secuencia. **Salva** dispara todos los proyectiles a la vez. **Rápido** los reparte por igual a lo largo del tiempo de recarga. Por ejemplo, un RL5 puede disparar cinco a la vez cada cinco segundos o uno cada segundo.
+Abre **Ajustes de nave** en el Hangar o en el menú **Cohetes** de la interfaz. Elige en orden los proyectiles de cada lanzador. **Cohete elegido** usa el cohete normal que disparas desde la barra rápida. Cada lanzador listo dispara su propia secuencia. **Salva** los dispara en una ráfaga rápida, uno cada 0,1 segundos. **Rápido** los reparte por igual a lo largo del tiempo de recarga. Por ejemplo, con un RL5, Salva lanza los cinco en menos de medio segundo, una vez cada cinco segundos, y Rápido dispara uno cada segundo. La recarga cuenta desde que pulsas la tecla, y cada cohete se descuenta de tus reservas al salir. Si te destruyen, atracas o cambias de mapa, los que faltan no se disparan.
 
 Usa **Guardar como** para copiar los ajustes actuales de la nave en un perfil con nombre. Selecciona un perfil para cambiar al instante, incluso en vuelo. Los cambios se guardan en el perfil seleccionado. Cada nave conserva perfiles separados para la Configuración 1 y la 2. Cambiar de perfil mantiene tu equipo y los temporizadores de los lanzadores en marcha.
 

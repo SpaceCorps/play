@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Rakéták -->
 # Rakéták {#rockets}
 
@@ -179,7 +179,7 @@ Vidd az egeret egy rakétahely fölé, hogy lásd az értékeit (a legalacsonyab
 
 **Rakétavetők.** A Protosaurnak és minden Ironcladnek két rakétavetőhelye van, a többi hajónak egy. A II–V. Rakétavető csak addig működik, amíg ezek egyikében van: húzd a [hangár](/wiki/03-Mechanics/Hangar.md#what-you-can-change) **Rakétavetők** kártyájának helyére, vagy kattints rá, mint bármely más felszerelésnél. Minden konfigurációnak saját helyei vannak, és egy rakétavető egyszerre csak egy hajó egy helyén lehet, ezért az a hajó vagy konfiguráció, amelyet nem szereltél fel, a beépített RL1-ként lő. Az üres hely ugyanígy viselkedik. A frissen legyártott rakétavető az eszköztáradba kerül, és nem szerelődik be magától.
 
-Nyisd meg a **Hajóbeállításokat** a hangárban vagy a HUD **Rakéták** menüjében. Válaszd ki sorrendben minden rakétavető lövedékeit. A **Kijelölt rakéta** a gyorssávról kilőtt normál rakétát használja. Minden kész rakétavető a saját sorozatát lövi. A **Sortűz** minden lövedéket egyszerre lő ki. A **Gyors** egyenletesen osztja el őket a töltési idő alatt. Az RL5 például öt másodpercenként kilőhet ötöt egyszerre, vagy másodpercenként egyet.
+Nyisd meg a **Hajóbeállításokat** a hangárban vagy a HUD **Rakéták** menüjében. Válaszd ki sorrendben minden rakétavető lövedékeit. A **Kijelölt rakéta** a gyorssávról kilőtt normál rakétát használja. Minden kész rakétavető a saját sorozatát lövi. A **Sortűz** gyors egymásutánban lövi ki őket, 0,1 másodpercenként egyet. A **Gyors** egyenletesen osztja el őket a töltési idő alatt. Az RL5-tel a Sortűz például mind az ötöt fél másodpercen belül kilövi, öt másodpercenként egyszer, a Gyors pedig másodpercenként egyet lő ki. A töltési idő a gombnyomástól számít, és minden rakéta a kilövésekor fogy a készletedből. Ha megsemmisülsz, dokkolsz vagy pályát váltasz, a hátralévők már nem indulnak el.
 
 A **Mentés másként** a hajó mostani beállításait egy elnevezett profilba másolja. Egy profil kiválasztásával azonnal váltasz, repülés közben is. A módosítások a kiválasztott profilba mentődnek. Minden hajó külön profilokat tart az 1. és a 2. konfigurációhoz. A profilváltás megtartja a felszerelésedet és a rakétavetők futó időzítőit.
 

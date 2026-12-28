@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Klanlar -->
 # Klanlar {#clans}
 
@@ -297,6 +297,7 @@ Bir Warden gövdesinin yarısının altına düşünce dalgalarında [bir Crysta
 - **Ne zaman.** 4. adım bittikten sonra. Bir klanın günde **iki çağrı hakkı** vardır, aynı anda tek bir Warden sahada olabilir ve günün bitmesine **en az 30 dakika** kalmış olmalıdır.
 - **Kim.** Lider veya bir Yardımcı lider.
 - **Nasıl.** Uçuştan: 4. adım bittiğinde uçuş ekranında **Buraya çağır** düğmesi belirir ve onay ister. Güvenli bölgelerin dışında, dünyandaki bir şirketin (herhangi birinin) **x-2, x-3 veya x-4** sektöründe ol. Operasyonlar sekmesi (istasyondaki Klan sayfasında ya da uçuştaki Klan penceresinde) günün Warden türünü, kalan çağrı hakkını ve düğmenin neden gri olduğunu gösterir. İstasyonda düğme her zaman gridir, çünkü bir Warden gemiden çağrılır; Klan penceresinde düğmenin kendisidir ve bir güvenli bölgenin içinde ya da bir şirketin x-2 ile x-4 sektörlerinin dışında, sunucunun verdiği nedenle birlikte gri olur.
+- **Ekip.** Klanının en az **üç pilotu** Warden’ın haritasında güvenli bölgelerin dışında uçuşta olmalıdır; hem onu çağırdığında hem de savaşa hazır olduğunda. O sırada daha az pilot varsa Warden çekilir ve çağrı hakkı harcanmış olur.
 - **Nerede belirir.** Geminden 3.000 ile 4.500 birim uzakta, dünyanda: yalnızca o dünyanın pilotları ona ulaşabilir. Sekme **Acemi klan için x-2, Tecrübeli için x-3 ve Elit için x-4** önerir. Seçtiğin sektörün olağan [PvP kuralları](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) yine geçerlidir.
 - **Güç toplama.** **90 saniye** boyunca kalkanlı ve pasif durur (“güç topluyor”) ve çevrimiçi her klan pilotuna nerede olduğu bildirilir. O güç toplarken yanına uç: 90 saniye dolunca savaşa hazır olur. Uçuş ekranında güvenli bölge rozetinin altındaki bir kapsül onu izler: adı, “güç topluyor” ve kalan süre; sonra sektörüyle birlikte “savaşa hazır” ve çekilmesine kalan süre; bir Wrath Warden gövdesinin üçte birinin altına düşünce de “öfkeli”.
 - **Yalnızca klanın.** Başka herhangi bir klanın pilotlarının atışları yok sayılır ve onu karşılık vermeye itmez.

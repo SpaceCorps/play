@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Klaner -->
 # Klaner {#clans}
 
@@ -297,6 +297,7 @@ Sedan 0.4.22 **går varje väktare på den pilot som träffade den**, som Wrath 
 - **När.** Efter att steg 4 är klart. En klan har **två frammaningar per dag**, bara en väktare ute åt gången, och dagen måste ha **minst 30 minuter** kvar.
 - **Vem.** Ledaren eller en vice ledare.
 - **Hur.** Under flygning: knappen **Kalla fram här** dyker upp på flygskärmen så fort steg 4 är klart och ber dig bekräfta. Var utanför skyddszonerna, i en koncerns sektor **x-2, x-3 eller x-4** (vilken koncern som helst) i din värld. Fliken Operationer (på klansidan på stationen eller i klanfönstret under flygning) visar dagens väktare, frammaningarna som är kvar och varför knappen är nedtonad. På stationen är den alltid nedtonad, eftersom en väktare kallas fram från skeppet; i klanfönstret är den själva knappen, nedtonad inne i en säker zon och utanför en koncerns sektorer x-2 till x-4, med serverns orsak.
+- **Besättning.** Minst **tre piloter i din klan** måste vara ute i flygning utanför skyddszonerna på väktarens karta, när du kallar fram den och igen när den aktiveras: är de färre då, drar den sig tillbaka och frammaningen är förbrukad.
 - **Var den dyker upp.** 3 000 till 4 500 enheter från ditt skepp, i din värld: bara piloter i den världen kan nå den. Fliken rekommenderar **x-2 för en Rekryt-klan, x-3 för Veteran och x-4 för Elit**. De vanliga [PvP-reglerna](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) för sektorn du väljer gäller fortfarande.
 - **Uppvärmning.** Den står **90 sekunder** skärmad och passiv (»startar upp«), och varje klanpilot som är online får veta var. Flyg dit medan den startar upp: när de 90 sekunderna är över är den aktiv. En kapsel under skyddszonsmärket på flygskärmen följer den: dess namn, ”startar upp” med tiden som är kvar, sedan ”aktiv” med dess sektor och tiden tills den drar sig tillbaka, och ”rasande” när en Wrath Warden har under en tredjedel av skrovet.
 - **Bara din klan.** Skott från andra klaners piloter ignoreras och får den inte att slå tillbaka.

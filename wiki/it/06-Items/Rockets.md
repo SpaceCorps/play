@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Razzi -->
 # Razzi {#rockets}
 
@@ -179,7 +179,7 @@ Passa il puntatore su uno slot di razzo per vederne i numeri (il suo danno più 
 
 **Lanciarazzi.** La Protosaur e tutte le Ironclad hanno due slot lanciarazzi, le altre navi uno. Un Lanciarazzi da II a V funziona solo quando è montato in uno di essi: trascinalo sullo slot della scheda **Lanciarazzi** dell’[Hangar](/wiki/03-Mechanics/Hangar.md#what-you-can-change) o cliccaci sopra, come per ogni altro equipaggiamento. Ogni configurazione ha i propri slot, e un lanciarazzi occupa un solo slot di una sola nave alla volta: una nave o configurazione che non hai equipaggiato spara quindi come l’RL1 integrato. Uno slot vuoto fa lo stesso. Un lanciarazzi appena creato finisce nel tuo inventario e non si monta da solo.
 
-Apri **Impostazioni nave** nell’Hangar o nel menu **Razzi** dell’HUD. Scegli in ordine i proiettili di ogni lanciarazzi. **Razzo scelto** usa il razzo normale che lanci dalla barra rapida. Ogni lanciarazzi pronto spara la propria sequenza. **Salva** spara tutti i proiettili insieme. **Rapido** li distribuisce in modo uniforme nel tempo di ricarica. Per esempio, un RL5 può spararne cinque insieme ogni cinque secondi oppure uno al secondo.
+Apri **Impostazioni nave** nell’Hangar o nel menu **Razzi** dell’HUD. Scegli in ordine i proiettili di ogni lanciarazzi. **Razzo scelto** usa il razzo normale che lanci dalla barra rapida. Ogni lanciarazzi pronto spara la propria sequenza. **Salva** li spara in rapida successione, uno ogni 0,1 secondi. **Rapido** li distribuisce in modo uniforme nel tempo di ricarica. Per esempio, con un RL5, Salva lancia tutti e cinque in meno di mezzo secondo, una volta ogni cinque secondi, e Rapido ne spara uno al secondo. La ricarica si conta dalla pressione del tasto, e ogni razzo viene tolto dalle scorte quando parte. Se vieni distrutto, attracchi o cambi mappa, quelli rimasti non partono.
 
 Usa **Salva con nome** per copiare le impostazioni attuali della nave in un profilo con un nome. Seleziona un profilo per passare subito a quello, anche in volo. Le modifiche si salvano nel profilo selezionato. Ogni nave tiene profili separati per la Configurazione 1 e la 2. Cambiare profilo mantiene il tuo equipaggiamento e i timer già avviati dei lanciarazzi.
 

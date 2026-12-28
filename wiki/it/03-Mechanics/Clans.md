@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Clan -->
 # Clan {#clans}
 
@@ -297,6 +297,7 @@ Dalla 0.4.22 **ogni Custode va addosso al pilota che lo ha colpito**, come il Wr
 - **Quando.** Dopo che la fase 4 è completata. Un clan ha **due convocazioni al giorno**, un solo Custode fuori alla volta, e al giorno devono restare **almeno 30 minuti**.
 - **Chi.** Il Leader o un Co-leader.
 - **Come.** In volo: il pulsante **Convoca qui** compare sulla schermata di volo appena la fase 4 è completata, e ti chiede di confermare. Stai fuori dalle zone sicure, in un settore di corporazione **x-2, x-3 o x-4** (di qualsiasi corporazione) del tuo mondo. La scheda Operazioni (nella pagina del clan alla stazione, o nella finestra del clan in volo) mostra il Custode del giorno, le convocazioni rimaste e perché il pulsante è attenuato. Alla stazione è sempre attenuato, perché un Custode si convoca dalla nave; nella finestra del clan è il pulsante stesso, attenuato dentro una zona sicura e fuori dai settori x-2 – x-4 di una corporazione, con il motivo indicato dal server.
+- **Equipaggio.** Almeno **tre piloti del tuo clan** devono essere in volo fuori dalle zone sicure sulla mappa del Custode, quando lo convochi e di nuovo quando si attiva: se allora sono di meno, si ritira e quella convocazione è persa.
 - **Dove compare.** A 3.000–4.500 unità dalla tua nave, nel tuo mondo: solo i piloti di quel mondo possono raggiungerlo. La scheda consiglia **x-2 per un clan Recluta, x-3 per Veterano e x-4 per Élite**. Valgono ancora le consuete [regole PvP](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) del settore che scegli.
 - **Riscaldamento.** Resta per **90 secondi** schermato e passivo («in carica») e ogni pilota del clan online viene informato di dove. Vola verso di lui mentre si carica: passati i 90 secondi è attivo. Una capsula sotto il distintivo della zona sicura sulla schermata di volo lo segue: il suo nome, «in carica» con il tempo che manca, poi «attivo» con il suo settore e il tempo che manca al ritiro, e «furioso» quando un Wrath Warden scende sotto un terzo dello scafo.
 - **Solo il tuo clan.** I colpi dei piloti di qualsiasi altro clan vengono ignorati e non lo fanno reagire.

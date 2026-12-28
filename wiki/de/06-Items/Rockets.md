@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Raketen -->
 # Raketen {#rockets}
 
@@ -179,7 +179,7 @@ Fahre mit der Maus über einen Raketen-Slot, um seine Zahlen zu sehen (ihr niedr
 
 **Raketenwerfer.** Die Protosaur und jede Ironclad haben zwei Werfer-Slots, alle anderen Schiffe einen. Ein Raketenwerfer II bis V wirkt nur, solange er in einem davon steckt: Zieh ihn auf den Slot der Karte **Raketenwerfer** im [Hangar](/wiki/03-Mechanics/Hangar.md#what-you-can-change) oder klick ihn an, wie jede andere Ausrüstung. Jede Konfiguration hat eigene Slots, und ein Werfer steckt immer nur in einem Slot eines Schiffs; ein Schiff oder eine Konfiguration ohne eingebauten Werfer feuert daher als eingebauter RL1. Ein leerer Slot tut dasselbe. Ein frisch hergestellter Werfer landet in deinem Inventar und wird nicht von selbst eingebaut.
 
-Öffne die **Schiffseinstellungen** im Hangar oder im Menü **Raketen** des HUD. Wähle für jeden Werfer die Geschosse in ihrer Reihenfolge. **Gewählte Rakete** nutzt die normale Rakete, die du aus der Aktionsleiste abfeuerst. Jeder bereite Werfer feuert seine eigene Folge. **Salve** feuert alle Geschosse zusammen. **Schnell** verteilt sie gleichmäßig über die Nachladezeit. Ein RL5 kann zum Beispiel alle fünf Sekunden fünf auf einmal feuern oder jede Sekunde eine.
+Öffne die **Schiffseinstellungen** im Hangar oder im Menü **Raketen** des HUD. Wähle für jeden Werfer die Geschosse in ihrer Reihenfolge. **Gewählte Rakete** nutzt die normale Rakete, die du aus der Aktionsleiste abfeuerst. Jeder bereite Werfer feuert seine eigene Folge. **Salve** feuert sie kurz nacheinander ab, alle 0,1 Sekunden eines. **Schnell** verteilt sie gleichmäßig über die Nachladezeit. Mit einem RL5 verschießt Salve zum Beispiel alle fünf innerhalb einer halben Sekunde, einmal alle fünf Sekunden, und Schnell feuert jede Sekunde eines. Die Nachladezeit zählt ab deinem Tastendruck, und jede Rakete wird erst beim Abschuss vom Vorrat abgezogen. Wirst du zerstört, dockst du an oder wechselst du die Karte, werden die übrigen nicht mehr abgefeuert.
 
 Mit **Speichern als** kopierst du die aktuellen Schiffseinstellungen in ein benanntes Profil. Wählst du ein Profil, wechselst du sofort, auch im Flug. Änderungen werden im gewählten Profil gespeichert. Jedes Schiff führt getrennte Profile für Konfiguration 1 und Konfiguration 2. Ein Profilwechsel lässt deine Ausrüstung und die laufenden Werfer-Timer unverändert.
 

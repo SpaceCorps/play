@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Raketer -->
 # Raketer {#rockets}
 
@@ -179,7 +179,7 @@ Peka på en raketplats för att se dess siffror (dess lägsta och högsta skada;
 
 **Raketkastare.** Protosaur och alla Ironclads har två raketkastarplatser, andra skepp en. En raketkastare II till V fungerar bara när den sitter på en av dem: dra den till platsen på kortet **Raketkastare** i [Hangaren](/wiki/03-Mechanics/Hangar.md#what-you-can-change), eller klicka på den, som med all annan utrustning. Varje konfiguration har egna platser, och en raketkastare sitter bara på en plats på ett skepp åt gången, så ett skepp eller en konfiguration som du inte har utrustat skjuter som den inbyggda RL1. En tom plats gör detsamma. En nytillverkad raketkastare hamnar i ditt förråd och monteras inte av sig själv.
 
-Öppna **Skeppsinställningar** i Hangaren eller i HUD-menyn **Raketer**. Välj i ordning vilka skott varje raketkastare avfyrar. **Vald raket** använder den vanliga raket du skjuter från snabbfältet. Varje redo raketkastare skjuter sin egen följd. **Salva** skjuter alla skott samtidigt. **Snabbeld** sprider dem jämnt över omladdningstiden. En RL5 kan till exempel skjuta fem på en gång var femte sekund eller en varje sekund.
+Öppna **Skeppsinställningar** i Hangaren eller i HUD-menyn **Raketer**. Välj i ordning vilka skott varje raketkastare avfyrar. **Vald raket** använder den vanliga raket du skjuter från snabbfältet. Varje redo raketkastare skjuter sin egen följd. **Salva** skjuter dem i snabb följd, med 0,1 sekunds mellanrum. **Snabbeld** sprider dem jämnt över omladdningstiden. Med en RL5 skickar till exempel Salva iväg alla fem inom en halv sekund, en gång var femte sekund, medan Snabbeld skjuter en varje sekund. Omladdningen räknas från knapptryckningen, och varje raket tas från ditt förråd när den skjuts iväg. Om du förstörs, dockar eller byter karta skjuts de återstående inte iväg.
 
 Använd **Spara som** för att kopiera skeppets nuvarande inställningar till en namngiven profil. Välj en profil för att byta direkt, även under flygning. Ändringar sparas i den valda profilen. Varje skepp har separata profiler för Konfiguration 1 och 2. Ett profilbyte behåller din utrustning och raketkastarnas pågående timrar.
 

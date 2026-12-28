@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Klánok -->
 # Klánok {#clans}
 
@@ -297,6 +297,7 @@ A 0.4.22 óta **minden őrző arra a pilótára megy, aki eltalálta**, ahogy a 
 - **Mikor.** A 4. lépés elkészülte után. Egy klánnak **napi két megidézése** van, egyszerre egy őrző lehet kint, és a napból **legalább 30 percnek** hátra kell lennie.
 - **Ki.** A Vezér vagy egy Alvezér.
 - **Hogyan.** Repülés közben: a **Megidézés itt** gomb a repülőképernyőn jelenik meg, amint a 4. lépés kész, és megerősítést kér. Légy a védett zónákon kívül, egy vállalat **x-2, x-3 vagy x-4** szektorában (bármelyik vállalatén) a világodban. A Műveletek fül (az állomáson a klánoldalon, repülés közben a klánablakban) mutatja a nap őrzőjét, a megmaradt megidézéseket és azt, miért szürke a gomb. Az állomáson mindig szürke, mert az őrzőt a hajóról idézik meg; a klánablakban ez maga a gomb, amely biztonságos zónán belül és egy vállalat x-2 – x-4 szektorain kívül szürke, a szerver indokával.
+- **Legénység.** A klánod legalább **három pilótájának** kell repülésben lennie az őrző térképén, a védett zónákon kívül, a megidézéskor és újra, amikor az őrző élesedik: ha akkor kevesebben vannak, visszavonul, és a megidézés elvész.
 - **Hol jelenik meg.** A hajódtól 3 000–4 500 egységre, a világodban: csak az adott világ pilótái érhetik el. A fül **x-2-t ajánl Újonc klánnak, x-3-at Veteránnak és x-4-et Elitnek**. A kiválasztott szektor szokásos [PvP-szabályai](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) továbbra is érvényesek.
 - **Bemelegítés.** **90 másodpercig** pajzsos és passzív („töltődik”), és minden online klánpilótát értesítenek, hol. Repülj oda, amíg töltődik: a 90 másodperc után élesítve van. Egy kapszula a repülési képernyőn a biztonságos zóna jelvénye alatt követi: a nevét, a „töltődik” állapotot a hátralévő idővel, majd az „élesítve” állapotot a szektorával és a visszavonulásig hátralévő idővel, a „dühöng” állapotot pedig akkor, amikor egy Wrath Warden a törzse harmadánál kevesebbel rendelkezik.
 - **Csak a klánod.** Más klánok pilótáinak lövéseit figyelmen kívül hagyja, és nem váltanak ki viszontlövést.

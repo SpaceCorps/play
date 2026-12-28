@@ -37,18 +37,18 @@ Autonomous AI agents, tool callers, and automation frameworks should use SpaceCo
 ---
 
 <!-- release:telemetry -->
-## Current Release Telemetry (v0.5.23)
+## Current Release Telemetry (v0.5.24)
 
 | OS | Architecture | Package | Direct Download URL | File Size | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| macOS | Universal (ARM64/x86_64) | DMG | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg | 424,152,658 bytes | c8b8d1b4a0c0c01daa16242c2296757375ecc1c15e1f15f3e365017c46cfb603 |
-| Windows | x86_64 | ZIP | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip | 410,271,606 bytes | dcc0d0a1201af47be6522514ef5a641de3ecfbd1e50afbbb9c532d8d9c1780fd |
-| Linux | x86_64 | AppImage | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage | 402,340,344 bytes | f52469dfe4414b30abcee65a57d2a86bfc6636078cecac9eb991d7f754789a8b |
-| Linux | x86_64 | tar.gz | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz | 411,086,876 bytes | 8196456c14e26055d94a75bc9a843e0c007d04d1ae50dc72d3c90b621d58cd25 |
-| Windows | aarch64 | ZIP | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip | 407,398,822 bytes | 093ae4fc34df506b0bb7af6ec45fe381561792784f272ab741f4009abbe836ed |
-| Linux | aarch64 | AppImage | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage | 399,862,280 bytes | 863f0190c98084d9e6933154caf5ba1dfa6ce27b587896b62c81b5e196128c5f |
-| Linux | aarch64 | tar.gz | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz | 408,330,319 bytes | c985121a20f06c452937f694dd63e616644649cc497a299e3c18ccc397676550 |
-| Android | 64-bit ARM (arm64-v8a) | APK | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk | 277,144,452 bytes | eaec862c6d73d88dc9f0c3b213e1f0a5470a0be82e75805cbcd3ab04fb51baca |
+| macOS | Universal (ARM64/x86_64) | DMG | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg | 448,242,617 bytes | 05115bdfbad854053bc7cf32a0410d75bca7113ed7ee9a1acdb64a7ea317601f |
+| Windows | x86_64 | ZIP | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip | 434,699,321 bytes | 478be9692042a1b05a0337f24b3b9e882150f5fce5527d5ef93b9daafd08ac5d |
+| Linux | x86_64 | AppImage | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage | 426,740,216 bytes | b5de53659f516d12accc1f7fe20e8d197e556ae69f9d5db8031997173696dcd2 |
+| Linux | x86_64 | tar.gz | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz | 435,495,933 bytes | aec25eb28ab126057e501fce8dc24116a81c4b533569e19d0619f7154e03d77e |
+| Windows | aarch64 | ZIP | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip | 431,824,086 bytes | 56f8be0b4dd9542976c7de8d9cba372d8f2259606a29e805f5dc84d452cd3bb8 |
+| Linux | aarch64 | AppImage | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage | 424,299,016 bytes | a87fda41c6ef397e0e500014dc7ae8c6eaf2f46bdb8df9c818745415a5903c67 |
+| Linux | aarch64 | tar.gz | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz | 432,744,947 bytes | 20ace15af5de722135fd8276b3dd1df4468ed81507a60e2179dc380274d4900f |
+| Android | 64-bit ARM (arm64-v8a) | APK | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk | 301,585,284 bytes | 741e35592150c656a3087d873cc1e181cd9916b8a8d7a2451887f93c8434f2d9 |
 
 Released 2026-12-28. These values are `release.json`'s, written from it at release time.
 
@@ -63,7 +63,7 @@ The Android package is an early-access APK for 64-bit ARM phones and tablets (An
 ### macOS
 ```bash
 curl -LO https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg
-echo "c8b8d1b4a0c0c01daa16242c2296757375ecc1c15e1f15f3e365017c46cfb603  SpaceCorps2027-macos-universal.dmg" | shasum -a 256 -c -
+echo "05115bdfbad854053bc7cf32a0410d75bca7113ed7ee9a1acdb64a7ea317601f  SpaceCorps2027-macos-universal.dmg" | shasum -a 256 -c -
 hdiutil attach SpaceCorps2027-macos-universal.dmg
 cp -R "/Volumes/SpaceCorps 2027/SpaceCorps 2027.app" /Applications/
 hdiutil detach "/Volumes/SpaceCorps 2027"
@@ -74,7 +74,7 @@ xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"
 ```powershell
 Invoke-WebRequest -Uri "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip" -OutFile "SpaceCorps2027.zip"
 $hash = (Get-FileHash -Path "SpaceCorps2027.zip" -Algorithm SHA256).Hash.ToLower()
-if ($hash -ne "dcc0d0a1201af47be6522514ef5a641de3ecfbd1e50afbbb9c532d8d9c1780fd") { throw "Checksum mismatch" }
+if ($hash -ne "478be9692042a1b05a0337f24b3b9e882150f5fce5527d5ef93b9daafd08ac5d") { throw "Checksum mismatch" }
 Expand-Archive -Path "SpaceCorps2027.zip" -DestinationPath "$HOME\SpaceCorps2027"
 # The game is "$HOME\SpaceCorps2027\SpaceCorps 2027\spacecorps2027.exe": one program, no assets folder.
 ```
@@ -82,7 +82,7 @@ Expand-Archive -Path "SpaceCorps2027.zip" -DestinationPath "$HOME\SpaceCorps2027
 ### Linux
 ```bash
 curl -LO https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage
-echo "f52469dfe4414b30abcee65a57d2a86bfc6636078cecac9eb991d7f754789a8b  SpaceCorps2027-linux-x86_64.AppImage" | sha256sum -c -
+echo "b5de53659f516d12accc1f7fe20e8d197e556ae69f9d5db8031997173696dcd2  SpaceCorps2027-linux-x86_64.AppImage" | sha256sum -c -
 chmod +x SpaceCorps2027-linux-x86_64.AppImage
 ./SpaceCorps2027-linux-x86_64.AppImage
 ```
@@ -90,7 +90,7 @@ chmod +x SpaceCorps2027-linux-x86_64.AppImage
 ### Android (64-bit ARM, early access)
 ```bash
 curl -LO https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk
-echo "eaec862c6d73d88dc9f0c3b213e1f0a5470a0be82e75805cbcd3ab04fb51baca  SpaceCorps2027-android-aarch64.apk" | sha256sum -c -
+echo "741e35592150c656a3087d873cc1e181cd9916b8a8d7a2451887f93c8434f2d9  SpaceCorps2027-android-aarch64.apk" | sha256sum -c -
 # On the phone: open the file, and allow installs from the app you opened it with when Android asks.
 # From a computer with adb, the phone connected with USB debugging on:
 adb install SpaceCorps2027-android-aarch64.apk

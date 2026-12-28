@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Clans -->
 # Clans
 
@@ -297,6 +297,7 @@ Seit 0.4.22 **geht jeder Wächter auf den Piloten los, der ihn getroffen hat**, 
 - **Wann.** Nachdem Schritt 4 erledigt ist. Ein Clan hat **zwei Rufe pro Tag**, es ist immer nur ein Wächter gleichzeitig draußen, und vom Tag müssen noch **mindestens 30 Minuten** übrig sein.
 - **Wer.** Der Anführer oder ein Stellvertreter.
 - **Wie.** Im Flug: Der Knopf **Hier rufen** erscheint auf dem Flugbildschirm, sobald Schritt 4 erledigt ist, und lässt dich bestätigen. Sei außerhalb der Schutzzonen, in einem Konzernsektor **x-2, x-3 oder x-4** (eines beliebigen Konzerns) deiner Welt. Der Reiter Einsätze (auf der Clan-Seite der Station oder im Clan-Fenster im Flug) zeigt den Wächter des Tages, die übrigen Rufe und warum der Knopf ausgegraut ist. An der Station ist er immer ausgegraut, denn ein Wächter wird vom Schiff aus gerufen; im Clan-Fenster ist er der Knopf selbst, ausgegraut innerhalb einer Schutzzone und außerhalb der Konzernsektoren x-2 bis x-4, mit dem Grund des Servers.
+- **Besatzung.** Mindestens **drei Piloten deines Clans** müssen auf der Karte des Wächters außerhalb der Schutzzonen im Flug sein, beim Rufen und noch einmal, wenn er kampfbereit wird: Sind es dann weniger, zieht er sich zurück, und der Ruf ist verbraucht.
 - **Wo er erscheint.** 3.000 bis 4.500 Einheiten von deinem Schiff entfernt, in deiner Welt: Nur Piloten dieser Welt erreichen ihn. Der Reiter empfiehlt **x-2 für einen Rekruten-Clan, x-3 für Veteranen und x-4 für Elite**. Die üblichen [PvP-Regeln](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) des gewählten Sektors gelten weiter.
 - **Aufwärmen.** Er steht **90 Sekunden** lang abgeschirmt und passiv da („fährt hoch“), und jeder Clanpilot, der online ist, erfährt, wo. Flieg hin, während er hochfährt: Nach den 90 Sekunden ist er kampfbereit. Eine Kapsel unter der Schutzzonen-Anzeige auf dem Flugbildschirm begleitet ihn: sein Name, „fährt hoch“ mit der Restzeit, dann „kampfbereit“ mit seinem Sektor und der Zeit bis zum Rückzug, und „rasend“, sobald ein Wrath Warden unter einem Drittel der Hülle ist.
 - **Nur dein Clan.** Die Schüsse von Piloten anderer Clans werden ignoriert und bringen ihn nicht dazu, zurückzuschießen.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 41193c7f1cab7755 -->
+<!-- wiki-i18n source: a0285dde8ec3beb6 -->
 <!-- wiki-i18n title: Clanes -->
 # Clanes {#clans}
 
@@ -297,6 +297,7 @@ Desde la 0.4.22 **todos los guardianes van a por el piloto que los golpeó**, co
 - **Cuándo.** Después de terminar el paso 4. Un clan tiene **dos invocaciones al día**, un solo guardián fuera a la vez, y al día le deben quedar **al menos 30 minutos**.
 - **Quién.** El líder o un colíder.
 - **Cómo.** En vuelo: el botón **Invocar aquí** aparece en la pantalla de vuelo en cuanto el paso 4 está terminado y te pide confirmar. Colócate fuera de las zonas seguras, en un sector de corporación **x-2, x-3 o x-4** (de cualquier corporación) de tu mundo. La pestaña Operaciones (en la página del clan de la estación o en la ventana del clan en vuelo) muestra el guardián del día, las invocaciones que quedan y por qué el botón está atenuado. En la estación siempre está atenuado, porque un guardián se invoca desde la nave; en la ventana del clan es el botón en sí, atenuado dentro de una zona segura y fuera de los sectores x-2 a x-4 de una corporación, con el motivo del servidor.
+- **Tripulación.** Al menos **tres pilotos de tu clan** tienen que estar en vuelo fuera de las zonas seguras en el mapa del guardián, al invocarlo y otra vez cuando se activa: si entonces son menos, se retira y esa invocación se gasta.
 - **Dónde aparece.** A entre 3.000 y 4.500 unidades de tu nave, en tu mundo: solo los pilotos de ese mundo pueden llegar a él. La pestaña recomienda **x-2 para un clan Recluta, x-3 para Veterano y x-4 para Élite**. Siguen valiendo las [reglas de PvP](/wiki/03-Mechanics/Wipe-Timeline.md#worlds-alpha-beta-and-gamma) habituales del sector que elijas.
 - **Calentamiento.** Permanece **90 segundos** con escudo y pasivo («cargando») y cada piloto del clan que esté conectado sabe dónde. Vuela hacia él mientras se carga: pasados los 90 segundos está activo. Una cápsula bajo la insignia de zona segura de la pantalla de vuelo lo sigue: su nombre, «cargando» con el tiempo que falta, luego «activo» con su sector y el tiempo que falta para que se retire, y «furioso» cuando un Wrath Warden baja de un tercio del casco.
 - **Solo tu clan.** Los disparos de pilotos de cualquier otro clan se ignoran y no hacen que responda.

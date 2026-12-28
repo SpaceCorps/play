@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: de6455fbde077a16 -->
+<!-- wiki-i18n source: a4702129a6b8a234 -->
 <!-- wiki-i18n title: Foguetes -->
 # Foguetes {#rockets}
 
@@ -179,7 +179,7 @@ Passe o mouse sobre um slot de foguete para ver os números dele (o dano mais ba
 
 **Lançadores de foguetes.** A Protosaur e todas as Ironclad têm dois slots de lançador; as outras naves, um. Um lançador de foguetes II a V só funciona enquanto está em um deles: arraste-o para o slot do cartão **Lançadores de foguetes** do [Hangar](/wiki/03-Mechanics/Hangar.md#what-you-can-change), ou clique nele, como em qualquer outro equipamento. Cada configuração tem os próprios slots, e um lançador ocupa um só slot de uma só nave por vez, então uma nave ou configuração que você não equipou dispara como o RL1 embutido. Um slot vazio faz o mesmo. Um lançador recém-fabricado vai para o seu inventário e não se equipa sozinho.
 
-Abra **Ajustes da nave** no Hangar ou no menu **Foguetes** do HUD. Escolha em ordem os projéteis de cada lançador. **Foguete escolhido** usa o foguete normal que você dispara pela barra de atalhos. Cada lançador pronto dispara a própria sequência. **Salva** dispara todos os projéteis juntos. **Rápido** os distribui por igual no tempo de recarga. Por exemplo, um RL5 pode disparar cinco de uma vez a cada cinco segundos ou um por segundo.
+Abra **Ajustes da nave** no Hangar ou no menu **Foguetes** do HUD. Escolha em ordem os projéteis de cada lançador. **Foguete escolhido** usa o foguete normal que você dispara pela barra de atalhos. Cada lançador pronto dispara a própria sequência. **Salva** os dispara em uma rajada rápida, um a cada 0,1 segundo. **Rápido** os distribui por igual no tempo de recarga. Por exemplo, com um RL5, Salva lança os cinco em menos de meio segundo, uma vez a cada cinco segundos, e Rápido dispara um por segundo. A recarga conta a partir do toque na tecla, e cada foguete sai do seu estoque quando é lançado. Se você for destruído, atracar ou mudar de mapa, os que faltam não são disparados.
 
 Use **Salvar como** para copiar os ajustes atuais da nave para um perfil com nome. Selecione um perfil para trocar na hora, mesmo em voo. As alterações são salvas no perfil selecionado. Cada nave mantém perfis separados para a Configuração 1 e a 2. Trocar de perfil mantém o seu equipamento e os temporizadores em andamento dos lançadores.
 

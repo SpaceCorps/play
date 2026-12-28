@@ -16,92 +16,50 @@ The full text of a release (updating, platforms, first launch, known issues, che
 ---
 
 <!-- patchnotes:list -->
-## 0.5.23 · 2026-12-28
+## 0.5.24 · 2026-12-28
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.23)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.24)
 
-SpaceCorps 2027 0.5.23 gives every ship and alien a more detailed model and DV-1 a new look, where the three bosses now come back much sooner. Redshift gets Deep Void waves, you now fit your Rocket Launchers yourself, and faults with laser beams and turned skies are fixed. Skylab2, a test of planet colonies, opens next to Skylab.
+SpaceCorps 2027 0.5.24 rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes, sends a volley's rockets out one after another and lets three pilots call a Clan Warden. The three Deep Void bosses take twice as long to come back.
 
 ### What's new
 
-**New detail on every ship and alien**
-- All ships, their skins and all aliens have more detailed models, with raised plates and patterns. Ship colours and stats are the same.
-- The Dormant turrets and the giant excavator have more detail too.
-- The Deep Void aliens have new icons.
+**Auto-crafts looks like Crafting**
+- The Auto-crafts tab in Assembly now shows recipes as cards with pictures, the same way Crafting does.
+- Pick **Automate** on a recipe to set when it is crafted: the item to watch, the stock to keep, batches per run and what to hold back.
+- Your standing orders are cards of their own, each saying what it is waiting for.
+- You can always go back.
 
-**DV-1: a new look**
-- The Breach, Last Light, the landing pad, the camp, the wrecks and the ridges are rebuilt.
-- Crystal, wreck steel, outpost panels and alien shell now have textured surfaces. Last Light stands on tiled basalt.
-- The Breach, Lanterns, Blooms and storms each have their own light effect.
-- Ships and aliens catch a cooler blue light from the side.
-- The moving sky over DV-1 is bluer, with finer clouds. Its violet glow is fainter.
-- DV-1 and DV-2 have a new, more detailed far background.
-- Sight range, hit areas and where you can fly are the same as before.
+**A missed laser shot no longer flies past the target**
+- A shot that misses now stops at the edge of the target and glances off, with "Miss" beside the target.
+- Before, every miss was drawn passing on the left of the target, well clear of it.
+- How often you miss is unchanged.
 
-**You fit your Rocket Launchers yourself**
-- Every ship has one Rocket Launcher slot. The Protosaur and the Ironclads have two. Until now your best launchers filled these slots by themselves. Now you fit them in the Hangar.
-- A Rocket Launcher II to V works only while it is in a slot. An empty slot fires like a Rocket Launcher I.
-- One launcher sits in one slot, on one ship and one configuration. Config 1 and Config 2 each have their own.
-- Drag a launcher to the slot or click it. "Unequip all" takes launchers off too.
-- A newly built launcher goes to your inventory, so fit it yourself. Take a launcher off before you use it to build the next level.
-- With the update your launchers are fitted for you once: first your active ship (both configurations), then the ships the Transport Cache keeps, then your other ships, best launchers first. No copies are made. **Check your other ships and Config 2.**
-- Loadouts you saved before the update leave your launchers as they are. Save them again to include launchers.
-- At a wipe, a launcher fitted on a ship that keeps its gear stays fitted, and your 3 best other launchers are kept too.
+**Medium and Low graphics no longer draw the new map backgrounds**
+- On Medium and Low, maps show the backgrounds they had before 0.5.22: the nebula, a still planet and the earlier sky. Cloud layers, painted landmarks, turning planets and the newer sky pictures are not drawn or loaded.
+- High and Ultra look as before.
+- Change it under Settings › Graphics. It takes effect at once, also in flight. Going back to High, the planet and clouds take a few seconds to load.
+- **Auto** picks Medium on integrated and Apple graphics, so those computers now show the simpler backgrounds. Apple's Pro, Max and Ultra chips get High.
+- Phones always run on Low, so they show the simpler backgrounds too.
+- For the painted skies on a computer, set Detail to High.
 
-**Deep Void bosses come back sooner**
-- **The Leviathan:** 30 minutes after its death, not 5 hours 20 minutes.
-- **The Drowned Flagship:** 30 minutes, not 2 hours 40 minutes.
-- **The Listener:** 1 hour, not 16 hours.
-- These times are now exact. Before, a boss could come back up to 20% sooner or later.
-- The "Comes back in" countdown in the Traveler's Guide now gives the return to within a minute. You see it if you have unlocked "Comes back after".
-- A boss that is already waiting when the update arrives waits no longer than its new time.
+**Rocket volleys leave one after another**
+- In Volley, a Rocket Launcher II to V now fires its rockets 0.1 seconds apart. Until now they all left at the same moment, on top of each other.
+- Rapid, the built-in launcher and all reload times are unchanged. The reload still counts from your key press.
+- Each rocket comes off your stack as it leaves. If you are destroyed, dock or change maps before all have left, the rest are not fired.
 
-**Deep Void bosses fight harder near the end**
-- **The Listener below half strength:** each laser volley or rocket you fire within its hearing adds 2 Noise, not 1.
-- **The Drowned Flagship below a third:** its sides fire every 3.75 seconds, not every 5. Each salvo does 75,000 damage, not 100,000, so the damage over time is the same.
-- **The Leviathan below 30%:** it charges every 15 seconds, not 25, and dives every 30 seconds, not 45. The warnings are as long as before.
+**Clan Wardens need three pilots**
+- A level Warden can be called, and arms, with 3 clan pilots outside the safe zones on its map, not 5.
+- The Warden is as strong as before: it fights as it would against 5.
 
-**Redshift: Deep Void waves**
-- Redshift, the endless gate on the home server, now has rounds of 17 waves instead of 10. Waves 1 to 10 are as before, with the Harvester at wave 10. Waves 11 to 17 are Deep Void aliens, with no darkness and no Fear.
-- Waves 5, 8, 13 and 16 are elite waves.
-- With each new round, aliens have double the hull, shields and damage of the round before, and 50 more attack range. This replaces the 18% added every ten waves.
-- Deep Void aliens in Redshift give no pay or drops. They do not count for missions, achievements, hunts, season kills or the Traveler's Guide.
-- You can dock after wave 10 and after wave 17 of each round.
-- The weekly Ultra Core prizes stay at the same wave numbers, so the later ones are now much harder.
-- A run you docked before this update can still be resumed.
-- Fixed: the Goombahs that the Harvester calls in Redshift were far too strong.
+**Deep Void bosses come back half as often**
+- **The Leviathan:** 1 hour after its death, not 30 minutes.
+- **The Drowned Flagship:** 1 hour, not 30 minutes.
+- **The Listener:** 2 hours, not 1 hour.
+- A boss that is already waiting when the update arrives keeps its old return time. The new time counts from its next death.
 
-**Skylab2, a test**
-- Choose **Skylab2**, marked TEST, next to Skylab in the menu. With the menu folded or on a narrow screen it is a tab between Skylab and Assembly.
-- Fly to planets and found colonies. Build mines and refineries, send cargo to your station by rocket and hold off alien raids. Later you can build at a black hole and a pulsar.
-- It has its own progress. Your Skylab does not change, and nothing from Skylab2 goes into your inventory or wallet.
-- It is an early test, in English only. Expect changes.
-
-**DV-1: a clearer map**
-- Walls are coloured by kind: Lantern Walls amber, wrecks blue, breakable walls pale violet, seals purple.
-- The Breach has its own mark, a gold ring with a violet dot. Other fixed lights are gold squares. Fixed lights and burning Lanterns show how far they reach.
-- Region names stay inside the map and are easier to read.
-- Your ship is now a clear arrow, and the full map opens in front of other windows.
-
-**Davidski's speakers**
-- Davidski's ship now carries two speakers at the back. They pulse with the bass of the songs.
-- With Reduce Motion on they stay still.
-
-**HDR on phones**
-- Android and iOS: on a phone with an HDR screen you can now turn on HDR under Settings › Graphics (Post-Processing on) and set its brightness with the calibration strip. iPhones need iOS 16 or later.
-- It is off until you turn it on.
-
-**Fixed: lasers**
-- Laser beams could end beside the target. They now end on the ship or alien that is shot, or on its shield.
-- A dodged volley now passes closer to the target.
-
-**Fixed: skies when you turn the camera**
-- Turning or tilting the camera no longer cuts off parts of the sky, squashes planets into ovals or shows blank blocks and smears.
-- When you turn the camera, planets now stay round. They look smaller nearer the middle of the screen, and slide out of view when you turn far or look straight down.
-- On screens wider than 16:9, hard picture edges at the sides of the sky now fade.
-
-**Fixed**
-- On Android, pressing Back and opening the game again right away could make it quit. It now starts again.
+**Skylab 2**
+- Skylab 2 is closed while we rebuild it.
 
 **If you already play**
 - Restart the game to update: server and game change together.
@@ -110,6 +68,7 @@ SpaceCorps 2027 0.5.23 gives every ship and alien a more detailed model and DV-1
 
 Each line links the full notes of that release as Markdown (patchnotes/v<version>.md); its HTML page is patchnotes-v<version>.html.
 
+- [0.5.24](https://play.spacecorps.tech/patchnotes/v0.5.24.md) · 2026-12-28 · Rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes…
 - [0.5.23](https://play.spacecorps.tech/patchnotes/v0.5.23.md) · 2026-12-28 · Gives every ship and alien a more detailed model and DV-1 a new look, where the three bosses now come back much sooner.
 - [0.5.22](https://play.spacecorps.tech/patchnotes/v0.5.22.md) · 2026-12-26 · Gives all 18 maps a new, moving sky.
 - [0.5.21](https://play.spacecorps.tech/patchnotes/v0.5.21.md) · 2026-12-25 · Opens DV-2 · Event Horizon, a second map in the Deep Void: a small mining map at the edge of a black hole…
