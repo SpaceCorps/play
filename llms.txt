@@ -2,6 +2,8 @@
 
 > SpaceCorps 2027 is a free-to-play space MMO for macOS, Windows and Linux (plus an Android APK and an early browser version), built on the Space3d engine by SpaceCorps Technology AB. This file tells agents where the downloads, checksums, patch notes and wiki are.
 
+- [Play free on Steam for Windows](https://store.steampowered.com/app/2213580/)
+- [Compare space MMOs](https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/)
 - [Canonical URL](https://play.spacecorps.tech/)
 - [Markdown Representation](https://play.spacecorps.tech/index.md)
 - [Full Technical Manual](https://play.spacecorps.tech/llms-full.txt)

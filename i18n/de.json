@@ -1,6 +1,6 @@
 {
-  "meta.title": "SpaceCorps 2027 · Download",
-  "meta.description": "Lade SpaceCorps 2027 herunter, das Weltraum-MMO für macOS, Windows und Linux: Fliege für einen Konzern, jage mit deinem Clan Aliens und steige in der Saisonwertung auf.",
+  "meta.title": "SpaceCorps 2027 – Kostenloses Weltraum-MMO für Windows, Mac und Linux",
+  "meta.description": "Jage mit deinem Clan Aliens und kämpfe in 30-tägigen Saisons. Kostenlos auf Steam für Windows oder als Download für Windows, Mac und Linux.",
 
   "skip": "Zum Inhalt springen",
   "nav.home": "SpaceCorps 2027, zurück nach oben",
@@ -34,7 +34,11 @@
     "other": "{n} Piloten online"
   },
 
-  "hero.eyebrow": "Weltraum-MMO · Geschlossene Beta",
+  "hero.eyebrow": "Early Access · Jetzt spielen",
+  "hero.genre": "Kostenloses Weltraum-MMO",
+  "hero.steam": "Gratis auf Steam spielen",
+  "hero.darkorbit": "Du suchst ein Spiel wie DarkOrbit?",
+  "hero.compare": "Weltraum-MMOs vergleichen",
   "hero.lede": "Fliege für einen Konzern, jage mit deinem Clan Aliens und steige in der Saisonwertung auf. Ein natives Spiel für macOS, Windows und Linux.",
   "hero.download": "Jetzt herunterladen",
   "hero.play-web": "Im Browser spielen",

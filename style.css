@@ -185,6 +185,8 @@ a.status:focus-visible { border-radius: 999px; }
 .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); margin-bottom: 14px; }
 .hero h1 { font-size: clamp(44px, 7vw, 72px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; }
 .lede { margin-top: 18px; font-size: clamp(17px, 2vw, 20px); line-height: 1.5; color: var(--text-2); }
+.hero h1 span { display: block; margin-top: .42em; font-size: .45em; line-height: 1.15; letter-spacing: -.01em; color: var(--text-2); }
+.player-guides { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; font-size: 15px; }
 .cta { display: flex; flex-wrap: wrap; gap: 14px 12px; margin-top: 32px; align-items: flex-start; }
 /* Two choices side by side: Download now and Play in browser, each with its line underneath. */
 .cta-choice { flex: 1 1 230px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
@@ -213,7 +215,7 @@ a.status:focus-visible { border-radius: 999px; }
 .btn-play:hover { background: rgba(217, 119, 87, 0.26); color: var(--text); }
 .btn-play:active { background: rgba(217, 119, 87, 0.34); }
 .btn-play .icon { color: var(--accent-hover); }
-/* Support the project: the third button of the hero, in the accent colour but not filled, so Download stays the first thing the eye finds. */
+/* Support the project: the last button of the hero, in the accent colour but not filled, so Download stays the first thing the eye finds. */
 .btn-support { background: var(--accent-soft); color: var(--text); border-color: var(--accent); }
 .btn-support:hover { background: rgba(217, 119, 87, 0.28); color: var(--text); }
 .btn-support:active { background: rgba(217, 119, 87, 0.36); }

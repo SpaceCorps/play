@@ -1,5 +1,5 @@
 ---
-title: "SpaceCorps 2027 vs DarkOrbit Reloaded: Two Click-to-Fly Space MMOs Compared"
+title: "Games like DarkOrbit on PC – How SpaceCorps compares"
 description: "SpaceCorps 2027 and DarkOrbit Reloaded side by side: companies, maps, ships, gates, PvP, platforms, seasons and how each one makes money. A fair, linked comparison."
 keywords: "SpaceCorps 2027 vs DarkOrbit, DarkOrbit alternative, games like DarkOrbit, DarkOrbit Reloaded, Bigpoint, space MMO, click to fly space MMO, free to play space MMORPG"
 rival: "DarkOrbit Reloaded"
@@ -8,15 +8,17 @@ card: "The closest relative: three companies, click-to-fly, gates and drones."
 series: "compare"
 order: 1
 date: "2026-12-06"
-updated: "2026-12-06"
+updated: "2026-12-29"
 tags: "compare, DarkOrbit, space MMO"
 image: "img/combat-1600.webp?v=0517"
 image_alt: "SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges"
 ---
 
-# SpaceCorps 2027 vs DarkOrbit Reloaded
+# Games like DarkOrbit on PC – How SpaceCorps compares
 
-If you have played [DarkOrbit](https://www.darkorbit.com/), the first minute of SpaceCorps 2027 will feel familiar: you pick one of three companies, you click on space to fly, you click on an alien to lock it and press a key to fire, and you work your way from your home map out to the contested sectors in the middle. That is on purpose. The click-to-fly space MMO that Bigpoint made popular in 2006, and that Wikipedia counts at more than 300 million registered accounts, is a genre we love, and SpaceCorps 2027 is our take on it.
+Looking for a game like [DarkOrbit](https://www.darkorbit.com/) that you can play without a browser? SpaceCorps 2027 is a free space MMO in Early Access. Choose one of three companies, click to fly, lock on to an alien and fire. The big difference comes at the end of each 30-day season, when the rankings reset.
+
+[Download for Windows, Mac or Linux](https://play.spacecorps.tech/#download) or [play free on Steam for Windows](https://store.steampowered.com/app/2213580/). For your first flight, [follow the beginner guide](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/).
 
 This article is for pilots who know one of the two games and wonder about the other. It says where they are alike, where they differ, and which one suits which kind of player. We make SpaceCorps 2027, so read it as a maker's view; we have tried to be fair and we link everything you need to check.
 
@@ -34,7 +36,7 @@ This article is for pilots who know one of the two games and wonder about the ot
 | How you play it | Desktop client for Windows, macOS and Linux (x86-64 and ARM64), Android APK, early browser version | Desktop client for Windows, macOS and Linux (the browser version ended with Flash); Windows on Steam |
 | Price | Free to play, optional Premium (USD 9.99 a month) | Free to play; Premium and Uridium, its rare currency, sold for money |
 | Factions | Three companies: Mars, Terra and Galactic | Three companies: Mars Mining Operations (MMO), Earth Industries Corporation (EIC) and Venus Resources Unlimited (VRU) |
-| Controls | Click to fly, click to lock, keys to fire; gamepad and touch too | Click to fly, click to lock, keys to fire |
+| Controls | Click to fly, click to lock, keys to fire, gamepad on desktop and touch on Android | Click to fly, click to lock, keys to fire |
 | Progress | Seasons of 30 days that end in a wipe; ships, Skylab and research are kept | Permanent: your account is never reset |
 | Engine | Space3d, our own engine in Rust (Vulkan, Metal, DirectX 12) | Bigpoint's own client |
 
@@ -64,7 +66,7 @@ Containers in SpaceCorps 2027 are earned in play and never sold: no container ca
 
 ### Everywhere you play
 
-Both games now run as desktop clients on Windows, macOS and Linux. SpaceCorps 2027 goes a little further: it is built on [Space3d](https://space3d.dev/), our own open-source engine in Rust, and the same game runs natively on ARM64 as well as x86-64 (Windows on ARM, Apple silicon, ARM Linux), on Android phones as an early-access APK and in a desktop browser as an early version, all on the same server. Gamepads and touch are supported.
+Both games now run as desktop clients on Windows, macOS and Linux. SpaceCorps 2027 goes a little further: it is built on [Space3d](https://space3d.dev/), our own open-source engine in Rust, and the same game runs natively on ARM64 as well as x86-64 (Windows on ARM, Apple silicon, ARM Linux), on Android phones as an early-access APK and in a desktop browser as an early version. Use a gamepad on desktop or touch on Android. The browser build does not support gamepads.
 
 ### Things DarkOrbit does not have
 

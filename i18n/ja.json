@@ -1,6 +1,6 @@
 {
-  "meta.title": "SpaceCorps 2027 · ダウンロード",
-  "meta.description": "macOS、Windows、Linux 向けの宇宙 MMO「SpaceCorps 2027」をダウンロード。企業のために飛び、クランの仲間とエイリアンを狩り、シーズンランキングの頂点を目指そう。",
+  "meta.title": "SpaceCorps 2027 – Windows・Mac・Linux 対応の無料宇宙 MMO",
+  "meta.description": "クランでエイリアンを狩り、30日間のシーズンで競おう。Windows 版は Steam でも配信中。Windows、Mac、Linux で無料プレイ。",
 
   "skip": "本文へスキップ",
   "nav.home": "SpaceCorps 2027、ページの先頭へ",
@@ -33,7 +33,11 @@
     "other": "{n}人のパイロットがオンライン"
   },
 
-  "hero.eyebrow": "宇宙 MMO · クローズドベータ",
+  "hero.eyebrow": "早期アクセス · 今すぐプレイ",
+  "hero.genre": "無料の宇宙 MMO",
+  "hero.steam": "Steam で無料プレイ",
+  "hero.darkorbit": "DarkOrbit のようなゲームをお探しですか？",
+  "hero.compare": "宇宙 MMO を比較",
   "hero.lede": "企業のために飛び、クランの仲間とエイリアンを狩り、シーズンランキングの頂点を目指そう。macOS、Windows、Linux 向けのネイティブゲームです。",
   "hero.download": "今すぐダウンロード",
   "hero.play-web": "ブラウザでプレイ",

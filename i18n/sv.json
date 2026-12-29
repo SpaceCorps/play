@@ -1,6 +1,6 @@
 {
-  "meta.title": "SpaceCorps 2027 · Ladda ner",
-  "meta.description": "Ladda ner SpaceCorps 2027, ett rymd-MMO för macOS, Windows och Linux: flyg för en koncern, jaga utomjordingar med din klan och klättra i säsongens ranking.",
+  "meta.title": "SpaceCorps 2027 – Gratis rymd-MMO för Windows, Mac och Linux",
+  "meta.description": "Jaga utomjordingar med din klan och tävla i 30 dagar långa säsonger. Spela gratis via Steam för Windows eller ladda ner för Windows, Mac eller Linux.",
 
   "skip": "Hoppa till innehållet",
   "nav.home": "SpaceCorps 2027, tillbaka till toppen",
@@ -34,7 +34,11 @@
     "other": "{n} piloter online"
   },
 
-  "hero.eyebrow": "Rymd-MMO · Sluten beta",
+  "hero.eyebrow": "Tidig åtkomst · Spela nu",
+  "hero.genre": "Gratis rymd-MMO",
+  "hero.steam": "Spela gratis på Steam",
+  "hero.darkorbit": "Letar du efter ett spel som DarkOrbit?",
+  "hero.compare": "Jämför rymd-MMO:n",
   "hero.lede": "Flyg för en koncern, jaga utomjordingar med din klan och klättra i säsongens ranking. Ett äkta skrivbordsspel för macOS, Windows och Linux.",
   "hero.download": "Ladda ner nu",
   "hero.play-web": "Spela i webbläsaren",

@@ -1,6 +1,6 @@
 {
-  "meta.title": "SpaceCorps 2027 · 下载",
-  "meta.description": "下载 SpaceCorps 2027，一款支持 macOS、Windows 和 Linux 的太空 MMO：为企业而飞，与战队一起猎杀外星人，冲击赛季排行榜。",
+  "meta.title": "SpaceCorps 2027 – 适用于 Windows、Mac 和 Linux 的免费太空 MMO",
+  "meta.description": "与战队一起猎杀外星人，角逐30天的赛季。通过 Steam 免费游玩 Windows 版，或下载 Windows、Mac 和 Linux 版。",
 
   "skip": "跳到正文",
   "nav.home": "SpaceCorps 2027，返回顶部",
@@ -33,7 +33,11 @@
     "other": "{n}\u00a0名飞行员在线"
   },
 
-  "hero.eyebrow": "太空 MMO · 封闭测试",
+  "hero.eyebrow": "抢先体验 · 立即游玩",
+  "hero.genre": "免费太空 MMO",
+  "hero.steam": "在 Steam 上免费游玩",
+  "hero.darkorbit": "想找类似 DarkOrbit 的游戏？",
+  "hero.compare": "比较太空 MMO",
   "hero.lede": "为企业而飞，与战队一起猎杀外星人，冲击赛季排行榜。原生支持 macOS、Windows 和 Linux。",
   "hero.download": "立即下载",
   "hero.play-web": "在浏览器中玩",

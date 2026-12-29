@@ -4,7 +4,7 @@ description: "A beginner guide to SpaceCorps 2027 with a 24-minute video: worlds
 keywords: "how to play SpaceCorps 2027, SpaceCorps beginner guide, SpaceCorps tutorial, space MMO for beginners, Skylab, Protos"
 series: "guide"
 date: 2026-12-14
-updated: 2026-12-14
+updated: "2026-12-29"
 tags: "tutorial, beginners, video"
 image: /img/blog/2026-12-14-how-to-play.webp
 thumb: /img/blog/2026-12-14-how-to-play-thumb.webp
@@ -18,6 +18,8 @@ video_uploaded: 2026-10-06T02:52:00-07:00
 # How to play SpaceCorps 2027: a beginner tutorial
 
 This is the written companion to the video [SpaceCorps 2027: How to Play](https://youtu.be/Wx-NXKCBrW8) (24 minutes 31 seconds). Each step below links to the moment it is shown. The video was recorded on an earlier build, so where the game has changed since, this page follows the [game's wiki](https://play.spacecorps.tech/wiki.html). SpaceCorps 2027 is in Early Access and details can still change.
+
+[Play free on Steam for Windows](https://store.steampowered.com/app/2213580/) or [download the standalone client](https://play.spacecorps.tech/#download). Still deciding? [Compare space MMOs](https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/) or see [how SpaceCorps differs from DarkOrbit](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/).
 
 ## Register, pick a world and a company
 

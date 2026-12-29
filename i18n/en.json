@@ -1,9 +1,9 @@
 {
   "@": "English source texts of the download page. Keys starting with @ are notes for translators (the page ignores them). See i18n/README.md for the rules: {placeholders} stay as they are, <strong>/<em>/<code> may move but stay balanced, the glossary names stay in English.",
 
-  "meta.title": "SpaceCorps 2027 · Download",
+  "meta.title": "SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux",
   "@meta.title": "The browser tab's title.",
-  "meta.description": "Download SpaceCorps 2027, a space MMO for macOS, Windows and Linux: fly for a corporation, hunt aliens with your clan and climb the season ranking.",
+  "meta.description": "Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux.",
   "@meta.description": "Search engine snippet: keep it under about 160 characters (about 80 in CJK).",
 
   "skip": "Skip to content",
@@ -51,14 +51,18 @@
   },
   "@status.pilots": "Plural: write the forms your language needs (see README). {n} is the number, already formatted.",
 
-  "hero.eyebrow": "Space MMO · Private beta",
-  "@hero.eyebrow": "Small capitals above the game's name (the game's landing.card.edition says the beta part).",
+  "hero.eyebrow": "Early Access · Play now",
+  "@hero.eyebrow": "Small capitals above the game's name.",
+  "hero.genre": "Free space MMO",
+  "hero.steam": "Play free on Steam",
+  "hero.darkorbit": "Looking for a game like DarkOrbit?",
+  "hero.compare": "Compare space MMOs",
   "hero.lede": "Fly for a corporation, hunt aliens with your clan and climb the season ranking. A native game for macOS, Windows and Linux.",
   "@hero.lede": "The first sentence is the game's own pitch (landing.card.pitch): use its translation.",
   "hero.download": "Download now",
   "@hero.download": "The big button. Under it the visitor's system, package and size when we know them.",
   "hero.play-web": "Play in browser",
-  "@hero.play-web": "The second big button, next to hero.download: opens the game in the browser, no install.",
+  "@hero.play-web": "The browser button: opens the game in the browser, no install.",
   "hero.play-web-sub": "Starts in a new tab",
   "hero.play-web-sub-mobile": "On a desktop computer",
   "hero.play-web-note": "Early version, tested only in Chrome on a computer. Needs WebGPU or WebGL2. No gamepad. First load about 80 MB.",

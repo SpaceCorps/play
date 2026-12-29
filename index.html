@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.title">SpaceCorps 2027 · Download</title>
-<meta name="description" content="Download SpaceCorps 2027, a space MMO for macOS, Windows and Linux: fly for a corporation, hunt aliens with your clan and climb the season ranking." data-i18n-content="meta.description">
+<title data-i18n="meta.title">SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux</title>
+<meta name="description" content="Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux." data-i18n-content="meta.description">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#141312">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -43,8 +43,8 @@
 <link rel="dns-prefetch" href="https://spacecorps-game.sliplane.app">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SpaceCorps">
-<meta property="og:title" content="SpaceCorps 2027">
-<meta property="og:description" content="A space MMO for macOS, Windows and Linux. Fly for a corporation, hunt aliens with your clan and climb the season ranking.">
+<meta property="og:title" content="SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux">
+<meta property="og:description" content="Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux.">
 <meta property="og:url" content="https://play.spacecorps.tech/">
 <meta property="og:image" content="https://play.spacecorps.tech/img/og.jpg?v=0517">
 <meta property="og:image:width" content="1200">
@@ -60,11 +60,11 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SpaceCorps 2027 · Download">
-<meta name="twitter:description" content="A space MMO for macOS, Windows and Linux. Fly for a corporation, hunt aliens with your clan and climb the season ranking.">
+<meta name="twitter:title" content="SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux">
+<meta name="twitter:description" content="Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux.">
 <meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg?v=0517">
 <link rel="preload" as="image" href="img/hero-ship-1190.webp?v=0517" imagesrcset="img/hero-ship-640.webp?v=0517 640w, img/hero-ship-1190.webp?v=0517 1190w" imagesizes="(max-width: 900px) 100vw, (max-width: 1180px) 81vw, 62vw">
-<link rel="stylesheet" href="style.css?v=0517-video">
+<link rel="stylesheet" href="style.css?v=play-20261229">
 <script>
 (function() {
   if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
@@ -182,8 +182,9 @@
     {
       "@type": ["VideoGame", "SoftwareApplication"],
       "@id": "https://play.spacecorps.tech/#game",
+      "sameAs": "https://store.steampowered.com/app/2213580/",
       "name": "SpaceCorps 2027",
-      "description": "A cross-platform space MMO simulator for macOS, Windows and Linux: fly for a corporation, hunt aliens with your clan and climb the season ranking.",
+      "description": "Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux.",
       "url": "https://play.spacecorps.tech/",
       "image": "https://play.spacecorps.tech/img/og.jpg?v=0517",
       "trailer": {
@@ -369,7 +370,7 @@ if (typeof document !== 'undefined') {
 </svg>
 
 <div id="agent-mode-view" style="display: none; padding: 3rem 2rem; max-width: 900px; margin: 0 auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #f0f6fc; line-height: 1.6;">
-  <h1 style="font-size: 2rem; margin-bottom: 1rem; color: #58a6ff;">SpaceCorps 2027 · Agent Operating View</h1>
+  <h2 style="font-size: 2rem; margin-bottom: 1rem; color: #58a6ff;">SpaceCorps 2027 · Agent Operating View</h2>
   <p style="font-size: 1.1rem; color: #8b949e; margin-bottom: 2rem;">
     Dedicated machine-readable surface for autonomous AI agents, tool callers, and headless runners.
   </p>
@@ -440,8 +441,8 @@ if (typeof document !== 'undefined') {
       </picture>
     </div>
     <div class="hero-copy">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Space MMO · Private beta</p>
-      <h1 id="hero-title">SpaceCorps 2027</h1>
+      <p class="eyebrow" data-i18n="hero.eyebrow">Early Access · Play now</p>
+      <h1 id="hero-title">SpaceCorps 2027 <span data-i18n="hero.genre">Free space MMO</span></h1>
       <p class="lede" data-i18n="hero.lede">Fly for a corporation, hunt aliens with your clan and climb the season ranking. A native game for macOS, Windows and Linux.</p>
       <div class="cta">
         <div class="cta-choice">
@@ -460,6 +461,15 @@ if (typeof document !== 'undefined') {
             </span>
           </div>
           <a class="cta-hint cta-link" href="#download" id="dl-other" data-i18n="hero.all-platforms">All downloads</a>
+        </div>
+        <div class="cta-choice">
+          <a class="btn btn-secondary btn-big" id="play-steam" href="https://store.steampowered.com/app/2213580/">
+            <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+            <span class="btn-stack">
+              <span class="btn-label" data-i18n="hero.steam">Play free on Steam</span>
+              <span class="btn-sub">Windows</span>
+            </span>
+          </a>
         </div>
         <div class="cta-choice">
           <a class="btn btn-secondary btn-big" id="play-web" href="https://web.spacecorps.xyz/" target="_blank" rel="noopener">
@@ -482,6 +492,10 @@ if (typeof document !== 'undefined') {
         </div>
       </div>
       <p class="fineprint" id="dl-note" data-i18n="hero.note">Free download. Needs an internet connection: the game plays on the SpaceCorps server.</p>
+      <div class="player-guides">
+        <a class="cta-link" href="/blog/2026-12-06-spacecorps-vs-darkorbit/" data-i18n="hero.darkorbit">Looking for a game like DarkOrbit?</a>
+        <a class="cta-link" href="/blog/2026-12-06-space-mmo-comparison/" data-i18n="hero.compare">Compare space MMOs</a>
+      </div>
     </div>
   </section>
 
