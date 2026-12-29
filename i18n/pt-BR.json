@@ -1,6 +1,6 @@
 {
-  "meta.title": "SpaceCorps 2027 · Download",
-  "meta.description": "Baixe o SpaceCorps 2027, um MMO espacial para macOS, Windows e Linux: voe por uma corporação, cace alienígenas com seu clã e suba no ranking da temporada.",
+  "meta.title": "SpaceCorps 2027 – MMO espacial grátis para Windows, Mac e Linux",
+  "meta.description": "Cace alienígenas com seu clã e dispute temporadas de 30 dias. Jogue grátis no Steam para Windows ou baixe o jogo para Windows, Mac ou Linux.",
 
   "skip": "Pular para o conteúdo",
   "nav.home": "SpaceCorps 2027, voltar ao topo",
@@ -34,7 +34,11 @@
     "other": "{n} pilotos online"
   },
 
-  "hero.eyebrow": "MMO espacial · Beta fechado",
+  "hero.eyebrow": "Acesso antecipado · Jogue agora",
+  "hero.genre": "MMO espacial grátis",
+  "hero.steam": "Jogue grátis no Steam",
+  "hero.darkorbit": "Procurando um jogo como DarkOrbit?",
+  "hero.compare": "Compare MMOs espaciais",
   "hero.lede": "Voe por uma corporação, cace alienígenas com seu clã e suba no ranking da temporada. Um jogo nativo para macOS, Windows e Linux.",
   "hero.download": "Baixar agora",
   "hero.play-web": "Jogar no navegador",

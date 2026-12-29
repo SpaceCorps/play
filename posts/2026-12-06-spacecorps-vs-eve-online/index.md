@@ -8,7 +8,7 @@ card: "Twenty years of sandbox politics against fast fights you can learn tonigh
 series: "compare"
 order: 2
 date: "2026-12-06"
-updated: "2026-12-06"
+updated: "2026-12-29"
 tags: "compare, EVE Online, space MMO"
 image: "img/blog/2026-12-05-nuke.webp"
 image_alt: "The cloud of a N.U.K.E. blast in SpaceCorps 2027: a bright orange cloud fills the view behind a grey ship that is firing lasers at a Bulwark"
@@ -19,6 +19,8 @@ image_alt: "The cloud of a N.U.K.E. blast in SpaceCorps 2027: a bright orange cl
 [EVE Online](https://www.eveonline.com/) is the space MMO most people think of first. CCP Games launched it in May 2003, and it has run ever since as one shared universe where tens of thousands of pilots mine, trade, build, scam and fight, and where alliances of thousands write their own history. SpaceCorps 2027 is a much younger and a much more direct game: you click, you fly, you fight, and a good evening is an hour long.
 
 They are both space MMOs, but they answer different questions. This article helps you see which one is yours. We make SpaceCorps 2027, so read it as a maker's view; we link EVE's own pages so you can check.
+
+If you want a shorter session, [download SpaceCorps for Windows, Mac or Linux](https://play.spacecorps.tech/#download) or [play free on Steam for Windows](https://store.steampowered.com/app/2213580/). The [first-flight guide](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/) shows how to choose a world and start a quest.
 
 ## The short answer
 

@@ -1,6 +1,6 @@
 ---
-title: "SpaceCorps 2027 · Download"
-description: "Download SpaceCorps 2027, a space MMO for macOS, Windows and Linux: fly for a corporation, hunt aliens with your clan and climb the season ranking."
+title: "SpaceCorps 2027 – Free space MMO for Windows, Mac and Linux"
+description: "Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux."
 canonical: "https://play.spacecorps.tech/"
 publisher: "SpaceCorps"
 license: "Proprietary client, Free to play"
@@ -71,7 +71,7 @@ platforms:
 
 # SpaceCorps 2027 · Downloads & System Guide
 
-SpaceCorps 2027 is a multiplayer space action simulator built on the native Space3d engine for macOS, Windows, and Linux. It is a game for computers. An early web version runs in a desktop browser. An Android app is available as an early-access APK that you install yourself (it is not on Google Play); an iOS app is in development and is not available yet. Choose a corporation, customize your starship, coordinate tactical strikes with your clan, hunt alien incursions, and compete for seasonal leaderboards.
+SpaceCorps 2027 is a free space MMO in Early Access. [Play on Steam for Windows](https://store.steampowered.com/app/2213580/) or download a standalone client for Windows, macOS or Linux. An early web version runs in a desktop browser. An Android app is available as an early-access APK that you install yourself (it is not on Google Play); an iOS app is in development and is not available yet. Choose a corporation, customize your starship, coordinate tactical strikes with your clan, hunt alien incursions, and compete for seasonal leaderboards.
 
 - Canonical URL: [https://play.spacecorps.tech/](https://play.spacecorps.tech/)
 - Machine Interface: [llms.txt](https://play.spacecorps.tech/llms.txt) | [llms-full.txt](https://play.spacecorps.tech/llms-full.txt)
