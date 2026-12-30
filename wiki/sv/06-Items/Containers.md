@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Containrar -->
 # Containrar {#containers}
 
 <!-- wiki-search: container; containrar; låda; lootbox; loot box; odds; chanser; sannolikhet; garanti; pity; rulle; öppning; valv; degel; arkiv; burk; ställ; case; crate; drop rate; vault; crucible; archive; canister; rack -->
 
 En **container** är ett förseglat fynd från Mission Control. När du öppnar en drar servern en belöning ur en tabell, och chansen för varje belöning i den tabellen står på den här sidan. Spelets Containrar-sida visar samma tabell.
+
+**Din nivå när du öppnar containern räknas.** Tabellerna visar grundbelöningarna. På högre nivåer får du mer krediter, Thulium och förnödenheter. Vissa lådor ger även material från Deep Void och vissa delar av utrustningen på nivå IV byts ut mot nivå V. På sidan Containrar ser du dina aktuella belöningar. Chanser och garantier är oförändrade. Varje booster varar upp till 4 gånger så länge som det står i tabellen, beroende på din nivå. Från nivå sexton ger sällsynta Dark Matter-belöningar i Provvalv och Provtagningsburk även 1 Void Alloy.
 
 > [!NOTE]
 > **Containrar är slumpmässiga belöningar, och oddsen är publicerade här.** Du förtjänar dem i spelet, och ingen container säljs för sig. Det enda undantaget är Kromaarkivet, som bara innehåller utseenden: Premium ger 5 stycken för varje månad. Premium-dagar som kommer som belöning ger inga. Ingen container kan bytas eller ges bort.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36c421d7b4332a9d -->
+<!-- wiki-i18n source: 7db292efb0101d9b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -452,7 +452,7 @@ Vedi solo le celle che conosci.
 Clicca su una cella nota della mappa: il pannello della cella mostra l’**anteprima** del viaggio, che il server pianifica con il tuo Skylab com’è ora, e **Parti** vi manda lo Skylab. Vola un salto alla volta alla velocità dei suoi motori, arriva nella cella e **vi caccia finché non dai un altro ordine**. **Richiama** lo rimanda al suo porto lungo la via più breve conosciuta.
 
 - **Il percorso** ha il minor numero di salti su celle che conosci e la cui difficoltà il livello del tuo Modulo Difesa consente. Tra percorsi della stessa lunghezza se ne sceglie uno, sempre lo stesso.
-- **L’orologio** è quello del server: l’arrivo è fissato quando lo Skylab parte, e un viaggio prosegue mentre sei disconnesso. Un nuovo ordine **Parti** dato lungo la via ha effetto alla cella successiva: il salto in corso viene finito. **Richiama** fa invertire la rotta allo Skylab dove si trova: torna indietro per la via da cui è venuto ed è di nuovo a casa dopo tanto tempo quanto ha già volato (richiamato 5 minuti dopo la partenza, è di ritorno 5 minuti più tardi, per quanto lungo sia un salto). Uno Skylab che non ha ancora lasciato il suo porto attracca subito, e uno già sulla via del ritorno mantiene il suo arrivo.
+- **L’orologio** è quello del server: l’arrivo è fissato quando lo Skylab parte, e un viaggio prosegue mentre sei disconnesso. Un nuovo ordine **Parti** dato lungo la via ha effetto alla cella successiva: il salto in corso viene finito. **Richiama** fa invertire la rotta allo Skylab dove si trova: torna indietro per la via da cui è venuto ed è di nuovo a casa dopo tanto tempo quanto ha già volato (richiamato 5 minuti dopo la partenza, è di ritorno 5 minuti più tardi, per quanto lungo sia un salto). Uno Skylab che non ha ancora lasciato il suo porto attracca subito, e uno già sulla via del ritorno mantiene il suo arrivo. Un rientro si può annullare: **Annulla il rientro** ritira il richiamo, e lo Skylab prosegue verso la cella a cui era diretto, oppure torna in quella in cui stava.
 - **Cosa ferma un ordine**: nessun Modulo Motori, o uno spento o in potenziamento; nessun motore montato; energia insufficiente; uno Skylab distrutto; la cella in cui si trova già; una cella che non conosci; una cella troppo difficile per il tuo Modulo Difesa; nessun percorso noto.
 - **In viaggio**, i quattro moduli della Spedizione non si possono accendere né spegnere, il Modulo Motori non si può potenziare e nulla si può montare o togliere. Lungo la via incontra gli alieni delle celle che attraversa a metà del ritmo che avrebbe se vi restasse.
 - **Messaggi**: un messaggio ti dice quando lo Skylab arriva, quando viene distrutto o riparato e quando la sua baia è piena, e tutti e quattro hanno anche un suono discreto tutto loro.

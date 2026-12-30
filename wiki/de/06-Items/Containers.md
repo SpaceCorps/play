@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Container -->
 # Container {#containers}
 
 <!-- wiki-search: container; behälter; case; cases; crate; lootbox; loot box; kiste; chancen; wahrscheinlichkeit; drop rate; garantie; pity; walze; öffnung; tresor; tiegel; archiv; kanister; gestell -->
 
 Ein **Container** ist ein versiegelter Fund von Mission Control. Wenn du einen öffnest, zieht der Server eine Belohnung aus einer Tabelle, und die Chance jeder Belohnung dieser Tabelle steht auf dieser Seite. Die Container-Seite des Spiels zeigt dieselbe Tabelle.
+
+**Deine Stufe beim Öffnen zählt.** Die Tabellen zeigen die Grundbelohnungen. Mit steigender Stufe erhältst du mehr Credits, Thulium und Vorräte. Manche Kisten enthalten zusätzlich Materialien aus dem Deep Void und einige Ausrüstungsteile der Stufe IV steigen auf Stufe V. Deine aktuellen Belohnungen siehst du auf der Containerseite. Chancen und Garantien bleiben gleich. Auch die Dauer jedes Boosters steigt mit deiner Stufe auf bis zum Vierfachen der angegebenen Zeit. Ab Stufe sechzehn enthalten seltene Dark-Matter-Belohnungen im Probentresor und Vermessungskanister zusätzlich 1 Void Alloy.
 
 > [!NOTE]
 > **Container sind Zufallsbelohnungen, und die Chancen sind hier veröffentlicht.** Du verdienst sie im Spiel, und kein Container wird einzeln verkauft. Die einzige Ausnahme ist das Chroma-Archiv, das nur Looks enthält: Premium bringt 5 davon mit jedem Monat. Premium-Tage, die als Belohnung kommen, bringen keine. Kein Container kann getauscht oder verschenkt werden.

@@ -207,27 +207,23 @@ if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
     </p>
     <div class="notes">
     <!-- patchnotes:list -->
-    <article class="card note" id="v0.5.24" aria-labelledby="v0.5.24-title">
+    <article class="card note" id="v0.5.25" aria-labelledby="v0.5.25-title">
       <header class="note-head">
-        <h2 class="note-title" id="v0.5.24-title">0.5.24 <span class="note-badge" data-i18n="patchnotes.latest">Latest</span></h2>
-        <p class="note-meta"><time datetime="2026-12-28" data-date>28 December 2026</time> <span aria-hidden="true">·</span> <a href="https://github.com/SpaceCorps/play/releases/tag/v0.5.24">GitHub</a></p>
+        <h2 class="note-title" id="v0.5.25-title">0.5.25 <span class="note-badge" data-i18n="patchnotes.latest">Latest</span></h2>
+        <p class="note-meta"><time datetime="2026-12-30" data-date>30 December 2026</time> <span aria-hidden="true">·</span> <a href="https://github.com/SpaceCorps/play/releases/tag/v0.5.25">GitHub</a></p>
       </header>
-      <p class="note-lead" lang="en">SpaceCorps 2027 0.5.24 rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes, sends a volley's rockets out one after another and lets three pilots call a Clan Warden. The three Deep Void bosses take twice as long to come back.</p>
+      <p class="note-lead" lang="en">SpaceCorps 2027 0.5.25 makes containers pay more at higher pilot levels and lets you call off your Skylab's flight home. It also fixes flickering clouds and a flickering "Miss", and removes the Ctrl+Enter shortcut.</p>
       <div class="note-body" lang="en">
-        <h3>Auto-crafts looks like Crafting</h3>
-        <ul><li>The Auto-crafts tab in Assembly now shows recipes as cards with pictures, the same way Crafting does.</li><li>Pick <strong>Automate</strong> on a recipe to set when it is crafted: the item to watch, the stock to keep, batches per run and what to hold back.</li><li>Your standing orders are cards of their own, each saying what it is waiting for.</li><li>You can always go back.</li></ul>
-        <h3>A missed laser shot no longer flies past the target</h3>
-        <ul><li>A shot that misses now stops at the edge of the target and glances off, with "Miss" beside the target.</li><li>Before, every miss was drawn passing on the left of the target, well clear of it.</li><li>How often you miss is unchanged.</li></ul>
-        <h3>Medium and Low graphics no longer draw the new map backgrounds</h3>
-        <ul><li>On Medium and Low, maps show the backgrounds they had before 0.5.22: the nebula, a still planet and the earlier sky. Cloud layers, painted landmarks, turning planets and the newer sky pictures are not drawn or loaded.</li><li>High and Ultra look as before.</li><li>Change it under Settings › Graphics. It takes effect at once, also in flight. Going back to High, the planet and clouds take a few seconds to load.</li><li><strong>Auto</strong> picks Medium on integrated and Apple graphics, so those computers now show the simpler backgrounds. Apple's Pro, Max and Ultra chips get High.</li><li>Phones always run on Low, so they show the simpler backgrounds too.</li><li>For the painted skies on a computer, set Detail to High.</li></ul>
-        <h3>Rocket volleys leave one after another</h3>
-        <ul><li>In Volley, a Rocket Launcher II to V now fires its rockets 0.1 seconds apart. Until now they all left at the same moment, on top of each other.</li><li>Rapid, the built-in launcher and all reload times are unchanged. The reload still counts from your key press.</li><li>Each rocket comes off your stack as it leaves. If you are destroyed, dock or change maps before all have left, the rest are not fired.</li></ul>
-        <h3>Clan Wardens need three pilots</h3>
-        <ul><li>A level Warden can be called, and arms, with 3 clan pilots outside the safe zones on its map, not 5.</li><li>The Warden is as strong as before: it fights as it would against 5.</li></ul>
-        <h3>Deep Void bosses come back half as often</h3>
-        <ul><li><strong>The Leviathan:</strong> 1 hour after its death, not 30 minutes.</li><li><strong>The Drowned Flagship:</strong> 1 hour, not 30 minutes.</li><li><strong>The Listener:</strong> 2 hours, not 1 hour.</li><li>A boss that is already waiting when the update arrives keeps its old return time. The new time counts from its next death.</li></ul>
-        <h3>Skylab 2</h3>
-        <ul><li>Skylab 2 is closed while we rebuild it.</li></ul>
+        <h3>Containers pay more at higher pilot levels</h3>
+        <ul><li>What you get now grows with your pilot level at the moment you open a container. Level 1 gets the same amounts as before, and level 21, the highest, gets the most.</li><li>Credits and Thulium grow up to 20 times. At level 21 the 12,000,000 Credits jackpot pays 240,000,000, and a 50,000 Thulium jackpot 1,000,000.</li><li>Ammunition, rockets, EMP charges, walls, ores and materials grow up to 4 times.</li><li>Boosters from containers run up to 4 times as long. At level 21 the Full spectrum prize gives eight boosters for 16 hours each. How strong a booster is stays the same.</li><li>The growth is slow at first and fastest near level 21. At level 11, Credits and Thulium are 5.75 times the listed amount, and supplies and booster time 1.75 times. At level 16 they are about 11.7 and 2.7 times.</li><li>From level 12, three Epic prizes also give Deep Void materials: the Specimen Vault's Dark Matter cache adds Void Alloy, the Survey Canister's Dark Matter cache adds Lurker Fangs, and its Dark Matter Plates add Shade Masks. You get 1 Void Alloy or Shade Mask at level 12, 2 from level 16 and 3 from level 20. Lurker Fangs come in double those numbers.</li><li>From level 16, the Rare Dark Matter prizes in the Specimen Vault and Survey Canister also give 1 Void Alloy.</li><li>From level 16, the Mythical amp prizes in the Specimen Vault and Foundry Crucible give a tier V amp instead of tier IV. From level 19, the Foundry Crucible's Mythical shield cell or thruster is tier V too.</li><li>Odds and guarantees are unchanged. So are ships, looks, all other equipment, Premium vouchers, salvage Thulium and the Chroma Archive.</li><li>The Containers page shows what you get at your level. Containers you already have pay at your level when you open them.</li></ul>
+        <h3>Skylab: cancel the flight home</h3>
+        <ul><li>While your Skylab is flying home you can now press Cancel flight home: it goes back to what it was doing before you sent it home. A flight sent home before this update goes back to the cell it was sent home from.</li></ul>
+        <h3>Ctrl+Enter no longer presses buttons</h3>
+        <ul><li>Ctrl+Enter (Cmd+Enter on a Mac) no longer presses any button, so it can no longer send your Skylab home or confirm a dialog by mistake; click the button, or use Enter as before.</li></ul>
+        <h3>Early Access on the start screen</h3>
+        <ul><li>The start screen now says Early Access in every version of the game, and its Discord button reads "Join our Discord". Until now the download from our site still said "Private Beta".</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>On High and Ultra, the clouds below your ship no longer flicker while you fly or just after you stop, which showed most on large maps like DS-4.</li><li>When a shot misses you, the word "Miss" no longer flickers from one side of your ship to the other. It shows on the right, unless a panel or the edge of the screen is in the way.</li></ul>
         <h3>If you already play</h3>
         <ul><li>Restart the game to update: server and game change together.</li></ul>
       </div>
@@ -235,7 +231,11 @@ if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
     <section class="card note-index" aria-labelledby="note-index-title">
       <h2 id="note-index-title" data-i18n="patchnotes.all">All patch notes</h2>
       <ul class="note-index-list">
-        <li><a class="note-row" href="#v0.5.24"><span class="note-v">0.5.24</span><time class="note-d" datetime="2026-12-28" data-date>28 December 2026</time><span class="note-s" lang="en">Rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes…</span></a></li>
+        <li><a class="note-row" href="#v0.5.25"><span class="note-v">0.5.25</span><time class="note-d" datetime="2026-12-30" data-date>30 December 2026</time><span class="note-s" lang="en">Makes containers pay more at higher pilot levels and lets you call off your Skylab's flight home.</span></a></li>
+        <li><details id="v0.5.24">
+          <summary><span class="note-v">0.5.24</span><time class="note-d" datetime="2026-12-28" data-date>28 December 2026</time><span class="note-s" lang="en">Rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes…</span></summary>
+          <div class="note-old-body"><a href="patchnotes-v0.5.24.html" data-i18n="patchnotes.more" data-i18n-args='{"version": "0.5.24"}'>Everything new in 0.5.24</a></div>
+        </details></li>
         <li><details id="v0.5.23">
           <summary><span class="note-v">0.5.23</span><time class="note-d" datetime="2026-12-28" data-date>28 December 2026</time><span class="note-s" lang="en">Gives every ship and alien a more detailed model and DV-1 a new look, where the three bosses now come back much sooner.</span></summary>
           <div class="note-old-body"><a href="patchnotes-v0.5.23.html" data-i18n="patchnotes.more" data-i18n-args='{"version": "0.5.23"}'>Everything new in 0.5.23</a></div>

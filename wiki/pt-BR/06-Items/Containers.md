@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Contêineres -->
 # Contêineres {#containers}
 
 <!-- wiki-search: contêiner; contêineres; caixa; lootbox; loot box; chances; probabilidades; garantia; pity; carretel; abertura; cofre; cadinho; arquivo; cápsula; estante; container; case; crate; odds; drop rate; vault; crucible; archive; canister; rack -->
 
 Um **contêiner** é um achado lacrado da Mission Control. Quando você abre um, o servidor sorteia um prêmio de uma tabela, e a chance de cada prêmio dessa tabela está impressa nesta página. A página Contêineres do jogo mostra a mesma tabela.
+
+**O que conta é seu nível ao abrir o contêiner.** As tabelas mostram as recompensas básicas. Ao subir de nível, você recebe mais créditos, Thulium e suprimentos. Algumas caixas também dão materiais do Deep Void e certos equipamentos de nível IV passam para o nível V. Confira suas recompensas atuais na página de contêineres. As chances e as garantias não mudam. A duração de cada impulsionador aumenta com o nível e pode chegar a 4 vezes o tempo indicado. A partir do nível dezesseis, os prêmios raros de Dark Matter do Cofre de Espécimes e da Cápsula de Sondagem também incluem 1 Void Alloy.
 
 > [!NOTE]
 > **Contêineres são recompensas aleatórias, e as chances são publicadas aqui.** Você os conquista no jogo, e nenhum contêiner é vendido sozinho. A única exceção é o Arquivo Cromático, que só contém visuais: O Premium traz 5 deles a cada mês. Dias de Premium que chegam como recompensa não trazem nenhum. Nenhum contêiner pode ser trocado ou dado.

@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Contenedores -->
 # Contenedores {#containers}
 
 <!-- wiki-search: contenedor; contenedores; caja; cajas; lootbox; caja de botín; probabilidades; porcentajes; garantía; pity; ruleta; apertura; bóveda; crisol; archivo; cilindro; gradilla; container; case; crate; odds; drop rate; vault; crucible; archive; canister; rack -->
 
 Un **contenedor** es un hallazgo sellado de Mission Control. Cuando abres uno, el servidor saca un premio de una tabla, y la probabilidad de cada premio de esa tabla está impresa en esta página. La página Contenedores del juego muestra la misma tabla.
+
+**Cuenta tu nivel al abrir el contenedor.** Las tablas muestran las recompensas básicas. Al subir de nivel recibes más créditos, Thulium y suministros. Algunos alijos también dan materiales del Deep Void y algunas piezas de nivel IV pasan a nivel V. Consulta tus recompensas actuales en la página de contenedores. Las probabilidades y las garantías no cambian. Cada potenciador dura hasta 4 veces el tiempo indicado según tu nivel. A partir del nivel dieciséis, los premios de Dark Matter de grado raro de la Bóveda de especímenes y del Cilindro de sondeo incluyen 1 Void Alloy adicional.
 
 > [!NOTE]
 > **Los contenedores son recompensas aleatorias, y las probabilidades se publican aquí.** Se ganan en el juego, y ningún contenedor se vende por separado. La única excepción es el Archivo cromático, que solo contiene aspectos: Premium trae 5 de ellos con cada mes. Los días de Premium que llegan como recompensa no traen ninguno. Ningún contenedor se puede intercambiar ni regalar.

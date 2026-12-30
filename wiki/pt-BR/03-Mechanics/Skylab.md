@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36c421d7b4332a9d -->
+<!-- wiki-i18n source: 7db292efb0101d9b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -452,7 +452,7 @@ Você só vê as células que conhece.
 Clique em uma célula conhecida do mapa: o painel da célula mostra a **prévia** da viagem, que o servidor planeja com o seu Skylab como ele está agora, e **Partir** envia o Skylab para lá. Ele voa um salto de cada vez na velocidade dos motores, chega à célula e **caça ali até você dar outra ordem**. **Chamar de volta** o envia ao porto dele pelo caminho conhecido mais curto.
 
 - **A rota** tem o menor número de saltos por células que você conhece e cuja dificuldade o nível do seu Módulo de defesa permite. Entre rotas do mesmo tamanho uma é escolhida, sempre a mesma.
-- **O relógio** é o do servidor: a chegada é fixada quando o Skylab sai, e uma viagem continua enquanto você está desconectado. Uma ordem nova de **Partir** dada no caminho vale a partir da célula seguinte: o salto em curso é terminado. **Chamar de volta** faz o Skylab dar meia-volta onde está: ele retorna pelo caminho por onde veio e está de volta em casa depois do mesmo tempo que já voou (chamado de volta 5 minutos depois de sair, ele volta 5 minutos mais tarde, não importa quanto dure um salto). Um Skylab que ainda não saiu do porto atraca na hora, e um que já está a caminho de casa mantém a sua chegada.
+- **O relógio** é o do servidor: a chegada é fixada quando o Skylab sai, e uma viagem continua enquanto você está desconectado. Uma ordem nova de **Partir** dada no caminho vale a partir da célula seguinte: o salto em curso é terminado. **Chamar de volta** faz o Skylab dar meia-volta onde está: ele retorna pelo caminho por onde veio e está de volta em casa depois do mesmo tempo que já voou (chamado de volta 5 minutos depois de sair, ele volta 5 minutos mais tarde, não importa quanto dure um salto). Um Skylab que ainda não saiu do porto atraca na hora, e um que já está a caminho de casa mantém a sua chegada. Um retorno pode ser cancelado: **Cancelar o retorno** desfaz a chamada, e o Skylab segue para a célula aonde ia ou volta para aquela em que estava.
 - **O que barra uma ordem**: nenhum Módulo de motores, ou um desligado ou em melhoria; nenhum motor montado; energia insuficiente; um Skylab destruído; a célula em que ele já está; uma célula que você não conhece; uma célula difícil demais para o seu Módulo de defesa; nenhuma rota conhecida.
 - **Em viagem**, os quatro módulos da Expedição não podem ser ligados nem desligados, o Módulo de motores não pode ser melhorado e nada pode ser montado ou retirado. No caminho ele encontra os alienígenas das células por onde passa na metade do ritmo que teria se ficasse lá.
 - **Avisos**: uma mensagem diz quando o Skylab chega, quando é destruído ou reparado e quando a baía dele enche, e as quatro vêm com um som discreto só delas.

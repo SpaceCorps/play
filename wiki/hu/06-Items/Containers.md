@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Konténerek -->
 # Konténerek {#containers}
 
 <!-- wiki-search: konténer; konténerek; láda; lootbox; loot box; esélyek; esély; valószínűség; garancia; pity; görgetés; nyitás; trezor; tégely; archívum; tartály; állvány; container; case; crate; odds; drop rate; vault; crucible; archive; canister; rack -->
 
 A **konténer** a Mission Control lezárt lelete. Amikor megnyitsz egyet, a szerver egy jutalmat húz egy táblából, és a tábla minden jutalmának esélye ezen az oldalon áll. A játék Konténerek oldala ugyanezt a táblát mutatja.
+
+**A kinyitáskor elért szinted számít.** A táblázatok az alapjutalmakat mutatják. Magasabb szinten több kreditet, Thuliumot és készletet kapsz. Egyes ládákban a Deep Void anyagait is megtalálod, és bizonyos IV. szintű felszerelések helyett V. szintűeket kaphatsz. Az aktuális jutalmakat a konténerek oldalán látod. Az esélyek és a garanciák nem változnak. A szinteddel minden gyorsító időtartama is nő, akár a megadott idő négyszeresére. A tizenhatodik szinttől a Mintatrezor és a Felmérő tartály ritka Dark Matter jutalmai mellé 1 Void Alloy is jár.
 
 > [!NOTE]
 > **A konténerek véletlenszerű jutalmak, és az esélyek itt közzé vannak téve.** A játékban szerzed őket, és egyetlen konténert sem árulnak külön. Az egyetlen kivétel a Króma-archívum, amely csak kinézeteket tartalmaz: minden hónapnyi Prémiumhoz 5 jár belőle. A jutalomként kapott Prémium-napokhoz egy sem jár. Konténert nem lehet cserélni vagy elajándékozni.

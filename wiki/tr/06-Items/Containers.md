@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Konteynerler -->
 # Konteynerler {#containers}
 
 <!-- wiki-search: konteyner; konteynerler; sandık; kutu; lootbox; loot box; şanslar; olasılık; garanti; pity; makara; açılış; kasa; pota; arşiv; silindir; raf; container; case; crate; odds; drop rate; vault; crucible; archive; canister; rack -->
 
 Bir **konteyner**, Mission Control’ün mühürlü bir buluntusudur. Birini açtığında sunucu bir tablodan bir ödül çeker ve o tablodaki her ödülün şansı bu sayfada yazılıdır. Oyunun Konteynerler sayfası aynı tabloyu gösterir.
+
+**Konteyneri açtığın andaki seviyen geçerlidir.** Tablolar temel ödülleri gösterir. Seviye atladıkça daha fazla kredi, Thulium ve malzeme alırsın. Bazı sandıklar ayrıca Deep Void malzemeleri verir ve bazı IV. kademe ekipmanlar V. kademeye yükselir. Güncel ödüllerini konteynerler sayfasında görebilirsin. Olasılıklar ve garantiler değişmez. Seviyen yükseldikçe her güçlendiricinin süresi belirtilen sürenin 4 katına kadar çıkar. On altıncı seviyeden itibaren Numune Kasası ve Keşif Silindiri içindeki Nadir sınıfı Dark Matter ödülleri ayrıca 1 Void Alloy verir.
 
 > [!NOTE]
 > **Konteynerler rastgele ödüllerdir ve şanslar burada yayımlanır.** Onları oyunda kazanırsın ve hiçbir konteyner tek başına satılmaz. Tek istisna yalnızca görünüm içeren Kroma Arşivi’dir: Premium her ay 5 tanesini getirir. Ödül olarak gelen Premium günleri hiç getirmez. Hiçbir konteyner takas edilemez ya da hediye edilemez.

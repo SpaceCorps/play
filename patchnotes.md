@@ -16,50 +16,38 @@ The full text of a release (updating, platforms, first launch, known issues, che
 ---
 
 <!-- patchnotes:list -->
-## 0.5.24 · 2026-12-28
+## 0.5.25 · 2026-12-30
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.24)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.25)
 
-SpaceCorps 2027 0.5.24 rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes, sends a volley's rockets out one after another and lets three pilots call a Clan Warden. The three Deep Void bosses take twice as long to come back.
+SpaceCorps 2027 0.5.25 makes containers pay more at higher pilot levels and lets you call off your Skylab's flight home. It also fixes flickering clouds and a flickering "Miss", and removes the Ctrl+Enter shortcut.
 
 ### What's new
 
-**Auto-crafts looks like Crafting**
-- The Auto-crafts tab in Assembly now shows recipes as cards with pictures, the same way Crafting does.
-- Pick **Automate** on a recipe to set when it is crafted: the item to watch, the stock to keep, batches per run and what to hold back.
-- Your standing orders are cards of their own, each saying what it is waiting for.
-- You can always go back.
+**Containers pay more at higher pilot levels**
+- What you get now grows with your pilot level at the moment you open a container. Level 1 gets the same amounts as before, and level 21, the highest, gets the most.
+- Credits and Thulium grow up to 20 times. At level 21 the 12,000,000 Credits jackpot pays 240,000,000, and a 50,000 Thulium jackpot 1,000,000.
+- Ammunition, rockets, EMP charges, walls, ores and materials grow up to 4 times.
+- Boosters from containers run up to 4 times as long. At level 21 the Full spectrum prize gives eight boosters for 16 hours each. How strong a booster is stays the same.
+- The growth is slow at first and fastest near level 21. At level 11, Credits and Thulium are 5.75 times the listed amount, and supplies and booster time 1.75 times. At level 16 they are about 11.7 and 2.7 times.
+- From level 12, three Epic prizes also give Deep Void materials: the Specimen Vault's Dark Matter cache adds Void Alloy, the Survey Canister's Dark Matter cache adds Lurker Fangs, and its Dark Matter Plates add Shade Masks. You get 1 Void Alloy or Shade Mask at level 12, 2 from level 16 and 3 from level 20. Lurker Fangs come in double those numbers.
+- From level 16, the Rare Dark Matter prizes in the Specimen Vault and Survey Canister also give 1 Void Alloy.
+- From level 16, the Mythical amp prizes in the Specimen Vault and Foundry Crucible give a tier V amp instead of tier IV. From level 19, the Foundry Crucible's Mythical shield cell or thruster is tier V too.
+- Odds and guarantees are unchanged. So are ships, looks, all other equipment, Premium vouchers, salvage Thulium and the Chroma Archive.
+- The Containers page shows what you get at your level. Containers you already have pay at your level when you open them.
 
-**A missed laser shot no longer flies past the target**
-- A shot that misses now stops at the edge of the target and glances off, with "Miss" beside the target.
-- Before, every miss was drawn passing on the left of the target, well clear of it.
-- How often you miss is unchanged.
+**Skylab: cancel the flight home**
+- While your Skylab is flying home you can now press Cancel flight home: it goes back to what it was doing before you sent it home. A flight sent home before this update goes back to the cell it was sent home from.
 
-**Medium and Low graphics no longer draw the new map backgrounds**
-- On Medium and Low, maps show the backgrounds they had before 0.5.22: the nebula, a still planet and the earlier sky. Cloud layers, painted landmarks, turning planets and the newer sky pictures are not drawn or loaded.
-- High and Ultra look as before.
-- Change it under Settings › Graphics. It takes effect at once, also in flight. Going back to High, the planet and clouds take a few seconds to load.
-- **Auto** picks Medium on integrated and Apple graphics, so those computers now show the simpler backgrounds. Apple's Pro, Max and Ultra chips get High.
-- Phones always run on Low, so they show the simpler backgrounds too.
-- For the painted skies on a computer, set Detail to High.
+**Ctrl+Enter no longer presses buttons**
+- Ctrl+Enter (Cmd+Enter on a Mac) no longer presses any button, so it can no longer send your Skylab home or confirm a dialog by mistake; click the button, or use Enter as before.
 
-**Rocket volleys leave one after another**
-- In Volley, a Rocket Launcher II to V now fires its rockets 0.1 seconds apart. Until now they all left at the same moment, on top of each other.
-- Rapid, the built-in launcher and all reload times are unchanged. The reload still counts from your key press.
-- Each rocket comes off your stack as it leaves. If you are destroyed, dock or change maps before all have left, the rest are not fired.
+**Early Access on the start screen**
+- The start screen now says Early Access in every version of the game, and its Discord button reads "Join our Discord". Until now the download from our site still said "Private Beta".
 
-**Clan Wardens need three pilots**
-- A level Warden can be called, and arms, with 3 clan pilots outside the safe zones on its map, not 5.
-- The Warden is as strong as before: it fights as it would against 5.
-
-**Deep Void bosses come back half as often**
-- **The Leviathan:** 1 hour after its death, not 30 minutes.
-- **The Drowned Flagship:** 1 hour, not 30 minutes.
-- **The Listener:** 2 hours, not 1 hour.
-- A boss that is already waiting when the update arrives keeps its old return time. The new time counts from its next death.
-
-**Skylab 2**
-- Skylab 2 is closed while we rebuild it.
+**Fixed**
+- On High and Ultra, the clouds below your ship no longer flicker while you fly or just after you stop, which showed most on large maps like DS-4.
+- When a shot misses you, the word "Miss" no longer flickers from one side of your ship to the other. It shows on the right, unless a panel or the edge of the screen is in the way.
 
 **If you already play**
 - Restart the game to update: server and game change together.
@@ -68,6 +56,7 @@ SpaceCorps 2027 0.5.24 rebuilds the Auto-crafts screen, makes Medium and Low gra
 
 Each line links the full notes of that release as Markdown (patchnotes/v<version>.md); its HTML page is patchnotes-v<version>.html.
 
+- [0.5.25](https://play.spacecorps.tech/patchnotes/v0.5.25.md) · 2026-12-30 · Makes containers pay more at higher pilot levels and lets you call off your Skylab's flight home.
 - [0.5.24](https://play.spacecorps.tech/patchnotes/v0.5.24.md) · 2026-12-28 · Rebuilds the Auto-crafts screen, makes Medium and Low graphics lighter, shows where a missed laser shot goes…
 - [0.5.23](https://play.spacecorps.tech/patchnotes/v0.5.23.md) · 2026-12-28 · Gives every ship and alien a more detailed model and DV-1 a new look, where the three bosses now come back much sooner.
 - [0.5.22](https://play.spacecorps.tech/patchnotes/v0.5.22.md) · 2026-12-26 · Gives all 18 maps a new, moving sky.

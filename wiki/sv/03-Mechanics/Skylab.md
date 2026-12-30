@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36c421d7b4332a9d -->
+<!-- wiki-i18n source: 7db292efb0101d9b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -452,7 +452,7 @@ Du ser bara de celler du känner till.
 Klicka på en känd cell på kartan: cellens panel visar resans **förhandsvisning**, som servern planerar med ditt Skylab som det är nu, och **Avgå** skickar Skylab dit. Det flyger ett hopp i taget med sina motorers fart, kommer fram till cellen och **jagar där tills du ger en ny order**. **Kalla tillbaka** skickar hem det till hamnen längs den kortaste kända vägen.
 
 - **Rutten** har så få hopp som möjligt över celler du känner till och vars svårighet din Försvarsmoduls nivå tillåter. Bland rutter av samma längd väljs en, alltid samma.
-- **Klockan** är serverns: ankomsten är bestämd när Skylab startar, och en resa fortsätter medan du är utloggad. En ny **Avgå**-order som ges på vägen gäller från nästa cell: hoppet som pågår flygs färdigt. **Kalla tillbaka** vänder Skylab där det är: det flyger tillbaka samma väg det kom och är hemma igen efter lika lång tid som det redan har flugit (kallas det tillbaka 5 minuter efter avgången är det tillbaka 5 minuter senare, hur långt ett hopp än är). Ett Skylab som inte har lämnat hamnen än dockar direkt, och ett som redan är på väg hem behåller sin ankomst.
+- **Klockan** är serverns: ankomsten är bestämd när Skylab startar, och en resa fortsätter medan du är utloggad. En ny **Avgå**-order som ges på vägen gäller från nästa cell: hoppet som pågår flygs färdigt. **Kalla tillbaka** vänder Skylab där det är: det flyger tillbaka samma väg det kom och är hemma igen efter lika lång tid som det redan har flugit (kallas det tillbaka 5 minuter efter avgången är det tillbaka 5 minuter senare, hur långt ett hopp än är). Ett Skylab som inte har lämnat hamnen än dockar direkt, och ett som redan är på väg hem behåller sin ankomst. En hemresa går att avbryta: **Avbryt hemresan** tar tillbaka återkallelsen, och Skylab fortsätter till den cell det var på väg till eller flyger tillbaka till den det stod i.
 - **Vad som stoppar en order**: ingen Motormodul, eller en som är avstängd eller under uppgradering; ingen motor monterad; för lite energi; ett förstört Skylab; cellen det redan är i; en cell du inte känner till; en cell som är för svår för din Försvarsmodul; ingen känd rutt.
 - **På väg** går de fyra expeditionsmodulerna inte att slå på eller av, Motormodulen går inte att uppgradera och ingenting går att montera eller ta ut. På vägen möter det utomjordingarna i cellerna det passerar i halva den takt det skulle ha om det stannade där.
 - **Meddelanden**: ett meddelande säger till när Skylab kommer fram, när det förstörs eller repareras och när lagret är fullt, och alla fyra får dessutom ett eget lågmält ljud.

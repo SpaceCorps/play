@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: 容器 -->
 # 容器 {#containers}
 
 <!-- wiki-search: 容器; container; containers; case; crate; lootbox; loot box; 盲盒; 概率; 爆率; 保底; pity; 转轮; 开启; 标本库; 铸造坩埚; 档案库; 勘测罐; 试剂架; odds; drop rate; vault; crucible; archive; canister; rack -->
 
 **容器**是来自 Mission Control 的密封发现物。你开启一个容器时，服务器会从一张表中抽取一个奖励，这张表里每个奖励的概率都印在本页上。游戏中的容器页面显示的是同一张表。
+
+**奖励取决于开启时的等级。** 表中列出的是基础奖励。等级越高，获得的信用点、Thulium 和补给就越多。部分奖励还会额外提供 Deep Void 材料，部分 IV 阶装备会升级为 V 阶。你可以在容器页面查看当前奖励。概率和保底规则保持不变。 每个增益的持续时间随等级提升，最长可达表中时长的4倍。从十六级起，标本库 和 勘测罐 的稀有品质 Dark Matter 奖励还会额外提供1个 Void Alloy。
 
 > [!NOTE]
 > **容器是随机奖励，概率在这里公布。** 你在游戏中获得它们，没有任何容器是单独出售的。唯一的例外是只含外观的色彩档案库：高级会员每个月附带 5 个。作为奖励获得的高级会员天数不附带。任何容器都不能交易或赠送。

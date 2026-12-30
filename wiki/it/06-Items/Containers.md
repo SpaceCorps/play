@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Contenitori -->
 # Contenitori {#containers}
 
 <!-- wiki-search: contenitore; contenitori; cassa; lootbox; loot box; probabilità; percentuali; garanzia; pity; ruota; apertura; caveau; crogiolo; archivio; cilindro; rack; container; case; crate; odds; drop rate; vault; crucible; archive; canister -->
 
 Un **contenitore** è un ritrovamento sigillato di Mission Control. Quando ne apri uno, il server estrae un premio da una tabella, e la probabilità di ogni premio di quella tabella è stampata in questa pagina. La pagina Contenitori del gioco mostra la stessa tabella.
+
+**Conta il tuo livello all’apertura.** Le tabelle mostrano le ricompense di base. Salendo di livello ottieni più crediti, Thulium e rifornimenti. Alcune casse danno anche materiali del Deep Void e alcuni equipaggiamenti di grado IV passano al grado V. La pagina dei contenitori mostra le tue ricompense attuali. Probabilità e garanzie restano invariate. Ogni potenziamento dura fino a 4 volte il tempo indicato in base al tuo livello. Dal livello sedici, le ricompense rare di Dark Matter del Caveau dei campioni e del Cilindro di rilevamento includono anche 1 Void Alloy.
 
 > [!NOTE]
 > **I contenitori sono ricompense casuali, e le probabilità sono pubblicate qui.** Si guadagnano nel gioco e nessun contenitore viene venduto da solo. L’unica eccezione è l’Archivio cromatico, che contiene solo look: Premium ne porta 5 ogni mese. I giorni di Premium che arrivano come ricompensa non ne portano. Nessun contenitore può essere scambiato o regalato.

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36c421d7b4332a9d -->
+<!-- wiki-i18n source: 7db292efb0101d9b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -452,7 +452,7 @@ Yalnızca bildiğin hücreleri görürsün.
 Haritada bilinen bir hücreye tıkla: hücrenin paneli, sunucunun Skylab’ının şu anki haliyle planladığı seferin **önizlemesini** gösterir ve **Yola çık** Skylab’ı oraya gönderir. Motorlarının hızıyla her defasında bir sıçrama uçar, hücreye varır ve **sen başka bir emir verene kadar orada avlanır**. **Geri çağır** onu bilinen en kısa yoldan eve, limanına gönderir.
 
 - **Rota**, Savunma Modülü’nün seviyesinin izin verdiği zorlukta, bildiğin hücreler üzerinden en az sıçramalı yoldur. Aynı uzunluktaki rotalar arasından hep aynısı seçilir.
-- **Saat** sunucununkidir: varış, Skylab yola çıkarken sabitlenir ve sefer sen çıkış yapmışken de sürer. Yolda verilen yeni bir **Yola çık** emri bir sonraki hücrede geçerli olur: içinde bulunduğu sıçrama tamamlanır. **Geri çağır**, Skylab’ı bulunduğu yerde geri döndürür: geldiği yoldan geri uçar ve şimdiye kadar uçtuğu kadar süre sonra evdedir (yola çıkışından 5 dakika sonra geri çağırırsan, bir sıçrama ne kadar uzun olursa olsun 5 dakika sonra döner). Limanından henüz ayrılmamış bir Skylab hemen yanaşır, zaten eve dönmekte olanın varışı değişmez.
+- **Saat** sunucununkidir: varış, Skylab yola çıkarken sabitlenir ve sefer sen çıkış yapmışken de sürer. Yolda verilen yeni bir **Yola çık** emri bir sonraki hücrede geçerli olur: içinde bulunduğu sıçrama tamamlanır. **Geri çağır**, Skylab’ı bulunduğu yerde geri döndürür: geldiği yoldan geri uçar ve şimdiye kadar uçtuğu kadar süre sonra evdedir (yola çıkışından 5 dakika sonra geri çağırırsan, bir sıçrama ne kadar uzun olursa olsun 5 dakika sonra döner). Limanından henüz ayrılmamış bir Skylab hemen yanaşır, zaten eve dönmekte olanın varışı değişmez. Eve dönüş iptal edilebilir: **Eve dönüşü iptal et** geri çağırmayı geri alır ve Skylab gitmekte olduğu hücreye devam eder ya da durduğu hücreye geri döner.
 - **Bir emri ne engeller**: Motor Modülü’nün olmaması ya da kapalı veya yükseltiliyor olması; takılı motor olmaması; yetersiz güç; yok edilmiş bir Skylab; zaten içinde bulunduğu hücre; bilmediğin bir hücre; Savunma Modülü için fazla zor bir hücre; bilinen bir rota olmaması.
 - **Yoldayken** Sefer’in dört modülü açılıp kapatılamaz, Motor Modülü yükseltilemez ve hiçbir şey takılamaz veya çıkarılamaz. Yolda, geçtiği hücrelerin uzaylılarıyla, orada kalsa karşılaşacağı oranın yarısında karşılaşır.
 - **Haber verilir**: Skylab vardığında, yok edildiğinde veya onarıldığında ve Bölmesi dolduğunda bir mesaj seni bilgilendirir; dördüne de kendi hafif sesleri eşlik eder.

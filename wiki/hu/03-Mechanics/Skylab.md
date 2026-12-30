@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 36c421d7b4332a9d -->
+<!-- wiki-i18n source: 7db292efb0101d9b -->
 <!-- wiki-i18n title: Skylab -->
 # Skylab
 
@@ -452,7 +452,7 @@ Csak azokat a cellákat látod, amelyeket ismersz.
 Kattints egy ismert cellára a térképen: a cella panelje megmutatja az út **előnézetét**, amelyet a szerver a Skylabod jelenlegi állapotával tervez, az **Indulás** pedig odaküldi a Skylabot. Ugrásról ugrásra repül a hajtóművei sebességével, megérkezik a cellába, és **ott vadászik, amíg másik parancsot nem adsz**. A **Visszahívás** a legrövidebb ismert úton hazaküldi a kikötőjébe.
 
 - **Az útvonal** a legkevesebb ugrásból áll olyan ismert cellákon át, amelyek nehézségét a Védelmi modulod szintje megengedi. Az azonos hosszúságú útvonalak közül egyet választ, mindig ugyanazt.
-- **Az óra** a szerveré: az érkezés indulásakor rögzül, és az út megy tovább, amikor ki vagy jelentkezve. Az útközben adott új **Indulás** parancs a következő cellánál lép érvénybe: az éppen tartó ugrás befejeződik. A **Visszahívás** azonnal megfordítja a Skylabot: ugyanazon az úton repül vissza, amelyen jött, és pontosan annyi idő múlva ér haza, amennyit már repült (az indulás után 5 perccel visszahívva 5 perc múlva ér vissza, bármilyen hosszú is egy ugrás). Az a Skylab, amely még nem hagyta el a kikötőjét, azonnal dokkol, a már hazafelé tartó pedig megtartja az érkezését.
+- **Az óra** a szerveré: az érkezés indulásakor rögzül, és az út megy tovább, amikor ki vagy jelentkezve. Az útközben adott új **Indulás** parancs a következő cellánál lép érvénybe: az éppen tartó ugrás befejeződik. A **Visszahívás** azonnal megfordítja a Skylabot: ugyanazon az úton repül vissza, amelyen jött, és pontosan annyi idő múlva ér haza, amennyit már repült (az indulás után 5 perccel visszahívva 5 perc múlva ér vissza, bármilyen hosszú is egy ugrás). Az a Skylab, amely még nem hagyta el a kikötőjét, azonnal dokkol, a már hazafelé tartó pedig megtartja az érkezését. A hazaút megszakítható: a **Hazaút megszakítása** visszavonja a visszahívást, és a Skylab tovább repül a célcellájába, vagy visszarepül abba, ahol állt.
 - **Mi állít meg egy parancsot**: nincs Hajtóműmodul, vagy kikapcsolt, illetve fejlesztés alatt álló; nincs beszerelt hajtómű; nincs elég energia; megsemmisült Skylab; az a cella, amelyben már van; egy ismeretlen cella; a Védelmi modulod számára túl nehéz cella; nincs ismert útvonal.
 - **Úton** az Expedíció négy modulja nem kapcsolható, a Hajtóműmodul nem fejleszthető, és semmi sem szerelhető be vagy vehető ki. Útközben a cellák idegenjeivel, amelyeken áthalad, fele akkora ütemben találkozik, mint ha ott maradna.
 - **Üzenetek**: egy üzenet szól, amikor a Skylab megérkezik, amikor megsemmisül vagy megjavul, és amikor a terme megtelik, mind a négyhez pedig saját halk hang is tartozik.

@@ -4,6 +4,8 @@
 
 A **container** is a sealed find from Mission Control. When you open one, the server draws one prize from a table, and the chance of every prize in that table is printed on this page. The Containers page of the game shows the same table.
 
+**Your level when you open a container matters.** These tables show base rewards. As you level up, you get more credits, Thulium and supplies. Some caches also give Deep Void materials, and some tier IV equipment rolls upgrade to tier V. Check the Containers page for your current rewards. Your level leaves the odds and guarantees unchanged. Booster duration also grows with your level, up to 4× the listed time for each booster. Rare Dark Matter prizes in the Specimen Vault and Survey Canister add 1 Void Alloy from level sixteen.
+
 > [!NOTE]
 > **Containers are random rewards, and the odds are published here.** You earn them in the game, and no container is sold on its own. The one exception is the Chroma Archive, which holds looks only: Premium brings 5 of them with every month of it. Premium days that come as a reward bring none. No container can be traded or given away.
 
@@ -11,7 +13,7 @@ A **container** is a sealed find from Mission Control. When you open one, the se
 
 - **Earned.** You earn containers in the game. There is no price and no key: the Shop does not sell them. The only other way is the 5 Chroma Archives that Premium brings with every month of it (Premium days that come as a reward bring none).
 - **Yours alone.** A container is bound to your account. You can not trade it, give it to a friend or list it on the [Auction](/wiki/03-Mechanics/Auction.md), and nothing a container gives can be listed there either.
-- **The same for every pilot.** Premium gives no extra openings and no better chances. What Premium brings with every month of it is 5 Chroma Archives, and they hold looks only.
+- **Equal odds with or without Premium.** Premium gives no extra openings and no better chances. What Premium brings with every month of it is 5 Chroma Archives, and they hold looks only.
 - **Kept through the wipe.** A container you have not opened stays on your account when the [wipe](/wiki/03-Mechanics/Wipe-Timeline.md) comes. What the wipe does to the prizes is under [The wipe](#the-wipe).
 - **Opened at the station.** You open a container docked, on the Containers page. The server draws the prize when you press Open, and the press itself changes nothing. What does count is under [How a prize is chosen](#how-a-prize-is-chosen).
 

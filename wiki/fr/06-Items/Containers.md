@@ -1,10 +1,12 @@
-<!-- wiki-i18n source: 3c529b649207f325 -->
+<!-- wiki-i18n source: a8d52b32f64bc29e -->
 <!-- wiki-i18n title: Conteneurs -->
 # Conteneurs {#containers}
 
 <!-- wiki-search: conteneur; conteneurs; caisse; coffre à butin; lootbox; loot box; probabilités; chances; garantie; pity; défilement; ouverture; coffre; creuset; archive; cartouche; portoir; container; case; crate; odds; drop rate; vault; crucible; canister; rack -->
 
 Un **conteneur** est une trouvaille scellée de Mission Control. Quand vous en ouvrez un, le serveur tire une récompense dans une table, et la probabilité de chaque récompense de cette table est imprimée sur cette page. La page Conteneurs du jeu montre la même table.
+
+**C’est votre niveau à l’ouverture qui compte.** Les tableaux indiquent les récompenses de base. En montant de niveau, vous gagnez plus de crédits, de Thulium et de fournitures. Certaines caches donnent aussi des matériaux du Deep Void et certains équipements de rang IV passent au rang V. La page des conteneurs affiche vos récompenses actuelles. Les chances et les garanties restent les mêmes. Chaque booster dure jusqu’à 4 fois la durée indiquée selon votre niveau. Dès le niveau seize, les récompenses de Dark Matter de rareté Rare du Coffre à spécimens et de la Cartouche de sondage incluent aussi 1 Void Alloy.
 
 > [!NOTE]
 > **Les conteneurs sont des récompenses aléatoires, et les probabilités sont publiées ici.** Vous les gagnez en jeu, et aucun conteneur n’est vendu seul. La seule exception est l’Archive chromatique, qui ne contient que des looks : Premium en apporte 5 chaque mois. Les jours de Premium reçus en récompense n’en apportent aucune. Aucun conteneur ne peut être échangé ni donné.
