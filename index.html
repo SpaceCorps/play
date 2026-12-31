@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux.">
 <meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg?v=0525">
 <link rel="preload" as="image" href="img/hero-ship-1190.webp?v=0525" imagesrcset="img/hero-ship-640.webp?v=0525 640w, img/hero-ship-1190.webp?v=0525 1190w" imagesizes="(max-width: 900px) 100vw, (max-width: 1180px) 81vw, 62vw">
-<link rel="stylesheet" href="style.css?v=play-20261231">
+<link rel="stylesheet" href="style.css?v=play-20261231-features">
 <script>
 (function() {
   if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
@@ -441,7 +441,14 @@ if (typeof document !== 'undefined') {
       </picture>
     </div>
     <div class="hero-copy">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Early Access · Play now</p>
+      <div class="hero-kicker">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Early Access · Play now</p>
+        <a class="btn btn-discord" href="https://discord.gg/VjW67tkrTb" target="_blank" rel="noopener">
+          <!-- Official, unmodified white Clyde symbol from https://discord.com/branding -->
+          <img class="discord-symbol" src="img/discord-symbol-white.svg" width="20" height="15" alt="" aria-hidden="true">
+          <span data-i18n="hero.discord">Join Discord</span>
+        </a>
+      </div>
       <h1 id="hero-title">SpaceCorps 2027 <span data-i18n="hero.genre">Free space MMO</span></h1>
       <p class="lede" data-i18n="hero.lede">Build your starship, hunt alien swarms, explore the Deep Void and fight real pilots. Join a company, grow your own space station and climb the season ranking with your clan.</p>
       <ul class="hero-tags" role="list">
