@@ -120,23 +120,11 @@ update only when that signature verifies.
 
 ## 4. Platform Security & Installation Runbooks
 
-### macOS Security Handling
-Because early test releases do not have an Apple Developer ID notarization ticket, Gatekeeper applies quarantine flags to downloads:
-
-1. **GUI Steps (macOS 15 Sequoia+):**
-   - Drag `SpaceCorps 2027.app` to `/Applications`.
-   - Double-click to launch -> Dialog prompts "SpaceCorps 2027 cannot be opened". Click **Done**.
-   - Navigate to **System Settings > Privacy & Security**.
-   - Scroll to the Security header where it states `"SpaceCorps 2027 was blocked"`.
-   - Click **Open Anyway** and enter your macOS password or Touch ID.
-
-2. **Automated CLI Remediation:**
-   ```bash
-   xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"
-   ```
+### macOS
+The macOS disk image is signed with an Apple Developer ID and notarized by Apple. Drag `SpaceCorps 2027.app` to `/Applications`, open it and confirm **Open**.
 
 ### Windows Security Handling
-Windows Defender SmartScreen displays a warning on uncataloged executables:
+The Steam version is signed by SpaceCorps Technology AB. The zip from the download page is not signed yet, so Windows SmartScreen may warn:
 
 1. Extract the zip: the whole game is in `spacecorps2027.exe` (no `assets` subfolder).
 2. Launch `spacecorps2027.exe`.
