@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2026-12-31: [SpaceCorps Giant Excavator: mine a pulsar in PvP](https://play.spacecorps.tech/blog/2026-12-31-giant-excavator/index.md): The SpaceCorps Giant Excavator mines a pulsar for Thulium and rare ores. How to fuel it with Dark Matter, what it lays, when it overheats and who attacks.
 - 2026-12-31: [SpaceCorps cargo boxes: how alien loot works](https://play.spacecorps.tech/blog/2026-12-31-cargo-boxes/index.md): SpaceCorps cargo boxes explained: what aliens drop, how to collect a crate, who may take it, how long it stays and how groups split the loot.
 - 2026-12-26: [SpaceCorps Seeker: the passive alien scout](https://play.spacecorps.tech/blog/2026-12-26-seeker/index.md): The SpaceCorps Seeker is a passive alien scout. How it fights, when it gives up, what alien tiers and abilities change, and how its swarm works.
 - 2026-12-26: [SpaceCorps safe zones: where you cannot be hit](https://play.spacecorps.tech/blog/2026-12-26-safe-zones/index.md): SpaceCorps safe zones explained: which stations and jump gates protect you, how long after a fight it starts, and what you can and cannot do inside.

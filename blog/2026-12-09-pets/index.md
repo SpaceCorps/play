@@ -87,10 +87,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [SpaceCorps Giant Excavator: mine a pulsar in PvP](https://play.spacecorps.tech/blog/2026-12-31-giant-excavator/)
 - [SpaceCorps missions: how Mission Control works](https://play.spacecorps.tech/blog/2026-12-26-quests/)
 - [SpaceCorps asteroid mining: rockets, chunks, pay](https://play.spacecorps.tech/blog/2026-12-25-asteroid-mining/)
 - [SpaceCorps Season Store: permanent buffs](https://play.spacecorps.tech/blog/2026-12-17-season-store/)
 - [SpaceCorps Wipe Points: every source](https://play.spacecorps.tech/blog/2026-12-16-wipe-points/)
-- [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
