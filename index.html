@@ -148,7 +148,7 @@
           "name": "Can I play SpaceCorps 2027 on a phone or tablet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On Android, yes, as an early-access APK for 64-bit ARM phones and tablets (Android 9 or later) that you download from this page and install yourself; it is not on Google Play. An iOS app is in development and is not available yet. SpaceCorps 2027 is mainly a game for computers. An early web version for desktop browsers runs at https://web.spacecorps.xyz; it was tested only in Chrome on a computer and is not the main way to play."
+            "text": "On Android, yes: in early access on Google Play, for 64-bit ARM phones and tablets (Android 9 or later). Where Google Play does not offer it, you can download the APK from this page and install it yourself. An iOS app is in development and is not available yet. SpaceCorps 2027 is mainly a game for computers. An early web version for desktop browsers runs at https://web.spacecorps.xyz; it was tested only in Chrome on a computer and is not the main way to play."
           }
         },
         {
@@ -486,6 +486,15 @@ if (typeof document !== 'undefined') {
           </a>
         </div>
         <div class="cta-choice">
+          <a class="btn btn-secondary btn-big" id="play-google" href="https://play.google.com/store/apps/details?id=org.spacecorps.spacecorps2027">
+            <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+            <span class="btn-stack">
+              <span class="btn-label" data-i18n="hero.google-play">Get it on Google Play</span>
+              <span class="btn-sub">Android</span>
+            </span>
+          </a>
+        </div>
+        <div class="cta-choice">
           <a class="btn btn-secondary btn-big" id="play-web" href="https://web.spacecorps.xyz/" target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
             <span class="btn-stack">
@@ -714,8 +723,11 @@ if (typeof document !== 'undefined') {
       <li class="card platform" data-asset="SpaceCorps2027-android-aarch64.apk" data-os="android">
         <div class="platform-head">
           <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
-          <div><h3>Android</h3><p data-i18n="download.android">Android 9 or later, 64-bit ARM · APK to install yourself</p></div>
+          <div><h3>Android</h3><p data-i18n="download.android">Android 9 or later, 64-bit ARM · Google Play or APK</p></div>
         </div>
+        <a class="btn btn-primary btn-wide" href="https://play.google.com/store/apps/details?id=org.spacecorps.spacecorps2027">
+          <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span data-i18n="hero.google-play">Get it on Google Play</span>
+        </a>
         <a class="btn btn-secondary btn-wide dl" href="https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk">
           <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="download.get" data-i18n-args='{"format": ".apk"}'>Download .apk</span>
         </a>
@@ -727,7 +739,7 @@ if (typeof document !== 'undefined') {
       <span aria-hidden="true">·</span>
       <a href="https://github.com/SpaceCorps/play/releases" data-i18n="download.all-releases">All releases</a>
     </p>
-    <p class="fineprint" data-i18n="download.phones">The Android app is an early-access APK that you install yourself. It is not on Google Play. An iOS app is in development and is not available yet.</p>
+    <p class="fineprint" data-i18n="download.phones">The Android app is in early access on Google Play. Where Google Play does not offer it, you can install the APK yourself. An iOS app is in development and is not available yet.</p>
     <p class="fineprint" data-i18n="download.web">An early web version runs in a desktop browser at web.spacecorps.xyz. It is not the main way to play: it was tested only in Chrome on a computer and has no gamepad.</p>
 
     <h3 class="subhead" id="requirements" data-i18n="reqs.title">System requirements</h3>

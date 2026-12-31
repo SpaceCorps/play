@@ -14,6 +14,7 @@
   const LATEST = RELEASES + '/latest/download/';
   const DEFAULT_SERVER = 'https://spacecorps-game.sliplane.app';
   const DEFAULT_WEB = 'https://web.spacecorps.xyz/'; // placeholder until the web version is hosted
+  const GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=org.spacecorps.spacecorps2027';
   const PLATFORMS = {
     macos: { asset: 'SpaceCorps2027-macos-universal.dmg', name: 'macOS', sub: 'hero.sub.macos', help: 'help-macos' },
     windows: { asset: 'SpaceCorps2027-windows-x86_64.zip', name: 'Windows', sub: 'hero.sub.windows', help: 'help-windows' },
@@ -159,7 +160,10 @@
     const a = offered();
     $$('.platform.is-you').forEach((c) => c.classList.remove('is-you'));
     if (a) {
-      main.href = LATEST + mine.asset;
+      // Android visitors get the store; the APK stays on its card for those without it.
+      main.href = os === 'android' ? GOOGLE_PLAY : LATEST + mine.asset;
+      const store = $('#play-google');
+      if (store) store.closest('.cta-choice').hidden = os === 'android';
       const card = $(`.platform[data-asset="${mine.asset}"]`);
       if (card) card.classList.add('is-you');
     } else {
@@ -178,6 +182,10 @@
       const sub = t(mine.sub);
       const parts = [sub && sub.startsWith(mine.name) ? null : mine.name, sub, Number.isFinite(a.size) ? I18N.size(a.size).replace(/ /g, '\u00a0') : null];
       setText($('#dl-main-sub'), parts.filter(Boolean).join(' · '));
+      if (os === 'android') {
+        setText($('#dl-main-label'), t('hero.google-play'));
+        setText($('#dl-main-sub'), 'Android');
+      }
       setText($('#dl-other'), t('hero.other-platforms'));
     } else {
       setText($('#dl-main-label'), os === 'mobile' ? t('hero.download-mobile') : t('hero.download'));

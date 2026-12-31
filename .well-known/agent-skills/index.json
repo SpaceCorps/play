@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Download, verify (SHA-256) and install the SpaceCorps 2027 client on macOS, Windows or Linux (Android APK for sideloading; no iOS app yet), check whether the game server is up, and look things up in the game wiki.",
       "url": "https://play.spacecorps.tech/.well-known/agent-skills/spacecorps-2027/SKILL.md",
-      "digest": "sha256:7fa9f739f2ba8bd6751ec0824bdb18493e9491647f2c6800fbe0132290bbabad"
+      "digest": "sha256:3ee94966eedb453c69791a5e8ff0d662636a66cfa9ebf4b6025d38494b19c5e1"
     }
   ]
 }

@@ -20,7 +20,7 @@ SpaceCorps' own Rust engine, [Space3d](https://github.com/SpaceCorps/Space3d).
 | macOS (Apple silicon and Intel) | [Universal .dmg](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) |
 | Linux x86_64 | [AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) · [.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) |
 | Linux ARM64 | [AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) · [.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz) |
-| Android (early access) | [APK, installed by hand](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk), not on Google Play |
+| Android (early access) | [Google Play](https://play.google.com/store/apps/details?id=org.spacecorps.spacecorps2027), or an [APK installed by hand](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk) |
 
 Checksums for every package are in [release.json](release.json). There is no iOS version yet.
 
