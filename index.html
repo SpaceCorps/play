@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="Hunt aliens with your clan, equip your ship and compete in 30-day seasons. Play free on Steam for Windows or download for Windows, Mac or Linux.">
 <meta name="twitter:image" content="https://play.spacecorps.tech/img/og.jpg?v=0517">
 <link rel="preload" as="image" href="img/hero-ship-1190.webp?v=0517" imagesrcset="img/hero-ship-640.webp?v=0517 640w, img/hero-ship-1190.webp?v=0517 1190w" imagesizes="(max-width: 900px) 100vw, (max-width: 1180px) 81vw, 62vw">
-<link rel="stylesheet" href="style.css?v=play-20261229">
+<link rel="stylesheet" href="style.css?v=play-20261231-discord">
 <script>
 (function() {
   if (new URLSearchParams(window.location.search).get('mode') === 'agent') {
@@ -441,7 +441,13 @@ if (typeof document !== 'undefined') {
       </picture>
     </div>
     <div class="hero-copy">
-      <p class="eyebrow" data-i18n="hero.eyebrow">Early Access · Play now</p>
+      <div class="hero-kicker">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Early Access · Play now</p>
+        <a class="btn btn-discord" href="https://discord.gg/VjW67tkrTb" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+          <span data-i18n="hero.discord">Join Discord</span>
+        </a>
+      </div>
       <h1 id="hero-title">SpaceCorps 2027 <span data-i18n="hero.genre">Free space MMO</span></h1>
       <p class="lede" data-i18n="hero.lede">Fly for a corporation, hunt aliens with your clan and climb the season ranking. A native game for macOS, Windows and Linux.</p>
       <div class="cta">
