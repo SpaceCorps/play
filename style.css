@@ -214,7 +214,7 @@ a.status:focus-visible { border-radius: 999px; }
 .btn-secondary:hover { background: rgba(255, 255, 255, 0.11); color: var(--text); }
 .btn-discord { min-height: 44px; padding: 8px 14px; background: #5865f2; color: #fff; font-size: 14px; }
 .btn-discord:hover { background: #4752c4; color: #fff; }
-.btn-discord .icon { width: 16px; height: 16px; }
+.btn-discord .discord-symbol { display: block; flex: none; width: 20px; height: 15px; }
 /* Play in browser (an early version, not the main way to play): a plain secondary button, smaller than the download. Kept for the outlined variant. */
 .btn-play { background: var(--accent-soft); color: var(--text); border-color: var(--accent); }
 .btn-play:hover { background: rgba(217, 119, 87, 0.26); color: var(--text); }
