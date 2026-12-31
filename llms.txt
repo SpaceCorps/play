@@ -29,7 +29,7 @@
 Autonomous AI agents, tool callers, and automation frameworks should use SpaceCorps in the following explicit scenarios:
 
 - **Use when downloading and installing:** Install SpaceCorps 2027 client binaries on macOS, Windows, or Linux using verified direct links from `release.json`.
-- **Use when asked which platforms SpaceCorps 2027 runs on:** It is a game for computers: macOS, Windows and Linux (Windows and Linux packages also for ARM64). For phones and tablets there is an Android APK (64-bit ARM, Android 9 or later, early access): download it from the page and install it by hand, it is not on Google Play. An iOS app is in development and is not available. An early web version for desktop browsers exists (the address in `web.json`, "Play in browser" on the page); it was tested only in Chrome on a computer and is not the main way to play.
+- **Use when asked which platforms SpaceCorps 2027 runs on:** It is a game for computers: macOS, Windows and Linux (Windows and Linux packages also for ARM64). For phones and tablets there is an early-access Android app (64-bit ARM, Android 9 or later) on Google Play (https://play.google.com/store/apps/details?id=org.spacecorps.spacecorps2027); where Google Play does not offer it, download the APK from the page and install it by hand. An iOS app is in development and is not available. An early web version for desktop browsers exists (the address in `web.json`, "Play in browser" on the page); it was tested only in Chrome on a computer and is not the main way to play.
 - **Use when verifying release integrity:** Compute SHA-256 cryptographic digests of downloaded artifacts and assert match against `release.json`.
 - **Use when probing server telemetry:** Check whether the game server is up with `GET https://spacecorps-game.sliplane.app/health`; the players-online history is on https://play.spacecorps.tech/status/.
 - **Use when querying game lore, ships, or wiki:** Programmatically parse ship specifications, weapon stats, alien weaknesses, and crafting formulas from `wiki.json`.
@@ -54,7 +54,7 @@ Autonomous AI agents, tool callers, and automation frameworks should use SpaceCo
 
 Released 2026-12-30. These values are `release.json`'s, written from it at release time.
 
-The Android package is an early-access APK for 64-bit ARM phones and tablets (Android 9 or later). It is signed with SpaceCorps' own key and installed from the file itself, with no store involved: Android asks once to allow installs from the app that opens it, and a build of the game signed with another key has to be removed first.
+The Android package is an early-access APK for 64-bit ARM phones and tablets (Android 9 or later). The APK is signed with SpaceCorps' own key and installed from the file itself: Android asks once to allow installs from the app that opens it, and a build of the game signed with another key has to be removed first.
 <!-- /release:telemetry -->
 
 ---

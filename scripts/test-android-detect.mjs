@@ -19,7 +19,7 @@ const IPHONE_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleW
 const DESK_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const md = (platform, arch, mobile) => ({ brands: [{ brand: 'Chromium', version: '131' }], fullVersion: '131.0.0.0', platform, platformVersion: '14.0.0', architecture: arch, model: platform === 'Android' ? 'Pixel 8' : '', mobile, bitness: '64', wow64: false });
 const SC = [
-  { name: 'android-chrome', ua: ANDROID_UA, meta: md('Android', '', true), w: 412, h: 915, mobile: true, expect: 'android-aarch64.apk' },
+  { name: 'android-chrome', ua: ANDROID_UA, meta: md('Android', '', true), w: 412, h: 915, mobile: true, expect: 'details?id=org.spacecorps.spacecorps2027', card: '.apk' },
   { name: 'iphone-safari', ua: IPHONE_UA, w: 390, h: 844, mobile: true, expect: null },
   { name: 'win-desktop', ua: DESK_UA, meta: md('Windows', 'x86', false), w: 1280, h: 900, mobile: false, expect: 'windows-x86_64.zip' },
 ];
@@ -43,7 +43,7 @@ for (const sc of SC) {
   await shot('list');
   await S('Runtime.evaluate', { expression: `(()=>{const d=document.querySelector('#help-android'); d.open=true; d.scrollIntoView({block:'center', behavior:'instant'})})()` }); await sleep(400);
   await shot('help');
-  const pass = sc.expect ? r.main.endsWith(sc.expect) && r.you.length === 1 && r.you[0].endsWith(sc.expect) : !r.main.endsWith('.apk') && r.you.length === 0;
+  const pass = sc.expect ? r.main.endsWith(sc.expect) && r.you.length === 1 && r.you[0].endsWith(sc.card || sc.expect) : !r.main.endsWith('.apk') && r.you.length === 0;
   const android = r.cards.find((c) => c[0].endsWith('.apk'));
   results.push({ ...sc, ...r, pass: pass && !r.hscroll && android && !android[3] });
   console.log(pass && !r.hscroll ? 'PASS' : 'FAIL', sc.name.padEnd(15), '| main:', r.main, '| label:', r.label, '| sub:', r.sub, '| is-you:', r.you.join(',') || '-', '| web sub:', r.webSub, '| hscroll:', r.hscroll);
