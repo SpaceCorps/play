@@ -5,7 +5,7 @@ keywords: "best space MMO 2026, space MMO comparison, free space MMO, space MMO 
 series: "compare"
 hub: "yes"
 date: "2026-12-06"
-updated: "2026-12-06"
+updated: "2026-12-29"
 tags: "compare, space MMO, overview"
 image: "img/galaxy-1600.webp?v=0517"
 image_alt: "The galaxy map of SpaceCorps 2027: the three companies' sectors linked by jump routes around the PvP sectors in the middle"
@@ -16,6 +16,16 @@ image_alt: "The galaxy map of SpaceCorps 2027: the three companies' sectors link
 There has never been more choice for a pilot. You can live in EVE's single-shard sandbox, fly a cockpit across a full-scale Milky Way in Elite Dangerous, walk from your bed to your ship in Star Citizen, wander eighteen quintillion planets in No Man's Sky, run an empire in X4, or fight it out in DarkOrbit's three-company war. So where does SpaceCorps 2027 fit, and is it for you?
 
 This page puts SpaceCorps 2027 next to every major space game it is compared with, in one table, then says plainly who should play what. Each game also has a 1v1 article of its own, linked below. We make SpaceCorps 2027, so read it as a maker's view: we have tried to be fair, every fact about another game links to a public source, and if we got something wrong, [tell us](https://github.com/SpaceCorps/play/issues).
+
+## Which space game fits your next session?
+
+| What you want | Where to start |
+| --- | --- |
+| Click to fly, collect drones and hunt aliens | [Compare DarkOrbit and SpaceCorps](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/) for the differences in progression and seasonal resets. |
+| A player economy and long-running alliances | [Compare EVE Online and SpaceCorps](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-online/) to weigh a sandbox against shorter arcade fights. |
+| A first flight on your own | [Start in Alpha](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/) and try a quest before you join a clan. |
+
+[Play free on Steam for Windows](https://store.steampowered.com/app/2213580/) or [get the standalone game for Windows, Mac or Linux](https://play.spacecorps.tech/#download).
 
 ## What SpaceCorps 2027 is
 

@@ -108,8 +108,8 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 - [SpaceCorps Danger Sectors: the PvP core](https://play.spacecorps.tech/blog/2026-12-17-danger-sectors/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
+- [SpaceCorps cargo boxes: how alien loot works](https://play.spacecorps.tech/blog/2026-12-31-cargo-boxes/)
 - [SpaceCorps Seeker: the passive alien scout](https://play.spacecorps.tech/blog/2026-12-26-seeker/)
 - [SpaceCorps safe zones: where you cannot be hit](https://play.spacecorps.tech/blog/2026-12-26-safe-zones/)
-- [SpaceCorps missions: how Mission Control works](https://play.spacecorps.tech/blog/2026-12-26-quests/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

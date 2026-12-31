@@ -86,8 +86,8 @@ SpaceCorps 2027 is a space MMORPG in Early Access for Windows, macOS and Linux, 
 
 - [Solo Gates: spin for parts, fly alone](https://play.spacecorps.tech/blog/2026-12-15-solo-gates/)
 - [SpaceCorps Achievements: 50 Goals, Rewards and Titles](https://play.spacecorps.tech/blog/2026-12-13-achievements/)
+- [SpaceCorps cargo boxes: how alien loot works](https://play.spacecorps.tech/blog/2026-12-31-cargo-boxes/)
 - [SpaceCorps safe zones: where you cannot be hit](https://play.spacecorps.tech/blog/2026-12-26-safe-zones/)
 - [SpaceCorps Season Store: permanent buffs](https://play.spacecorps.tech/blog/2026-12-17-season-store/)
-- [SpaceCorps Wipe Points: every source](https://play.spacecorps.tech/blog/2026-12-16-wipe-points/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb
