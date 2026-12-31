@@ -384,7 +384,7 @@ a.status:focus-visible { border-radius: 999px; }
   .hero-art { width: 56vw; }
 }
 @media (min-width: 901px) and (max-width: 1180px) {
-  .hero-art { top: 46%; bottom: auto; height: 54vw; transform: translateY(-50%); }
+  .hero-art { top: 360px; bottom: auto; height: 54vw; transform: translateY(-50%); }
   .hero-art img { object-position: 46% 50%; }
   .hero-art picture { display: block; height: 100%; mask-image: linear-gradient(transparent, #000 18%); }
 }
