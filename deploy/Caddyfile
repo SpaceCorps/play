@@ -87,6 +87,17 @@
 
 	# The one-page wiki answers every article at one file (wiki.html?article=<slug>&lang=<code>), so its
 	# canonical address is a header: the article's own page (scripts/build-site.py), else wiki.html.
+	# The home page's localized variants are selected by JS. Give crawlers the same
+	# canonical address in the initial response, without collapsing language alternates.
+	@home_default {
+		path / /index.html
+		expression `{query.lang} == ''`
+	}
+	@home_lang {
+		path / /index.html
+		expression `{query.lang}.matches('^(en|de|es|fr|pt-BR|sv|ru|ja|ko|zh-CN)$')`
+	}
+
 	@wiki_en {
 		path /wiki.html
 		expression `{query.article}.matches('^[a-z0-9-]+$') && !{query.lang}.matches('^(de|es|fr|it|hu|pt-BR|sv|ru|ja|ko|zh-CN|tr)$')`
@@ -107,6 +118,14 @@
 		header +Vary User-Agent
 
 		# Deferred, so that they are added after the Link header of static_headers is set.
+		header @home_default {
+			+Link "<https://play.spacecorps.tech/>; rel=\"canonical\""
+			defer
+		}
+		header @home_lang {
+			+Link "<https://play.spacecorps.tech/?lang={query.lang}>; rel=\"canonical\""
+			defer
+		}
 		header @wiki_en {
 			+Link "<https://play.spacecorps.tech/wiki/{query.article}/>; rel=\"canonical\""
 			defer
