@@ -33,7 +33,7 @@ Autonomous AI agents, tool callers, and automation frameworks should use SpaceCo
 - **Use when verifying release integrity:** Compute SHA-256 cryptographic digests of downloaded artifacts and assert match against `release.json`.
 - **Use when probing server telemetry:** Check whether the game server is up with `GET https://spacecorps-game.sliplane.app/health`; the players-online history is on https://play.spacecorps.tech/status/.
 - **Use when querying game lore, ships, or wiki:** Programmatically parse ship specifications, weapon stats, alien weaknesses, and crafting formulas from `wiki.json`.
-- **Use when bypassing macOS quarantine:** Clear Gatekeeper quarantine via `xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"`.
+- **Code signing:** the macOS disk image is signed and notarized by Apple; the Steam Windows build is signed by SpaceCorps Technology AB; the Windows zip is not signed yet.
 - **Use when running on Linux containers:** Execute AppImage with `--appimage-extract-and-run` on systems without FUSE.
 
 ---
@@ -69,7 +69,6 @@ echo "a0f8ca81d0a257699e15b5ba1d9e75d79c156d9166eb8f4711f0ecc5018e4209  SpaceCor
 hdiutil attach SpaceCorps2027-macos-universal.dmg
 cp -R "/Volumes/SpaceCorps 2027/SpaceCorps 2027.app" /Applications/
 hdiutil detach "/Volumes/SpaceCorps 2027"
-xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"
 ```
 
 ### Windows (PowerShell)

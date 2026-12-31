@@ -177,16 +177,11 @@ echo "8ecf7b6b534cf14ba6b8b3c37d20c589397fa58ead2b7a38f208eaeeaa418a65  SpaceCor
 
 ## Installation & First Launch
 
-Early alpha release binaries are unsigned; system security prompts will appear on first launch:
+The macOS disk image is signed and notarized by Apple, and the Steam version for Windows is signed by SpaceCorps Technology AB. The Windows zip is not signed yet:
 
 ### macOS Installation
 1. Open `SpaceCorps2027-macos-universal.dmg` and drag **SpaceCorps 2027** into `/Applications`.
-2. **macOS 15 Sequoia and newer:** Launch the app once, click *Done*. Then open *System Settings > Privacy & Security*, scroll down to *"SpaceCorps 2027" was blocked*, and click **Open Anyway**.
-3. **macOS 12 to 14:** Right-click (or Control-click) `SpaceCorps 2027.app`, choose **Open**, then confirm **Open**.
-4. **Terminal Alternative:** Strip the quarantine attribute directly:
-   ```bash
-   xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"
-   ```
+2. Open the app and confirm **Open** when macOS asks about an app downloaded from the internet.
 
 ### Windows Installation
 1. Right-click `SpaceCorps2027-windows-x86_64.zip` and select **Extract All**.
