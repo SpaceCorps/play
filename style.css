@@ -287,13 +287,16 @@ a.status:focus-visible { border-radius: 999px; }
 /* Each card spans three rows of the list (head, button, facts), so the buttons and facts line
    up across a row even when a translation wraps a description or a button label. */
 .platform { padding: 18px; display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 14px; min-width: 0; }
+/* A card has three rows (name, download, facts): two buttons share the middle one. */
+.platform > .dl, .dl-pair { align-self: start; }
+.dl-pair { display: grid; gap: 8px; }
 .platform-head { display: flex; gap: 12px; align-items: flex-start; }
 .platform-head .icon { width: 24px; height: 24px; color: var(--text-2); margin-top: 2px; stroke-width: 1.5; }
 .platform h3 { font-size: 17px; font-weight: 600; }
 .platform-head p { font-size: 13.5px; color: var(--text-2); }
 .platform.is-you { border-color: rgba(217, 119, 87, 0.55); box-shadow: 0 0 0 1px rgba(217, 119, 87, 0.25), var(--shadow); }
-.platform.is-you .dl { background: var(--accent); color: #1a1310; border-color: transparent; }
-.platform.is-you .dl:hover { background: var(--accent-hover); }
+.platform.is-you > .dl { background: var(--accent); color: #1a1310; border-color: transparent; }
+.platform.is-you > .dl:hover { background: var(--accent-hover); }
 .platform.is-missing .dl { opacity: 0.55; cursor: default; }
 .platform.is-missing .dl:active { transform: none; }
 .facts { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; font-size: 13px; align-items: center; }
