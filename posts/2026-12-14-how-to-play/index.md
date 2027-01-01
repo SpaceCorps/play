@@ -38,6 +38,12 @@ On Linux, run `uname -m` in a terminal. The result `x86_64` means the Intel or A
 
 Meet at your company station, form a [group](https://play.spacecorps.tech/wiki/groups/) and pick an alien you can both reach. A regular alien belongs to the first pilot to hit it. For a fight that pays both pilots, look for a swarm boss. At level 6, three or more clan mates can try a [clan dungeon together](https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/).
 
+## Where can beginners avoid PvP?
+
+Choose **Alpha** and stay in your home sectors to hunt aliens without fighting other pilots. The first three days of peace follow the server’s season clock. If you join on day 8, the borders are already open to PvP, even on your first flight. Check the [season timeline](https://play.spacecorps.tech/wiki/wipe-timeline/) before you cross.
+
+SpaceCorps has three factions, called companies. Pick **Mars, Terra or Galactic** with your friends. Your choice determines where you start and which [company leaderboard](https://play.spacecorps.tech/wiki/seasons-and-rewards/) you compete on.
+
 ## Register, pick a world and a company
 
 Create your account on the sign-in screen. The first time you play, you choose a world and a company.

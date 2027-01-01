@@ -256,6 +256,9 @@ def guide_link(lang, slug):
     """Keep guide links outside the catalog that ships with the game."""
     if lang != "en":
         return ""
+    if slug == "getting-started":
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#where-can-beginners-avoid-pvp">'
+                'Where can beginners avoid PvP?</a></p>')
     if slug == "formations":
         return (f'<p><a href="/blog/{GUIDES["how"][0]}/#which-drone-formation-should-i-use-against-aliens">'
                 'Try a Culler loadout against aliens</a></p>')
