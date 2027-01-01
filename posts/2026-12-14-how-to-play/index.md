@@ -1,6 +1,6 @@
 ---
 title: "How to play SpaceCorps 2027: a beginner tutorial"
-description: "A beginner guide to SpaceCorps 2027 with a 24-minute video: worlds and companies, flying, settings, the hangar, quests, equipment, the Skylab, combat and the season."
+description: "Choose a faction, avoid PvP in Alpha, upgrade gear in the Forge and see what survives a 30-day season in this free space MMO. Includes a 24-minute video."
 keywords: "how to play SpaceCorps 2027, SpaceCorps beginner guide, SpaceCorps tutorial, space MMO for beginners, Skylab, Protos"
 series: "guide"
 date: 2026-12-14
@@ -40,7 +40,7 @@ Meet at your company station, form a [group](https://play.spacecorps.tech/wiki/g
 
 ## Where can beginners avoid PvP?
 
-Choose **Alpha** and stay in your home sectors to hunt aliens without fighting other pilots. The first three days of peace follow the server’s season clock. If you join on day 8, the borders are already open to PvP, even on your first flight. Check the [season timeline](https://play.spacecorps.tech/wiki/wipe-timeline/) before you cross.
+Choose **Alpha** and stay in company sectors **x-1 to x-3** to hunt aliens without fighting other pilots. The first three days of peace follow the server’s season clock. If you join on day 8, the border sectors **x-4** and the **Danger Sectors** are already open to PvP, even on your first flight. Check the [season timeline](https://play.spacecorps.tech/wiki/wipe-timeline/) before you cross.
 
 SpaceCorps has three factions, called companies. Pick **Mars, Terra or Galactic** with your friends. Your choice determines where you start and which [company leaderboard](https://play.spacecorps.tech/wiki/seasons-and-rewards/) you compete on.
 
@@ -104,6 +104,12 @@ Two kinds of code exist, and they go to different places ([9:38](https://youtu.b
 - **Bonus codes** (the video calls them promo codes) are handed out at events and on our [Discord](https://discord.gg/VjW67tkrTb). Enter one in the Bonus code card under **Support**.
 - **Invite codes** come from a friend. A pilot of level 4 or lower can enter one under **Support › Invite Friends** and gets a starter pack; the friend is rewarded when you reach level 5 ([Invite Friends](https://play.spacecorps.tech/wiki/invite-friends/)).
 
+## Where did equipment fusion go?
+
+Open **Assembly** and choose the **Forge** tab. It replaced the Fusion Chamber. You can now merge two copies of an item to keep the best of both. If you have only one copy, use credits and alien drops to raise its tier. A tier upgrade always succeeds.
+
+To craft a new piece of gear, check the [recipe book](https://play.spacecorps.tech/wiki/recipe-book/) first. To improve gear you already own, check [which items the Forge accepts](https://play.spacecorps.tech/wiki/forge/).
+
 ## Equip your ship
 
 Equipment is shown from [11:27](https://youtu.be/Wx-NXKCBrW8?t=687). The pieces:
@@ -146,6 +152,12 @@ Combat starts at [16:38](https://youtu.be/Wx-NXKCBrW8?t=998). Click an alien to 
 
 Rockets ([19:21](https://youtu.be/Wx-NXKCBrW8?t=1161)) come in two sorts. **Guided** rockets (Lancet, Ember) chase your selected target. **Straight** rockets (Rivet, Scatter) fly toward your cursor, so aim them. **R** fires the last one you used. More in [Rockets](https://play.spacecorps.tech/wiki/rockets/).
 
+## What happens if you fire a rocket into a black hole?
+
+In **Danger Sector 4**, fire a **N.I.K.E.** rocket into the black hole. When the rocket reaches the event horizon, it produces [Dark Matter](https://play.spacecorps.tech/wiki/dark-matter/) crates. The black hole in **DV-2** pulls ships in too, but gives no Dark Matter.
+
+Check the [black hole’s pull and radiation zones](https://play.spacecorps.tech/wiki/black-hole/) before approaching. The DS-4 black hole grows to 1.8 times its normal size in the final 72 hours of the season.
+
 ## What happens at the end of a 30-day season?
 
 Check your rank on the Company page before the countdown begins on day 30. Your position on the company leaderboard goes into your season history. Your **rank at the wipe** determines the payout.
@@ -158,7 +170,7 @@ Check your rank on the Company page before the countdown begins on day 30. Your 
 
 For example, if you have 145 PvE points, five more will earn you the first payout. The game applies the currency caps before adding your [rank rewards](https://play.spacecorps.tech/wiki/seasons-and-rewards/). [Season Pass missions](https://play.spacecorps.tech/wiki/season-pass/) pay separately.
 
-## What survives a wipe?
+## Claim your rewards and play the season
 
 Claim missions, daily rewards and any season rewards as you go. A season lasts **30 days** and ends in a **wipe** ([21:40](https://youtu.be/Wx-NXKCBrW8?t=1300)). Your ships, drones, technologies and Skylab stay, credits and Thulium are kept up to a cap, and loose items are destroyed, so read [Wipe Timeline and Seasons](https://play.spacecorps.tech/wiki/wipe-timeline/) before day 30. Kills and missions also earn **Wipe Points**, which buy **permanent buffs** in the [buff store](https://play.spacecorps.tech/wiki/wipe-timeline/#cross-season-progression-permanent-buffs-) that no wipe takes away.
 
