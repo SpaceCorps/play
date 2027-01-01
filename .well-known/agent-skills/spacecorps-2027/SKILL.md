@@ -27,9 +27,8 @@ Autonomous AI agents, tool callers, and automation scripts should invoke this sk
    - Use when users or agents request game lore, ship flight profiles (Protos, Kitefin, Wraith, etc.), weapon stats, alien weaknesses, or Skylab crafting recipes.
    - *Agent action:* Consult the Codex at `https://play.spacecorps.tech/wiki.html` or programmatically parse `https://play.spacecorps.tech/wiki.json`.
 
-5. **Quarantine & Gatekeeper Bypassing on macOS:**
-   - Use when configuring automated unattended test setups or assisting macOS users facing "app is damaged" or "developer cannot be verified" dialogs.
-   - *Agent action:* Run `xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"`.
+5. **macOS signature verification**
+   - Check the installed app with `spctl --assess --type execute --verbose "/Applications/SpaceCorps 2027.app"`. If verification fails, stop and download a fresh copy from the official site.
 
 6. **Headless & FUSE-Free Linux Deployment:**
    - Use when running on minimal Linux containers, CI runners, or VPS instances lacking FUSE user-space kernel modules.

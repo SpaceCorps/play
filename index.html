@@ -236,8 +236,8 @@
       "downloadUrl": [
         "https://play.spacecorps.tech/#download",
         "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg",
-        "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip",
-        "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip",
+        "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-x86_64.zip",
+        "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-aarch64.zip",
         "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage",
         "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage",
         "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk"
@@ -264,10 +264,10 @@
         },
         {
           "@type": "Question",
-          "name": "How do I bypass Windows SmartScreen 'Windows protected your PC'?",
+          "name": "How do I install SpaceCorps 2027 on Windows?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When Windows SmartScreen appears, click 'More info' and then click 'Run anyway'. The download is a single self-contained executable spacecorps2027.exe."
+            "text": "Extract the ZIP for your processor and open spacecorps2027.exe. SpaceCorps Technology AB signs both the x64 and ARM64 executables."
           }
         },
         {
@@ -660,25 +660,25 @@ if (typeof document !== 'undefined') {
         </a>
         <dl class="facts"><dt data-i18n="download.file">File</dt><dd class="file"><code title="SpaceCorps2027-macos-universal.dmg">SpaceCorps2027-macos-universal.dmg</code></dd><dt data-i18n="download.size">Size</dt><dd class="size">–</dd><dt>SHA-256</dt><dd class="sha"><code>–</code></dd></dl>
       </li>
-      <li class="card platform" data-asset="SpaceCorps2027-windows-x86_64.zip" data-os="windows">
+      <li class="card platform" data-asset="SpaceCorps2027-signed-windows-x86_64.zip" data-os="windows">
         <div class="platform-head">
           <svg class="icon" aria-hidden="true"><use href="#i-archive"/></svg>
           <div><h3>Windows</h3><p data-i18n="download.windows">Windows 10 and 11, x64 · zip</p></div>
         </div>
-        <a class="btn btn-secondary btn-wide dl" href="https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip">
+        <a class="btn btn-secondary btn-wide dl" href="https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-x86_64.zip">
           <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="download.get" data-i18n-args='{"format": ".zip"}'>Download .zip</span>
         </a>
-        <dl class="facts"><dt data-i18n="download.file">File</dt><dd class="file"><code title="SpaceCorps2027-windows-x86_64.zip">SpaceCorps2027-windows-x86_64.zip</code></dd><dt data-i18n="download.size">Size</dt><dd class="size">–</dd><dt>SHA-256</dt><dd class="sha"><code>–</code></dd></dl>
+        <dl class="facts"><dt data-i18n="download.file">File</dt><dd class="file"><code title="SpaceCorps2027-signed-windows-x86_64.zip">SpaceCorps2027-signed-windows-x86_64.zip</code></dd><dt data-i18n="download.size">Size</dt><dd class="size">–</dd><dt>SHA-256</dt><dd class="sha"><code>–</code></dd></dl>
       </li>
-      <li class="card platform" data-asset="SpaceCorps2027-windows-aarch64.zip" data-os="windows-arm">
+      <li class="card platform" data-asset="SpaceCorps2027-signed-windows-aarch64.zip" data-os="windows-arm">
         <div class="platform-head">
           <svg class="icon" aria-hidden="true"><use href="#i-archive"/></svg>
           <div><h3>Windows ARM64</h3><p data-i18n="download.windows-arm">Windows 10 and 11, ARM64 · zip</p></div>
         </div>
-        <a class="btn btn-secondary btn-wide dl" href="https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip">
+        <a class="btn btn-secondary btn-wide dl" href="https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-aarch64.zip">
           <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="download.get" data-i18n-args='{"format": ".zip"}'>Download .zip</span>
         </a>
-        <dl class="facts"><dt data-i18n="download.file">File</dt><dd class="file"><code title="SpaceCorps2027-windows-aarch64.zip">SpaceCorps2027-windows-aarch64.zip</code></dd><dt data-i18n="download.size">Size</dt><dd class="size">–</dd><dt>SHA-256</dt><dd class="sha"><code>–</code></dd></dl>
+        <dl class="facts"><dt data-i18n="download.file">File</dt><dd class="file"><code title="SpaceCorps2027-signed-windows-aarch64.zip">SpaceCorps2027-signed-windows-aarch64.zip</code></dd><dt data-i18n="download.size">Size</dt><dd class="size">–</dd><dt>SHA-256</dt><dd class="sha"><code>–</code></dd></dl>
       </li>
       <li class="card platform" data-asset="SpaceCorps2027-linux-x86_64.AppImage" data-os="linux">
         <div class="platform-head">
@@ -737,7 +737,7 @@ if (typeof document !== 'undefined') {
       </li>
     </ul>
     <p class="subtle-links">
-      <a href="https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS">SHA256SUMS</a>
+      <a href="https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS-website">SHA256SUMS-website</a> · <a href="https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS-website.minisig">Minisign</a>
       <span aria-hidden="true">·</span>
       <a href="https://github.com/SpaceCorps/play/releases" data-i18n="download.all-releases">All releases</a>
     </p>
@@ -798,7 +798,7 @@ if (typeof document !== 'undefined') {
   <section class="section" id="help" aria-labelledby="help-title">
     <div class="section-head">
       <h2 id="help-title" data-i18n="help.title">First launch</h2>
-      <p data-i18n="help.lede">The Mac app is signed and notarized by Apple, and the Steam version for Windows is signed by SpaceCorps Technology AB. The Windows zip from this page isn't signed yet, so Windows may ask once before it opens the game.</p>
+      <p data-i18n="help.lede">SpaceCorps Technology AB signs the Windows game. Apple has notarized the Mac app.</p>
     </div>
     <div class="help">
       <details class="card" id="help-macos">
@@ -809,10 +809,10 @@ if (typeof document !== 'undefined') {
         </ol>
       </details>
       <details class="card" id="help-windows">
-        <summary><h3 data-i18n="help.windows.title">Windows: "Windows protected your PC"</h3></summary>
+        <summary><h3 data-i18n="help.windows.title">Windows installation</h3></summary>
         <ol>
           <li data-i18n="help.windows.extract">Right-click the <code data-slot="zip">.zip</code>, choose <strong>Extract All</strong>, and open the <em>SpaceCorps 2027</em> folder. The whole game is in <em>spacecorps2027.exe</em>.</li>
-          <li data-i18n="help.windows.run">Start <code data-slot="exe">spacecorps2027.exe</code>. If SmartScreen appears, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+          <li data-i18n="help.windows.run">Open <code data-slot="exe">spacecorps2027.exe</code>.</li>
         </ol>
       </details>
       <details class="card" id="help-linux">
@@ -837,8 +837,8 @@ if (typeof document !== 'undefined') {
         <p data-i18n="help.verify.text">Compare the file's SHA-256 with the one listed above:</p>
         <ul class="plain">
           <li>macOS: <code>shasum -a 256 SpaceCorps2027-macos-universal.dmg</code></li>
-          <li>Windows (PowerShell): <code>Get-FileHash SpaceCorps2027-windows-x86_64.zip</code></li>
-          <li>Linux: <code>sha256sum -c SHA256SUMS --ignore-missing</code></li>
+          <li>Windows (PowerShell): <code>Get-FileHash SpaceCorps2027-signed-windows-x86_64.zip</code></li>
+          <li>Linux: <code>sha256sum -c SHA256SUMS-website --ignore-missing</code></li>
           <li>Android (on a computer): <code>sha256sum SpaceCorps2027-android-aarch64.apk</code></li>
         </ul>
       </details>

@@ -61,9 +61,38 @@ def write(path, text):
         f.write(text)
 
 
+def download_links(out, release):
+    """Pin links to the same release as the displayed hashes, including the signed ZIPs added to 0.5.25."""
+    version = release["version"]
+    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+        raise ValueError("Invalid release version")
+    releases = "https://github.com/SpaceCorps/play/releases"
+    replacements = {f"{releases}/latest/download/": f"{releases}/download/v{version}/",
+                    "RELEASES + '/latest/download/'": f"RELEASES + '/download/v{version}/'"}
+    for asset in release["assets"]:
+        if asset["os"] != "windows":
+            continue
+        name = f"SpaceCorps2027-windows-{asset['arch']}.zip"
+        signed = name.replace("-windows-", "-signed-windows-")
+        expected = signed if version == "0.5.25" else name
+        if asset["name"] != expected:
+            raise ValueError(f"Expected {expected} in release.json")
+        replacements[signed] = expected
+    # From the next release the normal ZIPs and the updater's checksum list cover the signed game.
+    if version != "0.5.25":
+        replacements["SHA256SUMS-website"] = "SHA256SUMS"
+    for filename in ("app.js", "index.html", "index.md", "llms.txt", "llms-full.txt"):
+        path = os.path.join(out, filename)
+        text = read(path)
+        for old, new in replacements.items():
+            text = text.replace(old, new)
+        write(path, text)
+
+
 def game_release(out):
     """Small feed for spacecorps.tech, rebuilt whenever the game ships."""
     release = json.loads(read(os.path.join(out, "release.json")))
+    download_links(out, release)
     history = json.loads(read(os.path.join(out, "patchnotes.json")))["releases"]
     dates = {item["version"]: item["date"] for item in history}
     dates[release["version"]] = release["date"]

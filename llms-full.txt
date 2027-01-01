@@ -62,11 +62,11 @@ Every release published to `https://github.com/SpaceCorps/play/releases` updates
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg`
 
 2. **Windows x86_64:**
-   - Filename: `SpaceCorps2027-windows-x86_64.zip`
+   - Filename: `SpaceCorps2027-signed-windows-x86_64.zip`
    - Target Architectures: `x86_64` (AMD64 / Intel 64)
-   - Size: 434,755,846 bytes (434.8 MB)
-   - SHA-256: `f9998061adeade562cf55feb816316a8717ff030a7430d3465420956063cf7b1`
-   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip`
+   - Size: 434,765,326 bytes (434.8 MB)
+   - SHA-256: `1441ebd9afc31c88b28364d2fff220c37f5c87ce4d1de770b2f52e1fd55bf0d8`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-x86_64.zip`
 
 3. **Linux AppImage:**
    - Filename: `SpaceCorps2027-linux-x86_64.AppImage`
@@ -83,11 +83,11 @@ Every release published to `https://github.com/SpaceCorps/play/releases` updates
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz`
 
 5. **Windows x86_64:**
-   - Filename: `SpaceCorps2027-windows-aarch64.zip`
+   - Filename: `SpaceCorps2027-signed-windows-aarch64.zip`
    - Target Architectures: `aarch64`
-   - Size: 431,871,980 bytes (431.9 MB)
-   - SHA-256: `33eed2992ab6956fd55931341792f8b9d43e906181aaf9b6c0cc8393ea7bb646`
-   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip`
+   - Size: 431,569,253 bytes (431.6 MB)
+   - SHA-256: `047f0e6c0c984af02b717772f0f09d2d49a5fd790d401463b447818b1014e216`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-aarch64.zip`
 
 6. **Linux AppImage:**
    - Filename: `SpaceCorps2027-linux-aarch64.AppImage`
@@ -110,10 +110,9 @@ Every release published to `https://github.com/SpaceCorps/play/releases` updates
    - SHA-256: `8ecf7b6b534cf14ba6b8b3c37d20c589397fa58ead2b7a38f208eaeeaa418a65`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk`
 
-Signed checksums: each release also carries `SHA256SUMS` (the SHA-256 of every package above,
-`https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS`) and `SHA256SUMS.minisig`, its signature by the
-SpaceCorps release key ([minisign](https://jedisct1.github.io/minisign/)). The in-game updater installs an
-update only when that signature verifies.
+Signed checksums: the website provides `SHA256SUMS-website` (the SHA-256 of every package above,
+`https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS-website`) and `SHA256SUMS-website.minisig`, its signature by the
+SpaceCorps release key ([minisign](https://jedisct1.github.io/minisign/)). The in-game updater checks a separate signed list for the original release files.
 <!-- /release:packages -->
 
 ---
@@ -124,11 +123,11 @@ update only when that signature verifies.
 The macOS disk image is signed with an Apple Developer ID and notarized by Apple. Drag `SpaceCorps 2027.app` to `/Applications`, open it and confirm **Open**.
 
 ### Windows Security Handling
-The Steam version is signed by SpaceCorps Technology AB. The zip from the download page is not signed yet, so Windows SmartScreen may warn:
+SpaceCorps Technology AB signs both Windows executables.
 
 1. Extract the zip: the whole game is in `spacecorps2027.exe` (no `assets` subfolder).
-2. Launch `spacecorps2027.exe`.
-3. In SmartScreen modal, click **More info** -> **Run anyway**.
+2. Check the publisher under **Properties → Digital Signatures**.
+3. Launch `spacecorps2027.exe`.
 
 ### Linux Execution
 AppImages require execute permissions and user-space FUSE support:
