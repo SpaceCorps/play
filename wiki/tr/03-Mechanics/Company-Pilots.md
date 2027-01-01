@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a34d37c0fef615c -->
+<!-- wiki-i18n source: 9a04958f8101fbc1 -->
 <!-- wiki-i18n title: Şirket pilotları -->
 # Şirket pilotları {#company-pilots}
 
@@ -15,7 +15,7 @@ Her şirket, ana sektörlerinde (`M-1` ile `M-4`, `T-1` ile `T-4`, `G-1` ile `G-
   - soğurma %45: kalkanları her vuruşun %45’ini, gövdeleri %55’ini alır
   - salvo başına 210 temel hasar (x1 cephane), %1 kritik şans, 700 menzil
 - **Mini haritada**: kendi şirketinin pilotları için yeşil bir elmas, başka bir şirketinkiler için kehribar rengi bir elmas.
-- **Rütbe yok**: uçuşta bir pilotun adından önceki küçük simge, pilotun [rütbesi](/wiki/03-Mechanics/Ranks.md) olup gerçek pilotlara aittir. Şirket pilotlarının rütbesi yoktur ve şirketinin rütbe sıralamasında yer almazlar. Şirket sayfası şirketinin gerçek pilotlarını en çok PvE puanı olandan başlayarak listeler; bir pilotun rütbesi, o listedeki PvE puanından ve en iyi altı rütbe için şirketin kontenjanlarından gelir.
+- **Rütbe yok**: uçuşta bir pilotun adından önceki küçük simge, pilotun [rütbesi](/wiki/03-Mechanics/Ranks.md) olup gerçek pilotlara aittir. Şirket pilotlarının rütbesi yoktur ve şirketinin rütbe sıralamasında yer almazlar. Şirket sayfası dünyandaki şirketinin gerçek pilotlarını en çok PvE puanı olandan başlayarak listeler; bir pilotun rütbesi, o listedeki PvE puanından ve en iyi altı rütbe için şirketin o dünyadaki kontenjanlarından gelir.
 
 ## Ne yaparlar {#what-they-do}
 

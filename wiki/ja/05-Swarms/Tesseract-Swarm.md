@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Tesseract の群れ -->
 # Tesseract の群れ {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ Tesseract の群れは、巨大な母艦 **Tesseract** 1隻と、攻撃されて
 - **Facet は Tesseract のまわりを飛び回り、射程内のパイロットを撃ちます。** 最大ダメージのパイロットや特定のパイロットを追うことはありません。各 Facet は、Tesseract を囲む広いリングのランダムな場所へ、あらゆる方向に短い飛行を自分で繰り返し、Tesseract を攻撃したパイロットが射程に入ると、そのうち最も近い者を撃ちます。固まっているグループは、Tesseract のまわりに散らばったグループよりも、同時に射程に入る Facet が少なく、その攻撃も分け合えます。Facet は船体もシールドも小さく、倒すと [Phantasm](/wiki/04-Aliens/Phantasm.md) と同じ報酬が支払われ、さらに近くのパイロットへの一斉射撃を1回減らせます。Tesseract を攻撃していないパイロットは標的になりません。
 - **十分に離れていれば撃たれません。** Facet は、Tesseract から*ひと目で*の一覧の距離より遠くへは行きません。その距離と Facet のレーザーの射程の外にいるパイロットは、どれだけダメージを与えていても撃たれません。撃つ相手がいない Facet は Tesseract のまわりを飛び続け、Tesseract が放っておかれると去ります。
 - **Beta と Gamma はもっと手強いです。** これらのワールドの群れは強く（[ワールド](/wiki/05-Swarms/Swarms.md#the-worlds)）、Tesseract の自己修復も Facet の一斉射撃も強くなります。
-- **危険セクターは PvP です。** ライバルが戦いの最中にグループを攻撃することがあります。残骸のそばには、待ち構えられるコンテナは残りません。戦利品は、撃破で報酬を受け取るパイロットそれぞれの[プライベートコンテナ](/wiki/03-Mechanics/Cargo.md#private-boxes)で、そのパイロットだけが見て取ることができます。仲間と一緒に行きましょう。
+- **危険セクターは PvP です。** ライバルが戦いの最中にグループを攻撃することがあります。残骸のそばには、待ち構えられるコンテナは残りません。戦利品は[プライベートコンテナ](/wiki/03-Mechanics/Cargo.md#private-boxes)に入り、報酬を受け取る陣営で取り分を得たパイロット1人につき1つ置かれ、そのパイロットだけが見て取ることができます。仲間と一緒に行きましょう。
 - **Tesseract は戻ってきます。** *ひと目で*の一覧の時間のあと、全快の状態で、元の場所に現れます。
 
 ## リーダーの3つの段階 {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ Tesseract の群れは、巨大な母艦 **Tesseract** 1隻と、攻撃されて
 
 ## 報酬とドロップ {#rewards-and-drops}
 
-Tesseract の報酬は、その戦いの重さに見合っています。多数の Crystalys を合わせたほどの額で、受けるダメージに対しては最も報酬の高いエイリアンである Crystalys よりも多く支払われます。報酬は、戦ったパイロットの間でダメージに応じて分けられます（[ボス撃破の報酬](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。最もダメージを与えたパイロットだけのコンテナはありません。撃破で報酬を受け取るパイロットはそれぞれ、Reinforced Hull Plate、Velkonite Reinforced Plate、Orvium Reinforced Plate、Power Core、Ancient Control Unit、Dark Matter が入った自分専用の[プライベートコンテナ](/wiki/03-Mechanics/Cargo.md#private-boxes)を受け取り、本人だけが見て取ることができます（10分間）。中身は、[Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) の戦利品と同じく、本人のダメージの取り分で抽選されます。ダメージの5分の1を与えたパイロットは、表の数量の約5分の1を受け取り、グループでは各パイロットがグループの取り分の自分の分を、報酬の分け方と同じように受け取ります。Dark Matter にはパイロットごとの上限があります。1回の撃破で受け取れるのは、取り分がどれだけ大きくても最大5個で（グループでは、まず各パイロットの分が切り分けられ、上限は各パイロットごとに適用されます）、上限を超えた分は失われ、ほかの人には配られません。Facet は [Phantasm](/wiki/04-Aliens/Phantasm.md) と同じクレジット、Thulium、XP、名誉を支払い、撃破としても数えられます（統計、実績、ドローンと P.E.T. の経験値）が、ドロップはなく、PvE ポイントも加算されません。
+Tesseract の報酬は、その戦いの重さに見合っています。多数の Crystalys を合わせたほどの額で、受けるダメージに対しては最も報酬の高いエイリアンである Crystalys よりも多く支払われます。報酬は、戦ったパイロットの間でダメージに応じて分けられます（[ボス撃破の報酬](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。最もダメージを与えたパイロットだけのコンテナはありません。報酬を受け取る陣営で取り分を得たパイロットはそれぞれ、Reinforced Hull Plate、Velkonite Reinforced Plate、Orvium Reinforced Plate、Power Core、Ancient Control Unit、Dark Matter が入った自分専用の[プライベートコンテナ](/wiki/03-Mechanics/Cargo.md#private-boxes)を受け取り、本人だけが見て取ることができます（10分間）。中身は、[Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) の戦利品と同じく、本人のダメージの取り分で抽選されます。ダメージの5分の1を与えたパイロットは、表の数量の約5分の1を受け取り、グループでは、[取り分を得た](/wiki/03-Mechanics/Cargo.md#personal-crates)パイロットがグループの分を均等に分けます。Dark Matter にはパイロットごとの上限があります。1回の撃破で受け取れるのは、取り分がどれだけ大きくても最大5個で（グループでは、まず各パイロットの分が切り分けられ、上限は各パイロットごとに適用されます）、上限を超えた分は失われ、ほかの人には配られません。Facet は [Phantasm](/wiki/04-Aliens/Phantasm.md) と同じクレジット、Thulium、XP、名誉を支払い、撃破としても数えられます（統計、実績、ドローンと P.E.T. の経験値）が、ドロップはなく、PvE ポイントも加算されません。
 
 ## 数値 {#the-numbers}
 
@@ -82,7 +82,7 @@ Tesseract の報酬は、その戦いの重さに見合っています。多数�
 | 名誉 | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | 撃破1回あたりの PvE ポイント | 42 | 42 | 42 |
 
-**撃破で報酬を受け取る全パイロットへのドロップ**：それぞれに1つ、本人だけのコンテナ。中身はこの数量の本人の取り分です。
+**報酬を受け取る陣営で取り分を得た全パイロットへのドロップ**：それぞれに1つ、本人だけのコンテナ。中身はこの数量の本人の取り分です。
 
 | アイテム |
 | :--- |

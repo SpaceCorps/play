@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Szezonok és jutalmak -->
 # Szezonok és jutalmak {#seasons-and-rewards}
 
-Minden wipe lezárja a szezonodat. A szerver feljegyzi az elért rangodat, a vállalatod ranglistáján elfoglalt helyezésedet és a szezon számaidat, és kifizet a rangodért. Ez az oldal tartalmazza a rang szerinti jutalmakat, hogy ki kap fizetést, hogyan indulnak újra a rangpontok, mit mutat a Szezonjelentés és az előzményeid, és hol jönnek be a felső határok. A wipe többi része a [Wipe-idővonal és szezonok](/wiki/03-Mechanics/Wipe-Timeline.md) oldalon van.
+Minden wipe lezárja a szezonodat. A szerver feljegyzi az elért rangodat, a vállalatod annak a világnak a ranglistáján elfoglalt, amelyben játszottál, helyezésedet és a szezon számaidat, és kifizet a rangodért. Ez az oldal tartalmazza a rang szerinti jutalmakat, hogy ki kap fizetést, hogyan indulnak újra a rangpontok, mit mutat a Szezonjelentés és az előzményeid, és hol jönnek be a felső határok. A wipe többi része a [Wipe-idővonal és szezonok](/wiki/03-Mechanics/Wipe-Timeline.md) oldalon van.
 
 ## Mit fizet egy szezon {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Azért a rangért kapsz fizetést, amelyet a wipe pillanatában viselsz, úgy, a
 | 23 | Admirális | 45 000 | 5 250 000 | 11 200 | 350 | 7 |
 | 24 | Senior admirális | 50 000 | 6 300 000 | 13 500 | 400 | 7 |
 
-**A korona.** Az egész szerver legtöbb PvE-pontjával rendelkező pilótája a wipe-nál a rangja jutalmán felül **+100 wipe-pontot** és **7 nap prémiumot** kap.
+**A korona.** Minden világnak van egy. Egy világ legtöbb PvE-pontjával rendelkező pilótája a wipe-nál a rangja jutalmán felül **+100 wipe-pontot** és **7 nap prémiumot** kap.
 
 ### Konténerek szint szerint {#containers-by-tier}
 
@@ -70,7 +70,7 @@ A zsákmánykonténereket a rangod **szintje** szerint fizetik: három rang egy 
 
 ### Szezonális kinézetek {#season-looks}
 
-Két [kinézet](/wiki/06-Items/Cosmetics.md) jár a rangodért: a **Laurel** aura a Junior tábornok rangtól, a **Prism** kipufogóeffekt pedig a Junior admirális rangtól. Mindegyiket egyszer adják, és örökre a fiókodon marad. A koronát viselő pilóta a **Crown** aurát és a **Sovereign** kipufogóeffektet is megkapja.
+Két [kinézet](/wiki/06-Items/Cosmetics.md) jár a rangodért: a **Laurel** aura a Junior tábornok rangtól, a **Prism** kipufogóeffekt pedig a Junior admirális rangtól. Mindegyiket egyszer adják, és örökre a fiókodon marad. Egy koronát viselő pilóta a **Crown** aurát és a **Sovereign** kipufogóeffektet is megkapja.
 
 ## Ki kap fizetést {#who-is-paid}
 
@@ -93,7 +93,7 @@ A 2. szezon, amely a 2026. november 6-i wipe-pal kezdődött, volt az első, ame
 
 Amikor egy wipe lezárta a szezonodat, a bázison megnyílik egy **Szezonjelentés**, egyszer, az első alkalommal, amikor utána a bázison vagy. Ha offline voltál, vár rád. Ezt mutatja:
 
-* a rangodat és a helyezésedet a vállalatod ranglistáján (és a koronát, ha viselted);
+* a rangodat és a helyezésedet a vállalatod annak a világnak a ranglistáján, amelyben játszottál (és a koronát, ha viselted);
 * a wipe-ra eső számaidat: PvE- és PvP-pontok, nyert szintek, tapasztalat, becsület, kilövések, küldetések és játékidő;
 * mi **maradt meg**: a hajóid, a felszerelés, amely a helyén maradt, a tranzittárolód tartalma;
 * mi **veszett el**: a tárolón kívüli tárgyak, és ha felső határ érvényes volt, a fölötte lévő kredit és Thulium;

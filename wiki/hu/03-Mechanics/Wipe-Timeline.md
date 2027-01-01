@@ -151,7 +151,7 @@ A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a r
 
 ## Mit állít vissza {#what-resets}
 
-* **A szezonbeli rangod.** Bekerül a szezonjaid előzményei közé (Szezon › Fejlődés) a vállalatod ranglistáján elfoglalt helyezéseddel, a rangpontjaid pedig újra nulláról indulnak ([friss pontok](#fresh-points)).
+* **A szezonbeli rangod.** Bekerül a szezonjaid előzményei közé (Szezon › Fejlődés) a vállalatod annak a világnak a ranglistáján elfoglalt helyezéseddel, amelyben játszottál, a rangpontjaid pedig újra nulláról indulnak ([friss pontok](#fresh-points)).
 * **A wipe-pontok forrásai**: az idegenek kilövései, valamint a küldetések és a Dormant Knowledge átvételei, hogy újra megszerezhesd őket ([Wipe-pontok szerzése](#earning-wipe-points)). A wipe-pontjaid és a buffjaid megmaradnak.
 * **Az idegenek kilövései.** Annak a wipe-nak számítanak, amelyben vagy, az összesített számaid pedig megmaradnak.
 * **Minden tárgy, amelyet nem tartanak meg**: nyersanyag, tartalék felszerelés, lemezek, Cluster Chunkok és a többi. A Skylabod valamelyik moduljából kivett hajtómű vagy lézer ugyanolyan tartalék, mint a többi; amelyek még be vannak szerelve, megmaradnak. Amit a wipe előbb visszaad neked (lásd alább), az ugyanolyan tárgy, mint a többi.
@@ -167,7 +167,7 @@ A Tranzittároló fül **Tartalom befagyasztása** gombja biztonsági retesz a r
 
 ## Mit kapsz {#what-you-get}
 
-A rang, amelyet a wipe pillanatában viselsz, **wipe-pontot**, **prémium napokat** és a ranggal növekvő indulótőkét fizet **kreditben és Thuliumban**. Az egész szerver legtöbb PvE-pontjával rendelkező pilótája, a korona viselője ráadásul többet kap. A táblázat a [Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank) oldalon van.
+A rang, amelyet a wipe pillanatában viselsz, **wipe-pontot**, **prémium napokat** és a ranggal növekvő indulótőkét fizet **kreditben és Thuliumban**. Minden világ legtöbb PvE-pontjával rendelkező pilótája, a világ koronájának viselője ráadásul többet kap. A táblázat a [Szezonok és jutalmak](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank) oldalon van.
 
 A legmagasabb rangok egy **kinézetet** is kapnak ([Szezonális kinézetek](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Hogyan működnek a világok:
 
 A rangod jutalmain túl a játékod állandó erőt épít, amit semmilyen wipe nem vesz el. Az idegenek legyőzése és a küldetések teljesítése **wipe-pontot (WP)** ad, amit állandó buffokra költesz, a wipe-pontok forrásai pedig minden wipe-nál újra indulnak, így minden szezonban megszerezheted őket. Maguk a [küldetéseid](/wiki/03-Mechanics/Quests.md), a teljesítettek és a folyamatban lévők is, átvihetők: mindegyik pilótánként csak egyszer teljesíthető, soha többé, kivéve azokat a szintküldetéseket, amelyeket a 0.4.10-es frissítés átdolgozott: közülük 64-et még egyszer felkínálnak ([Küldetések](/wiki/03-Mechanics/Quests.md#reworked-missions)). Wipe után [megismételheted](/wiki/03-Mechanics/Quests.md#repeating-missions) a teljesítetteket, a teljes jutalmukért.
 
-**Klánok és rangok.** A wipe minden klánt feloszlat, a Flottakincstárával, a bejegyzéseivel, a naplójával, a szerződéseivel, a pontjaival és a bónuszszintjeivel együtt, így minden szezon új verseny egy klán alapításáért és a bónuszai megtöltéséért; a kreditek, amelyeket a klán már kifizetett neked, megmaradnak, és az adományi keretedet sem nullázza ([Klánok](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Vezérek és Alvezérek: a visszaszámlálás vége előtt fizessétek ki a Flottakincstárat. A szezonbeli rangod bekerül az előzményeidbe, a rangpontjaid pedig újra indulnak, így minden szezon új mászás a vállalatod ranglistáján ([Rangok](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Klánok és rangok.** A wipe minden klánt feloszlat, a Flottakincstárával, a bejegyzéseivel, a naplójával, a szerződéseivel, a pontjaival és a bónuszszintjeivel együtt, így minden szezon új verseny egy klán alapításáért és a bónuszai megtöltéséért; a kreditek, amelyeket a klán már kifizetett neked, megmaradnak, és az adományi keretedet sem nullázza ([Klánok](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Vezérek és Alvezérek: a visszaszámlálás vége előtt fizessétek ki a Flottakincstárat. A szezonbeli rangod bekerül az előzményeidbe, a rangpontjaid pedig újra indulnak, így minden szezon új mászás a vállalatod világodbeli ranglistáján ([Rangok](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### Az állandó buffok boltja {#the-permanent-buff-store}
 Az összegyűjtött WP-det állandó buffokra költheted, amelyek örökre átívelnek az összes szezonon. Ezek a buffok halmozódnak, és jelentős passzív bónuszokat adnak:

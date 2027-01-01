@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bdd2013aa0776202 -->
+<!-- wiki-i18n source: 04b0527e5d7b4a21 -->
 <!-- wiki-i18n title: Erfolge -->
 # Erfolge {#achievements}
 
@@ -145,7 +145,7 @@ Ein versteckter Erfolg, der noch gesperrt ist, ist eine geschlossene Karte ohne 
 
 ## Titel {#titles}
 
-Ein **Titel** ist eine kurze Textzeile neben dem Namen eines Piloten. 32 der 72 Erfolge geben einen, für immer deiner, sobald du den Erfolg freischaltest. Titel kommen auch vom Ende einer Saison (dein Rang, der beste Pilot jedes Konzerns und der Pilot mit den meisten PvE-Punkten) und vom Team des Spiels, etwa der Titel **Pioneer** für jedes Konto, das am Tag des Steam-Starts des Spiels existierte.
+Ein **Titel** ist eine kurze Textzeile neben dem Namen eines Piloten. 32 der 72 Erfolge geben einen, für immer deiner, sobald du den Erfolg freischaltest. Titel kommen auch vom Ende einer Saison (dein Rang, der beste Pilot jedes Konzerns in jeder Welt und der Pilot mit den meisten PvE-Punkten jeder Welt) und vom Team des Spiels, etwa der Titel **Pioneer** für jedes Konto, das am Tag des Steam-Starts des Spiels existierte.
 
 - Du besitzt viele Titel und **trägst einen** auf einmal. Du wählst ihn in deinem **Pilotenprofil** und kannst ihn wieder ablegen.
 - Dein Titel erscheint in deinem **Profil**, in den **Ranglisten**, im **Gruppen**-Fenster und wenn du im **Chat** auf deinen Namen zeigst. Seit 0.4.27 erscheint er auch auf der Karte: als kleine, gedämpfte Zeile in der Seltenheitsfarbe des Titels **über dem Namen des Schiffs jedes Piloten**, auch über deinem. Ein langer Titel wird mit Auslassungspunkten abgeschnitten. In einer Menge (mehr als acht Piloten auf dem Bildschirm) behalten nur deine Freunde, dein Ziel und das Schiff, das du gewählt hast, ihren Titel, damit der Bildschirm lesbar bleibt. Im Zielfenster und auf der Minikarte erscheint er nicht.

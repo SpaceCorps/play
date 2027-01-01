@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf19a79a709d51e3 -->
+<!-- wiki-i18n source: b600898a2e9e9383 -->
 <!-- wiki-i18n title: Forja -->
 # La Forja {#the-forge}
 
@@ -101,6 +101,7 @@ Sintonizar las cuatro ranuras de una pieza cuesta 150 Echo Shards (10 + 20 + 40 
 | Mazmorra de clan: etapa 1 | 24 | 10 |
 | Mazmorra de clan: etapa 2 | 16 | 12 |
 | Mazmorra de clan: etapa 3 | 16 | 14 |
+| Mazmorra de clan: etapa 4 | 16 | 16 |
 
 - Las **puertas en solitario** pagan sus shards cada vez que se completan, las **mazmorras de clan** con cada finalización pagada de una etapa.
 - Los **Heartshards** vienen con la primera vez que se completa cada puerta y cada etapa de mazmorra en una temporada (1) y con un 5 % de probabilidad de 1 más cada vez que se completa una. Los NPC raros también los sueltan: un 10 % Davidski, un 5 % Dormant Force y Tesseract. La página de [Recursos](/wiki/06-Items/Resources.md#heartshard) tiene el resto.

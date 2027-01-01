@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Tesseract sürüsü -->
 # Tesseract sürüsü {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ Tesseract sürüsü, tek bir devasa ana gemi olan **Tesseract** ile vurulduğu s
 - **Facet gemileri Tesseract’ın çevresinde uçar ve menzildekilere ateş eder.** En çok hasar verenin ya da herhangi tek bir pilotun peşine düşmezler: her Facet, Tesseract’ın çevresindeki geniş bir halkanın rastgele yerlerine her yönde kendi kısa uçuşlarını yapar ve Tesseract’a vurmuş bir pilot menziline girince onlardan en yakınına ateş eder. Bir arada duran grup, Tesseract’ın çevresine dağılmış bir gruba göre aynı anda daha az Facet’in menzilindedir ve ateşi paylaşır. Bir Facet’in gövdesi ve kalkanı azdır, birini düşürmek bir [Phantasm](/wiki/04-Aliens/Phantasm.md) kadar öder ama yakınındaki pilotlardan bir salvoyu alır. Tesseract’a vurmamış bir pilot hedefleri değildir.
 - **Yeterince uzak duran bırakılır.** Facet gemileri Tesseract’tan *Bir bakışta* listesindeki mesafeden daha uzağa gitmez; bu mesafenin ve bir Facet’in lazer menzilinin ötesinde kalan pilota, ne kadar hasar vermiş olursa olsun ateş edilmez. Ateş edecek kimsesi olmayan Facet, Tesseract’ın çevresinde uçmaya devam eder ve Tesseract kendi hâline bırakılınca gider.
 - **Beta ve Gamma daha zordur.** O dünyaların sürüleri daha güçlüdür ([Dünyalar](/wiki/05-Swarms/Swarms.md#the-worlds)); Tesseract’ın kendini onarması ve her Facet’in salvosu da öyle.
-- **Tehlike Sektörleri PvP’dir.** Bir rakip savaşın ortasında gruba saldırabilir. Enkazın başında onun bekleyebileceği bir kutu yoktur: ganimet, öldürmenin ödediği her pilot için bir [özel kutudur](/wiki/03-Mechanics/Cargo.md#private-boxes); onu yalnızca o pilot görüp alabilir. Yalnız gitme.
+- **Tehlike Sektörleri PvP’dir.** Bir rakip savaşın ortasında gruba saldırabilir. Enkazın başında onun bekleyebileceği bir kutu yoktur: ganimet [özel kutulardadır](/wiki/03-Mechanics/Cargo.md#private-boxes): ödeme alan bir tarafta pay kazanan her pilota birer tane; onu yalnızca o pilot görüp alabilir. Yalnız gitme.
 - **Tesseract geri gelir**: *Bir bakışta* listesindeki sürenin ardından, tam güçle, yerinde.
 
 ## Liderin üç aşaması {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ Bu savaşın üç aşaması vardır ([nasıl işlediği](/wiki/03-Mechanics/Spec
 
 ## Ödüller ve ganimet {#rewards-and-drops}
 
-Tesseract, olduğu savaşın karşılığını öder: birçok Crystalys’in toplamı kadar, ve yuttuğu hasara göre en çok ödeyen uzaylı olan bir Crystalys’ten daha fazlasını. Ödeme, onunla savaşan pilotlar arasında hasara göre bölüşülür ([patron öldürmesi nasıl öder](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). En çok hasar veren pilot için ayrı bir kutu yoktur. Öldürmenin ödediği her pilot, yalnızca kendisinin görüp alabildiği kendi [özel kutusunu](/wiki/03-Mechanics/Cargo.md#private-boxes) alır; kutu 10 dakika durur ve içinde Reinforced Hull Plate, Velkonite ve Orvium Reinforced Plate, Power Core, Ancient Control Unit ve Dark Matter bulunur. Kutu, [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) ganimeti gibi, pilotun hasar payına göre çekilir: hasarın beşte birini veren, tablodaki miktarların yaklaşık beşte birini alır; grupta ise her pilot, ödemenin paylaşıldığı gibi grubun payından kendi bölümünü alır. Dark Matter için pilot başına bir üst sınır vardır: bir öldürmeden en çok 5 alır, payı ne kadar büyük olursa olsun (grupta önce her pilotun bölümü ayrılır, üst sınır her pilot için ayrı uygulanır), sınırı aşan kısım kaybolur, başkalarına verilmez. Bir Facet, Kredi, Thulium, XP ve Onur olarak bir [Phantasm](/wiki/04-Aliens/Phantasm.md) kadar öder ve öldürülmesi bir öldürme olarak sayılır (istatistiklerinde, başarımlarda, dronlarının ve P.E.T.’lerinin deneyiminde), ama hiçbir şey düşürmez ve PvE puanı vermez.
+Tesseract, olduğu savaşın karşılığını öder: birçok Crystalys’in toplamı kadar, ve yuttuğu hasara göre en çok ödeyen uzaylı olan bir Crystalys’ten daha fazlasını. Ödeme, onunla savaşan pilotlar arasında hasara göre bölüşülür ([patron öldürmesi nasıl öder](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). En çok hasar veren pilot için ayrı bir kutu yoktur. Ödeme alan bir tarafta pay kazanan her pilot, yalnızca kendisinin görüp alabildiği kendi [özel kutusunu](/wiki/03-Mechanics/Cargo.md#private-boxes) alır; kutu 10 dakika durur ve içinde Reinforced Hull Plate, Velkonite ve Orvium Reinforced Plate, Power Core, Ancient Control Unit ve Dark Matter bulunur. Kutu, [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) ganimeti gibi, pilotun hasar payına göre çekilir: hasarın beşte birini veren, tablodaki miktarların yaklaşık beşte birini alır; grupta ise [pay kazanan](/wiki/03-Mechanics/Cargo.md#personal-crates) pilotlar grubun payını eşit böler. Dark Matter için pilot başına bir üst sınır vardır: bir öldürmeden en çok 5 alır, payı ne kadar büyük olursa olsun (grupta önce her pilotun bölümü ayrılır, üst sınır her pilot için ayrı uygulanır), sınırı aşan kısım kaybolur, başkalarına verilmez. Bir Facet, Kredi, Thulium, XP ve Onur olarak bir [Phantasm](/wiki/04-Aliens/Phantasm.md) kadar öder ve öldürülmesi bir öldürme olarak sayılır (istatistiklerinde, başarımlarda, dronlarının ve P.E.T.’lerinin deneyiminde), ama hiçbir şey düşürmez ve PvE puanı vermez.
 
 ## Değerler {#the-numbers}
 
@@ -82,7 +82,7 @@ Crystalys temel alınarak, gövdesinin %1.250 kadarıyla yapılmıştır; silah�
 | Onur | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | Öldürme başına PvE puanı | 42 | 42 | 42 |
 
-**Öldürmenin ödediği her pilota ganimet**: herkese bir kutu, yalnızca ona ait, bu miktarlardan payıyla.
+**Ödeme alan bir tarafta pay kazanan her pilota ganimet**: herkese bir kutu, yalnızca ona ait, bu miktarlardan payıyla.
 
 | Eşya |
 | :--- |

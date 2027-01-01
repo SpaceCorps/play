@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Dungeons -->
 # Dungeons
 
@@ -24,7 +24,7 @@ Ein Dungeon ist kein [Solo-Tor](/wiki/03-Mechanics/Solo-Gates.md). Ein Solo-Tor 
 - **Labyrinthe**: 8; beim Öffnen eines Dungeons wird einer ausgewählt
 - **Boss-Raum**: Öffnet sich, wenn 75 % der Crystalys und ihrer Twins zerstört sind, aufgerundet, und jede Beutezone erobert ist
 - **Sammeln**: 10 min zum Sammeln und Starten. Ein Dungeon, den niemand startet, schließt sich, und sein Preis geht an die Clan-Bank zurück
-- **Zeitlimit**: Stufe 1: 95 min, Stufe 2: 130 min, Stufe 3: 165 min ab dem Start. Läuft sie ab, scheitert der Dungeon und der Durchgang zahlt nichts
+- **Zeitlimit**: Stufe 1: 95 min, Stufe 2: 130 min, Stufe 3: 165 min, Verdorbener Dungeon: 200 min ab dem Start. Läuft sie ab, scheitert der Dungeon und der Durchgang zahlt nichts
 - **Leer**: Ein Dungeon, in dem 3 min lang niemand ist, scheitert
 - **Nachdem der Kriegsherr gefallen ist**: Der Dungeon bleibt 2 min lang für die Piloten darin offen
 - **Rückkehr**: Ein Pilot, der gegangen oder zerstört wurde, kann beliebig oft wieder hineinfliegen, mit mindestens 20 s Abstand zwischen zwei Rückkehren
@@ -72,6 +72,7 @@ Ein Dungeon hat eine Stufe, und die Stufe ist sein Schwierigkeitsgrad. Eine höh
 | **Stufe 1** | Ab Level 6 | ×1 | ×1 | ×1 | 500.000 |
 | **Stufe 2** | Ab Level 7 | ×1,5 | ×1 | ×1,5 | 1.000.000 |
 | **Stufe 3** | Ab Level 8 | ×2 | ×1 | ×2 | 2.000.000 |
+| **Verdorbener Dungeon** | Ab Level 9 | ×2,5 | ×1 | ×4 | 4.000.000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@ Vier Arten von Aliens bewachen das Labyrinth. Sie warten in Rudeln in den Gänge
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Aliens, für eine Gruppe von 5 | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Zusammen | 235 | 235 | 235 |
-| Zum Öffnen des Boss-Raums | 34 | 34 | 34 |
-| Die Welle einer Beutezone | 12 × Dungeon Goombah und 1 × Dungeon Crystalys | 12 × Dungeon Goombah und 1 × Dungeon Crystalys | 12 × Dungeon Goombah und 1 × Dungeon Crystalys |
+| Aliens, für eine Gruppe von 5 | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Zusammen | 235 | 235 | 235 | 235 |
+| Zum Öffnen des Boss-Raums | 34 | 34 | 34 | 34 |
+| Die Welle einer Beutezone | 12 × Dungeon Goombah und 1 × Dungeon Crystalys | 12 × Dungeon Goombah und 1 × Dungeon Crystalys | 12 × Dungeon Goombah und 1 × Dungeon Crystalys | 12 × Dungeon Goombah und 1 × Dungeon Crystalys |
 
 - **Die Welle einer Beutezone wartet auf Platz**: Sobald 10 je Pilot der Gruppe am Leben sind oder 70 insgesamt
 
@@ -115,19 +116,19 @@ Die Arten der Reihe nach. Hülle und Schild sind die üblichen Werte mal dem Fak
 - **Fliegt in Rudeln zu**: 6
 - **Zahlt und lässt fallen wie**: Goombah
 
-|  | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| Hülle | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Schild | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Tempo | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Laserreichweite | 800 | 800 | 800 |
-| Aggro-Radius | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Belohnung und Beute, Vielfaches des Originals | ×1 | ×1,5 | ×2 |
-| Credits pro Zerstörung | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium pro Zerstörung | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Ehre pro Zerstörung | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hülle | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Schild | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Tempo | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Laserreichweite | 800 | 800 | 800 | 800 |
+| Aggro-Radius | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Belohnung und Beute, Vielfaches des Originals | ×1 | ×1,5 | ×2 | ×2,5 |
+| Credits pro Zerstörung | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium pro Zerstörung | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Ehre pro Zerstörung | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@ Die Arten der Reihe nach. Hülle und Schild sind die üblichen Werte mal dem Fak
 - **Zahlt und lässt fallen wie**: Pirate Boss
 - **Rakete**: Alle 5 s eine gerade Rakete, Reichweite 1.100 Einheiten
 
-|  | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| Hülle | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Schild | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Raketenschaden | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Tempo | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Laserreichweite | 700 | 700 | 700 |
-| Aggro-Radius | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Belohnung und Beute, Vielfaches des Originals | ×1 | ×1,5 | ×2 |
-| Credits pro Zerstörung | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium pro Zerstörung | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Ehre pro Zerstörung | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hülle | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Schild | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Raketenschaden | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Tempo | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Laserreichweite | 700 | 700 | 700 | 700 |
+| Aggro-Radius | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Belohnung und Beute, Vielfaches des Originals | ×1 | ×1,5 | ×2 | ×2,5 |
+| Credits pro Zerstörung | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium pro Zerstörung | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Ehre pro Zerstörung | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@ Die Arten der Reihe nach. Hülle und Schild sind die üblichen Werte mal dem Fak
 - **Fliegt in Rudeln zu**: 2
 - **Zahlt und lässt fallen wie**: Crystalys
 
-|  | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| Hülle | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Schild | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Tempo | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Laserreichweite | 900 | 900 | 900 |
-| Aggro-Radius | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Belohnung und Beute, Vielfaches des Originals | ×1 | ×1,5 | ×2 |
-| Credits pro Zerstörung | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium pro Zerstörung | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Ehre pro Zerstörung | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hülle | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Schild | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Tempo | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Laserreichweite | 900 | 900 | 900 | 900 |
+| Aggro-Radius | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Belohnung und Beute, Vielfaches des Originals | ×1 | ×1,5 | ×2 | ×2,5 |
+| Credits pro Zerstörung | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium pro Zerstörung | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Ehre pro Zerstörung | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@ Die Arten der Reihe nach. Hülle und Schild sind die üblichen Werte mal dem Fak
 - **Fliegt in Rudeln zu**: 1
 - **Zahlt und lässt fallen wie**: Crystalys
 
-|  | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| Hülle | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Schild | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Tempo | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Laserreichweite | 900 | 900 | 900 |
-| Aggro-Radius | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Belohnung und Beute, Vielfaches des Originals | ×2 | ×3 | ×4 |
-| Credits pro Zerstörung | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium pro Zerstörung | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Ehre pro Zerstörung | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hülle | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Schild | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Tempo | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Laserreichweite | 900 | 900 | 900 | 900 |
+| Aggro-Radius | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Belohnung und Beute, Vielfaches des Originals | ×2 | ×3 | ×4 | ×5 |
+| Credits pro Zerstörung | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium pro Zerstörung | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Erfahrung pro Zerstörung | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Ehre pro Zerstörung | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@ Der Kriegsherr wartet im Raum am fernen Ende des Labyrinths, und sein Fall zahlt
 - **Sieht aus wie**: Crystalys, 3-mal so groß
 - **Schildaufladung**: 3.000 pro Sekunde, nach 15 s ohne Schaden
 
-|  | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| Hülle | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Schild | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} auf jeden von 2 Piloten | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} auf jeden von 2 Piloten |
-| Tempo | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Laserreichweite | 1.100 | 1.100 | 1.100 |
+|  | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hülle | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Schild | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Laserschaden (eine Salve pro Sekunde) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} auf jeden von 2 Piloten | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} auf jeden von 2 Piloten | {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} auf jeden von 2 Piloten |
+| Tempo | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Laserreichweite | 1.100 | 1.100 | 1.100 | 1.100 |
 
 Hülle und Schild oben gelten für eine Gruppe von 5. Sie wachsen mit der Gruppe: Das sind Hülle und Schild des Kriegsherrn zusammen, nach der Zahl der Piloten in der Gruppe beim Start des Dungeons.
 
-| Piloten in der Gruppe | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Piloten in der Gruppe | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@ Das Fenster Clan-Dungeon zählt, wie viele davon noch zerstört werden müssen, 
 | **Schwarm-Unterstützung** | 2 s | Bis zu 1 min | 3 min | – | – |
 | **Zone des Chaos** | 2 s | 15 s | 2 min | 900 | – |
 | **Phantomlanze** | 1,5 s | 1 s | 2 min | – | – |
-| **Strahlungs-Donut** | 1 s | Bis zu 8,5 s | 75 s | 2.150 | – |
+| **Strahlungs-Donut** | 1 s | Bis zu 10 s | 75 s | 2.150 | – |
 
-| Fähigkeit | Stufe 1 | Stufe 2 | Stufe 3 |
-| :--- | :--- | :--- | :--- |
-| **Lebensraub-Aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} pro Sekunde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} pro Sekunde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} pro Sekunde |
-| **Meteoritenhagel** | 6 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 8 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 10 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} |
-| **Fokus auf den Meistgesuchten** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s |
-| **Raketensalve** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s |
-| **Schildabsorption** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} Schild pro Sekunde | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} Schild pro Sekunde | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} Schild pro Sekunde |
-| **Schwarm-Unterstützung** | 12 Goombahs | 18 Goombahs | 24 Goombahs |
-| **Zone des Chaos** | Piloten im Ring können nicht angreifen | Piloten im Ring können nicht angreifen | Piloten im Ring können nicht angreifen |
-| **Phantomlanze** | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde |
-| **Strahlungs-Donut** | 3 Ringe, nacheinander entzündet; jeder brennt 2 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde | 3 Ringe, nacheinander entzündet; jeder brennt 3 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde | 3 Ringe, nacheinander entzündet; jeder brennt 4,5 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde |
+| Fähigkeit | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lebensraub-Aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} pro Sekunde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} pro Sekunde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} pro Sekunde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} pro Sekunde |
+| **Meteoritenhagel** | 6 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 8 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 10 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} | 12 Meteore pro Salve, je {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} |
+| **Fokus auf den Meistgesuchten** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} pro Extraschuss auf den Piloten mit dem meisten Schaden, einer alle 1 s |
+| **Raketensalve** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} pro Rakete auf jeden Piloten, eine alle 15 s |
+| **Schildabsorption** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} Schild pro Sekunde | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} Schild pro Sekunde | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} Schild pro Sekunde | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} Schild pro Sekunde |
+| **Schwarm-Unterstützung** | 12 Goombahs | 18 Goombahs | 24 Goombahs | 30 Goombahs |
+| **Zone des Chaos** | Piloten im Ring können nicht angreifen | Piloten im Ring können nicht angreifen | Piloten im Ring können nicht angreifen | Piloten im Ring können nicht angreifen |
+| **Phantomlanze** | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde | 3 Trugbilder; jedes feuert 50 % der Salve des Kriegsherrn und heilt, solange es lebt, den Kriegsherrn um 50.000 Hülle und 50.000 Schild pro Sekunde |
+| **Strahlungs-Donut** | 3 Ringe, nacheinander entzündet; jeder brennt 2 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde | 3 Ringe, nacheinander entzündet; jeder brennt 3 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde | 3 Ringe, nacheinander entzündet; jeder brennt 4,5 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde | 3 Ringe, nacheinander entzündet; jeder brennt 6 s lang und nimmt 8 % der Hülle eines Piloten pro Sekunde |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Die Karten werden eine nach der anderen aus dem Pool unten gezogen. Die Chance i
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Karte | Stufe 1 | Stufe 2 | Stufe 3 | Chance | Geht an |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4.000 | 6.000 | 10.000 | 23,9 % | Jeden bezahlten Piloten |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13,65 % | Jeden bezahlten Piloten |
-| Velkonite | 200 | 300 | 500 | 13,65 % | Jeden bezahlten Piloten |
-| Orvium | 200 | 300 | 500 | 13,65 % | Jeden bezahlten Piloten |
-| Ultra Core | 5.000 | 7.500 | 12.500 | 11,4 % | Jeden bezahlten Piloten |
-| Experimental Fusion Core | 3.000 | 4.500 | 7.500 | 9,1 % | Jeden bezahlten Piloten |
-| Dark Matter | 10 | 16 | 24 | 9,1 % | Jeden bezahlten Piloten |
-| Dark Matter Plate | 4 | 6 | 8 | 4,55 % | Jeden bezahlten Piloten |
-| Starfire-III | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Helios Beam | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Engine III | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Adaptive Core III | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Heavy Shield Core | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Momentum Thruster IV | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Impulse Thruster IV | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Hull Plating II | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Hull Plating III | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Damage Amp IV | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Crit Amp IV | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Penetration Amp IV | – | – | 1 | 0,07 % | Jeden bezahlten Piloten |
-| Capacity Shield Cell IV | – | – | 1 | 0,08 % | Jeden bezahlten Piloten |
-| Absorption Shield Cell IV | – | – | 1 | 0,08 % | Jeden bezahlten Piloten |
+| Karte | Stufe 1 | Stufe 2 | Stufe 3 | Verdorbener Dungeon | Chance | Geht an |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4.000 | 6.000 | 10.000 | 10.000 | 23,9 % | Jeden bezahlten Piloten |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13,65 % | Jeden bezahlten Piloten |
+| Velkonite | 200 | 300 | 500 | 500 | 13,65 % | Jeden bezahlten Piloten |
+| Orvium | 200 | 300 | 500 | 500 | 13,65 % | Jeden bezahlten Piloten |
+| Ultra Core | 5.000 | 7.500 | 12.500 | 12.500 | 11,4 % | Jeden bezahlten Piloten |
+| Experimental Fusion Core | 3.000 | 4.500 | 7.500 | 7.500 | 9,1 % | Jeden bezahlten Piloten |
+| Dark Matter | 10 | 16 | 24 | 24 | 9,1 % | Jeden bezahlten Piloten |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4,55 % | Jeden bezahlten Piloten |
+| Starfire-III | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Helios Beam | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Engine III | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Adaptive Core III | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Heavy Shield Core | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Momentum Thruster IV | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Impulse Thruster IV | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Hull Plating II | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Hull Plating III | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Damage Amp IV | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Crit Amp IV | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Penetration Amp IV | – | – | 1 | 1 | 0,07 % | Jeden bezahlten Piloten |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0,08 % | Jeden bezahlten Piloten |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0,08 % | Jeden bezahlten Piloten |
 
 - **Ausrüstung**: Die Karten mit einem Exemplar sind Ausrüstung: zusammen 1 % der Karten
 
@@ -370,6 +371,7 @@ Die **Orvium Reinforced Plates** und die **Echo Shards** und **Lattice Shards** 
 | **Stufe 1** | 25.000 | 600.000 | 5.000.000 | 8.000 | 4.000 | 5 | 24 | 10 | 850 |
 | **Stufe 2** | 50.000 | 1.500.000 | 10.000.000 | 18.000 | 9.000 | 10 | 16 | 12 | 2.000 |
 | **Stufe 3** | 100.000 | 2.400.000 | 17.500.000 | 30.000 | 15.000 | 15 | 16 | 14 | 3.400 |
+| **Verdorbener Dungeon** | 200.000 | 3.300.000 | 25.000.000 | 42.000 | 21.000 | 20 | 16 | 16 | 5.300 |
 
 - **Heartshards**: 1 beim ersten bezahlten Abschluss jeder Stufe in einer Saison und mit 5 % Wahrscheinlichkeit ein weiteres bei jedem bezahlten Abschluss.
 
@@ -398,8 +400,8 @@ Was ein Pilot für die Durchgänge an einem Tag und in der besten Woche bekommen
 
 | Belohnung je Pilot | Ehre | Erfahrung | Credits | Thulium | x4-Munition | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE-Rangpunkte |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Ein Tag, jede Stufe einmal | 175.000 | 4.500.000 | 32.500.000 | 56.000 | 28.000 | 30 | 56 | 36 | 6.250 |
-| Die beste Woche: 7 × Stufe 3 und 7 × Stufe 2 | 1.050.000 | 27.300.000 | 192.500.000 | 336.000 | 168.000 | 175 | 224 | 182 | 37.800 |
+| Ein Tag, jede Stufe einmal | 375.000 | 7.800.000 | 57.500.000 | 98.000 | 49.000 | 50 | 72 | 52 | 11.550 |
+| Die beste Woche: 7 × Verdorbener Dungeon und 7 × Stufe 3 | 2.100.000 | 39.900.000 | 297.500.000 | 504.000 | 252.000 | 245 | 224 | 210 | 60.900 |
 
 Erfahrung und Ehre eines bezahlten Abschlusses zählen für deine PvE-Rangpunkte: ein Punkt je 1.000 Erfahrung und ein Punkt je 100 Ehre.
 
@@ -411,10 +413,10 @@ Jedes Alien eines Dungeons zahlt, wenn es fällt, und lässt Beute fallen, wie d
 
 - **Wer bezahlt wird.** Die Piloten, die das Alien verletzt haben, nach dem Schaden, den sie angerichtet haben, wie bei den Aliens der Schwärme: Ein Pilot oder eine Gruppe, die es nur gestreift hat, bekommt nichts, eine Gruppe wird als eine bezahlt, und innerhalb einer Gruppe teilen die Mitglieder, die in der Nähe des Wracks sind und kürzlich gefeuert haben, das Bezahlte nach Level. Ein Pilot, der dem Alien keinen Schaden zugefügt hat, bekommt nichts dafür, egal wie nah er flog, und ein Alien, das kein Pilot verletzt hat, zahlt niemandem. Wer den Dungeon verlassen hat oder noch nicht lange genug drin war, bekommt für die Aliens nichts, und die anderen haben seinen Teil. Wer für die Stufe heute schon bezahlt wurde oder alle bezahlten Durchgänge der Woche hatte, wird für die Aliens trotzdem bezahlt, zu dem Satz, den das Original zahlt (siehe **Die Grenzen**), und das nimmt den Piloten, die die Regeln oben bezahlen, nichts weg. Eine Zerstörung verlangt keinen Anteil am Kampf: Das Alien verletzt zu haben ist der Anteil. Ist das Mitglied einer Gruppe, das am meisten Schaden angerichtet hat, zerstört oder nicht mehr auf der Karte, teilen die Mitglieder, die in der Nähe des Wracks sind und kürzlich gefeuert haben, ohne es.
 - **Was bezahlt wird.** Credits, Thulium, Erfahrung und Ehre, einmal pro zerstörtem Alien. Bezahlt wird, was das Original in Alpha zahlt, in jeder Welt: Ein Dungeon hat keinen Welt-Multiplikator. Deine Booster, Formation und die Boni deines Clans zählen wie bei jeder Zerstörung, und die Erfahrung zählt wie die des Durchgangs für deine [PvE-Punkte](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points).
-- **Die Beute.** Sie wird mit den Chancen des Originals gewürfelt, nur der Echo Shard ist doppelt so wahrscheinlich und fällt gleich zu zweit, danach wird jede Menge mit dem Verhältnis multipliziert (ein Bruchteil einer Einheit ist eine Chance auf eine weitere). Sie fällt als Kiste am Wrack, zuerst für den Piloten mit dem meisten Schaden und seinen Clan, später für jeden auf der Karte, und dann ist sie weg. Hat die [Gruppe](/wiki/03-Mechanics/Groups.md) des Piloten mit dem meisten Schaden zwei oder mehr Piloten, die das Alien beschädigt haben und noch im Dungeon fliegen, wird die Beute stattdessen in [persönliche Kisten](/wiki/03-Mechanics/Cargo.md#personal-crates) aufgeteilt, je eine für jeden von ihnen nach dem verursachten Schaden, jede zuerst nur für ihren Piloten, später für jeden auf der Karte. Ein Gruppenmitglied, das keinen Schaden verursacht hat, den Dungeon verlassen hat oder noch nicht lange genug drin war, bekommt keine Kiste, und ein Pilot, den die Tages- oder Wochengrenze zurückhält, auch keine, wenn ein Pilot, den die Regeln oben bezahlen, das Alien ebenfalls verletzt hat (siehe **Die Grenzen**). Andere Gruppen und allein fliegende Piloten werden für ihren Anteil bezahlt und bekommen aus dieser Beute keine Kiste. Die Karte fasst nur eine bestimmte Zahl von Kisten auf einmal, hol sie also ab, während du kämpfst; was auf der Karte liegt, wenn der Dungeon schließt, verschwindet mit ihm. Anders als die Gegenstände des Durchgangs ist das gewöhnliche Beute eines Aliens: Sie kann [in der Auktion verkauft](/wiki/03-Mechanics/Auction.md#marketable-items) werden, wenn der Gegenstand Handelbar ist.
+- **Die Beute.** Sie wird mit den Chancen des Originals gewürfelt, nur der Echo Shard ist doppelt so wahrscheinlich und fällt gleich zu zweit, danach wird jede Menge mit dem Verhältnis multipliziert (ein Bruchteil einer Einheit ist eine Chance auf eine weitere). Sie fällt als Kiste am Wrack, zuerst für den Piloten mit dem meisten Schaden und seinen Clan, später für jeden auf der Karte, und dann ist sie weg. Hat die [Gruppe](/wiki/03-Mechanics/Groups.md) des Piloten mit dem meisten Schaden zwei oder mehr Piloten, die [sich einen Anteil verdient haben](/wiki/03-Mechanics/Cargo.md#personal-crates) und ihn bekommen können, wird die Beute stattdessen zu gleichen Teilen auf [persönliche Kisten](/wiki/03-Mechanics/Cargo.md#personal-crates) aufgeteilt, eine für jeden, jede zunächst nur für ihren Piloten, später für jeden auf der Karte. Ein Gruppenmitglied ohne verdienten Anteil oder das noch nicht lange genug drin ist, bekommt keine Kiste, ebenso wenig ein Pilot, den das Tages- oder Wochenlimit zurückhält, wenn auch ein nach den obigen Regeln bezahlter Pilot das Alien getroffen hat (siehe **Die Limits**). Andere Gruppen und allein fliegende Piloten werden für ihren Anteil bezahlt und bekommen aus dieser Beute keine Kiste. Die Karte fasst nur eine bestimmte Zahl von Kisten auf einmal, hol sie also ab, während du kämpfst; was auf der Karte liegt, wenn der Dungeon schließt, verschwindet mit ihm. Anders als die Gegenstände des Durchgangs ist das gewöhnliche Beute eines Aliens: Sie kann [in der Auktion verkauft](/wiki/03-Mechanics/Auction.md#marketable-items) werden, wenn der Gegenstand Handelbar ist.
 - **Was nicht zahlt.** Der Kriegsherr zahlt keine Zerstörung, nur den Durchgang. Die Goombahs, die er ruft, zahlen nichts, weil der Ruf wiederkehrt, solange der Kampf dauert. Für [Missionen](/wiki/03-Mechanics/Quests.md#where-it-counts) zählen sie trotzdem, wie jeder Dungeon Goombah.
 - **Keine Zerstörung des Spiels.** Eine Zerstörung in einem Dungeon zählt nicht für Erfolge, Zerstörungszähler, Wipe-Punkte, die PvE-Punkte einer Zerstörung, Drohnen oder P.E.T.s. Für Quests zählt sie nur in zwei Fällen ([Wo es zählt](/wiki/03-Mechanics/Quests.md#where-it-counts)): für einen Schritt, der die eigenen Aliens des Dungeons verlangt, etwa Dungeon Goombahs, und für einen Abschuss-Schritt, der keinen Sektor nennt: Dort zählt ein Dungeon Goombah als Goombah und ein Dungeon Crystalys oder sein Twin als Crystalys.
-- **Die Grenzen.** Die Tages- und Wochengrenzen oben halten **den Durchgang** zurück und den eigenen Satz des Dungeons für seine Aliens, aber nicht die Belohnung der Aliens. Wer für die Stufe heute schon bezahlt wurde oder alle bezahlten Durchgänge der Woche hatte, wird für jedes Alien, das er verletzt, trotzdem bezahlt, was das Original zahlt: ohne Verhältnis von Hülle und Schild (der Twin und die Aliens der späteren Stufen sind zäher als ihre Originale, zahlen so einem Piloten also weniger als den anderen), ohne Echo-Shard-Bonus und ohne Weltmultiplikator, wie für alle hier. Sein Teil ist sein Anteil am gesamten Schaden, den er und die Piloten, die die Regeln oben bezahlen, angerichtet haben: Ein Fünftel davon ist ein Fünftel von dem, was das Original zahlt, und wie überall ist ein Anteil unter einem Zwanzigstel nichts. Das wird zusätzlich zu dem gezahlt, was die anderen Piloten bekommen, deren Teil sich nicht ändert. Haben nur solche Piloten das Alien verletzt, teilen sie sich seine ganze Belohnung nach Schaden, und seine Beute wird wie bei jedem Alien hier gelegt: als Kiste des Piloten mit dem meisten Schaden oder, innerhalb seiner Gruppe, als persönliche Kiste für jeden Piloten, der es verletzt hat; hat auch ein Pilot, den die Regeln oben bezahlen, es verletzt, gehört die Beute ihm, und ihnen bleibt allein die Belohnung. Ein Dungeon, der nicht abgeschlossen wird, zahlt seine Zerstörungen wie oben und für den Durchgang nichts.
+- **Die Grenzen.** Die Tages- und Wochengrenzen oben halten **den Durchgang** zurück und den eigenen Satz des Dungeons für seine Aliens, aber nicht die Belohnung der Aliens. Wer für die Stufe heute schon bezahlt wurde oder alle bezahlten Durchgänge der Woche hatte, wird für jedes Alien, das er verletzt, trotzdem bezahlt, was das Original zahlt: ohne Verhältnis von Hülle und Schild (der Twin und die Aliens der späteren Stufen sind zäher als ihre Originale, zahlen so einem Piloten also weniger als den anderen), ohne Echo-Shard-Bonus und ohne Weltmultiplikator, wie für alle hier. Sein Teil ist sein Anteil am gesamten Schaden, den er und die Piloten, die die Regeln oben bezahlen, angerichtet haben: Ein Fünftel davon ist ein Fünftel von dem, was das Original zahlt, und wie überall ist ein Anteil unter einem Zwanzigstel nichts. Das wird zusätzlich zu dem gezahlt, was die anderen Piloten bekommen, deren Teil sich nicht ändert. Haben nur solche Piloten das Alien verletzt, teilen sie sich seine ganze Belohnung nach Schaden, und seine Beute wird wie bei jedem Alien hier gelegt: als Kiste des Piloten mit dem meisten Schaden oder, innerhalb seiner Gruppe, als persönliche Kiste für jeden Piloten, der sich [einen Anteil verdient](/wiki/03-Mechanics/Cargo.md#personal-crates) hat; hat auch ein Pilot, den die Regeln oben bezahlen, es verletzt, gehört die Beute ihm, und ihnen bleibt allein die Belohnung. Ein Dungeon, der nicht abgeschlossen wird, zahlt seine Zerstörungen wie oben und für den Durchgang nichts.
 
 ## Die Belohnung der Clan-Bank {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ Auch die Clan-Bank wird bezahlt, in Credits und nicht in Thulium, wenn der Clan 
 | **Stufe 1** | 10.000.000 |
 | **Stufe 2** | 20.000.000 |
 | **Stufe 3** | 30.000.000 |
+| **Verdorbener Dungeon** | 40.000.000 |
 
 - **Alter des Clans**: Mindestens 3 T
 - **Bezahlte Piloten**: Mindestens 3 im Dungeon

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Tesseract-raj -->
 # Tesseract-raj {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ A Tesseract-raj egyetlen hatalmas anyahajó, a **Tesseract**, és a **Facetek**,
 - **A Facetek a Tesseract körül repkednek, és arra lőnek, aki a hatótávjukba kerül.** Nem a legtöbb sebzést okozó pilótára és nem is egyetlen pilótára vadásznak: minden Facet saját rövid szakaszokat repül a Tesseract körüli széles gyűrű véletlenszerű helyeire, minden irányban, és amint egy olyan pilóta kerül a hatótávjába, aki eltalálta a Tesseractot, a legközelebbire tüzel. Az együtt maradó csoport egyszerre kevesebb Facet hatótávjába esik, és megosztja a tüzüket, szemben a Tesseract körül szétszóródott csoporttal. Egy Facetnek kevés a hajótestje és a pajzsa, és ha lelősz egyet, annyit fizet, mint egy [Phantasm](/wiki/04-Aliens/Phantasm.md), de egy sorozatot levesz a közelében lévő pilótákról. Aki nem találta el a Tesseractot, az nem a célpontjuk.
 - **Aki elég messze marad, azt békén hagyják.** A Facetek soha nem távolodnak el a Tesseracttól jobban, mint a *Röviden* listában megadott távolság; aki ezen a távolságon és egy Facet lézerének hatótávján túl marad, azt nem lövik, akármennyi sebzést okozott is. Az a Facet, amelynek nincs kire lőnie, tovább repked a Tesseract körül, és elmegy, amikor a Tesseractot békén hagyják.
 - **A Beta és a Gamma keményebb.** Ezeknek a világoknak a rajai erősebbek ([Világok](/wiki/05-Swarms/Swarms.md#the-worlds)), és ugyanígy a Tesseract javulása és minden Facet sorozata is.
-- **A veszélyes szektorok PvP-szektorok.** Egy rivális a harc közepén megtámadhatja a csoportot. A roncsnál nincs láda, amelyre várhatna: a zsákmány minden pilótának, akit a megölés kifizet, egy [privát láda](/wiki/03-Mechanics/Cargo.md#private-boxes), amelyet csak az a pilóta lát és vehet fel. Ne egyedül menj.
+- **A veszélyes szektorok PvP-szektorok.** Egy rivális a harc közepén megtámadhatja a csoportot. A roncsnál nincs láda, amelyre várhatna: a zsákmány [privát ládákban](/wiki/03-Mechanics/Cargo.md#private-boxes) fekszik, egy fizetett oldal minden részt szerzett pilótájának egy, amelyet csak az a pilóta lát és vehet fel. Ne egyedül menj.
 - **A Tesseract visszatér** a *Röviden* listában megadott idő múlva, teljes erővel, a helyén.
 
 ## A vezér három lépése {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ A harcának három lépése van ([hogyan működnek](/wiki/03-Mechanics/Special-
 
 ## Jutalmak és zsákmány {#rewards-and-drops}
 
-A Tesseract azt fizeti, amit a harc megér: annyit, mint sok Crystalys együtt, és a felvett sebzéshez képest többet, mint egy Crystalys, a legjobban fizető idegen. A fizetést a sebzés szerint osztják el a vele harcoló pilóták között ([hogyan fizet egy boss megölése](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A legtöbb sebzést okozó pilótának nincs külön láda. Minden pilóta, akit a megölés kifizet, saját [privát ládát](/wiki/03-Mechanics/Cargo.md#private-boxes) kap, amelyet csak ő lát és vehet fel, 10 percig. A ládában Reinforced Hull Plate, Velkonite Reinforced Plate, Orvium Reinforced Plate, Power Core, Ancient Control Unit és Dark Matter van. A sebzésből rá eső részre dobják, mint egy [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) zsákmányát: aki a sebzés ötödét okozta, a táblázatbeli mennyiségek nagyjából ötödét kapja, csoportban pedig mindenki a csoport részéből kapja a magáét, ahogy a fizetést is elosztják. A Dark Matterre pilótánként felső határ vonatkozik: egy megölésből legfeljebb 5-öt kap, bármekkora is a részesedése (csoportban előbb mindenki része válik le, és a határ mindenkire külön vonatkozik), és ami a határ fölé esik, elvész, nem kapják meg a többiek. Egy Facet ugyanazt a Kreditet, Thuliumot, XP-t és Becsületet fizeti, mint egy [Phantasm](/wiki/04-Aliens/Phantasm.md); a megölése megölésnek számít (a statisztikádban, az eredményeknél és a drónjaid meg P.E.T.-jeid tapasztalatánál), de nem ejt semmit, és nem ad PvE-pontot.
+A Tesseract azt fizeti, amit a harc megér: annyit, mint sok Crystalys együtt, és a felvett sebzéshez képest többet, mint egy Crystalys, a legjobban fizető idegen. A fizetést a sebzés szerint osztják el a vele harcoló pilóták között ([hogyan fizet egy boss megölése](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). A legtöbb sebzést okozó pilótának nincs külön láda. Egy fizetett oldal minden részt szerzett pilótája saját [privát ládát](/wiki/03-Mechanics/Cargo.md#private-boxes) kap, amelyet csak ő lát és vehet fel, 10 percig. A ládában Reinforced Hull Plate, Velkonite Reinforced Plate, Orvium Reinforced Plate, Power Core, Ancient Control Unit és Dark Matter van. A sebzésből rá eső részre dobják, mint egy [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) zsákmányát: aki a sebzés ötödét okozta, a táblázatbeli mennyiségek nagyjából ötödét kapja, csoportban pedig a [részt szerzett](/wiki/03-Mechanics/Cargo.md#personal-crates) pilóták egyenlően osztják el a csoport részét. A Dark Matterre pilótánként felső határ vonatkozik: egy megölésből legfeljebb 5-öt kap, bármekkora is a részesedése (csoportban előbb mindenki része válik le, és a határ mindenkire külön vonatkozik), és ami a határ fölé esik, elvész, nem kapják meg a többiek. Egy Facet ugyanazt a Kreditet, Thuliumot, XP-t és Becsületet fizeti, mint egy [Phantasm](/wiki/04-Aliens/Phantasm.md); a megölése megölésnek számít (a statisztikádban, az eredményeknél és a drónjaid meg P.E.T.-jeid tapasztalatánál), de nem ejt semmit, és nem ad PvE-pontot.
 
 ## A számok {#the-numbers}
 
@@ -82,7 +82,7 @@ Alapja: Crystalys, hajótestének 1 250%-a; nincs fegyvere, a pajzsa és a sebe
 | Becsület | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | PvE-pont kilövésenként | 42 | 42 | 42 |
 
-**Zsákmány minden pilótának, akit a megölés kifizet**: egy láda mindegyiküknek, csak neki, a mennyiségek rá eső részével.
+**Zsákmány egy fizetett oldal minden részt szerzett pilótájának**: egy láda mindegyiküknek, csak neki, a mennyiségek rá eső részével.
 
 | Tárgy |
 | :--- |

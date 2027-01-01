@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Tesseract-svärm -->
 # Tesseract-svärm {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ Tesseract-svärmen är ett enda enormt moderskepp, **Tesseract**, och de **Facet
 - **Facets flyger runt Tesseract och skjuter på den som är inom räckhåll.** De jagar varken den som gör mest skada eller någon enskild pilot: varje Facet flyger egna korta sträckor till slumpmässiga platser i en bred ring runt Tesseract, åt alla håll, och så snart en pilot som har träffat Tesseract är inom dess räckhåll skjuter den på den närmaste av dem. En grupp som håller ihop är inom räckhåll för färre Facets åt gången och delar deras eld, till skillnad från en grupp som är utspridd runt Tesseract. En Facet har lite skrov och sköld, och att skjuta ner en betalar som en [Phantasm](/wiki/04-Aliens/Phantasm.md) men tar en salva från piloterna nära den. En pilot som inte har träffat Tesseract är inte deras mål.
 - **Den som håller sig tillräckligt långt bort lämnas i fred.** Facets går aldrig längre från Tesseract än avståndet i listan *I korthet*; en pilot som stannar bortom det avståndet och en Facets laserräckvidd blir inte beskjuten, hur mycket skada han än har gjort. En Facet utan någon att skjuta på flyger vidare runt Tesseract och försvinner när Tesseract lämnas i fred.
 - **Beta och Gamma är hårdare.** Svärmarna i de världarna är starkare ([Världar](/wiki/05-Swarms/Swarms.md#the-worlds)), och det gäller också Tesseracts självläkning och varje Facets salva.
-- **Farosektorerna är PvP.** En rival kan attackera gruppen mitt i striden. Det ligger ingen låda vid vraket som han kan vänta på: bytet är en [privat låda](/wiki/03-Mechanics/Cargo.md#private-boxes) för varje pilot som nedskjutningen betalar, som bara den piloten kan se och ta. Kom inte ensam.
+- **Farosektorerna är PvP.** En rival kan attackera gruppen mitt i striden. Det ligger ingen låda vid vraket som han kan vänta på: bytet ligger i [privata lådor](/wiki/03-Mechanics/Cargo.md#private-boxes), en för varje pilot som förtjänat en andel på en sida som får betalt, som bara den piloten kan se och ta. Kom inte ensam.
 - **Tesseract kommer tillbaka** efter tiden i listan *I korthet*, med full styrka, på sin plats.
 
 ## Ledarens tre steg {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ Striden har tre steg ([hur de fungerar](/wiki/03-Mechanics/Special-Abilities.md#
 
 ## Belöningar och byte {#rewards-and-drops}
 
-Tesseract betalar för den strid det är: lika mycket som många Crystalys tillsammans, och mer för skadan det tål än en Crystalys, den bäst betalda utomjordingen. Betalningen delas efter skada mellan piloterna som stred mot det ([hur nedskjutningen av en boss betalar](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Det finns ingen låda för piloten som gjorde mest skada. Varje pilot som nedskjutningen betalar får en egen [privat låda](/wiki/03-Mechanics/Cargo.md#private-boxes), som bara han ser och kan ta, i 10 minuter, med Reinforced Hull Plates, Velkonite och Orvium Reinforced Plates, Power Cores, Ancient Control Units och Dark Matter. Den slumpas fram för hans andel av skadan, som bytet från en [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): den som gjorde en femtedel av skadan får ungefär en femtedel av mängderna i tabellen, och i en grupp får varje pilot sin del av gruppens andel, så som betalningen delas. Dark Matter har ett tak för varje pilot: från en nedskjutning får han högst 5, hur stor hans andel än är (i en grupp skiljs varje pilots del av först, och taket gäller för var och en), och det som överstiger taket går förlorat, det ges inte till de andra. En Facet betalar lika mycket som en [Phantasm](/wiki/04-Aliens/Phantasm.md) i Krediter, Thulium, XP och Heder, och nedskjutningen räknas som en nedskjutning (i din statistik, för prestationer och för erfarenheten hos dina drönare och P.E.T.s), men den tappar ingenting och ger inga PvE-poäng.
+Tesseract betalar för den strid det är: lika mycket som många Crystalys tillsammans, och mer för skadan det tål än en Crystalys, den bäst betalda utomjordingen. Betalningen delas efter skada mellan piloterna som stred mot det ([hur nedskjutningen av en boss betalar](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Det finns ingen låda för piloten som gjorde mest skada. Varje pilot som förtjänat en andel på en sida som får betalt får en egen [privat låda](/wiki/03-Mechanics/Cargo.md#private-boxes), som bara han ser och kan ta, i 10 minuter, med Reinforced Hull Plates, Velkonite och Orvium Reinforced Plates, Power Cores, Ancient Control Units och Dark Matter. Den slumpas fram för hans andel av skadan, som bytet från en [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): den som gjorde en femtedel av skadan får ungefär en femtedel av mängderna i tabellen, och i en grupp delar de piloter som [förtjänat en andel](/wiki/03-Mechanics/Cargo.md#personal-crates) lika på gruppens del. Dark Matter har ett tak för varje pilot: från en nedskjutning får han högst 5, hur stor hans andel än är (i en grupp skiljs varje pilots del av först, och taket gäller för var och en), och det som överstiger taket går förlorat, det ges inte till de andra. En Facet betalar lika mycket som en [Phantasm](/wiki/04-Aliens/Phantasm.md) i Krediter, Thulium, XP och Heder, och nedskjutningen räknas som en nedskjutning (i din statistik, för prestationer och för erfarenheten hos dina drönare och P.E.T.s), men den tappar ingenting och ger inga PvE-poäng.
 
 ## Värdena {#the-numbers}
 
@@ -82,7 +82,7 @@ Bygger på Crystalys med 1 250 % av skrovet; inget vapen, och sköld och hasti
 | Heder | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | PvE-poäng per nedskjutning | 42 | 42 | 42 |
 
-**Byte för varje pilot som nedskjutningen betalar**: en låda var, bara för honom, med hans andel av dessa mängder.
+**Byte för varje pilot som förtjänat en andel på en sida som får betalt**: en låda var, bara för honom, med hans andel av dessa mängder.
 
 | Föremål |
 | :--- |

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Csoportok -->
 # Csoportok {#groups}
 
@@ -39,7 +39,7 @@ Mindenki a **szintjével** arányos részt kap, bármelyik vállalatból való i
 
 A kilövés értesítése ezt jelzi: a kilövő saját **JUTALOM** sora mutatja a részét, utána ez következik: „A jutalom megosztva 2 csoporttárssal: a te részed 40%.”, a részt kapó csoporttárs pedig ezt olvassa: „*pilóta* megsemmisített egy *Alien* idegent; a csoportod részesedése téged illet”, az összegekkel. Az értesítések a Játéknaplóban jelennek meg.
 
-Ami egyedül a kilövőé marad: a **rakományláda** (zsákmány és nyersanyagok; a kivétel egy [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), amelynek zsákmánya minden részt kapó csoporttársnak privát láda), a kilövés a statisztikájában és a rangsorában, a wipe-pontokhoz tartozó kilövésszám és a drónok tapasztalata. Más pilóták kilövéseit nem osztják meg. Még egy kivétel: ha egy csoport legalább két pilótája megsebezte az idegent, a zsákmányát az okozott sebzés arányában [személyes ládákra](/wiki/03-Mechanics/Cargo.md#personal-crates) osztják, mindegyikük számára egyet.
+Ami egyedül a kilövőé marad: a **rakományláda** (zsákmány és nyersanyagok; a kivétel egy [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), amelynek zsákmánya privát ládákban fekszik, minden olyan csoporttársnak egy, aki részt szerzett belőle), a kilövés a statisztikájában és a rangsorában, a wipe-pontokhoz tartozó kilövésszám és a drónok tapasztalata. Más pilóták kilövéseit nem osztják meg. Még egy kivétel: a csoportod által elpusztított idegen zsákmányát **egyenlően osztják el** azok között, akik sebzéssel, sebzés felfogásával vagy gyógyítással részt szereztek (a felfogás és a gyógyítás csak a sebzés legalább 0,5%-ával együtt számít), mindenkinek egy [személyes ládában](/wiki/03-Mechanics/Cargo.md#personal-crates). A [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) nevesített alkatrészeit mindegyikük teljes egészében megkapja.
 
 ## Küldetések megosztása {#sharing-missions}
 

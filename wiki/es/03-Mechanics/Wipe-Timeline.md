@@ -151,7 +151,7 @@ El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro
 
 ## Qué se restablece {#what-resets}
 
-* **Tu rango de la temporada.** Se anota en el historial de tus temporadas (página Temporada › Progreso) junto con tu puesto en la clasificación de tu corporación, y tus puntos de clasificación vuelven a empezar de cero ([puntos nuevos](#fresh-points)).
+* **Tu rango de la temporada.** Se anota en el historial de tus temporadas (página Temporada › Progreso) junto con tu puesto en la clasificación de tu corporación del mundo en el que jugaste, y tus puntos de clasificación vuelven a empezar de cero ([puntos nuevos](#fresh-points)).
 * **Las fuentes de puntos de reinicio**: los derribos de alienígenas y las reclamaciones de misiones y de Dormant Knowledge, para que puedas ganarlos otra vez ([Cómo ganar puntos de reinicio](#earning-wipe-points)). Tus puntos de reinicio y tus mejoras se quedan.
 * **Los derribos de alienígenas.** Se cuentan para el reinicio en el que estás, y tus cifras totales se quedan.
 * **Todo objeto que no se conserva**: recursos, equipo de repuesto, placas, Cluster Chunks y el resto. Un motor o un láser que hayas sacado de un módulo de tu Skylab es un repuesto como cualquier otro; los que siguen montados se conservan. Lo que el reinicio te devuelve primero (véase más abajo) es un objeto como cualquier otro.
@@ -167,7 +167,7 @@ El botón **Congelar contenido** de la pestaña Alijo de Transporte es un seguro
 
 ## Qué recibes {#what-you-get}
 
-El rango que tienes en el instante del reinicio te paga **puntos de reinicio**, **días de Premium** y un fondo de arranque en **créditos y Thulium** que crece con el rango. El piloto con más puntos PvE de todo el servidor, la corona, recibe más por encima. La tabla está en [Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+El rango que tienes en el instante del reinicio te paga **puntos de reinicio**, **días de Premium** y un fondo de arranque en **créditos y Thulium** que crece con el rango. El piloto con más puntos PvE de cada mundo, su corona, recibe más por encima. La tabla está en [Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 Los rangos más altos reciben además un **aspecto** ([Aspectos de temporada](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Así funcionan los mundos:
 
 Además de las recompensas de tu rango, tu juego construye un poder permanente que ningún reinicio te quita. Derrotar alienígenas y completar misiones otorga **puntos de reinicio (PR)**, que gastas en mejoras permanentes, y las fuentes de puntos de reinicio empiezan de nuevo en cada reinicio, así que puedes ganarlos cada temporada. Tus propias [misiones](/wiki/03-Mechanics/Quests.md), terminadas y en curso, se conservan: cada una se puede hacer una vez por piloto, para siempre, salvo las misiones de nivel que la actualización 0.4.10 rehízo: 64 de ellas se ofrecen una vez más ([Misiones](/wiki/03-Mechanics/Quests.md#reworked-missions)). Tras un wipe puedes [repetir](/wiki/03-Mechanics/Quests.md#repeating-missions) las que completaste, por su recompensa completa.
 
-**Clanes y rangos.** El reinicio disuelve todos los clanes, con su Tesoro de la flota, sus avisos, su registro, sus tratados, sus puntos y sus niveles de mejora, así que cada temporada es una nueva carrera por fundar un clan y llenar sus mejoras; los créditos que un clan te ha pagado se quedan, y tu cupo de donaciones también ([Clanes](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Líderes y colíderes: pagad el Tesoro de la flota antes de que termine la cuenta atrás. Tu rango de la temporada pasa a tu historial y tus puntos de clasificación vuelven a empezar, así que cada temporada es una nueva escalada por la clasificación de tu corporación ([Rangos](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Clanes y rangos.** El reinicio disuelve todos los clanes, con su Tesoro de la flota, sus avisos, su registro, sus tratados, sus puntos y sus niveles de mejora, así que cada temporada es una nueva carrera por fundar un clan y llenar sus mejoras; los créditos que un clan te ha pagado se quedan, y tu cupo de donaciones también ([Clanes](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Líderes y colíderes: pagad el Tesoro de la flota antes de que termine la cuenta atrás. Tu rango de la temporada pasa a tu historial y tus puntos de clasificación vuelven a empezar, así que cada temporada es una nueva escalada por la clasificación de tu corporación en tu mundo ([Rangos](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### La tienda de mejoras permanentes {#the-permanent-buff-store}
 Puedes gastar los PR acumulados en mejoras permanentes que se conservan en todas las temporadas para siempre. Estas mejoras se acumulan y dan importantes bonificaciones pasivas:

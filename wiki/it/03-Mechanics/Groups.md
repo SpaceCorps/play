@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Gruppi -->
 # Gruppi {#groups}
 
@@ -39,7 +39,7 @@ Ognuno riceve una parte in proporzione al proprio **livello**, qualunque sia la 
 
 L’avviso dell’abbattimento lo dice: la riga **RICOMPENSE** di chi ha abbattuto mostra la sua parte, seguita da “Ricompense condivise con 2 compagni di gruppo. La tua parte: 40%.”, e un compagno che riceve una parte legge “*Alieno* è stato distrutto da *pilota*; la quota del tuo gruppo ti spetta” con gli importi. Gli avvisi compaiono nel Registro di gioco.
 
-Restano solo di chi ha abbattuto: la **cassa di carico** (bottino e risorse; l’eccezione è un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), il cui bottino è una cassa privata per ogni compagno che riceve una parte), l’abbattimento nelle sue statistiche e nella classifica, il conteggio degli abbattimenti per i punti reset e l’esperienza dei droni. Gli abbattimenti di altri piloti non vengono condivisi. Un’altra eccezione: quando due o più piloti di un gruppo hanno danneggiato l’alieno, il suo bottino viene diviso in base ai danni inflitti in una [cassa personale](/wiki/03-Mechanics/Cargo.md#personal-crates) per ciascuno di loro.
+Restano solo di chi ha abbattuto: la **cassa di carico** (bottino e risorse; l’eccezione è un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), il cui bottino sta in casse private, una per ogni compagno che se ne è guadagnato una quota), l’abbattimento nelle sue statistiche e nella classifica, il conteggio degli abbattimenti per i punti reset e l’esperienza dei droni. Gli abbattimenti di altri piloti non vengono condivisi. Un'altra eccezione: il bottino di un alieno abbattuto dal tuo gruppo è **diviso in parti uguali** fra i compagni che si sono guadagnati una quota infliggendo danni, assorbendoli o curando (assorbire e curare contano solo con almeno lo 0,5% dei danni), ciascuno in una [cassa personale](/wiki/03-Mechanics/Cargo.md#personal-crates). I componenti con nome del [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) vanno per intero a ciascuno di loro.
 
 ## Missioni condivise {#sharing-missions}
 

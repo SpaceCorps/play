@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bdd2013aa0776202 -->
+<!-- wiki-i18n source: 04b0527e5d7b4a21 -->
 <!-- wiki-i18n title: Eredmények -->
 # Eredmények {#achievements}
 
@@ -145,7 +145,7 @@ A rejtett, még zárt eredmény egy zárt kártya cél és sáv nélkül. Ha fel
 
 ## Címek {#titles}
 
-A **cím** egy rövid szövegsor a pilóta neve mellett. A 72 eredményből 32 ad egyet, amely örökre a tiéd, amint feloldod az eredményt. Címek jönnek egy szezon végéről is (a rangod, minden vállalat legjobb pilótája és a legtöbb PvE-pontos pilóta) és a játék csapatától, például a **Pioneer** cím minden olyan fióknak, amely a játék Steames indulásának napján már létezett.
+A **cím** egy rövid szövegsor a pilóta neve mellett. A 72 eredményből 32 ad egyet, amely örökre a tiéd, amint feloldod az eredményt. Címek jönnek egy szezon végéről is (a rangod, minden vállalat legjobb pilótája minden világban és minden világ legtöbb PvE-pontos pilótája) és a játék csapatától, például a **Pioneer** cím minden olyan fióknak, amely a játék Steames indulásának napján már létezett.
 
 - Sok címed lehet, de egyszerre **egyet viselsz**. A **pilótaprofilodon** választod ki, és újra le is veheted.
 - A címed a **profilodon**, a **Rangsorban**, a **Csoport** ablakban és a **csevegésben** jelenik meg, ha a neved fölé viszed az egeret. A 0.4.27 óta a térképen is megjelenik: egy kicsi, halvány sor a cím ritkaságának színében **minden pilóta hajójának neve fölött**, a tiéd fölött is. A hosszú címet a játék három ponttal (…) rövidíti le. Tömegben (több mint nyolc pilóta a képernyőn) csak a barátaid, a célpontod és a kijelölt hajó tartja meg a sajátját, hogy a képernyő olvasható maradjon. A célpontablakban és a minitérképen nem jelenik meg.

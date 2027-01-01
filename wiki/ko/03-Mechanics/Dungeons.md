@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: 던전 -->
 # 던전 {#dungeons}
 
@@ -24,7 +24,7 @@
 - **미로**: 8가지. 던전을 열 때 하나가 선택됩니다
 - **보스 방**: Crystalys와 그 Twin의 75%를 파괴(올림)하고 모든 전리품 구역을 점령하면 열립니다
 - **집결**: 모이고 시작하는 데 10분. 아무도 시작하지 않은 던전은 닫히고, 비용은 클랜 은행으로 돌아갑니다
-- **제한 시간**: 시작부터 스테이지 1: 95분, 스테이지 2: 130분, 스테이지 3: 165분. 시간이 다 되면 던전은 실패하고 클리어 보상은 지급되지 않습니다
+- **제한 시간**: 시작부터 스테이지 1: 95분, 스테이지 2: 130분, 스테이지 3: 165분, 타락한 던전: 200분. 시간이 다 되면 던전은 실패하고 클리어 보상은 지급되지 않습니다
 - **비었을 때**: 3분 동안 안에 아무도 없는 던전은 실패합니다
 - **워로드가 쓰러진 뒤**: 던전은 안에 있는 파일럿을 위해 2분 동안 열려 있습니다
 - **재입장**: 나갔거나 격추된 파일럿은 20초 이상의 간격을 두면 횟수 제한 없이 다시 들어올 수 있습니다
@@ -72,6 +72,7 @@
 | **스테이지 1** | 레벨 6 이상 | ×1 | ×1 | ×1 | 500,000 |
 | **스테이지 2** | 레벨 7 이상 | ×1.5 | ×1 | ×1.5 | 1,000,000 |
 | **스테이지 3** | 레벨 8 이상 | ×2 | ×1 | ×2 | 2,000,000 |
+| **타락한 던전** | 레벨 9 이상 | ×2.5 | ×1 | ×4 | 4,000,000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| 외계인, 5명 그룹 기준 | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| 합계 | 235 | 235 | 235 |
-| 보스 방을 열려면 | 34 | 34 | 34 |
-| 전리품 구역의 물결 | 12 × Dungeon Goombah와 1 × Dungeon Crystalys | 12 × Dungeon Goombah와 1 × Dungeon Crystalys | 12 × Dungeon Goombah와 1 × Dungeon Crystalys |
+| 외계인, 5명 그룹 기준 | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| 합계 | 235 | 235 | 235 | 235 |
+| 보스 방을 열려면 | 34 | 34 | 34 | 34 |
+| 전리품 구역의 물결 | 12 × Dungeon Goombah와 1 × Dungeon Crystalys | 12 × Dungeon Goombah와 1 × Dungeon Crystalys | 12 × Dungeon Goombah와 1 × Dungeon Crystalys | 12 × Dungeon Goombah와 1 × Dungeon Crystalys |
 
 - **전리품 구역의 물결이 자리를 기다리는 때**: 그룹의 파일럿 1명당 10마리, 또는 전체 70마리가 살아 있을 때
 
@@ -115,19 +116,19 @@
 - **무리 규모**: 6
 - **보상과 전리품 기준**: Goombah
 
-|  | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| 선체 | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| 실드 | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| 속도 | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| 레이저 사거리 | 800 | 800 | 800 |
-| 어그로 반경 | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| 보상과 전리품 (원본 대비 배수) | ×1 | ×1.5 | ×2 |
-| 격파당 크레딧 | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| 격파당 Thulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| 격파당 경험치 | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| 격파당 명예 | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| 선체 | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| 실드 | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| 속도 | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| 레이저 사거리 | 800 | 800 | 800 | 800 |
+| 어그로 반경 | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| 보상과 전리품 (원본 대비 배수) | ×1 | ×1.5 | ×2 | ×2.5 |
+| 격파당 크레딧 | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| 격파당 Thulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| 격파당 경험치 | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| 격파당 명예 | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@
 - **보상과 전리품 기준**: Pirate Boss
 - **로켓**: 5초마다 직선 로켓 1발, 사거리 1,100 유닛
 
-|  | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| 선체 | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| 실드 | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| 로켓 피해 | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| 속도 | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| 레이저 사거리 | 700 | 700 | 700 |
-| 어그로 반경 | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| 보상과 전리품 (원본 대비 배수) | ×1 | ×1.5 | ×2 |
-| 격파당 크레딧 | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| 격파당 Thulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| 격파당 경험치 | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| 격파당 명예 | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| 선체 | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| 실드 | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| 로켓 피해 | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| 속도 | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| 레이저 사거리 | 700 | 700 | 700 | 700 |
+| 어그로 반경 | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| 보상과 전리품 (원본 대비 배수) | ×1 | ×1.5 | ×2 | ×2.5 |
+| 격파당 크레딧 | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| 격파당 Thulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| 격파당 경험치 | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| 격파당 명예 | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@
 - **무리 규모**: 2
 - **보상과 전리품 기준**: Crystalys
 
-|  | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| 선체 | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| 실드 | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| 속도 | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| 레이저 사거리 | 900 | 900 | 900 |
-| 어그로 반경 | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| 보상과 전리품 (원본 대비 배수) | ×1 | ×1.5 | ×2 |
-| 격파당 크레딧 | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| 격파당 Thulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| 격파당 경험치 | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| 격파당 명예 | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| 선체 | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| 실드 | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| 속도 | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| 레이저 사거리 | 900 | 900 | 900 | 900 |
+| 어그로 반경 | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| 보상과 전리품 (원본 대비 배수) | ×1 | ×1.5 | ×2 | ×2.5 |
+| 격파당 크레딧 | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| 격파당 Thulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| 격파당 경험치 | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| 격파당 명예 | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@
 - **무리 규모**: 1
 - **보상과 전리품 기준**: Crystalys
 
-|  | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| 선체 | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| 실드 | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| 속도 | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| 레이저 사거리 | 900 | 900 | 900 |
-| 어그로 반경 | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| 보상과 전리품 (원본 대비 배수) | ×2 | ×3 | ×4 |
-| 격파당 크레딧 | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| 격파당 Thulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| 격파당 경험치 | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| 격파당 명예 | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| 선체 | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| 실드 | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| 속도 | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| 레이저 사거리 | 900 | 900 | 900 | 900 |
+| 어그로 반경 | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| 보상과 전리품 (원본 대비 배수) | ×2 | ×3 | ×4 | ×5 |
+| 격파당 크레딧 | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| 격파당 Thulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| 격파당 경험치 | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| 격파당 명예 | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@
 - **외형**: Crystalys, 3배 크기
 - **실드 충전**: 초당 3,000, 피해를 입지 않은 채 15초 지난 뒤
 
-|  | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| 선체 | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| 실드 | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 파일럿 2명 각각에게 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 파일럿 2명 각각에게 {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} |
-| 속도 | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| 레이저 사거리 | 1,100 | 1,100 | 1,100 |
+|  | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| 선체 | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| 실드 | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 레이저 피해량(초당 일제 사격 1회) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 파일럿 2명 각각에게 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 파일럿 2명 각각에게 {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} | 파일럿 2명 각각에게 {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} |
+| 속도 | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| 레이저 사거리 | 1,100 | 1,100 | 1,100 | 1,100 |
 
 위의 선체와 실드는 5명 그룹 기준입니다. 그룹과 함께 커집니다. 이는 던전이 시작될 때 그룹의 파일럿 수에 따른 워로드의 선체와 실드를 합친 값입니다.
 
-| 그룹의 파일럿 수 | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| 그룹의 파일럿 수 | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@
 | **무리 지원** | 2초 | 최대 1분 | 3분 | – | – |
 | **혼돈의 구역** | 2초 | 15초 | 2분 | 900 | – |
 | **팬텀 랜스** | 1.5초 | 1초 | 2분 | – | – |
-| **방사선 도넛** | 1초 | 최대 8.5초 | 75초 | 2,150 | – |
+| **방사선 도넛** | 1초 | 최대 10초 | 75초 | 2,150 | – |
 
-| 능력 | 스테이지 1 | 스테이지 2 | 스테이지 3 |
-| :--- | :--- | :--- | :--- |
-| **생명력 흡수 오라** | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} |
-| **운석 낙하** | 한 번에 운석 6개, 각 {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 한 번에 운석 8개, 각 {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 한 번에 운석 10개, 각 {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} |
-| **현상범 집중 공격** | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}, 1초마다 1발 | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}, 1초마다 1발 | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}, 1초마다 1발 |
-| **로켓 연발** | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}, 15초마다 1발 | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}, 15초마다 1발 | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}, 15초마다 1발 |
-| **실드 흡수** | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} |
-| **무리 지원** | Goombah 12마리 | Goombah 18마리 | Goombah 24마리 |
-| **혼돈의 구역** | 고리 안의 파일럿은 공격할 수 없습니다 | 고리 안의 파일럿은 공격할 수 없습니다 | 고리 안의 파일럿은 공격할 수 없습니다 |
-| **팬텀 랜스** | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 |
-| **방사선 도넛** | 고리 3개를 차례로 점등. 각 고리는 2초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 | 고리 3개를 차례로 점등. 각 고리는 3초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 | 고리 3개를 차례로 점등. 각 고리는 4.5초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 |
+| 능력 | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 |
+| :--- | :--- | :--- | :--- | :--- |
+| **생명력 흡수 오라** | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} | 초당 {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} |
+| **운석 낙하** | 한 번에 운석 6개, 각 {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 한 번에 운석 8개, 각 {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 한 번에 운석 10개, 각 {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} | 한 번에 운석 12개, 각 {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} |
+| **현상범 집중 공격** | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}, 1초마다 1발 | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}, 1초마다 1발 | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}, 1초마다 1발 | 피해를 가장 많이 준 파일럿에게 추가 탄환 1발당 {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}}, 1초마다 1발 |
+| **로켓 연발** | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}, 15초마다 1발 | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}, 15초마다 1발 | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}, 15초마다 1발 | 모든 파일럿에게 로켓 1발당 {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}}, 15초마다 1발 |
+| **실드 흡수** | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} | 초당 실드 {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} |
+| **무리 지원** | Goombah 12마리 | Goombah 18마리 | Goombah 24마리 | Goombah 30마리 |
+| **혼돈의 구역** | 고리 안의 파일럿은 공격할 수 없습니다 | 고리 안의 파일럿은 공격할 수 없습니다 | 고리 안의 파일럿은 공격할 수 없습니다 | 고리 안의 파일럿은 공격할 수 없습니다 |
+| **팬텀 랜스** | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 | 환영 3개. 환영은 각각 워로드 일제 사격의 50%를 쏘며, 살아 있는 동안 워로드를 초당 선체 50,000, 실드 50,000만큼 회복시킵니다 |
+| **방사선 도넛** | 고리 3개를 차례로 점등. 각 고리는 2초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 | 고리 3개를 차례로 점등. 각 고리는 3초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 | 고리 3개를 차례로 점등. 각 고리는 4.5초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 | 고리 3개를 차례로 점등. 각 고리는 6초 동안 타오르며 초당 파일럿 선체의 8%를 앗아갑니다 |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Warlord에게는 세 단계가 있습니다([작동 방식](/wiki/03-Mechanics/S
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| 카드 | 스테이지 1 | 스테이지 2 | 스테이지 3 | 확률 | 받는 사람 |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4,000 | 6,000 | 10,000 | 23.9% | 보상을 받은 모든 파일럿 |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13.65% | 보상을 받은 모든 파일럿 |
-| Velkonite | 200 | 300 | 500 | 13.65% | 보상을 받은 모든 파일럿 |
-| Orvium | 200 | 300 | 500 | 13.65% | 보상을 받은 모든 파일럿 |
-| Ultra Core | 5,000 | 7,500 | 12,500 | 11.4% | 보상을 받은 모든 파일럿 |
-| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 9.1% | 보상을 받은 모든 파일럿 |
-| Dark Matter | 10 | 16 | 24 | 9.1% | 보상을 받은 모든 파일럿 |
-| Dark Matter Plate | 4 | 6 | 8 | 4.55% | 보상을 받은 모든 파일럿 |
-| Starfire-III | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Helios Beam | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Engine III | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Adaptive Core III | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Heavy Shield Core | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Momentum Thruster IV | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Impulse Thruster IV | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Hull Plating II | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Hull Plating III | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Damage Amp IV | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Crit Amp IV | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Penetration Amp IV | – | – | 1 | 0.07% | 보상을 받은 모든 파일럿 |
-| Capacity Shield Cell IV | – | – | 1 | 0.08% | 보상을 받은 모든 파일럿 |
-| Absorption Shield Cell IV | – | – | 1 | 0.08% | 보상을 받은 모든 파일럿 |
+| 카드 | 스테이지 1 | 스테이지 2 | 스테이지 3 | 타락한 던전 | 확률 | 받는 사람 |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4,000 | 6,000 | 10,000 | 10,000 | 23.9% | 보상을 받은 모든 파일럿 |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13.65% | 보상을 받은 모든 파일럿 |
+| Velkonite | 200 | 300 | 500 | 500 | 13.65% | 보상을 받은 모든 파일럿 |
+| Orvium | 200 | 300 | 500 | 500 | 13.65% | 보상을 받은 모든 파일럿 |
+| Ultra Core | 5,000 | 7,500 | 12,500 | 12,500 | 11.4% | 보상을 받은 모든 파일럿 |
+| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 7,500 | 9.1% | 보상을 받은 모든 파일럿 |
+| Dark Matter | 10 | 16 | 24 | 24 | 9.1% | 보상을 받은 모든 파일럿 |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4.55% | 보상을 받은 모든 파일럿 |
+| Starfire-III | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Helios Beam | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Engine III | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Adaptive Core III | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Heavy Shield Core | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Momentum Thruster IV | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Impulse Thruster IV | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Hull Plating II | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Hull Plating III | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Damage Amp IV | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Crit Amp IV | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Penetration Amp IV | – | – | 1 | 1 | 0.07% | 보상을 받은 모든 파일럿 |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0.08% | 보상을 받은 모든 파일럿 |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0.08% | 보상을 받은 모든 파일럿 |
 
 - **장비**: 사본이 하나뿐인 카드는 장비이며, 합쳐서 전체 카드의 1%입니다
 
@@ -370,6 +371,7 @@ Warlord에게는 세 단계가 있습니다([작동 방식](/wiki/03-Mechanics/S
 | **스테이지 1** | 25,000 | 600,000 | 5,000,000 | 8,000 | 4,000 | 5 | 24 | 10 | 850 |
 | **스테이지 2** | 50,000 | 1,500,000 | 10,000,000 | 18,000 | 9,000 | 10 | 16 | 12 | 2,000 |
 | **스테이지 3** | 100,000 | 2,400,000 | 17,500,000 | 30,000 | 15,000 | 15 | 16 | 14 | 3,400 |
+| **타락한 던전** | 200,000 | 3,300,000 | 25,000,000 | 42,000 | 21,000 | 20 | 16 | 16 | 5,300 |
 
 - **Heartshard**: 시즌 중 각 단계를 처음 보상받고 클리어할 때 1개, 보상받고 클리어할 때마다 5% 확률로 1개 추가.
 
@@ -398,8 +400,8 @@ Warlord에게는 세 단계가 있습니다([작동 방식](/wiki/03-Mechanics/S
 
 | 파일럿별 보상 | 명예 | 경험치 | 크레딧 | Thulium | x4 탄약 | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE 포인트 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 하루, 각 스테이지 한 번씩 | 175,000 | 4,500,000 | 32,500,000 | 56,000 | 28,000 | 30 | 56 | 36 | 6,250 |
-| 가장 좋은 한 주: 7 × 스테이지 3와 7 × 스테이지 2 | 1,050,000 | 27,300,000 | 192,500,000 | 336,000 | 168,000 | 175 | 224 | 182 | 37,800 |
+| 하루, 각 스테이지 한 번씩 | 375,000 | 7,800,000 | 57,500,000 | 98,000 | 49,000 | 50 | 72 | 52 | 11,550 |
+| 가장 좋은 한 주: 7 × 타락한 던전와 7 × 스테이지 3 | 2,100,000 | 39,900,000 | 297,500,000 | 504,000 | 252,000 | 245 | 224 | 210 | 60,900 |
 
 보상을 받은 클리어의 경험치와 명예는 PvE 포인트에 반영됩니다. 경험치 1,000마다 1포인트, 명예 100마다 1포인트입니다.
 
@@ -411,10 +413,10 @@ Warlord에게는 세 단계가 있습니다([작동 방식](/wiki/03-Mechanics/S
 
 - **누가 받는가.** 외계인에게 피해를 입힌 파일럿이, 입힌 피해에 따라 받습니다. 무리의 외계인과 같은 방식입니다. 스치기만 한 파일럿이나 그룹은 아무것도 받지 못하고, 그룹은 하나로 취급되며, 그룹 안에서는 잔해 근처에 있고 최근에 사격한 멤버들이 지급액을 레벨에 따라 나눕니다. 그 외계인에게 피해를 입히지 않은 파일럿은 아무리 가까이 날았어도 아무것도 받지 못하고, 어떤 파일럿도 피해를 입히지 못한 외계인은 누구에게도 보상을 지급하지 않습니다. 떠난 파일럿과 충분히 오래 안에 있지 않은 파일럿은 외계인에 대한 보상을 받지 못하고, 그 몫은 다른 파일럿이 가져갑니다. 오늘 이미 그 스테이지의 보상을 받은 파일럿이나 이번 주의 보상 클리어를 모두 받은 파일럿은 외계인에 대한 보상도 원본이 지급하는 수준으로 받으며(**한도** 참조), 이는 위 규칙으로 보상을 받는 파일럿의 몫을 전혀 줄이지 않습니다. 처치에는 전투 기여도를 요구하지 않습니다. 그 외계인에게 피해를 입힌 것이 곧 기여입니다. 그룹에서 가장 많은 피해를 입힌 멤버가 파괴되었거나 맵에 없다면, 잔해 근처에 있고 최근에 사격한 멤버들이 그를 빼고 나눕니다.
 - **무엇이 지급되는가.** 크레딧, Thulium, 경험치, 명예가 처치당 한 번 지급됩니다. 보상은 원본이 Alpha에서 지급하는 값이며, 어느 월드에서나 같습니다. 던전에는 월드 배율이 없습니다. 부스터, 편대, 클랜 보너스는 일반 처치와 똑같이 적용되고, 경험치는 클리어의 경험치처럼 [PvE 포인트](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points)에 포함됩니다.
-- **전리품.** 원본의 확률로 굴리되 Echo Shard만 확률이 두 배이고 한 번에 두 개씩 나오며, 그 뒤 모든 수량에 비율을 곱합니다(1개 미만의 소수는 하나 더 받을 확률이 됩니다). 잔해 위치에 상자로 떨어지며, 처음에는 가장 많은 피해를 입힌 파일럿과 그의 클랜의 것이고, 이후에는 맵의 누구나 가져갈 수 있으며, 그다음에는 사라집니다. 가장 많은 피해를 입힌 파일럿의 [그룹](/wiki/03-Mechanics/Groups.md)에 외계인에게 피해를 주고 아직 던전 안을 비행 중인 파일럿이 두 명 이상 있으면, 전리품은 대신 [개별 상자](/wiki/03-Mechanics/Cargo.md#personal-crates)로 나뉩니다. 준 피해에 따라 한 명당 하나씩이며, 각 상자는 처음에는 해당 파일럿만의 것이고, 이후에는 맵의 누구나 가져갈 수 있습니다. 피해를 주지 않았거나, 떠났거나, 충분히 오래 안에 있지 않은 그룹원은 상자가 없습니다. 위 규칙으로 보상을 받는 파일럿이 그 외계인에게 함께 피해를 입혔다면 하루 또는 한 주의 한도에 묶인 파일럿도 상자를 받지 못합니다(**한도** 참조). 다른 그룹과 혼자 비행하는 파일럿은 자기 몫의 보상을 받지만 이 전리품의 상자는 받지 않습니다. 맵에는 동시에 일정 수의 상자만 둘 수 있으니 진행하면서 주워 두세요. 던전이 닫힐 때 맵에 남아 있는 것은 던전과 함께 사라집니다. 클리어가 지급하는 아이템과 달리 외계인의 일반 드롭이므로, 아이템이 거래 가능하면 [경매장에서 팔](/wiki/03-Mechanics/Auction.md#marketable-items) 수 있습니다.
+- **전리품.** 원본의 확률로 굴리되 Echo Shard만 확률이 두 배이고 한 번에 두 개씩 나오며, 그 뒤 모든 수량에 비율을 곱합니다(1개 미만의 소수는 하나 더 받을 확률이 됩니다). 잔해 위치에 상자로 떨어지며, 처음에는 가장 많은 피해를 입힌 파일럿과 그의 클랜의 것이고, 이후에는 맵의 누구나 가져갈 수 있으며, 그다음에는 사라집니다. 가장 많은 피해를 준 파일럿의 [그룹](/wiki/03-Mechanics/Groups.md)에 [몫을 얻고](/wiki/03-Mechanics/Cargo.md#personal-crates) 받을 수 있는 파일럿이 두 명 이상이면, 전리품은 대신 [개인 상자](/wiki/03-Mechanics/Cargo.md#personal-crates)에 똑같이 나뉩니다. 각자 하나씩이며 처음에는 그 파일럿만, 나중에는 맵의 누구나 가져갈 수 있습니다. 몫을 얻지 못했거나 안에 머문 시간이 부족한 그룹원은 상자를 받지 않으며, 위 규칙으로 보상받는 파일럿도 외계인에게 피해를 준 경우 일일 또는 주간 제한에 걸린 파일럿도 마찬가지입니다(**제한** 참조). 다른 그룹과 혼자 비행하는 파일럿은 자기 몫의 보상을 받지만 이 전리품의 상자는 받지 않습니다. 맵에는 동시에 일정 수의 상자만 둘 수 있으니 진행하면서 주워 두세요. 던전이 닫힐 때 맵에 남아 있는 것은 던전과 함께 사라집니다. 클리어가 지급하는 아이템과 달리 외계인의 일반 드롭이므로, 아이템이 거래 가능하면 [경매장에서 팔](/wiki/03-Mechanics/Auction.md#marketable-items) 수 있습니다.
 - **보상을 주지 않는 것.** 워로드는 처치 보상을 지급하지 않고 클리어 보상만 지급합니다. 워로드가 부르는 Goombah는 아무것도 지급하지 않습니다. 전투가 이어지는 동안 호출이 계속 반복되기 때문입니다. 그래도 다른 Dungeon Goombah와 마찬가지로 [미션](/wiki/03-Mechanics/Quests.md#where-it-counts)에는 집계됩니다.
 - **게임의 처치가 아닙니다.** 던전에서의 처치는 도전 과제, 처치 수, 초기화 포인트, 처치로 얻는 PvE 포인트, 드론, P.E.T.에 포함되지 않습니다. 퀘스트에는 두 가지 경우에만 집계됩니다([집계되는 곳](/wiki/03-Mechanics/Quests.md#where-it-counts)). Dungeon Goombah처럼 던전 자체의 외계인을 요구하는 단계, 그리고 섹터를 지정하지 않는 처치 단계입니다. 후자에서는 Dungeon Goombah가 Goombah로, Dungeon Crystalys와 그 Twin이 Crystalys로 집계됩니다.
-- **한도.** 위의 하루와 한 주 한도는 **클리어**의 보상과 외계인에 대한 던전 자체의 지급 수준을 막을 뿐, 외계인의 보상 자체는 막지 않습니다. 오늘 이미 그 스테이지의 보상을 받았거나 이번 주의 보상 클리어를 모두 받은 파일럿도 피해를 입힌 외계인마다 원본이 지급하는 만큼을 여전히 받습니다. 다만 선체와 실드의 비율은 곱하지 않고(Twin과 이후 스테이지의 외계인은 원본보다 단단하므로 이런 파일럿에게는 다른 파일럿보다 적게 지급됩니다), Echo Shard 보너스도, 여기서는 모두에게 없는 월드 배율도 없습니다. 그의 몫은 그와 위 규칙으로 보상을 받는 파일럿들이 입힌 전체 피해 중 그가 입힌 피해의 비율이며, 5분의 1이면 원본 보상의 5분의 1이고, 어디서나 그렇듯 5% 미만의 비율은 아무것도 아닙니다. 이는 다른 파일럿이 받는 보상에 더해 지급되며, 다른 파일럿의 몫은 바뀌지 않습니다. 그런 파일럿만 외계인에게 피해를 입혔다면 보상 전부를 피해에 따라 나눠 갖고, 전리품은 여기의 다른 모든 외계인의 경우와 같이 놓입니다. 가장 많은 피해를 입힌 파일럿의 상자이거나, 그의 그룹 안에서는 피해를 입힌 파일럿마다 하나씩의 개별 상자입니다. 위 규칙으로 보상을 받는 파일럿도 피해를 입혔다면 전리품은 그의 것이고 그들에게는 보상만 돌아갑니다. 클리어되지 않은 던전은 처치 보상을 위와 같이 지급하고 클리어 보상은 지급하지 않습니다.
+- **한도.** 위의 하루와 한 주 한도는 **클리어**의 보상과 외계인에 대한 던전 자체의 지급 수준을 막을 뿐, 외계인의 보상 자체는 막지 않습니다. 오늘 이미 그 스테이지의 보상을 받았거나 이번 주의 보상 클리어를 모두 받은 파일럿도 피해를 입힌 외계인마다 원본이 지급하는 만큼을 여전히 받습니다. 다만 선체와 실드의 비율은 곱하지 않고(Twin과 이후 스테이지의 외계인은 원본보다 단단하므로 이런 파일럿에게는 다른 파일럿보다 적게 지급됩니다), Echo Shard 보너스도, 여기서는 모두에게 없는 월드 배율도 없습니다. 그의 몫은 그와 위 규칙으로 보상을 받는 파일럿들이 입힌 전체 피해 중 그가 입힌 피해의 비율이며, 5분의 1이면 원본 보상의 5분의 1이고, 어디서나 그렇듯 5% 미만의 비율은 아무것도 아닙니다. 이는 다른 파일럿이 받는 보상에 더해 지급되며, 다른 파일럿의 몫은 바뀌지 않습니다. 그런 파일럿만 외계인에게 피해를 입혔다면 보상 전부를 피해에 따라 나눠 갖고, 전리품은 여기의 다른 모든 외계인의 경우와 같이 놓입니다. 가장 많은 피해를 입힌 파일럿의 상자이거나, 그의 그룹 안에서는 [몫을 얻은](/wiki/03-Mechanics/Cargo.md#personal-crates) 파일럿마다 하나씩의 개별 상자입니다. 위 규칙으로 보상을 받는 파일럿도 피해를 입혔다면 전리품은 그의 것이고 그들에게는 보상만 돌아갑니다. 클리어되지 않은 던전은 처치 보상을 위와 같이 지급하고 클리어 보상은 지급하지 않습니다.
 
 ## 클랜 은행 보상 {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ Warlord에게는 세 단계가 있습니다([작동 방식](/wiki/03-Mechanics/S
 | **스테이지 1** | 10,000,000 |
 | **스테이지 2** | 20,000,000 |
 | **스테이지 3** | 30,000,000 |
+| **타락한 던전** | 40,000,000 |
 
 - **클랜 나이**: 최소 3일
 - **보상을 받은 파일럿**: 던전 안에 최소 3명

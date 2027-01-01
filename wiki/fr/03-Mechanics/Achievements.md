@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bdd2013aa0776202 -->
+<!-- wiki-i18n source: 04b0527e5d7b4a21 -->
 <!-- wiki-i18n title: Succès -->
 # Succès {#achievements}
 
@@ -145,7 +145,7 @@ Un succès caché encore verrouillé est une carte fermée, sans objectif et san
 
 ## Titres {#titles}
 
-Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 des 72 succès en donnent un, à vous pour toujours dès que vous débloquez le succès. Des titres viennent aussi de la fin d’une saison (votre grade, le meilleur pilote de chaque corporation et le pilote qui a le plus de points PvE) et de l’équipe du jeu, comme le titre **Pioneer** pour chaque compte qui existait le jour du lancement du jeu sur Steam.
+Un **titre** est une courte ligne de texte à côté du nom d’un pilote. 32 des 72 succès en donnent un, à vous pour toujours dès que vous débloquez le succès. Des titres viennent aussi de la fin d’une saison (votre grade, le meilleur pilote de chaque corporation dans chaque monde et le pilote qui a le plus de points PvE de chaque monde) et de l’équipe du jeu, comme le titre **Pioneer** pour chaque compte qui existait le jour du lancement du jeu sur Steam.
 
 - Vous possédez de nombreux titres et vous en **portez un** à la fois. Vous le choisissez sur votre **profil de pilote** et vous pouvez l’enlever.
 - Votre titre s’affiche sur votre **profil**, dans les **Classements**, dans la fenêtre du **Groupe** et quand vous pointez votre nom dans le **chat**. Depuis la 0.4.27, il s’affiche aussi sur la carte : une petite ligne discrète, dans la couleur de rareté du titre, **au-dessus du nom du vaisseau de chaque pilote**, le vôtre compris. Un titre trop long est coupé par des points de suspension. Dans la foule (plus de huit pilotes à l’écran), seuls vos amis, votre cible et le vaisseau que vous avez sélectionné gardent le leur, pour que l’écran reste lisible. Il ne s’affiche ni dans la fenêtre Cible ni sur la mini-carte.

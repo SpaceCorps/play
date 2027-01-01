@@ -6,65 +6,37 @@ publisher: "SpaceCorps"
 license: "Proprietary client, Free to play"
 engine: "Space3d Engine"
 # release:front
-version: "0.5.25"
-date: "2026-12-30"
+version: "0.5.26"
+date: "2027-01-01"
 server: "https://spacecorps-game.sliplane.app"
 platforms:
-  - os: "macOS"
-    arch: "universal (Apple Silicon & Intel)"
-    format: "dmg"
-    filename: "SpaceCorps2027-macos-universal.dmg"
-    size: 448397754
-    sha256: "a0f8ca81d0a257699e15b5ba1d9e75d79c156d9166eb8f4711f0ecc5018e4209"
-    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg"
   - os: "Windows"
     arch: "x86_64"
     format: "zip"
-    filename: "SpaceCorps2027-signed-windows-x86_64.zip"
-    size: 434765326
-    sha256: "1441ebd9afc31c88b28364d2fff220c37f5c87ce4d1de770b2f52e1fd55bf0d8"
-    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-x86_64.zip"
+    filename: "SpaceCorps2027-windows-x86_64.zip"
+    size: 435071246
+    sha256: "4113873d8cb2f5842440b5800075e798968a44aafc3925257a5e529e7e95b7e1"
+    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip"
   - os: "Linux"
     arch: "x86_64"
     format: "appimage"
     filename: "SpaceCorps2027-linux-x86_64.AppImage"
-    size: 426813944
-    sha256: "a13db4a6f112f8eba58965e65f7d53e3bb12c389db2f79e4d47cfc4548daa99e"
+    size: 427026936
+    sha256: "dc519e01b06380080189bb4fd5b87b7b4db2cd7f20b7eb6a1bfaf2961c683ad0"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage"
   - os: "Linux"
     arch: "x86_64"
     format: "tar.gz"
     filename: "SpaceCorps2027-linux-x86_64.tar.gz"
-    size: 435561629
-    sha256: "ba9e88ab97c7c7c3bc18dd747a7a1935501051f5c26b93bc561a371377ab3e59"
+    size: 435877886
+    sha256: "23d0763e7caf48fa5be6f42484df103c72dec47f56035cea84d6f8a353f19334"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz"
-  - os: "Windows"
-    arch: "aarch64"
-    format: "zip"
-    filename: "SpaceCorps2027-signed-windows-aarch64.zip"
-    size: 431569253
-    sha256: "047f0e6c0c984af02b717772f0f09d2d49a5fd790d401463b447818b1014e216"
-    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-aarch64.zip"
-  - os: "Linux"
-    arch: "aarch64"
-    format: "appimage"
-    filename: "SpaceCorps2027-linux-aarch64.AppImage"
-    size: 424319496
-    sha256: "6a2648595ac3a17d5f63c40b11c78a49459c0a782485aae46ba037560dd0968d"
-    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage"
-  - os: "Linux"
-    arch: "aarch64"
-    format: "tar.gz"
-    filename: "SpaceCorps2027-linux-aarch64.tar.gz"
-    size: 432779413
-    sha256: "43065fece7f9d7ae235397560db9ed372def69cb5e33770fab4e0445575e457a"
-    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz"
   - os: "Android"
     arch: "64-bit ARM (arm64-v8a)"
     format: "apk"
     filename: "SpaceCorps2027-android-aarch64.apk"
-    size: 301626244
-    sha256: "8ecf7b6b534cf14ba6b8b3c37d20c589397fa58ead2b7a38f208eaeeaa418a65"
+    size: 464438148
+    sha256: "40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk"
 # /release:front
 ---
@@ -85,18 +57,14 @@ SpaceCorps 2027 is a free space MMO in Early Access. [Play on Steam for Windows]
 ---
 
 <!-- release:downloads -->
-## Downloads (Version 0.5.25)
+## Downloads (Version 0.5.26)
 
 | Operating System | Architecture | Package Format | Download Link | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
-| **macOS** | Universal (Apple Silicon & Intel) | `.dmg` (448.4 MB) | [SpaceCorps2027-macos-universal.dmg](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) | `a0f8ca81d0a257699e15b5ba1d9e75d79c156d9166eb8f4711f0ecc5018e4209` |
-| **Windows** | x86_64 | `.zip` (434.8 MB) | [SpaceCorps2027-signed-windows-x86_64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-x86_64.zip) | `1441ebd9afc31c88b28364d2fff220c37f5c87ce4d1de770b2f52e1fd55bf0d8` |
-| **Linux** | x86_64 | `.AppImage` (426.8 MB) | [SpaceCorps2027-linux-x86_64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) | `a13db4a6f112f8eba58965e65f7d53e3bb12c389db2f79e4d47cfc4548daa99e` |
-| **Linux** | x86_64 | `.tar.gz` (435.6 MB) | [SpaceCorps2027-linux-x86_64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) | `ba9e88ab97c7c7c3bc18dd747a7a1935501051f5c26b93bc561a371377ab3e59` |
-| **Windows** | aarch64 | `.zip` (431.6 MB) | [SpaceCorps2027-signed-windows-aarch64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-aarch64.zip) | `047f0e6c0c984af02b717772f0f09d2d49a5fd790d401463b447818b1014e216` |
-| **Linux** | aarch64 | `.AppImage` (424.3 MB) | [SpaceCorps2027-linux-aarch64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) | `6a2648595ac3a17d5f63c40b11c78a49459c0a782485aae46ba037560dd0968d` |
-| **Linux** | aarch64 | `.tar.gz` (432.8 MB) | [SpaceCorps2027-linux-aarch64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz) | `43065fece7f9d7ae235397560db9ed372def69cb5e33770fab4e0445575e457a` |
-| **Android** | 64-bit ARM (arm64-v8a) | `.apk` (301.6 MB) | [SpaceCorps2027-android-aarch64.apk](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk) | `8ecf7b6b534cf14ba6b8b3c37d20c589397fa58ead2b7a38f208eaeeaa418a65` |
+| **Windows** | x86_64 | `.zip` (435.1 MB) | [SpaceCorps2027-windows-x86_64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-x86_64.zip) | `4113873d8cb2f5842440b5800075e798968a44aafc3925257a5e529e7e95b7e1` |
+| **Linux** | x86_64 | `.AppImage` (427.0 MB) | [SpaceCorps2027-linux-x86_64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) | `dc519e01b06380080189bb4fd5b87b7b4db2cd7f20b7eb6a1bfaf2961c683ad0` |
+| **Linux** | x86_64 | `.tar.gz` (435.9 MB) | [SpaceCorps2027-linux-x86_64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) | `23d0763e7caf48fa5be6f42484df103c72dec47f56035cea84d6f8a353f19334` |
+| **Android** | 64-bit ARM (arm64-v8a) | `.apk` (464.4 MB) | [SpaceCorps2027-android-aarch64.apk](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk) | `40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f` |
 <!-- /release:downloads -->
 
 ---
@@ -106,41 +74,20 @@ SpaceCorps 2027 is a free space MMO in Early Access. [Play on Steam for Windows]
 The latest release's patch notes (in English). Every release: [patchnotes.md](https://play.spacecorps.tech/patchnotes.md) · [patchnotes.html](https://play.spacecorps.tech/patchnotes.html)
 
 <!-- patchnotes:latest -->
-### 0.5.25 · 2026-12-30
+### 0.5.26 · 2027-01-01
 
-[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.25)
+[GitHub release](https://github.com/SpaceCorps/play/releases/tag/v0.5.26)
 
-SpaceCorps 2027 0.5.25 makes containers pay more at higher pilot levels and lets you call off your Skylab's flight home. It also fixes flickering clouds and a flickering "Miss", and removes the Ctrl+Enter shortcut.
+SpaceCorps 2027 0.5.26 adds the Corrupt Dungeon and tougher dungeon bosses, gives every world its own ranks and crown, changes how group loot is shared, and lets phones use computer graphics. You can also set up your quick wheels and zoom the minimap.
 
 #### What's new
 
-**Containers pay more at higher pilot levels**
-- What you get now grows with your pilot level at the moment you open a container. Level 1 gets the same amounts as before, and level 21, the highest, gets the most.
-- Credits and Thulium grow up to 20 times. At level 21 the 12,000,000 Credits jackpot pays 240,000,000, and a 50,000 Thulium jackpot 1,000,000.
-- Ammunition, rockets, EMP charges, walls, ores and materials grow up to 4 times.
-- Boosters from containers run up to 4 times as long. At level 21 the Full spectrum prize gives eight boosters for 16 hours each. How strong a booster is stays the same.
-- The growth is slow at first and fastest near level 21. At level 11, Credits and Thulium are 5.75 times the listed amount, and supplies and booster time 1.75 times. At level 16 they are about 11.7 and 2.7 times.
-- From level 12, three Epic prizes also give Deep Void materials: the Specimen Vault's Dark Matter cache adds Void Alloy, the Survey Canister's Dark Matter cache adds Lurker Fangs, and its Dark Matter Plates add Shade Masks. You get 1 Void Alloy or Shade Mask at level 12, 2 from level 16 and 3 from level 20. Lurker Fangs come in double those numbers.
-- From level 16, the Rare Dark Matter prizes in the Specimen Vault and Survey Canister also give 1 Void Alloy.
-- From level 16, the Mythical amp prizes in the Specimen Vault and Foundry Crucible give a tier V amp instead of tier IV. From level 19, the Foundry Crucible's Mythical shield cell or thruster is tier V too.
-- Odds and guarantees are unchanged. So are ships, looks, all other equipment, Premium vouchers, salvage Thulium and the Chroma Archive.
-- The Containers page shows what you get at your level. Containers you already have pay at your level when you open them.
-
-**Skylab: cancel the flight home**
-- While your Skylab is flying home you can now press Cancel flight home: it goes back to what it was doing before you sent it home. A flight sent home before this update goes back to the cell it was sent home from.
-
-**Ctrl+Enter no longer presses buttons**
-- Ctrl+Enter (Cmd+Enter on a Mac) no longer presses any button, so it can no longer send your Skylab home or confirm a dialog by mistake; click the button, or use Enter as before.
-
-**Early Access on the start screen**
-- The start screen now says Early Access in every version of the game, and its Discord button reads "Join our Discord". Until now the download from our site still said "Private Beta".
-
-**Fixed**
-- On High and Ultra, the clouds below your ship no longer flicker while you fly or just after you stop, which showed most on large maps like DS-4.
-- When a shot misses you, the word "Miss" no longer flickers from one side of your ship to the other. It shows on the right, unless a panel or the edge of the screen is in the way.
-
-**If you already play**
-- Restart the game to update: server and game change together.
+- **Corrupt Dungeon:** a fourth clan dungeon stage, and tougher bosses on every stage.
+- **Group loot:** every pilot who does their part gets the Deep Void parts, and the Drowned Flagship drops more plates.
+- **Ranks per world:** each world has its own ladders and its own crown.
+- **Phones:** you can choose computer graphics in Settings.
+- **Quick wheels and minimap:** reorder or hide wheel entries, and zoom the minimap.
+- **Settings:** graphics, controls and screen layout are saved on each device.
 <!-- /patchnotes:latest -->
 
 ---
@@ -150,26 +97,20 @@ SpaceCorps 2027 0.5.25 makes containers pay more at higher pilot levels and lets
 
 Verify the integrity of downloaded binaries prior to execution:
 
-### macOS
-```bash
-shasum -a 256 SpaceCorps2027-macos-universal.dmg
-# Expected: a0f8ca81d0a257699e15b5ba1d9e75d79c156d9166eb8f4711f0ecc5018e4209
-```
-
 ### Windows (PowerShell)
 ```powershell
-Get-FileHash SpaceCorps2027-signed-windows-x86_64.zip -Algorithm SHA256
-# Expected: 1441ebd9afc31c88b28364d2fff220c37f5c87ce4d1de770b2f52e1fd55bf0d8
+Get-FileHash SpaceCorps2027-windows-x86_64.zip -Algorithm SHA256
+# Expected: 4113873d8cb2f5842440b5800075e798968a44aafc3925257a5e529e7e95b7e1
 ```
 
 ### Linux
 ```bash
-echo "a13db4a6f112f8eba58965e65f7d53e3bb12c389db2f79e4d47cfc4548daa99e  SpaceCorps2027-linux-x86_64.AppImage" | sha256sum -c -
+echo "dc519e01b06380080189bb4fd5b87b7b4db2cd7f20b7eb6a1bfaf2961c683ad0  SpaceCorps2027-linux-x86_64.AppImage" | sha256sum -c -
 ```
 
 ### Android (64-bit ARM, early access)
 ```bash
-echo "8ecf7b6b534cf14ba6b8b3c37d20c589397fa58ead2b7a38f208eaeeaa418a65  SpaceCorps2027-android-aarch64.apk" | sha256sum -c -
+echo "40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f  SpaceCorps2027-android-aarch64.apk" | sha256sum -c -
 ```
 <!-- /release:checksums -->
 

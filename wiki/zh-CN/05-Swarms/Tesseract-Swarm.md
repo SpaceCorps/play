@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Tesseract 虫群 -->
 # Tesseract 虫群 {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ Tesseract 虫群是一艘巨大的母舰 **Tesseract**，以及它在被击中�
 - **Facet 在 Tesseract 周围飞行，向射程内的人开火。** 它们不追击伤害最高的人，也不追击任何一名飞行员：每个 Facet 都朝 Tesseract 周围一大圈内的随机地点、向各个方向自行飞出短程航线，只要有击中过 Tesseract 的飞行员进入射程，就向其中最近的一个开火。紧靠在一起的队伍同一时间处于射程内的 Facet 更少，还能分摊它们的火力，而分散在 Tesseract 四周的队伍则不然。Facet 的船体和护盾很少，击落一个的奖励与 [Phantasm](/wiki/04-Aliens/Phantasm.md) 相同，还能替附近的飞行员挡掉一轮齐射。没有击中过 Tesseract 的飞行员不是它们的目标。
 - **离得足够远的人会被放过。** Facet 不会离开 Tesseract 超过*一览*列表所给的距离；待在这个距离和 Facet 激光射程之外的飞行员，无论造成过多少伤害，都不会被攻击。没有目标的 Facet 会继续在 Tesseract 周围飞行，Tesseract 无人理会时便离去。
 - **Beta 和 Gamma 更难。** 这些世界的虫群更强（[世界](/wiki/05-Swarms/Swarms.md#the-worlds)），Tesseract 的自我修复和每个 Facet 的齐射也是如此。
-- **危险星区是 PvP。** 对手可能在战斗中途攻击你们的队伍。残骸旁没有货箱可供他守候：战利品是击杀付给的每名飞行员各自的一个[私人货箱](/wiki/03-Mechanics/Cargo.md#private-boxes)，只有那名飞行员看得见、拿得到。别一个人去。
+- **危险星区是 PvP。** 对手可能在战斗中途攻击你们的队伍。残骸旁没有货箱可供他守候：战利品放在[私人货箱](/wiki/03-Mechanics/Cargo.md#private-boxes)中，拿到报酬的一方里每名赚到份额的飞行员一个，只有那名飞行员看得见、拿得到。别一个人去。
 - **Tesseract 会回来。** 过了*一览*列表给出的时间，它会满状态地回到原来的位置。
 
 ## 首领的三个阶段 {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ Tesseract 虫群是一艘巨大的母舰 **Tesseract**，以及它在被击中�
 
 ## 奖励与掉落 {#rewards-and-drops}
 
-Tesseract 的奖励与这场战斗的分量相称：相当于许多 Crystalys 的总和，而就它承受的伤害而言，比报酬最高的外星人 Crystalys 更高。奖励按伤害在与它战斗的飞行员之间分配（[Boss 击杀如何支付奖励](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。没有给伤害最多者的货箱。击杀付给的每名飞行员都会得到自己的一个[私人货箱](/wiki/03-Mechanics/Cargo.md#private-boxes)，只有他自己看得见、拿得到，保留 10 分钟，里面有 Reinforced Hull Plate、Velkonite Reinforced Plate、Orvium Reinforced Plate、Power Core、Ancient Control Unit 和 Dark Matter。它按他的伤害份额掷出，和 [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) 的战利品一样：造成五分之一伤害的人，大约得到表中数量的五分之一；在队伍里，每名飞行员按奖励的分配方式，得到队伍份额中属于自己的部分。Dark Matter 对每名飞行员有上限：一次击杀他最多得到 5 个，无论他的份额多大（在队伍里先划出每名飞行员的部分，上限按每名飞行员各自计算），超出上限的部分会丢失，不会分给别人。Facet 支付的信用点、Thulium、XP 和荣誉与 [Phantasm](/wiki/04-Aliens/Phantasm.md) 相同，它的击杀也会被计入（统计、成就，以及无人机和 P.E.T. 的经验），但不掉落东西，也不增加 PvE 点数。
+Tesseract 的奖励与这场战斗的分量相称：相当于许多 Crystalys 的总和，而就它承受的伤害而言，比报酬最高的外星人 Crystalys 更高。奖励按伤害在与它战斗的飞行员之间分配（[Boss 击杀如何支付奖励](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)）。没有给伤害最多者的货箱。拿到报酬的一方里，每名赚到份额的飞行员都会得到自己的一个[私人货箱](/wiki/03-Mechanics/Cargo.md#private-boxes)，只有他自己看得见、拿得到，保留 10 分钟，里面有 Reinforced Hull Plate、Velkonite Reinforced Plate、Orvium Reinforced Plate、Power Core、Ancient Control Unit 和 Dark Matter。它按他的伤害份额掷出，和 [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) 的战利品一样：造成五分之一伤害的人，大约得到表中数量的五分之一；在队伍里，[赚到份额](/wiki/03-Mechanics/Cargo.md#personal-crates)的飞行员平分队伍的部分。Dark Matter 对每名飞行员有上限：一次击杀他最多得到 5 个，无论他的份额多大（在队伍里先划出每名飞行员的部分，上限按每名飞行员各自计算），超出上限的部分会丢失，不会分给别人。Facet 支付的信用点、Thulium、XP 和荣誉与 [Phantasm](/wiki/04-Aliens/Phantasm.md) 相同，它的击杀也会被计入（统计、成就，以及无人机和 P.E.T. 的经验），但不掉落东西，也不增加 PvE 点数。
 
 ## 数值 {#the-numbers}
 
@@ -82,7 +82,7 @@ Tesseract 的奖励与这场战斗的分量相称：相当于许多 Crystalys �
 | 荣誉 | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | 每次击杀的 PvE 积分 | 42 | 42 | 42 |
 
-**击杀付给的每名飞行员的掉落**：每人一个货箱，只属于他，装有这些数量中他的份额。
+**拿到报酬的一方里每名赚到份额的飞行员的掉落**：每人一个货箱，只属于他，装有这些数量中他的份额。
 
 | 物品 |
 | :--- |

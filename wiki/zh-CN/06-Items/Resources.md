@@ -950,7 +950,7 @@
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **单人星门**：每次通关获得Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34。
-- **战队地下城**：通关阶段1、2、3并获得奖励时分别获得24, 16 和 16。
+- **战队地下城**：每次通关并获得奖励时，按阶段顺序分别获得24, 16, 16 和 16。
 - **战队地下城的外星人**：掉落几率是上表的2倍。
 - **战队地下城的外星人**：一次掉落2个，而不是1个。
 - **运气与Resource Magnet Booster**：两者都不会增加。它永远不能在拍卖行上架。
@@ -969,7 +969,7 @@
 **获取方式**
 
 - **单人星门**：每次通关获得Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54。
-- **战队地下城**：通关阶段1、2、3并获得奖励时分别获得10, 12 和 14。
+- **战队地下城**：每次通关并获得奖励时，按阶段顺序分别获得10, 12, 14 和 16。
 - **运气与Resource Magnet Booster**：两者都不会增加。它永远不能在拍卖行上架。
 - **另外**：商店不出售。
 

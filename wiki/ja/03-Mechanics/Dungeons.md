@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: ダンジョン -->
 # ダンジョン {#dungeons}
 
@@ -24,7 +24,7 @@
 - **迷路**：8種類。ダンジョンを開くときに1つが選ばれる
 - **ボスルーム**：CrystalysとそのTwinの75%を倒し（端数は切り上げ）、すべての戦利品ゾーンを制圧すると開く
 - **集合**：集合と開始まで10分。誰も開始しなかったダンジョンは閉じ、代金はクランバンクに戻る
-- **制限時間**：開始からステージ1: 95分, ステージ2: 130分, ステージ3: 165分。時間切れになるとダンジョンは失敗し、クリア報酬は支払われない
+- **制限時間**：開始からステージ1: 95分, ステージ2: 130分, ステージ3: 165分, 汚染ダンジョン: 200分。時間切れになるとダンジョンは失敗し、クリア報酬は支払われない
 - **無人**：3分の間、中に誰もいないダンジョンは失敗する
 - **ウォーロード撃破後**：ダンジョンは、中にいるパイロットのために2分開いたままになる
 - **再入場**：退出した、または撃破されたパイロットは、20秒以上の間隔を空ければ何度でも戻ってこられる
@@ -72,6 +72,7 @@
 | **ステージ1** | レベル6以上 | ×1 | ×1 | ×1 | 500,000 |
 | **ステージ2** | レベル7以上 | ×1.5 | ×1 | ×1.5 | 1,000,000 |
 | **ステージ3** | レベル8以上 | ×2 | ×1 | ×2 | 2,000,000 |
+| **汚染ダンジョン** | レベル9以上 | ×2.5 | ×1 | ×4 | 4,000,000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| エイリアン（5人のグループの場合） | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| 合計 | 235 | 235 | 235 |
-| ボスルームを開くのに必要な数 | 34 | 34 | 34 |
-| 戦利品ゾーンの波 | 12 × Dungeon Goombah と 1 × Dungeon Crystalys | 12 × Dungeon Goombah と 1 × Dungeon Crystalys | 12 × Dungeon Goombah と 1 × Dungeon Crystalys |
+| エイリアン（5人のグループの場合） | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| 合計 | 235 | 235 | 235 | 235 |
+| ボスルームを開くのに必要な数 | 34 | 34 | 34 | 34 |
+| 戦利品ゾーンの波 | 12 × Dungeon Goombah と 1 × Dungeon Crystalys | 12 × Dungeon Goombah と 1 × Dungeon Crystalys | 12 × Dungeon Goombah と 1 × Dungeon Crystalys | 12 × Dungeon Goombah と 1 × Dungeon Crystalys |
 
 - **戦利品ゾーンの波が空きを待つ条件**：グループのパイロット1人あたり10体、または合計70体が生きているとき
 
@@ -115,19 +116,19 @@
 - **群れの規模**：6
 - **報酬と戦利品の基準**：Goombah
 
-|  | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| シールド | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| 速度 | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| レーザーの射程 | 800 | 800 | 800 |
-| 索敵範囲 | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| 報酬と戦利品（元の何倍か） | ×1 | ×1.5 | ×2 |
-| 撃破ごとのクレジット | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| 撃破ごとのThulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| 撃破ごとの経験値 | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| 撃破ごとの名誉 | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| シールド | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| 速度 | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| レーザーの射程 | 800 | 800 | 800 | 800 |
+| 索敵範囲 | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| 報酬と戦利品（元の何倍か） | ×1 | ×1.5 | ×2 | ×2.5 |
+| 撃破ごとのクレジット | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| 撃破ごとのThulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| 撃破ごとの経験値 | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| 撃破ごとの名誉 | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@
 - **報酬と戦利品の基準**：Pirate Boss
 - **ロケット**：5秒ごとに直進ロケット1発、射程1,100ユニット
 
-|  | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| シールド | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| ロケットのダメージ | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| 速度 | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| レーザーの射程 | 700 | 700 | 700 |
-| 索敵範囲 | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| 報酬と戦利品（元の何倍か） | ×1 | ×1.5 | ×2 |
-| 撃破ごとのクレジット | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| 撃破ごとのThulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| 撃破ごとの経験値 | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| 撃破ごとの名誉 | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| シールド | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| ロケットのダメージ | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| 速度 | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| レーザーの射程 | 700 | 700 | 700 | 700 |
+| 索敵範囲 | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| 報酬と戦利品（元の何倍か） | ×1 | ×1.5 | ×2 | ×2.5 |
+| 撃破ごとのクレジット | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| 撃破ごとのThulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| 撃破ごとの経験値 | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| 撃破ごとの名誉 | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@
 - **群れの規模**：2
 - **報酬と戦利品の基準**：Crystalys
 
-|  | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| シールド | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| 速度 | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| レーザーの射程 | 900 | 900 | 900 |
-| 索敵範囲 | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| 報酬と戦利品（元の何倍か） | ×1 | ×1.5 | ×2 |
-| 撃破ごとのクレジット | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| 撃破ごとのThulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| 撃破ごとの経験値 | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| 撃破ごとの名誉 | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| シールド | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| 速度 | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| レーザーの射程 | 900 | 900 | 900 | 900 |
+| 索敵範囲 | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| 報酬と戦利品（元の何倍か） | ×1 | ×1.5 | ×2 | ×2.5 |
+| 撃破ごとのクレジット | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| 撃破ごとのThulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| 撃破ごとの経験値 | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| 撃破ごとの名誉 | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@
 - **群れの規模**：1
 - **報酬と戦利品の基準**：Crystalys
 
-|  | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| シールド | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| 速度 | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| レーザーの射程 | 900 | 900 | 900 |
-| 索敵範囲 | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| 報酬と戦利品（元の何倍か） | ×2 | ×3 | ×4 |
-| 撃破ごとのクレジット | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| 撃破ごとのThulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| 撃破ごとの経験値 | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| 撃破ごとの名誉 | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| シールド | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| 速度 | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| レーザーの射程 | 900 | 900 | 900 | 900 |
+| 索敵範囲 | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| 報酬と戦利品（元の何倍か） | ×2 | ×3 | ×4 | ×5 |
+| 撃破ごとのクレジット | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| 撃破ごとのThulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| 撃破ごとの経験値 | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| 撃破ごとの名誉 | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@
 - **見た目**：Crystalys（3倍の大きさ）
 - **シールド回復**：毎秒3,000、ダメージを受けない状態が15秒続いた後
 
-|  | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| シールド | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 2人のパイロットそれぞれに{{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 2人のパイロットそれぞれに{{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} |
-| 速度 | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| レーザーの射程 | 1,100 | 1,100 | 1,100 |
+|  | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| シールド | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| レーザーのダメージ （毎秒1斉射） | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 2人のパイロットそれぞれに{{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 2人のパイロットそれぞれに{{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} | 2人のパイロットそれぞれに{{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} |
+| 速度 | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| レーザーの射程 | 1,100 | 1,100 | 1,100 | 1,100 |
 
 上の船体とシールドは5人のグループの場合の値です。グループの人数に応じて増え、これはダンジョン開始時のグループのパイロット数に応じたウォーロードの船体とシールドの合計です。
 
-| グループのパイロット数 | ステージ1 | ステージ2 | ステージ3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| グループのパイロット数 | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@
 | **群れの支援** | 2秒 | 最大1分 | 3分 | – | – |
 | **カオスゾーン** | 2秒 | 15秒 | 2分 | 900 | – |
 | **ファントムランス** | 1.5秒 | 1秒 | 2分 | – | – |
-| **放射線ドーナツ** | 1秒 | 最大8.5秒 | 75秒 | 2,150 | – |
+| **放射線ドーナツ** | 1秒 | 最大10秒 | 75秒 | 2,150 | – |
 
-| アビリティ | ステージ1 | ステージ2 | ステージ3 |
-| :--- | :--- | :--- | :--- |
-| **ライフスティール オーラ** | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} |
-| **メテオ落下** | 1斉射につきメテオ6発、各{{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 1斉射につきメテオ8発、各{{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 1斉射につきメテオ10発、各{{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} |
-| **お尋ね者への集中攻撃** | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}、1秒ごとに1発 | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}、1秒ごとに1発 | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}、1秒ごとに1発 |
-| **ロケット弾幕** | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}、15秒ごとに1発 | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}、15秒ごとに1発 | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}、15秒ごとに1発 |
-| **シールド吸収** | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} |
-| **群れの支援** | Goombah 12体 | Goombah 18体 | Goombah 24体 |
-| **カオスゾーン** | リング内のパイロットは攻撃できません | リング内のパイロットは攻撃できません | リング内のパイロットは攻撃できません |
-| **ファントムランス** | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します |
-| **放射線ドーナツ** | リング3個を順に点灯。各リングは2秒燃え、毎秒パイロットの船体の8%を奪います | リング3個を順に点灯。各リングは3秒燃え、毎秒パイロットの船体の8%を奪います | リング3個を順に点灯。各リングは4.5秒燃え、毎秒パイロットの船体の8%を奪います |
+| アビリティ | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン |
+| :--- | :--- | :--- | :--- | :--- |
+| **ライフスティール オーラ** | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} | 毎秒{{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} |
+| **メテオ落下** | 1斉射につきメテオ6発、各{{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 1斉射につきメテオ8発、各{{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 1斉射につきメテオ10発、各{{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} | 1斉射につきメテオ12発、各{{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} |
+| **お尋ね者への集中攻撃** | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}、1秒ごとに1発 | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}、1秒ごとに1発 | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}、1秒ごとに1発 | 最も多くダメージを与えたパイロットへの追加弾は1発あたり{{guide:vitals.dps*3.675~4.725@Dungeon Warlord}}、1秒ごとに1発 |
+| **ロケット弾幕** | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}、15秒ごとに1発 | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}、15秒ごとに1発 | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}、15秒ごとに1発 | 各パイロットにロケット1発{{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}}、15秒ごとに1発 |
+| **シールド吸収** | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} | 毎秒シールド{{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} |
+| **群れの支援** | Goombah 12体 | Goombah 18体 | Goombah 24体 | Goombah 30体 |
+| **カオスゾーン** | リング内のパイロットは攻撃できません | リング内のパイロットは攻撃できません | リング内のパイロットは攻撃できません | リング内のパイロットは攻撃できません |
+| **ファントムランス** | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します | 幻影3体。各幻影はウォーロードの斉射の50%を撃ち、生きている間はウォーロードを毎秒、船体50,000・シールド50,000回復します |
+| **放射線ドーナツ** | リング3個を順に点灯。各リングは2秒燃え、毎秒パイロットの船体の8%を奪います | リング3個を順に点灯。各リングは3秒燃え、毎秒パイロットの船体の8%を奪います | リング3個を順に点灯。各リングは4.5秒燃え、毎秒パイロットの船体の8%を奪います | リング3個を順に点灯。各リングは6秒燃え、毎秒パイロットの船体の8%を奪います |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Warlord には三つの段階があります([しくみ](/wiki/03-Mechanics/Spec
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| カード | ステージ1 | ステージ2 | ステージ3 | 確率 | 受け取る人 |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4,000 | 6,000 | 10,000 | 23.9% | 報酬を受けた全パイロット |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13.65% | 報酬を受けた全パイロット |
-| Velkonite | 200 | 300 | 500 | 13.65% | 報酬を受けた全パイロット |
-| Orvium | 200 | 300 | 500 | 13.65% | 報酬を受けた全パイロット |
-| Ultra Core | 5,000 | 7,500 | 12,500 | 11.4% | 報酬を受けた全パイロット |
-| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 9.1% | 報酬を受けた全パイロット |
-| Dark Matter | 10 | 16 | 24 | 9.1% | 報酬を受けた全パイロット |
-| Dark Matter Plate | 4 | 6 | 8 | 4.55% | 報酬を受けた全パイロット |
-| Starfire-III | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Helios Beam | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Engine III | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Adaptive Core III | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Heavy Shield Core | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Momentum Thruster IV | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Impulse Thruster IV | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Hull Plating II | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Hull Plating III | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Damage Amp IV | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Crit Amp IV | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Penetration Amp IV | – | – | 1 | 0.07% | 報酬を受けた全パイロット |
-| Capacity Shield Cell IV | – | – | 1 | 0.08% | 報酬を受けた全パイロット |
-| Absorption Shield Cell IV | – | – | 1 | 0.08% | 報酬を受けた全パイロット |
+| カード | ステージ1 | ステージ2 | ステージ3 | 汚染ダンジョン | 確率 | 受け取る人 |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4,000 | 6,000 | 10,000 | 10,000 | 23.9% | 報酬を受けた全パイロット |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13.65% | 報酬を受けた全パイロット |
+| Velkonite | 200 | 300 | 500 | 500 | 13.65% | 報酬を受けた全パイロット |
+| Orvium | 200 | 300 | 500 | 500 | 13.65% | 報酬を受けた全パイロット |
+| Ultra Core | 5,000 | 7,500 | 12,500 | 12,500 | 11.4% | 報酬を受けた全パイロット |
+| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 7,500 | 9.1% | 報酬を受けた全パイロット |
+| Dark Matter | 10 | 16 | 24 | 24 | 9.1% | 報酬を受けた全パイロット |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4.55% | 報酬を受けた全パイロット |
+| Starfire-III | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Helios Beam | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Engine III | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Adaptive Core III | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Heavy Shield Core | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Momentum Thruster IV | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Impulse Thruster IV | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Hull Plating II | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Hull Plating III | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Damage Amp IV | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Crit Amp IV | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Penetration Amp IV | – | – | 1 | 1 | 0.07% | 報酬を受けた全パイロット |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0.08% | 報酬を受けた全パイロット |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0.08% | 報酬を受けた全パイロット |
 
 - **装備品**：1枚だけのカードは装備品で、合わせてカード全体の1%
 
@@ -370,6 +371,7 @@ Warlord には三つの段階があります([しくみ](/wiki/03-Mechanics/Spec
 | **ステージ1** | 25,000 | 600,000 | 5,000,000 | 8,000 | 4,000 | 5 | 24 | 10 | 850 |
 | **ステージ2** | 50,000 | 1,500,000 | 10,000,000 | 18,000 | 9,000 | 10 | 16 | 12 | 2,000 |
 | **ステージ3** | 100,000 | 2,400,000 | 17,500,000 | 30,000 | 15,000 | 15 | 16 | 14 | 3,400 |
+| **汚染ダンジョン** | 200,000 | 3,300,000 | 25,000,000 | 42,000 | 21,000 | 20 | 16 | 16 | 5,300 |
 
 - **Heartshard**：シーズン中に各ステージを初めて報酬付きでクリアしたときに1個、さらに報酬付きでクリアするたびに5%の確率で1個。
 
@@ -398,8 +400,8 @@ Warlord には三つの段階があります([しくみ](/wiki/03-Mechanics/Spec
 
 | パイロットごとの報酬 | 名誉 | 経験値 | クレジット | Thulium | x4弾薬 | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE ポイント |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1日、各ステージを1回ずつ | 175,000 | 4,500,000 | 32,500,000 | 56,000 | 28,000 | 30 | 56 | 36 | 6,250 |
-| 最高の週：7 × ステージ3 と 7 × ステージ2 | 1,050,000 | 27,300,000 | 192,500,000 | 336,000 | 168,000 | 175 | 224 | 182 | 37,800 |
+| 1日、各ステージを1回ずつ | 375,000 | 7,800,000 | 57,500,000 | 98,000 | 49,000 | 50 | 72 | 52 | 11,550 |
+| 最高の週：7 × 汚染ダンジョン と 7 × ステージ3 | 2,100,000 | 39,900,000 | 297,500,000 | 504,000 | 252,000 | 245 | 224 | 210 | 60,900 |
 
 報酬を受けたクリアの経験値と名誉は PvE ポイントに加算されます。経験値1,000ごとに1ポイント、名誉100ごとに1ポイントです。
 
@@ -411,10 +413,10 @@ Warlord には三つの段階があります([しくみ](/wiki/03-Mechanics/Spec
 
 - **誰が報酬を受け取るか。** エイリアンにダメージを与えたパイロットです。与えたダメージに応じて、群れのエイリアンと同じ方式で分けられます。かすった程度のパイロットやグループは何も受け取れず、グループは1つとして扱われ、グループ内では残骸の近くにいて最近撃ったメンバーが、レベルに応じて報酬を分け合います。そのエイリアンにダメージを与えていないパイロットは、どれだけ近くを飛んでいても何も受け取れず、誰もダメージを与えていないエイリアンは誰にも報酬を支払いません。退出した、または滞在時間が足りないパイロットは、エイリアンの報酬を受け取れず、その分は他のパイロットのものになります。今日すでにそのステージの報酬を受け取った、または今週の報酬付きクリアをすべて使い切ったパイロットは、エイリアンの報酬も元のエイリアンと同じ水準で受け取り（**制限**を参照）、それが上のルールで報酬が出るパイロットの取り分を減らすことはありません。撃破では戦闘への貢献は求められません。そのエイリアンにダメージを与えたことが貢献です。グループで最もダメージを与えたメンバーが撃破された、またはマップにいない場合は、残骸の近くにいて最近撃ったメンバーが、その人を除いて報酬を分け合います。
 - **何が支払われるか。** クレジット、Thulium、経験値、名誉が、撃破ごとに1回です。報酬は、元のエイリアンが Alpha で支払う額で、どのワールドでも同じです。ダンジョンにワールド倍率はありません。あなたのブースター、編成、クランのボーナスは通常の撃破と同じように効き、経験値はクリアの経験値と同じく [PvE ポイント](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points)に数えられます。
-- **戦利品。** 元のエイリアンの確率で抽選しますが、Echo Shard だけは確率が2倍で、2個ずつ落ちます。その後すべての数量に比率を掛けます（1個に満たない端数は、もう1個もらえる確率になります）。残骸の場所に箱として落ち、最初は最もダメージを与えたパイロットとそのクランのもの、その後はマップ上の誰でも取れるようになり、やがて消えます。最もダメージを与えたパイロットの[グループ](/wiki/03-Mechanics/Groups.md)に、エイリアンにダメージを与えてまだダンジョン内を飛んでいるパイロットが2人以上いる場合、戦利品は代わりに[個人用コンテナ](/wiki/03-Mechanics/Cargo.md#personal-crates)に分けられます。与えたダメージに応じて1人に1つずつで、それぞれ最初はそのパイロットだけのもので、その後はマップ上の誰でも取れます。ダメージを与えなかった、退出した、または滞在時間が足りないグループのメンバーにはコンテナはありません。上のルールで報酬が出るパイロットもそのエイリアンにダメージを与えた場合は、日または週の制限で止められているパイロットにもコンテナはありません（**制限**を参照）。ほかのグループや単独で飛んでいるパイロットは自分の取り分の報酬を受け取りますが、この戦利品のコンテナはありません。マップに同時に置ける箱の数には限りがあるので、進みながら拾いましょう。ダンジョンが閉じるときにマップに残っているものは、ダンジョンとともに消えます。クリアのアイテムと違い、これはエイリアンの通常のドロップなので、アイテムが取引可能であれば[オークションで売る](/wiki/03-Mechanics/Auction.md#marketable-items)ことができます。
+- **戦利品。** 元のエイリアンの確率で抽選しますが、Echo Shard だけは確率が2倍で、2個ずつ落ちます。その後すべての数量に比率を掛けます（1個に満たない端数は、もう1個もらえる確率になります）。残骸の場所に箱として落ち、最初は最もダメージを与えたパイロットとそのクランのもの、その後はマップ上の誰でも取れるようになり、やがて消えます。最も多くダメージを与えたパイロットの[グループ](/wiki/03-Mechanics/Groups.md)に、[取り分を得て](/wiki/03-Mechanics/Cargo.md#personal-crates)受け取れるパイロットが2人以上いる場合、戦利品は代わりに[個人クレート](/wiki/03-Mechanics/Cargo.md#personal-crates)に均等に分けられます。1人に1つずつで、最初はそのパイロット専用、後でマップ上の誰でも取れます。取り分を得ていないメンバーや、中にいる時間が足りないメンバーにはクレートがありません。上のルールで支払われるパイロットもエイリアンにダメージを与えた場合、1日や1週間の上限で除かれるパイロットも同様です（**上限**を参照）。ほかのグループや単独で飛んでいるパイロットは自分の取り分の報酬を受け取りますが、この戦利品のコンテナはありません。マップに同時に置ける箱の数には限りがあるので、進みながら拾いましょう。ダンジョンが閉じるときにマップに残っているものは、ダンジョンとともに消えます。クリアのアイテムと違い、これはエイリアンの通常のドロップなので、アイテムが取引可能であれば[オークションで売る](/wiki/03-Mechanics/Auction.md#marketable-items)ことができます。
 - **報酬を出さないもの。** ウォーロードは撃破の報酬を支払わず、クリアの報酬だけを支払います。ウォーロードが呼ぶ Goombah は何も支払いません。戦闘が続く限り、呼び出しが繰り返されるためです。それでも、他の Dungeon Goombah と同じように[ミッション](/wiki/03-Mechanics/Quests.md#where-it-counts)にはカウントされます。
 - **ゲームの撃破にはなりません。** ダンジョンでの撃破は、実績、撃破数、ワイプポイント、撃破によるPvEポイント、ドローン、P.E.T.には数えられません。クエストに数えられるのは、次の二つの場合だけです（[カウントされる場所](/wiki/03-Mechanics/Quests.md#where-it-counts)）。Dungeon Goombah など、ダンジョン自身のエイリアンを求めるステップと、セクターを指定しない撃破ステップです。後者では、Dungeon Goombah は Goombah として、Dungeon Crystalys とその Twin は Crystalys として数えられます。
-- **制限。** 上の1日と1週間の制限が止めるのは**クリア**の報酬と、エイリアンに対するダンジョン独自の水準であり、エイリアンの報酬ではありません。今日すでにそのステージの報酬を受け取った、または今週の報酬付きクリアをすべて使い切ったパイロットも、ダメージを与えたエイリアンごとに元のエイリアンが支払う報酬を受け取ります。ただし、船体とシールドの比率は掛からず（Twin と後のステージのエイリアンは元より頑丈なので、そのパイロットには他のパイロットより少なく支払われます）、Echo Shard のボーナスも、ここでは誰にもないワールド倍率もありません。取り分は、そのパイロットと、上のルールで報酬が出るパイロットが与えた全ダメージに対する彼のダメージの割合で、5分の1なら元の報酬の5分の1であり、どこでもそうであるように、5%に満たない割合は何も得られません。これは他のパイロットが受け取る報酬に上乗せして支払われ、他のパイロットの取り分は変わりません。そうしたパイロットだけがエイリアンにダメージを与えた場合、その報酬の全部をダメージに応じて分け合い、戦利品はここでのどのエイリアンとも同じように落ちます。最もダメージを与えたパイロットの箱か、そのグループ内では、ダメージを与えた各パイロットの個人用コンテナです。上のルールで報酬が出るパイロットもダメージを与えた場合は、戦利品はそのパイロットのもので、彼らが得るのは報酬だけです。クリアされなかったダンジョンは、撃破の報酬を上のとおり支払い、クリアの報酬は支払いません。
+- **制限。** 上の1日と1週間の制限が止めるのは**クリア**の報酬と、エイリアンに対するダンジョン独自の水準であり、エイリアンの報酬ではありません。今日すでにそのステージの報酬を受け取った、または今週の報酬付きクリアをすべて使い切ったパイロットも、ダメージを与えたエイリアンごとに元のエイリアンが支払う報酬を受け取ります。ただし、船体とシールドの比率は掛からず（Twin と後のステージのエイリアンは元より頑丈なので、そのパイロットには他のパイロットより少なく支払われます）、Echo Shard のボーナスも、ここでは誰にもないワールド倍率もありません。取り分は、そのパイロットと、上のルールで報酬が出るパイロットが与えた全ダメージに対する彼のダメージの割合で、5分の1なら元の報酬の5分の1であり、どこでもそうであるように、5%に満たない割合は何も得られません。これは他のパイロットが受け取る報酬に上乗せして支払われ、他のパイロットの取り分は変わりません。そうしたパイロットだけがエイリアンにダメージを与えた場合、その報酬の全部をダメージに応じて分け合い、戦利品はここでのどのエイリアンとも同じように落ちます。最もダメージを与えたパイロットの箱か、そのグループ内では、[取り分を得た](/wiki/03-Mechanics/Cargo.md#personal-crates)各パイロットの個人用コンテナです。上のルールで報酬が出るパイロットもダメージを与えた場合は、戦利品はそのパイロットのもので、彼らが得るのは報酬だけです。クリアされなかったダンジョンは、撃破の報酬を上のとおり支払い、クリアの報酬は支払いません。
 
 ## クランバンクの報酬 {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ Warlord には三つの段階があります([しくみ](/wiki/03-Mechanics/Spec
 | **ステージ1** | 10,000,000 |
 | **ステージ2** | 20,000,000 |
 | **ステージ3** | 30,000,000 |
+| **汚染ダンジョン** | 40,000,000 |
 
 - **クランの年齢**：3日以上
 - **報酬を受けたパイロット**：ダンジョン内に3人以上

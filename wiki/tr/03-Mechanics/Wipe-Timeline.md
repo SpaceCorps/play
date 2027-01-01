@@ -151,7 +151,7 @@ Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo 
 
 ## Neler sıfırlanır {#what-resets}
 
-* **Sezon rütben.** Şirket listesindeki yerinle birlikte sezon geçmişine (Sezon sayfası › İlerleme) yazılır ve sıralama puanların sıfırdan yeniden başlar ([taze puanlar](#fresh-points)).
+* **Sezon rütben.** Oynadığın dünyanın şirket listesindeki yerinle birlikte sezon geçmişine (Sezon sayfası › İlerleme) yazılır ve sıralama puanların sıfırdan yeniden başlar ([taze puanlar](#fresh-points)).
 * **Sıfırlama puanı kaynakları**: uzaylı öldürmeleri ile görev ve Dormant Knowledge tahsilleri, onları yeniden kazanabilmen için sıfırlanır ([Sıfırlama puanı kazanmak](#earning-wipe-points)). Sıfırlama puanların ve güçlendirmelerin kalır.
 * **Uzaylı öldürmeleri.** İçinde bulunduğun sıfırlama için sayılır ve toplam sayıların kalır.
 * **Korunmayan her eşya**: kaynaklar, yedek teçhizat, plakalar, Cluster Chunk’lar ve gerisi. Skylab’ındaki bir modülden çıkardığın motor ya da lazer diğer yedekler gibidir; hâlâ takılı olanlar korunur. Sıfırlamanın önce sana geri verdiği şey (aşağıya bak) diğerleri gibi bir eşyadır.
@@ -167,7 +167,7 @@ Nakliye Deposu sekmesindeki **İçeriği dondur** düğmesi, bölmeler ve kargo 
 
 ## Ne alırsın {#what-you-get}
 
-Sıfırlama anında taşıdığın rütbe sana **sıfırlama puanı**, **Premium günleri** ve rütbeyle büyüyen **kredi ve Thulium** olarak bir yeniden başlama fonu öder. Tüm sunucuda en çok PvE puanı olan pilot, yani taç, üstüne daha fazlasını alır. Tablo [Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank) sayfasında.
+Sıfırlama anında taşıdığın rütbe sana **sıfırlama puanı**, **Premium günleri** ve rütbeyle büyüyen **kredi ve Thulium** olarak bir yeniden başlama fonu öder. Her dünyada en çok PvE puanı olan pilot, yani o dünyanın tacı, üstüne daha fazlasını alır. Tablo [Sezonlar ve ödüller](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank) sayfasında.
 
 En yüksek rütbeler ayrıca bir **görünüm** alır ([Sezon görünümleri](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Dünyaların işleyişi:
 
 Rütbenin ödüllerinin yanında oynayışın, hiçbir sıfırlamanın elinden alamayacağı kalıcı bir güç biriktirir. Uzaylıları yenmek ve görevleri tamamlamak, kalıcı güçlendirmelere harcadığın **sıfırlama puanı (WP)** kazandırır ve sıfırlama puanı kaynakları her sıfırlamada yeniden başlar; böylece onları her sezon kazanabilirsin. [Görevlerin](/wiki/03-Mechanics/Quests.md) kendileri, tamamlanmış ve süren, korunur: her biri pilot başına yalnızca bir kez, ömür boyu yapılabilir; yalnızca 0.4.10 güncellemesinin yeniden düzenlediği seviye görevleri hariç: bunlardan 64’ü bir kez daha sunulur ([Görevler](/wiki/03-Mechanics/Quests.md#reworked-missions)). Sıfırlamadan sonra tamamladıklarını tam ödülleri için [tekrarlayabilirsin](/wiki/03-Mechanics/Quests.md#repeating-missions).
 
-**Klanlar ve rütbeler.** Sıfırlama her klanı, filo hazinesi, gönderileri, günlüğü, antlaşmaları, puanları ve güçlendirme seviyeleriyle birlikte dağıtır; bu yüzden her sezon bir klan kurmak ve güçlendirmelerini doldurmak için yeni bir yarıştır; bir klanın sana ödediği krediler kalır, bağış sınırın da ([Klanlar](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Liderler ve yardımcı liderler: geri sayım bitmeden filo hazinesini öde. Sezon rütben geçmişine girer ve sıralama puanların yeniden başlar; böylece her sezon, şirketinin listesinde yeni bir tırmanıştır ([Rütbeler](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Klanlar ve rütbeler.** Sıfırlama her klanı, filo hazinesi, gönderileri, günlüğü, antlaşmaları, puanları ve güçlendirme seviyeleriyle birlikte dağıtır; bu yüzden her sezon bir klan kurmak ve güçlendirmelerini doldurmak için yeni bir yarıştır; bir klanın sana ödediği krediler kalır, bağış sınırın da ([Klanlar](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Liderler ve yardımcı liderler: geri sayım bitmeden filo hazinesini öde. Sezon rütben geçmişine girer ve sıralama puanların yeniden başlar; böylece her sezon, dünyandaki şirketinin listesinde yeni bir tırmanıştır ([Rütbeler](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### Kalıcı güçlendirme mağazası {#the-permanent-buff-store}
 Biriktirdiğin WP’yi, tüm sezonlar boyunca sonsuza dek taşınan kalıcı güçlendirmelere harcayabilirsin. Bu güçlendirmeler birikir ve önemli pasif bonuslar sağlar:

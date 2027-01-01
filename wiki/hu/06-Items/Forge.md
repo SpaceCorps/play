@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf19a79a709d51e3 -->
+<!-- wiki-i18n source: b600898a2e9e9383 -->
 <!-- wiki-i18n title: Kovácsműhely -->
 # A Kovácsműhely {#the-forge}
 
@@ -101,6 +101,7 @@ Egy darab mind a négy foglalatának behangolása 150 Echo Shardba kerül (10 + 
 | Klánkazamata: 1. szint | 24 | 10 |
 | Klánkazamata: 2. szint | 16 | 12 |
 | Klánkazamata: 3. szint | 16 | 14 |
+| Klánkazamata: 4. szint | 16 | 16 |
 
 - A **szólókapuk** minden teljesítéskor fizetik a shardjaikat, a **klánkazamaták** egy szint minden fizetett teljesítésekor.
 - A **Heartshardok** az egyes kapuk és kazamataszintek első teljesítésével járnak egy évadban (1), és 5% eséllyel még 1 jár minden teljesítéskor. A ritka NPC-k is ejtik őket: Davidski 10%, Dormant Force és Tesseract 5%. A többit az [Erőforrások](/wiki/06-Items/Resources.md#heartshard) oldal mutatja.

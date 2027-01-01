@@ -1,35 +1,35 @@
-<!-- wiki-i18n source: 9576e6737d6e12e3 -->
+<!-- wiki-i18n source: f0d9a248b1ecd195 -->
 <!-- wiki-i18n title: Rangos -->
 # Rangos {#ranks}
 
-Cada piloto tiene un **rango**, desde Piloto júnior hasta Almirante sénior. Es una escala militar de 8 categorías con 3 grados cada una, 24 rangos en total. Tu rango sale de tus **puntos PvE**: los puntos que ganas desde el último reinicio por los niveles que subes, tu experiencia y los alienígenas que destruyes. Cada rango exige un **mínimo** de puntos PvE, y los seis mejores rangos tienen además un número fijo de **plazas** en cada corporación. En vuelo el juego muestra solo un pequeño **símbolo** delante del nombre de un piloto, para que distingas de un vistazo a los mejores pilotos de una corporación de un recién llegado, y un piloto de todo el servidor lleva una **corona** dorada sobre su símbolo. Las palabras están en la página Corporación y al pasar el puntero sobre un símbolo.
+Cada piloto tiene un **rango**, desde Piloto júnior hasta Almirante sénior. Es una escala militar de 8 categorías con 3 grados cada una, 24 rangos en total. Tu rango sale de tus **puntos PvE**: los puntos que ganas desde el último reinicio por los niveles que subes, tu experiencia y los alienígenas que destruyes. Cada rango exige un **mínimo** de puntos PvE, y los seis mejores rangos tienen además un número fijo de **plazas** para cada corporación en cada mundo. En vuelo el juego muestra solo un pequeño **símbolo** delante del nombre de un piloto, para que distingas de un vistazo a los mejores pilotos de una corporación de un recién llegado, y un piloto de cada mundo lleva una **corona** dorada sobre su símbolo. Las palabras están en la página Corporación y al pasar el puntero sobre un símbolo.
 
 **En un minuto**
 
-- Tu corporación lleva una sola lista de sus pilotos, con el que más puntos PvE tiene en primer lugar. Cada corporación tiene la suya, y los pilotos de las otras corporaciones nunca cuentan contra ti.
-- Tienes el **rango más alto cuyo mínimo alcanzan tus puntos y que aún tiene una plaza libre en tu corporación**.
-- Los seis mejores rangos tienen un número de plazas por corporación: **Almirante sénior 1** (desde 50.000 puntos PvE), **Almirante 2** (desde 45.000), **Almirante júnior 4** (desde 40.000), **General sénior 8** (desde 30.000), **General 10** (desde 27.500) y **General júnior 15** (desde 25.000). Los rangos de abajo no tienen límite de pilotos, y cada uno pide 2.500 puntos menos que el rango de encima, hasta los 2.500 del rango Capitán júnior.
+- Tu corporación lleva una lista de sus pilotos **en cada mundo** (Alpha, Beta y Gamma), con el que más puntos PvE tiene en primer lugar. Cada corporación tiene la suya, y los pilotos de las otras corporaciones y de los otros mundos nunca cuentan contra ti.
+- Tienes el **rango más alto cuyo mínimo alcanzan tus puntos y que aún tiene una plaza libre en tu corporación de tu mundo**.
+- Los seis mejores rangos tienen un número de plazas por corporación en cada mundo: **Almirante sénior 1** (desde 50.000 puntos PvE), **Almirante 2** (desde 45.000), **Almirante júnior 4** (desde 40.000), **General sénior 8** (desde 30.000), **General 10** (desde 27.500) y **General júnior 15** (desde 25.000). Los rangos de abajo no tienen límite de pilotos, y cada uno pide 2.500 puntos menos que el rango de encima, hasta los 2.500 del rango Capitán júnior.
 - **Mismos puntos, mismo rango.** Dos pilotos con los mismos puntos nunca tienen rangos distintos. Cuando la última plaza de un rango cae dentro de un empate, todos los empatados toman el mejor rango, aunque eso supere sus plazas.
-- Solo están en una lista los pilotos con puntos PvE que han volado en los últimos 30 días. Todos los demás son Piloto júnior hasta que vuelvan a volar, y no ocupan ninguna plaza.
-- Una **corona** dorada sobre el símbolo marca al piloto con más puntos PvE de todo el servidor: todas las corporaciones, los tres mundos.
-- Tu rango se mueve. Hasta Coronel sénior depende solo de tus puntos, así que solo sube. Los seis mejores rangos también se mueven con los demás pilotos de tu corporación: pueden bajar cuando otros ocupan las plazas por encima de ti. Una bajada nunca se anuncia; un nuevo mejor rango, sí.
+- Solo están en una lista los pilotos con puntos PvE que están en un mundo y han volado en los últimos 30 días. Todos los demás son Piloto júnior hasta que lo cumplan, y no ocupan ninguna plaza.
+- Una **corona** dorada sobre el símbolo marca al piloto con más puntos PvE de un mundo, sea cual sea su corporación. Cada mundo tiene su propia corona.
+- Tu rango se mueve. Hasta Coronel sénior depende solo de tus puntos, así que solo sube. Los seis mejores rangos también se mueven con los demás pilotos de tu corporación en tu mundo: pueden bajar cuando otros ocupan las plazas por encima de ti. Una bajada nunca se anuncia; un nuevo mejor rango, sí.
 - En el reinicio los puntos vuelven a empezar de cero, así que las listas empiezan de nuevo y cada temporada es una nueva escalada. Tu rango de la temporada pasa a tu historial y da sus recompensas ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)). (La temporada 2, que empezó con el reinicio del 6 de noviembre de 2026, fue la primera que cuenta así.)
 - El símbolo delante de un nombre es el rango: una forma para la categoría y de una a tres marcas para el grado.
 
-![All ranks on the Company page: the 24 ranks with their places per company, the pilots who hold each now and its minimum PvE points](../../img/wiki-img/shots/company-ranks-bands.jpg)
+![All ranks on the Company page: the 24 ranks with their places per company and world, the pilots who hold each now and its minimum PvE points](../../img/wiki-img/shots/company-ranks-bands.jpg)
 ![The gold crown over a rank symbol, shown on the Generals and the Admirals](../../img/wiki-img/shots/rank-crown.jpg)
 ![The 24 company ranks: eight tiers of three grades, each a symbol of chevrons, bars, stars and a laurel](../../img/wiki-img/shots/ranks-sheet.jpg)
 
 ## Cómo se calcula tu rango {#the-company-ladder}
 
-Los pilotos de tu corporación, **los tres mundos juntos**, forman una sola fila, con el que más puntos PvE tiene en primer lugar. Esa fila es la **clasificación**. Si dos pilotos tienen los mismos puntos, va delante el de mayor nivel y después el más antiguo, pero eso solo ordena la lista: nunca les da rangos distintos. Tu rango sale de dos cosas, tus puntos y las plazas de tu corporación:
+Los pilotos de tu corporación **en tu mundo** forman una sola fila, con el que más puntos PvE tiene en primer lugar. Esa fila es la **clasificación**. Alpha, Beta y Gamma tienen cada uno la suya para cada corporación, así que cada mundo tiene un Almirante sénior de tu corporación. Si dos pilotos tienen los mismos puntos, va delante el de mayor nivel y después el más antiguo, pero eso solo ordena la lista: nunca les da rangos distintos. Tu rango sale de dos cosas, tus puntos y las plazas de tu corporación en tu mundo:
 
 1. **Cada rango tiene un mínimo** de puntos PvE ([la tabla de abajo](#the-24-ranks)). Un piloto nunca tiene un rango cuyo mínimo sus puntos no han alcanzado.
 2. **Los seis mejores rangos tienen plazas.** Se llenan desde arriba, el mejor rango primero: los mejores pilotos que alcanzan 50.000 puntos tienen el rango Almirante sénior, hasta su única plaza; de los pilotos que quedan, los mejores que alcanzan 45.000 tienen el rango Almirante, hasta sus dos plazas; y así hasta General júnior.
 3. **Todos los demás tienen el rango más alto que sus puntos alcanzan por debajo de esos seis**, que es Coronel sénior como mucho. Un piloto que alcanza el mínimo de un rango pero encuentra sus plazas llenas baja al mejor rango que tiene abierto.
 4. **Un empate nunca se rompe.** Los pilotos con los mismos puntos tienen el mismo rango. Si la última plaza de un rango cae dentro de un empate, todo el empate toma el mejor rango, de modo que un rango puede tener más pilotos que plazas, y nunca menos de los debidos.
 
-**Un ejemplo.** Los doce mejores pilotos de una corporación, con el rango que tiene cada uno:
+**Un ejemplo.** Los doce mejores pilotos de una corporación en un mundo, con el rango que tiene cada uno:
 
 | Puesto | Puntos PvE | Rango |
 | :---: | ---: | :--- |
@@ -49,13 +49,13 @@ Los pilotos de tu corporación, **los tres mundos juntos**, forman una sola fila
 El puesto 4 tiene 50.500 puntos, que bastan para el rango Almirante sénior, pero la única plaza de ese rango y las dos de Almirante están ocupadas, así que es Almirante júnior. Los puestos 7 y 8 tienen 29.000 y 28.000: los dos alcanzan los 27.500 de General y no los 30.000 de General sénior, y a General aún le quedan plazas, así que los dos son General. El piloto con 24.999 está a un punto de General júnior y es Coronel sénior, el mejor rango que tiene abierto. Si dos pilotos de los primeros puestos tuvieran los dos 60.000, ambos serían Almirante sénior, y los dos siguientes, con 50.000 y 45.000, serían Almirante.
 
 > [!NOTE]
-> Las plazas solo limitan cuando más pilotos de una corporación alcanzan un mínimo que plazas tiene el rango. En una corporación pequeña el rango depende solo de los puntos: un piloto solo en su corporación es Coronel con 21.000 puntos PvE y Almirante sénior con 50.000.
+> Las plazas solo limitan cuando más pilotos de una corporación en un mundo alcanzan un mínimo que plazas tiene el rango. Donde una corporación tiene pocos pilotos, el rango depende solo de los puntos: un piloto que es el único de su corporación en su mundo es Coronel con 21.000 puntos PvE y Almirante sénior con 50.000.
 
 ## Los 24 rangos {#the-24-ranks}
 
-Las **plazas** son cuántos pilotos de una misma corporación pueden tener exactamente este rango; un guion significa sin límite. El **mínimo** son los puntos PvE más bajos que pide el rango.
+Las **plazas** son cuántos pilotos de una misma corporación en un mismo mundo pueden tener exactamente este rango; un guion significa sin límite. El **mínimo** son los puntos PvE más bajos que pide el rango.
 
-| # | Rango | Plazas por corporación | Puntos PvE mínimos |
+| # | Rango | Plazas por corporación y mundo | Puntos PvE mínimos |
 | :---: | :--- | ---: | ---: |
 | 1 | Piloto júnior | – | 0 |
 | 2 | Piloto | – | 150 |
@@ -84,23 +84,24 @@ Las **plazas** son cuántos pilotos de una misma corporación pueden tener exact
 
 ## Quién está en la clasificación {#who-is-on-the-ladder}
 
-Un piloto está en la clasificación de su corporación cuando se cumplen **las tres** condiciones:
+Un piloto está en la clasificación de su corporación en su mundo cuando se cumplen **las cuatro** condiciones:
 
 - está en una corporación;
+- está en un mundo (Alpha, Beta o Gamma): se elige en la configuración;
 - tiene puntos PvE: el primer derribo mete a un piloto nuevo en la clasificación;
 - ha volado en los últimos **30 días**.
 
-Un piloto que no está en la clasificación es un **Piloto júnior** allí donde aparezca un rango, no tiene puesto y no está en la lista de la corporación. La regla existe para que un piloto que probó el juego una vez y se fue no se quede abajo para siempre, y para que un piloto ausente no pueda conservar durante meses una de las pocas mejores plazas ni la corona.
+Un piloto que no está en la clasificación es un **Piloto júnior** allí donde aparezca un rango, no tiene puesto y no está en la lista de la corporación. La regla existe para que un piloto que probó el juego una vez y se fue no se quede abajo para siempre, y para que un piloto ausente no pueda conservar durante meses una de las pocas mejores plazas ni una corona.
 
 > [!TIP]
-> No se pierde nada mientras estás fuera. Tus puntos se conservan, y cuando vuelves a volar, o solo abres la página Corporación, te colocan de nuevo con los puntos con los que te fuiste, en el rango que esos puntos y las plazas de tu corporación te dan entonces.
+> No se pierde nada mientras estás fuera. Tus puntos se conservan, y cuando vuelves a volar, o solo abres la página Corporación, te colocan de nuevo con los puntos con los que te fuiste, en el rango que esos puntos y las plazas de tu corporación en tu mundo te dan entonces.
 
-Si cambias de corporación, tus puntos van contigo y entras en la clasificación de la nueva corporación, con el rango que sus plazas te dan allí.
+Si cambias de corporación, tus puntos van contigo y entras en la clasificación de la nueva corporación en tu mundo, con el rango que sus plazas te dan allí. El mundo solo se cambia en el reinicio: entonces estás en las clasificaciones del mundo que elegiste para la temporada siguiente (o del que elijas en la configuración, y hasta entonces en ninguna).
 
 ## Tu rango se mueve {#your-rank-moves}
 
 - **Hasta Coronel sénior dependen solo de tus puntos.** El rango sube cuando tus puntos alcanzan el siguiente mínimo, en cuanto se cuenta tu derribo, y ningún otro piloto puede bajarlo.
-- **Los seis mejores rangos se mueven con los demás pilotos de tu corporación.** Un piloto que alcanza un mínimo antes que tú ocupa una de las plazas, y cuando las plazas de tu rango están llenas bajas al siguiente rango que tienes abierto. Cuando un piloto sale de la clasificación o de la corporación, se abre una plaza y los pilotos que van detrás pueden subir a ella.
+- **Los seis mejores rangos se mueven con los demás pilotos de tu corporación en tu mundo.** Un piloto que alcanza un mínimo antes que tú ocupa una de las plazas, y cuando las plazas de tu rango están llenas bajas al siguiente rango que tienes abierto. Cuando un piloto sale de la clasificación, de la corporación o del mundo, se abre una plaza y los pilotos que van detrás pueden subir a ella.
 - Un piloto con los mismos puntos que tú o menos nunca te quita una plaza.
 - Tu propio rango se te comunica cuando **sube**, y solo entonces ([Ascensos](#promotions)). Una bajada nunca se anuncia: tu símbolo simplemente cambia.
 
@@ -168,9 +169,9 @@ El juego dibuja un rango como un pequeño símbolo: una **forma** para la catego
 
 ## La corona {#the-crown}
 
-El piloto con **más puntos PvE de todo el servidor** lleva una pequeña **corona** dorada sobre el símbolo de su rango. «Todo el servidor» significa todas las corporaciones y los tres mundos, no solo tu corporación: hay una corona en el servidor, y el mejor piloto de cada corporación sigue teniendo el rango propio. Si varios pilotos tienen exactamente los mismos puntos en lo más alto, todos la llevan.
+El piloto con **más puntos PvE de un mundo** lleva una pequeña **corona** dorada sobre el símbolo de su rango. «De un mundo» significa todas las corporaciones de ese mundo, no solo tu corporación: cada uno de los tres mundos tiene su propia corona, y el mejor piloto de cada corporación en cada mundo sigue teniendo el rango propio. Si varios pilotos de un mundo tienen exactamente los mismos puntos en lo más alto, todos la llevan.
 
-Solo puede llevarla un piloto que esté en una clasificación. Un piloto que ha estado 30 días fuera no la lleva, por muchos puntos que tenga: la corona pasa al mejor piloto que está en una clasificación, y la recupera cuando vuelve a volar y va por delante. Nadie recibe aviso cuando la corona cambia de dueño, se ve. No es un rango y no da nada: pasa el puntero sobre un símbolo coronado y su sugerencia dice «Mejor piloto PvE del servidor».
+Solo puede llevarla un piloto que esté en una clasificación. Un piloto que ha estado 30 días fuera no la lleva, por muchos puntos que tenga: la corona pasa al mejor piloto de su mundo que está en una clasificación, y la recupera cuando vuelve a volar y va por delante. Nadie recibe aviso cuando la corona cambia de dueño, se ve. No es un rango y no da nada: pasa el puntero sobre un símbolo coronado y su sugerencia dice «Mejor piloto PvE de su mundo».
 
 ## Dónde los ves {#where-you-see-them}
 
@@ -183,17 +184,17 @@ En vuelo ves **solo el símbolo**, nunca las palabras. Está delante del nombre 
 - en el Salón de la Fama, en la ventana de clasificación y, grande, en el perfil de un piloto;
 - en la página Corporación: tu propio rango, la lista de los mejores pilotos y la tabla de todos los rangos.
 
-Las **palabras** (Sargento júnior, Capitán …) están en la página Corporación y al pasar el puntero: apoya el puntero sobre un símbolo. Un símbolo muestra dónde está un piloto entre los pilotos de **su propia corporación**: el Mayor de otra corporación es un Mayor entre los suyos, no entre los tuyos. Los [pilotos de corporación](/wiki/03-Mechanics/Company-Pilots.md) son los escuadrones del propio juego y no tienen rango.
+Las **palabras** (Sargento júnior, Capitán …) están en la página Corporación y al pasar el puntero: apoya el puntero sobre un símbolo. Un símbolo muestra dónde está un piloto entre los pilotos de **su propia corporación en su propio mundo**: el Mayor de otra corporación u otro mundo es un Mayor entre los suyos, no entre los tuyos; esto vale también en el [Deep Void](/wiki/03-Mechanics/Deep-Void.md), donde se encuentran los pilotos de los tres mundos. Los [pilotos de corporación](/wiki/03-Mechanics/Company-Pilots.md) son los escuadrones del propio juego y no tienen rango.
 
 ## La clasificación de la corporación {#the-company-ranking}
 
 Abre **Piloto › Corporación**. Su sección **Clasificación de la corporación** muestra, de arriba abajo:
 
-- **Tu rango**: su símbolo (con la corona, si es tuya) y su nombre, tu puesto («Puesto 16 de 31») y una pequeña etiqueta con tu percentil («Top 52 %»).
+- **Tu rango**: su símbolo (con la corona, si es tuya) y su nombre, tu puesto en tu corporación en tu mundo («Puesto 16 de 31 en Beta») y una pequeña etiqueta con tu percentil («Top 52 %»). Un piloto que no está en ningún mundo lee que primero tiene que elegir uno.
 - **Una barra y una línea debajo** que dicen lo que pide el siguiente rango. Una línea como «2.500 puntos PvE para General júnior» dice cuántos puntos PvE más pide el mínimo del siguiente rango. Cuando el siguiente rango no tiene plaza libre, la línea nombra al piloto que ocupa la última: «3.100 puntos PvE para superar a Sable y llegar a General júnior». Basta con igualar sus puntos, porque los mismos puntos tienen el mismo rango. En el rango Almirante sénior se lee «El rango más alto.»
-- **El mejor piloto** de tu corporación, con sus puntos.
-- **Todos los rangos**, plegado hasta que lo abres: los 24 rangos, el mejor primero, con sus **Plazas** por corporación (un guion: sin límite), los **Pilotos** que lo tienen ahora, con una barra tan ancha como el rango que más tiene, y los **Mín. puntos**. Tu propio rango está marcado, y una sugerencia en una fila dice: «Almirante sénior: 1 plaza por corporación, desde 50.000 puntos PvE.» Una línea bajo la tabla dice quién está en la clasificación.
-- **La lista**: los **50 mejores pilotos de tu corporación en los tres mundos**, con puesto, símbolo, nombre y puntos PvE. Tu propia fila está marcada.
+- **El mejor piloto** de tu corporación en tu mundo, con sus puntos.
+- **Todos los rangos**, plegado hasta que lo abres: los 24 rangos, el mejor primero, con sus **Plazas** por corporación y mundo (un guion: sin límite), los **Pilotos** que lo tienen ahora, con una barra tan ancha como el rango que más tiene, y los **Mín. puntos**. Tu propio rango está marcado, y una sugerencia en una fila dice: «Almirante sénior: 1 plaza por corporación y mundo, desde 50.000 puntos PvE.» Una línea bajo la tabla dice quién está en la clasificación.
+- **La lista**: los **50 mejores pilotos de tu corporación en tu mundo**, con puesto, símbolo, nombre y puntos PvE. Tu propia fila está marcada.
 
 - Un piloto sin puntos PvE todavía no está en la clasificación ni en la lista: destruye un alienígena para entrar. Un piloto que lleva 30 días fuera tampoco está, hasta que vuela o abre la página de nuevo.
 - Solo se muestran nombres y cifras públicas.
@@ -201,7 +202,7 @@ Abre **Piloto › Corporación**. Su sección **Clasificación de la corporació
 ## Ascensos {#promotions}
 
 - Cuando alcanzas un nuevo mejor rango recibes un aviso («Ascenso: Sargento sénior») y un sonido breve y suave. «Mejor» significa el mejor rango que se te ha comunicado desde que iniciaste un vuelo por última vez: si bajas un grado y lo recuperas, no hay un segundo mensaje. Un rango que alcanzaste mientras estabas fuera se te comunica una vez, en tu siguiente inicio de sesión. Una bajada nunca se comunica.
-- Desde **Mayor júnior**, un ascenso también aparece en la pestaña **Sistema** del chat para los pilotos de tu corporación que vuelan en tu mundo: «Nova ha ascendido a Mayor júnior.» La corporación solo lo oye cuando te subieron tus propios puntos PvE; si subiste porque otros pilotos salieron de la clasificación, recibes tu aviso y nadie más se entera.
+- Desde **Mayor júnior**, un ascenso también aparece en la pestaña **Sistema** del chat para los pilotos de tu corporación que vuelan en tu mundo: «Nova ha ascendido a Mayor júnior.» La corporación solo lo oye cuando te subieron tus propios puntos PvE; si subiste porque otros pilotos salieron de la clasificación, recibes tu aviso y nadie más se entera; lo mismo ocurre si cambiaste de mundo. Cuando las clasificaciones pasaron por primera vez a ser por mundo, un rango que subió por ese motivo se anunció una sola vez, en tu siguiente vuelo.
 
 ## Rangos de la Arena {#arena-ranks}
 
@@ -209,7 +210,7 @@ Los rangos de esta página son tus rangos de **empresa**, hechos de puntos PvE. 
 
 ## Rangos y reinicio {#ranks-and-the-wipe}
 
-En el reinicio tus puntos PvE vuelven a empezar de cero, así que la clasificación de tu corporación empieza de nuevo y cada temporada es una nueva escalada. Solo cuenta lo que ganas después de un reinicio: los niveles que subes, la experiencia, el honor y los derribos de alienígenas de la nueva temporada ([Puntos nuevos](/wiki/03-Mechanics/Wipe-Timeline.md#fresh-points)). Tu nivel, tu experiencia y tus estadísticas de derribos se quedan en tus totales. El rango que tenías en el instante del reinicio pasa al historial de tus temporadas, con tu puesto en la clasificación, y da sus recompensas ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Tu rango tampoco es para siempre: los seis mejores rangos se mueven con los demás pilotos de tu corporación, y un piloto que se ausenta 30 días sale de la clasificación hasta que vuelve a volar.
+En el reinicio tus puntos PvE vuelven a empezar de cero, así que las clasificaciones empiezan de nuevo y cada temporada es una nueva escalada. Solo cuenta lo que ganas después de un reinicio: los niveles que subes, la experiencia, el honor y los derribos de alienígenas de la nueva temporada ([Puntos nuevos](/wiki/03-Mechanics/Wipe-Timeline.md#fresh-points)). Tu nivel, tu experiencia y tus estadísticas de derribos se quedan en tus totales. El rango que tenías en el instante del reinicio, en la clasificación del mundo en el que jugaste (no en el que pasas a jugar), pasa al historial de tus temporadas, con tu puesto en ella, y da sus recompensas ([Temporadas y recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Tu rango tampoco es para siempre: los seis mejores rangos se mueven con los demás pilotos de tu corporación en tu mundo, y un piloto que se ausenta 30 días sale de la clasificación hasta que vuelve a volar.
 
 La temporada 2, que empezó con el reinicio del 6 de noviembre de 2026, fue la primera que cuenta así: sus puntos cuentan desde ese reinicio. El reinicio que cerró la temporada 1 pagó los rangos de la temporada 1 según los puntos de toda tu trayectoria.
 
@@ -217,4 +218,4 @@ La temporada 2, que empezó con el reinicio del 6 de noviembre de 2026, fue la p
 
 Son **estimaciones** de un modelo de lo rápido que caza un piloto, no mediciones. Un piloto que caza unas dos horas al día, 58 horas en una temporada, tiene unos 21.200 puntos PvE tras una temporada: Coronel. En horas de caza, el mínimo de Piloto llega en la primera hora, el de Sargento en 4, el de Capitán en 18, el de Mayor en 38, el de Coronel en 55, el de General júnior en 67, el de General en 73, el de General sénior en 78, el de Almirante júnior en 101, el de Almirante en 113 y el de Almirante sénior en 124.
 
-Así que un piloto activo típico termina una temporada como Coronel, y los rangos con plazas, de General júnior en adelante, piden de 67 a 124 horas de caza en una temporada: unas 2 a 4 horas al día. Que consiga una plaza depende de los demás pilotos de su corporación, que también cazan: las plazas de un rango solo importan cuando más pilotos alcanzan su mínimo que plazas tiene. Hasta entonces el rango depende solo de tus puntos.
+Así que un piloto activo típico termina una temporada como Coronel, y los rangos con plazas, de General júnior en adelante, piden de 67 a 124 horas de caza en una temporada: unas 2 a 4 horas al día. Que consiga una plaza depende de los demás pilotos de su corporación en su mundo, que también cazan: las plazas de un rango solo importan cuando más pilotos alcanzan su mínimo que plazas tiene. Hasta entonces el rango depende solo de tus puntos.

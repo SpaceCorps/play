@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a34d37c0fef615c -->
+<!-- wiki-i18n source: 9a04958f8101fbc1 -->
 <!-- wiki-i18n title: Piloti di corporazione -->
 # Piloti di corporazione {#company-pilots}
 
@@ -15,7 +15,7 @@ Ogni corporazione tiene una piccola squadra di piloti NPC nei suoi settori base 
   - assorbimento 45%: i loro scudi prendono il 45% di ogni colpo, lo scafo il 55%
   - 210 di danno base per raffica (munizioni x1), probabilità critica dell’1%, portata 700
 - **Sulla minimappa**: un rombo verde per i piloti della tua corporazione, uno ambra per quelli di un’altra.
-- **Nessun grado**: il piccolo simbolo davanti al nome di un pilota in volo è il suo [grado](/wiki/03-Mechanics/Ranks.md) e appartiene ai piloti veri. I piloti di corporazione non ne hanno e non sono nella classifica della tua corporazione. La pagina Corporazione elenca i piloti veri della tua corporazione, con più punti PvE per primi, e il grado di un pilota deriva dai suoi punti PvE in quell’elenco e, per i sei gradi migliori, dai posti della corporazione.
+- **Nessun grado**: il piccolo simbolo davanti al nome di un pilota in volo è il suo [grado](/wiki/03-Mechanics/Ranks.md) e appartiene ai piloti veri. I piloti di corporazione non ne hanno e non sono nella classifica della tua corporazione. La pagina Corporazione elenca i piloti veri della tua corporazione nel tuo mondo, con più punti PvE per primi, e il grado di un pilota deriva dai suoi punti PvE in quell’elenco e, per i sei gradi migliori, dai posti della corporazione in quel mondo.
 
 ## Cosa fanno {#what-they-do}
 

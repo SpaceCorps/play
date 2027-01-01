@@ -950,7 +950,7 @@ Le minerai d’un lot est calculé pour le lot entier, arrondi à l’entier sup
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Portes solo** : Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 à chaque réussite.
-- **Donjons de clan** : 24, 16 et 16 pour une réussite payée de l’étape 1, 2 et 3.
+- **Donjons de clan** : 24, 16, 16 et 16 par réussite payée, dans l’ordre des étapes.
 - **Aliens des donjons de clan** : leurs chances sont multipliées par 2 par rapport au tableau ci-dessus.
 - **Aliens des donjons de clan** : ils en lâchent 2 à la fois au lieu de 1.
 - **Chance et Resource Magnet Booster** : Aucun des deux ne l’augmente. Il ne peut jamais être mis aux Enchères.
@@ -969,7 +969,7 @@ Le minerai d’un lot est calculé pour le lot entier, arrondi à l’entier sup
 **Comment l’obtenir**
 
 - **Portes solo** : Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 à chaque réussite.
-- **Donjons de clan** : 10, 12 et 14 pour une réussite payée de l’étape 1, 2 et 3.
+- **Donjons de clan** : 10, 12, 14 et 16 par réussite payée, dans l’ordre des étapes.
 - **Chance et Resource Magnet Booster** : Aucun des deux ne l’augmente. Il ne peut jamais être mis aux Enchères.
 - **Sinon** : pas en vente à la boutique.
 

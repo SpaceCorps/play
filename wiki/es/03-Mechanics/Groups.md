@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Grupos -->
 # Grupos {#groups}
 
@@ -39,7 +39,7 @@ Cada uno recibe una parte proporcional a su **nivel**, sea cual sea su corporaci
 
 El aviso del derribo lo indica: la línea de **RECOMPENSAS** del propio piloto que derriba muestra su parte, seguida de «Recompensas compartidas con 2 compañeros de grupo: tu parte es el 40%.», y un compañero al que se paga una parte lee «*Alienígena* fue derribado por *piloto*; la parte de tu grupo te lo abona» con las cantidades. Los avisos aparecen en el Registro de juego.
 
-Lo que sigue siendo solo del que derriba: la **caja de carga** (botín y recursos; la excepción es un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), cuyo botín es una caja privada para cada compañero que cobra una parte), el derribo en sus estadísticas y su clasificación, el recuento de derribos de los puntos de reinicio y la experiencia de los drones. Los derribos de otros pilotos no se reparten. Una excepción más: cuando dos o más pilotos de un grupo dañaron al alienígena, su botín se reparte según el daño que causaron en una [caja personal](/wiki/03-Mechanics/Cargo.md#personal-crates) para cada uno de ellos.
+Lo que sigue siendo solo del que derriba: la **caja de carga** (botín y recursos; la excepción es un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), cuyo botín queda en cajas privadas, una para cada compañero que se haya ganado una parte de él), el derribo en sus estadísticas y su clasificación, el recuento de derribos de los puntos de reinicio y la experiencia de los drones. Los derribos de otros pilotos no se reparten. Otra excepción: el botín de un alienígena que mata tu grupo se **reparte a partes iguales** entre los compañeros que se han ganado una parte causando daño, absorbiéndolo o curando (absorber y curar solo cuentan con al menos el 0,5 % del daño), cada uno en una [caja personal](/wiki/03-Mechanics/Cargo.md#personal-crates). Las piezas con nombre del [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) se dan completas a cada uno.
 
 ## Reparto de misiones {#sharing-missions}
 

@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Stagioni e ricompense -->
 # Stagioni e ricompense {#seasons-and-rewards}
 
-Ogni reset chiude la tua stagione. Il server registra il grado che hai raggiunto, la tua posizione nella classifica della tua corporazione e i tuoi numeri della stagione, e ti paga per il grado. Questa pagina contiene le ricompense per grado, chi viene pagato, come ricominciano i punti classifica, cosa mostrano il Rapporto di stagione e la tua cronologia e dove entrano in gioco i tetti. Il resto del reset è in [Cronologia del reset e stagioni](/wiki/03-Mechanics/Wipe-Timeline.md).
+Ogni reset chiude la tua stagione. Il server registra il grado che hai raggiunto, la tua posizione nella classifica della tua corporazione del mondo in cui hai giocato e i tuoi numeri della stagione, e ti paga per il grado. Questa pagina contiene le ricompense per grado, chi viene pagato, come ricominciano i punti classifica, cosa mostrano il Rapporto di stagione e la tua cronologia e dove entrano in gioco i tetti. Il resto del reset è in [Cronologia del reset e stagioni](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## Cosa paga una stagione {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Vieni pagato per il grado che hai nell’istante del reset, come lo mostra allor
 | 23 | Ammiraglio | 45.000 | 5.250.000 | 11.200 | 350 | 7 |
 | 24 | Ammiraglio senior | 50.000 | 6.300.000 | 13.500 | 400 | 7 |
 
-**La corona.** Il pilota con più punti PvE di tutto il server al reset riceve **+100 punti reset** e **7 giorni di Premium** in più rispetto alla ricompensa del suo grado.
+**La corona.** Ogni mondo ne ha una. Il pilota con più punti PvE di un mondo al reset riceve **+100 punti reset** e **7 giorni di Premium** in più rispetto alla ricompensa del suo grado.
 
 ### Contenitori per livello {#containers-by-tier}
 
@@ -70,7 +70,7 @@ I contenitori di bottino vengono pagati in base al **livello** del tuo grado: tr
 
 ### Look di stagione {#season-looks}
 
-Due [look](/wiki/06-Items/Cosmetics.md) vengono dal tuo grado: l’aura **Laurel** da Generale junior in su, e lo scarico **Prism** da Ammiraglio junior in su. Ciascuno viene dato una volta e resta sul tuo account per sempre. Il pilota con la corona riceve anche l’aura **Crown** e lo scarico **Sovereign**.
+Due [look](/wiki/06-Items/Cosmetics.md) vengono dal tuo grado: l’aura **Laurel** da Generale junior in su, e lo scarico **Prism** da Ammiraglio junior in su. Ciascuno viene dato una volta e resta sul tuo account per sempre. Un pilota con una corona riceve anche l’aura **Crown** e lo scarico **Sovereign**.
 
 ## Chi viene pagato {#who-is-paid}
 
@@ -93,7 +93,7 @@ La stagione 2, iniziata con il reset del 6 novembre 2026, è stata la prima a co
 
 Quando un reset ha chiuso la tua stagione, alla base si apre un **Rapporto di stagione**, una sola volta, la prima volta che sei alla base dopo di esso. Se eri offline, ti aspetta. Mostra:
 
-* il tuo grado e la tua posizione nella classifica della tua corporazione (e la corona, se la portavi);
+* il tuo grado e la tua posizione nella classifica della tua corporazione del mondo in cui hai giocato (e la corona, se la portavi);
 * i tuoi numeri del reset: punti PvE e PvP, livelli saliti, esperienza, onore, abbattimenti, missioni e tempo di gioco;
 * cosa è stato **conservato**: le tue navi, l’equipaggiamento che ha tenuto il suo posto, il contenuto del tuo Deposito di trasporto;
 * cosa è andato **perso**: gli oggetti fuori dal Deposito e, se si è applicato un tetto, i crediti e il Thulium oltre il tetto;

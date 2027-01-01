@@ -153,7 +153,7 @@ The **Freeze contents** button on the Transport Cache tab is a safety catch for 
 
 ## What resets
 
-* **Your rank for the season.** It is written into your season history (Season page › Progression) with your place on your company's ladder, and your ranking points start again from zero ([fresh points](#fresh-points)).
+* **Your rank for the season.** It is written into your season history (Season page › Progression) with your place on your company's ladder of the world you played in, and your ranking points start again from zero ([fresh points](#fresh-points)).
 * **The Wipe Point sources**: the alien kills and the claims of missions and Dormant Knowledge, so you can earn them again ([Earning Wipe Points](#earning-wipe-points)). Your Wipe Points and your buffs stay.
 * **Alien kills.** They are counted for the wipe you are in, and your all-time numbers stay.
 * **Every item that is not kept**: resources, spare gear, plates, Cluster Chunks and the rest. An engine or a laser that you have taken out of your Skylab's module is a spare like any other; the ones still fitted in it are kept. Whatever the wipe returns to you first (see below) is an item like any other.
@@ -169,7 +169,7 @@ The **Freeze contents** button on the Transport Cache tab is a safety catch for 
 
 ## What you get
 
-The rank you hold at the instant of the wipe pays you: **Wipe Points**, **Premium days**, and a restart fund of **credits and Thulium** that grows with the rank. The pilot with the most PvE points on the whole server, the crown, gets more on top. The table is on [Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+The rank you hold at the instant of the wipe pays you: **Wipe Points**, **Premium days**, and a restart fund of **credits and Thulium** that grows with the rank. The pilot with the most PvE points of each world, its crown, gets more on top. The table is on [Seasons and Rewards](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 The top ranks are also given a **look** ([Season looks](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -228,7 +228,7 @@ How the worlds work:
 
 Besides the rewards of your rank, your play builds permanent power that no wipe takes away. Defeating aliens and completing missions awards **Wipe Points (WP)**, which you spend on permanent buffs, and the sources of Wipe Points start again at every wipe, so you can earn them every season. Your [missions](/wiki/03-Mechanics/Quests.md) themselves, done and in progress, carry over: each can be done once per pilot, ever, except the level missions that update 0.4.10 reworked: 64 of them are offered once more ([Quests](/wiki/03-Mechanics/Quests.md#reworked-missions)). After a wipe you can [repeat](/wiki/03-Mechanics/Quests.md#repeating-missions) the ones you completed, for their full rewards.
 
-**Clans and ranks.** The wipe disbands every clan, with its Fleet Treasury, posts, log, treaties, points and boost levels, so every season is a new race to found a clan and fill its boosts; the credits a clan has paid you stay, and so does your donation allowance ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Leaders and Co-Leaders: pay the Fleet Treasury out before the countdown ends. Your rank for the season goes into your history and your ranking points start again, so every season is a new climb up your company's ladder ([Ranks](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Clans and ranks.** The wipe disbands every clan, with its Fleet Treasury, posts, log, treaties, points and boost levels, so every season is a new race to found a clan and fill its boosts; the credits a clan has paid you stay, and so does your donation allowance ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Leaders and Co-Leaders: pay the Fleet Treasury out before the countdown ends. Your rank for the season goes into your history and your ranking points start again, so every season is a new climb up your company's ladder of your world ([Ranks](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### The Permanent Buff Store
 You can spend your accrued WP on permanent buffs that carry over across all seasons forever. These buffs stack and provide significant passive bonuses:

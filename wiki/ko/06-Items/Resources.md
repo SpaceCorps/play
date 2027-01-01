@@ -950,7 +950,7 @@
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **솔로 게이트**: 클리어할 때마다 Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34.
-- **클랜 던전**: 1, 2, 3단계를 보상받고 클리어하면 24, 16 및 16.
+- **클랜 던전**: 보상을 받는 클리어 1회당 단계 순서대로 24, 16, 16 및 16.
 - **클랜 던전의 외계인**: 위 표의 확률의 2배로 떨어뜨립니다.
 - **클랜 던전의 외계인**: 1개 대신 2개를 한 번에 떨어뜨립니다.
 - **행운과 Resource Magnet Booster**: 둘 다 늘려 주지 않습니다. 경매장에 등록할 수 없습니다.
@@ -969,7 +969,7 @@
 **얻는 방법**
 
 - **솔로 게이트**: 클리어할 때마다 Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54.
-- **클랜 던전**: 1, 2, 3단계를 보상받고 클리어하면 10, 12 및 14.
+- **클랜 던전**: 보상을 받는 클리어 1회당 단계 순서대로 10, 12, 14 및 16.
 - **행운과 Resource Magnet Booster**: 둘 다 늘려 주지 않습니다. 경매장에 등록할 수 없습니다.
 - **그 밖에**: 상점에서 판매하지 않습니다.
 

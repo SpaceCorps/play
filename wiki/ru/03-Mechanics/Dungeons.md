@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Подземелья -->
 # Подземелья {#dungeons}
 
@@ -24,7 +24,7 @@
 - **Лабиринты**: 8; одна выбирается при открытии подземелья
 - **Комната босса**: Открывается, когда уничтожено 75% Crystalys и их Twin, с округлением вверх, и захвачена каждая зона добычи
 - **Сбор**: 10 мин на сбор и запуск. Подземелье, которое никто не запустил, закрывается, а его цена возвращается в банк клана
-- **Лимит времени**: Этап 1: 95 мин, Этап 2: 130 мин, Этап 3: 165 мин с начала. Когда время выходит, подземелье проваливается и прохождение ничего не платит
+- **Лимит времени**: Этап 1: 95 мин, Этап 2: 130 мин, Этап 3: 165 мин, Осквернённое подземелье: 200 мин с начала. Когда время выходит, подземелье проваливается и прохождение ничего не платит
 - **Если пусто**: Подземелье, в котором 3 мин никого нет, проваливается
 - **После падения Полководца**: Подземелье остаётся открытым 2 мин для пилотов внутри
 - **Возвращение**: Пилот, который вышел или был уничтожен, может возвращаться сколько угодно раз, с паузой не менее 20 с между возвращениями
@@ -72,6 +72,7 @@
 | **Этап 1** | С уровня 6 | ×1 | ×1 | ×1 | 500 000 |
 | **Этап 2** | С уровня 7 | ×1,5 | ×1 | ×1,5 | 1 000 000 |
 | **Этап 3** | С уровня 8 | ×2 | ×1 | ×2 | 2 000 000 |
+| **Осквернённое подземелье** | С уровня 9 | ×2,5 | ×1 | ×4 | 4 000 000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Пришельцы, для группы из 5 | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Всего | 235 | 235 | 235 |
-| Для открытия комнаты босса | 34 | 34 | 34 |
-| Волна зоны добычи | 12 × Dungeon Goombah и 1 × Dungeon Crystalys | 12 × Dungeon Goombah и 1 × Dungeon Crystalys | 12 × Dungeon Goombah и 1 × Dungeon Crystalys |
+| Пришельцы, для группы из 5 | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Всего | 235 | 235 | 235 | 235 |
+| Для открытия комнаты босса | 34 | 34 | 34 | 34 |
+| Волна зоны добычи | 12 × Dungeon Goombah и 1 × Dungeon Crystalys | 12 × Dungeon Goombah и 1 × Dungeon Crystalys | 12 × Dungeon Goombah и 1 × Dungeon Crystalys | 12 × Dungeon Goombah и 1 × Dungeon Crystalys |
 
 - **Волна зоны добычи ждёт места**: Когда живых по 10 на каждого пилота группы или 70 всего
 
@@ -115,19 +116,19 @@
 - **Летает стаями по**: 6
 - **Награда и добыча как у**: Goombah
 
-|  | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| Корпус | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Щит | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Скорость | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Дальность лазеров | 800 | 800 | 800 |
-| Радиус агрессии | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Награда и добыча, множитель к оригиналу | ×1 | ×1,5 | ×2 |
-| Кредиты за уничтожение | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium за уничтожение | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Опыт за уничтожение | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Честь за уничтожение | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| Корпус | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Щит | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Скорость | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Дальность лазеров | 800 | 800 | 800 | 800 |
+| Радиус агрессии | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Награда и добыча, множитель к оригиналу | ×1 | ×1,5 | ×2 | ×2,5 |
+| Кредиты за уничтожение | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium за уничтожение | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Опыт за уничтожение | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Честь за уничтожение | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@
 - **Награда и добыча как у**: Pirate Boss
 - **Ракета**: Прямая ракета каждые 5 с, дальность 1 100 ед.
 
-|  | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| Корпус | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Щит | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Урон ракеты | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Скорость | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Дальность лазеров | 700 | 700 | 700 |
-| Радиус агрессии | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Награда и добыча, множитель к оригиналу | ×1 | ×1,5 | ×2 |
-| Кредиты за уничтожение | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium за уничтожение | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Опыт за уничтожение | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Честь за уничтожение | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| Корпус | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Щит | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Урон ракеты | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Скорость | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Дальность лазеров | 700 | 700 | 700 | 700 |
+| Радиус агрессии | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Награда и добыча, множитель к оригиналу | ×1 | ×1,5 | ×2 | ×2,5 |
+| Кредиты за уничтожение | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium за уничтожение | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Опыт за уничтожение | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Честь за уничтожение | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@
 - **Летает стаями по**: 2
 - **Награда и добыча как у**: Crystalys
 
-|  | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| Корпус | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Щит | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Скорость | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Дальность лазеров | 900 | 900 | 900 |
-| Радиус агрессии | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Награда и добыча, множитель к оригиналу | ×1 | ×1,5 | ×2 |
-| Кредиты за уничтожение | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium за уничтожение | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Опыт за уничтожение | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Честь за уничтожение | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| Корпус | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Щит | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Скорость | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Дальность лазеров | 900 | 900 | 900 | 900 |
+| Радиус агрессии | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Награда и добыча, множитель к оригиналу | ×1 | ×1,5 | ×2 | ×2,5 |
+| Кредиты за уничтожение | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium за уничтожение | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Опыт за уничтожение | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Честь за уничтожение | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@
 - **Летает стаями по**: 1
 - **Награда и добыча как у**: Crystalys
 
-|  | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| Корпус | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Щит | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Скорость | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Дальность лазеров | 900 | 900 | 900 |
-| Радиус агрессии | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Награда и добыча, множитель к оригиналу | ×2 | ×3 | ×4 |
-| Кредиты за уничтожение | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium за уничтожение | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Опыт за уничтожение | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Честь за уничтожение | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| Корпус | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Щит | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Урон лазеров (залп в секунду) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Скорость | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Дальность лазеров | 900 | 900 | 900 | 900 |
+| Радиус агрессии | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Награда и добыча, множитель к оригиналу | ×2 | ×3 | ×4 | ×5 |
+| Кредиты за уничтожение | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium за уничтожение | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Опыт за уничтожение | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Честь за уничтожение | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@
 - **Выглядит как**: Crystalys, размер ×3
 - **Восстановление щита**: 3 000 в секунду, через 15 с без урона
 
-|  | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| Корпус | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Щит | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Урон лазеров (залп в секунду) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | По {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} на каждого из 2 пилотов | По {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} на каждого из 2 пилотов |
-| Скорость | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Дальность лазеров | 1 100 | 1 100 | 1 100 |
+|  | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| Корпус | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Щит | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Урон лазеров (залп в секунду) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | По {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} на каждого из 2 пилотов | По {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} на каждого из 2 пилотов | По {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} на каждого из 2 пилотов |
+| Скорость | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Дальность лазеров | 1 100 | 1 100 | 1 100 | 1 100 |
 
 Корпус и щит выше указаны для группы из 5. Они растут вместе с группой: это корпус и щит Полководца вместе, в зависимости от числа пилотов в группе на момент старта подземелья.
 
-| Пилотов в группе | Этап 1 | Этап 2 | Этап 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Пилотов в группе | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@
 | **Подмога роя** | 2 с | До 1 мин | 3 мин | – | – |
 | **Зона хаоса** | 2 с | 15 с | 2 мин | 900 | – |
 | **Призрачное копьё** | 1,5 с | 1 с | 2 мин | – | – |
-| **Радиационный бублик** | 1 с | До 8,5 с | 75 с | 2 150 | – |
+| **Радиационный бублик** | 1 с | До 10 с | 75 с | 2 150 | – |
 
-| Способность | Этап 1 | Этап 2 | Этап 3 |
-| :--- | :--- | :--- | :--- |
-| **Аура кражи жизни** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} в секунду | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} в секунду | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} в секунду |
-| **Падение метеоров** | Метеоров за залп: 6, по {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} каждый | Метеоров за залп: 8, по {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} каждый | Метеоров за залп: 10, по {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} каждый |
-| **Фокус на самом разыскиваемом** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с |
-| **Ракетный залп** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с |
-| **Поглощение щита** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} щита в секунду | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} щита в секунду | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} щита в секунду |
-| **Подмога роя** | Goombah: 12 | Goombah: 18 | Goombah: 24 |
-| **Зона хаоса** | Пилоты внутри кольца не могут атаковать | Пилоты внутри кольца не могут атаковать | Пилоты внутри кольца не могут атаковать |
-| **Призрачное копьё** | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду |
-| **Радиационный бублик** | Колец: 3, зажигаются одно за другим; каждое горит 2 с и отнимает 8% корпуса пилота в секунду | Колец: 3, зажигаются одно за другим; каждое горит 3 с и отнимает 8% корпуса пилота в секунду | Колец: 3, зажигаются одно за другим; каждое горит 4,5 с и отнимает 8% корпуса пилота в секунду |
+| Способность | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье |
+| :--- | :--- | :--- | :--- | :--- |
+| **Аура кражи жизни** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} в секунду | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} в секунду | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} в секунду | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} в секунду |
+| **Падение метеоров** | Метеоров за залп: 6, по {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} каждый | Метеоров за залп: 8, по {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} каждый | Метеоров за залп: 10, по {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} каждый | Метеоров за залп: 12, по {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} каждый |
+| **Фокус на самом разыскиваемом** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} за дополнительный заряд по пилоту, нанёсшему больше всего урона, один каждые 1 с |
+| **Ракетный залп** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} за ракету по каждому пилоту, одна каждые 15 с |
+| **Поглощение щита** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} щита в секунду | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} щита в секунду | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} щита в секунду | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} щита в секунду |
+| **Подмога роя** | Goombah: 12 | Goombah: 18 | Goombah: 24 | Goombah: 30 |
+| **Зона хаоса** | Пилоты внутри кольца не могут атаковать | Пилоты внутри кольца не могут атаковать | Пилоты внутри кольца не могут атаковать | Пилоты внутри кольца не могут атаковать |
+| **Призрачное копьё** | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду | Иллюзий: 3; каждая стреляет 50% от залпа Полководца и, пока жива, лечит Полководца на 50 000 корпуса и 50 000 щита в секунду |
+| **Радиационный бублик** | Колец: 3, зажигаются одно за другим; каждое горит 2 с и отнимает 8% корпуса пилота в секунду | Колец: 3, зажигаются одно за другим; каждое горит 3 с и отнимает 8% корпуса пилота в секунду | Колец: 3, зажигаются одно за другим; каждое горит 4,5 с и отнимает 8% корпуса пилота в секунду | Колец: 3, зажигаются одно за другим; каждое горит 6 с и отнимает 8% корпуса пилота в секунду |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Карта | Этап 1 | Этап 2 | Этап 3 | Шанс | Кому достаётся |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4 000 | 6 000 | 10 000 | 23,9% | Каждому оплаченному пилоту |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13,65% | Каждому оплаченному пилоту |
-| Velkonite | 200 | 300 | 500 | 13,65% | Каждому оплаченному пилоту |
-| Orvium | 200 | 300 | 500 | 13,65% | Каждому оплаченному пилоту |
-| Ultra Core | 5 000 | 7 500 | 12 500 | 11,4% | Каждому оплаченному пилоту |
-| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 9,1% | Каждому оплаченному пилоту |
-| Dark Matter | 10 | 16 | 24 | 9,1% | Каждому оплаченному пилоту |
-| Dark Matter Plate | 4 | 6 | 8 | 4,55% | Каждому оплаченному пилоту |
-| Starfire-III | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Helios Beam | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Engine III | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Adaptive Core III | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Heavy Shield Core | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Momentum Thruster IV | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Impulse Thruster IV | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Hull Plating II | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Hull Plating III | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Damage Amp IV | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Crit Amp IV | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Penetration Amp IV | – | – | 1 | 0,07% | Каждому оплаченному пилоту |
-| Capacity Shield Cell IV | – | – | 1 | 0,08% | Каждому оплаченному пилоту |
-| Absorption Shield Cell IV | – | – | 1 | 0,08% | Каждому оплаченному пилоту |
+| Карта | Этап 1 | Этап 2 | Этап 3 | Осквернённое подземелье | Шанс | Кому достаётся |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4 000 | 6 000 | 10 000 | 10 000 | 23,9% | Каждому оплаченному пилоту |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13,65% | Каждому оплаченному пилоту |
+| Velkonite | 200 | 300 | 500 | 500 | 13,65% | Каждому оплаченному пилоту |
+| Orvium | 200 | 300 | 500 | 500 | 13,65% | Каждому оплаченному пилоту |
+| Ultra Core | 5 000 | 7 500 | 12 500 | 12 500 | 11,4% | Каждому оплаченному пилоту |
+| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 7 500 | 9,1% | Каждому оплаченному пилоту |
+| Dark Matter | 10 | 16 | 24 | 24 | 9,1% | Каждому оплаченному пилоту |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4,55% | Каждому оплаченному пилоту |
+| Starfire-III | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Helios Beam | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Engine III | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Adaptive Core III | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Heavy Shield Core | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Momentum Thruster IV | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Impulse Thruster IV | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Hull Plating II | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Hull Plating III | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Damage Amp IV | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Crit Amp IV | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Penetration Amp IV | – | – | 1 | 1 | 0,07% | Каждому оплаченному пилоту |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0,08% | Каждому оплаченному пилоту |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0,08% | Каждому оплаченному пилоту |
 
 - **Снаряжение**: Карты с одним экземпляром — снаряжение: вместе 1% от всех карт
 
@@ -370,6 +371,7 @@
 | **Этап 1** | 25 000 | 600 000 | 5 000 000 | 8 000 | 4 000 | 5 | 24 | 10 | 850 |
 | **Этап 2** | 50 000 | 1 500 000 | 10 000 000 | 18 000 | 9 000 | 10 | 16 | 12 | 2 000 |
 | **Этап 3** | 100 000 | 2 400 000 | 17 500 000 | 30 000 | 15 000 | 15 | 16 | 14 | 3 400 |
+| **Осквернённое подземелье** | 200 000 | 3 300 000 | 25 000 000 | 42 000 | 21 000 | 20 | 16 | 16 | 5 300 |
 
 - **Heartshards**: 1 за первое оплачиваемое прохождение каждого этапа за сезон и с шансом 5% ещё один за каждое оплачиваемое прохождение.
 
@@ -398,8 +400,8 @@
 
 | Награда каждому пилоту | Честь | Опыт | Кредиты | Thulium | Боеприпасы x4 | Orvium Reinforced Plates | Echo Shards | Lattice Shards | Очки рейтинга PvE |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Один день, каждый этап по разу | 175 000 | 4 500 000 | 32 500 000 | 56 000 | 28 000 | 30 | 56 | 36 | 6 250 |
-| Лучшая неделя: 7 × Этап 3 и 7 × Этап 2 | 1 050 000 | 27 300 000 | 192 500 000 | 336 000 | 168 000 | 175 | 224 | 182 | 37 800 |
+| Один день, каждый этап по разу | 375 000 | 7 800 000 | 57 500 000 | 98 000 | 49 000 | 50 | 72 | 52 | 11 550 |
+| Лучшая неделя: 7 × Осквернённое подземелье и 7 × Этап 3 | 2 100 000 | 39 900 000 | 297 500 000 | 504 000 | 252 000 | 245 | 224 | 210 | 60 900 |
 
 Опыт и честь за оплаченное прохождение учитываются в ваших очках рейтинга PvE: одно очко за каждые 1 000 опыта и одно за каждые 100 чести.
 
@@ -411,10 +413,10 @@
 
 - **Кому платят.** Пилотам, которые ранили пришельца, по нанесённому урону, как у пришельцев роёв: пилот или группа, лишь задевшие его, не получают ничего, группа получает плату как один, а внутри группы участники, которые находятся рядом с обломками и недавно стреляли, делят выплату по уровню. Пилот, не нанёсший пришельцу урона, ничего за него не получает, как бы близко ни пролетал, а пришелец, которого не ранил ни один пилот, не платит никому. Тот, кто вышел или пробыл внутри слишком мало, ничего не получает за пришельцев, а его долю получают остальные. Тот, кто уже получил плату за этап сегодня или исчерпал все оплачиваемые прохождения недели, получает плату и за пришельцев — по ставке оригинала (см. **Лимиты**), и это никогда ничего не отнимает у пилотов, которым платят правила выше. За уничтожение долю в бою не требуют: ранить пришельца и есть доля. Если участник группы, нанёсший больше всех урона, уничтожен или не на карте, участники рядом с обломками, недавно стрелявшие, делят выплату без него.
 - **Что платят.** Кредиты, Thulium, опыт и честь, один раз за уничтожение. Плата — то, что платит оригинал в Alpha, во всех мирах: в подземелье нет множителя мира. Ваши бустеры, построение и бонусы клана действуют, как при любом уничтожении, а опыт идёт в ваши [очки PvE](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) так же, как опыт прохождения.
-- **Добыча.** Она выпадает по шансам оригинала, кроме Echo Shard: его шанс вдвое выше, и он выпадает сразу по два, затем каждое количество умножается на отношение (доля единицы — это шанс получить ещё одну). Добыча падает ящиком у обломков: сначала для пилота, нанёсшего больше всего урона, и его клана, потом для любого на карте, а затем исчезает. Если в [группе](/wiki/03-Mechanics/Groups.md) пилота, нанёсшего больше всего урона, двое или больше пилотов повредили пришельца и всё ещё летят в подземелье, добыча вместо этого делится на [персональные контейнеры](/wiki/03-Mechanics/Cargo.md#personal-crates), по одному каждому по нанесённому урону, и каждый сначала принадлежит только своему пилоту, потом любому на карте. Участник группы, который не наносил урон, вышел или пробыл внутри слишком мало, контейнера не получает; не получает его и пилот, которого сдерживает лимит дня или недели, если пришельца ранил и пилот, которому платят правила выше (см. **Лимиты**). Другие группы и пилоты, летящие в одиночку, получают плату за свою долю, но контейнера из этой добычи не получают. Карта вмещает лишь определённое число ящиков сразу, поэтому подбирайте их по ходу боя; то, что лежит на карте при закрытии подземелья, уходит вместе с ним. В отличие от предметов прохождения, это обычная добыча пришельца: её можно [продать на аукционе](/wiki/03-Mechanics/Auction.md#marketable-items), если предмет продаваемый.
+- **Добыча.** Она выпадает по шансам оригинала, кроме Echo Shard: его шанс вдвое выше, и он выпадает сразу по два, затем каждое количество умножается на отношение (доля единицы — это шанс получить ещё одну). Добыча падает ящиком у обломков: сначала для пилота, нанёсшего больше всего урона, и его клана, потом для любого на карте, а затем исчезает. Если в [группе](/wiki/03-Mechanics/Groups.md) пилота, нанёсшего больше всего урона, двое или больше пилотов [заработали долю](/wiki/03-Mechanics/Cargo.md#personal-crates) и могут её получить, добыча вместо этого делится поровну по [персональным контейнерам](/wiki/03-Mechanics/Cargo.md#personal-crates), по одному каждому; сначала каждый принадлежит только своему пилоту, потом любому на карте. Участник группы, не заработавший долю или пробывший внутри слишком мало, контейнера не получает; не получает его и пилот, которого сдерживает лимит дня или недели, если пришельца ранил и пилот, которому платят правила выше (см. **Лимиты**). Другие группы и пилоты, летящие в одиночку, получают плату за свою долю, но контейнера из этой добычи не получают. Карта вмещает лишь определённое число ящиков сразу, поэтому подбирайте их по ходу боя; то, что лежит на карте при закрытии подземелья, уходит вместе с ним. В отличие от предметов прохождения, это обычная добыча пришельца: её можно [продать на аукционе](/wiki/03-Mechanics/Auction.md#marketable-items), если предмет продаваемый.
 - **Что не платит.** Полководец не платит за уничтожение, только за прохождение. Goombah, которых он зовёт, не платят ничего, потому что призыв повторяется, пока длится бой. Для [миссий](/wiki/03-Mechanics/Quests.md#where-it-counts) они всё равно засчитываются, как любой Dungeon Goombah.
 - **Не уничтожение игры.** Уничтожение в подземелье не засчитывается в достижения, счётчики уничтожений, очки вайпа, очки PvE за уничтожение, дронов и P.E.T. В задания оно засчитывается только в двух случаях ([Где засчитывается](/wiki/03-Mechanics/Quests.md#where-it-counts)): для шага, который требует собственных пришельцев подземелья, например Dungeon Goombah, и для шага на убийство, который не называет сектор: там Dungeon Goombah засчитывается как Goombah, а Dungeon Crystalys и его Twin — как Crystalys.
-- **Лимиты.** Лимиты дня и недели выше задерживают **прохождение** и собственную ставку подземелья для его пришельцев, но не плату пришельцев. Пилот, которому уже заплатили за этап сегодня или который исчерпал все оплачиваемые прохождения недели, всё равно получает за каждого раненого им пришельца то, что платит оригинал: без отношения корпуса и щита (Twin и пришельцы поздних этапов прочнее своих оригиналов, поэтому платят такому пилоту меньше, чем остальным), без бонуса Echo Shard и без множителя мира, как и всем здесь. Его часть — его доля всего урона, нанесённого им и пилотами, которым платят правила выше: пятая часть урона — это пятая часть платы оригинала, и, как везде, доля меньше двадцатой ничего не стоит. Она выплачивается сверх того, что получают остальные пилоты, чья часть не меняется. Если пришельца ранили только такие пилоты, они делят всю его плату по урону, а его добыча выпадает, как у любого пришельца здесь: ящиком пилота, нанёсшего больше всего урона, или, внутри его группы, персональным контейнером для каждого пилота, который его ранил; если его ранил и пилот, которому платят правила выше, добыча принадлежит ему, а им достаётся только плата. Подземелье, которое не пройдено, платит за уничтожения, как сказано выше, и ничего за прохождение.
+- **Лимиты.** Лимиты дня и недели выше задерживают **прохождение** и собственную ставку подземелья для его пришельцев, но не плату пришельцев. Пилот, которому уже заплатили за этап сегодня или который исчерпал все оплачиваемые прохождения недели, всё равно получает за каждого раненого им пришельца то, что платит оригинал: без отношения корпуса и щита (Twin и пришельцы поздних этапов прочнее своих оригиналов, поэтому платят такому пилоту меньше, чем остальным), без бонуса Echo Shard и без множителя мира, как и всем здесь. Его часть — его доля всего урона, нанесённого им и пилотами, которым платят правила выше: пятая часть урона — это пятая часть платы оригинала, и, как везде, доля меньше двадцатой ничего не стоит. Она выплачивается сверх того, что получают остальные пилоты, чья часть не меняется. Если пришельца ранили только такие пилоты, они делят всю его плату по урону, а его добыча выпадает, как у любого пришельца здесь: ящиком пилота, нанёсшего больше всего урона, или, внутри его группы, персональным контейнером для каждого пилота, [заработавшего долю](/wiki/03-Mechanics/Cargo.md#personal-crates); если его ранил и пилот, которому платят правила выше, добыча принадлежит ему, а им достаётся только плата. Подземелье, которое не пройдено, платит за уничтожения, как сказано выше, и ничего за прохождение.
 
 ## Награда банка клана {#clan-bank-reward}
 
@@ -428,6 +430,7 @@
 | **Этап 1** | 10 000 000 |
 | **Этап 2** | 20 000 000 |
 | **Этап 3** | 30 000 000 |
+| **Осквернённое подземелье** | 40 000 000 |
 
 - **Возраст клана**: Не меньше 3 дн.
 - **Оплаченных пилотов**: Не меньше 3 в подземелье

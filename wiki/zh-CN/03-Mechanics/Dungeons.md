@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: 地下城 -->
 # 地下城 {#dungeons}
 
@@ -24,7 +24,7 @@
 - **迷宫**：8 种；开启地下城时随机选一种
 - **首领房间**：消灭 75% 的 Crystalys 及其 Twin（向上取整），并占领每个战利品区域后开启
 - **集合**：10 分钟 用于集合和开始。无人开始的地下城会关闭，费用退回战队银行
-- **时间限制**：从开始起 阶段 1: 95 分钟, 阶段 2: 130 分钟, 阶段 3: 165 分钟。时间用完，地下城失败且通关不发放任何报酬
+- **时间限制**：从开始起 阶段 1: 95 分钟, 阶段 2: 130 分钟, 阶段 3: 165 分钟, 腐化地牢: 200 分钟。时间用完，地下城失败且通关不发放任何报酬
 - **无人时**：地下城内 3 分钟 无人则失败
 - **战争领主倒下后**：地下城会为城内的飞行员保持开启 2 分钟
 - **返回**：离开或被击毁的飞行员可以随时飞回，次数不限，两次之间至少间隔 20 秒
@@ -72,6 +72,7 @@
 | **阶段 1** | 6 级起 | ×1 | ×1 | ×1 | 500,000 |
 | **阶段 2** | 7 级起 | ×1.5 | ×1 | ×1.5 | 1,000,000 |
 | **阶段 3** | 8 级起 | ×2 | ×1 | ×2 | 2,000,000 |
+| **腐化地牢** | 9 级起 | ×2.5 | ×1 | ×4 | 4,000,000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| 外星人，按 5 人小队计 | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| 合计 | 235 | 235 | 235 |
-| 开启首领房间所需 | 34 | 34 | 34 |
-| 战利品区域的一波 | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys |
+| 外星人，按 5 人小队计 | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| 合计 | 235 | 235 | 235 | 235 |
+| 开启首领房间所需 | 34 | 34 | 34 | 34 |
+| 战利品区域的一波 | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys | 12 × Dungeon Goombah 和 1 × Dungeon Crystalys |
 
 - **战利品区域的一波会等空位**：小队中每名飞行员有 10 个存活，或总共有 70 个存活时
 
@@ -115,19 +116,19 @@
 - **成群飞行，每群**：6
 - **报酬与掉落参照**：Goombah
 
-|  | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| 护盾 | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| 速度 | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| 激光射程 | 800 | 800 | 800 |
-| 仇恨范围 | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| 报酬与掉落，原版的倍数 | ×1 | ×1.5 | ×2 |
-| 每次击毁的信用点 | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| 每次击毁的Thulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| 每次击毁的经验值 | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| 每次击毁的荣誉 | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| 护盾 | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| 速度 | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| 激光射程 | 800 | 800 | 800 | 800 |
+| 仇恨范围 | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| 报酬与掉落，原版的倍数 | ×1 | ×1.5 | ×2 | ×2.5 |
+| 每次击毁的信用点 | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| 每次击毁的Thulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| 每次击毁的经验值 | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| 每次击毁的荣誉 | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@
 - **报酬与掉落参照**：Pirate Boss
 - **火箭**：每 5 秒 一枚直射火箭，射程 1,100 单位
 
-|  | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| 护盾 | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| 火箭伤害 | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| 速度 | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| 激光射程 | 700 | 700 | 700 |
-| 仇恨范围 | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| 报酬与掉落，原版的倍数 | ×1 | ×1.5 | ×2 |
-| 每次击毁的信用点 | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| 每次击毁的Thulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| 每次击毁的经验值 | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| 每次击毁的荣誉 | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| 护盾 | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| 火箭伤害 | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| 速度 | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| 激光射程 | 700 | 700 | 700 | 700 |
+| 仇恨范围 | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| 报酬与掉落，原版的倍数 | ×1 | ×1.5 | ×2 | ×2.5 |
+| 每次击毁的信用点 | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| 每次击毁的Thulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| 每次击毁的经验值 | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| 每次击毁的荣誉 | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@
 - **成群飞行，每群**：2
 - **报酬与掉落参照**：Crystalys
 
-|  | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| 护盾 | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| 速度 | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| 激光射程 | 900 | 900 | 900 |
-| 仇恨范围 | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| 报酬与掉落，原版的倍数 | ×1 | ×1.5 | ×2 |
-| 每次击毁的信用点 | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| 每次击毁的Thulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| 每次击毁的经验值 | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| 每次击毁的荣誉 | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| 护盾 | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| 速度 | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| 激光射程 | 900 | 900 | 900 | 900 |
+| 仇恨范围 | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| 报酬与掉落，原版的倍数 | ×1 | ×1.5 | ×2 | ×2.5 |
+| 每次击毁的信用点 | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| 每次击毁的Thulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| 每次击毁的经验值 | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| 每次击毁的荣誉 | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@
 - **成群飞行，每群**：1
 - **报酬与掉落参照**：Crystalys
 
-|  | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| 护盾 | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| 速度 | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| 激光射程 | 900 | 900 | 900 |
-| 仇恨范围 | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| 报酬与掉落，原版的倍数 | ×2 | ×3 | ×4 |
-| 每次击毁的信用点 | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| 每次击毁的Thulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| 每次击毁的经验值 | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| 每次击毁的荣誉 | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| 护盾 | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| 速度 | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| 激光射程 | 900 | 900 | 900 | 900 |
+| 仇恨范围 | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| 报酬与掉落，原版的倍数 | ×2 | ×3 | ×4 | ×5 |
+| 每次击毁的信用点 | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| 每次击毁的Thulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| 每次击毁的经验值 | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| 每次击毁的荣誉 | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@
 - **外观**：Crystalys，体型 3 倍
 - **护盾回复**：每秒 3,000，在 15 秒 未受伤后
 
-|  | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| 船体 | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| 护盾 | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 对 2 名飞行员各 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 对 2 名飞行员各 {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} |
-| 速度 | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| 激光射程 | 1,100 | 1,100 | 1,100 |
+|  | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| 船体 | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| 护盾 | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 激光伤害 （每秒一轮齐射） | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 对 2 名飞行员各 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 对 2 名飞行员各 {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} | 对 2 名飞行员各 {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} |
+| 速度 | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| 激光射程 | 1,100 | 1,100 | 1,100 | 1,100 |
 
 上面的船体和护盾按 5 人小队计。它们随小队人数增长：这是战争领主的船体与护盾之和，取决于地下城开始时小队中的飞行员人数。
 
-| 小队中的飞行员 | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| 小队中的飞行员 | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@
 | **虫群支援** | 2 秒 | 最多 1 分钟 | 3 分钟 | – | – |
 | **混沌区域** | 2 秒 | 15 秒 | 2 分钟 | 900 | – |
 | **幻影之枪** | 1.5 秒 | 1 秒 | 2 分钟 | – | – |
-| **辐射甜甜圈** | 1 秒 | 最多 8.5 秒 | 75 秒 | 2,150 | – |
+| **辐射甜甜圈** | 1 秒 | 最多 10 秒 | 75 秒 | 2,150 | – |
 
-| 技能 | 阶段 1 | 阶段 2 | 阶段 3 |
-| :--- | :--- | :--- | :--- |
-| **生命窃取光环** | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} |
-| **陨石坠落** | 每轮 6 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 每轮 8 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 每轮 10 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} |
-| **集火头号通缉犯** | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}，每 1 秒 一发 | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}，每 1 秒 一发 | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}，每 1 秒 一发 |
-| **火箭齐射** | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 |
-| **护盾吸收** | 每秒 {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} 护盾 | 每秒 {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} 护盾 | 每秒 {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} 护盾 |
-| **虫群支援** | 12 个 Goombah | 18 个 Goombah | 24 个 Goombah |
-| **混沌区域** | 圆环内的飞行员无法攻击 | 圆环内的飞行员无法攻击 | 圆环内的飞行员无法攻击 |
-| **幻影之枪** | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 |
-| **辐射甜甜圈** | 3 个圆环，依次点亮；每个圆环灼烧 2 秒，每秒夺走飞行员船体的 8% | 3 个圆环，依次点亮；每个圆环灼烧 3 秒，每秒夺走飞行员船体的 8% | 3 个圆环，依次点亮；每个圆环灼烧 4.5 秒，每秒夺走飞行员船体的 8% |
+| 技能 | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 |
+| :--- | :--- | :--- | :--- | :--- |
+| **生命窃取光环** | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} | 每秒 {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} |
+| **陨石坠落** | 每轮 6 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 每轮 8 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 每轮 10 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} | 每轮 12 颗陨石，每颗 {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} |
+| **集火头号通缉犯** | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}，每 1 秒 一发 | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}，每 1 秒 一发 | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}，每 1 秒 一发 | 对造成伤害最多的飞行员每发额外炮弹 {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}}，每 1 秒 一发 |
+| **火箭齐射** | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 | 每枚火箭 {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}}，射向每名飞行员，每 15 秒 一枚 |
+| **护盾吸收** | 每秒 {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} 护盾 | 每秒 {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} 护盾 | 每秒 {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} 护盾 | 每秒 {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} 护盾 |
+| **虫群支援** | 12 个 Goombah | 18 个 Goombah | 24 个 Goombah | 30 个 Goombah |
+| **混沌区域** | 圆环内的飞行员无法攻击 | 圆环内的飞行员无法攻击 | 圆环内的飞行员无法攻击 | 圆环内的飞行员无法攻击 |
+| **幻影之枪** | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 | 3 个幻象；每个幻象发射战争领主齐射的 50%，存活期间每秒为战争领主恢复 50,000 船体和 50,000 护盾 |
+| **辐射甜甜圈** | 3 个圆环，依次点亮；每个圆环灼烧 2 秒，每秒夺走飞行员船体的 8% | 3 个圆环，依次点亮；每个圆环灼烧 3 秒，每秒夺走飞行员船体的 8% | 3 个圆环，依次点亮；每个圆环灼烧 4.5 秒，每秒夺走飞行员船体的 8% | 3 个圆环，依次点亮；每个圆环灼烧 6 秒，每秒夺走飞行员船体的 8% |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Warlord 有三个阶段（[运作方式](/wiki/03-Mechanics/Special-Abilities.md
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| 卡牌 | 阶段 1 | 阶段 2 | 阶段 3 | 几率 | 发给谁 |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4,000 | 6,000 | 10,000 | 23.9% | 每名获得报酬的飞行员 |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13.65% | 每名获得报酬的飞行员 |
-| Velkonite | 200 | 300 | 500 | 13.65% | 每名获得报酬的飞行员 |
-| Orvium | 200 | 300 | 500 | 13.65% | 每名获得报酬的飞行员 |
-| Ultra Core | 5,000 | 7,500 | 12,500 | 11.4% | 每名获得报酬的飞行员 |
-| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 9.1% | 每名获得报酬的飞行员 |
-| Dark Matter | 10 | 16 | 24 | 9.1% | 每名获得报酬的飞行员 |
-| Dark Matter Plate | 4 | 6 | 8 | 4.55% | 每名获得报酬的飞行员 |
-| Starfire-III | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Helios Beam | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Engine III | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Adaptive Core III | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Heavy Shield Core | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Momentum Thruster IV | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Impulse Thruster IV | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Hull Plating II | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Hull Plating III | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Damage Amp IV | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Crit Amp IV | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Penetration Amp IV | – | – | 1 | 0.07% | 每名获得报酬的飞行员 |
-| Capacity Shield Cell IV | – | – | 1 | 0.08% | 每名获得报酬的飞行员 |
-| Absorption Shield Cell IV | – | – | 1 | 0.08% | 每名获得报酬的飞行员 |
+| 卡牌 | 阶段 1 | 阶段 2 | 阶段 3 | 腐化地牢 | 几率 | 发给谁 |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4,000 | 6,000 | 10,000 | 10,000 | 23.9% | 每名获得报酬的飞行员 |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13.65% | 每名获得报酬的飞行员 |
+| Velkonite | 200 | 300 | 500 | 500 | 13.65% | 每名获得报酬的飞行员 |
+| Orvium | 200 | 300 | 500 | 500 | 13.65% | 每名获得报酬的飞行员 |
+| Ultra Core | 5,000 | 7,500 | 12,500 | 12,500 | 11.4% | 每名获得报酬的飞行员 |
+| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 7,500 | 9.1% | 每名获得报酬的飞行员 |
+| Dark Matter | 10 | 16 | 24 | 24 | 9.1% | 每名获得报酬的飞行员 |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4.55% | 每名获得报酬的飞行员 |
+| Starfire-III | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Helios Beam | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Engine III | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Adaptive Core III | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Heavy Shield Core | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Momentum Thruster IV | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Impulse Thruster IV | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Hull Plating II | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Hull Plating III | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Damage Amp IV | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Crit Amp IV | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Penetration Amp IV | – | – | 1 | 1 | 0.07% | 每名获得报酬的飞行员 |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0.08% | 每名获得报酬的飞行员 |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0.08% | 每名获得报酬的飞行员 |
 
 - **装备**：只有一份的卡牌是装备：合计占全部卡牌的 1%
 
@@ -370,6 +371,7 @@ Warlord 有三个阶段（[运作方式](/wiki/03-Mechanics/Special-Abilities.md
 | **阶段 1** | 25,000 | 600,000 | 5,000,000 | 8,000 | 4,000 | 5 | 24 | 10 | 850 |
 | **阶段 2** | 50,000 | 1,500,000 | 10,000,000 | 18,000 | 9,000 | 10 | 16 | 12 | 2,000 |
 | **阶段 3** | 100,000 | 2,400,000 | 17,500,000 | 30,000 | 15,000 | 15 | 16 | 14 | 3,400 |
+| **腐化地牢** | 200,000 | 3,300,000 | 25,000,000 | 42,000 | 21,000 | 20 | 16 | 16 | 5,300 |
 
 - **Heartshard**：本赛季每个阶段首次获得奖励的通关获得1个，之后每次获得奖励的通关有5%的几率再获得1个。
 
@@ -398,8 +400,8 @@ Warlord 有三个阶段（[运作方式](/wiki/03-Mechanics/Special-Abilities.md
 
 | 每名飞行员的报酬 | 荣誉 | 经验值 | 信用点 | Thulium | x4 弹药 | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE 积分 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 一天，每个阶段各一次 | 175,000 | 4,500,000 | 32,500,000 | 56,000 | 28,000 | 30 | 56 | 36 | 6,250 |
-| 最佳的一周：7 × 阶段 3 和 7 × 阶段 2 | 1,050,000 | 27,300,000 | 192,500,000 | 336,000 | 168,000 | 175 | 224 | 182 | 37,800 |
+| 一天，每个阶段各一次 | 375,000 | 7,800,000 | 57,500,000 | 98,000 | 49,000 | 50 | 72 | 52 | 11,550 |
+| 最佳的一周：7 × 腐化地牢 和 7 × 阶段 3 | 2,100,000 | 39,900,000 | 297,500,000 | 504,000 | 252,000 | 245 | 224 | 210 | 60,900 |
 
 获得报酬的通关所得的经验值和荣誉会计入你的 PvE 积分：每 1,000 点经验值得 1 分，每 100 点荣誉也得 1 分。
 
@@ -411,10 +413,10 @@ Warlord 有三个阶段（[运作方式](/wiki/03-Mechanics/Special-Abilities.md
 
 - **谁获得报酬。** 伤害过该外星人的飞行员，按各自造成的伤害分配，与虫群中的外星人相同：只是擦伤它的飞行员或小队什么也得不到，小队按一个整体获得报酬，小队内部靠近残骸且最近开过火的成员按等级分摊所得。没有伤害过该外星人的飞行员，飞得再近也得不到它的报酬，没有任何飞行员伤害过的外星人不向任何人支付。已离开或在内时间不够的飞行员，得不到外星人的报酬，他的那一份归其他人。今天已领过该阶段的报酬，或已用完本周全部付费通关的飞行员，同样能得到外星人的报酬，按原版的标准（见**限制**），而且这绝不会减少上述规则会支付报酬的飞行员的所得。击毁不要求战斗份额：伤害过该外星人就是份额。如果小队中造成伤害最多的成员已被摧毁或不在地图上，则由靠近残骸且最近开过火的成员在没有他的情况下分摊。
 - **支付什么。** 信用点、Thulium、经验和荣誉，每次击毁支付一次。报酬是原版在 Alpha 中支付的数额，在每个世界都一样：地下城没有世界倍率。你的增益、编队和战队加成与任何击毁一样生效，经验也和通关的经验一样计入你的 [PvE 积分](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points)。
-- **战利品。** 按原版的几率抽取，但 Echo Shard 的几率是原版的两倍，并且一次掉落两个，然后每个数量都乘以该比值（不足一个单位的小数部分是多掉一个的几率）。它以箱子形式掉在残骸处，先归造成最多伤害的飞行员及其战队，之后地图上的任何人都能拿，再之后就消失。如果造成最多伤害的飞行员所在的[小队](/wiki/03-Mechanics/Groups.md)里有两名或更多飞行员对外星人造成过伤害并且仍在地下城中飞行，战利品就会改为分成[个人货箱](/wiki/03-Mechanics/Cargo.md#personal-crates)，按各自造成的伤害每人一个，每个货箱先只属于它的飞行员，之后地图上的任何人都能拿。没有造成伤害、已离开或在内时间不够的小队成员没有货箱；当上述规则会支付报酬的飞行员也伤害过该外星人时，被每日或每周限制拦住的飞行员同样没有货箱（见**限制**）。其他小队和单独飞行的飞行员按自己的份额获得报酬，但不会从这批战利品中得到货箱。地图一次只能容纳一定数量的箱子，所以边打边捡；地下城关闭时留在地图上的东西会随之消失。与通关的物品不同，这些是外星人的普通掉落：只要物品可交易，就可以[在拍卖行出售](/wiki/03-Mechanics/Auction.md#marketable-items)。
+- **战利品。** 按原版的几率抽取，但 Echo Shard 的几率是原版的两倍，并且一次掉落两个，然后每个数量都乘以该比值（不足一个单位的小数部分是多掉一个的几率）。它以箱子形式掉在残骸处，先归造成最多伤害的飞行员及其战队，之后地图上的任何人都能拿，再之后就消失。如果造成伤害最多的飞行员所在[小队](/wiki/03-Mechanics/Groups.md)中有两名或更多[赚到份额](/wiki/03-Mechanics/Cargo.md#personal-crates)且能领取的飞行员，战利品改为平均分进[个人货箱](/wiki/03-Mechanics/Cargo.md#personal-crates)，每人一个，起初仅归其本人，之后地图上任何人都可拾取。未赚到份额或在内时间不足的队员没有货箱；当按上述规则领酬的飞行员也伤害过该外星人时，受每日或每周上限限制的飞行员同样没有（见**上限**）。其他小队和单独飞行的飞行员按自己的份额获得报酬，但不会从这批战利品中得到货箱。地图一次只能容纳一定数量的箱子，所以边打边捡；地下城关闭时留在地图上的东西会随之消失。与通关的物品不同，这些是外星人的普通掉落：只要物品可交易，就可以[在拍卖行出售](/wiki/03-Mechanics/Auction.md#marketable-items)。
 - **不支付报酬的。** 战争领主不支付击毁报酬，只支付通关报酬。它召唤的 Goombah 不支付任何报酬，因为只要战斗持续，召唤就会反复出现。不过，和其他 Dungeon Goombah 一样，它们会计入[任务](/wiki/03-Mechanics/Quests.md#where-it-counts)。
 - **不算游戏中的击毁。** 地下城中的击毁不计入成就、击毁计数、重置点数、击毁的 PvE 积分、无人机或 P.E.T.。对任务而言，它只在两种情况下计入（[计入范围](/wiki/03-Mechanics/Quests.md#where-it-counts)）：要求地下城自身外星人（例如 Dungeon Goombah）的步骤；以及没有指明星区的击杀步骤，这时 Dungeon Goombah 算作 Goombah，Dungeon Crystalys 及其 Twin 算作 Crystalys。
-- **限制。** 上面的每日和每周限制拦住的是**通关**的报酬和地下城为其外星人设定的专属标准，而不是外星人的报酬。今天已领过该阶段的报酬，或已用完本周全部付费通关的飞行员，对他伤害过的每个外星人，仍能得到原版所支付的报酬：不乘船体与护盾的比值（Twin 和后面阶段的外星人比原版更坚固，所以付给这样的飞行员的比付给其他人的少），没有 Echo Shard 加成，也没有世界倍率，这里对所有人都一样。他的那一份，是他在他自己和上述规则会支付报酬的飞行员所造成的全部伤害中所占的份额：五分之一的伤害就是原版报酬的五分之一，而且和任何地方一样，低于二十分之一的份额什么也得不到。这份报酬是在其他飞行员所得之外另付的，他们的那一份不变。如果只有这样的飞行员伤害过该外星人，他们按伤害分摊它的全部报酬，战利品则和这里的其他外星人一样掉落：归造成最多伤害的飞行员的箱子，或者在他所在的小队内，给每名伤害过它的飞行员一个个人货箱；如果上述规则会支付报酬的飞行员也伤害过它，战利品归他，他们只得到报酬。没有通关的地下城按上文支付击毁的报酬，通关本身什么也不支付。
+- **限制。** 上面的每日和每周限制拦住的是**通关**的报酬和地下城为其外星人设定的专属标准，而不是外星人的报酬。今天已领过该阶段的报酬，或已用完本周全部付费通关的飞行员，对他伤害过的每个外星人，仍能得到原版所支付的报酬：不乘船体与护盾的比值（Twin 和后面阶段的外星人比原版更坚固，所以付给这样的飞行员的比付给其他人的少），没有 Echo Shard 加成，也没有世界倍率，这里对所有人都一样。他的那一份，是他在他自己和上述规则会支付报酬的飞行员所造成的全部伤害中所占的份额：五分之一的伤害就是原版报酬的五分之一，而且和任何地方一样，低于二十分之一的份额什么也得不到。这份报酬是在其他飞行员所得之外另付的，他们的那一份不变。如果只有这样的飞行员伤害过该外星人，他们按伤害分摊它的全部报酬，战利品则和这里的其他外星人一样掉落：归造成最多伤害的飞行员的箱子，或者在他所在的小队内，给每名[赚到份额](/wiki/03-Mechanics/Cargo.md#personal-crates)的飞行员一个个人货箱；如果上述规则会支付报酬的飞行员也伤害过它，战利品归他，他们只得到报酬。没有通关的地下城按上文支付击毁的报酬，通关本身什么也不支付。
 
 ## 战队银行的奖励 {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ Warlord 有三个阶段（[运作方式](/wiki/03-Mechanics/Special-Abilities.md
 | **阶段 1** | 10,000,000 |
 | **阶段 2** | 20,000,000 |
 | **阶段 3** | 30,000,000 |
+| **腐化地牢** | 40,000,000 |
 
 - **战队年龄**：至少 3 天
 - **获得报酬的飞行员**：地下城内至少 3 人

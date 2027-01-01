@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf19a79a709d51e3 -->
+<!-- wiki-i18n source: b600898a2e9e9383 -->
 <!-- wiki-i18n title: Demirhane -->
 # Demirhane {#the-forge}
 
@@ -101,6 +101,7 @@ Bir parçanın dört yuvasını da ayarlamak 150 Echo Shard tutar (10 + 20 + 40 
 | Klan zindanı: 1. aşama | 24 | 10 |
 | Klan zindanı: 2. aşama | 16 | 12 |
 | Klan zindanı: 3. aşama | 16 | 14 |
+| Klan zindanı: 4. aşama | 16 | 16 |
 
 - **Solo geçitler** Shard’larını her tamamlamada öder, **klan zindanları** bir aşamanın her ücretli tamamlanmasında.
 - **Heartshard’lar** her geçidin ve her zindan aşamasının bir sezondaki ilk tamamlanmasıyla gelir (1) ve her tamamlamada %5 ihtimalle 1 tane daha. Nadir NPC’ler de onları düşürür: Davidski %10, Dormant Force ve Tesseract %5. Gerisi [Kaynaklar](/wiki/06-Items/Resources.md#heartshard) sayfasında.

@@ -950,7 +950,7 @@ O minério de um lote é calculado para o lote inteiro, arredondado para cima, e
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Portões solo**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 a cada conclusão.
-- **Masmorras do clã**: 24, 16 e 16 com uma conclusão paga da etapa 1, 2 e 3.
+- **Masmorras do clã**: 24, 16, 16 e 16 por conclusão paga, na ordem das etapas.
 - **Alienígenas das masmorras do clã**: eles o soltam com 2 vezes as chances da tabela acima.
 - **Alienígenas das masmorras do clã**: eles soltam 2 de uma vez, em vez de 1.
 - **Sorte e o Resource Magnet Booster**: Nenhum dos dois o aumenta. Nunca pode ser colocado no Leilão.
@@ -969,7 +969,7 @@ O minério de um lote é calculado para o lote inteiro, arredondado para cima, e
 **Como obter**
 
 - **Portões solo**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 a cada conclusão.
-- **Masmorras do clã**: 10, 12 e 14 com uma conclusão paga da etapa 1, 2 e 3.
+- **Masmorras do clã**: 10, 12, 14 e 16 por conclusão paga, na ordem das etapas.
 - **Sorte e o Resource Magnet Booster**: Nenhum dos dois o aumenta. Nunca pode ser colocado no Leilão.
 - **Fora isso**: não é vendido na Loja.
 

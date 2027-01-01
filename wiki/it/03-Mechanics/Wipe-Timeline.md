@@ -151,7 +151,7 @@ Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicu
 
 ## Cosa si azzera {#what-resets}
 
-* **Il tuo grado della stagione.** Viene scritto nella cronologia delle tue stagioni (pagina Stagione › Progressione) insieme alla tua posizione nella classifica della tua corporazione, e i tuoi punti classifica ricominciano da zero ([punti freschi](#fresh-points)).
+* **Il tuo grado della stagione.** Viene scritto nella cronologia delle tue stagioni (pagina Stagione › Progressione) insieme alla tua posizione nella classifica della tua corporazione del mondo in cui hai giocato, e i tuoi punti classifica ricominciano da zero ([punti freschi](#fresh-points)).
 * **Le fonti dei punti reset**: gli abbattimenti di alieni e le riscossioni di missioni e Dormant Knowledge, così puoi guadagnarli di nuovo ([Guadagnare punti reset](#earning-wipe-points)). I tuoi punti reset e i tuoi potenziamenti restano.
 * **Gli abbattimenti di alieni.** Contano per il reset in cui ti trovi, e i tuoi totali restano.
 * **Ogni oggetto che non viene conservato**: risorse, equipaggiamento di scorta, piastre, Cluster Chunk e il resto. Un motore o un laser che hai tolto da un modulo del tuo Skylab è un ricambio come un altro; quelli ancora montati restano. Ciò che il reset ti restituisce per primo (vedi sotto) è un oggetto come gli altri.
@@ -167,7 +167,7 @@ Il pulsante **Congela contenuto** nella scheda Deposito di trasporto è una sicu
 
 ## Cosa ricevi {#what-you-get}
 
-Il grado che hai nell’istante del reset ti paga **punti reset**, **giorni di Premium** e un fondo di partenza in **crediti e Thulium** che cresce con il grado. Il pilota con più punti PvE di tutto il server, la corona, riceve di più in aggiunta. La tabella è in [Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+Il grado che hai nell’istante del reset ti paga **punti reset**, **giorni di Premium** e un fondo di partenza in **crediti e Thulium** che cresce con il grado. Il pilota con più punti PvE di ogni mondo, la sua corona, riceve di più in aggiunta. La tabella è in [Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 I gradi più alti ricevono anche un **look** ([Look di stagione](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Come funzionano i mondi:
 
 Oltre alle ricompense del tuo grado, il tuo gioco costruisce una potenza permanente che nessun reset ti toglie. Sconfiggere alieni e completare missioni assegna **punti reset (PR)**, che spendi in potenziamenti permanenti, e le fonti dei punti reset ricominciano a ogni reset, così puoi guadagnarli ogni stagione. Le tue [missioni](/wiki/03-Mechanics/Quests.md) stesse, completate e in corso, passano alla stagione successiva: ognuna si può completare una volta per pilota, per sempre, tranne le missioni di livello che l’aggiornamento 0.4.10 ha rielaborato: 64 di loro vengono offerte ancora una volta ([Missioni](/wiki/03-Mechanics/Quests.md#reworked-missions)). Dopo un reset puoi [ripetere](/wiki/03-Mechanics/Quests.md#repeating-missions) quelle che hai completato, per la loro ricompensa completa.
 
-**Clan e gradi.** Il reset scioglie ogni clan, con il suo Tesoro della flotta, i suoi avvisi, il suo registro, i suoi trattati, i suoi punti e i livelli dei potenziamenti, quindi ogni stagione è una nuova corsa a fondare un clan e a riempirne i potenziamenti; i crediti che un clan ti ha già pagato restano, e resta anche il tuo limite di donazioni ([Clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Leader e Co-leader: pagate il Tesoro della flotta prima che finisca il conto alla rovescia. Il tuo grado della stagione entra nella tua cronologia e i tuoi punti classifica ricominciano, quindi ogni stagione è una nuova scalata della classifica della tua corporazione ([Gradi](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Clan e gradi.** Il reset scioglie ogni clan, con il suo Tesoro della flotta, i suoi avvisi, il suo registro, i suoi trattati, i suoi punti e i livelli dei potenziamenti, quindi ogni stagione è una nuova corsa a fondare un clan e a riempirne i potenziamenti; i crediti che un clan ti ha già pagato restano, e resta anche il tuo limite di donazioni ([Clan](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Leader e Co-leader: pagate il Tesoro della flotta prima che finisca il conto alla rovescia. Il tuo grado della stagione entra nella tua cronologia e i tuoi punti classifica ricominciano, quindi ogni stagione è una nuova scalata della classifica della tua corporazione nel tuo mondo ([Gradi](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### L’Emporio dei potenziamenti permanenti {#the-permanent-buff-store}
 Puoi spendere i tuoi PR accumulati in potenziamenti permanenti che passano a tutte le stagioni per sempre. Questi potenziamenti si sommano e danno consistenti bonus passivi:

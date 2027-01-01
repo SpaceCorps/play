@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Gruplar -->
 # Gruplar {#groups}
 
@@ -39,7 +39,7 @@ Herkes, şirketi ne olursa olsun **seviyesiyle** orantılı bir pay alır (kredi
 
 Öldürmenin bildirimi bunu söyler: öldürenin kendi **ÖDÜLLER** satırı payını gösterir, ardından “Ödüller 2 grup üyesiyle paylaşıldı: senin payın %40” gelir; pay alan bir arkadaş ise miktarlarla birlikte “*Uzaylı*, *pilot* tarafından yok edildi; grubunun payı sana ödül kazandırıyor” yazısını okur. Bildirimler Oyun Günlüğü’nde görünür.
 
-Yalnızca öldürene kalanlar: **kargo kutusu** (ganimet ve kaynaklar; bir [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) istisnadır, onun ganimeti pay alan her arkadaş için ayrı bir özel kutudur), öldürmenin istatistiklerdeki ve sıralamadaki kaydı, sıfırlama puanı öldürme sayısı ve dronların deneyimi. Başka pilotlara karşı yapılan öldürmeler paylaşılmaz. Bir istisna daha: bir grubun iki veya daha fazla pilotu uzaylıya hasar verdiyse, ganimeti verilen hasara göre her biri için bir [kişisel kutuya](/wiki/03-Mechanics/Cargo.md#personal-crates) bölünür.
+Yalnızca öldürene kalanlar: **kargo kutusu** (ganimet ve kaynaklar; bir [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) istisnadır, onun ganimeti özel kutulardadır, ondan pay kazanan her arkadaş için birer tane), öldürmenin istatistiklerdeki ve sıralamadaki kaydı, sıfırlama puanı öldürme sayısı ve dronların deneyimi. Başka pilotlara karşı yapılan öldürmeler paylaşılmaz. Bir istisna daha: grubunun öldürdüğü bir uzaylının ganimeti, hasar vererek, hasar üstlenerek veya iyileştirerek pay kazanan arkadaşlar (hasar üstlenmek ve iyileştirmek yalnızca hasarın en az %0,5'iyle birlikte sayılır) arasında **eşit bölünür**, her biri bir [kişisel kutuda](/wiki/03-Mechanics/Cargo.md#personal-crates). [Deep Void'un adlı parçaları](/wiki/03-Mechanics/Deep-Void.md#group-loot) her birine eksiksiz verilir.
 
 ## Görevleri paylaşma {#sharing-missions}
 

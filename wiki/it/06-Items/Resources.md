@@ -950,7 +950,7 @@ Il minerale di un lotto si calcola per l’intero lotto, arrotondato per eccesso
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Porte in solitaria**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 a ogni completamento.
-- **Dungeon del clan**: 24, 16 e 16 con un completamento pagato del livello 1, 2 e 3.
+- **Dungeon del clan**: 24, 16, 16 e 16 per completamento pagato, in ordine di livello.
 - **Alieni dei dungeon del clan**: lo rilasciano con 2 volte le probabilità della tabella qui sopra.
 - **Alieni dei dungeon del clan**: ne rilasciano 2 alla volta invece di 1.
 - **Fortuna e il Resource Magnet Booster**: Nessuno dei due lo aumenta. Non può mai essere messo all’Asta.
@@ -969,7 +969,7 @@ Il minerale di un lotto si calcola per l’intero lotto, arrotondato per eccesso
 **Dove si ottiene**
 
 - **Porte in solitaria**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 a ogni completamento.
-- **Dungeon del clan**: 10, 12 e 14 con un completamento pagato del livello 1, 2 e 3.
+- **Dungeon del clan**: 10, 12, 14 e 16 per completamento pagato, in ordine di livello.
 - **Fortuna e il Resource Magnet Booster**: Nessuno dei due lo aumenta. Non può mai essere messo all’Asta.
 - **Altrimenti**: non si vende nel Negozio.
 

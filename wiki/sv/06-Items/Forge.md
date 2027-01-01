@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf19a79a709d51e3 -->
+<!-- wiki-i18n source: b600898a2e9e9383 -->
 <!-- wiki-i18n title: Smedjan -->
 # Smedjan {#the-forge}
 
@@ -101,6 +101,7 @@ Att stämma alla fyra socklarna på en del kostar 150 Echo Shards (10 + 20 + 40 
 | Klandungeon: etapp 1 | 24 | 10 |
 | Klandungeon: etapp 2 | 16 | 12 |
 | Klandungeon: etapp 3 | 16 | 14 |
+| Klandungeon: etapp 4 | 16 | 16 |
 
 - **Soloportar** betalar sina shards vid varje avklarning, **klandungeons** vid varje betald avklarning av en etapp.
 - **Heartshards** kommer med första avklarningen av varje port och varje dungeonetapp under en säsong (1) och med 5 % chans till 1 till vid varje avklarning. De sällsynta NPC:erna droppar dem också: 10 % Davidski, 5 % Dormant Force och Tesseract. Sidan [Resurser](/wiki/06-Items/Resources.md#heartshard) har resten.

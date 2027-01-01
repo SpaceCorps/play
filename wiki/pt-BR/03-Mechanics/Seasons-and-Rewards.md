@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Temporadas e recompensas -->
 # Temporadas e recompensas {#seasons-and-rewards}
 
-Cada reset encerra a sua temporada. O servidor registra a patente que você alcançou, a sua posição no ranking da sua corporação e os seus números da temporada, e paga você pela patente. Esta página traz as recompensas por patente, quem é pago, como os pontos de ranking recomeçam, o que o Relatório da temporada e o seu histórico mostram e onde os tetos entram. O resto do reset está em [Linha do tempo do reset e temporadas](/wiki/03-Mechanics/Wipe-Timeline.md).
+Cada reset encerra a sua temporada. O servidor registra a patente que você alcançou, a sua posição no ranking da sua corporação do mundo em que você jogou e os seus números da temporada, e paga você pela patente. Esta página traz as recompensas por patente, quem é pago, como os pontos de ranking recomeçam, o que o Relatório da temporada e o seu histórico mostram e onde os tetos entram. O resto do reset está em [Linha do tempo do reset e temporadas](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## O que uma temporada paga {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Você é pago pela patente que tem no instante do reset, como a página Corpora�
 | 23 | Almirante | 45.000 | 5.250.000 | 11.200 | 350 | 7 |
 | 24 | Almirante sênior | 50.000 | 6.300.000 | 13.500 | 400 | 7 |
 
-**A coroa.** O piloto com mais pontos PvE de todo o servidor no reset recebe **+100 pontos de reset** e **7 dias de Premium** além da recompensa da patente dele.
+**A coroa.** Cada mundo tem uma. O piloto com mais pontos PvE de um mundo no reset recebe **+100 pontos de reset** e **7 dias de Premium** além da recompensa da patente dele.
 
 ### Contêineres por categoria {#containers-by-tier}
 
@@ -70,7 +70,7 @@ Os contêineres de espólio são pagos pela **categoria** da sua patente: três 
 
 ### Visuais da temporada {#season-looks}
 
-Dois [visuais](/wiki/06-Items/Cosmetics.md) vêm da sua patente: a aura **Laurel** a partir de General júnior, e o escapamento **Prism** a partir de Almirante júnior. Cada um é dado uma vez e fica na sua conta para sempre. O piloto com a coroa recebe também a aura **Crown** e o escapamento **Sovereign**.
+Dois [visuais](/wiki/06-Items/Cosmetics.md) vêm da sua patente: a aura **Laurel** a partir de General júnior, e o escapamento **Prism** a partir de Almirante júnior. Cada um é dado uma vez e fica na sua conta para sempre. Um piloto com uma coroa recebe também a aura **Crown** e o escapamento **Sovereign**.
 
 ## Quem é pago {#who-is-paid}
 
@@ -93,7 +93,7 @@ A temporada 2, que começou com o reset de 6 de novembro de 2026, foi a primeira
 
 Quando um reset encerrou a sua temporada, um **Relatório da temporada** se abre na base, uma vez, a primeira vez que você está na base depois dele. Se você estava offline, ele espera por você. Ele mostra:
 
-* a sua patente e a sua posição no ranking da sua corporação (e a coroa, se você a usava);
+* a sua patente e a sua posição no ranking da sua corporação do mundo em que você jogou (e a coroa, se você a usava);
 * os seus números do reset: pontos PvE e PvP, níveis subidos, experiência, honra, abates, missões e tempo de jogo;
 * o que foi **mantido**: as suas naves, o equipamento que manteve o lugar, o conteúdo do seu Cache de Transporte;
 * o que foi **perdido**: os itens fora do Cache e, se um teto se aplicou, os créditos e o Thulium acima dele;

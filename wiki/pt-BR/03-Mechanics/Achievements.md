@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bdd2013aa0776202 -->
+<!-- wiki-i18n source: 04b0527e5d7b4a21 -->
 <!-- wiki-i18n title: Conquistas -->
 # Conquistas {#achievements}
 
@@ -145,7 +145,7 @@ Uma conquista oculta ainda bloqueada é um cartão fechado, sem objetivo e sem b
 
 ## Títulos {#titles}
 
-Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 72 conquistas dão um, seu para sempre quando você desbloqueia a conquista. Títulos também vêm do fim de uma temporada (a sua patente, o melhor piloto de cada corporação e o piloto com mais pontos PvE) e da equipe do jogo, como o título **Pioneer** para toda conta que existia no dia em que o jogo foi lançado na Steam.
+Um **título** é uma linha curta de texto ao lado do nome de um piloto. 32 das 72 conquistas dão um, seu para sempre quando você desbloqueia a conquista. Títulos também vêm do fim de uma temporada (a sua patente, o melhor piloto de cada corporação em cada mundo e o piloto com mais pontos PvE de cada mundo) e da equipe do jogo, como o título **Pioneer** para toda conta que existia no dia em que o jogo foi lançado na Steam.
 
 - Você pode ter muitos títulos e **usa um** de cada vez. Você o escolhe no seu **perfil de piloto** e pode tirá-lo de novo.
 - Seu título aparece no seu **perfil**, nos **Rankings**, na janela do **Grupo** e quando você aponta para o seu nome no **chat**. Desde a 0.4.27 ele também aparece no mapa: uma linha pequena e discreta, na cor de raridade do título, **acima do nome da nave de cada piloto**, a sua inclusive. Um título longo é cortado com reticências. Em meio a uma multidão (mais de oito pilotos na tela), só os seus amigos, o seu alvo e a nave que você selecionou mantêm o deles, para que a tela continue legível. Ele não aparece na janela do alvo nem no minimapa.

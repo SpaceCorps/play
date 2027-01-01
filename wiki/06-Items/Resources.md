@@ -948,7 +948,7 @@ The ore of a batch is worked out for the whole batch, rounded up, and taken from
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Solo gates**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 with every clear.
-- **Clan dungeons**: 24, 16 and 16 with a paid clear of stage 1, 2 and 3.
+- **Clan dungeons**: 24, 16, 16 and 16 per paid clear, in stage order.
 - **Clan dungeon aliens**: they drop it at 2 times the chances in the table above.
 - **Clan dungeon aliens**: they drop 2 of it at a time instead of 1.
 - **Luck and the Resource Magnet Booster**: neither adds to it. It can never be listed on the Auction.
@@ -967,7 +967,7 @@ The ore of a batch is worked out for the whole batch, rounded up, and taken from
 **How to get it**
 
 - **Solo gates**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 with every clear.
-- **Clan dungeons**: 10, 12 and 14 with a paid clear of stage 1, 2 and 3.
+- **Clan dungeons**: 10, 12, 14 and 16 per paid clear, in stage order.
 - **Luck and the Resource Magnet Booster**: neither adds to it. It can never be listed on the Auction.
 - **Otherwise**: not sold in the Shop.
 

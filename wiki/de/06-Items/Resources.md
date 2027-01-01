@@ -950,7 +950,7 @@ Das Erz einer Charge wird für die ganze Charge berechnet, aufgerundet, und beim
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Solo-Tore**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 bei jedem Abschluss.
-- **Clan-Dungeons**: 24, 16 und 16 bei einem bezahlten Abschluss von Stufe 1, 2 und 3.
+- **Clan-Dungeons**: 24, 16, 16 und 16 pro bezahltem Abschluss, in der Reihenfolge der Stufen.
 - **Aliens der Clan-Dungeons**: Die Chancen der Tabelle oben gelten dort 2-fach.
 - **Aliens der Clan-Dungeons**: Sie lassen 2 davon auf einmal fallen statt 1.
 - **Glück und der Resource Magnet Booster**: Beides erhöht es nicht. Es kann nie in der Auktion eingestellt werden.
@@ -969,7 +969,7 @@ Das Erz einer Charge wird für die ganze Charge berechnet, aufgerundet, und beim
 **So bekommst du es**
 
 - **Solo-Tore**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 bei jedem Abschluss.
-- **Clan-Dungeons**: 10, 12 und 14 bei einem bezahlten Abschluss von Stufe 1, 2 und 3.
+- **Clan-Dungeons**: 10, 12, 14 und 16 pro bezahltem Abschluss, in der Reihenfolge der Stufen.
 - **Glück und der Resource Magnet Booster**: Beides erhöht es nicht. Es kann nie in der Auktion eingestellt werden.
 - **Sonst**: nicht im Shop erhältlich.
 

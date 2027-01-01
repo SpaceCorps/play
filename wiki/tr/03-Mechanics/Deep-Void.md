@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: e6459eda350fadba -->
+<!-- wiki-i18n source: 79e6fbc47b7d3d2f -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -86,14 +86,14 @@ Açık kapı, yakınındaki herkesi götüren bir mekanizmadır; her pilotun tek
 - **Sunucu karar verir.** Hiçbir ışığın göstermediği şey oyununa hiç gönderilmez, bu yüzden karanlık PvP'de adildir.
 - **Ekran dışındaki kilitlenmiş uzaylı.** Kilitlendiğin bir uzaylı aydınlatılmış ama ekranın dışındaysa, ekranın kenarındaki kırmızı bir ok onu gösterir; yanında adı ve uzaklığı yazar. Yalnızca oyununun zaten bildiğini gösterir: hiçbir ışığın göstermediği uzaylı yine çizilmez ve ona kilit yine 3 saniye sonra düşer.
 - **Karanlıkta uçmak.** Işığını kapatmak için **0** (varsayılan)'a bas: diğer pilotlar seni yalnızca üzerine başka bir ışık düştüğünde görür, sen de yalnızca parlayanı görürsün. Ateş etmek ışığını 5 saniyeliğine yeniden yakar. Işığın kapalıyken karanlıkta Korkun bir buçuk kat hızlı artar.
-- **Harita sistir.** `DV-1`, ışığın onları bulana kadar siyah kalan 2.000 birimlik 2.304 kareden oluşur; bulduğun şey sonsuza dek senindir. Galaksi haritası ne kadarını keşfettiğini gösterir (**Keşfedilen %37**).
+- **Harita sistir.** `DV-1`, ışığın onları bulana kadar siyah kalan 2.000 birimlik 2.304 kareden oluşur; bulduğun şey sonsuza dek senindir. Galaksi haritası ne kadarını keşfettiğini gösterir (**Keşfedilen %37**). Haritanın %90'ını keşfettiğinde büyük harita henüz bulmadığın her kareyi işaretler; son kalan birkaçını parlak gösterir. Graveyard'ın birkaç karesi, hiçbir geminin içine uçamayacağı dolu enkazdır: eksiğin yalnızca onlar kaldığında keşfedilmiş sayılır.
 
 ### Işık ve duvarlar {#light-and-walls}
 
 - **Duvarlar ışığını durdurur.** Konin ve halen kristalden, enkazdan ve kayadan geçmez. Bir duvarın arkasındaki uzaylı ya da karanlıkta uçan gemi senin için aydınlatılmış değildir: çizilmez, ismi ve can çubuğu yoktur ve ona kilitlenemezsin. Hollows'u gerçek bir labirent yapan budur. Geminin 150 birim yakınında hiçbir şey gizlenmez.
 - **Parlayan şey asla durdurulmaz.** Işığı açık bir gemi kendi kendine parlar (ışığın seni ele verir); Fenerler, Last Light ve Breach duvarların üzerinden parlar: aradaki ne olursa olsun Void dışarıda tutulur. İşaret fişekleri, Void Bloom'lar ve Angler'ın yemi de duvarların üzerinden parlar, ama yalnızca içlerinde duranı gösterir.
 - **Karar sunucudadır.** Bir duvarın senden sakladığı şey oyununa hiç gönderilmez, bu yüzden değiştirilmiş bir istemcinin ele vereceği bir şey yoktur.
-- **Gölgeleri bilgisayarlar çizer, telefonlar çizmez.** **Duvar gölgeleri** (Ayarlar, Grafik) bilgisayarda varsayılan olarak açıktır ve yalnızca görüntüyü değiştirir. Telefonlar ve tarayıcı gölge çizmez; sunucu onlar için de aynı şeyleri gizler.
+- **Gölgeleri bilgisayarlar çizer; telefonlar yalnızca bilgisayar grafikleriyle çizer.** **Duvar gölgeleri** (Ayarlar, Grafik) varsayılan olarak açıktır ve yalnızca görüntüyü değiştirir. **Telefon** grafiğindeki (varsayılan) telefonlar ve tarayıcı gölge çizmez; sunucu onlar için de aynı şeyleri gizler.
 - **Yok olan bir duvar hiçbir şeyi durdurmaz.** Kristal atışla parçalandığında (aşağıya bak) ışığın, atışların ve rotan boşluktan hemen geçer.
 
 ### Kırılabilir kristal {#breakable-crystal}
@@ -223,6 +223,15 @@ The Drowned Flagship
 The Listener
 ```
 
+### Grupta ganimet {#group-loot}
+
+Deep Void'un **adlı parçaları** bölünmez. Bunlar Dark Matter Plate, Lurker Fang, Angler Lure, Leviathan Scale, Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard ve Void Coordinates'tir.
+
+- **Pay kazanan her pilot hepsini alır.** Parçalar öldürme başına bir kez çekilir ve böyle her pilot aynı parçaları alır. Leviathan, Drowned Flagship ve Listener’da ve iki veya daha çok pilot pay kazandığında, parçalar yalnızca kendisinin görüp alabildiği [özel kutusunda](/wiki/03-Mechanics/Cargo.md#private-boxes) durur. Başka bir yaratıkta tek başına pay kazanan, parçaları onun sıradan kutusunda bulur; Oyun Günlüğü parçaların özel bir kutuda olduğunu söylüyorsa oradadır. Herkesin payına düşeni yaptığı beş kişilik bir grup, tek pilotun bir tane aldığı yerde beş Flagship Log alır.
+- **Kimin pay kazandığı** her yerde aynıdır: hasarın %3'ü veya grupta üstlenilen hasarın ya da iyileştirmenin %3'ü, hasarın en az %0,5'iyle birlikte ([kişisel kutular](/wiki/03-Mechanics/Cargo.md#personal-crates)).
+- **Geri kalanı tek bir toplamdır.** Mühimmat, roketler, Dark Matter, çekirdekler ve diğer her şey bölünür: gruplar ve tek pilotlar arasında patronun ödediği gibi, grup içinde eşit.
+- **Çağrılan bir patron hiçbir şeyi kopyalamaz.** Parçaları tek bir settir ve geri kalanlar gibi bölünür.
+
 ### Leviathan {#the-leviathan}
 
 Yaklaşık **10.000 birim** uzunluğunda boğumlu bir solucan **Silent Expanse**'te dolaşır. Onu yalnızca üzerine ışık düştüğü yerde ve gövdesi boyunca dizili gözlerinden görürsün.
@@ -237,7 +246,7 @@ Yaklaşık **10.000 birim** uzunluğunda boğumlu bir solucan **Silent Expanse**
 - **Kendi bölgesinde kalır**, Silent Expanse içinde.
 - **%60'ın altında** bir grubun etrafına sarılır: halkayı açmak için parlayan bölümü kır. **%30'un altında** yakınındaki Fenerler yakıtlarını beş kat hızlı yakar.
 - Yakınında Korkun saniyede bir fazla artar, bu yüzden uzun bir dövüş aynı zamanda Canavar'a karşı bir yarıştır.
-- Ölümünden {{guide:vitals.respawn@The Leviathan}} sonra geri gelir. Kutusu bir kez çekilir ve öldürülmesinin ödeme yaptığı pilotlar arasında paylaştırılır.
+- Ölümünden {{guide:vitals.respawn@The Leviathan}} sonra geri gelir. Ganimeti bir kez çekilir: adlı parçalar pay kazanan her pilota gider, geri kalanı bölünür ([grupta ganimet](#group-loot)).
 
 ### Drowned Flagship {#the-drowned-flagship}
 
@@ -247,7 +256,7 @@ Seferin Static'in ele geçirdiği amiral gemisi **Graveyard**'ın tam kalbinde y
 - **Üçte ikiden üçte bire kadar: Lights Out.** Her {{guide:behaviour.ability:lightsout.everySeconds@The Drowned Flagship}} saniyede {{guide:behaviour.ability:lightsout.reach@The Drowned Flagship}} birim içindeki her pilot ışığını {{guide:behaviour.ability:lightsout.seconds@The Drowned Flagship}} saniyeliğine kaybeder (ateş etmek onu geri getirmez), o menzildeki Fenerler ve işaret fişekleri de öyle (bir Fener yakıtını korur ve geri gelir). Gemiyi gören pilotlar birkaç saniye önceden uyarılır. Karanlığa gömdüğü pilotları avlamak için Revenant'lar kalkar. Last Light ve Breach asla sönmez. Işığı sönük bir pilot aydınlatılmış değildir: seni yalnızca kendi ışığından gören bir rakip seni göremez ve kilitleyemez de, sen de yalnızca parlayanı görürsün.
 - **Üçte birin altında: gedikler sızdırır.** Yırtılmış gövdesi ölene kadar Void Mite'ları dışarı bırakır. Lights Out sona erer.
 - **Kaldırdığı ve sızdırdığı şeyler hiçbir şeye sayılmaz.** Revenant'ları ve Mite'ları diğerleri gibi davranır ve zarar verir, ama hiçbir şey ödemez, hiçbir şey düşürmez ve hiçbir göreve, kontrata ya da sıralamaya sayılmaz.
-- Ölümünden {{guide:vitals.respawn@The Drowned Flagship}} sonra geri döner ve kutusu en çok hasar veren pilota gider. Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 8. adımıdır.
+- Ölümünden {{guide:vitals.respawn@The Drowned Flagship}} sonra geri döner. Ganimeti bir kez çekilir: adlı parçalar pay kazanan her pilota gider, geri kalanı bölünür ([grupta ganimet](#group-loot)). Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 8. adımıdır.
 
 ### Listener {#the-listener}
 
@@ -257,7 +266,7 @@ Static'in kaynağı: **Throat**'ta, yaşayan kristalin arkasında devasa bir kri
 - **{{guide:behaviour.ability:noise.stacks@The Listener}} Gürültüde seni seçebilir.** Aynı anda tek bir pilotu: kısa bir uyarı, sonra ağır bir ışın. Işın, gerçek ışığa, güvenli bir yere ya da gizlenmeye ulaştığında, seninle onun arasına bir duvar koyduğunda, menzilinden çıktığında ya da karanlıkta uçtuğunda kesilir; zaten karanlıkta uçan bir pilot seçilmez. Bir seçimden sonra bir sonrakine kadar birkaç saniye bekler ve seçilen pilot sıfırdan başlar.
 - **Sessizlik onu siler.** Ateş etmeden {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} saniye karanlıkta uçmak Gürültünü siler. Bir mürettebat sırayla gürültü yapar.
 - Gövdesi geniştir: lazerlerinin menzili orta noktasına değil, kenarına kadar sayılır.
-- Ölümünden {{guide:vitals.respawn@The Listener}} sonra geri döner. Kutusu bir kez atılır ve yok edilişinin ödediği pilotlar arasında paylaştırılır; içinde bir **Void Coordinates** vardır. Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 10. adımıdır; bu adım [`DV-2`](#dv-2-event-horizon) portalını açar.
+- Ölümünden {{guide:vitals.respawn@The Listener}} sonra geri döner. Ganimeti bir kez çekilir: adlı parçalar pay kazanan her pilota gider, geri kalanı bölünür ([grupta ganimet](#group-loot)). Parçaların arasında bir **Void Coordinates** vardır. Onu yok etmeye katılmak Kayıp Keşif Ekibi'nin 10. adımıdır; bu adım [`DV-2`](#dv-2-event-horizon) portalını açar.
 
 ### Dormant sürüsünün ziyareti {#the-dormant-swarms-visit}
 
@@ -269,14 +278,14 @@ Bir patronu tanıyorsan, ölüyken onu geri çağırabilirsin: [Gezgin Rehberi](
 
 - **Onu tanıman gerekir.** Patronu 5 kez tara (bir Organic Scanner II iki sayılır, yani 3 tarama yeter); kaydın **Geri çağır** bloğu sonra neyin eksik olduğunu listeler. `DV-1` üzerinde, güvenli bölgenin dışında uçuyor olmalısın.
 - **Her dünyada tek fiyat.** Hiçbir şey onu çarpmaz: Alpha, Beta veya Gamma pilotu aynı bedeli öder, hangarından ve cüzdanından.
-- **Çağrıdan 60 saniye sonra gelir**, kendi normal doğuşuyla, her zamanki sandığı, ödülü, hak kuralları ve Müze parçalarıyla. Yalnızca sen haberdar edilirsin: hiçbir harita duymaz. Bir çağrıdan sonra `DV-1` 5 dakika boyunca, üçünden hiçbiri için yeniden çağrılamaz.
+- **Çağrıdan 60 saniye sonra gelir**, kendi normal doğuşuyla, her zamanki sandığı, ödülü, hak kuralları ve Müze parçalarıyla. Adlı parçaları kopyalanmaz: öldürme için tek set ([grupta ganimet](#group-loot)). Yalnızca sen haberdar edilirsin: hiçbir harita duymaz. Bir çağrıdan sonra `DV-1` 5 dakika boyunca, üçünden hiçbiri için yeniden çağrılamaz.
 - **Kimsenin dokunmadığı bir patron 10 dakika sonra gider ve çağrının bedeli iade edilir.** Vurulmuş olan, yaşadığı sürece kalır ve 24 saat sonra gider; o zaman bedel iade edilmez, başka bir mürettebat onu öldürürse de edilmez, çünkü çağrı kullanılmıştır.
 - **Bazı çağrılar reddedilir.** Patron dışarıdayken, ona ait bir çağrı sürerken ve dakika içinde kendiliğinden geri gelecekken: zaten gelecek bir patron için kimse ödeme yapmaz.
 
 | Patron | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Kredi | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Leviathan | 29.610 | 29.610 | 190 | 9 | 33.659.000 | 67.318 |
-| Drowned Flagship | 12.640 | 12.630 | 160 | 4 | 16.849.500 | 33.699 |
+| Drowned Flagship | 13.130 | 13.130 | 170 | 4 | 16.738.000 | 33.476 |
 | Listener | 51.660 | 51.650 | 220 | yok | 50.357.000 | 100.714 |
 
 ## Kayıp Keşif Ekibi {#the-lost-expedition}

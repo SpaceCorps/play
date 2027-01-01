@@ -950,7 +950,7 @@ Malmen till en sats beräknas för hela satsen, avrundad uppåt, och tas från R
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Soloportar**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 vid varje avklarning.
-- **Klandungeons**: 24, 16 och 16 vid en betald avklarning av etapp 1, 2 och 3.
+- **Klandungeons**: 24, 16, 16 och 16 per betald avklarning, i etappordning.
 - **Utomjordingar i klandungeons**: de släpper den med 2 gånger chanserna i tabellen ovan.
 - **Utomjordingar i klandungeons**: de släpper 2 åt gången i stället för 1.
 - **Tur och Resource Magnet Booster**: Ingen av dem ökar det. Det kan aldrig läggas ut på Auktionen.
@@ -969,7 +969,7 @@ Malmen till en sats beräknas för hela satsen, avrundad uppåt, och tas från R
 **Så får du det**
 
 - **Soloportar**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 vid varje avklarning.
-- **Klandungeons**: 10, 12 och 14 vid en betald avklarning av etapp 1, 2 och 3.
+- **Klandungeons**: 10, 12, 14 och 16 per betald avklarning, i etappordning.
 - **Tur och Resource Magnet Booster**: Ingen av dem ökar det. Det kan aldrig läggas ut på Auktionen.
 - **I övrigt**: säljs inte i butiken.
 

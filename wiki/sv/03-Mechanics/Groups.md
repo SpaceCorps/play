@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Grupper -->
 # Grupper {#groups}
 
@@ -39,7 +39,7 @@ Var och en får en del i proportion till sin **nivå**, oavsett koncern (kredite
 
 Nedskjutningens meddelande säger det: den som gjorde nedskjutningen får sin egen **BELÖNING**-rad med sin del, följd av ”Belöningarna delades med 2 gruppmedlemmar: din del är 40%”, och en kamrat som får betalt för en del läser ”*Utomjording* förintades av *pilot*; din grupps andel ger dig betalt” med beloppen. Meddelandena visas i Spelloggen.
 
-Det som stannar hos den som gjorde nedskjutningen, och bara hos den: **lastlådan** (byte och resurser; undantaget är en [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), vars byte är en privat låda åt varje kamrat som får en del), nedskjutningen i dennes statistik och ranking, nedskjutningsräkningen för wipepoäng och drönarnas erfarenhet. Nedskjutningar av andra piloter delas inte. Ännu ett undantag: när två eller fler piloter i en grupp skadade utomjordingen delas dess byte efter den skada de gjorde upp i en [personlig låda](/wiki/03-Mechanics/Cargo.md#personal-crates) för var och en av dem.
+Det som stannar hos den som gjorde nedskjutningen, och bara hos den: **lastlådan** (byte och resurser; undantaget är en [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), vars byte ligger i privata lådor, en åt varje kamrat som förtjänat en andel av det), nedskjutningen i dennes statistik och ranking, nedskjutningsräkningen för wipepoäng och drönarnas erfarenhet. Nedskjutningar av andra piloter delas inte. Ytterligare ett undantag: bytet från en utomjording som din grupp dödat **delas lika** mellan kamrater som förtjänat en andel genom skada, mottagen skada eller läkning (mottagen skada och läkning räknas bara tillsammans med minst 0,5 % av skadan), var och en i en [personlig låda](/wiki/03-Mechanics/Cargo.md#personal-crates). De namngivna delarna i [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) får var och en av dem i sin helhet.
 
 ## Dela uppdrag {#sharing-missions}
 

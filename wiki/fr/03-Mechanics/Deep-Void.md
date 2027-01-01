@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: e6459eda350fadba -->
+<!-- wiki-i18n source: 79e6fbc47b7d3d2f -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -86,14 +86,14 @@ La porte ouverte est un mécanisme qui emporte tous ceux qui sont près d’elle
 - **Le serveur décide.** Ce qu’aucune lumière ne montre n’est même pas envoyé à votre jeu, donc le noir est équitable en PvP.
 - **Un alien verrouillé hors de l’écran.** Si un alien que vous avez verrouillé est éclairé mais hors de l’écran, une flèche rouge au bord de l’écran le désigne, avec son nom et sa distance. Elle ne montre que ce que votre jeu a déjà : un alien qu’aucune lumière ne montre n’est toujours pas dessiné, et un verrouillage sur lui tombe toujours au bout de 3 secondes.
 - **Voler sans lumière.** Appuyez sur **0** (par défaut) pour éteindre votre lumière : les autres pilotes ne vous voient que lorsqu’une autre lumière tombe sur vous, et vous ne voyez que ce qui brille. Tirer rallume votre lumière pendant 5 secondes. Dans le noir sans votre lumière, votre Peur monte moitié plus vite.
-- **La carte est un brouillard.** `DV-1` compte 2 304 cases de 2 000 unités, noires jusqu’à ce que votre lumière les trouve ; ce que vous trouvez vous appartient pour toujours. La carte de la galaxie montre la part explorée (**Exploré 37 %**).
+- **La carte est un brouillard.** `DV-1` compte 2 304 cases de 2 000 unités, noires jusqu’à ce que votre lumière les trouve ; ce que vous trouvez vous appartient pour toujours. La carte de la galaxie montre la part explorée (**Exploré 37 %**). Une fois 90 % de la carte explorés, la grande carte marque chaque case que vous n’avez pas encore trouvée, les dernières en clair. Quelques cases du Graveyard sont de l’épave pleine, où aucun vaisseau ne peut entrer : quand il ne vous manque plus qu’elles, elles comptent comme explorées.
 
 ### Lumière et murs {#light-and-walls}
 
 - **Les murs arrêtent votre lumière.** Votre cône et votre halo ne traversent ni cristal, ni épaves, ni roche. Un alien, ou un vaisseau qui vole dans le noir, derrière un mur n’est pas éclairé pour vous : il n’est pas dessiné, n’a ni nom ni barre de vie, et vous ne pouvez pas le verrouiller. C’est ce qui fait des Hollows un vrai labyrinthe. À moins de 150 unités de votre vaisseau, rien n’est caché.
 - **Ce qui brille n’est jamais arrêté.** Un vaisseau dont la lumière est allumée brille pour lui-même (votre lumière vous trahit), et les Lanternes, Last Light et le Breach brillent par-dessus les murs : le Void est tenu dehors, quoi qu’il y ait entre les deux. Les fusées éclairantes, les Void Blooms et le leurre de l’Angler brillent aussi par-dessus les murs, mais ils ne montrent que ce qui s’y trouve.
 - **Le serveur décide.** Ce qu’un mur vous cache n’est pas du tout envoyé à votre jeu, donc un jeu modifié n’a rien à révéler.
-- **Les ordinateurs dessinent les ombres, pas les téléphones.** **Ombres des murs** (Paramètres, Graphismes) est activé par défaut sur un ordinateur et ne change que l’image. Les téléphones et le navigateur ne dessinent pas d’ombres ; le serveur cache la même chose pour eux.
+- **Les ordinateurs dessinent les ombres ; les téléphones, seulement avec les graphismes d’un ordinateur.** **Ombres des murs** (Paramètres, Graphismes) est activé par défaut et ne change que l’image. Les téléphones en graphismes **Mobile** (le réglage par défaut) et le navigateur ne dessinent pas d’ombres ; le serveur cache la même chose pour eux.
 - **Un mur qui n’est plus là n’arrête rien.** Quand du cristal est détruit à coups de tir (voir plus bas), votre lumière, vos tirs et votre route passent aussitôt par la brèche.
 
 ### Cristal destructible {#breakable-crystal}
@@ -223,6 +223,15 @@ The Drowned Flagship
 The Listener
 ```
 
+### Le butin en groupe {#group-loot}
+
+Les **pièces nommées** du Deep Void ne sont pas partagées. Ce sont Dark Matter Plate, Lurker Fang, Angler Lure, Leviathan Scale, Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard et Void Coordinates.
+
+- **Chaque pilote qui gagne une part les reçoit toutes.** Les pièces sont tirées une fois par victoire, et chacun de ces pilotes reçoit les mêmes. Pour le Leviathan, le Drowned Flagship et le Listener, et dès que deux pilotes ou plus ont gagné une part, elles se trouvent dans sa propre [caisse privée](/wiki/03-Mechanics/Cargo.md#private-boxes), que lui seul peut voir et ramasser. Celui qui est seul à avoir gagné une part sur une autre créature les trouve dans sa caisse ordinaire, sauf si le Journal de jeu dit qu’elles sont dans une caisse privée. Un groupe de cinq dont tous ont fait leur part reçoit cinq Flagship Log là où un pilote seul en reçoit un.
+- **Qui gagne une part** suit la même règle que partout : 3 % des dégâts ou, en groupe, 3 % des dégâts encaissés ou des soins avec au moins 0,5 % des dégâts ([caisses personnelles](/wiki/03-Mechanics/Cargo.md#personal-crates)).
+- **Le reste est un seul total.** Munitions, roquettes, Dark Matter, noyaux et tout le reste sont partagés : entre groupes et pilotes seuls comme le boss les paie, et à parts égales au sein d'un groupe.
+- **Un boss appelé ne copie rien.** Ses pièces forment un seul lot, partagé comme le reste.
+
 ### Le Leviathan {#the-leviathan}
 
 Un ver segmenté long d’environ **10 000 unités** rôde dans la **Silent Expanse**. Vous ne le voyez que là où une lumière tombe sur lui, et les yeux le long de son corps.
@@ -237,7 +246,7 @@ Un ver segmenté long d’environ **10 000 unités** rôde dans la **Silent Expa
 - **Il reste sur son terrain** de la Silent Expanse.
 - **Sous 60 %**, il s’enroule autour d’un groupe : brisez le segment lumineux pour ouvrir l’anneau. **Sous 30 %**, les Lanternes proches brûlent leur carburant cinq fois plus vite.
 - Près de lui, votre Peur monte d’un point de plus par seconde : un long combat est aussi une course contre le Monstre.
-- Il revient {{guide:vitals.respawn@The Leviathan}} après sa mort. Son coffre est tiré une seule fois et partagé entre les pilotes que sa mort paie.
+- Il revient {{guide:vitals.respawn@The Leviathan}} après sa mort. Son butin est tiré une fois : les pièces nommées vont à chaque pilote qui a gagné une part, le reste est partagé ([le butin en groupe](#group-loot)).
 
 ### Le Drowned Flagship {#the-drowned-flagship}
 
@@ -247,7 +256,7 @@ Le vaisseau amiral de l’expédition, pris par le Static, gît au cœur du **Gr
 - **De deux tiers à un tiers : Lights Out.** Toutes les {{guide:behaviour.ability:lightsout.everySeconds@The Drowned Flagship}} secondes, chaque pilote à moins de {{guide:behaviour.ability:lightsout.reach@The Drowned Flagship}} unités perd sa lumière pendant {{guide:behaviour.ability:lightsout.seconds@The Drowned Flagship}} secondes (tirer ne la rend pas), et les Lanternes et fusées éclairantes dans cette portée aussi (une Lanterne garde son carburant et revient). Les pilotes qui voient le vaisseau sont prévenus quelques secondes avant. Des Revenants se lèvent pour chasser les pilotes qu’il a plongés dans le noir. Last Light et le Breach ne s’éteignent jamais. Un pilote sans lumière n’est pas éclairé : un rival qui ne vous voyait que par votre propre lumière ne peut ni vous voir ni vous verrouiller, et vous ne voyez que ce qui brille.
 - **Sous un tiers : les brèches fuient.** Sa coque déchirée laisse sortir des Void Mites jusqu’à sa mort. Lights Out est terminé.
 - **Ce qu’il lève et laisse fuir ne compte pour rien.** Ses Revenants et ses Mites se comportent et blessent comme les autres, mais ne paient rien, ne lâchent rien et ne comptent pour aucune quête, aucun contrat ni aucun classement.
-- Il revient {{guide:vitals.respawn@The Drowned Flagship}} après sa mort, et son coffre va au pilote qui a infligé le plus de dégâts. Participer à sa destruction est l’étape 8 de l’Expédition perdue.
+- Il revient {{guide:vitals.respawn@The Drowned Flagship}} après sa mort. Son butin est tiré une fois : les pièces nommées vont à chaque pilote qui a gagné une part, le reste est partagé ([le butin en groupe](#group-loot)). Participer à sa destruction est l’étape 8 de l’Expédition perdue.
 
 ### Le Listener {#the-listener}
 
@@ -257,7 +266,7 @@ La source du Static : une immense oreille de cristal dans la **Throat**, derri�
 - **À {{guide:behaviour.ability:noise.stacks@The Listener}} de Bruit, il peut vous choisir.** Un pilote à la fois : un bref avertissement, puis un lourd rayon. Le rayon se rompt quand vous atteignez la vraie lumière, un lieu sûr ou un camouflage, mettez un mur entre vous et lui, sortez de sa portée ou volez dans le noir ; un pilote déjà dans le noir n’est pas choisi. Après un choix, il attend quelques secondes avant le suivant, et le pilote choisi repart de zéro.
 - **Le silence l’efface.** Voler dans le noir {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} secondes sans tirer efface votre Bruit. Un équipage fait du bruit chacun son tour.
 - Son corps est large : la portée de vos lasers se compte jusqu’à son bord, pas jusqu’à son centre.
-- Il revient {{guide:vitals.respawn@The Listener}} après sa mort. Son coffre est tiré une fois et partagé entre les pilotes que sa destruction paie ; une **Void Coordinates** s’y trouve. Participer à sa destruction est l’étape 10 de l’Expédition perdue, qui ouvre le portail vers [`DV-2`](#dv-2-event-horizon).
+- Il revient {{guide:vitals.respawn@The Listener}} après sa mort. Son butin est tiré une fois : les pièces nommées vont à chaque pilote qui a gagné une part, le reste est partagé ([le butin en groupe](#group-loot)). Des **Void Coordinates** figurent parmi les pièces. Participer à sa destruction est l’étape 10 de l’Expédition perdue, qui ouvre le portail vers [`DV-2`](#dv-2-event-horizon).
 
 ### La visite de l’essaim Dormant {#the-dormant-swarms-visit}
 
@@ -269,14 +278,14 @@ Quand vous connaissez un boss, vous pouvez le rappeler tant qu’il est mort, de
 
 - **Il faut le connaître.** Scannez le boss 5 fois (un Organic Scanner II compte double, donc 3 scans) ; le bloc **Le rappeler** de sa fiche liste alors ce qui manque encore. Vous devez voler sur `DV-1`, hors d’une zone sûre.
 - **Un seul prix dans tous les mondes.** Rien ne le multiplie : un pilote d’Alpha, de Beta ou de Gamma paie la même chose, depuis son hangar et sa bourse.
-- **Il arrive 60 secondes après l’appel**, par son apparition normale, avec son coffre, son gain, ses règles de revendication et ses pièces de Musée habituels. Vous seul en êtes informé : aucune carte ne l’entend. Après un appel, `DV-1` ne peut plus être appelé pendant 5 minutes, pour aucun des trois.
+- **Il arrive 60 secondes après l’appel**, par son apparition normale, avec son coffre, son gain, ses règles de revendication et ses pièces de Musée habituels. Ses pièces nommées ne sont pas copiées : un seul lot pour la victoire ([le butin en groupe](#group-loot)). Vous seul en êtes informé : aucune carte ne l’entend. Après un appel, `DV-1` ne peut plus être appelé pendant 5 minutes, pour aucun des trois.
 - **Un boss que personne ne touche repart au bout de 10 minutes et l’appel est remboursé.** Un boss touché reste tant qu’il vit et repart au bout de 24 heures, et l’appel n’est alors pas remboursé ; il ne l’est pas non plus si un autre équipage le tue, puisque l’appel a servi.
 - **Certains appels sont refusés.** Tant que le boss est sorti, tant qu’un appel le concernant est en cours, et quand il reviendrait de lui-même dans la minute : personne ne paie pour un boss qui arrivait de toute façon.
 
 | Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Crédits | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Leviathan | 29 610 | 29 610 | 190 | 9 | 33 659 000 | 67 318 |
-| Drowned Flagship | 12 640 | 12 630 | 160 | 4 | 16 849 500 | 33 699 |
+| Drowned Flagship | 13 130 | 13 130 | 170 | 4 | 16 738 000 | 33 476 |
 | Listener | 51 660 | 51 650 | 220 | aucune | 50 357 000 | 100 714 |
 
 ## L’Expédition perdue {#the-lost-expedition}

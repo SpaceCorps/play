@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: e6459eda350fadba -->
+<!-- wiki-i18n source: 79e6fbc47b7d3d2f -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -86,14 +86,14 @@ A nyitott kapu egy szerkezet, amely mindenkit visz, aki a közelében van, nem e
 - **A szerver dönt.** Amit semmilyen fény nem mutat, azt a játékod meg sem kapja, így a sötétség PvP-ben is igazságos.
 - **Befogott idegen a képernyőn kívül.** Ha egy általad befogott idegen meg van világítva, de a képernyőn kívül van, egy piros nyíl a képernyő szélén rámutat, a nevével és a távolságával. Csak azt mutatja, amit a játékod már amúgy is tud: azt az idegent, akit semmilyen fény nem mutat, továbbra sem rajzolja ki, és a befogása továbbra is 3 másodperc után megszűnik.
 - **Sötétben repülés.** Nyomd meg a **0** (alapértelmezés szerint)-t a fényed lekapcsolásához: a többi pilóta csak akkor lát, ha más fény esik rád, te pedig csak azt látod, ami világít. A lövés 5 másodpercre visszakapcsolja a fényedet. Sötétben, fény nélkül a Félelmed másfélszer olyan gyorsan nő.
-- **A térkép köd.** A `DV-1` 2 304 darab 2 000 egységes négyzetből áll, amelyek feketék, amíg a fényed meg nem találja őket; amit megtalálsz, az örökre a tiéd. A galaxistérkép megmutatja, mennyit derítettél fel (**Felderítve 37 %**).
+- **A térkép köd.** A `DV-1` 2 304 darab 2 000 egységes négyzetből áll, amelyek feketék, amíg a fényed meg nem találja őket; amit megtalálsz, az örökre a tiéd. A galaxistérkép megmutatja, mennyit derítettél fel (**Felderítve 37 %**). Ha a térkép 90 %-át felderítetted, a nagy térkép minden még meg nem talált négyzetet megjelöl, az utolsó néhányat fényesen. A Graveyard néhány négyzete tömör roncs, ahová egy hajó sem tud berepülni: ha már csak ezek hiányoznak, felderítettnek számítanak.
 
 ### Fény és falak {#light-and-walls}
 
 - **A falak megállítják a fényedet.** A kúpod és a fényudvarod nem megy át kristályon, roncson vagy sziklán. A fal mögötti idegen vagy sötéten repülő hajó nincs megvilágítva számodra: nem rajzolódik ki, nincs neve és életerősávja, és nem tudod befogni. Ettől lesznek a Hollows igazi labirintus. A hajódtól 150 egységen belül semmi sincs elrejtve.
 - **Amit világít, azt soha nem állítják meg.** A bekapcsolt fényű hajó önmagának világít (a fényed elárul), a Lámpások, a Last Light és a Breach pedig átvilágít a falakon: a Void kint marad, bármi áll is közöttük. A fényrakéták, a Void Bloomok és az Angler csalija szintén átvilágít a falakon, de csak azt mutatják meg, ami bennük áll.
 - **A szerver dönt.** Amit egy fal elrejt előled, azt egyáltalán nem küldi el a játékodnak, így a módosított kliensnek nincs mit felfednie.
-- **A számítógépek árnyékot rajzolnak, a telefonok nem.** A **Falak árnyéka** (Beállítások, Grafika) számítógépen alapból be van kapcsolva, és csak a képet változtatja. A telefonok és a böngésző nem rajzolnak árnyékot; a szerver ugyanazt elrejti előlük is.
+- **Az árnyékokat a számítógépek rajzolják, a telefonok csak számítógépes grafikával.** A **Falak árnyéka** (Beállítások, Grafika) alapból be van kapcsolva, és csak a képet változtatja. A **Telefon** grafikán (ez az alapértelmezett) futó telefonok és a böngésző nem rajzolnak árnyékot; a szerver ugyanazt elrejti előlük is.
 - **A hiányzó fal nem állít meg semmit.** Ha a kristályt szétlövik (lásd lent), a fényed, a lövéseid és az útvonalad azonnal átmegy a résen.
 
 ### Törhető kristály {#breakable-crystal}
@@ -223,6 +223,15 @@ The Drowned Flagship
 The Listener
 ```
 
+### Zsákmány csoportban {#group-loot}
+
+A Deep Void **nevesített alkatrészeit** nem osztják szét. Ezek: Dark Matter Plate, Lurker Fang, Angler Lure, Leviathan Scale, Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard és Void Coordinates.
+
+- **Minden részt szerző pilóta mindet megkapja.** Az alkatrészeket kilövésenként egyszer sorsolják, és minden ilyen pilóta ugyanazokat kapja. A Leviathannál, a Drowned Flagshipnél és a Listenernél, valamint mindig, ha két vagy több pilóta szerzett részt, a saját [privát ládájában](/wiki/03-Mechanics/Cargo.md#private-boxes) fekszenek, amelyet csak ő láthat és vehet fel. Aki egy másik lénynél egyedül szerzett részt, az a lény közönséges ládájában találja őket, hacsak a Játéknapló nem mondja, hogy privát ládában vannak. Egy ötfős csoport, amelyben mindenki kivette a részét, öt Flagship Logot kap ott, ahol egy magányos pilóta egyet.
+- **Hogy ki szerez részt**, az ugyanaz, mint mindenhol: a sebzés 3%-a, csoportban a felfogott sebzés vagy a gyógyítás 3%-a, a sebzés legalább 0,5%-ával együtt ([személyes ládák](/wiki/03-Mechanics/Cargo.md#personal-crates)).
+- **A többi egyetlen összeg.** A lőszert, rakétákat, Dark Mattert, magokat és minden mást felosztanak: csoportok és magányos pilóták között úgy, ahogy a boss fizeti őket, a csoporton belül egyenlően.
+- **A megidézett boss semmit sem másol.** Az alkatrészei egyetlen készletet alkotnak, amelyet a többivel együtt osztanak szét.
+
 ### A Leviathan {#the-leviathan}
 
 Egy nagyjából **10 000 egység** hosszú, ízelt féreg kóborol a **Silent Expanse**-ben. Csak ott látod, ahol fény esik rá, és a teste mentén ülő szemeket.
@@ -237,7 +246,7 @@ Egy nagyjából **10 000 egység** hosszú, ízelt féreg kóborol a **Silent Ex
 - **A saját területén marad** a Silent Expanse-ben.
 - **60 % alatt** egy csoport köré tekeredik: törd szét a világító szelvényt, hogy kinyisd a gyűrűt. **30 % alatt** a közelében lévő Lámpások ötször olyan gyorsan égetik el az üzemanyagukat.
 - A közelében a Félelmed másodpercenként eggyel többel nő, így egy hosszú harc egyben verseny a Szörny ellen.
-- {{guide:vitals.respawn@The Leviathan}} múlva tér vissza a halála után. A ládáját egyszer sorsolják ki, és megosztják azok között a pilóták között, akiknek a leölése fizet.
+- {{guide:vitals.respawn@The Leviathan}} múlva tér vissza a halála után. A zsákmányát egyszer sorsolják ki: a nevesített alkatrészeket minden részt szerző pilóta megkapja, a többit felosztják ([zsákmány csoportban](#group-loot)).
 
 ### A Drowned Flagship {#the-drowned-flagship}
 
@@ -247,7 +256,7 @@ Az expedíció zászlóshajója, amelyet a Static elfoglalt, a **Graveyard** sz�
 - **Kétharmadtól egyharmadig: Lights Out.** {{guide:behaviour.ability:lightsout.everySeconds@The Drowned Flagship}} másodpercenként minden {{guide:behaviour.ability:lightsout.reach@The Drowned Flagship}} egységen belüli pilóta {{guide:behaviour.ability:lightsout.seconds@The Drowned Flagship}} másodpercre elveszíti a fényét (a tüzelés nem hozza vissza), és ugyanígy az ebben a hatótávban lévő Lámpások és fényrakéták is (a Lámpás megtartja az üzemanyagát, és visszatér). A hajót látó pilótákat néhány másodperccel előbb figyelmeztetik. Revenantok kelnek fel, hogy levadásszák az elsötétített pilótákat. A Last Light és a Breach soha nem alszik ki. A fény nélküli pilóta nincs megvilágítva: a rivális, aki csak a saját fényed alapján látott, téged sem lát, és be sem tud fogni, te pedig csak azt látod, ami világít.
 - **Egyharmad alatt: a törések szivárognak.** A felszakadt hajótest Void Mite-okat enged ki, amíg meg nem hal. A Lights Out véget ért.
 - **Amit felkelt és kienged, az semmit sem számít.** A Revenantjai és Mite-jai úgy viselkednek és sebeznek, mint a többiek, de nem fizetnek, nem ejtenek semmit, és sem küldetésnek, sem szerződésnek, sem ranglistának nem számítanak.
-- {{guide:vitals.respawn@The Drowned Flagship}} múlva tér vissza a halála után, a ládája pedig ahhoz a pilótához kerül, aki a legtöbb sebzést okozta. A lelövésében való részvétel az Elveszett Expedíció 8. lépése.
+- {{guide:vitals.respawn@The Drowned Flagship}} múlva tér vissza a halála után. A zsákmányát egyszer sorsolják ki: a nevesített alkatrészeket minden részt szerző pilóta megkapja, a többit felosztják ([zsákmány csoportban](#group-loot)). A lelövésében való részvétel az Elveszett Expedíció 8. lépése.
 
 ### A Listener {#the-listener}
 
@@ -257,7 +266,7 @@ A Static forrása: egy hatalmas kristályfül a **Throat**-ban, az élő kristá
 - **{{guide:behaviour.ability:noise.stacks@The Listener}} Lármánál kiválaszthat.** Egyszerre egy pilótát: egy rövid jelzés, aztán egy nehéz sugár. A sugár megszakad, ha igazi fényt, biztonságos helyet vagy álcát érsz el, fal kerül közéd és közé, kirepülsz a hatótávjából, vagy sötéten repülsz; az már sötéten repülő pilótát nem választja ki. Egy választás után néhány másodpercet vár a következőig, a kiválasztott pilóta pedig nulláról kezdi újra.
 - **A csend törli.** {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} másodpercig sötéten repülni lövés nélkül törli a Lármádat. A legénység felváltva lármázik.
 - A teste széles: a lézereid hatótávját a széléig számítják, nem a közepéig.
-- {{guide:vitals.respawn@The Listener}} múlva tér vissza a halála után. A ládáját egyszer dobják, és elosztják azok közt a pilóták közt, akiknek a lelövése fizet; egy **Void Coordinates** van benne. A lelövésében való részvétel az Elveszett Expedíció 10. lépése, amely megnyitja a [`DV-2`](#dv-2-event-horizon) portálját.
+- {{guide:vitals.respawn@The Listener}} múlva tér vissza a halála után. A zsákmányát egyszer sorsolják ki: a nevesített alkatrészeket minden részt szerző pilóta megkapja, a többit felosztják ([zsákmány csoportban](#group-loot)). Az alkatrészek között egy **Void Coordinates** is van. A lelövésében való részvétel az Elveszett Expedíció 10. lépése, amely megnyitja a [`DV-2`](#dv-2-event-horizon) portálját.
 
 ### A Dormant-raj látogatása {#the-dormant-swarms-visit}
 
@@ -269,14 +278,14 @@ Ha ismersz egy főellenséget, visszahívhatod, amíg halott: a bejegyzéséből
 
 - **Ismerned kell.** Szkenneld a főellenséget 5 alkalommal (egy Organic Scanner II kétszer számít, tehát 3 szkennelés elég); a bejegyzés **Visszahívás** blokkja ezután felsorolja, mi hiányzik még. A `DV-1` térképen kell repülnöd, biztonságos zónán kívül.
 - **Minden világban egy ár.** Semmi sem szorozza: az Alpha, a Beta vagy a Gamma pilótája ugyanannyit fizet, a hangárjából és a pénztárcájából.
-- **A hívás után 60 másodperccel érkezik**, a saját megjelenésével, a szokásos ládájával, jutalmával, jogosultsági szabályaival és múzeumi alkatrészeivel. Csak te kapsz róla értesítést: egyetlen térkép sem értesül. Egy hívás után a `DV-1` 5 percig nem hívható újra, a három közül egyik sem.
+- **A hívás után 60 másodperccel érkezik**, a saját megjelenésével, a szokásos ládájával, jutalmával, jogosultsági szabályaival és múzeumi alkatrészeivel. A nevesített alkatrészeit nem másolják: egy készlet jár a kilövésért ([zsákmány csoportban](#group-loot)). Csak te kapsz róla értesítést: egyetlen térkép sem értesül. Egy hívás után a `DV-1` 5 percig nem hívható újra, a három közül egyik sem.
 - **Az a főellenség, amelyhez senki sem nyúl, 10 perc után elmegy, és a hívás ára visszajár.** Az, amelyet eltaláltak, addig marad, amíg él, és 24 óra után megy el; ilyenkor a hívás ára nem jár vissza, és akkor sem, ha másik legénység öli meg, hiszen a hívás megtörtént.
 - **Néhány hívást elutasítanak.** Amíg a főellenség kint van, amíg hívása folyamatban van, és ha magától is visszatérne a percen belül: senki sem fizet olyan főellenségért, amely úgyis jött volna.
 
 | Főellenség | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Kredit | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Leviathan | 29 610 | 29 610 | 190 | 9 | 33 659 000 | 67 318 |
-| Drowned Flagship | 12 640 | 12 630 | 160 | 4 | 16 849 500 | 33 699 |
+| Drowned Flagship | 13 130 | 13 130 | 170 | 4 | 16 738 000 | 33 476 |
 | Listener | 51 660 | 51 650 | 220 | nincs | 50 357 000 | 100 714 |
 
 ## Az Elveszett Expedíció {#the-lost-expedition}

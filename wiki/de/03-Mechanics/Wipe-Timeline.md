@@ -151,7 +151,7 @@ Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine 
 
 ## Was zurückgesetzt wird {#what-resets}
 
-* **Dein Rang der Saison.** Er wird mit deinem Platz in der Rangliste deines Konzerns in deinen Saisonverlauf geschrieben (Seite Saison › Fortschritt), und deine Rangpunkte beginnen wieder bei null ([frische Punkte](#fresh-points)).
+* **Dein Rang der Saison.** Er wird mit deinem Platz in der Rangliste deines Konzerns in der Welt, in der du gespielt hast, in deinen Saisonverlauf geschrieben (Seite Saison › Fortschritt), und deine Rangpunkte beginnen wieder bei null ([frische Punkte](#fresh-points)).
 * **Die Quellen der Wipe-Punkte**: die Alien-Abschüsse und die Einlösungen von Missionen und Dormant Knowledge, damit du sie wieder verdienen kannst ([Wipe-Punkte verdienen](#earning-wipe-points)). Deine Wipe-Punkte und deine Buffs bleiben.
 * **Alien-Abschüsse.** Sie zählen für den Wipe, in dem du bist, und deine Gesamtzahlen bleiben.
 * **Jeder Gegenstand, der nicht erhalten bleibt**: Ressourcen, Ersatzausrüstung, Platten, Cluster Chunks und der Rest. Ein Triebwerk oder Laser, den du aus einem Modul deines Skylab herausgenommen hast, ist Ersatz wie jeder andere; die Teile, die noch eingebaut sind, bleiben erhalten. Was der Wipe dir zuerst zurückgibt (siehe unten), ist ein Gegenstand wie jeder andere.
@@ -167,7 +167,7 @@ Die Schaltfläche **Inhalt einfrieren** auf dem Reiter Transport-Cache ist eine 
 
 ## Was du bekommst {#what-you-get}
 
-Der Rang, den du im Augenblick des Wipes hältst, zahlt dir **Wipe-Punkte**, **Premium-Tage** und einen Neustartfonds aus **Credits und Thulium**, der mit dem Rang wächst. Der Pilot mit den meisten PvE-Punkten des ganzen Servers, die Krone, bekommt obendrauf mehr. Die Tabelle steht auf [Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+Der Rang, den du im Augenblick des Wipes hältst, zahlt dir **Wipe-Punkte**, **Premium-Tage** und einen Neustartfonds aus **Credits und Thulium**, der mit dem Rang wächst. Der Pilot mit den meisten PvE-Punkten jeder Welt, ihre Krone, bekommt obendrauf mehr. Die Tabelle steht auf [Saisons und Belohnungen](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 Die obersten Ränge bekommen außerdem einen **Look** ([Saison-Looks](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ So funktionieren die Welten:
 
 Neben den Belohnungen deines Rangs baut dein Spiel dauerhafte Stärke auf, die kein Wipe dir nimmt. Alien-Abschüsse und abgeschlossene Missionen bringen **Wipe-Punkte (WP)**, die du für dauerhafte Buffs ausgibst, und die Quellen der Wipe-Punkte beginnen bei jedem Wipe von vorn, du kannst sie also in jeder Saison verdienen. Deine [Missionen](/wiki/03-Mechanics/Quests.md) selbst, erledigte wie laufende, bleiben erhalten: Jede lässt sich pro Pilot nur einmal erledigen, für immer, außer den Level-Missionen, die das Update 0.4.10 überarbeitet hat: 64 davon werden noch einmal angeboten ([Quests](/wiki/03-Mechanics/Quests.md#reworked-missions)). Nach einem Wipe kannst du die erledigten [wiederholen](/wiki/03-Mechanics/Quests.md#repeating-missions), für ihre volle Belohnung.
 
-**Clans und Ränge.** Der Wipe löst jeden Clan auf, mit seiner Flottenkasse, seinen Beiträgen, seinem Protokoll, seinen Verträgen, Punkten und Boni-Stufen, jede Saison ist also ein neues Rennen darum, einen Clan zu gründen und seine Boni zu füllen; die Credits, die ein Clan dir schon gezahlt hat, bleiben, ebenso dein Spendenkontingent ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Anführer und Stellvertreter: Zahlt die Flottenkasse aus, bevor der Countdown abläuft. Dein Rang der Saison kommt in deinen Verlauf, und deine Rangpunkte fangen neu an, jede Saison ist also ein neuer Aufstieg in der Rangliste deines Konzerns ([Ränge](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Clans und Ränge.** Der Wipe löst jeden Clan auf, mit seiner Flottenkasse, seinen Beiträgen, seinem Protokoll, seinen Verträgen, Punkten und Boni-Stufen, jede Saison ist also ein neues Rennen darum, einen Clan zu gründen und seine Boni zu füllen; die Credits, die ein Clan dir schon gezahlt hat, bleiben, ebenso dein Spendenkontingent ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Anführer und Stellvertreter: Zahlt die Flottenkasse aus, bevor der Countdown abläuft. Dein Rang der Saison kommt in deinen Verlauf, und deine Rangpunkte fangen neu an, jede Saison ist also ein neuer Aufstieg in der Rangliste deines Konzerns in deiner Welt ([Ränge](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### Der Shop für dauerhafte Buffs {#the-permanent-buff-store}
 Deine angesammelten WP kannst du für dauerhafte Buffs ausgeben, die für immer über alle Saisons hinweg erhalten bleiben. Diese Buffs stapeln sich und geben spürbare passive Boni:

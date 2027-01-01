@@ -151,7 +151,7 @@ Knappen **Frys innehållet** på fliken Transportförråd är en säkring för f
 
 ## Det som nollställs {#what-resets}
 
-* **Din grad för säsongen.** Den skrivs in i din säsongshistorik (sidan Säsong › Framsteg) med din plats på din koncerns lista, och dina rankingpoäng börjar om från noll ([färska poäng](#fresh-points)).
+* **Din grad för säsongen.** Den skrivs in i din säsongshistorik (sidan Säsong › Framsteg) med din plats på din koncerns lista i den värld du spelade i, och dina rankingpoäng börjar om från noll ([färska poäng](#fresh-points)).
 * **Källorna till wipepoäng**: nedskjutningar av utomjordingar och uthämtningarna för uppdrag och Dormant Knowledge, så att du kan tjäna dem igen ([Tjäna wipepoäng](#earning-wipe-points)). Dina wipepoäng och dina buffar finns kvar.
 * **Nedskjutningar av utomjordingar.** De räknas för den wipe du befinner dig i, och dina totalsiffror finns kvar.
 * **Varje föremål som inte behålls**: resurser, reservutrustning, plåtar, Cluster Chunks och resten. En motor eller laser som du har tagit ut ur en modul i din Skylab är reserv som all annan; de som fortfarande sitter i behålls. Det wipen först ger tillbaka till dig (se nedan) är ett föremål som alla andra.
@@ -167,7 +167,7 @@ Knappen **Frys innehållet** på fliken Transportförråd är en säkring för f
 
 ## Det du får {#what-you-get}
 
-Graden du har i wipens ögonblick ger dig **wipepoäng**, **Premium-dagar** och en nystartsfond i **krediter och Thulium** som växer med graden. Piloten med flest PvE-poäng på hela servern, kronan, får mer på toppen. Tabellen finns på [Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+Graden du har i wipens ögonblick ger dig **wipepoäng**, **Premium-dagar** och en nystartsfond i **krediter och Thulium** som växer med graden. Piloten med flest PvE-poäng i varje värld, dess krona, får mer på toppen. Tabellen finns på [Säsonger och belöningar](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 De högsta graderna får också ett **utseende** ([Säsongsutseenden](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Så fungerar världarna:
 
 Förutom belöningarna för din grad bygger ditt spelande upp permanent styrka som ingen wipe tar ifrån dig. Att besegra utomjordingar och slutföra uppdrag ger **wipepoäng (WP)**, som du spenderar på permanenta buffar, och källorna till wipepoäng börjar om vid varje wipe, så du kan tjäna dem varje säsong. Dina egna [uppdrag](/wiki/03-Mechanics/Quests.md), slutförda och pågående, följer med: varje uppdrag kan göras en gång per pilot, för alltid, utom de nivåuppdrag som uppdateringen 0.4.10 gjorde om: 64 av dem erbjuds en gång till ([Uppdrag](/wiki/03-Mechanics/Quests.md#reworked-missions)). Efter en wipe kan du [upprepa](/wiki/03-Mechanics/Quests.md#repeating-missions) de slutförda för deras fulla belöning.
 
-**Klaner och grader.** Wipen upplöser varje klan, med dess Flottans kassa, inlägg, logg, avtal, poäng och bonusnivåer, så varje säsong är ett nytt lopp om att grunda en klan och fylla dess bonusar; krediterna som en klan redan betalat ut till dig finns kvar, och det gör din donationsgräns också ([Klaner](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Ledare och vice ledare: betala ut Flottans kassa innan nedräkningen tar slut. Din grad för säsongen hamnar i din historik och dina rankingpoäng börjar om, så varje säsong är en ny klättring på din koncerns lista ([Grader](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Klaner och grader.** Wipen upplöser varje klan, med dess Flottans kassa, inlägg, logg, avtal, poäng och bonusnivåer, så varje säsong är ett nytt lopp om att grunda en klan och fylla dess bonusar; krediterna som en klan redan betalat ut till dig finns kvar, och det gör din donationsgräns också ([Klaner](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Ledare och vice ledare: betala ut Flottans kassa innan nedräkningen tar slut. Din grad för säsongen hamnar i din historik och dina rankingpoäng börjar om, så varje säsong är en ny klättring på din koncerns lista i din värld ([Grader](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### Butiken för permanenta buffar {#the-permanent-buff-store}
 Du kan spendera dina intjänade WP på permanenta buffar som följer med över alla säsonger för alltid. De här buffarna staplas och ger betydande passiva bonusar:

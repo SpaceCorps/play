@@ -950,7 +950,7 @@ Egy adag ércét az egész adagra számolják, felfelé kerekítve, és az adag 
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Szólókapuk**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 minden teljesítéskor.
-- **Klánkazamaták**: 24, 16 és 16 az 1., 2. és 3. szint fizetett teljesítésekor.
+- **Klánkazamaták**: 24, 16, 16 és 16 fizetett teljesítésenként, a szintek sorrendjében.
 - **Klánkazamaták idegenjei**: a fenti táblázat esélyeinek 2-szeresével ejtik el.
 - **Klánkazamaták idegenjei**: egyszerre 2 darabot ejtenek el belőle 1 helyett.
 - **Szerencse és a Resource Magnet Booster**: Egyik sem növeli. Soha nem tehető fel az Aukcióra.
@@ -969,7 +969,7 @@ Egy adag ércét az egész adagra számolják, felfelé kerekítve, és az adag 
 **Így szerezheted meg**
 
 - **Szólókapuk**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 minden teljesítéskor.
-- **Klánkazamaták**: 10, 12 és 14 az 1., 2. és 3. szint fizetett teljesítésekor.
+- **Klánkazamaták**: 10, 12, 14 és 16 fizetett teljesítésenként, a szintek sorrendjében.
 - **Szerencse és a Resource Magnet Booster**: Egyik sem növeli. Soha nem tehető fel az Aukcióra.
 - **Egyébként**: a Boltban nem kapható.
 

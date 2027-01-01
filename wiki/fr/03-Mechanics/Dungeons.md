@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Donjons -->
 # Donjons {#dungeons}
 
@@ -24,7 +24,7 @@ Un donjon n’est pas une [porte solo](/wiki/03-Mechanics/Solo-Gates.md). Une po
 - **Labyrinthes** : 8 ; l’un est tiré à l’ouverture d’un donjon
 - **Salle du boss** : S’ouvre quand 75 % des Crystalys et de leurs Twins sont détruits, arrondi à l’entier supérieur, et que chaque zone de butin est capturée
 - **Rassemblement** : 10 min pour se rassembler et lancer. Un donjon que personne ne lance se ferme, et son prix retourne à la banque du clan
-- **Limite de temps** : Étape 1: 95 min, Étape 2: 130 min, Étape 3: 165 min à partir du lancement. Si le temps s’écoule, le donjon échoue et la réussite ne paie rien
+- **Limite de temps** : Étape 1: 95 min, Étape 2: 130 min, Étape 3: 165 min, Donjon corrompu: 200 min à partir du lancement. Si le temps s’écoule, le donjon échoue et la réussite ne paie rien
 - **Laissée vide** : Un donjon où personne ne reste pendant 3 min échoue
 - **Après la chute du Seigneur de guerre** : Le donjon reste ouvert 2 min pour les pilotes à l’intérieur
 - **Retour** : Un pilote qui est parti ou a été détruit peut revenir aussi souvent qu’il le veut, avec au moins 20 s entre deux retours
@@ -72,6 +72,7 @@ Un donjon a une étape, et l’étape est sa difficulté. Une étape plus élev�
 | **Étape 1** | À partir du niveau 6 | ×1 | ×1 | ×1 | 500 000 |
 | **Étape 2** | À partir du niveau 7 | ×1,5 | ×1 | ×1,5 | 1 000 000 |
 | **Étape 3** | À partir du niveau 8 | ×2 | ×1 | ×2 | 2 000 000 |
+| **Donjon corrompu** | À partir du niveau 9 | ×2,5 | ×1 | ×4 | 4 000 000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@ Quatre sortes d’aliens gardent le labyrinthe. Ils attendent en meutes dans les
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Aliens, pour un groupe de 5 | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Total | 235 | 235 | 235 |
-| Pour ouvrir la salle du boss | 34 | 34 | 34 |
-| La vague d’une zone de butin | 12 × Dungeon Goombah et 1 × Dungeon Crystalys | 12 × Dungeon Goombah et 1 × Dungeon Crystalys | 12 × Dungeon Goombah et 1 × Dungeon Crystalys |
+| Aliens, pour un groupe de 5 | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Total | 235 | 235 | 235 | 235 |
+| Pour ouvrir la salle du boss | 34 | 34 | 34 | 34 |
+| La vague d’une zone de butin | 12 × Dungeon Goombah et 1 × Dungeon Crystalys | 12 × Dungeon Goombah et 1 × Dungeon Crystalys | 12 × Dungeon Goombah et 1 × Dungeon Crystalys | 12 × Dungeon Goombah et 1 × Dungeon Crystalys |
 
 - **La vague d’une zone de butin attend de la place** : Dès que 10 par pilote du groupe sont en vie, ou 70 en tout
 
@@ -115,19 +116,19 @@ Chaque sorte à tour de rôle. La coque et le bouclier sont les valeurs habituel
 - **Vole en meutes de** : 6
 - **Rapporte et lâche comme** : Goombah
 
-|  | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| Coque | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Bouclier | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Vitesse | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Portée des lasers | 800 | 800 | 800 |
-| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Gains et butin, multiples de l’original | ×1 | ×1,5 | ×2 |
-| Crédits par destruction | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium par destruction | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Expérience par destruction | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Honneur par destruction | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| Coque | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Bouclier | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Vitesse | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Portée des lasers | 800 | 800 | 800 | 800 |
+| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Gains et butin, multiples de l’original | ×1 | ×1,5 | ×2 | ×2,5 |
+| Crédits par destruction | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium par destruction | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Expérience par destruction | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Honneur par destruction | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@ Chaque sorte à tour de rôle. La coque et le bouclier sont les valeurs habituel
 - **Rapporte et lâche comme** : Pirate Boss
 - **Roquette** : Une roquette droite toutes les 5 s, portée de 1 100 unités
 
-|  | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| Coque | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Bouclier | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Dégâts de roquette | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Vitesse | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Portée des lasers | 700 | 700 | 700 |
-| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Gains et butin, multiples de l’original | ×1 | ×1,5 | ×2 |
-| Crédits par destruction | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium par destruction | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Expérience par destruction | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Honneur par destruction | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| Coque | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Bouclier | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Dégâts de roquette | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Vitesse | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Portée des lasers | 700 | 700 | 700 | 700 |
+| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Gains et butin, multiples de l’original | ×1 | ×1,5 | ×2 | ×2,5 |
+| Crédits par destruction | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium par destruction | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Expérience par destruction | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Honneur par destruction | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@ Chaque sorte à tour de rôle. La coque et le bouclier sont les valeurs habituel
 - **Vole en meutes de** : 2
 - **Rapporte et lâche comme** : Crystalys
 
-|  | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| Coque | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Bouclier | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Vitesse | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Portée des lasers | 900 | 900 | 900 |
-| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Gains et butin, multiples de l’original | ×1 | ×1,5 | ×2 |
-| Crédits par destruction | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium par destruction | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Expérience par destruction | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Honneur par destruction | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| Coque | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Bouclier | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Vitesse | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Portée des lasers | 900 | 900 | 900 | 900 |
+| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Gains et butin, multiples de l’original | ×1 | ×1,5 | ×2 | ×2,5 |
+| Crédits par destruction | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium par destruction | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Expérience par destruction | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Honneur par destruction | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@ Chaque sorte à tour de rôle. La coque et le bouclier sont les valeurs habituel
 - **Vole en meutes de** : 1
 - **Rapporte et lâche comme** : Crystalys
 
-|  | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| Coque | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Bouclier | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Vitesse | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Portée des lasers | 900 | 900 | 900 |
-| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Gains et butin, multiples de l’original | ×2 | ×3 | ×4 |
-| Crédits par destruction | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium par destruction | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Expérience par destruction | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Honneur par destruction | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| Coque | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Bouclier | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Vitesse | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Portée des lasers | 900 | 900 | 900 | 900 |
+| Rayon d’aggro | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Gains et butin, multiples de l’original | ×2 | ×3 | ×4 | ×5 |
+| Crédits par destruction | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium par destruction | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Expérience par destruction | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Honneur par destruction | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@ Le Seigneur de guerre attend dans la salle au bout du labyrinthe, et c’est sa 
 - **Ressemble à** : Crystalys, 3 fois plus grand
 - **Recharge du bouclier** : 3 000 par seconde, après 15 s sans dégâts
 
-|  | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| Coque | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Bouclier | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} sur chacun de 2 pilotes | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} sur chacun de 2 pilotes |
-| Vitesse | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Portée des lasers | 1 100 | 1 100 | 1 100 |
+|  | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| Coque | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Bouclier | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Dégâts des lasers (une salve par seconde) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} sur chacun de 2 pilotes | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} sur chacun de 2 pilotes | {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} sur chacun de 2 pilotes |
+| Vitesse | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Portée des lasers | 1 100 | 1 100 | 1 100 | 1 100 |
 
 La coque et le bouclier ci-dessus valent pour un groupe de 5. Ils croissent avec le groupe : ce sont la coque et le bouclier du Seigneur de guerre réunis, selon le nombre de pilotes du groupe au lancement du donjon.
 
-| Pilotes dans le groupe | Étape 1 | Étape 2 | Étape 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Pilotes dans le groupe | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@ La fenêtre Donjon de clan compte combien d’entre eux il reste à détruire po
 | **Renfort d’essaim** | 2 s | Jusqu’à 1 min | 3 min | – | – |
 | **Zone du Chaos** | 2 s | 15 s | 2 min | 900 | – |
 | **Lance fantôme** | 1,5 s | 1 s | 2 min | – | – |
-| **Donut de radiation** | 1 s | Jusqu’à 8,5 s | 75 s | 2 150 | – |
+| **Donut de radiation** | 1 s | Jusqu’à 10 s | 75 s | 2 150 | – |
 
-| Compétence | Étape 1 | Étape 2 | Étape 3 |
-| :--- | :--- | :--- | :--- |
-| **Aura de vol de vie** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} par seconde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} par seconde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} par seconde |
-| **Chute de météores** | 6 météores par salve, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} chacun | 8 météores par salve, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} chacun | 10 météores par salve, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} chacun |
-| **Focus sur le plus recherché** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s |
-| **Salve de roquettes** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s |
-| **Absorption de bouclier** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} de bouclier par seconde | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} de bouclier par seconde | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} de bouclier par seconde |
-| **Renfort d’essaim** | 12 Goombahs | 18 Goombahs | 24 Goombahs |
-| **Zone du Chaos** | Les pilotes dans l’anneau ne peuvent pas attaquer | Les pilotes dans l’anneau ne peuvent pas attaquer | Les pilotes dans l’anneau ne peuvent pas attaquer |
-| **Lance fantôme** | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde |
-| **Donut de radiation** | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 2 s et prend 8 % de la coque d’un pilote par seconde | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 3 s et prend 8 % de la coque d’un pilote par seconde | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 4,5 s et prend 8 % de la coque d’un pilote par seconde |
+| Compétence | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aura de vol de vie** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} par seconde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} par seconde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} par seconde | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} par seconde |
+| **Chute de météores** | 6 météores par salve, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} chacun | 8 météores par salve, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} chacun | 10 météores par salve, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} chacun | 12 météores par salve, {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} chacun |
+| **Focus sur le plus recherché** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} par tir supplémentaire sur le pilote ayant infligé le plus de dégâts, un toutes les 1 s |
+| **Salve de roquettes** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} par roquette sur chaque pilote, une toutes les 15 s |
+| **Absorption de bouclier** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} de bouclier par seconde | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} de bouclier par seconde | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} de bouclier par seconde | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} de bouclier par seconde |
+| **Renfort d’essaim** | 12 Goombahs | 18 Goombahs | 24 Goombahs | 30 Goombahs |
+| **Zone du Chaos** | Les pilotes dans l’anneau ne peuvent pas attaquer | Les pilotes dans l’anneau ne peuvent pas attaquer | Les pilotes dans l’anneau ne peuvent pas attaquer | Les pilotes dans l’anneau ne peuvent pas attaquer |
+| **Lance fantôme** | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde | 3 illusions ; chacune tire 50 % de la salve du Seigneur de guerre et, tant qu’elle vit, soigne le Seigneur de guerre de 50 000 de coque et de 50 000 de bouclier par seconde |
+| **Donut de radiation** | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 2 s et prend 8 % de la coque d’un pilote par seconde | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 3 s et prend 8 % de la coque d’un pilote par seconde | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 4,5 s et prend 8 % de la coque d’un pilote par seconde | 3 anneaux, allumés l’un après l’autre ; chacun brûle pendant 6 s et prend 8 % de la coque d’un pilote par seconde |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Les cartes sont tirées une à une dans la réserve ci-dessous. La chance est ce
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Carte | Étape 1 | Étape 2 | Étape 3 | Chance | Revient à |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4 000 | 6 000 | 10 000 | 23,9 % | Chaque pilote payé |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13,65 % | Chaque pilote payé |
-| Velkonite | 200 | 300 | 500 | 13,65 % | Chaque pilote payé |
-| Orvium | 200 | 300 | 500 | 13,65 % | Chaque pilote payé |
-| Ultra Core | 5 000 | 7 500 | 12 500 | 11,4 % | Chaque pilote payé |
-| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 9,1 % | Chaque pilote payé |
-| Dark Matter | 10 | 16 | 24 | 9,1 % | Chaque pilote payé |
-| Dark Matter Plate | 4 | 6 | 8 | 4,55 % | Chaque pilote payé |
-| Starfire-III | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Helios Beam | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Engine III | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Adaptive Core III | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Heavy Shield Core | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Momentum Thruster IV | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Impulse Thruster IV | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Hull Plating II | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Hull Plating III | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Damage Amp IV | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Crit Amp IV | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Penetration Amp IV | – | – | 1 | 0,07 % | Chaque pilote payé |
-| Capacity Shield Cell IV | – | – | 1 | 0,08 % | Chaque pilote payé |
-| Absorption Shield Cell IV | – | – | 1 | 0,08 % | Chaque pilote payé |
+| Carte | Étape 1 | Étape 2 | Étape 3 | Donjon corrompu | Chance | Revient à |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4 000 | 6 000 | 10 000 | 10 000 | 23,9 % | Chaque pilote payé |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13,65 % | Chaque pilote payé |
+| Velkonite | 200 | 300 | 500 | 500 | 13,65 % | Chaque pilote payé |
+| Orvium | 200 | 300 | 500 | 500 | 13,65 % | Chaque pilote payé |
+| Ultra Core | 5 000 | 7 500 | 12 500 | 12 500 | 11,4 % | Chaque pilote payé |
+| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 7 500 | 9,1 % | Chaque pilote payé |
+| Dark Matter | 10 | 16 | 24 | 24 | 9,1 % | Chaque pilote payé |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4,55 % | Chaque pilote payé |
+| Starfire-III | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Helios Beam | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Engine III | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Adaptive Core III | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Heavy Shield Core | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Momentum Thruster IV | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Impulse Thruster IV | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Hull Plating II | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Hull Plating III | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Damage Amp IV | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Crit Amp IV | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Penetration Amp IV | – | – | 1 | 1 | 0,07 % | Chaque pilote payé |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0,08 % | Chaque pilote payé |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0,08 % | Chaque pilote payé |
 
 - **Équipement** : Les cartes à un seul exemplaire sont de l’équipement : ensemble 1 % des cartes
 
@@ -370,6 +371,7 @@ Les **Orvium Reinforced Plates** et les **Echo Shards** et **Lattice Shards** de
 | **Étape 1** | 25 000 | 600 000 | 5 000 000 | 8 000 | 4 000 | 5 | 24 | 10 | 850 |
 | **Étape 2** | 50 000 | 1 500 000 | 10 000 000 | 18 000 | 9 000 | 10 | 16 | 12 | 2 000 |
 | **Étape 3** | 100 000 | 2 400 000 | 17 500 000 | 30 000 | 15 000 | 15 | 16 | 14 | 3 400 |
+| **Donjon corrompu** | 200 000 | 3 300 000 | 25 000 000 | 42 000 | 21 000 | 20 | 16 | 16 | 5 300 |
 
 - **Heartshards** : 1 à la première réussite payée de chaque étape d’une saison, et 5 % de chances d’en obtenir un de plus à chaque réussite payée.
 
@@ -398,8 +400,8 @@ Ce qu’un pilote peut toucher pour les réussites en un jour, et dans la meille
 
 | Paie de chaque pilote | Honneur | Expérience | Crédits | Thulium | Munitions x4 | Orvium Reinforced Plates | Echo Shards | Lattice Shards | Points de classement PvE |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Un jour, chaque étape une fois | 175 000 | 4 500 000 | 32 500 000 | 56 000 | 28 000 | 30 | 56 | 36 | 6 250 |
-| La meilleure semaine : 7 × Étape 3 et 7 × Étape 2 | 1 050 000 | 27 300 000 | 192 500 000 | 336 000 | 168 000 | 175 | 224 | 182 | 37 800 |
+| Un jour, chaque étape une fois | 375 000 | 7 800 000 | 57 500 000 | 98 000 | 49 000 | 50 | 72 | 52 | 11 550 |
+| La meilleure semaine : 7 × Donjon corrompu et 7 × Étape 3 | 2 100 000 | 39 900 000 | 297 500 000 | 504 000 | 252 000 | 245 | 224 | 210 | 60 900 |
 
 L’expérience et l’honneur d’une étape terminée et payée comptent pour vos points de classement PvE : un point pour chaque tranche de 1 000 d’expérience et un pour chaque tranche de 100 d’honneur.
 
@@ -411,10 +413,10 @@ Chaque alien d’un donjon paie en tombant, et lâche du butin, comme l’alien 
 
 - **Qui est payé.** Les pilotes qui ont blessé l’alien, selon les dégâts infligés, comme pour les aliens des essaims : un pilote ou un groupe qui l’a seulement effleuré ne reçoit rien, un groupe est payé comme un seul, et dans un groupe les membres proches de l’épave qui ont tiré récemment se partagent la paie selon leur niveau. Un pilote qui n’a infligé aucun dégât à l’alien ne reçoit rien pour lui, même s’il volait tout près, et un alien qu’aucun pilote n’a blessé ne paie personne. Celui qui est parti ou qui n’est pas resté assez longtemps ne reçoit rien pour les aliens, et les autres ont sa part. Celui qui a déjà été payé pour l’étape aujourd’hui ou qui a eu toutes les réussites payées de la semaine est payé aussi pour les aliens, au taux de l’original (voir **Les limites**), et cela n’enlève rien aux pilotes que les règles ci-dessus paient. Une destruction ne demande pas la part au combat, car avoir blessé l’alien en est la part. Si le membre d’un groupe qui a infligé le plus de dégâts a été détruit ou n’est plus sur la carte, les membres proches de l’épave qui ont tiré récemment se partagent la paie sans lui.
 - **Ce qui est payé.** Crédits, Thulium, expérience et honneur, une fois par destruction. La paie est celle de l’original en Alpha, dans tous les mondes : un donjon n’a pas de multiplicateur de monde. Vos boosters, formation et les bonus de votre clan comptent comme pour toute destruction, et l’expérience compte pour vos [points PvE](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) comme celle de la réussite.
-- **Le butin.** Il est tiré avec les chances de l’original, sauf l’Echo Shard, deux fois plus probable et lâché par deux, puis chaque quantité est multipliée par le rapport (une fraction d’unité est une chance d’en avoir une de plus). Il tombe dans une caisse sur l’épave, d’abord pour le pilote qui a infligé le plus de dégâts et son clan, puis pour n’importe qui sur la carte, et ensuite il disparaît. Si le [groupe](/wiki/03-Mechanics/Groups.md) du pilote qui a infligé le plus de dégâts compte au moins deux pilotes qui ont endommagé l’alien et volent encore dans le donjon, le butin est plutôt réparti en [caisses personnelles](/wiki/03-Mechanics/Cargo.md#personal-crates), une pour chacun selon les dégâts infligés, chacune d’abord à son pilote seul, puis à n’importe qui sur la carte. Un coéquipier du groupe qui n’a infligé aucun dégât, qui est parti ou qui n’est pas resté assez longtemps n’a pas de caisse, pas plus qu’un pilote que retient la limite du jour ou de la semaine quand un pilote que les règles ci-dessus paient a aussi blessé l’alien (voir **Les limites**). Les autres groupes et les pilotes qui volent seuls sont payés pour leur part et n’ont pas de caisse sur ce butin. La carte ne tient qu’un certain nombre de caisses à la fois : ramassez-les au fil du combat, et ce qui reste sur la carte à la fermeture du donjon part avec lui. Contrairement aux objets de la réussite, ce sont des butins ordinaires d’alien : on peut les [vendre aux Enchères](/wiki/03-Mechanics/Auction.md#marketable-items) quand l’objet est vendable.
+- **Le butin.** Il est tiré avec les chances de l’original, sauf l’Echo Shard, deux fois plus probable et lâché par deux, puis chaque quantité est multipliée par le rapport (une fraction d’unité est une chance d’en avoir une de plus). Il tombe dans une caisse sur l’épave, d’abord pour le pilote qui a infligé le plus de dégâts et son clan, puis pour n’importe qui sur la carte, et ensuite il disparaît. Si le [groupe](/wiki/03-Mechanics/Groups.md) du pilote ayant infligé le plus de dégâts compte au moins deux pilotes qui ont [gagné une part](/wiki/03-Mechanics/Cargo.md#personal-crates) et peuvent la recevoir, le butin est partagé à parts égales en [caisses personnelles](/wiki/03-Mechanics/Cargo.md#personal-crates), une pour chacun, d'abord réservée à son pilote, puis ouverte à tous sur la carte. Un membre du groupe qui n'a pas gagné de part ou n'est pas à l'intérieur depuis assez longtemps n'a pas de caisse, pas plus qu'un pilote retenu par la limite du jour ou de la semaine quand un pilote payé selon les règles ci-dessus a aussi touché l'alien (voir **Les limites**). Les autres groupes et les pilotes qui volent seuls sont payés pour leur part et n’ont pas de caisse sur ce butin. La carte ne tient qu’un certain nombre de caisses à la fois : ramassez-les au fil du combat, et ce qui reste sur la carte à la fermeture du donjon part avec lui. Contrairement aux objets de la réussite, ce sont des butins ordinaires d’alien : on peut les [vendre aux Enchères](/wiki/03-Mechanics/Auction.md#marketable-items) quand l’objet est vendable.
 - **Ce qui ne paie pas.** Le Seigneur de guerre ne paie pas de destruction, seulement la réussite. Les Goombahs qu’il appelle ne paient rien, car l’appel revient tant que le combat dure. Elles comptent quand même pour les [missions](/wiki/03-Mechanics/Quests.md#where-it-counts), comme n’importe quel Dungeon Goombah.
 - **Pas une destruction du jeu.** Une destruction dans un donjon ne compte ni pour les succès, ni pour les compteurs de destructions, ni pour les points de réinitialisation, ni pour les points PvE d’une destruction, ni pour les drones ou les P.E.T.s. Pour les quêtes, elle ne compte que dans deux cas ([Où cela compte](/wiki/03-Mechanics/Quests.md#where-it-counts)) : pour une étape qui demande les aliens propres au donjon, comme des Dungeon Goombahs, et pour une étape d’élimination qui ne nomme aucun secteur, où un Dungeon Goombah compte comme un Goombah et un Dungeon Crystalys ou son Twin comme un Crystalys.
-- **Les limites.** Les limites du jour et de la semaine ci-dessus retiennent **la réussite** et le taux propre du donjon pour ses aliens, mais pas la paie des aliens. Un pilote déjà payé pour l’étape aujourd’hui, ou qui a eu toutes les réussites payées de la semaine, est quand même payé pour chaque alien qu’il blesse ce que paie l’original : sans rapport de coque et de bouclier (le Twin et les aliens des étapes suivantes sont plus résistants que leurs originaux, ils paient donc moins à ce pilote qu’aux autres), sans bonus d’Echo Shard et sans multiplicateur de monde, comme pour tout le monde ici. Sa part est sa part de tous les dégâts infligés par lui et par les pilotes que les règles ci-dessus paient : un cinquième des dégâts est un cinquième de la paie de l’original et, comme partout, une part inférieure à un vingtième ne vaut rien. Elle s’ajoute à ce que touchent les autres pilotes, dont la part ne change pas. Quand seuls de tels pilotes ont blessé l’alien, ils se partagent toute sa paie selon les dégâts, et son butin tombe comme celui de tout alien ici : la caisse du pilote qui a infligé le plus de dégâts ou, dans son groupe, une caisse personnelle pour chaque pilote qui l’a blessé ; quand un pilote que les règles ci-dessus paient l’a blessé aussi, le butin est à lui et la paie seule est à eux. Un donjon qui n’est pas réussi paie ses destructions comme ci-dessus, et rien pour la réussite.
+- **Les limites.** Les limites du jour et de la semaine ci-dessus retiennent **la réussite** et le taux propre du donjon pour ses aliens, mais pas la paie des aliens. Un pilote déjà payé pour l’étape aujourd’hui, ou qui a eu toutes les réussites payées de la semaine, est quand même payé pour chaque alien qu’il blesse ce que paie l’original : sans rapport de coque et de bouclier (le Twin et les aliens des étapes suivantes sont plus résistants que leurs originaux, ils paient donc moins à ce pilote qu’aux autres), sans bonus d’Echo Shard et sans multiplicateur de monde, comme pour tout le monde ici. Sa part est sa part de tous les dégâts infligés par lui et par les pilotes que les règles ci-dessus paient : un cinquième des dégâts est un cinquième de la paie de l’original et, comme partout, une part inférieure à un vingtième ne vaut rien. Elle s’ajoute à ce que touchent les autres pilotes, dont la part ne change pas. Quand seuls de tels pilotes ont blessé l’alien, ils se partagent toute sa paie selon les dégâts, et son butin tombe comme celui de tout alien ici : la caisse du pilote qui a infligé le plus de dégâts ou, dans son groupe, une caisse personnelle pour chaque pilote qui [a gagné une part](/wiki/03-Mechanics/Cargo.md#personal-crates) ; quand un pilote que les règles ci-dessus paient l’a blessé aussi, le butin est à lui et la paie seule est à eux. Un donjon qui n’est pas réussi paie ses destructions comme ci-dessus, et rien pour la réussite.
 
 ## La récompense de la banque du clan {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ La banque du clan est payée aussi, en crédits et non en Thulium, la première 
 | **Étape 1** | 10 000 000 |
 | **Étape 2** | 20 000 000 |
 | **Étape 3** | 30 000 000 |
+| **Donjon corrompu** | 40 000 000 |
 
 - **Ancienneté du clan** : Au moins 3 j
 - **Pilotes payés** : Au moins 3 dans le donjon

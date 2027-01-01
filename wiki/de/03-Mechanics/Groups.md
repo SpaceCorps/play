@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Gruppen -->
 # Gruppen {#groups}
 
@@ -39,7 +39,7 @@ Jeder bekommt einen Anteil im Verhältnis zu seinem **Level**, egal welcher Konz
 
 Die Meldung zum Abschuss sagt das: Die eigene **BELOHNUNG**-Zeile des Schützen zeigt seinen Anteil, gefolgt von „Belohnungen mit 2 Gruppenmitgliedern geteilt: dein Anteil beträgt 40%“, und ein Mitglied, dem ein Anteil ausgezahlt wird, liest „*Alien* wurde von *Pilot* zerstört; der Anteil deiner Gruppe zahlt sich aus“ mit den Beträgen. Die Meldungen erscheinen im Spielprotokoll.
 
-Was allein beim Schützen bleibt: die **Frachtkiste** (Beute und Ressourcen; die Ausnahme ist ein [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), dessen Beute für jedes Mitglied, das einen Anteil bekommt, eine private Kiste ist), der Abschuss in seiner Statistik und Rangliste, die Abschusszahl für die Wipe-Punkte und die Erfahrung der Drohnen. Abschüsse anderer Piloten werden nicht geteilt. Eine weitere Ausnahme: Haben zwei oder mehr Piloten einer Gruppe den Alien beschädigt, wird seine Beute nach dem verursachten Schaden in eine [persönliche Kiste](/wiki/03-Mechanics/Cargo.md#personal-crates) für jeden von ihnen aufgeteilt.
+Was allein beim Schützen bleibt: die **Frachtkiste** (Beute und Ressourcen; die Ausnahme ist ein [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), dessen Beute in privaten Kisten liegt, je eine für jedes Mitglied, das sich einen Anteil daran verdient hat), der Abschuss in seiner Statistik und Rangliste, die Abschusszahl für die Wipe-Punkte und die Erfahrung der Drohnen. Abschüsse anderer Piloten werden nicht geteilt. Eine weitere Ausnahme: Die Beute eines Aliens, das deine Gruppe erledigt hat, wird **zu gleichen Teilen** unter den Mitgliedern aufgeteilt, die sich durch Schaden, Einstecken oder Heilen einen Anteil verdient haben (Einstecken und Heilen zählen nur zusammen mit mindestens 0,5 % des Schadens), jeweils in einer [persönlichen Kiste](/wiki/03-Mechanics/Cargo.md#personal-crates). Die benannten Teile der [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) bekommt jeder von ihnen vollständig.
 
 ## Missionen teilen {#sharing-missions}
 

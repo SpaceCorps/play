@@ -37,7 +37,7 @@ Each gets a part in proportion to their **level**, whatever their company (the c
 
 The kill's notice says so: the killer's own **REWARDS** line shows their part, followed by "Rewards shared with 2 group mates: your part is 40%", and a mate who is paid a part reads "*Alien* was destroyed by *pilot*; your group's share pays you" with the amounts. The notices show in the Game Log.
 
-What stays the killer's alone: the **cargo crate** (loot and resources; a [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) is the exception, whose loot is a private box for every mate who is paid a part), the kill in their statistics and ranking, the Wipe Point kill count and the drones' experience. Kills of other pilots are not shared. One more exception: when two or more pilots of a group damaged the alien, its loot is cut into a [personal crate](/wiki/03-Mechanics/Cargo.md#personal-crates) for each of them by the damage they dealt.
+What stays the killer's alone: the **cargo crate** (loot and resources; a [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot) is the exception, whose loot lies in private boxes, one for each mate who earned a share of it), the kill in their statistics and ranking, the Wipe Point kill count and the drones' experience. Kills of other pilots are not shared. One more exception: the loot of an alien your group killed is **split equally** among the mates who earned a share of it, by damage, by soaking damage or by healing (soaking and healing count only with at least 0.5% of the damage as well), each in a [personal crate](/wiki/03-Mechanics/Cargo.md#personal-crates). The named parts of the [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) are given to each of them in full.
 
 ## Sharing Missions
 

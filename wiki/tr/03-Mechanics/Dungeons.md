@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Zindanlar -->
 # Zindanlar {#dungeons}
 
@@ -24,7 +24,7 @@ Zindan, bir [solo geçit](/wiki/03-Mechanics/Solo-Gates.md) değildir. Solo geç
 - **Labirentler**: 8; zindan açılırken biri seçilir
 - **Patron odası**: Crystalys’lerin ve Twin’lerin %75 kadarı yok edilip (yukarı yuvarlanır) her ganimet bölgesi ele geçirilince açılır
 - **Toplanma**: Toplanıp başlamak için 10 dk. Kimsenin başlatmadığı bir zindan kapanır ve bedeli klan bankasına geri döner
-- **Süre sınırı**: Başlangıçtan itibaren Aşama 1: 95 dk, Aşama 2: 130 dk, Aşama 3: 165 dk. Süre dolarsa zindan başarısız olur ve tamamlama hiçbir şey ödemez
+- **Süre sınırı**: Başlangıçtan itibaren Aşama 1: 95 dk, Aşama 2: 130 dk, Aşama 3: 165 dk, Yozlaşmış Zindan: 200 dk. Süre dolarsa zindan başarısız olur ve tamamlama hiçbir şey ödemez
 - **Boş bırakılırsa**: 3 dk boyunca içinde kimse olmayan bir zindan başarısız olur
 - **Savaş Lordu düştükten sonra**: Zindan, içerideki pilotlar için 2 dk açık kalır
 - **Geri dönüş**: Ayrılan ya da yok edilen bir pilot, iki dönüş arasında en az 20 sn olması koşuluyla istediği kadar geri uçabilir
@@ -72,6 +72,7 @@ Bir zindanın bir aşaması vardır ve aşama onun zorluğudur. Daha yüksek bir
 | **Aşama 1** | 6. seviyeden itibaren | ×1 | ×1 | ×1 | 500.000 |
 | **Aşama 2** | 7. seviyeden itibaren | ×1,5 | ×1 | ×1,5 | 1.000.000 |
 | **Aşama 3** | 8. seviyeden itibaren | ×2 | ×1 | ×2 | 2.000.000 |
+| **Yozlaşmış Zindan** | 9. seviyeden itibaren | ×2,5 | ×1 | ×4 | 4.000.000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@ Labirenti dört tür uzaylı korur. Koridorlarda sürüler halinde beklerler, as
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Uzaylılar, 5 kişilik bir grup için | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Toplam | 235 | 235 | 235 |
-| Patron odasını açmak için | 34 | 34 | 34 |
-| Bir ganimet bölgesinin dalgası | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys |
+| Uzaylılar, 5 kişilik bir grup için | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Toplam | 235 | 235 | 235 | 235 |
+| Patron odasını açmak için | 34 | 34 | 34 | 34 |
+| Bir ganimet bölgesinin dalgası | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys | 12 × Dungeon Goombah ve 1 × Dungeon Crystalys |
 
 - **Bir ganimet bölgesinin dalgası yer için bekler**: Grubun her pilotu için 10, ya da toplamda 70 uzaylı hayattayken
 
@@ -115,19 +116,19 @@ Her tür sırayla. Gövde ve kalkan, olağan değerlerin sütundaki aşamanın �
 - **Sürü büyüklüğü**: 6
 - **Ödülü ve ganimeti şunun gibi**: Goombah
 
-|  | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| Gövde | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Kalkan | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Hız | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Lazer menzili | 800 | 800 | 800 |
-| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Ödül ve ganimet, orijinalin katı | ×1 | ×1,5 | ×2 |
-| Yok etme başına Kredi | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Yok etme başına Thulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Yok etme başına Deneyim | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Yok etme başına Onur | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| Gövde | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Kalkan | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Hız | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Lazer menzili | 800 | 800 | 800 | 800 |
+| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Ödül ve ganimet, orijinalin katı | ×1 | ×1,5 | ×2 | ×2,5 |
+| Yok etme başına Kredi | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Yok etme başına Thulium | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Yok etme başına Deneyim | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Yok etme başına Onur | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@ Her tür sırayla. Gövde ve kalkan, olağan değerlerin sütundaki aşamanın �
 - **Ödülü ve ganimeti şunun gibi**: Pirate Boss
 - **Roket**: Her 5 sn bir düz roket, menzil 1.100 birim
 
-|  | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| Gövde | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Kalkan | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Roket hasarı | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Hız | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Lazer menzili | 700 | 700 | 700 |
-| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Ödül ve ganimet, orijinalin katı | ×1 | ×1,5 | ×2 |
-| Yok etme başına Kredi | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Yok etme başına Thulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Yok etme başına Deneyim | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Yok etme başına Onur | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| Gövde | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Kalkan | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Roket hasarı | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Hız | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Lazer menzili | 700 | 700 | 700 | 700 |
+| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Ödül ve ganimet, orijinalin katı | ×1 | ×1,5 | ×2 | ×2,5 |
+| Yok etme başına Kredi | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Yok etme başına Thulium | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Yok etme başına Deneyim | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Yok etme başına Onur | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@ Her tür sırayla. Gövde ve kalkan, olağan değerlerin sütundaki aşamanın �
 - **Sürü büyüklüğü**: 2
 - **Ödülü ve ganimeti şunun gibi**: Crystalys
 
-|  | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| Gövde | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Kalkan | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Hız | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Lazer menzili | 900 | 900 | 900 |
-| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Ödül ve ganimet, orijinalin katı | ×1 | ×1,5 | ×2 |
-| Yok etme başına Kredi | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Yok etme başına Thulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Yok etme başına Deneyim | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Yok etme başına Onur | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| Gövde | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Kalkan | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Hız | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Lazer menzili | 900 | 900 | 900 | 900 |
+| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Ödül ve ganimet, orijinalin katı | ×1 | ×1,5 | ×2 | ×2,5 |
+| Yok etme başına Kredi | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Yok etme başına Thulium | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Yok etme başına Deneyim | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Yok etme başına Onur | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@ Her tür sırayla. Gövde ve kalkan, olağan değerlerin sütundaki aşamanın �
 - **Sürü büyüklüğü**: 1
 - **Ödülü ve ganimeti şunun gibi**: Crystalys
 
-|  | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| Gövde | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Kalkan | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Hız | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Lazer menzili | 900 | 900 | 900 |
-| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Ödül ve ganimet, orijinalin katı | ×2 | ×3 | ×4 |
-| Yok etme başına Kredi | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Yok etme başına Thulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Yok etme başına Deneyim | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Yok etme başına Onur | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| Gövde | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Kalkan | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Hız | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Lazer menzili | 900 | 900 | 900 | 900 |
+| Aggro yarıçapı | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Ödül ve ganimet, orijinalin katı | ×2 | ×3 | ×4 | ×5 |
+| Yok etme başına Kredi | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Yok etme başına Thulium | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Yok etme başına Deneyim | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Yok etme başına Onur | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@ Savaş Lordu, labirentin uzak ucundaki odada bekler ve düşüşü tamamlamanın
 - **Görünüşü**: Crystalys, 3 kat büyük
 - **Kalkan dolumu**: Saniyede 3.000, 15 sn hasarsız kaldıktan sonra
 
-|  | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| Gövde | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Kalkan | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 2 pilotun her birine {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 2 pilotun her birine {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} |
-| Hız | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Lazer menzili | 1.100 | 1.100 | 1.100 |
+|  | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| Gövde | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Kalkan | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Lazer hasarı (saniyede bir salvo) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 2 pilotun her birine {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 2 pilotun her birine {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} | 2 pilotun her birine {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} |
+| Hız | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Lazer menzili | 1.100 | 1.100 | 1.100 | 1.100 |
 
 Yukarıdaki gövde ve kalkan 5 kişilik bir grup içindir. Grupla birlikte büyürler: bunlar, zindan başladığında gruptaki pilot sayısına göre Savaş Lordu'nun gövdesi ve kalkanının toplamıdır.
 
-| Gruptaki pilotlar | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Gruptaki pilotlar | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@ Klan zindanı penceresi odayı açmak için bunlardan kaçının daha yok edilme
 | **Sürü desteği** | 2 sn | En fazla 1 dk | 3 dk | – | – |
 | **Kaos Bölgesi** | 2 sn | 15 sn | 2 dk | 900 | – |
 | **Hayalet Mızrak** | 1,5 sn | 1 sn | 2 dk | – | – |
-| **Radyasyon Çöreği** | 1 sn | En fazla 8,5 sn | 75 sn | 2.150 | – |
+| **Radyasyon Çöreği** | 1 sn | En fazla 10 sn | 75 sn | 2.150 | – |
 
-| Yetenek | Aşama 1 | Aşama 2 | Aşama 3 |
-| :--- | :--- | :--- | :--- |
-| **Can çalma aurası** | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} |
-| **Meteor yağmuru** | Salvo başına 6 meteor, her biri {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | Salvo başına 8 meteor, her biri {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | Salvo başına 10 meteor, her biri {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} |
-| **En aranana odaklan** | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}, her 1 sn bir mermi | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}, her 1 sn bir mermi | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}, her 1 sn bir mermi |
-| **Roket yağmuru** | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}, her 15 sn bir roket | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}, her 15 sn bir roket | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}, her 15 sn bir roket |
-| **Kalkan emilimi** | Saniyede {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} kalkan | Saniyede {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} kalkan | Saniyede {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} kalkan |
-| **Sürü desteği** | 12 Goombah | 18 Goombah | 24 Goombah |
-| **Kaos Bölgesi** | Halkanın içindeki pilotlar saldıramaz | Halkanın içindeki pilotlar saldıramaz | Halkanın içindeki pilotlar saldıramaz |
-| **Hayalet Mızrak** | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir |
-| **Radyasyon Çöreği** | 3 halka, birbiri ardına yanar; her biri 2 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır | 3 halka, birbiri ardına yanar; her biri 3 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır | 3 halka, birbiri ardına yanar; her biri 4,5 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır |
+| Yetenek | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan |
+| :--- | :--- | :--- | :--- | :--- |
+| **Can çalma aurası** | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} | Saniyede {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} |
+| **Meteor yağmuru** | Salvo başına 6 meteor, her biri {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | Salvo başına 8 meteor, her biri {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | Salvo başına 10 meteor, her biri {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} | Salvo başına 12 meteor, her biri {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} |
+| **En aranana odaklan** | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}}, her 1 sn bir mermi | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}}, her 1 sn bir mermi | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}}, her 1 sn bir mermi | En çok hasar veren pilota fazladan mermi başına {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}}, her 1 sn bir mermi |
+| **Roket yağmuru** | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}}, her 15 sn bir roket | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}}, her 15 sn bir roket | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}}, her 15 sn bir roket | Her pilota roket başına {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}}, her 15 sn bir roket |
+| **Kalkan emilimi** | Saniyede {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} kalkan | Saniyede {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} kalkan | Saniyede {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} kalkan | Saniyede {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} kalkan |
+| **Sürü desteği** | 12 Goombah | 18 Goombah | 24 Goombah | 30 Goombah |
+| **Kaos Bölgesi** | Halkanın içindeki pilotlar saldıramaz | Halkanın içindeki pilotlar saldıramaz | Halkanın içindeki pilotlar saldıramaz | Halkanın içindeki pilotlar saldıramaz |
+| **Hayalet Mızrak** | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir | 3 yanılsama; her biri Savaş Lordu'nun salvosunun %50 kadarını ateşler ve yaşadığı sürece Savaş Lordu'nu saniyede 50.000 gövde ve 50.000 kalkan iyileştirir |
+| **Radyasyon Çöreği** | 3 halka, birbiri ardına yanar; her biri 2 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır | 3 halka, birbiri ardına yanar; her biri 3 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır | 3 halka, birbiri ardına yanar; her biri 4,5 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır | 3 halka, birbiri ardına yanar; her biri 6 sn yanar ve bir pilotun gövdesinin saniyede %8 kadarını alır |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Kartlar, aşağıdaki havuzdan teker teker çekilir. Şans, bir kartın tek bir 
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Kart | Aşama 1 | Aşama 2 | Aşama 3 | Şans | Kime gider |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4.000 | 6.000 | 10.000 | %23,9 | Ödeme alan her pilot |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | %13,65 | Ödeme alan her pilot |
-| Velkonite | 200 | 300 | 500 | %13,65 | Ödeme alan her pilot |
-| Orvium | 200 | 300 | 500 | %13,65 | Ödeme alan her pilot |
-| Ultra Core | 5.000 | 7.500 | 12.500 | %11,4 | Ödeme alan her pilot |
-| Experimental Fusion Core | 3.000 | 4.500 | 7.500 | %9,1 | Ödeme alan her pilot |
-| Dark Matter | 10 | 16 | 24 | %9,1 | Ödeme alan her pilot |
-| Dark Matter Plate | 4 | 6 | 8 | %4,55 | Ödeme alan her pilot |
-| Starfire-III | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Helios Beam | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Engine III | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Adaptive Core III | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Heavy Shield Core | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Momentum Thruster IV | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Impulse Thruster IV | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Hull Plating II | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Hull Plating III | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Damage Amp IV | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Crit Amp IV | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Penetration Amp IV | – | – | 1 | %0,07 | Ödeme alan her pilot |
-| Capacity Shield Cell IV | – | – | 1 | %0,08 | Ödeme alan her pilot |
-| Absorption Shield Cell IV | – | – | 1 | %0,08 | Ödeme alan her pilot |
+| Kart | Aşama 1 | Aşama 2 | Aşama 3 | Yozlaşmış Zindan | Şans | Kime gider |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4.000 | 6.000 | 10.000 | 10.000 | %23,9 | Ödeme alan her pilot |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | %13,65 | Ödeme alan her pilot |
+| Velkonite | 200 | 300 | 500 | 500 | %13,65 | Ödeme alan her pilot |
+| Orvium | 200 | 300 | 500 | 500 | %13,65 | Ödeme alan her pilot |
+| Ultra Core | 5.000 | 7.500 | 12.500 | 12.500 | %11,4 | Ödeme alan her pilot |
+| Experimental Fusion Core | 3.000 | 4.500 | 7.500 | 7.500 | %9,1 | Ödeme alan her pilot |
+| Dark Matter | 10 | 16 | 24 | 24 | %9,1 | Ödeme alan her pilot |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | %4,55 | Ödeme alan her pilot |
+| Starfire-III | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Helios Beam | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Engine III | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Adaptive Core III | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Heavy Shield Core | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Momentum Thruster IV | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Impulse Thruster IV | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Hull Plating II | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Hull Plating III | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Damage Amp IV | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Crit Amp IV | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Penetration Amp IV | – | – | 1 | 1 | %0,07 | Ödeme alan her pilot |
+| Capacity Shield Cell IV | – | – | 1 | 1 | %0,08 | Ödeme alan her pilot |
+| Absorption Shield Cell IV | – | – | 1 | 1 | %0,08 | Ödeme alan her pilot |
 
 - **Ekipman**: Tek kopyalı kartlar ekipmandır: birlikte kartların %1 kadarı
 
@@ -370,6 +371,7 @@ Savaş Lordu düştüğünde, hak eden her pilota tamamlanan tur için bir kez �
 | **Aşama 1** | 25.000 | 600.000 | 5.000.000 | 8.000 | 4.000 | 5 | 24 | 10 | 850 |
 | **Aşama 2** | 50.000 | 1.500.000 | 10.000.000 | 18.000 | 9.000 | 10 | 16 | 12 | 2.000 |
 | **Aşama 3** | 100.000 | 2.400.000 | 17.500.000 | 30.000 | 15.000 | 15 | 16 | 14 | 3.400 |
+| **Yozlaşmış Zindan** | 200.000 | 3.300.000 | 25.000.000 | 42.000 | 21.000 | 20 | 16 | 16 | 5.300 |
 
 - **Heartshards**: Bir sezonda her aşamanın ilk ücretli tamamlanmasında 1; ayrıca her ücretli tamamlamada %5 ihtimalle bir tane daha.
 
@@ -398,8 +400,8 @@ Bir pilotun tamamlamalar için bir günde ve sınırların izin verdiği en iyi 
 
 | Her pilota ödeme | Onur | Deneyim | Kredi | Thulium | x4 cephane | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE sıralama puanı |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Bir gün, her aşama bir kez | 175.000 | 4.500.000 | 32.500.000 | 56.000 | 28.000 | 30 | 56 | 36 | 6.250 |
-| En iyi hafta: 7 × Aşama 3 ve 7 × Aşama 2 | 1.050.000 | 27.300.000 | 192.500.000 | 336.000 | 168.000 | 175 | 224 | 182 | 37.800 |
+| Bir gün, her aşama bir kez | 375.000 | 7.800.000 | 57.500.000 | 98.000 | 49.000 | 50 | 72 | 52 | 11.550 |
+| En iyi hafta: 7 × Yozlaşmış Zindan ve 7 × Aşama 3 | 2.100.000 | 39.900.000 | 297.500.000 | 504.000 | 252.000 | 245 | 224 | 210 | 60.900 |
 
 Ödemesi yapılan bir tamamlamanın deneyimi ve onuru PvE sıralama puanlarınıza sayılır: her 1.000 deneyim için bir puan, her 100 onur için de bir puan.
 
@@ -411,10 +413,10 @@ Bir zindanın her uzaylısı düştüğünde ödeme yapar ve ganimet bırakır; 
 
 - **Kime ödenir.** Uzaylıya zarar veren pilotlara, verdikleri hasara göre, sürülerin uzaylılarında olduğu gibi: uzaylıya yalnızca sıyırıp geçen bir pilot ya da grup hiçbir şey almaz, bir grup tek kişi gibi ödenir ve bir grubun içinde enkaza yakın olan ve yakın zamanda ateş etmiş üyeler ödenen miktarı seviyeye göre paylaşır. Uzaylıya hasar vermemiş bir pilot, ne kadar yakından uçmuş olursa olsun, onun için hiçbir şey almaz; hiçbir pilotun zarar vermediği bir uzaylı ise kimseye ödeme yapmaz. Ayrılan ya da yeterince uzun süre içeride kalmayan pilot uzaylılar için hiçbir şey almaz, payını diğerleri alır. Bugün aşama için zaten ödeme alan ya da haftanın tüm ödemeli tamamlamalarını kullanan pilot uzaylılar için de ödeme alır, orijinalin ödediği oranda (bkz. **Sınırlar**), ve bu, yukarıdaki kuralların ödeme yaptığı pilotlardan hiçbir şey almaz. Bir yok ediş savaştaki payı istemez: uzaylıya zarar vermek zaten paydır. Bir grubun en çok hasar veren üyesi yok edilmişse ya da haritada değilse, enkaza yakın olan ve yakın zamanda ateş etmiş üyeler ödemeyi onsuz paylaşır.
 - **Ne ödenir.** Kredi, Thulium, deneyim ve onur, yok ediş başına bir kez. Ödeme, orijinalin Alpha'da ödediğidir ve her dünyada aynıdır: bir zindanın dünya çarpanı yoktur. Boosterların, formasyonun ve klanının bonusları herhangi bir yok edişte olduğu gibi geçerlidir; deneyim de tamamlamanın deneyimi gibi [PvE puanlarına](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) sayılır.
-- **Ganimet.** Orijinalin şanslarıyla çekilir, yalnızca Echo Shard'ın şansı iki katıdır ve ikişer ikişer düşer, sonra her miktar oranla çarpılır (bir birimin kesri, bir tane daha alma şansıdır). Enkazın yerinde bir kutu olarak düşer; önce en çok hasar veren pilot ve klanı için, sonra haritadaki herkes için, ardından kaybolur. En çok hasar veren pilotun [grubunda](/wiki/03-Mechanics/Groups.md) uzaylıya hasar veren ve hâlâ zindanda uçan iki veya daha fazla pilot varsa, ganimet bunun yerine [kişisel kutulara](/wiki/03-Mechanics/Cargo.md#personal-crates) bölünür, verdikleri hasara göre her biri için bir kutu, ve her kutu önce yalnızca kendi pilotunundur, sonra haritadaki herkesindir. Hasar vermeyen, ayrılan ya da yeterince uzun süre içeride kalmayan bir grup arkadaşı kutu almaz; yukarıdaki kuralların ödeme yaptığı bir pilot da uzaylıya zarar verdiyse günlük veya haftalık sınırın tuttuğu pilot da kutu almaz (bkz. **Sınırlar**). Diğer gruplar ve tek başına uçan pilotlar payları için ödeme alır ancak bu ganimetten kutu almaz. Harita aynı anda yalnızca belirli sayıda kutu tutar, bu yüzden ilerlerken topla; zindan kapandığında haritada kalanlar zindanla birlikte gider. Tamamlamanın eşyalarından farklı olarak bunlar bir uzaylının olağan ganimetidir: eşya satılabilirse [Açık Artırma'da satılabilir](/wiki/03-Mechanics/Auction.md#marketable-items).
+- **Ganimet.** Orijinalin şanslarıyla çekilir, yalnızca Echo Shard'ın şansı iki katıdır ve ikişer ikişer düşer, sonra her miktar oranla çarpılır (bir birimin kesri, bir tane daha alma şansıdır). Enkazın yerinde bir kutu olarak düşer; önce en çok hasar veren pilot ve klanı için, sonra haritadaki herkes için, ardından kaybolur. En çok hasar veren pilotun [grubunda](/wiki/03-Mechanics/Groups.md) [pay kazanan](/wiki/03-Mechanics/Cargo.md#personal-crates) ve onu alabilecek iki veya daha fazla pilot varsa, ganimet bunun yerine [kişisel kutulara](/wiki/03-Mechanics/Cargo.md#personal-crates) eşit bölünür, her birine bir tane; her kutu önce yalnızca kendi pilotunundur, sonra haritadaki herkesindir. Pay kazanmayan veya içeride yeterince uzun süre bulunmayan bir grup üyesi kutu almaz; yukarıdaki kurallara göre ödeme alan bir pilot da uzaylıya hasar verdiyse günlük veya haftalık sınırın tuttuğu pilot da almaz (bkz. **Sınırlar**). Diğer gruplar ve tek başına uçan pilotlar payları için ödeme alır ancak bu ganimetten kutu almaz. Harita aynı anda yalnızca belirli sayıda kutu tutar, bu yüzden ilerlerken topla; zindan kapandığında haritada kalanlar zindanla birlikte gider. Tamamlamanın eşyalarından farklı olarak bunlar bir uzaylının olağan ganimetidir: eşya satılabilirse [Açık Artırma'da satılabilir](/wiki/03-Mechanics/Auction.md#marketable-items).
 - **Ödeme yapmayanlar.** Savaş Lordu yok ediş için ödeme yapmaz, yalnızca tamamlama için yapar. Çağırdığı Goombah'lar hiçbir şey ödemez, çünkü çağrı, savaş sürdüğü sürece geri gelir. Yine de diğer Dungeon Goombah’lar gibi [görevler](/wiki/03-Mechanics/Quests.md#where-it-counts) için sayılırlar.
 - **Oyunun bir yok edişi değil.** Zindandaki bir yok ediş başarımlara, yok etme sayaçlarına, sıfırlama puanlarına, bir yok edişin PvE puanlarına, dronlara ya da P.E.T.’lere sayılmaz. Görevlere yalnızca iki durumda sayılır ([Nerede sayılır](/wiki/03-Mechanics/Quests.md#where-it-counts)): Dungeon Goombah gibi zindanın kendi uzaylılarını isteyen bir adım için ve hiçbir sektör adlandırmayan bir öldürme adımı için; orada bir Dungeon Goombah bir Goombah olarak, bir Dungeon Crystalys ya da Twin’i ise bir Crystalys olarak sayılır.
-- **Sınırlar.** Yukarıdaki günlük ve haftalık sınırlar **tamamlamayı** ve zindanın uzaylıları için kendi oranını tutar, ancak uzaylıların ödemesini tutmaz. Bugün aşama için zaten ödeme alan ya da haftanın tüm ödemeli tamamlamalarını kullanan bir pilot, zarar verdiği her uzaylı için yine de orijinalin ödediğini alır: gövde ve kalkan oranı olmadan (Twin ve sonraki aşamaların uzaylıları orijinallerinden daha dayanıklıdır, bu yüzden böyle bir pilota diğerlerinden daha az öderler), Echo Shard bonusu olmadan ve burada herkes için olduğu gibi dünya çarpanı olmadan. Payı, onun ve yukarıdaki kuralların ödeme yaptığı pilotların verdiği toplam hasardaki hissesidir: hasarın beşte biri, orijinalin ödemesinin beşte biridir ve her yerde olduğu gibi yirmide birin altındaki hisse hiçbir şeydir. Bu, payı değişmeyen diğer pilotların aldığının üstüne ödenir. Uzaylıya yalnızca böyle pilotlar zarar verdiyse, tüm ödemesini hasara göre paylaşırlar ve ganimeti buradaki her uzaylıda olduğu gibi bırakılır: en çok hasar veren pilotun kutusu ya da onun grubunda, ona zarar veren her pilot için bir kişisel kutu; yukarıdaki kuralların ödeme yaptığı bir pilot da zarar verdiyse ganimet onundur, onlara yalnızca ödeme kalır. Tamamlanmayan bir zindan, yok edişlerini yukarıdaki gibi öder ve tamamlama için hiçbir şey ödemez.
+- **Sınırlar.** Yukarıdaki günlük ve haftalık sınırlar **tamamlamayı** ve zindanın uzaylıları için kendi oranını tutar, ancak uzaylıların ödemesini tutmaz. Bugün aşama için zaten ödeme alan ya da haftanın tüm ödemeli tamamlamalarını kullanan bir pilot, zarar verdiği her uzaylı için yine de orijinalin ödediğini alır: gövde ve kalkan oranı olmadan (Twin ve sonraki aşamaların uzaylıları orijinallerinden daha dayanıklıdır, bu yüzden böyle bir pilota diğerlerinden daha az öderler), Echo Shard bonusu olmadan ve burada herkes için olduğu gibi dünya çarpanı olmadan. Payı, onun ve yukarıdaki kuralların ödeme yaptığı pilotların verdiği toplam hasardaki hissesidir: hasarın beşte biri, orijinalin ödemesinin beşte biridir ve her yerde olduğu gibi yirmide birin altındaki hisse hiçbir şeydir. Bu, payı değişmeyen diğer pilotların aldığının üstüne ödenir. Uzaylıya yalnızca böyle pilotlar zarar verdiyse, tüm ödemesini hasara göre paylaşırlar ve ganimeti buradaki her uzaylıda olduğu gibi bırakılır: en çok hasar veren pilotun kutusu ya da onun grubunda, [pay kazanan](/wiki/03-Mechanics/Cargo.md#personal-crates) her pilot için bir kişisel kutu; yukarıdaki kuralların ödeme yaptığı bir pilot da zarar verdiyse ganimet onundur, onlara yalnızca ödeme kalır. Tamamlanmayan bir zindan, yok edişlerini yukarıdaki gibi öder ve tamamlama için hiçbir şey ödemez.
 
 ## Klan bankasının ödülü {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ Klan bir sezonda bir aşamayı ilk kez tamamladığında klan bankasına da öde
 | **Aşama 1** | 10.000.000 |
 | **Aşama 2** | 20.000.000 |
 | **Aşama 3** | 30.000.000 |
+| **Yozlaşmış Zindan** | 40.000.000 |
 
 - **Klanın yaşı**: En az 3 gün
 - **Ödeme alan pilotlar**: Zindanda en az 3

@@ -151,7 +151,7 @@ Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurit
 
 ## Ce qui est remis à zéro {#what-resets}
 
-* **Votre grade de la saison.** Il est inscrit dans l’historique de vos saisons (page Saison › Progression) avec votre place dans le classement de votre corporation, et vos points de classement repartent de zéro ([points neufs](#fresh-points)).
+* **Votre grade de la saison.** Il est inscrit dans l’historique de vos saisons (page Saison › Progression) avec votre place dans le classement de votre corporation du monde où vous avez joué, et vos points de classement repartent de zéro ([points neufs](#fresh-points)).
 * **Les sources de points de réinitialisation** : les éliminations d’aliens et les réclamations de missions et de Dormant Knowledge, pour que vous puissiez les gagner à nouveau ([Gagner des points de réinitialisation](#earning-wipe-points)). Vos points de réinitialisation et vos bonus restent.
 * **Les éliminations d’aliens.** Elles comptent pour la réinitialisation dans laquelle vous êtes, et vos totaux restent.
 * **Tout objet qui n’est pas conservé** : ressources, équipement de rechange, plaques, Cluster Chunks et le reste. Un moteur ou un laser que vous avez retiré d’un module de votre Skylab est une pièce de rechange comme une autre ; ceux qui y sont encore montés sont conservés. Ce que la réinitialisation vous rend d’abord (voir plus bas) est un objet comme les autres.
@@ -167,7 +167,7 @@ Le bouton **Figer le contenu** de l’onglet Cache de transport est une sécurit
 
 ## Ce que vous recevez {#what-you-get}
 
-Le grade que vous détenez à l’instant de la réinitialisation vous rapporte des **points de réinitialisation**, des **jours de Premium** et un fonds de départ en **crédits et Thulium** qui grandit avec le grade. Le pilote qui a le plus de points PvE de tout le serveur, la couronne, reçoit davantage par-dessus. Le tableau se trouve sur [Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+Le grade que vous détenez à l’instant de la réinitialisation vous rapporte des **points de réinitialisation**, des **jours de Premium** et un fonds de départ en **crédits et Thulium** qui grandit avec le grade. Le pilote qui a le plus de points PvE de chaque monde, sa couronne, reçoit davantage par-dessus. Le tableau se trouve sur [Saisons et récompenses](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 Les grades les plus hauts reçoivent aussi un **look** ([Looks de saison](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Comment fonctionnent les mondes :
 
 Outre les récompenses de votre grade, votre jeu construit une puissance permanente qu’aucune réinitialisation ne vous prend. Vaincre des aliens et accomplir des missions rapporte des **points de réinitialisation (PR)**, que vous dépensez en bonus permanents, et les sources de points de réinitialisation repartent à chaque réinitialisation : vous pouvez donc les gagner à chaque saison. Vos [missions](/wiki/03-Mechanics/Quests.md) elles-mêmes, accomplies ou en cours, sont conservées : chacune ne peut être accomplie qu’une fois par pilote, pour toujours, sauf les missions de niveau que la mise à jour 0.4.10 a remaniées : 64 d’entre elles sont proposées une fois de plus ([Quêtes](/wiki/03-Mechanics/Quests.md#reworked-missions)). Après une réinitialisation, vous pouvez [répéter](/wiki/03-Mechanics/Quests.md#repeating-missions) celles que vous avez accomplies, pour leur récompense complète.
 
-**Clans et grades.** La réinitialisation dissout tous les clans, avec leur Trésor de la flotte, leurs annonces, leur journal, leurs traités, leurs points et leurs niveaux de bonus : chaque saison est donc une nouvelle course pour fonder un clan et remplir ses bonus ; les crédits qu’un clan vous a versés restent, et votre plafond de dons aussi ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Chefs et chefs adjoints : versez le Trésor de la flotte avant la fin du compte à rebours. Votre grade de la saison passe dans votre historique et vos points de classement repartent, donc chaque saison est une nouvelle ascension du classement de votre corporation ([Grades](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Clans et grades.** La réinitialisation dissout tous les clans, avec leur Trésor de la flotte, leurs annonces, leur journal, leurs traités, leurs points et leurs niveaux de bonus : chaque saison est donc une nouvelle course pour fonder un clan et remplir ses bonus ; les crédits qu’un clan vous a versés restent, et votre plafond de dons aussi ([Clans](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Chefs et chefs adjoints : versez le Trésor de la flotte avant la fin du compte à rebours. Votre grade de la saison passe dans votre historique et vos points de classement repartent, donc chaque saison est une nouvelle ascension du classement de votre corporation dans votre monde ([Grades](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### La boutique des bonus permanents {#the-permanent-buff-store}
 Vous pouvez dépenser vos PR accumulés en bonus permanents qui se conservent d’une saison à l’autre, pour toujours. Ces bonus se cumulent et procurent d’importants avantages passifs :

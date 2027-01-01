@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Kazamaták -->
 # Kazamaták {#dungeons}
 
@@ -24,7 +24,7 @@ A kazamata nem [szólókapu](/wiki/03-Mechanics/Solo-Gates.md). A szólókapu eg
 - **Labirintusok**: 8; a kazamata megnyitásakor az egyiket választja a játék
 - **Főellenség terme**: Akkor nyílik meg, ha a Crystalysok és a Twinjeik 75%-a megsemmisült, felfelé kerekítve, és minden zsákmányzónát elfoglaltak
 - **Gyülekezés**: 10 perc a gyülekezésre és az indításra. Az a kazamata, amelyet senki sem indít el, bezárul, és az ára visszakerül a klánbankba
-- **Időkorlát**: 1. fokozat: 95 perc, 2. fokozat: 130 perc, 3. fokozat: 165 perc az indítástól. Ha lejár, a kazamata elbukik, és a teljesítés semmit sem fizet
+- **Időkorlát**: 1. fokozat: 95 perc, 2. fokozat: 130 perc, 3. fokozat: 165 perc, Romlott kazamata: 200 perc az indítástól. Ha lejár, a kazamata elbukik, és a teljesítés semmit sem fizet
 - **Üresen**: Az a kazamata, amelyben 3 perc ideig senki sincs, elbukik
 - **Miután a Hadúr elesik**: A kazamata 2 perc ideig nyitva marad a bent lévő pilótáknak
 - **Visszatérés**: Az a pilóta, aki kilépett vagy megsemmisült, akárhányszor visszarepülhet, két visszatérés között legalább 20 mp várakozással
@@ -72,6 +72,7 @@ Egy kazamatának van fokozata, és a fokozat a nehézsége. Magasabb fokozaton s
 | **1. fokozat** | 6. szinttől | ×1 | ×1 | ×1 | 500 000 |
 | **2. fokozat** | 7. szinttől | ×1,5 | ×1 | ×1,5 | 1 000 000 |
 | **3. fokozat** | 8. szinttől | ×2 | ×1 | ×2 | 2 000 000 |
+| **Romlott kazamata** | 9. szinttől | ×2,5 | ×1 | ×4 | 4 000 000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@ Négyféle idegen őrzi a labirintust. Falkákban várakoznak a folyosókon, soh
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Idegenek 5 fős csoportra | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Összesen | 235 | 235 | 235 |
-| A főellenség termének megnyitásához | 34 | 34 | 34 |
-| Egy zsákmányzóna hulláma | 12 × Dungeon Goombah és 1 × Dungeon Crystalys | 12 × Dungeon Goombah és 1 × Dungeon Crystalys | 12 × Dungeon Goombah és 1 × Dungeon Crystalys |
+| Idegenek 5 fős csoportra | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Összesen | 235 | 235 | 235 | 235 |
+| A főellenség termének megnyitásához | 34 | 34 | 34 | 34 |
+| Egy zsákmányzóna hulláma | 12 × Dungeon Goombah és 1 × Dungeon Crystalys | 12 × Dungeon Goombah és 1 × Dungeon Crystalys | 12 × Dungeon Goombah és 1 × Dungeon Crystalys | 12 × Dungeon Goombah és 1 × Dungeon Crystalys |
 
 - **Egy zsákmányzóna hulláma helyre vár**: Amint a csoport minden pilótájára 10 él, vagy összesen 70
 
@@ -115,19 +116,19 @@ Sorban az egyes fajták. A hajótest és a pajzs a szokásos érték szorozva az
 - **Falkaméret**: 6
 - **Jutalma és zsákmánya, mint**: Goombah
 
-|  | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| Hajótest | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Pajzs | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Sebesség | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Lézer hatótávja | 800 | 800 | 800 |
-| Aggrósugár | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Jutalom és zsákmány, az eredeti többszöröse | ×1 | ×1,5 | ×2 |
-| Kredit megsemmisítésenként | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Becsület megsemmisítésenként | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| Hajótest | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Pajzs | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Sebesség | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Lézer hatótávja | 800 | 800 | 800 | 800 |
+| Aggrósugár | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Jutalom és zsákmány, az eredeti többszöröse | ×1 | ×1,5 | ×2 | ×2,5 |
+| Kredit megsemmisítésenként | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Becsület megsemmisítésenként | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@ Sorban az egyes fajták. A hajótest és a pajzs a szokásos érték szorozva az
 - **Jutalma és zsákmánya, mint**: Pirate Boss
 - **Rakéta**: Egyenes rakéta 5 mp időközönként, hatótávolsága 1 100 egység
 
-|  | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| Hajótest | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Pajzs | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Rakétasebzés | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Sebesség | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Lézer hatótávja | 700 | 700 | 700 |
-| Aggrósugár | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Jutalom és zsákmány, az eredeti többszöröse | ×1 | ×1,5 | ×2 |
-| Kredit megsemmisítésenként | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Becsület megsemmisítésenként | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| Hajótest | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Pajzs | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Rakétasebzés | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Sebesség | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Lézer hatótávja | 700 | 700 | 700 | 700 |
+| Aggrósugár | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Jutalom és zsákmány, az eredeti többszöröse | ×1 | ×1,5 | ×2 | ×2,5 |
+| Kredit megsemmisítésenként | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Becsület megsemmisítésenként | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@ Sorban az egyes fajták. A hajótest és a pajzs a szokásos érték szorozva az
 - **Falkaméret**: 2
 - **Jutalma és zsákmánya, mint**: Crystalys
 
-|  | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| Hajótest | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Pajzs | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Sebesség | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Lézer hatótávja | 900 | 900 | 900 |
-| Aggrósugár | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Jutalom és zsákmány, az eredeti többszöröse | ×1 | ×1,5 | ×2 |
-| Kredit megsemmisítésenként | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Becsület megsemmisítésenként | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| Hajótest | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Pajzs | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Sebesség | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Lézer hatótávja | 900 | 900 | 900 | 900 |
+| Aggrósugár | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Jutalom és zsákmány, az eredeti többszöröse | ×1 | ×1,5 | ×2 | ×2,5 |
+| Kredit megsemmisítésenként | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Becsület megsemmisítésenként | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@ Sorban az egyes fajták. A hajótest és a pajzs a szokásos érték szorozva az
 - **Falkaméret**: 1
 - **Jutalma és zsákmánya, mint**: Crystalys
 
-|  | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| Hajótest | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Pajzs | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Sebesség | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Lézer hatótávja | 900 | 900 | 900 |
-| Aggrósugár | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Jutalom és zsákmány, az eredeti többszöröse | ×2 | ×3 | ×4 |
-| Kredit megsemmisítésenként | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Becsület megsemmisítésenként | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| Hajótest | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Pajzs | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Sebesség | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Lézer hatótávja | 900 | 900 | 900 | 900 |
+| Aggrósugár | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Jutalom és zsákmány, az eredeti többszöröse | ×2 | ×3 | ×4 | ×5 |
+| Kredit megsemmisítésenként | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium megsemmisítésenként | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Tapasztalat megsemmisítésenként | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Becsület megsemmisítésenként | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@ A Hadúr a labirintus túlsó végén lévő teremben vár, és az ő bukása fi
 - **Úgy néz ki, mint**: Crystalys, 3-szor akkora
 - **Pajzstöltés**: 3 000 másodpercenként, 15 mp sebzésmentesség után
 
-|  | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| Hajótest | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Pajzs | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 2 pilóta mindegyikére {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 2 pilóta mindegyikére {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} |
-| Sebesség | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Lézer hatótávja | 1 100 | 1 100 | 1 100 |
+|  | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| Hajótest | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Pajzs | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Lézersebzés (másodpercenként egy sorozat) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | 2 pilóta mindegyikére {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} | 2 pilóta mindegyikére {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} | 2 pilóta mindegyikére {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} |
+| Sebesség | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Lézer hatótávja | 1 100 | 1 100 | 1 100 | 1 100 |
 
 A fenti hajótest és pajzs 5 fős csoportra vonatkozik. A csoporttal együtt nőnek: ez a Hadúr hajótestének és pajzsának együttes értéke, a kazamata indulásakor a csoportban lévő pilóták száma szerint.
 
-| Pilóták a csoportban | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Pilóták a csoportban | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@ A Klánkazamata ablak számolja, hány ilyet kell még megsemmisíteni a terem m
 | **Rajtámogatás** | 2 mp | Legfeljebb 1 perc | 3 perc | – | – |
 | **Káoszzóna** | 2 mp | 15 mp | 2 perc | 900 | – |
 | **Fantomlándzsa** | 1,5 mp | 1 mp | 2 perc | – | – |
-| **Sugárzási fánk** | 1 mp | Legfeljebb 8,5 mp | 75 mp | 2 150 | – |
+| **Sugárzási fánk** | 1 mp | Legfeljebb 10 mp | 75 mp | 2 150 | – |
 
-| Képesség | 1. fokozat | 2. fokozat | 3. fokozat |
-| :--- | :--- | :--- | :--- |
-| **Életszívó aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} másodpercenként | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} másodpercenként | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} másodpercenként |
-| **Meteorzápor** | 6 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 8 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 10 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} |
-| **Fókusz a legkeresettebbre** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy |
-| **Rakétazápor** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy |
-| **Pajzselnyelés** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} pajzs másodpercenként | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} pajzs másodpercenként | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} pajzs másodpercenként |
-| **Rajtámogatás** | 12 Goombah | 18 Goombah | 24 Goombah |
-| **Káoszzóna** | A gyűrűben lévő pilóták nem támadhatnak | A gyűrűben lévő pilóták nem támadhatnak | A gyűrűben lévő pilóták nem támadhatnak |
-| **Fantomlándzsa** | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak |
-| **Sugárzási fánk** | 3 gyűrű, egymás után meggyújtva; mindegyik 2 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből | 3 gyűrű, egymás után meggyújtva; mindegyik 3 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből | 3 gyűrű, egymás után meggyújtva; mindegyik 4,5 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből |
+| Képesség | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata |
+| :--- | :--- | :--- | :--- | :--- |
+| **Életszívó aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} másodpercenként | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} másodpercenként | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} másodpercenként | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} másodpercenként |
+| **Meteorzápor** | 6 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} | 8 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} | 10 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} | 12 meteor sorozatonként, egyenként {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} |
+| **Fókusz a legkeresettebbre** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} extra lövésenként a legtöbb sebzést okozó pilótára, 1 mp időközönként egy |
+| **Rakétazápor** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} rakétánként minden pilótára, 15 mp időközönként egy |
+| **Pajzselnyelés** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} pajzs másodpercenként | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} pajzs másodpercenként | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} pajzs másodpercenként | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} pajzs másodpercenként |
+| **Rajtámogatás** | 12 Goombah | 18 Goombah | 24 Goombah | 30 Goombah |
+| **Káoszzóna** | A gyűrűben lévő pilóták nem támadhatnak | A gyűrűben lévő pilóták nem támadhatnak | A gyűrűben lévő pilóták nem támadhatnak | A gyűrűben lévő pilóták nem támadhatnak |
+| **Fantomlándzsa** | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak | 3 illúzió; mindegyik a Hadúr sorozatának 50%-át lövi, és amíg él, másodpercenként 50 000 hajótestet és 50 000 pajzsot gyógyít a Hadúrnak |
+| **Sugárzási fánk** | 3 gyűrű, egymás után meggyújtva; mindegyik 2 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből | 3 gyűrű, egymás után meggyújtva; mindegyik 3 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből | 3 gyűrű, egymás után meggyújtva; mindegyik 4,5 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből | 3 gyűrű, egymás után meggyújtva; mindegyik 6 mp ideig ég, és másodpercenként 8% a pilóta hajótestéből |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ A kártyákat egyenként húzzák az alábbi készletből. Az esély egy kárty�
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Kártya | 1. fokozat | 2. fokozat | 3. fokozat | Esély | Ki kapja |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4 000 | 6 000 | 10 000 | 23,9% | Minden kifizetett pilóta |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13,65% | Minden kifizetett pilóta |
-| Velkonite | 200 | 300 | 500 | 13,65% | Minden kifizetett pilóta |
-| Orvium | 200 | 300 | 500 | 13,65% | Minden kifizetett pilóta |
-| Ultra Core | 5 000 | 7 500 | 12 500 | 11,4% | Minden kifizetett pilóta |
-| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 9,1% | Minden kifizetett pilóta |
-| Dark Matter | 10 | 16 | 24 | 9,1% | Minden kifizetett pilóta |
-| Dark Matter Plate | 4 | 6 | 8 | 4,55% | Minden kifizetett pilóta |
-| Starfire-III | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Helios Beam | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Engine III | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Adaptive Core III | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Heavy Shield Core | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Momentum Thruster IV | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Impulse Thruster IV | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Hull Plating II | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Hull Plating III | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Damage Amp IV | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Crit Amp IV | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Penetration Amp IV | – | – | 1 | 0,07% | Minden kifizetett pilóta |
-| Capacity Shield Cell IV | – | – | 1 | 0,08% | Minden kifizetett pilóta |
-| Absorption Shield Cell IV | – | – | 1 | 0,08% | Minden kifizetett pilóta |
+| Kártya | 1. fokozat | 2. fokozat | 3. fokozat | Romlott kazamata | Esély | Ki kapja |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4 000 | 6 000 | 10 000 | 10 000 | 23,9% | Minden kifizetett pilóta |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13,65% | Minden kifizetett pilóta |
+| Velkonite | 200 | 300 | 500 | 500 | 13,65% | Minden kifizetett pilóta |
+| Orvium | 200 | 300 | 500 | 500 | 13,65% | Minden kifizetett pilóta |
+| Ultra Core | 5 000 | 7 500 | 12 500 | 12 500 | 11,4% | Minden kifizetett pilóta |
+| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 7 500 | 9,1% | Minden kifizetett pilóta |
+| Dark Matter | 10 | 16 | 24 | 24 | 9,1% | Minden kifizetett pilóta |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4,55% | Minden kifizetett pilóta |
+| Starfire-III | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Helios Beam | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Engine III | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Adaptive Core III | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Heavy Shield Core | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Momentum Thruster IV | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Impulse Thruster IV | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Hull Plating II | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Hull Plating III | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Damage Amp IV | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Crit Amp IV | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Penetration Amp IV | – | – | 1 | 1 | 0,07% | Minden kifizetett pilóta |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0,08% | Minden kifizetett pilóta |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0,08% | Minden kifizetett pilóta |
 
 - **Felszerelés**: Az egy példányos kártyák felszerelések; arányuk együtt: 1%
 
@@ -370,6 +371,7 @@ Az **Orvium Reinforced Plates**, valamint a Kovácsműhely **Echo Shard** és **
 | **1. fokozat** | 25 000 | 600 000 | 5 000 000 | 8 000 | 4 000 | 5 | 24 | 10 | 850 |
 | **2. fokozat** | 50 000 | 1 500 000 | 10 000 000 | 18 000 | 9 000 | 10 | 16 | 12 | 2 000 |
 | **3. fokozat** | 100 000 | 2 400 000 | 17 500 000 | 30 000 | 15 000 | 15 | 16 | 14 | 3 400 |
+| **Romlott kazamata** | 200 000 | 3 300 000 | 25 000 000 | 42 000 | 21 000 | 20 | 16 | 16 | 5 300 |
 
 - **Heartshards**: 1 az évad során az egyes szintek első fizetett teljesítésekor, és 5% eséllyel még egy minden fizetett teljesítéskor.
 
@@ -398,8 +400,8 @@ Amit egy pilóta a teljesítésekért egy nap alatt kaphat, és a korlátok ált
 
 | Fizetség pilótánként | Becsület | Tapasztalat | Kredit | Thulium | x4 lőszer | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE-ranglistapont |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Egy nap, minden fokozat egyszer | 175 000 | 4 500 000 | 32 500 000 | 56 000 | 28 000 | 30 | 56 | 36 | 6 250 |
-| A legjobb hét: 7 × 3. fokozat és 7 × 2. fokozat | 1 050 000 | 27 300 000 | 192 500 000 | 336 000 | 168 000 | 175 | 224 | 182 | 37 800 |
+| Egy nap, minden fokozat egyszer | 375 000 | 7 800 000 | 57 500 000 | 98 000 | 49 000 | 50 | 72 | 52 | 11 550 |
+| A legjobb hét: 7 × Romlott kazamata és 7 × 3. fokozat | 2 100 000 | 39 900 000 | 297 500 000 | 504 000 | 252 000 | 245 | 224 | 210 | 60 900 |
 
 Egy kifizetett teljesítés tapasztalata és becsülete beleszámít a PvE-ranglistapontjaidba: minden 1 000 tapasztalat egy pont, és minden 100 becsület is egy pont.
 
@@ -411,10 +413,10 @@ A kazamata minden idegene fizet, amikor elesik, és zsákmányt hullat, mint a j
 
 - **Ki kap fizetést.** Azok a pilóták, akik megsebezték az idegent, az okozott sebzésük szerint, ahogy a rajok idegeneinél: az a pilóta vagy csoport, amely csak súrolta, semmit sem kap, a csoport egyként kap fizetést, a csoporton belül pedig a roncs közelében lévő, a közelmúltban lőtt tagok szint szerint osztoznak a kifizetésen. Az a pilóta, aki nem sebezte az idegent, semmit sem kap érte, bármilyen közel repült is, és az az idegen, akit egy pilóta sem sebzett meg, senkinek sem fizet. Aki kilépett, vagy nem volt bent elég ideje, az idegenekért semmit sem kap, és a többiek kapják az ő részét. Aki ma már kapott fizetést a fokozatért, vagy megkapta a hét összes fizetett teljesítését, az idegenekért is kap fizetést, az eredeti fizetsége szerint (lásd: **A korlátok**), és ez soha nem vesz el semmit azoktól a pilótáktól, akiket a fenti szabályok fizetnek. A megsemmisítés nem kéri a harcban való részesedést: az idegen megsebzése a részesedés. Ha egy csoport legtöbb sebzést okozó tagja megsemmisült vagy már nincs a térképen, a roncs közelében lévő, a közelmúltban lőtt tagok nélküle osztoznak.
 - **Mit fizet.** Kreditet, Thuliumot, tapasztalatot és becsületet, megsemmisítésenként egyszer. A fizetség az, amit az eredeti Alphában fizet, minden világban: a kazamatának nincs világszorzója. A boostereid, a formáció és a klánod bónuszai úgy számítanak, mint bármely megsemmisítésnél, a tapasztalat pedig a [PvE-pontjaidhoz](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) számít, mint a teljesítésé.
-- **A zsákmány.** Az eredeti esélyeivel kisorsolják, kivéve hogy az Echo Shard esélye kétszeres, és kettesével hullik, majd minden mennyiséget megszoroznak az aránnyal (egy egység töredéke esély még egyre). Ládaként hullik a roncsnál, előbb a legtöbb sebzést okozó pilótának és a klánjának, később a térképen bárkinek, aztán eltűnik. Ha a legtöbb sebzést okozó pilóta [csoportjában](/wiki/03-Mechanics/Groups.md) legalább két pilóta sebezte meg az idegent, és még a kazamatában repül, a zsákmány helyette [személyes ládákra](/wiki/03-Mechanics/Cargo.md#personal-crates) oszlik, mindegyikük az okozott sebzése szerint kap egyet, és mindegyik előbb csak a saját pilótájáé, később a térképen bárkié. Az a csoporttárs, aki nem okozott sebzést, kilépett, vagy nem volt bent elég ideje, nem kap ládát, és az sem, akit a napi vagy heti korlát visszatart, ha az idegent egy olyan pilóta is megsebezte, akit a fenti szabályok fizetnek (lásd: **A korlátok**). A többi csoport és az egyedül repülő pilóták megkapják a részük fizetségét, de ebből a zsákmányból nem kapnak ládát. A térkép egyszerre csak bizonyos számú ládát bír el, ezért szedd fel őket menet közben, és ami a térképen marad, amikor a kazamata bezár, azzal együtt elvész. A teljesítés tárgyaival ellentétben ezek egy idegen közönséges zsákmányai: [eladhatod őket az Aukción](/wiki/03-Mechanics/Auction.md#marketable-items), ha a tárgy eladható.
+- **A zsákmány.** Az eredeti esélyeivel kisorsolják, kivéve hogy az Echo Shard esélye kétszeres, és kettesével hullik, majd minden mennyiséget megszoroznak az aránnyal (egy egység töredéke esély még egyre). Ládaként hullik a roncsnál, előbb a legtöbb sebzést okozó pilótának és a klánjának, később a térképen bárkinek, aztán eltűnik. Ha a legtöbbet sebző pilóta [csoportjában](/wiki/03-Mechanics/Groups.md) két vagy több olyan pilóta van, aki [részt szerzett](/wiki/03-Mechanics/Cargo.md#personal-crates) és meg is kaphatja, a zsákmányt ehelyett egyenlően [személyes ládákba](/wiki/03-Mechanics/Cargo.md#personal-crates) osztják, mindegyiküknek egybe, amely eleinte csak a pilótájáé, később bárkié a térképen. Az a csoporttag, aki nem szerzett részt vagy nincs elég ideje bent, nem kap ládát, ahogy az sem, akit a napi vagy heti korlát visszatart, ha a fenti szabályok szerint fizetett pilóta is sebezte az idegent (lásd **A korlátok**). A többi csoport és az egyedül repülő pilóták megkapják a részük fizetségét, de ebből a zsákmányból nem kapnak ládát. A térkép egyszerre csak bizonyos számú ládát bír el, ezért szedd fel őket menet közben, és ami a térképen marad, amikor a kazamata bezár, azzal együtt elvész. A teljesítés tárgyaival ellentétben ezek egy idegen közönséges zsákmányai: [eladhatod őket az Aukción](/wiki/03-Mechanics/Auction.md#marketable-items), ha a tárgy eladható.
 - **Ami nem fizet.** A Hadúr nem fizet megsemmisítésért, csak a teljesítésért. A Goombahok, amelyeket hív, semmit sem fizetnek, mert a hívás addig újra jön, amíg a harc tart. A [küldetéseknek](/wiki/03-Mechanics/Quests.md#where-it-counts) ettől még számítanak, mint bármelyik Dungeon Goombah.
 - **Nem a játék megsemmisítése.** A kazamatában elért megsemmisítés nem számít bele az eredményekbe, a megsemmisítés-számlálókba, a wipe-pontokba, egy megsemmisítés PvE-pontjaiba, a drónokba és a P.E.T.-ekbe. A küldetésekbe csak két esetben számít bele ([Hol számít](/wiki/03-Mechanics/Quests.md#where-it-counts)): olyan lépésnél, amely a kazamata saját idegeneit kéri, például Dungeon Goombahokat, és olyan kilövéses lépésnél, amely nem nevez meg szektort: ott egy Dungeon Goombah Goombahnak, egy Dungeon Crystalys vagy a Twinje pedig Crystalysnak számít.
-- **A korlátok.** A fenti napi és heti korlátok **a teljesítést** és a kazamata saját árfolyamát tartják vissza az idegenekért, de nem az idegenek fizetségét. Aki ma már kapott fizetést a fokozatért, vagy megkapta a hét összes fizetett teljesítését, minden megsebzett idegenért továbbra is azt kapja, amit az eredeti fizet: hajótest- és pajzsarány nélkül (a Twin és a későbbi fokozatok idegenei szívósabbak az eredetijüknél, ezért az ilyen pilótának kevesebbet fizetnek, mint a többieknek), Echo Shard-bónusz nélkül és világszorzó nélkül, mint itt mindenkinek. A része az ő és a fenti szabályok által fizetett pilóták által okozott teljes sebzésből való részesedése: egyötöde az eredeti fizetségének egyötöde, és mint mindenhol, egy huszad alatti részesedés semmi. Ez a többi pilóta fizetségén felül jár, akiknek a része nem változik. Ha csak ilyen pilóták sebezték meg az idegent, megosztoznak az egész fizetségén a sebzés szerint, a zsákmánya pedig úgy hullik, mint itt bármelyik idegené: a legtöbb sebzést okozó pilóta ládájaként, vagy a csoportján belül egy-egy személyes ládaként minden pilótának, aki megsebezte; ha egy olyan pilóta is megsebezte, akit a fenti szabályok fizetnek, a zsákmány az övé, az övéké pedig csak a fizetség. Egy kazamata, amelyet nem teljesítenek, a megsemmisítéseket a fentiek szerint fizeti, a teljesítésért pedig semmit.
+- **A korlátok.** A fenti napi és heti korlátok **a teljesítést** és a kazamata saját árfolyamát tartják vissza az idegenekért, de nem az idegenek fizetségét. Aki ma már kapott fizetést a fokozatért, vagy megkapta a hét összes fizetett teljesítését, minden megsebzett idegenért továbbra is azt kapja, amit az eredeti fizet: hajótest- és pajzsarány nélkül (a Twin és a későbbi fokozatok idegenei szívósabbak az eredetijüknél, ezért az ilyen pilótának kevesebbet fizetnek, mint a többieknek), Echo Shard-bónusz nélkül és világszorzó nélkül, mint itt mindenkinek. A része az ő és a fenti szabályok által fizetett pilóták által okozott teljes sebzésből való részesedése: egyötöde az eredeti fizetségének egyötöde, és mint mindenhol, egy huszad alatti részesedés semmi. Ez a többi pilóta fizetségén felül jár, akiknek a része nem változik. Ha csak ilyen pilóták sebezték meg az idegent, megosztoznak az egész fizetségén a sebzés szerint, a zsákmánya pedig úgy hullik, mint itt bármelyik idegené: a legtöbb sebzést okozó pilóta ládájaként, vagy a csoportján belül egy-egy személyes ládaként minden pilótának, aki [részt szerzett](/wiki/03-Mechanics/Cargo.md#personal-crates); ha egy olyan pilóta is megsebezte, akit a fenti szabályok fizetnek, a zsákmány az övé, az övéké pedig csak a fizetség. Egy kazamata, amelyet nem teljesítenek, a megsemmisítéseket a fentiek szerint fizeti, a teljesítésért pedig semmit.
 
 ## A klánbank jutalma {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ A klánbank is kap fizetséget, kreditben és nem Thuliumban, amikor a klán egy
 | **1. fokozat** | 10 000 000 |
 | **2. fokozat** | 20 000 000 |
 | **3. fokozat** | 30 000 000 |
+| **Romlott kazamata** | 40 000 000 |
 
 - **A klán kora**: Legalább 3 nap
 - **Kifizetett pilóták**: Legalább 3 a kazamatában

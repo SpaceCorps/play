@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Saisons und Belohnungen -->
 # Saisons und Belohnungen {#seasons-and-rewards}
 
-Jeder Wipe schließt deine Saison ab. Der Server schreibt den Rang auf, den du erreicht hast, deinen Platz in der Rangliste deines Konzerns und deine Zahlen der Saison, und er bezahlt dich für den Rang. Diese Seite hat die Belohnungen nach Rang, sagt, wer bezahlt wird, wie die Rangpunkte neu beginnen, was der Saisonbericht und dein Verlauf zeigen und wo die Obergrenzen ins Spiel kommen. Der Rest des Wipes steht auf [Wipe-Zeitleiste & Saisons](/wiki/03-Mechanics/Wipe-Timeline.md).
+Jeder Wipe schließt deine Saison ab. Der Server schreibt den Rang auf, den du erreicht hast, deinen Platz in der Rangliste deines Konzerns in der Welt, in der du gespielt hast, und deine Zahlen der Saison, und er bezahlt dich für den Rang. Diese Seite hat die Belohnungen nach Rang, sagt, wer bezahlt wird, wie die Rangpunkte neu beginnen, was der Saisonbericht und dein Verlauf zeigen und wo die Obergrenzen ins Spiel kommen. Der Rest des Wipes steht auf [Wipe-Zeitleiste & Saisons](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## Was eine Saison zahlt {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Du wirst für den Rang bezahlt, den du im Augenblick des Wipes hältst, so wie d
 | 23 | Admiral | 45.000 | 5.250.000 | 11.200 | 350 | 7 |
 | 24 | Senior-Admiral | 50.000 | 6.300.000 | 13.500 | 400 | 7 |
 
-**Die Krone.** Der Pilot mit den meisten PvE-Punkten des ganzen Servers beim Wipe bekommt **+100 Wipe-Punkte** und **7 Tage Premium** zusätzlich zur Belohnung seines Rangs.
+**Die Krone.** Jede Welt hat eine. Der Pilot mit den meisten PvE-Punkten einer Welt beim Wipe bekommt **+100 Wipe-Punkte** und **7 Tage Premium** zusätzlich zur Belohnung seines Rangs.
 
 ### Container nach Stufe {#containers-by-tier}
 
@@ -70,7 +70,7 @@ Beute-Container werden nach der **Stufe** deines Rangs gezahlt: Drei Ränge erge
 
 ### Saison-Looks {#season-looks}
 
-Zwei [Looks](/wiki/06-Items/Cosmetics.md) kommen von deinem Rang: die Aura **Laurel** ab Junior-General und der Abgaseffekt **Prism** ab Junior-Admiral. Jeder wird einmal vergeben und bleibt für immer auf deinem Konto. Der Pilot mit der Krone bekommt außerdem die Aura **Crown** und den Abgaseffekt **Sovereign**.
+Zwei [Looks](/wiki/06-Items/Cosmetics.md) kommen von deinem Rang: die Aura **Laurel** ab Junior-General und der Abgaseffekt **Prism** ab Junior-Admiral. Jeder wird einmal vergeben und bleibt für immer auf deinem Konto. Ein Pilot mit einer Krone bekommt außerdem die Aura **Crown** und den Abgaseffekt **Sovereign**.
 
 ## Wer bezahlt wird {#who-is-paid}
 
@@ -93,7 +93,7 @@ Die Saison 2, die mit dem Wipe vom 6. November 2026 begann, war die erste, die s
 
 Hat ein Wipe deine Saison abgeschlossen, öffnet sich an der Basis einmal ein **Saisonbericht**, wenn du nach ihm das erste Mal an der Basis bist. Warst du offline, wartet er auf dich. Er zeigt:
 
-* deinen Rang und Platz in der Rangliste deines Konzerns (und die Krone, falls du sie trugst);
+* deinen Rang und Platz in der Rangliste deines Konzerns in der Welt, in der du gespielt hast (und die Krone, falls du sie trugst);
 * deine Zahlen des Wipes: PvE- und PvP-Punkte, gewonnene Level, Erfahrung, Ehre, Abschüsse, Missionen und Spielzeit;
 * was **behalten** wurde: deine Schiffe, die Ausrüstung, die ihren Platz behielt, den Inhalt deines Transport-Cache;
 * was **verloren** ging: die Gegenstände außerhalb des Cache und, falls eine Obergrenze galt, die Credits und das Thulium darüber;

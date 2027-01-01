@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf19a79a709d51e3 -->
+<!-- wiki-i18n source: b600898a2e9e9383 -->
 <!-- wiki-i18n title: Schmiede -->
 # Die Schmiede {#the-forge}
 
@@ -101,6 +101,7 @@ Alle vier Sockel eines Stücks abzustimmen kostet 150 Echo Shards (10 + 20 + 40 
 | Clan-Dungeon: Stufe 1 | 24 | 10 |
 | Clan-Dungeon: Stufe 2 | 16 | 12 |
 | Clan-Dungeon: Stufe 3 | 16 | 14 |
+| Clan-Dungeon: Stufe 4 | 16 | 16 |
 
 - **Solo-Tore** zahlen ihre Shards bei jedem Abschluss, **Clan-Dungeons** bei jedem bezahlten Abschluss einer Stufe.
 - **Heartshards** gibt es beim ersten Abschluss jedes Tors und jeder Dungeon-Stufe in einer Saison (1) und mit 5 % Wahrscheinlichkeit 1 weiteren bei jedem Abschluss. Auch die seltenen NPCs droppen sie: 10 % bei Davidski, 5 % bei Dormant Force und bei Tesseract. Den Rest zeigt die Seite [Ressourcen](/wiki/06-Items/Resources.md#heartshard).

@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Sezonlar ve ödüller -->
 # Sezonlar ve ödüller {#seasons-and-rewards}
 
-Her sıfırlama sezonunu kapatır. Sunucu ulaştığın rütbeyi, şirketinin listesindeki yerini ve sezon sayılarını kaydeder ve rütben için sana ödeme yapar. Bu sayfada rütbeye göre ödüller, kimin ödeme aldığı, sıralama puanlarının nasıl yeniden başladığı, Sezon Raporu ile geçmişinin ne gösterdiği ve üst sınırların nerede devreye girdiği var. Sıfırlamanın geri kalanı [Sıfırlama zaman çizelgesi ve sezonlar](/wiki/03-Mechanics/Wipe-Timeline.md) sayfasında.
+Her sıfırlama sezonunu kapatır. Sunucu ulaştığın rütbeyi, oynadığın dünyada şirketinin listesindeki yerini ve sezon sayılarını kaydeder ve rütben için sana ödeme yapar. Bu sayfada rütbeye göre ödüller, kimin ödeme aldığı, sıralama puanlarının nasıl yeniden başladığı, Sezon Raporu ile geçmişinin ne gösterdiği ve üst sınırların nerede devreye girdiği var. Sıfırlamanın geri kalanı [Sıfırlama zaman çizelgesi ve sezonlar](/wiki/03-Mechanics/Wipe-Timeline.md) sayfasında.
 
 ## Bir sezon ne öder {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Sıfırlama anında taşıdığın rütbe için ödeme alırsın, Şirket sayfas
 | 23 | Amiral | 45.000 | 5.250.000 | 11.200 | 350 | 7 |
 | 24 | Kıdemli Amiral | 50.000 | 6.300.000 | 13.500 | 400 | 7 |
 
-**Taç.** Sıfırlamada tüm sunucuda en çok PvE puanı olan pilot, rütbesinin ödülüne ek olarak **+100 sıfırlama puanı** ve **7 gün Premium** alır.
+**Taç.** Her dünyanın bir tacı vardır. Sıfırlamada bir dünyada en çok PvE puanı olan pilot, rütbesinin ödülüne ek olarak **+100 sıfırlama puanı** ve **7 gün Premium** alır.
 
 ### Kademeye göre konteynerler {#containers-by-tier}
 
@@ -70,7 +70,7 @@ Ganimet konteynerleri rütbenin **kademesine** göre ödenir: üç rütbe bir ka
 
 ### Sezon görünümleri {#season-looks}
 
-İki [görünüm](/wiki/06-Items/Cosmetics.md) rütbenden gelir: Genç General’den itibaren **Laurel** aurası ve Genç Amiral’den itibaren **Prism** egzoz efekti. Her biri bir kez verilir ve hesabında sonsuza kadar kalır. Tacı taşıyan pilot ayrıca **Crown** aurasını ve **Sovereign** egzoz efektini alır.
+İki [görünüm](/wiki/06-Items/Cosmetics.md) rütbenden gelir: Genç General’den itibaren **Laurel** aurası ve Genç Amiral’den itibaren **Prism** egzoz efekti. Her biri bir kez verilir ve hesabında sonsuza kadar kalır. Bir taç taşıyan pilot ayrıca **Crown** aurasını ve **Sovereign** egzoz efektini alır.
 
 ## Kim ödeme alır {#who-is-paid}
 
@@ -93,7 +93,7 @@ Sezon Raporu, bir şey eksikse neyin eksik olduğunu söyler.
 
 Bir sıfırlama sezonunu kapattığında, üste bir kez, sonrasında üste ilk geldiğinde bir **Sezon Raporu** açılır. Çevrim dışıysan seni bekler. Şunu gösterir:
 
-* rütbeni ve şirketinin listesindeki yerini (ve taşıdıysan tacı);
+* rütbeni ve oynadığın dünyada şirketinin listesindeki yerini (ve taşıdıysan tacı);
 * sıfırlamadaki sayılarını: PvE ve PvP puanları, yükselen seviyeler, deneyim, onur, öldürmeler, görevler ve oynama süresi;
 * nelerin **korunduğunu**: gemilerin, yerini koruyan teçhizat, Nakliye Deposu’nun içeriği;
 * nelerin **kaybolduğunu**: Depo dışındaki eşyalar ve bir üst sınır uygulandıysa onun üstündeki kredi ve Thulium;

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: e6459eda350fadba -->
+<!-- wiki-i18n source: 79e6fbc47b7d3d2f -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -86,14 +86,14 @@ Das offene Tor ist ein Mechanismus, der alle in seiner Nähe mitnimmt, kein Port
 - **Der Server entscheidet.** Was kein Licht zeigt, wird deinem Spiel gar nicht geschickt, daher ist das Dunkel im PvP fair.
 - **Ein anvisiertes Alien außerhalb des Bildschirms.** Ist ein Alien, das du anvisiert hast, beleuchtet, liegt aber außerhalb des Bildschirms, zeigt ein roter Pfeil am Bildschirmrand auf es, mit seinem Namen und seiner Entfernung. Er zeigt nur, was dein Spiel schon hat: Ein Alien, das kein Licht zeigt, wird weiterhin nicht gezeichnet, und eine Anvisierung darauf endet weiterhin nach 3 Sekunden.
 - **Dunkel fliegen.** Drücke **0** (standardmäßig), um dein Licht auszuschalten: Andere Piloten sehen dich nur, wenn ein anderes Licht auf dich fällt, und du siehst nur, was leuchtet. Schießen schaltet dein Licht für 5 Sekunden wieder ein. Im Dunkeln ohne dein Licht wächst deine Angst um die Hälfte schneller.
-- **Die Karte ist Nebel.** `DV-1` besteht aus 2.304 Feldern zu 2.000 Einheiten, schwarz, bis dein Licht sie findet; was du findest, bleibt für immer deins. Die Galaxiekarte zeigt, wie viel du erkundet hast (**Erkundet 37 %**).
+- **Die Karte ist Nebel.** `DV-1` besteht aus 2.304 Feldern zu 2.000 Einheiten, schwarz, bis dein Licht sie findet; was du findest, bleibt für immer deins. Die Galaxiekarte zeigt, wie viel du erkundet hast (**Erkundet 37 %**). Sobald du 90 % der Karte erkundet hast, markiert die große Karte jedes Feld, das du noch nicht gefunden hast, die letzten paar hell. Ein paar Felder des Graveyard sind massives Wrack, in das kein Schiff hineinfliegen kann: Fehlen dir nur noch sie, zählen sie als erkundet.
 
 ### Licht und Wände {#light-and-walls}
 
 - **Wände halten dein Licht auf.** Dein Kegel und dein Lichthof dringen nicht durch Kristall, Wracks oder Fels. Ein Alien oder ein dunkel fliegendes Schiff hinter einer Wand wird für dich nicht beleuchtet: Es wird nicht gezeichnet, hat keinen Namen und keinen Lebensbalken, und du kannst es nicht anvisieren. Das macht die Hollows zu einem echten Labyrinth. Innerhalb von 150 Einheiten um dein Schiff bleibt nichts verborgen.
 - **Was leuchtet, wird nie aufgehalten.** Ein Schiff mit eingeschaltetem Licht leuchtet für sich selbst (dein Licht verrät dich), und Laternen, Last Light und die Breach leuchten über Wände hinweg: Die Void bleibt draußen, was auch dazwischen steht. Leuchtfackeln, Void Blooms und der Köder des Anglers leuchten ebenfalls über Wände hinweg, zeigen aber nur, was in ihnen steht.
 - **Der Server entscheidet.** Was eine Wand vor dir verbirgt, wird gar nicht an dein Spiel gesendet; ein veränderter Client hat also nichts zu verraten.
-- **Computer zeichnen die Schatten, Handys nicht.** **Wandschatten** (Einstellungen, Grafik) ist auf dem Computer standardmäßig an und ändert nur das Bild. Handys und der Browser zeichnen keine Schatten; der Server verbirgt für sie dasselbe.
+- **Computer zeichnen die Schatten, Handys nur mit Computergrafik.** **Wandschatten** (Einstellungen, Grafik) ist standardmäßig an und ändert nur das Bild. Handys mit der Grafik **Handy** (der Standard) und der Browser zeichnen keine Schatten; der Server verbirgt für sie dasselbe.
 - **Eine Wand, die weg ist, hält nichts auf.** Wird Kristall zerschossen (siehe unten), gehen dein Licht, deine Schüsse und dein Kurs sofort durch die Lücke.
 
 ### Zerbrechlicher Kristall {#breakable-crystal}
@@ -223,6 +223,15 @@ The Drowned Flagship
 The Listener
 ```
 
+### Beute in der Gruppe {#group-loot}
+
+Die **benannten Teile** der Deep Void werden nicht geteilt. Es sind Dark Matter Plate, Lurker Fang, Angler Lure, Leviathan Scale, Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard und Void Coordinates.
+
+- **Jeder Pilot, der sich einen Anteil verdient, bekommt alle.** Die Teile werden pro Abschuss einmal ausgewürfelt, und jeder solche Pilot bekommt dieselben Teile. Beim Leviathan, bei der Drowned Flagship und beim Listener sowie immer dann, wenn sich zwei oder mehr Piloten einen Anteil verdient haben, liegen sie in einer eigenen [privaten Kiste](/wiki/03-Mechanics/Cargo.md#private-boxes), die nur er sehen und einsammeln kann. Wer sich bei einer anderen Kreatur als Einziger einen Anteil verdient hat, findet sie in deren gewöhnlicher Kiste, sofern das Spielprotokoll nicht sagt, dass sie in einer privaten Kiste liegen. Eine Fünfergruppe, in der alle ihren Beitrag geleistet haben, bekommt fünf Flagship Logs, wo ein Pilot allein eines bekommt.
+- **Wer sich einen Anteil verdient**, ist überall gleich geregelt: 3 % des Schadens oder in einer Gruppe 3 % des Einsteckens oder der Heilung, zusammen mit mindestens 0,5 % des Schadens ([persönliche Kisten](/wiki/03-Mechanics/Cargo.md#personal-crates)).
+- **Der Rest ist eine Gesamtmenge.** Munition, Raketen, Dark Matter, Cores und alles andere werden geteilt: zwischen Gruppen und Einzelpiloten so, wie der Boss sie bezahlt, und innerhalb einer Gruppe zu gleichen Teilen.
+- **Ein gerufener Boss kopiert nichts.** Seine Teile gibt es nur einmal, geteilt wie der Rest.
+
 ### Der Leviathan {#the-leviathan}
 
 Ein gegliederter Wurm von etwa **10.000 Einheiten** Länge streift durch die **Silent Expanse**. Du siehst ihn nur, wo ein Licht auf ihn fällt, und die Augen entlang seines Körpers.
@@ -237,7 +246,7 @@ Ein gegliederter Wurm von etwa **10.000 Einheiten** Länge streift durch die **S
 - **Er bleibt in seinem Gebiet** in der Silent Expanse.
 - **Unter 60 %** rollt er sich um eine Gruppe: Zerbrich das leuchtende Segment, um den Ring zu öffnen. **Unter 30 %** verbrennen die Laternen in seiner Nähe ihren Brennstoff fünfmal so schnell.
 - In seiner Nähe wächst deine Angst um eins mehr pro Sekunde, also ist ein langer Kampf auch ein Rennen gegen das Monster.
-- Er kommt {{guide:vitals.respawn@The Leviathan}} nach seinem Tod zurück. Seine Kiste wird einmal ausgewürfelt und unter den Piloten geteilt, die sein Abschuss bezahlt.
+- Er kommt {{guide:vitals.respawn@The Leviathan}} nach seinem Tod zurück. Seine Beute wird einmal ausgewürfelt: Die benannten Teile gehen an jeden Piloten, der sich einen Anteil verdient hat, der Rest wird geteilt ([Beute in der Gruppe](#group-loot)).
 
 ### Die Drowned Flagship {#the-drowned-flagship}
 
@@ -247,7 +256,7 @@ Das Flaggschiff der Expedition, vom Static übernommen, liegt im Herzen des **Gr
 - **Von zwei Dritteln bis zu einem Drittel: Lights Out.** Alle {{guide:behaviour.ability:lightsout.everySeconds@The Drowned Flagship}} Sekunden verliert jeder Pilot im Umkreis von {{guide:behaviour.ability:lightsout.reach@The Drowned Flagship}} Einheiten sein Licht für {{guide:behaviour.ability:lightsout.seconds@The Drowned Flagship}} Sekunden (Feuern bringt es nicht zurück), und ebenso die Laternen und Leuchtfackeln in dieser Reichweite (eine Laterne behält ihren Brennstoff und kommt wieder). Piloten, die das Schiff sehen, werden einige Sekunden vorher gewarnt. Revenants erheben sich und jagen die Piloten, die es verdunkelt hat. Last Light und die Breach gehen nie aus. Ein Pilot ohne Licht wird nicht beleuchtet: Ein Rivale, der dich nur an deinem eigenen Licht sah, kann dich auch nicht sehen oder anvisieren, und du siehst nur, was leuchtet.
 - **Unter einem Drittel: die Lecks.** Seine aufgerissene Hülle lässt Void Mites hinaus, bis es stirbt. Lights Out ist vorbei.
 - **Was es erweckt und freilässt, zählt für nichts.** Seine Revenants und Mites verhalten sich und verletzen wie alle anderen, zahlen aber nichts, lassen nichts fallen und zählen für keine Quest, keinen Auftrag und keine Rangliste.
-- Es kommt {{guide:vitals.respawn@The Drowned Flagship}} nach seinem Tod zurück, und seine Kiste geht an den Piloten, der den meisten Schaden gemacht hat. An seinem Abschuss teilzunehmen ist Schritt 8 der verschollenen Expedition.
+- Es kommt {{guide:vitals.respawn@The Drowned Flagship}} nach seinem Tod zurück. Seine Beute wird einmal ausgewürfelt: Die benannten Teile gehen an jeden Piloten, der sich einen Anteil verdient hat, der Rest wird geteilt ([Beute in der Gruppe](#group-loot)). An seinem Abschuss teilzunehmen ist Schritt 8 der verschollenen Expedition.
 
 ### Der Listener {#the-listener}
 
@@ -257,7 +266,7 @@ Die Quelle des Static: ein riesiges Kristallohr in der **Throat**, hinter dem le
 - **Bei {{guide:behaviour.ability:noise.stacks@The Listener}} Lärm kann er dich wählen.** Immer nur einen Piloten: ein kurzer Hinweis, dann ein schwerer Strahl. Der Strahl bricht ab, wenn du echtes Licht, eine sichere Zone oder eine Tarnung erreichst, eine Wand zwischen dich und ihn bringst, aus seiner Reichweite fliegst oder dunkel fliegst; ein Pilot, der schon dunkel ist, wird nicht gewählt. Nach einer Wahl wartet er einige Sekunden bis zur nächsten, und der gewählte Pilot fängt wieder bei null an.
 - **Ruhe löscht ihn.** {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} Sekunden dunkel fliegen ohne Schuss löscht deinen Lärm. Eine Crew ist abwechselnd laut.
 - Sein Körper ist breit: Die Reichweite deiner Laser wird bis zu seinem Rand gezählt, nicht bis zu seiner Mitte.
-- Er kommt {{guide:vitals.respawn@The Listener}} nach seinem Tod zurück. Seine Kiste wird einmal gewürfelt und unter den Piloten aufgeteilt, die sein Abschuss bezahlt; eine **Void Coordinates** ist darin. An seinem Abschuss teilzunehmen ist Schritt 10 der verschollenen Expedition; er öffnet das Portal nach [`DV-2`](#dv-2-event-horizon).
+- Er kommt {{guide:vitals.respawn@The Listener}} nach seinem Tod zurück. Seine Beute wird einmal ausgewürfelt: Die benannten Teile gehen an jeden Piloten, der sich einen Anteil verdient hat, der Rest wird geteilt ([Beute in der Gruppe](#group-loot)). Unter den Teilen sind **Void Coordinates**, einmal. An seinem Abschuss teilzunehmen ist Schritt 10 der verschollenen Expedition; er öffnet das Portal nach [`DV-2`](#dv-2-event-horizon).
 
 ### Der Besuch des Dormant-Schwarms {#the-dormant-swarms-visit}
 
@@ -269,14 +278,14 @@ Kennst du einen Boss, kannst du ihn zurückrufen, solange er tot ist: aus seinem
 
 - **Du musst ihn kennen.** Scanne den Boss 5-mal (ein Organic Scanner II zählt doppelt, also 3 Scans); der Block **Zurückrufen** im Eintrag listet dann auf, was noch fehlt. Du musst auf `DV-1` fliegen, außerhalb einer sicheren Zone.
 - **Ein Preis in jeder Welt.** Nichts vervielfacht ihn: Ein Pilot aus Alpha, Beta oder Gamma zahlt dasselbe, aus seinem Hangar und seiner Börse.
-- **Er kommt 60 Sekunden nach dem Ruf**, durch seinen eigenen Spawn, mit seiner üblichen Kiste, Bezahlung, den Regeln für den Anspruch und den Museumsteilen. Nur du erfährst es: Keine Karte hört davon. Nach einem Ruf kann `DV-1` 5 Minuten lang nicht erneut gerufen werden, für keinen der drei.
+- **Er kommt 60 Sekunden nach dem Ruf**, durch seinen eigenen Spawn, mit seiner üblichen Kiste, Bezahlung, den Regeln für den Anspruch und den Museumsteilen. Seine benannten Teile werden dabei nicht kopiert: ein Satz für den Abschuss ([Beute in der Gruppe](#group-loot)). Nur du erfährst es: Keine Karte hört davon. Nach einem Ruf kann `DV-1` 5 Minuten lang nicht erneut gerufen werden, für keinen der drei.
 - **Ein Boss, den niemand angreift, verschwindet nach 10 Minuten, und der Ruf wird erstattet.** Einer, der getroffen wurde, bleibt, solange er lebt, und verschwindet nach 24 Stunden; dann wird der Ruf nicht erstattet. Auch nicht, wenn eine andere Crew ihn tötet, denn der Ruf wurde genutzt.
 - **Manche Rufe werden abgelehnt.** Solange der Boss draußen ist, solange ein Ruf für ihn läuft und wenn er innerhalb der Minute von selbst zurückkäme: Niemand bezahlt für einen Boss, der ohnehin kam.
 
 | Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Credits | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Leviathan | 29.610 | 29.610 | 190 | 9 | 33.659.000 | 67.318 |
-| Drowned Flagship | 12.640 | 12.630 | 160 | 4 | 16.849.500 | 33.699 |
+| Drowned Flagship | 13.130 | 13.130 | 170 | 4 | 16.738.000 | 33.476 |
 | Listener | 51.660 | 51.650 | 220 | keine | 50.357.000 | 100.714 |
 
 ## Die verschollene Expedition {#the-lost-expedition}

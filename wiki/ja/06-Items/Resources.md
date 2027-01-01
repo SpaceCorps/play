@@ -950,7 +950,7 @@
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **ソロゲート**：クリアするたびにAlpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34。
-- **クランダンジョン**：ステージ1、2、3を報酬付きでクリアすると24, 16 と 16。
+- **クランダンジョン**：報酬付きクリア1回につき、ステージ順に24, 16, 16 と 16。
 - **クランダンジョンのエイリアン**：上の表の確率の2倍でドロップします。
 - **クランダンジョンのエイリアン**：1個ではなく2個をまとめてドロップします。
 - **運とResource Magnet Booster**：どちらも増やしません。オークションに出品することはできません。
@@ -969,7 +969,7 @@
 **入手方法**
 
 - **ソロゲート**：クリアするたびにAlpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54。
-- **クランダンジョン**：ステージ1、2、3を報酬付きでクリアすると10, 12 と 14。
+- **クランダンジョン**：報酬付きクリア1回につき、ステージ順に10, 12, 14 と 16。
 - **運とResource Magnet Booster**：どちらも増やしません。オークションに出品することはできません。
 - **それ以外**：ショップでは販売していません。
 

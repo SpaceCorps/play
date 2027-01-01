@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Enjambre Tesseract -->
 # Enjambre Tesseract {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ El enjambre Tesseract es una única nave nodriza enorme, el **Tesseract**, y los
 - **Los Facets vuelan alrededor del Tesseract y disparan a quien tengan al alcance.** No van tras el que más daño causa ni tras ningún piloto en particular: cada Facet vuela sus propios tramos cortos hacia lugares al azar de un anillo amplio alrededor del Tesseract, en todas las direcciones, y en cuanto un piloto que ha impactado al Tesseract está a su alcance, dispara al más cercano de ellos. Un grupo que se mantiene unido está al alcance de menos Facets a la vez y reparte su fuego entre todos, a diferencia de un grupo repartido alrededor del Tesseract. Un Facet tiene poco casco y poco escudo, y derribar uno paga lo que paga un [Phantasm](/wiki/04-Aliens/Phantasm.md), pero le quita una salva a los pilotos que tiene cerca. Un piloto que no ha impactado al Tesseract no es su objetivo.
 - **A quien se mantiene lo bastante lejos lo dejan en paz.** Los Facets nunca se alejan del Tesseract más que la distancia de la lista *De un vistazo*; un piloto que se queda más allá de esa distancia y del alcance del láser de un Facet no recibe disparos, por mucho daño que haya causado. Un Facet sin nadie a quien disparar sigue volando alrededor del Tesseract y se va cuando dejan en paz al Tesseract.
 - **Beta y Gamma son más duros.** Los enjambres de esos mundos son más fuertes ([Mundos](/wiki/05-Swarms/Swarms.md#the-worlds)), y lo mismo la reparación del Tesseract y la salva de cada Facet.
-- **Los sectores de peligro son PvP.** Un rival puede atacar al grupo en mitad del combate. No hay ninguna caja junto a los restos que pueda esperar: el botín es una [caja privada](/wiki/03-Mechanics/Cargo.md#private-boxes) para cada piloto al que paga el derribo, que solo ese piloto puede ver y recoger. No vayas solo.
+- **Los sectores de peligro son PvP.** Un rival puede atacar al grupo en mitad del combate. No hay ninguna caja junto a los restos que pueda esperar: el botín queda en [cajas privadas](/wiki/03-Mechanics/Cargo.md#private-boxes), una para cada piloto que se haya ganado una parte en un bando que cobra, que solo ese piloto puede ver y recoger. No vayas solo.
 - **El Tesseract vuelve** pasado el tiempo de la lista *De un vistazo*, con toda su fuerza, en su lugar fijo.
 
 ## Los tres pasos del líder {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ Su combate tiene tres pasos ([cómo funcionan](/wiki/03-Mechanics/Special-Abilit
 
 ## Recompensas y botín {#rewards-and-drops}
 
-El Tesseract paga por el combate que es: tanto como muchos Crystalys juntos, y más por el daño que aguanta que un Crystalys, el alienígena mejor pagado. La paga se reparte según el daño entre los pilotos que lo combatieron ([cómo paga el derribo de un jefe](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). No hay caja para el piloto que más daño causa. Cada piloto al que paga el derribo recibe su propia [caja privada](/wiki/03-Mechanics/Cargo.md#private-boxes), que solo él ve y puede recoger, durante 10 minutos, con Reinforced Hull Plates, Velkonite y Orvium Reinforced Plates, Power Cores, Ancient Control Units y Dark Matter. Se tira para su parte del daño, como el botín de un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): quien causó un quinto del daño recibe cerca de un quinto de las cantidades de la tabla, y en un grupo cada piloto recibe su parte de la del grupo, como se reparte la paga. La Dark Matter tiene un tope por piloto: de un derribo recibe 5 como máximo, por grande que sea su parte (en un grupo primero se separa la parte de cada piloto, y el tope es el de cada uno), y lo que pasa del tope se pierde, no se reparte entre los demás. Un Facet paga lo que paga un [Phantasm](/wiki/04-Aliens/Phantasm.md) en Créditos, Thulium, XP y Honor, y su derribo cuenta como derribo (en tus estadísticas, para los logros y para la experiencia de tus drones y P.E.T.s), pero no suelta nada y no suma puntos PvE.
+El Tesseract paga por el combate que es: tanto como muchos Crystalys juntos, y más por el daño que aguanta que un Crystalys, el alienígena mejor pagado. La paga se reparte según el daño entre los pilotos que lo combatieron ([cómo paga el derribo de un jefe](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). No hay caja para el piloto que más daño causa. Cada piloto que se haya ganado una parte en un bando que cobra recibe su propia [caja privada](/wiki/03-Mechanics/Cargo.md#private-boxes), que solo él ve y puede recoger, durante 10 minutos, con Reinforced Hull Plates, Velkonite y Orvium Reinforced Plates, Power Cores, Ancient Control Units y Dark Matter. Se tira para su parte del daño, como el botín de un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): quien causó un quinto del daño recibe cerca de un quinto de las cantidades de la tabla, y en un grupo los pilotos que [se han ganado una parte](/wiki/03-Mechanics/Cargo.md#personal-crates) se reparten a partes iguales la del grupo. La Dark Matter tiene un tope por piloto: de un derribo recibe 5 como máximo, por grande que sea su parte (en un grupo primero se separa la parte de cada piloto, y el tope es el de cada uno), y lo que pasa del tope se pierde, no se reparte entre los demás. Un Facet paga lo que paga un [Phantasm](/wiki/04-Aliens/Phantasm.md) en Créditos, Thulium, XP y Honor, y su derribo cuenta como derribo (en tus estadísticas, para los logros y para la experiencia de tus drones y P.E.T.s), pero no suelta nada y no suma puntos PvE.
 
 ## Las cifras {#the-numbers}
 
@@ -82,7 +82,7 @@ Base: Crystalys, con 1.250 % del casco; no tiene arma, y su escudo y su velocid
 | Honor | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | Puntos PvE por derribo | 42 | 42 | 42 |
 
-**Botín para cada piloto al que paga el derribo**: una caja para cada uno, solo para él, con su parte de estas cantidades.
+**Botín para cada piloto que se haya ganado una parte en un bando que cobra**: una caja para cada uno, solo para él, con su parte de estas cantidades.
 
 | Objeto |
 | :--- |

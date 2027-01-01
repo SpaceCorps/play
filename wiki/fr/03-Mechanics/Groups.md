@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Groupes -->
 # Groupes {#groups}
 
@@ -39,7 +39,7 @@ Chacun reçoit une part proportionnelle à son **niveau**, quelle que soit sa co
 
 La notification de l’élimination le dit : la ligne **RÉCOMPENSES** de l’auteur de l’élimination indique sa part, suivie de « Récompenses partagées avec 2 coéquipiers : votre part est de 40 % », et un coéquipier qui reçoit une part lit « *Alien* a été abattu par *pilote* ; la part de votre groupe vous rapporte » avec les montants. Les notifications s’affichent dans le Journal de jeu.
 
-Ce qui reste à l’auteur de l’élimination seul : la **caisse de cargaison** (butin et ressources ; l’exception est un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), dont le butin est une caisse privée pour chaque coéquipier payé d’une part), l’élimination dans ses statistiques et son classement, le décompte d’éliminations des points de réinitialisation et l’expérience des drones. Les éliminations d’autres pilotes ne sont pas partagées. Une exception de plus : quand au moins deux pilotes d’un groupe ont endommagé l’alien, son butin est réparti selon les dégâts infligés en une [caisse personnelle](/wiki/03-Mechanics/Cargo.md#personal-crates) pour chacun d’eux.
+Ce qui reste à l’auteur de l’élimination seul : la **caisse de cargaison** (butin et ressources ; l’exception est un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), dont le butin va dans des caisses privées, une pour chaque coéquipier qui en a gagné une part), l’élimination dans ses statistiques et son classement, le décompte d’éliminations des points de réinitialisation et l’expérience des drones. Les éliminations d’autres pilotes ne sont pas partagées. Autre exception : le butin d'un alien tué par votre groupe est **partagé à parts égales** entre les équipiers qui ont gagné une part en infligeant des dégâts, en encaissant ou en soignant (encaisser et soigner ne comptent qu’avec au moins 0,5 % des dégâts), chacun dans une [caisse personnelle](/wiki/03-Mechanics/Cargo.md#personal-crates). Les pièces nommées du [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) sont données en entier à chacun d'eux.
 
 ## Partage des missions {#sharing-missions}
 

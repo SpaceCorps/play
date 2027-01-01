@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Säsonger och belöningar -->
 # Säsonger och belöningar {#seasons-and-rewards}
 
-Varje wipe stänger din säsong. Servern skriver ner graden du nådde, din plats på din koncerns lista och dina siffror för säsongen, och betalar dig för graden. Den här sidan har belöningarna efter grad, vem som får betalt, hur rankingpoängen börjar om, vad Säsongsrapporten och din historik visar och var taken kommer in. Resten av wipen finns på [Wipe-tidslinje och säsonger](/wiki/03-Mechanics/Wipe-Timeline.md).
+Varje wipe stänger din säsong. Servern skriver ner graden du nådde, din plats på din koncerns lista i den värld du spelade i och dina siffror för säsongen, och betalar dig för graden. Den här sidan har belöningarna efter grad, vem som får betalt, hur rankingpoängen börjar om, vad Säsongsrapporten och din historik visar och var taken kommer in. Resten av wipen finns på [Wipe-tidslinje och säsonger](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## Vad en säsong betalar {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Du får betalt för graden du har i wipens ögonblick, så som Koncernsidan visa
 | 23 | Amiral | 45 000 | 5 250 000 | 11 200 | 350 | 7 |
 | 24 | Senior amiral | 50 000 | 6 300 000 | 13 500 | 400 | 7 |
 
-**Kronan.** Piloten med flest PvE-poäng på hela servern vid wipen får **+100 wipepoäng** och **7 dagar Premium** utöver belöningen för sin grad.
+**Kronan.** Varje värld har en. Piloten med flest PvE-poäng i en värld vid wipen får **+100 wipepoäng** och **7 dagar Premium** utöver belöningen för sin grad.
 
 ### Containrar efter nivå {#containers-by-tier}
 
@@ -70,7 +70,7 @@ Bytescontainrarna betalas ut efter **nivån** på din grad: tre grader bildar en
 
 ### Säsongsutseenden {#season-looks}
 
-Två [utseenden](/wiki/06-Items/Cosmetics.md) kommer från din grad: auran **Laurel** från Junior general och avgaseffekten **Prism** från Junior amiral. Vart och ett ges en gång och ligger kvar på ditt konto för alltid. Piloten med kronan får också auran **Crown** och avgaseffekten **Sovereign**.
+Två [utseenden](/wiki/06-Items/Cosmetics.md) kommer från din grad: auran **Laurel** från Junior general och avgaseffekten **Prism** från Junior amiral. Vart och ett ges en gång och ligger kvar på ditt konto för alltid. En pilot med en krona får också auran **Crown** och avgaseffekten **Sovereign**.
 
 ## Vem som får betalt {#who-is-paid}
 
@@ -93,7 +93,7 @@ Säsong 2, som började med wipen den 6 november 2026, var den första som räkn
 
 När en wipe har stängt din säsong öppnas en **Säsongsrapport** vid basen, en gång, första gången du är vid basen efter den. Om du var offline väntar den på dig. Den visar:
 
-* din grad och plats på din koncerns lista (och kronan, om du bar den);
+* din grad och plats på din koncerns lista i den värld du spelade i (och kronan, om du bar den);
 * dina siffror för wipen: PvE- och PvP-poäng, nivåer du gått upp, erfarenhet, heder, nedskjutningar, uppdrag och speltid;
 * vad som **behölls**: dina skepp, utrustningen som behöll sin plats, innehållet i ditt transportförråd;
 * vad som **gick förlorat**: föremålen utanför förrådet och, om ett tak gällde, krediterna och Thuliumet över det;

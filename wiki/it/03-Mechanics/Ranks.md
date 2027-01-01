@@ -1,35 +1,35 @@
-<!-- wiki-i18n source: 9576e6737d6e12e3 -->
+<!-- wiki-i18n source: f0d9a248b1ecd195 -->
 <!-- wiki-i18n title: Gradi -->
 # Gradi {#ranks}
 
-Ogni pilota ha un **grado**, da Pilota junior a Ammiraglio senior. È una scala militare di 8 livelli da 3 gradazioni ciascuno, 24 gradi in tutto. Il tuo grado deriva dai tuoi **punti PvE**: i punti che guadagni dall’ultimo reset con i livelli che sali, la tua esperienza e gli alieni che distruggi. Ogni grado richiede un **minimo** di punti PvE, e i sei gradi migliori hanno anche un numero fisso di **posti** in ogni corporazione. In volo il gioco mostra solo un piccolo **simbolo** davanti al nome di un pilota, così distingui a colpo d’occhio i migliori piloti di una corporazione da una recluta, e un pilota di tutto il server porta una **corona** dorata sopra il suo simbolo. Le parole si trovano nella pagina Corporazione e nel suggerimento di un simbolo.
+Ogni pilota ha un **grado**, da Pilota junior a Ammiraglio senior. È una scala militare di 8 livelli da 3 gradazioni ciascuno, 24 gradi in tutto. Il tuo grado deriva dai tuoi **punti PvE**: i punti che guadagni dall’ultimo reset con i livelli che sali, la tua esperienza e gli alieni che distruggi. Ogni grado richiede un **minimo** di punti PvE, e i sei gradi migliori hanno anche un numero fisso di **posti** per ogni corporazione in ogni mondo. In volo il gioco mostra solo un piccolo **simbolo** davanti al nome di un pilota, così distingui a colpo d’occhio i migliori piloti di una corporazione da una recluta, e un pilota di ogni mondo porta una **corona** dorata sopra il suo simbolo. Le parole si trovano nella pagina Corporazione e nel suggerimento di un simbolo.
 
 **In un minuto**
 
-- La tua corporazione tiene un’unica lista dei suoi piloti, con quello che ha più punti PvE per primo. Ogni corporazione ha la sua, e i piloti delle altre corporazioni non contano mai contro di te.
-- Hai il **grado più alto di cui i tuoi punti raggiungono il minimo e che ha ancora un posto libero nella tua corporazione**.
-- I sei gradi migliori hanno un numero di posti per corporazione: **Ammiraglio senior 1** (da 50.000 punti PvE), **Ammiraglio 2** (da 45.000), **Ammiraglio junior 4** (da 40.000), **Generale senior 8** (da 30.000), **Generale 10** (da 27.500) e **Generale junior 15** (da 25.000). I gradi sotto non hanno limite di piloti, e ognuno chiede 2.500 punti in meno del grado sopra, fino ai 2.500 del grado Capitano junior.
+- La tua corporazione tiene **in ogni mondo** (Alpha, Beta e Gamma) una lista dei suoi piloti, con quello che ha più punti PvE per primo. Ogni corporazione ha la sua, e i piloti delle altre corporazioni e degli altri mondi non contano mai contro di te.
+- Hai il **grado più alto di cui i tuoi punti raggiungono il minimo e che ha ancora un posto libero nella tua corporazione del tuo mondo**.
+- I sei gradi migliori hanno un numero di posti per corporazione in ogni mondo: **Ammiraglio senior 1** (da 50.000 punti PvE), **Ammiraglio 2** (da 45.000), **Ammiraglio junior 4** (da 40.000), **Generale senior 8** (da 30.000), **Generale 10** (da 27.500) e **Generale junior 15** (da 25.000). I gradi sotto non hanno limite di piloti, e ognuno chiede 2.500 punti in meno del grado sopra, fino ai 2.500 del grado Capitano junior.
 - **Stessi punti, stesso grado.** Due piloti con gli stessi punti non hanno mai gradi diversi. Quando l’ultimo posto di un grado cade dentro un pareggio, tutti i pari merito prendono il grado migliore, anche se così si superano i suoi posti.
-- Solo i piloti con punti PvE che hanno volato negli ultimi 30 giorni sono in una lista. Tutti gli altri sono Pilota junior finché non volano di nuovo, e non hanno un posto.
-- Una **corona** dorata sopra il simbolo segnala il pilota con più punti PvE di tutto il server: tutte le corporazioni, i tre mondi.
-- Il tuo grado si muove. Fino a Colonnello senior dipende solo dai tuoi punti, quindi può solo salire. I sei gradi migliori si muovono anche con gli altri piloti della tua corporazione: possono scendere quando altri prendono i posti sopra di te. Una discesa non viene mai annunciata; un nuovo grado migliore sì.
+- Solo i piloti con punti PvE che sono in un mondo e hanno volato negli ultimi 30 giorni sono in una lista. Tutti gli altri sono Pilota junior finché non è così, e non hanno un posto.
+- Una **corona** dorata sopra il simbolo segnala il pilota con più punti PvE di un mondo, qualunque sia la sua corporazione. Ogni mondo ha la sua corona.
+- Il tuo grado si muove. Fino a Colonnello senior dipende solo dai tuoi punti, quindi può solo salire. I sei gradi migliori si muovono anche con gli altri piloti della tua corporazione nel tuo mondo: possono scendere quando altri prendono i posti sopra di te. Una discesa non viene mai annunciata; un nuovo grado migliore sì.
 - Al reset i punti ricominciano da zero, quindi le liste ricominciano da capo e ogni stagione è una nuova scalata. Il tuo grado della stagione entra nella tua cronologia e paga le sue ricompense ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md)). (La stagione 2, iniziata con il reset del 6 novembre 2026, è stata la prima a contare così.)
 - Il simbolo davanti a un nome è il grado: una forma per il livello, da una a tre marche per la gradazione.
 
-![All ranks on the Company page: the 24 ranks with their places per company, the pilots who hold each now and its minimum PvE points](../../img/wiki-img/shots/company-ranks-bands.jpg)
+![All ranks on the Company page: the 24 ranks with their places per company and world, the pilots who hold each now and its minimum PvE points](../../img/wiki-img/shots/company-ranks-bands.jpg)
 ![The gold crown over a rank symbol, shown on the Generals and the Admirals](../../img/wiki-img/shots/rank-crown.jpg)
 ![The 24 company ranks: eight tiers of three grades, each a symbol of chevrons, bars, stars and a laurel](../../img/wiki-img/shots/ranks-sheet.jpg)
 
 ## Come si calcola il tuo grado {#the-company-ladder}
 
-I piloti della tua corporazione, **i tre mondi insieme**, stanno in un’unica fila, con quello che ha più punti PvE per primo. Questa fila è la **classifica**. A parità di punti viene prima chi ha il livello più alto, poi il pilota più anziano, ma questo stabilisce solo l’ordine della lista: non dà mai gradi diversi. Il tuo grado nasce da due cose, i tuoi punti e i posti della tua corporazione:
+I piloti della tua corporazione **nel tuo mondo** stanno in un’unica fila, con quello che ha più punti PvE per primo. Questa fila è la **classifica**. Alpha, Beta e Gamma ne hanno ciascuno una propria per ogni corporazione, quindi ogni mondo ha un Ammiraglio senior della tua corporazione. A parità di punti viene prima chi ha il livello più alto, poi il pilota più anziano, ma questo stabilisce solo l’ordine della lista: non dà mai gradi diversi. Il tuo grado nasce da due cose, i tuoi punti e i posti della tua corporazione nel tuo mondo:
 
 1. **Ogni grado ha un minimo** di punti PvE ([la tabella qui sotto](#the-24-ranks)). Un pilota non ha mai un grado di cui i suoi punti non hanno raggiunto il minimo.
 2. **I sei gradi migliori hanno dei posti.** Si riempiono dall’alto, il grado migliore per primo: i migliori piloti che raggiungono 50.000 punti hanno il grado Ammiraglio senior, fino al suo unico posto; tra i piloti rimasti, i migliori che raggiungono 45.000 hanno il grado Ammiraglio, fino ai suoi due posti; e così via fino a Generale junior.
 3. **Tutti gli altri hanno il grado più alto che i loro punti raggiungono sotto quei sei**, cioè Colonnello senior al massimo. Un pilota che raggiunge il minimo di un grado ma ne trova i posti pieni scende al miglior grado che gli resta aperto.
 4. **Un pareggio non viene mai spezzato.** I piloti con gli stessi punti hanno lo stesso grado. Se l’ultimo posto di un grado cade dentro un pareggio, tutto il pareggio prende il grado migliore, così un grado può avere più piloti dei suoi posti, e mai meno di quanti dovrebbe.
 
-**Un esempio.** I dodici migliori piloti di una corporazione, con il grado di ciascuno:
+**Un esempio.** I dodici migliori piloti di una corporazione in un mondo, con il grado di ciascuno:
 
 | Posizione | Punti PvE | Grado |
 | :---: | ---: | :--- |
@@ -49,13 +49,13 @@ I piloti della tua corporazione, **i tre mondi insieme**, stanno in un’unica f
 La posizione 4 ha 50.500 punti, che bastano per Ammiraglio senior, ma l’unico posto di quel grado e i due di Ammiraglio sono occupati, quindi è Ammiraglio junior. Le posizioni 7 e 8 hanno 29.000 e 28.000: entrambe raggiungono i 27.500 di Generale e non i 30.000 di Generale senior, e per Generale ci sono ancora posti, quindi entrambi sono Generale. Il pilota con 24.999 è a un punto da Generale junior ed è Colonnello senior, il miglior grado che gli resta aperto. Se due piloti nelle prime posizioni avessero entrambi 60.000, entrambi sarebbero Ammiraglio senior, e i due successivi, con 50.000 e 45.000, sarebbero Ammiraglio.
 
 > [!NOTE]
-> I posti contano solo quando più piloti di una corporazione raggiungono un minimo di quanti posti ha il grado. In una corporazione piccola il grado dipende semplicemente dai punti: un pilota solo nella sua corporazione è Colonnello con 21.000 punti PvE e Ammiraglio senior con 50.000.
+> I posti contano solo quando più piloti di una corporazione in un mondo raggiungono un minimo di quanti posti ha il grado. Dove una corporazione ha pochi piloti, il grado dipende semplicemente dai punti: un pilota che è l’unico della sua corporazione nel suo mondo è Colonnello con 21.000 punti PvE e Ammiraglio senior con 50.000.
 
 ## I 24 gradi {#the-24-ranks}
 
-I **posti** sono quanti piloti di una stessa corporazione possono avere esattamente questo grado; un trattino significa nessun limite. Il **minimo** è il minor numero di punti PvE che il grado richiede.
+I **posti** sono quanti piloti di una stessa corporazione in uno stesso mondo possono avere esattamente questo grado; un trattino significa nessun limite. Il **minimo** è il minor numero di punti PvE che il grado richiede.
 
-| # | Grado | Posti per corporazione | Punti PvE minimi |
+| # | Grado | Posti per corporazione e mondo | Punti PvE minimi |
 | :---: | :--- | ---: | ---: |
 | 1 | Pilota junior | – | 0 |
 | 2 | Pilota | – | 150 |
@@ -84,23 +84,24 @@ I **posti** sono quanti piloti di una stessa corporazione possono avere esattame
 
 ## Chi è in classifica {#who-is-on-the-ladder}
 
-Un pilota è nella classifica della sua corporazione quando **tutte e tre** le condizioni sono vere:
+Un pilota è nella classifica della sua corporazione nel suo mondo quando **tutte e quattro** le condizioni sono vere:
 
 - è in una corporazione;
+- è in un mondo (Alpha, Beta o Gamma): si sceglie alla configurazione;
 - ha punti PvE: il primo abbattimento mette un nuovo pilota in classifica;
 - ha volato negli ultimi **30 giorni**.
 
-Un pilota che non è nella classifica è un **Pilota junior** ovunque compaia un grado, non ha un posto e non è nella lista della corporazione. La regola esiste perché un pilota che ha provato il gioco una volta ed è andato via non resti in fondo per sempre, e perché un pilota assente non possa tenere per mesi uno dei pochi posti migliori, né la corona.
+Un pilota che non è nella classifica è un **Pilota junior** ovunque compaia un grado, non ha un posto e non è nella lista della corporazione. La regola esiste perché un pilota che ha provato il gioco una volta ed è andato via non resti in fondo per sempre, e perché un pilota assente non possa tenere per mesi uno dei pochi posti migliori, né una corona.
 
 > [!TIP]
-> Non si perde nulla mentre sei via. I tuoi punti restano, e quando voli di nuovo, o apri soltanto la pagina Corporazione, vieni ricollocato con i punti con cui te ne sei andato, nel grado che quei punti e i posti della tua corporazione ti danno allora.
+> Non si perde nulla mentre sei via. I tuoi punti restano, e quando voli di nuovo, o apri soltanto la pagina Corporazione, vieni ricollocato con i punti con cui te ne sei andato, nel grado che quei punti e i posti della tua corporazione nel tuo mondo ti danno allora.
 
-Se cambi corporazione, i tuoi punti vengono con te e ti trovi nella classifica della nuova corporazione, con il grado che i suoi posti ti danno lì.
+Se cambi corporazione, i tuoi punti vengono con te e ti trovi nella classifica della nuova corporazione nel tuo mondo, con il grado che i suoi posti ti danno lì. Il mondo si cambia solo al reset: allora sei nelle classifiche del mondo che hai scelto per la stagione successiva (o di quello che scegli alla configurazione, e fino ad allora in nessuna).
 
 ## Il tuo grado si muove {#your-rank-moves}
 
 - **Fino a Colonnello senior contano solo i tuoi punti.** Il grado sale quando i tuoi punti raggiungono il minimo successivo, appena il tuo abbattimento viene contato, e nessun altro pilota può abbassarlo.
-- **I sei gradi migliori si muovono con gli altri piloti della tua corporazione.** Un pilota che raggiunge un minimo prima di te prende uno dei posti, e quando i posti del tuo grado sono pieni scendi al grado successivo che ti resta aperto. Quando un pilota lascia la classifica o la corporazione, si libera un posto e i piloti dietro di lui possono salirvi.
+- **I sei gradi migliori si muovono con gli altri piloti della tua corporazione nel tuo mondo.** Un pilota che raggiunge un minimo prima di te prende uno dei posti, e quando i posti del tuo grado sono pieni scendi al grado successivo che ti resta aperto. Quando un pilota lascia la classifica, la corporazione o il mondo, si libera un posto e i piloti dietro di lui possono salirvi.
 - Un pilota con gli stessi punti tuoi o con meno non ti toglie mai un posto.
 - Il tuo grado ti viene comunicato quando **sale**, e solo allora ([Promozioni](#promotions)). Una discesa non viene mai annunciata: il tuo simbolo cambia e basta.
 
@@ -168,9 +169,9 @@ Il gioco disegna un grado come un piccolo simbolo: una **forma** per il livello,
 
 ## La corona {#the-crown}
 
-Il pilota con **più punti PvE di tutto il server** porta una piccola **corona** dorata sopra il simbolo del suo grado. “Tutto il server” significa ogni corporazione e i tre mondi, non solo la tua: c’è una corona sul server, e il miglior pilota di ogni corporazione ha comunque il grado della propria. Se più piloti hanno esattamente gli stessi punti in cima, la portano tutti.
+Il pilota con **più punti PvE di un mondo** porta una piccola **corona** dorata sopra il simbolo del suo grado. “Di un mondo” significa ogni corporazione di quel mondo, non solo la tua: ciascuno dei tre mondi ha la sua corona, e il miglior pilota di ogni corporazione in ogni mondo ha comunque il grado della propria. Se più piloti di un mondo hanno esattamente gli stessi punti in cima, la portano tutti.
 
-Solo un pilota in una classifica può portarla. Un pilota assente da 30 giorni non la porta, per quanti punti abbia: la corona va al miglior pilota che è in una classifica, e la riprende quando torna a volare ed è davanti. Nessuno viene avvisato quando la corona si sposta, si vede. Non è un grado e non dà nulla: appoggia il puntatore su un simbolo con la corona e il suo suggerimento dice “Miglior pilota PvE del server”.
+Solo un pilota in una classifica può portarla. Un pilota assente da 30 giorni non la porta, per quanti punti abbia: la corona va al miglior pilota del suo mondo che è in una classifica, e la riprende quando torna a volare ed è davanti. Nessuno viene avvisato quando la corona si sposta, si vede. Non è un grado e non dà nulla: appoggia il puntatore su un simbolo con la corona e il suo suggerimento dice “Miglior pilota PvE del suo mondo”.
 
 ## Dove li vedi {#where-you-see-them}
 
@@ -183,17 +184,17 @@ In volo vedi **solo il simbolo**, mai le parole. Sta davanti al nome del pilota,
 - nell’Albo d’oro, nella finestra della classifica e, in grande, sul profilo di un pilota;
 - nella pagina Corporazione: il tuo grado, la lista dei migliori piloti e la tabella di tutti i gradi.
 
-Le **parole** (Sergente junior, Capitano …) si trovano nella pagina Corporazione e in un suggerimento: appoggia il puntatore su un simbolo. Un simbolo mostra dove si trova un pilota tra i piloti della **sua** corporazione: il Maggiore di un’altra corporazione è un Maggiore tra i suoi, non tra i tuoi. I [piloti di corporazione](/wiki/03-Mechanics/Company-Pilots.md) sono le squadre del gioco stesso e non hanno grado.
+Le **parole** (Sergente junior, Capitano …) si trovano nella pagina Corporazione e in un suggerimento: appoggia il puntatore su un simbolo. Un simbolo mostra dove si trova un pilota tra i piloti della **sua** corporazione **nel suo mondo**: il Maggiore di un’altra corporazione o di un altro mondo è un Maggiore tra i suoi, non tra i tuoi; vale anche nel [Deep Void](/wiki/03-Mechanics/Deep-Void.md), dove si incontrano i piloti dei tre mondi. I [piloti di corporazione](/wiki/03-Mechanics/Company-Pilots.md) sono le squadre del gioco stesso e non hanno grado.
 
 ## La classifica della corporazione {#the-company-ranking}
 
 Apri **Pilota › Corporazione**. La sua sezione **Classifica della corporazione** mostra, dall’alto:
 
-- **Il tuo grado**: il suo simbolo (con la corona, se è tua) e il nome, la tua posizione (“Posizione 16 di 31”) e una piccola etichetta con il tuo percentile (“Top 52%”).
+- **Il tuo grado**: il suo simbolo (con la corona, se è tua) e il nome, la tua posizione nella tua corporazione nel tuo mondo (“Posizione 16 di 31 in Beta”) e una piccola etichetta con il tuo percentile (“Top 52%”). Un pilota che non è in nessun mondo legge che deve prima sceglierne uno.
 - **Una barra e una riga sotto di essa** che dicono cosa richiede il grado successivo. Una riga come “Mancano 2.500 punti PvE per Generale junior” dice quanti punti PvE in più chiede il minimo del grado successivo. Quando il grado successivo non ha un posto libero, la riga nomina il pilota che tiene l’ultimo: “Mancano 3.100 punti PvE per superare Sable e raggiungere Generale junior”. Basta pareggiare i suoi punti, perché punti uguali hanno lo stesso grado. Per il grado Ammiraglio senior la riga dice “Il grado più alto.”
-- **Il miglior pilota** della tua corporazione, con i suoi punti.
-- **Tutti i gradi**, chiuso finché non lo apri: i 24 gradi, il migliore per primo, con i **Posti** per corporazione (un trattino: nessun limite), i **Piloti** che lo hanno in questo momento, con una barra larga quanto il grado che ne ha di più, e i **Punti min.**. Il tuo grado è evidenziato, e il suggerimento di una riga dice: “Ammiraglio senior: 1 posto per corporazione, da 50.000 punti PvE.” Una riga sotto la tabella dice chi è nella classifica.
-- **La lista**: i **50 migliori piloti della tua corporazione nei tre mondi**, con posizione, simbolo, nome e punti PvE. La tua riga è evidenziata.
+- **Il miglior pilota** della tua corporazione nel tuo mondo, con i suoi punti.
+- **Tutti i gradi**, chiuso finché non lo apri: i 24 gradi, il migliore per primo, con i **Posti** per corporazione e mondo (un trattino: nessun limite), i **Piloti** che lo hanno in questo momento, con una barra larga quanto il grado che ne ha di più, e i **Punti min.**. Il tuo grado è evidenziato, e il suggerimento di una riga dice: “Ammiraglio senior: 1 posto per corporazione in ogni mondo, da 50.000 punti PvE.” Una riga sotto la tabella dice chi è nella classifica.
+- **La lista**: i **50 migliori piloti della tua corporazione nel tuo mondo**, con posizione, simbolo, nome e punti PvE. La tua riga è evidenziata.
 
 - Un pilota senza punti PvE non è in classifica né nella lista: distruggi un alieno per entrarci. Nemmeno un pilota assente da 30 giorni c’è, finché non vola di nuovo o non riapre la pagina.
 - Vengono mostrati solo nomi e numeri pubblici.
@@ -201,7 +202,7 @@ Apri **Pilota › Corporazione**. La sua sezione **Classifica della corporazione
 ## Promozioni {#promotions}
 
 - Quando raggiungi un nuovo grado migliore ricevi una notifica («Promozione: Sergente senior») e un suono breve e discreto. «Migliore» significa il miglior grado che ti è stato comunicato dall’ultima volta che hai iniziato un volo: se scendi di una gradazione e la riconquisti, non c’è un secondo messaggio. Un grado che hai ottenuto mentre eri via ti viene comunicato una volta, al tuo prossimo accesso. Una discesa non viene mai comunicata.
-- Da **Maggiore junior** in su, una promozione compare anche nella scheda **Sistema** della chat per i piloti della tua corporazione che volano nel tuo mondo: «Nova ha ottenuto la promozione a Maggiore junior.» La corporazione lo sente solo quando ti hanno fatto salire i tuoi punti PvE; se il tuo grado è salito perché altri piloti hanno lasciato la classifica, ricevi la tua notifica e nessun altro viene avvisato.
+- Da **Maggiore junior** in su, una promozione compare anche nella scheda **Sistema** della chat per i piloti della tua corporazione che volano nel tuo mondo: «Nova ha ottenuto la promozione a Maggiore junior.» La corporazione lo sente solo quando ti hanno fatto salire i tuoi punti PvE; se il tuo grado è salito perché altri piloti hanno lasciato la classifica, ricevi la tua notifica e nessun altro viene avvisato; lo stesso vale se hai cambiato mondo. Quando le classifiche sono diventate per la prima volta per mondo, un grado salito per questo motivo è stato comunicato una volta, al tuo volo successivo.
 
 ## Ranghi dell’Arena {#arena-ranks}
 
@@ -209,7 +210,7 @@ I ranghi di questa pagina sono i tuoi ranghi di **compagnia**, fatti di punti Pv
 
 ## Gradi e reset {#ranks-and-the-wipe}
 
-Al reset i tuoi punti PvE ricominciano da zero, quindi la classifica della tua corporazione ricomincia da capo e ogni stagione è una nuova scalata. Conta solo ciò che guadagni dopo un reset: i livelli che sali, l’esperienza, l’onore e gli abbattimenti di alieni della nuova stagione ([Punti freschi](/wiki/03-Mechanics/Wipe-Timeline.md#fresh-points)). Il tuo livello, la tua esperienza e le tue statistiche degli abbattimenti restano nei tuoi totali. Il grado che avevi nell’istante del reset entra nella cronologia delle tue stagioni, con la tua posizione in classifica, e paga le sue ricompense ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Il tuo grado non è nemmeno per sempre: i sei gradi migliori si muovono con gli altri piloti della tua corporazione, e un pilota che resta lontano 30 giorni esce dalla classifica finché non vola di nuovo.
+Al reset i tuoi punti PvE ricominciano da zero, quindi le classifiche ricominciano da capo e ogni stagione è una nuova scalata. Conta solo ciò che guadagni dopo un reset: i livelli che sali, l’esperienza, l’onore e gli abbattimenti di alieni della nuova stagione ([Punti freschi](/wiki/03-Mechanics/Wipe-Timeline.md#fresh-points)). Il tuo livello, la tua esperienza e le tue statistiche degli abbattimenti restano nei tuoi totali. Il grado che avevi nell’istante del reset, nella classifica del mondo in cui hai giocato (non di quello in cui passi), entra nella cronologia delle tue stagioni, con la tua posizione in essa, e paga le sue ricompense ([Stagioni e ricompense](/wiki/03-Mechanics/Seasons-and-Rewards.md)). Il tuo grado non è nemmeno per sempre: i sei gradi migliori si muovono con gli altri piloti della tua corporazione nel tuo mondo, e un pilota che resta lontano 30 giorni esce dalla classifica finché non vola di nuovo.
 
 La stagione 2, iniziata con il reset del 6 novembre 2026, è stata la prima a contare così: i suoi punti contano da quel reset. Il reset che ha chiuso la stagione 1 ha pagato i gradi della stagione 1 in base ai punti di tutta la tua carriera.
 
@@ -217,4 +218,4 @@ La stagione 2, iniziata con il reset del 6 novembre 2026, è stata la prima a co
 
 Sono **stime** da un modello di quanto in fretta caccia un pilota, non misure. Un pilota che caccia circa due ore al giorno, 58 ore in una stagione, ha circa 21.200 punti PvE dopo una stagione: Colonnello. In ore di caccia, il minimo di Pilota arriva entro la prima ora, quello di Sergente in 4, quello di Capitano in 18, quello di Maggiore in 38, quello di Colonnello in 55, quello di Generale junior in 67, quello di Generale in 73, quello di Generale senior in 78, quello di Ammiraglio junior in 101, quello di Ammiraglio in 113 e quello di Ammiraglio senior in 124.
 
-Quindi un pilota attivo tipico chiude una stagione come Colonnello, e i gradi con posti, da Generale junior in su, richiedono da 67 a 124 ore di caccia in una stagione: circa 2–4 ore al giorno. Se ottiene un posto dipende dagli altri piloti della sua corporazione, che cacciano anch’essi: i posti di un grado contano solo quando più piloti ne raggiungono il minimo di quanti posti ha. Fino ad allora il grado dipende semplicemente dai tuoi punti.
+Quindi un pilota attivo tipico chiude una stagione come Colonnello, e i gradi con posti, da Generale junior in su, richiedono da 67 a 124 ore di caccia in una stagione: circa 2–4 ore al giorno. Se ottiene un posto dipende dagli altri piloti della sua corporazione nel suo mondo, che cacciano anch’essi: i posti di un grado contano solo quando più piloti ne raggiungono il minimo di quanti posti ha. Fino ad allora il grado dipende semplicemente dai tuoi punti.

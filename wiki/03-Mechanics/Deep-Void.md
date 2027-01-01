@@ -84,14 +84,14 @@ The open gate is a mechanism that takes everyone near it, not a portal each pilo
 - **The server decides.** What no light shows is not sent to your game at all, so the dark is fair in PvP.
 - **A locked alien off the screen.** If an alien you have locked is lit but off the screen, a red arrow at the edge of the screen points to it, with its name and its distance. It shows only what your game already has: an alien no light shows is still not drawn, and a lock on it still drops after 3 seconds.
 - **Running dark.** Press **0** (by default) to turn your light off: other pilots see you only when another light falls on you, and you see only what glows. Firing turns your light back on for 5 seconds. In the dark without your light your Fear grows half as fast again.
-- **The map is fog.** `DV-1` is 2,304 squares of 2,000 units, black until your light finds them; what you find is yours for good. The galaxy map shows how much you have explored (**Explored 37 %**).
+- **The map is fog.** `DV-1` is 2,304 squares of 2,000 units, black until your light finds them; what you find is yours for good. The galaxy map shows how much you have explored (**Explored 37 %**). Once you have explored 90 % of the map, the full map marks every square you have not found, bright for the last few. A few squares of the Graveyard are solid wreck that no ship can fly into: once they are all you lack, they count as explored.
 
 ### Light and walls
 
 - **Walls stop your light.** Your cone and halo do not pass crystal, wrecks or rock. An alien, or a ship running dark, behind a wall is not lit for you: it is not drawn, has no name or health bar, and you cannot lock it. This is what makes the Hollows a real maze. Within 150 units of your ship nothing is hidden.
 - **What shines is never stopped.** A ship with its light on shines for itself (your light gives you away), and Lanterns, Last Light and the Breach shine over walls: the Void is kept out whatever stands between. Flares, Void Blooms and the Angler's lure shine over walls too, but they only show what stands in them.
 - **The server decides.** What a wall hides from you is not sent to your game at all, so a changed game has nothing to reveal.
-- **Computers draw the shadows, phones do not.** **Wall shadows** (Settings, Graphics) is on by default on a computer and only changes the picture. Phones and the browser draw no shadows; the server hides the same things for them.
+- **Computers draw the shadows; phones only with a computer's graphics.** **Wall shadows** (Settings, Graphics) is on by default and only changes the picture. Phones on **Phone** graphics (the default) and the browser draw no shadows; the server hides the same things for them.
 - **A wall that is gone stops nothing.** When crystal is shot apart (see below), your light, your shots and your course pass through the gap at once.
 
 ### Breakable crystal
@@ -221,6 +221,15 @@ The Drowned Flagship
 The Listener
 ```
 
+### Loot in a group {#group-loot}
+
+The Deep Void's **named parts** are not split. They are the Dark Matter Plate, Lurker Fang, Angler Lure, Leviathan Scale, Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard and Void Coordinates.
+
+- **Every pilot who earns a share gets all of them.** The parts are rolled once per kill, and each such pilot gets the same parts. On the Leviathan, the Drowned Flagship and the Listener, and whenever two or more pilots earned a share, they lie in a [private box](/wiki/03-Mechanics/Cargo.md#private-boxes) of his own, which only he can see and take. A pilot who alone earned a share of another creature finds them in its ordinary crate, unless the Game Log says that they lie in a private box. A group of five that all did their part gets five Flagship Logs where a pilot alone gets one.
+- **Who earns a share** is the same as everywhere: 3% of the damage, or in a group 3% of the soaking or of the healing together with at least 0.5% of the damage ([personal crates](/wiki/03-Mechanics/Cargo.md#personal-crates)).
+- **The rest is one total.** Ammo, rockets, Dark Matter, cores and everything else is split: between groups and lone pilots as the boss pays them, and equally inside a group.
+- **A boss that was called copies nothing.** Its parts are one set, split like the rest.
+
 ### The Leviathan
 
 A segmented worm about **10,000 units long** roams the **Silent Expanse**. You see it only where a light falls on it, and the eyes along its body.
@@ -235,7 +244,7 @@ A segmented worm about **10,000 units long** roams the **Silent Expanse**. You s
 - **It keeps to its own ground** in the Silent Expanse.
 - **Below 60 %** it coils round a group: break the glowing segment to open the ring. **Below 30 %** the Lanterns near it burn their fuel five times as fast.
 - Near it your Fear grows by one more a second, so a long fight is also a race against the Monster.
-- It comes back {{guide:vitals.respawn@The Leviathan}} after its death. Its box is rolled once and shared among the pilots its kill pays.
+- It comes back {{guide:vitals.respawn@The Leviathan}} after its death. Its loot is rolled once: the named parts go to every pilot who earned a share, the rest is split ([loot in a group](#group-loot)).
 
 ### The Drowned Flagship
 
@@ -245,7 +254,7 @@ The expedition's flagship, taken by the Static, lies in the heart of the **Grave
 - **From two thirds down to one third: Lights Out.** Every {{guide:behaviour.ability:lightsout.everySeconds@The Drowned Flagship}} seconds every pilot within {{guide:behaviour.ability:lightsout.reach@The Drowned Flagship}} units loses their light for {{guide:behaviour.ability:lightsout.seconds@The Drowned Flagship}} seconds (firing does not bring it back), and so do the Lanterns and flares in that reach (a Lantern keeps its fuel and comes back). Pilots who see the ship are warned a few seconds before. Revenants rise to hunt the pilots it darkened. Last Light and the Breach never go out. A pilot whose light is out is not lit: a rival who saw you only by your own light cannot see or lock you either, and you see only what shines.
 - **Below one third: the breaches leak.** Its torn hull lets Void Mites out until it dies, and Lights Out is over.
 - **What it raises and leaks counts for nothing.** Its Revenants and Mites behave and hurt like any others, but they pay nothing, drop nothing and count for no quest, contract or ranking.
-- It comes back {{guide:vitals.respawn@The Drowned Flagship}} after its death, and its box goes to the pilot who dealt the most damage. Taking part in its kill is step 8 of the Lost Expedition.
+- It comes back {{guide:vitals.respawn@The Drowned Flagship}} after its death. Its loot is rolled once: the named parts go to every pilot who earned a share, the rest is split ([loot in a group](#group-loot)). Taking part in its kill is step 8 of the Lost Expedition.
 
 ### The Listener
 
@@ -255,7 +264,7 @@ The source of the Static: a huge crystal ear in the **Throat**, behind the livin
 - **At {{guide:behaviour.ability:noise.stacks@The Listener}} Noise it may pick you.** One pilot at a time: a short tell, then a heavy beam. The beam breaks when you reach true light, a safe place or a cloak, put a wall between you and it, fly out of its reach or go dark; a pilot already dark is not picked. After a pick it waits a few seconds before the next, and the pilot it picked starts again at zero.
 - **Quiet clears it.** Running dark for {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} seconds without a shot clears your Noise. A crew takes turns to be loud.
 - Its body is wide: your lasers' range is counted to its edge, not to its middle.
-- It comes back {{guide:vitals.respawn@The Listener}} after its death. Its box is rolled once and shared among the pilots its kill pays; one **Void Coordinates** is in it. Taking part in its kill is step 10 of the Lost Expedition, which opens the gate to [`DV-2`](#dv-2-event-horizon).
+- It comes back {{guide:vitals.respawn@The Listener}} after its death. Its loot is rolled once: the named parts go to every pilot who earned a share, the rest is split ([loot in a group](#group-loot)). One **Void Coordinates** is among the parts. Taking part in its kill is step 10 of the Lost Expedition, which opens the gate to [`DV-2`](#dv-2-event-horizon).
 
 ### The Dormant Swarm's visit {#the-dormant-swarms-visit}
 
@@ -267,14 +276,14 @@ Once you know a boss you can call it back while it is dead, from its entry in th
 
 - **You must know it.** Scan the boss 5 times (an Organic Scanner II counts twice, so 3 scans); the entry's **Call it back** block then lists what is still missing. You must be flying on `DV-1`, outside a safe zone.
 - **One price in every world.** Nothing multiplies it: a pilot of Alpha, Beta or Gamma pays the same, from his hangar and his purse.
-- **It comes 60 seconds after the call**, by its own spawn, with its usual box, pay, claim rules and Museum parts. Only you are told: no map hears of it. After a call `DV-1` cannot be called again, for any of the three, for 5 minutes.
+- **It comes 60 seconds after the call**, by its own spawn, with its usual box, pay, claim rules and Museum parts, except that its named parts are not copied: one set for the kill ([loot in a group](#group-loot)). Only you are told: no map hears of it. After a call `DV-1` cannot be called again, for any of the three, for 5 minutes.
 - **A boss nobody touches leaves after 10 minutes and the call is given back.** One that was hit stays as long as it lives and leaves after 24 hours, and then the call is not given back; nor is it when another crew kills it, since the call was used.
 - **Some calls are refused.** While the boss is out, while a call of it is on, and when it would come back on its own within the minute: nobody pays for a boss that was coming anyway.
 
 | Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Credits | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | The Leviathan | 29,610 | 29,610 | 190 | 9 | 33,659,000 | 67,318 |
-| The Drowned Flagship | 12,640 | 12,630 | 160 | 4 | 16,849,500 | 33,699 |
+| The Drowned Flagship | 13,130 | 13,130 | 170 | 4 | 16,738,000 | 33,476 |
 | The Listener | 51,660 | 51,650 | 220 | none | 50,357,000 | 100,714 |
 
 ## The Lost Expedition

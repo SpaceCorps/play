@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Dungeons -->
 # Dungeons
 
@@ -24,7 +24,7 @@ En dungeon är inte en [soloport](/wiki/03-Mechanics/Solo-Gates.md). En soloport
 - **Labyrinter**: 8; en väljs när en dungeon öppnas
 - **Bossrummet**: Öppnas när 75 % av Crystalys och deras Twins är förstörda, avrundat uppåt, och varje bytezon är erövrad
 - **Samling**: 10 min att samlas och starta. En dungeon som ingen startar stängs, och dess pris går tillbaka till klanbanken
-- **Tidsgräns**: Steg 1: 95 min, Steg 2: 130 min, Steg 3: 165 min från starten. När tiden tar slut misslyckas dungeonen och klarningen betalar ingenting
+- **Tidsgräns**: Steg 1: 95 min, Steg 2: 130 min, Steg 3: 165 min, Fördärvad fängelsehåla: 200 min från starten. När tiden tar slut misslyckas dungeonen och klarningen betalar ingenting
 - **Lämnad tom**: En dungeon där ingen är inne på 3 min misslyckas
 - **När krigsherren faller**: Dungeonen förblir öppen i 2 min för piloterna som är inne
 - **Komma tillbaka**: En pilot som har lämnat dungeonen eller blivit förstörd kan flyga in igen hur många gånger som helst, med minst 20 s emellan
@@ -72,6 +72,7 @@ En dungeon har ett steg, och steget är dess svårighet. Ett högre steg har seg
 | **Steg 1** | Från nivå 6 | ×1 | ×1 | ×1 | 500 000 |
 | **Steg 2** | Från nivå 7 | ×1,5 | ×1 | ×1,5 | 1 000 000 |
 | **Steg 3** | Från nivå 8 | ×2 | ×1 | ×2 | 2 000 000 |
+| **Fördärvad fängelsehåla** | Från nivå 9 | ×2,5 | ×1 | ×4 | 4 000 000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@ Fyra sorters utomjordingar vaktar labyrinten. De väntar i flockar i korridorern
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Utomjordingar, för en grupp på 5 | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Tillsammans | 235 | 235 | 235 |
-| För att öppna bossrummet | 34 | 34 | 34 |
-| Vågen i en bytezon | 12 × Dungeon Goombah och 1 × Dungeon Crystalys | 12 × Dungeon Goombah och 1 × Dungeon Crystalys | 12 × Dungeon Goombah och 1 × Dungeon Crystalys |
+| Utomjordingar, för en grupp på 5 | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Tillsammans | 235 | 235 | 235 | 235 |
+| För att öppna bossrummet | 34 | 34 | 34 | 34 |
+| Vågen i en bytezon | 12 × Dungeon Goombah och 1 × Dungeon Crystalys | 12 × Dungeon Goombah och 1 × Dungeon Crystalys | 12 × Dungeon Goombah och 1 × Dungeon Crystalys | 12 × Dungeon Goombah och 1 × Dungeon Crystalys |
 
 - **Vågen i en bytezon väntar på plats**: När 10 per pilot i gruppen lever, eller 70 totalt
 
@@ -115,19 +116,19 @@ Varje sort i tur och ordning. Skrov och sköld är de vanliga värdena gånger m
 - **Flyger i flockar om**: 6
 - **Belöning och byte som**: Goombah
 
-|  | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| Skrov | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Sköld | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Hastighet | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Laserräckvidd | 800 | 800 | 800 |
-| Aggroradie | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Belöning och byte, gånger originalets | ×1 | ×1,5 | ×2 |
-| Krediter för varje förstörd | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium för varje förstörd | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Heder för varje förstörd | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| Skrov | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Sköld | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Hastighet | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Laserräckvidd | 800 | 800 | 800 | 800 |
+| Aggroradie | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Belöning och byte, gånger originalets | ×1 | ×1,5 | ×2 | ×2,5 |
+| Krediter för varje förstörd | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium för varje förstörd | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Heder för varje förstörd | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@ Varje sort i tur och ordning. Skrov och sköld är de vanliga värdena gånger m
 - **Belöning och byte som**: Pirate Boss
 - **Raket**: En rak raket var 5 s, räckvidd 1 100 enheter
 
-|  | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| Skrov | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Sköld | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Raketskada | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Hastighet | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Laserräckvidd | 700 | 700 | 700 |
-| Aggroradie | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Belöning och byte, gånger originalets | ×1 | ×1,5 | ×2 |
-| Krediter för varje förstörd | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium för varje förstörd | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Heder för varje förstörd | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| Skrov | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Sköld | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Raketskada | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Hastighet | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Laserräckvidd | 700 | 700 | 700 | 700 |
+| Aggroradie | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Belöning och byte, gånger originalets | ×1 | ×1,5 | ×2 | ×2,5 |
+| Krediter för varje förstörd | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium för varje förstörd | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Heder för varje förstörd | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@ Varje sort i tur och ordning. Skrov och sköld är de vanliga värdena gånger m
 - **Flyger i flockar om**: 2
 - **Belöning och byte som**: Crystalys
 
-|  | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| Skrov | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Sköld | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Hastighet | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Laserräckvidd | 900 | 900 | 900 |
-| Aggroradie | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Belöning och byte, gånger originalets | ×1 | ×1,5 | ×2 |
-| Krediter för varje förstörd | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium för varje förstörd | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Heder för varje förstörd | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| Skrov | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Sköld | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Hastighet | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Laserräckvidd | 900 | 900 | 900 | 900 |
+| Aggroradie | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Belöning och byte, gånger originalets | ×1 | ×1,5 | ×2 | ×2,5 |
+| Krediter för varje förstörd | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium för varje förstörd | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Heder för varje förstörd | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@ Varje sort i tur och ordning. Skrov och sköld är de vanliga värdena gånger m
 - **Flyger i flockar om**: 1
 - **Belöning och byte som**: Crystalys
 
-|  | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| Skrov | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Sköld | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Hastighet | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Laserräckvidd | 900 | 900 | 900 |
-| Aggroradie | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Belöning och byte, gånger originalets | ×2 | ×3 | ×4 |
-| Krediter för varje förstörd | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium för varje förstörd | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Heder för varje förstörd | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| Skrov | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Sköld | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Laserskada (en salva per sekund) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Hastighet | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Laserräckvidd | 900 | 900 | 900 | 900 |
+| Aggroradie | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Belöning och byte, gånger originalets | ×2 | ×3 | ×4 | ×5 |
+| Krediter för varje förstörd | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium för varje förstörd | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Erfarenhet för varje förstörd | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Heder för varje förstörd | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@ Krigsherren väntar i rummet i andra änden av labyrinten, och hans fall är det
 - **Ser ut som**: Crystalys, 3 gånger så stor
 - **Sköldladdning**: 3 000 per sekund, efter 15 s utan skada
 
-|  | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| Skrov | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Sköld | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Laserskada (en salva per sekund) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} mot var och en av 2 piloter | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} mot var och en av 2 piloter |
-| Hastighet | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Laserräckvidd | 1 100 | 1 100 | 1 100 |
+|  | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| Skrov | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Sköld | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Laserskada (en salva per sekund) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} mot var och en av 2 piloter | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} mot var och en av 2 piloter | {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} mot var och en av 2 piloter |
+| Hastighet | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Laserräckvidd | 1 100 | 1 100 | 1 100 | 1 100 |
 
 Skrovet och skölden ovan gäller för en grupp på 5. De växer med gruppen: det är krigsherrens skrov och sköld tillsammans, efter antalet piloter i gruppen när dungeonen startar.
 
-| Piloter i gruppen | Steg 1 | Steg 2 | Steg 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Piloter i gruppen | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@ Fönstret Klandungeon räknar hur många av dem som fortfarande måste förstör
 | **Svärmhjälp** | 2 s | Upp till 1 min | 3 min | – | – |
 | **Kaoszonen** | 2 s | 15 s | 2 min | 900 | – |
 | **Fantomlansen** | 1,5 s | 1 s | 2 min | – | – |
-| **Strålningsmunk** | 1 s | Upp till 8,5 s | 75 s | 2 150 | – |
+| **Strålningsmunk** | 1 s | Upp till 10 s | 75 s | 2 150 | – |
 
-| Förmåga | Steg 1 | Steg 2 | Steg 3 |
-| :--- | :--- | :--- | :--- |
-| **Livsstjälande aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} per sekund | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} per sekund | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} per sekund |
-| **Meteorregn** | 6 meteorer per salva, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} vardera | 8 meteorer per salva, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} vardera | 10 meteorer per salva, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} vardera |
-| **Fokus på mest efterlysta** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s |
-| **Raketsalva** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} per raket mot varje pilot, en var 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} per raket mot varje pilot, en var 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} per raket mot varje pilot, en var 15 s |
-| **Sköldabsorption** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} sköld per sekund | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} sköld per sekund | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} sköld per sekund |
-| **Svärmhjälp** | 12 × Goombah | 18 × Goombah | 24 × Goombah |
-| **Kaoszonen** | Piloter i ringen kan inte attackera | Piloter i ringen kan inte attackera | Piloter i ringen kan inte attackera |
-| **Fantomlansen** | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund |
-| **Strålningsmunk** | 3 ringar, tända en efter en; varje ring brinner i 2 s och tar 8 % av en pilots skrov per sekund | 3 ringar, tända en efter en; varje ring brinner i 3 s och tar 8 % av en pilots skrov per sekund | 3 ringar, tända en efter en; varje ring brinner i 4,5 s och tar 8 % av en pilots skrov per sekund |
+| Förmåga | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla |
+| :--- | :--- | :--- | :--- | :--- |
+| **Livsstjälande aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} per sekund | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} per sekund | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} per sekund | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} per sekund |
+| **Meteorregn** | 6 meteorer per salva, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} vardera | 8 meteorer per salva, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} vardera | 10 meteorer per salva, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} vardera | 12 meteorer per salva, {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} vardera |
+| **Fokus på mest efterlysta** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} per extra skott mot piloten som gjort mest skada, ett var 1 s |
+| **Raketsalva** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} per raket mot varje pilot, en var 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} per raket mot varje pilot, en var 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} per raket mot varje pilot, en var 15 s | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} per raket mot varje pilot, en var 15 s |
+| **Sköldabsorption** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} sköld per sekund | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} sköld per sekund | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} sköld per sekund | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} sköld per sekund |
+| **Svärmhjälp** | 12 × Goombah | 18 × Goombah | 24 × Goombah | 30 × Goombah |
+| **Kaoszonen** | Piloter i ringen kan inte attackera | Piloter i ringen kan inte attackera | Piloter i ringen kan inte attackera | Piloter i ringen kan inte attackera |
+| **Fantomlansen** | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund | 3 illusioner; varje illusion skjuter 50 % av krigsherrens salva och läker, så länge den lever, krigsherren med 50 000 skrov och 50 000 sköld per sekund |
+| **Strålningsmunk** | 3 ringar, tända en efter en; varje ring brinner i 2 s och tar 8 % av en pilots skrov per sekund | 3 ringar, tända en efter en; varje ring brinner i 3 s och tar 8 % av en pilots skrov per sekund | 3 ringar, tända en efter en; varje ring brinner i 4,5 s och tar 8 % av en pilots skrov per sekund | 3 ringar, tända en efter en; varje ring brinner i 6 s och tar 8 % av en pilots skrov per sekund |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Korten dras ett i taget ur poolen nedan. Chansen är ett korts chans i en dragni
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Kort | Steg 1 | Steg 2 | Steg 3 | Chans | Går till |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4 000 | 6 000 | 10 000 | 23,9 % | Varje betald pilot |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13,65 % | Varje betald pilot |
-| Velkonite | 200 | 300 | 500 | 13,65 % | Varje betald pilot |
-| Orvium | 200 | 300 | 500 | 13,65 % | Varje betald pilot |
-| Ultra Core | 5 000 | 7 500 | 12 500 | 11,4 % | Varje betald pilot |
-| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 9,1 % | Varje betald pilot |
-| Dark Matter | 10 | 16 | 24 | 9,1 % | Varje betald pilot |
-| Dark Matter Plate | 4 | 6 | 8 | 4,55 % | Varje betald pilot |
-| Starfire-III | – | – | 1 | 0,07 % | Varje betald pilot |
-| Helios Beam | – | – | 1 | 0,07 % | Varje betald pilot |
-| Engine III | – | – | 1 | 0,07 % | Varje betald pilot |
-| Adaptive Core III | – | – | 1 | 0,07 % | Varje betald pilot |
-| Heavy Shield Core | – | – | 1 | 0,07 % | Varje betald pilot |
-| Momentum Thruster IV | – | – | 1 | 0,07 % | Varje betald pilot |
-| Impulse Thruster IV | – | – | 1 | 0,07 % | Varje betald pilot |
-| Hull Plating II | – | – | 1 | 0,07 % | Varje betald pilot |
-| Hull Plating III | – | – | 1 | 0,07 % | Varje betald pilot |
-| Damage Amp IV | – | – | 1 | 0,07 % | Varje betald pilot |
-| Crit Amp IV | – | – | 1 | 0,07 % | Varje betald pilot |
-| Penetration Amp IV | – | – | 1 | 0,07 % | Varje betald pilot |
-| Capacity Shield Cell IV | – | – | 1 | 0,08 % | Varje betald pilot |
-| Absorption Shield Cell IV | – | – | 1 | 0,08 % | Varje betald pilot |
+| Kort | Steg 1 | Steg 2 | Steg 3 | Fördärvad fängelsehåla | Chans | Går till |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4 000 | 6 000 | 10 000 | 10 000 | 23,9 % | Varje betald pilot |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13,65 % | Varje betald pilot |
+| Velkonite | 200 | 300 | 500 | 500 | 13,65 % | Varje betald pilot |
+| Orvium | 200 | 300 | 500 | 500 | 13,65 % | Varje betald pilot |
+| Ultra Core | 5 000 | 7 500 | 12 500 | 12 500 | 11,4 % | Varje betald pilot |
+| Experimental Fusion Core | 3 000 | 4 500 | 7 500 | 7 500 | 9,1 % | Varje betald pilot |
+| Dark Matter | 10 | 16 | 24 | 24 | 9,1 % | Varje betald pilot |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4,55 % | Varje betald pilot |
+| Starfire-III | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Helios Beam | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Engine III | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Adaptive Core III | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Heavy Shield Core | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Momentum Thruster IV | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Impulse Thruster IV | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Hull Plating II | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Hull Plating III | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Damage Amp IV | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Crit Amp IV | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Penetration Amp IV | – | – | 1 | 1 | 0,07 % | Varje betald pilot |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0,08 % | Varje betald pilot |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0,08 % | Varje betald pilot |
 
 - **Utrustning**: Korten med ett enda exemplar är utrustning: tillsammans 1 % av korten
 
@@ -370,6 +371,7 @@ När krigsherren faller får varje pilot som förtjänat det betalt, en gång pe
 | **Steg 1** | 25 000 | 600 000 | 5 000 000 | 8 000 | 4 000 | 5 | 24 | 10 | 850 |
 | **Steg 2** | 50 000 | 1 500 000 | 10 000 000 | 18 000 | 9 000 | 10 | 16 | 12 | 2 000 |
 | **Steg 3** | 100 000 | 2 400 000 | 17 500 000 | 30 000 | 15 000 | 15 | 16 | 14 | 3 400 |
+| **Fördärvad fängelsehåla** | 200 000 | 3 300 000 | 25 000 000 | 42 000 | 21 000 | 20 | 16 | 16 | 5 300 |
 
 - **Heartshards**: 1 vid första betalda avklarningen av varje etapp under en säsong, och 5 % chans till ytterligare ett vid varje betald avklarning.
 
@@ -398,8 +400,8 @@ Vad en pilot kan få betalt för klarningarna på en dag, och under den bästa v
 
 | Betalning per pilot | Heder | Erfarenhet | Krediter | Thulium | x4-ammunition | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE-rankingpoäng |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| En dag, varje steg en gång | 175 000 | 4 500 000 | 32 500 000 | 56 000 | 28 000 | 30 | 56 | 36 | 6 250 |
-| Den bästa veckan: 7 × Steg 3 och 7 × Steg 2 | 1 050 000 | 27 300 000 | 192 500 000 | 336 000 | 168 000 | 175 | 224 | 182 | 37 800 |
+| En dag, varje steg en gång | 375 000 | 7 800 000 | 57 500 000 | 98 000 | 49 000 | 50 | 72 | 52 | 11 550 |
+| Den bästa veckan: 7 × Fördärvad fängelsehåla och 7 × Steg 3 | 2 100 000 | 39 900 000 | 297 500 000 | 504 000 | 252 000 | 245 | 224 | 210 | 60 900 |
 
 Erfarenheten och hedern från ett betalt, avklarat steg räknas med i dina PvE-rankingpoäng: en poäng för varje 1 000 erfarenhet och en för varje 100 heder.
 
@@ -411,10 +413,10 @@ Varje utomjording i en dungeon betalar när den faller och släpper byte, som ut
 
 - **Vem som får betalt.** Piloterna som skadade utomjordingen, efter skadan de gjorde, som med svärmarnas utomjordingar: en pilot eller grupp som bara snuddade vid den får ingenting, en grupp får betalt som en, och inom en grupp delar de medlemmar som är nära vraket och har skjutit nyligen på betalningen efter nivå. En pilot som inte skadade utomjordingen får inget för den, hur nära han än flög, och en utomjording som ingen pilot skadade betalar ingen. Den som har lämnat eller inte varit inne tillräckligt länge får ingenting för utomjordingarna, och de andra får hans del. Den som redan fått betalt för steget idag eller haft alla betalda klarningar för veckan får betalt även för utomjordingarna, efter originalets sats (se **Gränserna**), och det tar aldrig något från de piloter som reglerna ovan betalar. En förstörd utomjording kräver inte andelen i striden: att ha skadat den är andelen. Om gruppmedlemmen som gjorde mest skada har blivit förstörd eller inte är kvar på kartan, delar de medlemmar som är nära vraket och har skjutit nyligen på betalningen utan honom.
 - **Vad som betalas.** Krediter, Thulium, erfarenhet och heder, en gång per förstörd utomjording. Betalningen är vad originalet betalar i Alpha, i alla världar: en dungeon har ingen världsmultiplikator. Dina boosters, formation och din klans bonusar räknas som vid vilken förstörd utomjording som helst, och erfarenheten räknas för dina [PvE-poäng](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) som klarningens.
-- **Bytet.** Det slumpas med originalets chanser, utom att chansen på Echo Shard är dubbelt så stor och att den faller två åt gången, och sedan multipliceras varje mängd med förhållandet (en bråkdel av en enhet är en chans till en till). Det faller som en låda vid vraket, först för piloten som gjorde mest skada och hans klan, sedan för vem som helst på kartan, och sedan är det borta. Har [gruppen](/wiki/03-Mechanics/Groups.md) till piloten som gjorde mest skada två eller fler piloter som skadade utomjordingen och fortfarande flyger i dungeonen, delas bytet i stället upp i [personliga lådor](/wiki/03-Mechanics/Cargo.md#personal-crates), en till var och en efter skadan de gjorde, och var och en tillhör först bara sin pilot, sedan vem som helst på kartan. En gruppmedlem som inte gjorde någon skada, som har lämnat eller som inte varit inne tillräckligt länge får ingen låda, och det får inte heller en pilot som dag- eller veckogränsen håller tillbaka när en pilot som reglerna ovan betalar också skadade utomjordingen (se **Gränserna**). Andra grupper och piloter som flyger ensamma får betalt för sin del men ingen låda från det här bytet. Kartan rymmer bara ett visst antal lådor åt gången, så plocka upp dem under tiden, och det som ligger kvar på kartan när dungeonen stänger försvinner med den. Till skillnad från klarningens föremål är det vanligt byte från en utomjording: det kan [säljas på Auktionen](/wiki/03-Mechanics/Auction.md#marketable-items) när föremålet är säljbart.
+- **Bytet.** Det slumpas med originalets chanser, utom att chansen på Echo Shard är dubbelt så stor och att den faller två åt gången, och sedan multipliceras varje mängd med förhållandet (en bråkdel av en enhet är en chans till en till). Det faller som en låda vid vraket, först för piloten som gjorde mest skada och hans klan, sedan för vem som helst på kartan, och sedan är det borta. Om [gruppen](/wiki/03-Mechanics/Groups.md) för piloten som gjort mest skada har två eller fler piloter som [förtjänat en andel](/wiki/03-Mechanics/Cargo.md#personal-crates) och kan få den, delas bytet i stället lika i [personliga lådor](/wiki/03-Mechanics/Cargo.md#personal-crates), en till var och en, först bara pilotens egen och senare vems som helst på kartan. En gruppmedlem som inte förtjänat en andel eller inte varit inne tillräckligt länge får ingen låda, och inte heller en pilot som dags- eller veckogränsen håller tillbaka när en pilot som får betalt enligt reglerna ovan också skadat utomjordingen (se **Gränserna**). Andra grupper och piloter som flyger ensamma får betalt för sin del men ingen låda från det här bytet. Kartan rymmer bara ett visst antal lådor åt gången, så plocka upp dem under tiden, och det som ligger kvar på kartan när dungeonen stänger försvinner med den. Till skillnad från klarningens föremål är det vanligt byte från en utomjording: det kan [säljas på Auktionen](/wiki/03-Mechanics/Auction.md#marketable-items) när föremålet är säljbart.
 - **Vad som inte betalar.** Krigsherren betalar ingen förstörd utomjording, bara klarningen. Goombahs som han kallar på betalar ingenting, eftersom kallelsen kommer tillbaka så länge striden pågår. För [uppdrag](/wiki/03-Mechanics/Quests.md#where-it-counts) räknas de ändå, som vilken Dungeon Goombah som helst.
 - **Inte en förstörd utomjording i spelet.** En förstörd utomjording i en dungeon räknas inte för prestationer, räknare över förstörda, wipepoäng, PvE-poängen för en förstörd, drönare eller P.E.T.s. För uppdrag räknas den bara i två fall ([Var det räknas](/wiki/03-Mechanics/Quests.md#where-it-counts)): för ett steg som ber om dungeonens egna utomjordingar, till exempel Dungeon Goombah, och för ett nedskjutningssteg som inte anger någon sektor, där en Dungeon Goombah räknas som en Goombah och en Dungeon Crystalys eller dess Twin som en Crystalys.
-- **Gränserna.** Dag- och veckogränserna ovan håller tillbaka **klarningen** och dungeonens egen sats för dess utomjordingar, men inte utomjordingarnas betalning. En pilot som redan fått betalt för steget idag, eller som haft alla betalda klarningar för veckan, får ändå betalt för varje utomjording han skadar vad originalet betalar: utan förhållandet mellan skrov och sköld (Twin och utomjordingarna i de senare stegen är segare än sina original och betalar därför en sådan pilot mindre än de andra), utan Echo Shard-bonus och utan världsmultiplikator, som för alla här. Hans del är hans andel av all skada som han och de piloter som reglerna ovan betalar gjorde: en femtedel av skadan är en femtedel av originalets betalning, och som överallt är en andel under en tjugondel ingenting. Den betalas utöver det de andra piloterna får, vars del inte ändras. När bara sådana piloter skadade utomjordingen delar de hela dess betalning efter skadan, och dess byte läggs som för varje utomjording här: lådan till piloten som gjorde mest skada eller, inom hans grupp, en personlig låda till var och en som skadade den; när också en pilot som reglerna ovan betalar skadade den är bytet hans och deras är bara betalningen. En dungeon som inte klaras betalar sina förstörda utomjordingar som ovan, och ingenting för klarningen.
+- **Gränserna.** Dag- och veckogränserna ovan håller tillbaka **klarningen** och dungeonens egen sats för dess utomjordingar, men inte utomjordingarnas betalning. En pilot som redan fått betalt för steget idag, eller som haft alla betalda klarningar för veckan, får ändå betalt för varje utomjording han skadar vad originalet betalar: utan förhållandet mellan skrov och sköld (Twin och utomjordingarna i de senare stegen är segare än sina original och betalar därför en sådan pilot mindre än de andra), utan Echo Shard-bonus och utan världsmultiplikator, som för alla här. Hans del är hans andel av all skada som han och de piloter som reglerna ovan betalar gjorde: en femtedel av skadan är en femtedel av originalets betalning, och som överallt är en andel under en tjugondel ingenting. Den betalas utöver det de andra piloterna får, vars del inte ändras. När bara sådana piloter skadade utomjordingen delar de hela dess betalning efter skadan, och dess byte läggs som för varje utomjording här: lådan till piloten som gjorde mest skada eller, inom hans grupp, en personlig låda till var och en som [förtjänat en andel](/wiki/03-Mechanics/Cargo.md#personal-crates); när också en pilot som reglerna ovan betalar skadade den är bytet hans och deras är bara betalningen. En dungeon som inte klaras betalar sina förstörda utomjordingar som ovan, och ingenting för klarningen.
 
 ## Klanbankens belöning {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ Klanbanken får också betalt, i krediter och inte i Thulium, första gången kl
 | **Steg 1** | 10 000 000 |
 | **Steg 2** | 20 000 000 |
 | **Steg 3** | 30 000 000 |
+| **Fördärvad fängelsehåla** | 40 000 000 |
 
 - **Klanens ålder**: Minst 3 d
 - **Betalda piloter**: Minst 3 i dungeonen

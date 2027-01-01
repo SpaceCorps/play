@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a34d37c0fef615c -->
+<!-- wiki-i18n source: 9a04958f8101fbc1 -->
 <!-- wiki-i18n title: Koncernpiloter -->
 # Koncernpiloter {#company-pilots}
 
@@ -15,7 +15,7 @@ Varje koncern har en liten skvadron NPC-piloter i sina hemsektorer (`M-1` till `
   - absorption 45 %: deras sköldar tar 45 % av varje träff, skrovet 55 %
   - 210 grundskada per salva (x1-ammunition), 1 % kritisk chans, räckvidd 700
 - **På minikartan**: en grön romb för din koncerns piloter, en bärnstensfärgad för en annan koncerns.
-- **Ingen grad**: den lilla symbolen framför en pilots namn under flygning är pilotens [grad](/wiki/03-Mechanics/Ranks.md) och tillhör riktiga piloter. Koncernpiloter har ingen och står inte på din koncerns lista. Koncernsidan listar de riktiga piloterna i din koncern med flest PvE-poäng först, och pilotens grad kommer från hans eller hennes PvE-poäng i den listan och, för de sex bästa graderna, från koncernens platser.
+- **Ingen grad**: den lilla symbolen framför en pilots namn under flygning är pilotens [grad](/wiki/03-Mechanics/Ranks.md) och tillhör riktiga piloter. Koncernpiloter har ingen och står inte på din koncerns lista. Koncernsidan listar de riktiga piloterna i din koncern i din värld med flest PvE-poäng först, och pilotens grad kommer från hans eller hennes PvE-poäng i den listan och, för de sex bästa graderna, från koncernens platser i den världen.
 
 ## Vad de gör {#what-they-do}
 

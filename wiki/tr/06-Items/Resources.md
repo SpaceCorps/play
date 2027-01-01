@@ -950,7 +950,7 @@ Bir partinin cevheri tüm parti için hesaplanır, yukarı yuvarlanır ve parti 
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Solo geçitler**: Her tamamlamada Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34.
-- **Klan zindanları**: 1, 2 ve 3. aşamanın ücretli tamamlanmasında 24, 16 ve 16.
+- **Klan zindanları**: Ödüllü tamamlamalarda aşama sırasına göre 24, 16, 16 ve 16.
 - **Klan zindanı uzaylıları**: yukarıdaki tablodaki şansların 2 katıyla düşürürler.
 - **Klan zindanı uzaylıları**: 1 yerine tek seferde 2 adet düşürürler.
 - **Şans ve Resource Magnet Booster**: İkisi de bunu artırmaz. Açık Artırma’ya asla konulamaz.
@@ -969,7 +969,7 @@ Bir partinin cevheri tüm parti için hesaplanır, yukarı yuvarlanır ve parti 
 **Nasıl elde edilir**
 
 - **Solo geçitler**: Her tamamlamada Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54.
-- **Klan zindanları**: 1, 2 ve 3. aşamanın ücretli tamamlanmasında 10, 12 ve 14.
+- **Klan zindanları**: Ödüllü tamamlamalarda aşama sırasına göre 10, 12, 14 ve 16.
 - **Şans ve Resource Magnet Booster**: İkisi de bunu artırmaz. Açık Artırma’ya asla konulamaz.
 - **Bunun dışında**: Mağaza’da satılmaz.
 

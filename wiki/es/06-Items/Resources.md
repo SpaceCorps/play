@@ -950,7 +950,7 @@ El mineral de un lote se calcula para el lote entero, redondeado hacia arriba, y
 | [Seeker](/wiki/04-Aliens/Seeker.md) | 1, 2 | {{guide:spoils.box.drops=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} | {{guide:spoils.box.average=Echo Shard@Seeker#1;Seeker#2;Seeker#3;Seeker#4}} |
 
 - **Puertas en solitario**: Alpha Rift 4, Beta Breach 9, Gamma Foundry 18, Delta Siege 29, Omega Vault 34, Davidski's Nightmare 34 cada vez que se completa una.
-- **Mazmorras de clan**: 24, 16 y 16 con una finalización pagada de la etapa 1, 2 y 3.
+- **Mazmorras de clan**: 24, 16, 16 y 16 por finalización pagada, en orden de etapa.
 - **Alienígenas de las mazmorras de clan**: sus probabilidades son 2 veces las de la tabla de arriba.
 - **Alienígenas de las mazmorras de clan**: sueltan 2 a la vez en lugar de 1.
 - **Suerte y el Resource Magnet Booster**: Ninguno lo aumenta. Nunca se puede poner en la Subasta.
@@ -969,7 +969,7 @@ El mineral de un lote se calcula para el lote entero, redondeado hacia arriba, y
 **Cómo conseguirlo**
 
 - **Puertas en solitario**: Alpha Rift 6, Beta Breach 13, Gamma Foundry 27, Delta Siege 44, Omega Vault 54, Davidski's Nightmare 54 cada vez que se completa una.
-- **Mazmorras de clan**: 10, 12 y 14 con una finalización pagada de la etapa 1, 2 y 3.
+- **Mazmorras de clan**: 10, 12, 14 y 16 por finalización pagada, en orden de etapa.
 - **Suerte y el Resource Magnet Booster**: Ninguno lo aumenta. Nunca se puede poner en la Subasta.
 - **Por lo demás**: no se vende en la tienda.
 

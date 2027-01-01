@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Saisons et récompenses -->
 # Saisons et récompenses {#seasons-and-rewards}
 
-Chaque réinitialisation clôt votre saison. Le serveur consigne le grade que vous avez atteint, votre place dans le classement de votre corporation et vos chiffres de la saison, et il vous paie pour le grade. Cette page donne les récompenses par grade, qui est payé, comment les points de classement repartent, ce que montrent le Rapport de saison et votre historique, et où interviennent les plafonds. Le reste de la réinitialisation est sur [Chronologie des réinitialisations et saisons](/wiki/03-Mechanics/Wipe-Timeline.md).
+Chaque réinitialisation clôt votre saison. Le serveur consigne le grade que vous avez atteint, votre place dans le classement de votre corporation du monde où vous avez joué et vos chiffres de la saison, et il vous paie pour le grade. Cette page donne les récompenses par grade, qui est payé, comment les points de classement repartent, ce que montrent le Rapport de saison et votre historique, et où interviennent les plafonds. Le reste de la réinitialisation est sur [Chronologie des réinitialisations et saisons](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## Ce que paie une saison {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Vous êtes payé pour le grade que vous détenez à l’instant de la réinitial
 | 23 | Amiral | 45 000 | 5 250 000 | 11 200 | 350 | 7 |
 | 24 | Amiral sénior | 50 000 | 6 300 000 | 13 500 | 400 | 7 |
 
-**La couronne.** Le pilote qui a le plus de points PvE de tout le serveur à la réinitialisation reçoit **+100 points de réinitialisation** et **7 jours de Premium** en plus de la récompense de son grade.
+**La couronne.** Chaque monde a la sienne. Le pilote qui a le plus de points PvE d’un monde à la réinitialisation reçoit **+100 points de réinitialisation** et **7 jours de Premium** en plus de la récompense de son grade.
 
 ### Conteneurs par palier {#containers-by-tier}
 
@@ -70,7 +70,7 @@ Les conteneurs de butin sont payés selon le **palier** de votre grade : trois 
 
 ### Looks de saison {#season-looks}
 
-Deux [looks](/wiki/06-Items/Cosmetics.md) viennent de votre grade : l’aura **Laurel** à partir de Général junior, et l’échappement **Prism** à partir d’Amiral junior. Chacun est donné une fois et reste sur votre compte pour toujours. Le pilote qui porte la couronne reçoit aussi l’aura **Crown** et l’échappement **Sovereign**.
+Deux [looks](/wiki/06-Items/Cosmetics.md) viennent de votre grade : l’aura **Laurel** à partir de Général junior, et l’échappement **Prism** à partir d’Amiral junior. Chacun est donné une fois et reste sur votre compte pour toujours. Un pilote qui porte une couronne reçoit aussi l’aura **Crown** et l’échappement **Sovereign**.
 
 ## Qui est payé {#who-is-paid}
 
@@ -93,7 +93,7 @@ La saison 2, qui a commencé avec la réinitialisation du 6 novembre 2026, a ét
 
 Quand une réinitialisation a clos votre saison, un **Rapport de saison** s’ouvre à la base, une seule fois, la première fois que vous êtes à la base après elle. Si vous étiez hors ligne, il vous attend. Il montre :
 
-* votre grade et votre place dans le classement de votre corporation (et la couronne, si vous la portiez) ;
+* votre grade et votre place dans le classement de votre corporation du monde où vous avez joué (et la couronne, si vous la portiez) ;
 * vos chiffres de la réinitialisation : points PvE et PvP, niveaux pris, expérience, honneur, éliminations, missions et temps de jeu ;
 * ce qui a été **gardé** : vos vaisseaux, l’équipement qui a gardé sa place, le contenu de votre cache de transport ;
 * ce qui a été **perdu** : les objets hors de la cache et, si un plafond s’est appliqué, les crédits et le Thulium au-dessus ;

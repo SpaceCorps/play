@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 3f3cefc2fdd1d4eb -->
+<!-- wiki-i18n source: 2f87816823bffe40 -->
 <!-- wiki-i18n title: Mazmorras -->
 # Mazmorras {#dungeons}
 
@@ -24,7 +24,7 @@ Una mazmorra no es una [puerta en solitario](/wiki/03-Mechanics/Solo-Gates.md). 
 - **Laberintos**: 8; se elige una al abrir una mazmorra
 - **Sala del jefe**: Se abre cuando se destruye el 75 % de los Crystalys y sus Twins, redondeando hacia arriba, y se captura cada zona de botín
 - **Reunión**: 10 min para reunirse y empezar. Una mazmorra que nadie inicia se cierra, y su precio vuelve al banco del clan
-- **Límite de tiempo**: Fase 1: 95 min, Fase 2: 130 min, Fase 3: 165 min desde el inicio. Si se agota, la mazmorra fracasa y la partida no paga nada
+- **Límite de tiempo**: Fase 1: 95 min, Fase 2: 130 min, Fase 3: 165 min, Mazmorra corrupta: 200 min desde el inicio. Si se agota, la mazmorra fracasa y la partida no paga nada
 - **Vacía**: Una mazmorra sin nadie dentro durante 3 min fracasa
 - **Cuando cae el Señor de la guerra**: La mazmorra sigue abierta 2 min para los pilotos que están dentro
 - **Volver**: Un piloto que salió o fue destruido puede volver a entrar volando tantas veces como quiera, con al menos 20 s entre dos regresos
@@ -72,6 +72,7 @@ Una mazmorra tiene una fase, y la fase es su dificultad. Una fase superior tiene
 | **Fase 1** | Desde el nivel 6 | ×1 | ×1 | ×1 | 500.000 |
 | **Fase 2** | Desde el nivel 7 | ×1,5 | ×1 | ×1,5 | 1.000.000 |
 | **Fase 3** | Desde el nivel 8 | ×2 | ×1 | ×2 | 2.000.000 |
+| **Mazmorra corrupta** | Desde el nivel 9 | ×2,5 | ×1 | ×4 | 4.000.000 |
 
 <!-- dungeons-stages:end -->
 
@@ -90,15 +91,15 @@ Cuatro tipos de alienígenas guardan el laberinto. Esperan en manadas en los pas
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Alienígenas, para un grupo de 5 | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| En total | 235 | 235 | 235 |
-| Para abrir la sala del jefe | 34 | 34 | 34 |
-| La oleada de una zona de botín | 12 × Dungeon Goombah y 1 × Dungeon Crystalys | 12 × Dungeon Goombah y 1 × Dungeon Crystalys | 12 × Dungeon Goombah y 1 × Dungeon Crystalys |
+| Alienígenas, para un grupo de 5 | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| En total | 235 | 235 | 235 | 235 |
+| Para abrir la sala del jefe | 34 | 34 | 34 | 34 |
+| La oleada de una zona de botín | 12 × Dungeon Goombah y 1 × Dungeon Crystalys | 12 × Dungeon Goombah y 1 × Dungeon Crystalys | 12 × Dungeon Goombah y 1 × Dungeon Crystalys | 12 × Dungeon Goombah y 1 × Dungeon Crystalys |
 
 - **La oleada de una zona de botín espera sitio**: Cuando hay 10 vivos por cada piloto del grupo, o 70 en total
 
@@ -115,19 +116,19 @@ Cada tipo por turno. El casco y el escudo son los habituales multiplicados por e
 - **Vuela en manadas de**: 6
 - **Paga y suelta como**: Goombah
 
-|  | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| Casco | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Escudo | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Velocidad | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Alcance de los láseres | 800 | 800 | 800 |
-| Radio de agresión | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Pago y botín, veces el del original | ×1 | ×1,5 | ×2 |
-| Créditos por baja | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium por baja | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Experiencia por baja | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Honor por baja | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| Casco | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Escudo | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Velocidad | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Alcance de los láseres | 800 | 800 | 800 | 800 |
+| Radio de agresión | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Pago y botín, veces el del original | ×1 | ×1,5 | ×2 | ×2,5 |
+| Créditos por baja | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium por baja | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Experiencia por baja | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Honor por baja | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -136,20 +137,20 @@ Cada tipo por turno. El casco y el escudo son los habituales multiplicados por e
 - **Paga y suelta como**: Pirate Boss
 - **Cohete**: Un cohete recto cada 5 s, alcance de 1.100 unidades
 
-|  | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| Casco | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Escudo | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Daño de cohete | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Velocidad | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Alcance de los láseres | 700 | 700 | 700 |
-| Radio de agresión | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Pago y botín, veces el del original | ×1 | ×1,5 | ×2 |
-| Créditos por baja | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium por baja | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Experiencia por baja | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Honor por baja | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| Casco | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Escudo | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Daño de cohete | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Velocidad | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Alcance de los láseres | 700 | 700 | 700 | 700 |
+| Radio de agresión | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Pago y botín, veces el del original | ×1 | ×1,5 | ×2 | ×2,5 |
+| Créditos por baja | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium por baja | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Experiencia por baja | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Honor por baja | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -157,19 +158,19 @@ Cada tipo por turno. El casco y el escudo son los habituales multiplicados por e
 - **Vuela en manadas de**: 2
 - **Paga y suelta como**: Crystalys
 
-|  | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| Casco | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Escudo | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Velocidad | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Alcance de los láseres | 900 | 900 | 900 |
-| Radio de agresión | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Pago y botín, veces el del original | ×1 | ×1,5 | ×2 |
-| Créditos por baja | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium por baja | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Experiencia por baja | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Honor por baja | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| Casco | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Escudo | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Velocidad | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Alcance de los láseres | 900 | 900 | 900 | 900 |
+| Radio de agresión | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Pago y botín, veces el del original | ×1 | ×1,5 | ×2 | ×2,5 |
+| Créditos por baja | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium por baja | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Experiencia por baja | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Honor por baja | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -177,19 +178,19 @@ Cada tipo por turno. El casco y el escudo son los habituales multiplicados por e
 - **Vuela en manadas de**: 1
 - **Paga y suelta como**: Crystalys
 
-|  | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| Casco | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Escudo | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Velocidad | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Alcance de los láseres | 900 | 900 | 900 |
-| Radio de agresión | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Pago y botín, veces el del original | ×2 | ×3 | ×4 |
-| Créditos por baja | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium por baja | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Experiencia por baja | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Honor por baja | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| Casco | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Escudo | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Velocidad | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Alcance de los láseres | 900 | 900 | 900 | 900 |
+| Radio de agresión | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Pago y botín, veces el del original | ×2 | ×3 | ×4 | ×5 |
+| Créditos por baja | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium por baja | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Experiencia por baja | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Honor por baja | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -203,26 +204,26 @@ El Señor de la guerra espera en la sala del extremo lejano del laberinto, y su 
 - **Se parece a**: Crystalys, 3 veces más grande
 - **Recarga del escudo**: 3.000 por segundo, tras 15 s sin recibir daño
 
-|  | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| Casco | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Escudo | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} a cada uno de 2 pilotos | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} a cada uno de 2 pilotos |
-| Velocidad | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Alcance de los láseres | 1.100 | 1.100 | 1.100 |
+|  | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| Casco | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Escudo | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Daño de los láseres (una salva por segundo) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} a cada uno de 2 pilotos | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} a cada uno de 2 pilotos | {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} a cada uno de 2 pilotos |
+| Velocidad | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Alcance de los láseres | 1.100 | 1.100 | 1.100 | 1.100 |
 
 El casco y el escudo de arriba son para un grupo de 5. Crecen con el grupo: son el casco y el escudo del Señor de la guerra juntos, según el número de pilotos del grupo cuando empieza la mazmorra.
 
-| Pilotos en el grupo | Fase 1 | Fase 2 | Fase 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Pilotos en el grupo | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -256,19 +257,19 @@ La ventana Mazmorra de clan cuenta cuántos de ellos faltan por destruir para ab
 | **Apoyo de enjambre** | 2 s | Hasta 1 min | 3 min | – | – |
 | **Zona del Caos** | 2 s | 15 s | 2 min | 900 | – |
 | **Lanza fantasma** | 1,5 s | 1 s | 2 min | – | – |
-| **Rosquilla de radiación** | 1 s | Hasta 8,5 s | 75 s | 2.150 | – |
+| **Rosquilla de radiación** | 1 s | Hasta 10 s | 75 s | 2.150 | – |
 
-| Habilidad | Fase 1 | Fase 2 | Fase 3 |
-| :--- | :--- | :--- | :--- |
-| **Aura de robo de vida** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} por segundo | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} por segundo | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} por segundo |
-| **Lluvia de meteoros** | 6 meteoros por salva, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} cada uno | 8 meteoros por salva, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} cada uno | 10 meteoros por salva, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} cada uno |
-| **Foco en el más buscado** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s |
-| **Andanada de cohetes** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s |
-| **Absorción de escudo** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} de escudo por segundo | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} de escudo por segundo | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} de escudo por segundo |
-| **Apoyo de enjambre** | 12 Goombahs | 18 Goombahs | 24 Goombahs |
-| **Zona del Caos** | Los pilotos dentro del anillo no pueden atacar | Los pilotos dentro del anillo no pueden atacar | Los pilotos dentro del anillo no pueden atacar |
-| **Lanza fantasma** | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo |
-| **Rosquilla de radiación** | 3 anillos, encendidos uno tras otro; cada uno arde durante 2 s y quita el 8 % del casco de un piloto por segundo | 3 anillos, encendidos uno tras otro; cada uno arde durante 3 s y quita el 8 % del casco de un piloto por segundo | 3 anillos, encendidos uno tras otro; cada uno arde durante 4,5 s y quita el 8 % del casco de un piloto por segundo |
+| Habilidad | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aura de robo de vida** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} por segundo | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} por segundo | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} por segundo | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} por segundo |
+| **Lluvia de meteoros** | 6 meteoros por salva, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} cada uno | 8 meteoros por salva, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} cada uno | 10 meteoros por salva, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} cada uno | 12 meteoros por salva, {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} cada uno |
+| **Foco en el más buscado** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} por disparo adicional al piloto que más daño ha causado, uno cada 1 s |
+| **Andanada de cohetes** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} por cohete a cada piloto, uno cada 15 s |
+| **Absorción de escudo** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} de escudo por segundo | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} de escudo por segundo | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} de escudo por segundo | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} de escudo por segundo |
+| **Apoyo de enjambre** | 12 Goombahs | 18 Goombahs | 24 Goombahs | 30 Goombahs |
+| **Zona del Caos** | Los pilotos dentro del anillo no pueden atacar | Los pilotos dentro del anillo no pueden atacar | Los pilotos dentro del anillo no pueden atacar | Los pilotos dentro del anillo no pueden atacar |
+| **Lanza fantasma** | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo | 3 ilusiones; cada una dispara el 50 % de la salva del Señor de la guerra y, mientras vive, cura al Señor de la guerra 50.000 de casco y 50.000 de escudo por segundo |
+| **Rosquilla de radiación** | 3 anillos, encendidos uno tras otro; cada uno arde durante 2 s y quita el 8 % del casco de un piloto por segundo | 3 anillos, encendidos uno tras otro; cada uno arde durante 3 s y quita el 8 % del casco de un piloto por segundo | 3 anillos, encendidos uno tras otro; cada uno arde durante 4,5 s y quita el 8 % del casco de un piloto por segundo | 3 anillos, encendidos uno tras otro; cada uno arde durante 6 s y quita el 8 % del casco de un piloto por segundo |
 
 <!-- dungeons-abilities:end -->
 
@@ -325,30 +326,30 @@ Las cartas se sacan una a una del conjunto de abajo. La probabilidad es la de un
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Carta | Fase 1 | Fase 2 | Fase 3 | Probabilidad | Para |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4.000 | 6.000 | 10.000 | 23,9 % | Cada piloto pagado |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13,65 % | Cada piloto pagado |
-| Velkonite | 200 | 300 | 500 | 13,65 % | Cada piloto pagado |
-| Orvium | 200 | 300 | 500 | 13,65 % | Cada piloto pagado |
-| Ultra Core | 5.000 | 7.500 | 12.500 | 11,4 % | Cada piloto pagado |
-| Experimental Fusion Core | 3.000 | 4.500 | 7.500 | 9,1 % | Cada piloto pagado |
-| Dark Matter | 10 | 16 | 24 | 9,1 % | Cada piloto pagado |
-| Dark Matter Plate | 4 | 6 | 8 | 4,55 % | Cada piloto pagado |
-| Starfire-III | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Helios Beam | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Engine III | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Adaptive Core III | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Heavy Shield Core | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Momentum Thruster IV | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Impulse Thruster IV | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Hull Plating II | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Hull Plating III | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Damage Amp IV | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Crit Amp IV | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Penetration Amp IV | – | – | 1 | 0,07 % | Cada piloto pagado |
-| Capacity Shield Cell IV | – | – | 1 | 0,08 % | Cada piloto pagado |
-| Absorption Shield Cell IV | – | – | 1 | 0,08 % | Cada piloto pagado |
+| Carta | Fase 1 | Fase 2 | Fase 3 | Mazmorra corrupta | Probabilidad | Para |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4.000 | 6.000 | 10.000 | 10.000 | 23,9 % | Cada piloto pagado |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13,65 % | Cada piloto pagado |
+| Velkonite | 200 | 300 | 500 | 500 | 13,65 % | Cada piloto pagado |
+| Orvium | 200 | 300 | 500 | 500 | 13,65 % | Cada piloto pagado |
+| Ultra Core | 5.000 | 7.500 | 12.500 | 12.500 | 11,4 % | Cada piloto pagado |
+| Experimental Fusion Core | 3.000 | 4.500 | 7.500 | 7.500 | 9,1 % | Cada piloto pagado |
+| Dark Matter | 10 | 16 | 24 | 24 | 9,1 % | Cada piloto pagado |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4,55 % | Cada piloto pagado |
+| Starfire-III | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Helios Beam | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Engine III | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Adaptive Core III | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Heavy Shield Core | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Momentum Thruster IV | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Impulse Thruster IV | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Hull Plating II | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Hull Plating III | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Damage Amp IV | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Crit Amp IV | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Penetration Amp IV | – | – | 1 | 1 | 0,07 % | Cada piloto pagado |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0,08 % | Cada piloto pagado |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0,08 % | Cada piloto pagado |
 
 - **Equipo**: Las cartas con un solo ejemplar son equipo: juntas, 1 % de las cartas
 
@@ -370,6 +371,7 @@ Las **Orvium Reinforced Plates** y las **Echo Shards** y **Lattice Shards** de l
 | **Fase 1** | 25.000 | 600.000 | 5.000.000 | 8.000 | 4.000 | 5 | 24 | 10 | 850 |
 | **Fase 2** | 50.000 | 1.500.000 | 10.000.000 | 18.000 | 9.000 | 10 | 16 | 12 | 2.000 |
 | **Fase 3** | 100.000 | 2.400.000 | 17.500.000 | 30.000 | 15.000 | 15 | 16 | 14 | 3.400 |
+| **Mazmorra corrupta** | 200.000 | 3.300.000 | 25.000.000 | 42.000 | 21.000 | 20 | 16 | 16 | 5.300 |
 
 - **Heartshards**: 1 con la primera finalización pagada de cada etapa en una temporada, y un 5 % de probabilidad de uno más con cada finalización pagada.
 
@@ -398,8 +400,8 @@ Lo que un piloto puede cobrar por las partidas en un día y en la mejor semana q
 
 | Pago por piloto | Honor | Experiencia | Créditos | Thulium | Munición x4 | Orvium Reinforced Plates | Echo Shards | Lattice Shards | Puntos de ranking PvE |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Un día, cada fase una vez | 175.000 | 4.500.000 | 32.500.000 | 56.000 | 28.000 | 30 | 56 | 36 | 6.250 |
-| La mejor semana: 7 × Fase 3 y 7 × Fase 2 | 1.050.000 | 27.300.000 | 192.500.000 | 336.000 | 168.000 | 175 | 224 | 182 | 37.800 |
+| Un día, cada fase una vez | 375.000 | 7.800.000 | 57.500.000 | 98.000 | 49.000 | 50 | 72 | 52 | 11.550 |
+| La mejor semana: 7 × Mazmorra corrupta y 7 × Fase 3 | 2.100.000 | 39.900.000 | 297.500.000 | 504.000 | 252.000 | 245 | 224 | 210 | 60.900 |
 
 La experiencia y el honor de una fase completada y pagada cuentan para tus puntos de ranking PvE: un punto por cada 1.000 de experiencia y uno por cada 100 de honor.
 
@@ -411,10 +413,10 @@ Cada alienígena de una mazmorra paga al caer, y suelta botín, como el alieníg
 
 - **Quién cobra.** Los pilotos que dañaron al alienígena, según el daño que hicieron, como con los alienígenas de los enjambres: un piloto o un grupo que apenas lo rozó no recibe nada, un grupo cobra como uno solo, y dentro de un grupo los miembros que están cerca de los restos y han disparado hace poco se reparten por nivel lo que se paga. Un piloto que no hizo daño al alienígena no cobra nada por él, por cerca que haya volado, y un alienígena al que ningún piloto dañó no paga a nadie. Quien se fue o no lleva dentro el tiempo suficiente no cobra nada por los alienígenas, y los demás se quedan con su parte. Quien ya cobró hoy por la fase o ya tuvo todas las partidas pagadas de la semana cobra también por los alienígenas, a la tarifa del original (véase **Los límites**), y eso nunca quita nada a los pilotos a los que pagan las reglas de arriba. Una baja no pide la parte en el combate: haber dañado al alienígena es la parte. Si el miembro de un grupo que más daño hizo ha sido destruido o ya no está en el mapa, los miembros que están cerca de los restos y han disparado hace poco se reparten el pago sin él.
 - **Qué se paga.** Créditos, Thulium, experiencia y honor, una vez por baja. El pago es lo que paga el original en Alpha, en todos los mundos: una mazmorra no tiene multiplicador de mundo. Tus potenciadores, formación y las bonificaciones de tu clan cuentan como en cualquier baja, y la experiencia cuenta para tus [puntos PvE](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) como la de la partida.
-- **El botín.** Se tira con las probabilidades del original, salvo que el Echo Shard es el doble de probable y cae de dos en dos, y después cada cantidad se multiplica por la proporción (una fracción de unidad es una probabilidad de una más). Cae como una caja en los restos, primero para el piloto que más daño hizo y su clan, después para cualquiera en el mapa, y luego desaparece. Si el [grupo](/wiki/03-Mechanics/Groups.md) del piloto que más daño causó tiene dos o más pilotos que dañaron al alienígena y siguen volando en la mazmorra, el botín se reparte en cambio en [cajas personales](/wiki/03-Mechanics/Cargo.md#personal-crates), una para cada uno según el daño que causó, y cada una es primero solo de su piloto y después de cualquiera en el mapa. Un compañero de grupo que no causó daño, que se fue o que no lleva dentro el tiempo suficiente no recibe caja, y tampoco un piloto al que frena el límite del día o de la semana cuando un piloto al que pagan las reglas de arriba también dañó al alienígena (véase **Los límites**). Los demás grupos y los pilotos que vuelan solos cobran su parte y no reciben caja de este botín. El mapa admite solo cierto número de cajas a la vez, así que recógelas sobre la marcha, y lo que quede en el mapa cuando se cierra la mazmorra se va con ella. A diferencia de los objetos de la partida, son botín corriente de un alienígena: se pueden [vender en la Subasta](/wiki/03-Mechanics/Auction.md#marketable-items) si el objeto es Comercializable.
+- **El botín.** Se tira con las probabilidades del original, salvo que el Echo Shard es el doble de probable y cae de dos en dos, y después cada cantidad se multiplica por la proporción (una fracción de unidad es una probabilidad de una más). Cae como una caja en los restos, primero para el piloto que más daño hizo y su clan, después para cualquiera en el mapa, y luego desaparece. Si el [grupo](/wiki/03-Mechanics/Groups.md) del piloto que más daño causó tiene dos o más pilotos que [se han ganado una parte](/wiki/03-Mechanics/Cargo.md#personal-crates) y pueden recibirla, el botín se reparte a partes iguales en [cajas personales](/wiki/03-Mechanics/Cargo.md#personal-crates), una para cada uno, al principio solo de su piloto y después de cualquiera en el mapa. Un miembro del grupo que no se haya ganado una parte o que no lleve dentro el tiempo suficiente no recibe caja, ni tampoco un piloto retenido por el límite diario o semanal cuando un piloto pagado por las reglas anteriores también dañó al alienígena (véase **Los límites**). Los demás grupos y los pilotos que vuelan solos cobran su parte y no reciben caja de este botín. El mapa admite solo cierto número de cajas a la vez, así que recógelas sobre la marcha, y lo que quede en el mapa cuando se cierra la mazmorra se va con ella. A diferencia de los objetos de la partida, son botín corriente de un alienígena: se pueden [vender en la Subasta](/wiki/03-Mechanics/Auction.md#marketable-items) si el objeto es Comercializable.
 - **Lo que no paga.** El Señor de la guerra no paga baja, solo la partida. Los Goombahs que llama no pagan nada, porque la llamada se repite mientras dura el combate. Para las [misiones](/wiki/03-Mechanics/Quests.md#where-it-counts) cuentan igualmente, como cualquier Dungeon Goombah.
 - **No es una baja del juego.** Una baja en una mazmorra no cuenta para logros, contadores de bajas, puntos de reinicio, los puntos PvE de una baja, drones ni P.E.T.s. Para las misiones solo cuenta en dos casos ([Dónde cuenta](/wiki/03-Mechanics/Quests.md#where-it-counts)): para un paso que pide los alienígenas propios de la mazmorra, como Dungeon Goombahs, y para un paso de bajas que no nombra ningún sector, donde un Dungeon Goombah cuenta como un Goombah y un Dungeon Crystalys o su Twin como un Crystalys.
-- **Los límites.** Los límites diarios y semanales de arriba frenan **la partida** y la tarifa propia de la mazmorra para sus alienígenas, pero no el pago de los alienígenas. Quien ya cobró hoy por la fase o ya tuvo todas las partidas pagadas de la semana cobra igualmente por cada alienígena al que daña lo que paga el original: sin la proporción de casco y escudo (el Twin y los alienígenas de las fases posteriores son más resistentes que sus originales, así que a ese piloto le pagan menos que a los demás), sin la bonificación del Echo Shard y sin multiplicador de mundo, como para todos aquí. Su parte es su porción de todo el daño hecho por él y por los pilotos a los que pagan las reglas de arriba: una quinta parte del daño es una quinta parte de lo que paga el original y, como en todas partes, una porción inferior a una veinteava parte no es nada. Se paga además de lo que cobran los demás pilotos, cuya parte no cambia. Si solo esos pilotos dañaron al alienígena, se reparten todo su pago según el daño, y su botín se deja como el de cualquier alienígena aquí: la caja del piloto que más daño causó o, dentro de su grupo, una caja personal para cada piloto que lo dañó; si también lo dañó un piloto al que pagan las reglas de arriba, el botín es suyo y lo de ellos es solo el pago. Una mazmorra que no se supera paga sus bajas como antes, y nada por la partida.
+- **Los límites.** Los límites diarios y semanales de arriba frenan **la partida** y la tarifa propia de la mazmorra para sus alienígenas, pero no el pago de los alienígenas. Quien ya cobró hoy por la fase o ya tuvo todas las partidas pagadas de la semana cobra igualmente por cada alienígena al que daña lo que paga el original: sin la proporción de casco y escudo (el Twin y los alienígenas de las fases posteriores son más resistentes que sus originales, así que a ese piloto le pagan menos que a los demás), sin la bonificación del Echo Shard y sin multiplicador de mundo, como para todos aquí. Su parte es su porción de todo el daño hecho por él y por los pilotos a los que pagan las reglas de arriba: una quinta parte del daño es una quinta parte de lo que paga el original y, como en todas partes, una porción inferior a una veinteava parte no es nada. Se paga además de lo que cobran los demás pilotos, cuya parte no cambia. Si solo esos pilotos dañaron al alienígena, se reparten todo su pago según el daño, y su botín se deja como el de cualquier alienígena aquí: la caja del piloto que más daño causó o, dentro de su grupo, una caja personal para cada piloto que [se haya ganado una parte](/wiki/03-Mechanics/Cargo.md#personal-crates); si también lo dañó un piloto al que pagan las reglas de arriba, el botín es suyo y lo de ellos es solo el pago. Una mazmorra que no se supera paga sus bajas como antes, y nada por la partida.
 
 ## La recompensa del banco del clan {#clan-bank-reward}
 
@@ -428,6 +430,7 @@ El banco del clan también cobra, en créditos y no en Thulium, la primera vez q
 | **Fase 1** | 10.000.000 |
 | **Fase 2** | 20.000.000 |
 | **Fase 3** | 30.000.000 |
+| **Mazmorra corrupta** | 40.000.000 |
 
 - **Antigüedad del clan**: Al menos 3 d
 - **Pilotos pagados**: Al menos 3 en la mazmorra

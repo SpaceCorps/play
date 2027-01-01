@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: e6459eda350fadba -->
+<!-- wiki-i18n source: 79e6fbc47b7d3d2f -->
 <!-- wiki-i18n title: Deep Void -->
 # Deep Void
 
@@ -86,14 +86,14 @@ Den öppna porten är en mekanism som tar med alla nära den, inte en portal som
 - **Servern bestämmer.** Det inget ljus visar skickas inte ens till ditt spel, så mörkret är rättvist i PvP.
 - **En låst utomjording utanför skärmen.** Om en utomjording du har låst på är upplyst men ligger utanför skärmen pekar en röd pil vid skärmens kant mot den, med dess namn och avstånd. Den visar bara det ditt spel redan har: en utomjording som inget ljus visar ritas fortfarande inte, och ett lås på den släpper fortfarande efter 3 sekunder.
 - **Flyga mörk.** Tryck **0** (som standard) för att släcka ditt ljus: andra piloter ser dig bara när ett annat ljus faller på dig, och du ser bara det som lyser. Att skjuta tänder ditt ljus igen i 5 sekunder. I mörkret utan ditt ljus växer din Rädsla en och en halv gång så fort.
-- **Kartan är dimma.** `DV-1` består av 2 304 rutor på 2 000 enheter, svarta tills ditt ljus hittar dem; det du hittar är ditt för alltid. Galaxkartan visar hur mycket du har utforskat (**Utforskat 37 %**).
+- **Kartan är dimma.** `DV-1` består av 2 304 rutor på 2 000 enheter, svarta tills ditt ljus hittar dem; det du hittar är ditt för alltid. Galaxkartan visar hur mycket du har utforskat (**Utforskat 37 %**). När du har utforskat 90 % av kartan markerar den stora kartan varje ruta du inte har hittat, de sista få starkt. Några rutor i Graveyard är massivt vrak som inget skepp kan flyga in i: när de är allt som saknas räknas de som utforskade.
 
 ### Ljus och väggar {#light-and-walls}
 
 - **Väggar stoppar ditt ljus.** Din kon och din gloria går inte igenom kristall, vrak eller klippa. En utomjording, eller ett skepp som flyger mörkt, bakom en vägg är inte upplyst för dig: det ritas inte, har inget namn eller hälsostapel, och du kan inte låsa på det. Det är det som gör Hollows till ett riktigt labyrint. Inom 150 enheter från ditt skepp är inget dolt.
 - **Det som lyser stoppas aldrig.** Ett skepp med ljuset på lyser för sig självt (ditt ljus avslöjar dig), och Lyktor, Last Light och Breach lyser över väggar: Void hålls ute, vad som än står emellan. Lysraketer, Void Blooms och Anglerns bete lyser också över väggar, men visar bara det som står i dem.
 - **Servern bestämmer.** Det en vägg döljer för dig skickas inte alls till ditt spel, så ett ändrat spel har inget att avslöja.
-- **Datorer ritar skuggorna, mobiler gör det inte.** **Väggskuggor** (Inställningar, Grafik) är på som standard på en dator och ändrar bara bilden. Mobiler och webbläsaren ritar inga skuggor; servern döljer samma saker för dem.
+- **Datorer ritar skuggorna, mobiler bara med datorgrafik.** **Väggskuggor** (Inställningar, Grafik) är på som standard och ändrar bara bilden. Mobiler med grafiken **Mobil** (standard) och webbläsaren ritar inga skuggor; servern döljer samma saker för dem.
 - **En vägg som är borta stoppar ingenting.** När kristall skjuts sönder (se nedan) går ditt ljus, dina skott och din kurs genast genom öppningen.
 
 ### Krossbar kristall {#breakable-crystal}
@@ -223,6 +223,15 @@ The Drowned Flagship
 The Listener
 ```
 
+### Byte i grupp {#group-loot}
+
+De **namngivna delarna** i Deep Void delas inte. Det är Dark Matter Plate, Lurker Fang, Angler Lure, Leviathan Scale, Revenant Ash, Mite Swarm Core, Shade Mask, Flagship Log, Listener Shard och Void Coordinates.
+
+- **Varje pilot som förtjänar en andel får alla.** Delarna slumpas en gång per nedskjutning, och varje sådan pilot får samma delar. För Leviathan, Drowned Flagship och Listener, och så snart två eller fler piloter förtjänat en andel, ligger de i en egen [privat låda](/wiki/03-Mechanics/Cargo.md#private-boxes) som bara hen kan se och plocka upp. Den som ensam förtjänat en andel av en annan varelse hittar dem i dess vanliga låda, om inte Spelloggen säger att de ligger i en privat låda. En grupp på fem där alla gjort sitt får fem Flagship Log där en ensam pilot får en.
+- **Vem som förtjänar en andel** är som överallt: 3 % av skadan, eller i en grupp 3 % av den mottagna skadan eller av läkningen tillsammans med minst 0,5 % av skadan ([personliga lådor](/wiki/03-Mechanics/Cargo.md#personal-crates)).
+- **Resten är en enda summa.** Ammunition, raketer, Dark Matter, kärnor och allt annat delas: mellan grupper och ensamma piloter så som bossen betalar dem, och lika inom en grupp.
+- **En framkallad boss kopierar ingenting.** Dess delar är en enda uppsättning, delad som resten.
+
 ### Leviathan {#the-leviathan}
 
 En ledad mask, ungefär **10 000 enheter** lång, strövar i **Silent Expanse**. Du ser den bara där ett ljus faller på den, och ögonen längs dess kropp.
@@ -237,7 +246,7 @@ En ledad mask, ungefär **10 000 enheter** lång, strövar i **Silent Expanse**.
 - **Den håller sig på sin egen mark** i Silent Expanse.
 - **Under 60 %** slingrar den sig runt en grupp: krossa det lysande segmentet för att öppna ringen. **Under 30 %** bränner Lyktorna nära den sitt bränsle fem gånger så fort.
 - Nära den växer din Rädsla med en till per sekund, så en lång strid är också ett race mot Monstret.
-- Den kommer tillbaka {{guide:vitals.respawn@The Leviathan}} efter sin död. Dess låda lottas en gång och delas mellan de piloter som dess död betalar.
+- Den kommer tillbaka {{guide:vitals.respawn@The Leviathan}} efter sin död. Dess byte slumpas en gång: de namngivna delarna går till varje pilot som förtjänat en andel, resten delas ([byte i grupp](#group-loot)).
 
 ### Drowned Flagship {#the-drowned-flagship}
 
@@ -247,7 +256,7 @@ Expeditionens flaggskepp, taget av Static, ligger i hjärtat av **Graveyard**: e
 - **Från två tredjedelar till en tredjedel: Lights Out.** Var {{guide:behaviour.ability:lightsout.everySeconds@The Drowned Flagship}}:e sekund förlorar varje pilot inom {{guide:behaviour.ability:lightsout.reach@The Drowned Flagship}} enheter sitt ljus i {{guide:behaviour.ability:lightsout.seconds@The Drowned Flagship}} sekunder (att skjuta ger det inte tillbaka), och det gör även Lyktorna och lysraketerna inom den räckvidden (en Lykta behåller sitt bränsle och kommer tillbaka). Piloter som ser skeppet varnas några sekunder innan. Revenants reser sig för att jaga de piloter det mörklagt. Last Light och Breach slocknar aldrig. En pilot utan ljus är inte upplyst: en rival som bara såg dig på ditt eget ljus kan varken se dig eller låsa på dig, och du ser bara det som lyser.
 - **Under en tredjedel: bräckorna läcker.** Dess sönderrivna skrov släpper ut Void Mites tills det dör. Lights Out är över.
 - **Det det reser och släpper ut räknas inte alls.** Dess Revenants och Mites beter sig och skadar som alla andra, men betalar ingenting, tappar ingenting och räknas inte för något uppdrag, kontrakt eller någon ranking.
-- Det kommer tillbaka {{guide:vitals.respawn@The Drowned Flagship}} efter sin död, och dess låda går till piloten som gjorde mest skada. Att delta i dess nedkämpning är steg 8 i den försvunna expeditionen.
+- Det kommer tillbaka {{guide:vitals.respawn@The Drowned Flagship}} efter sin död. Dess byte slumpas en gång: de namngivna delarna går till varje pilot som förtjänat en andel, resten delas ([byte i grupp](#group-loot)). Att delta i dess nedkämpning är steg 8 i den försvunna expeditionen.
 
 ### Listener {#the-listener}
 
@@ -257,7 +266,7 @@ Källan till Static: ett enormt kristallöra i **Throat**, bakom den levande kri
 - **Vid {{guide:behaviour.ability:noise.stacks@The Listener}} Oväsen kan den välja dig.** En pilot åt gången: en kort förvarning, sedan en tung stråle. Strålen bryts när du når äkta ljus, en säker plats eller ett kamouflage, sätter en vägg mellan dig och den, flyger utom dess räckvidd eller flyger mörkt; en pilot som redan flyger mörkt väljs inte. Efter ett val väntar den några sekunder till nästa, och den valda piloten börjar om från noll.
 - **Tystnad rensar det.** Att flyga mörkt i {{guide:behaviour.ability:quiet.clearDarkSeconds@The Listener}} sekunder utan att skjuta rensar ditt Oväsen. En besättning turas om att vara högljudd.
 - Dess kropp är bred: räckvidden för dina lasrar räknas till dess kant, inte till dess mitt.
-- Den kommer tillbaka {{guide:vitals.respawn@The Listener}} efter sin död. Dess låda slås en gång och delas mellan de piloter dess nedkämpning betalar; en **Void Coordinates** ligger i den. Att delta i dess nedkämpning är steg 10 i den försvunna expeditionen, som öppnar portalen till [`DV-2`](#dv-2-event-horizon).
+- Den kommer tillbaka {{guide:vitals.respawn@The Listener}} efter sin död. Dess byte slumpas en gång: de namngivna delarna går till varje pilot som förtjänat en andel, resten delas ([byte i grupp](#group-loot)). Bland delarna finns en **Void Coordinates**. Att delta i dess nedkämpning är steg 10 i den försvunna expeditionen, som öppnar portalen till [`DV-2`](#dv-2-event-horizon).
 
 ### Dormant-svärmens besök {#the-dormant-swarms-visit}
 
@@ -269,14 +278,14 @@ Känner du en boss kan du kalla tillbaka den medan den är död, från dess post
 
 - **Du måste känna den.** Skanna bossen 5 gånger (en Organic Scanner II räknas som två, så 3 skanningar räcker); blocket **Kalla tillbaka** i posten visar sedan vad som fattas. Du måste flyga på `DV-1`, utanför en säker zon.
 - **Ett pris i alla världar.** Inget multiplicerar det: en pilot i Alpha, Beta eller Gamma betalar lika mycket, från sin hangar och sin plånbok.
-- **Den kommer 60 sekunder efter anropet**, genom sin egen uppdykning, med sin vanliga låda, betalning, anspråksregler och museidelar. Bara du får veta det: ingen karta hör något. Efter ett anrop kan `DV-1` inte kallas igen på 5 minuter, för ingen av de tre.
+- **Den kommer 60 sekunder efter anropet**, genom sin egen uppdykning, med sin vanliga låda, betalning, anspråksregler och museidelar. Dess namngivna delar kopieras inte: en uppsättning för nedskjutningen ([byte i grupp](#group-loot)). Bara du får veta det: ingen karta hör något. Efter ett anrop kan `DV-1` inte kallas igen på 5 minuter, för ingen av de tre.
 - **En boss som ingen rör går efter 10 minuter, och anropet ges tillbaka.** En som har blivit träffad stannar så länge den lever och går efter 24 timmar, och då ges anropet inte tillbaka; inte heller om en annan besättning dödar den, eftersom anropet användes.
 - **Vissa anrop avvisas.** Medan bossen är ute, medan ett anrop av den pågår och när den skulle komma tillbaka av sig själv inom minuten: ingen betalar för en boss som ändå skulle ha kommit.
 
 | Boss | Ultra Core | Experimental Fusion Core | Dark Matter | Dark Matter Plate | Krediter | Thulium |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Leviathan | 29 610 | 29 610 | 190 | 9 | 33 659 000 | 67 318 |
-| Drowned Flagship | 12 640 | 12 630 | 160 | 4 | 16 849 500 | 33 699 |
+| Drowned Flagship | 13 130 | 13 130 | 170 | 4 | 16 738 000 | 33 476 |
 | Listener | 51 660 | 51 650 | 220 | ingen | 50 357 000 | 100 714 |
 
 ## Den försvunna expeditionen {#the-lost-expedition}

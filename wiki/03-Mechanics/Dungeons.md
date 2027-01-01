@@ -22,7 +22,7 @@ A dungeon is not a [solo gate](/wiki/03-Mechanics/Solo-Gates.md). A solo gate is
 - **Mazes**: 8; one is picked when a dungeon is opened
 - **Boss room**: Opens when 75% of the Crystalys and their Twins are destroyed, rounded up, and every loot zone is captured
 - **Gathering**: 10 min to gather and start. A dungeon nobody starts closes, and its price goes back to the clan bank
-- **Time limit**: Stage 1: 95 min, Stage 2: 130 min, Stage 3: 165 min from the start. When it runs out the dungeon fails and the clear pays nothing
+- **Time limit**: Stage 1: 95 min, Stage 2: 130 min, Stage 3: 165 min, Corrupt Dungeon: 200 min from the start. When it runs out the dungeon fails and the clear pays nothing
 - **Left empty**: A dungeon with nobody inside for 3 min fails
 - **After the Warlord falls**: The dungeon stays open for 2 min, for the pilots inside
 - **Coming back**: A pilot who left or was destroyed can fly back in as often as he likes, with at least 20 s between two returns
@@ -70,6 +70,7 @@ A dungeon has a stage, and the stage is its difficulty. A higher stage has tough
 | **Stage 1** | From level 6 | ×1 | ×1 | ×1 | 500,000 |
 | **Stage 2** | From level 7 | ×1.5 | ×1 | ×1.5 | 1,000,000 |
 | **Stage 3** | From level 8 | ×2 | ×1 | ×2 | 2,000,000 |
+| **Corrupt Dungeon** | From level 9 | ×2.5 | ×1 | ×4 | 4,000,000 |
 
 <!-- dungeons-stages:end -->
 
@@ -88,15 +89,15 @@ Four kinds of alien guard the maze. They wait in packs in the corridors, never i
 <!-- dungeons-population:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Aliens, for a party of 5 | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| Dungeon Goombah | 156 | 156 | 156 |
-| Dungeon Pirate | 34 | 34 | 34 |
-| Dungeon Crystalys | 34 | 34 | 34 |
-| Dungeon Crystalys Twin | 11 | 11 | 11 |
-| Together | 235 | 235 | 235 |
-| To open the boss room | 34 | 34 | 34 |
-| The wave of a loot zone | 12 × Dungeon Goombah and 1 × Dungeon Crystalys | 12 × Dungeon Goombah and 1 × Dungeon Crystalys | 12 × Dungeon Goombah and 1 × Dungeon Crystalys |
+| Aliens, for a party of 5 | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Dungeon Goombah | 156 | 156 | 156 | 156 |
+| Dungeon Pirate | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys | 34 | 34 | 34 | 34 |
+| Dungeon Crystalys Twin | 11 | 11 | 11 | 11 |
+| Together | 235 | 235 | 235 | 235 |
+| To open the boss room | 34 | 34 | 34 | 34 |
+| The wave of a loot zone | 12 × Dungeon Goombah and 1 × Dungeon Crystalys | 12 × Dungeon Goombah and 1 × Dungeon Crystalys | 12 × Dungeon Goombah and 1 × Dungeon Crystalys | 12 × Dungeon Goombah and 1 × Dungeon Crystalys |
 
 - **A loot zone's wave waits for room**: Once 10 for each pilot of the party are alive, or 70 in all
 
@@ -113,19 +114,19 @@ Each kind in turn. The hull and shield are the usual ones times the multiplier o
 - **Flies in packs of**: 6
 - **Pays and drops like**: Goombah
 
-|  | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| Hull | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} |
-| Shield | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} |
-| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} |
-| Speed | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
-| Laser range | 800 | 800 | 800 |
-| Aggro radius | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
-| Pay and loot, times the original's | ×1 | ×1.5 | ×2 |
-| Credits for a kill | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} |
-| Thulium for a kill | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} |
-| Experience for a kill | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} |
-| Honor for a kill | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} |
+|  | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hull | {{guide:vitals.hull@Dungeon Goombah}} | {{guide:vitals.hull*1.5@Dungeon Goombah}} | {{guide:vitals.hull*2@Dungeon Goombah}} | {{guide:vitals.hull*2.5@Dungeon Goombah}} |
+| Shield | {{guide:vitals.shield@Dungeon Goombah}} | {{guide:vitals.shield*1.5@Dungeon Goombah}} | {{guide:vitals.shield*2@Dungeon Goombah}} | {{guide:vitals.shield*2.5@Dungeon Goombah}} |
+| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Goombah}} | {{guide:vitals.dps*1.5@Dungeon Goombah}} | {{guide:vitals.dps*2@Dungeon Goombah}} | {{guide:vitals.dps*4@Dungeon Goombah}} |
+| Speed | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} | {{guide:vitals.speed@Dungeon Goombah}} |
+| Laser range | 800 | 800 | 800 | 800 |
+| Aggro radius | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} | {{guide:vitals.aggro@Dungeon Goombah}} |
+| Pay and loot, times the original's | ×1 | ×1.5 | ×2 | ×2.5 |
+| Credits for a kill | {{guide:spoils.pay.credits@Goombah#1}} | {{guide:spoils.pay.credits*1.5@Goombah#1}} | {{guide:spoils.pay.credits*2@Goombah#1}} | {{guide:spoils.pay.credits*2.5@Goombah#1}} |
+| Thulium for a kill | {{guide:spoils.pay.thulium@Goombah#1}} | {{guide:spoils.pay.thulium*1.5@Goombah#1}} | {{guide:spoils.pay.thulium*2@Goombah#1}} | {{guide:spoils.pay.thulium*2.5@Goombah#1}} |
+| Experience for a kill | {{guide:spoils.pay.experience@Goombah#1}} | {{guide:spoils.pay.experience*1.5@Goombah#1}} | {{guide:spoils.pay.experience*2@Goombah#1}} | {{guide:spoils.pay.experience*2.5@Goombah#1}} |
+| Honor for a kill | {{guide:spoils.pay.honor@Goombah#1}} | {{guide:spoils.pay.honor*1.5@Goombah#1}} | {{guide:spoils.pay.honor*2@Goombah#1}} | {{guide:spoils.pay.honor*2.5@Goombah#1}} |
 
 ### Dungeon Pirate
 
@@ -134,20 +135,20 @@ Each kind in turn. The hull and shield are the usual ones times the multiplier o
 - **Pays and drops like**: Pirate Boss
 - **Rocket**: A straight rocket every 5 s, range 1,100 units
 
-|  | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| Hull | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} |
-| Shield | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} |
-| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} |
-| Rocket damage | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} |
-| Speed | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
-| Laser range | 700 | 700 | 700 |
-| Aggro radius | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
-| Pay and loot, times the original's | ×1 | ×1.5 | ×2 |
-| Credits for a kill | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} |
-| Thulium for a kill | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} |
-| Experience for a kill | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} |
-| Honor for a kill | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} |
+|  | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hull | {{guide:vitals.hull@Dungeon Pirate}} | {{guide:vitals.hull*1.5@Dungeon Pirate}} | {{guide:vitals.hull*2@Dungeon Pirate}} | {{guide:vitals.hull*2.5@Dungeon Pirate}} |
+| Shield | {{guide:vitals.shield@Dungeon Pirate}} | {{guide:vitals.shield*1.5@Dungeon Pirate}} | {{guide:vitals.shield*2@Dungeon Pirate}} | {{guide:vitals.shield*2.5@Dungeon Pirate}} |
+| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Pirate}} | {{guide:vitals.dps*1.5@Dungeon Pirate}} | {{guide:vitals.dps*2@Dungeon Pirate}} | {{guide:vitals.dps*4@Dungeon Pirate}} |
+| Rocket damage | {{guide:behaviour.ability:rocket.damage@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*1.5@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*2@Dungeon Pirate}} | {{guide:behaviour.ability:rocket.damage*4@Dungeon Pirate}} |
+| Speed | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} | {{guide:vitals.speed@Dungeon Pirate}} |
+| Laser range | 700 | 700 | 700 | 700 |
+| Aggro radius | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} | {{guide:vitals.aggro@Dungeon Pirate}} |
+| Pay and loot, times the original's | ×1 | ×1.5 | ×2 | ×2.5 |
+| Credits for a kill | {{guide:spoils.pay.credits@Pirate Boss#1}} | {{guide:spoils.pay.credits*1.5@Pirate Boss#1}} | {{guide:spoils.pay.credits*2@Pirate Boss#1}} | {{guide:spoils.pay.credits*2.5@Pirate Boss#1}} |
+| Thulium for a kill | {{guide:spoils.pay.thulium@Pirate Boss#1}} | {{guide:spoils.pay.thulium*1.5@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2@Pirate Boss#1}} | {{guide:spoils.pay.thulium*2.5@Pirate Boss#1}} |
+| Experience for a kill | {{guide:spoils.pay.experience@Pirate Boss#1}} | {{guide:spoils.pay.experience*1.5@Pirate Boss#1}} | {{guide:spoils.pay.experience*2@Pirate Boss#1}} | {{guide:spoils.pay.experience*2.5@Pirate Boss#1}} |
+| Honor for a kill | {{guide:spoils.pay.honor@Pirate Boss#1}} | {{guide:spoils.pay.honor*1.5@Pirate Boss#1}} | {{guide:spoils.pay.honor*2@Pirate Boss#1}} | {{guide:spoils.pay.honor*2.5@Pirate Boss#1}} |
 
 ### Dungeon Crystalys
 
@@ -155,19 +156,19 @@ Each kind in turn. The hull and shield are the usual ones times the multiplier o
 - **Flies in packs of**: 2
 - **Pays and drops like**: Crystalys
 
-|  | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| Hull | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} |
-| Shield | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} |
-| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} |
-| Speed | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
-| Laser range | 900 | 900 | 900 |
-| Aggro radius | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
-| Pay and loot, times the original's | ×1 | ×1.5 | ×2 |
-| Credits for a kill | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} |
-| Thulium for a kill | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} |
-| Experience for a kill | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} |
-| Honor for a kill | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} |
+|  | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hull | {{guide:vitals.hull@Dungeon Crystalys}} | {{guide:vitals.hull*1.5@Dungeon Crystalys}} | {{guide:vitals.hull*2@Dungeon Crystalys}} | {{guide:vitals.hull*2.5@Dungeon Crystalys}} |
+| Shield | {{guide:vitals.shield@Dungeon Crystalys}} | {{guide:vitals.shield*1.5@Dungeon Crystalys}} | {{guide:vitals.shield*2@Dungeon Crystalys}} | {{guide:vitals.shield*2.5@Dungeon Crystalys}} |
+| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Crystalys}} | {{guide:vitals.dps*1.5@Dungeon Crystalys}} | {{guide:vitals.dps*2@Dungeon Crystalys}} | {{guide:vitals.dps*4@Dungeon Crystalys}} |
+| Speed | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} | {{guide:vitals.speed@Dungeon Crystalys}} |
+| Laser range | 900 | 900 | 900 | 900 |
+| Aggro radius | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} | {{guide:vitals.aggro@Dungeon Crystalys}} |
+| Pay and loot, times the original's | ×1 | ×1.5 | ×2 | ×2.5 |
+| Credits for a kill | {{guide:spoils.pay.credits@Crystalys#1}} | {{guide:spoils.pay.credits*1.5@Crystalys#1}} | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*2.5@Crystalys#1}} |
+| Thulium for a kill | {{guide:spoils.pay.thulium@Crystalys#1}} | {{guide:spoils.pay.thulium*1.5@Crystalys#1}} | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*2.5@Crystalys#1}} |
+| Experience for a kill | {{guide:spoils.pay.experience@Crystalys#1}} | {{guide:spoils.pay.experience*1.5@Crystalys#1}} | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*2.5@Crystalys#1}} |
+| Honor for a kill | {{guide:spoils.pay.honor@Crystalys#1}} | {{guide:spoils.pay.honor*1.5@Crystalys#1}} | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*2.5@Crystalys#1}} |
 
 ### Dungeon Crystalys Twin
 
@@ -175,19 +176,19 @@ Each kind in turn. The hull and shield are the usual ones times the multiplier o
 - **Flies in packs of**: 1
 - **Pays and drops like**: Crystalys
 
-|  | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| Hull | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} |
-| Shield | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} |
-| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} |
-| Speed | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
-| Laser range | 900 | 900 | 900 |
-| Aggro radius | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
-| Pay and loot, times the original's | ×2 | ×3 | ×4 |
-| Credits for a kill | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} |
-| Thulium for a kill | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} |
-| Experience for a kill | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} |
-| Honor for a kill | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} |
+|  | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hull | {{guide:vitals.hull@Dungeon Crystalys Twin}} | {{guide:vitals.hull*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2@Dungeon Crystalys Twin}} | {{guide:vitals.hull*2.5@Dungeon Crystalys Twin}} |
+| Shield | {{guide:vitals.shield@Dungeon Crystalys Twin}} | {{guide:vitals.shield*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2@Dungeon Crystalys Twin}} | {{guide:vitals.shield*2.5@Dungeon Crystalys Twin}} |
+| Laser damage (a volley a second) | {{guide:vitals.dps@Dungeon Crystalys Twin}} | {{guide:vitals.dps*1.5@Dungeon Crystalys Twin}} | {{guide:vitals.dps*2@Dungeon Crystalys Twin}} | {{guide:vitals.dps*4@Dungeon Crystalys Twin}} |
+| Speed | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} | {{guide:vitals.speed@Dungeon Crystalys Twin}} |
+| Laser range | 900 | 900 | 900 | 900 |
+| Aggro radius | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} | {{guide:vitals.aggro@Dungeon Crystalys Twin}} |
+| Pay and loot, times the original's | ×2 | ×3 | ×4 | ×5 |
+| Credits for a kill | {{guide:spoils.pay.credits*2@Crystalys#1}} | {{guide:spoils.pay.credits*3@Crystalys#1}} | {{guide:spoils.pay.credits*4@Crystalys#1}} | {{guide:spoils.pay.credits*5@Crystalys#1}} |
+| Thulium for a kill | {{guide:spoils.pay.thulium*2@Crystalys#1}} | {{guide:spoils.pay.thulium*3@Crystalys#1}} | {{guide:spoils.pay.thulium*4@Crystalys#1}} | {{guide:spoils.pay.thulium*5@Crystalys#1}} |
+| Experience for a kill | {{guide:spoils.pay.experience*2@Crystalys#1}} | {{guide:spoils.pay.experience*3@Crystalys#1}} | {{guide:spoils.pay.experience*4@Crystalys#1}} | {{guide:spoils.pay.experience*5@Crystalys#1}} |
+| Honor for a kill | {{guide:spoils.pay.honor*2@Crystalys#1}} | {{guide:spoils.pay.honor*3@Crystalys#1}} | {{guide:spoils.pay.honor*4@Crystalys#1}} | {{guide:spoils.pay.honor*5@Crystalys#1}} |
 
 <!-- dungeons-enemies:end -->
 
@@ -201,26 +202,26 @@ The Warlord waits in the room at the far end of the maze, and its fall is what p
 - **Looks like**: Crystalys, 3 times as big
 - **Shield recharge**: 3,000 a second, after 15 s without damage
 
-|  | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| Hull | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} |
-| Shield | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| Laser damage (a volley a second) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} at each of 2 pilots | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} at each of 2 pilots |
-| Speed | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
-| Laser range | 1,100 | 1,100 | 1,100 |
+|  | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| Hull | {{guide:vitals.hull@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} |
+| Shield | {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| Laser damage (a volley a second) | {{guide:vitals.dps*0.875~1.125@Dungeon Warlord}} | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} at each of 2 pilots | {{guide:vitals.dps*1.75~2.25@Dungeon Warlord}} at each of 2 pilots | {{guide:vitals.dps*2.45~3.15@Dungeon Warlord}} at each of 2 pilots |
+| Speed | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} | {{guide:vitals.speed@Dungeon Warlord}} |
+| Laser range | 1,100 | 1,100 | 1,100 | 1,100 |
 
 The hull and shield above are for a party of 5. They grow with the party: these are the Warlord's hull and shield together, by the number of pilots in the party when the dungeon starts.
 
-| Pilots in the party | Stage 1 | Stage 2 | Stage 3 |
-| :--- | ---: | ---: | ---: |
-| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} |
-| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} |
-| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} |
-| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} |
-| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
-| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} |
-| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} |
-| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} |
+| Pilots in the party | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | ---: | ---: | ---: | ---: |
+| 3 | {{guide:vitals.hull*0.6@Dungeon Warlord}} + {{guide:vitals.shield*0.6@Dungeon Warlord}} | {{guide:vitals.hull*0.9@Dungeon Warlord}} + {{guide:vitals.shield*0.9@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} |
+| 4 | {{guide:vitals.hull*0.8@Dungeon Warlord}} + {{guide:vitals.shield*0.8@Dungeon Warlord}} | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*2.8@Dungeon Warlord}} + {{guide:vitals.shield*2.8@Dungeon Warlord}} |
+| 5 | {{guide:vitals.hull@Dungeon Warlord}} + {{guide:vitals.shield@Dungeon Warlord}} | {{guide:vitals.hull*1.5@Dungeon Warlord}} + {{guide:vitals.shield*1.5@Dungeon Warlord}} | {{guide:vitals.hull*2.5@Dungeon Warlord}} + {{guide:vitals.shield*2.5@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} |
+| 6 | {{guide:vitals.hull*1.2@Dungeon Warlord}} + {{guide:vitals.shield*1.2@Dungeon Warlord}} | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*4.2@Dungeon Warlord}} + {{guide:vitals.shield*4.2@Dungeon Warlord}} |
+| 7 | {{guide:vitals.hull*1.4@Dungeon Warlord}} + {{guide:vitals.shield*1.4@Dungeon Warlord}} | {{guide:vitals.hull*2.1@Dungeon Warlord}} + {{guide:vitals.shield*2.1@Dungeon Warlord}} | {{guide:vitals.hull*3.5@Dungeon Warlord}} + {{guide:vitals.shield*3.5@Dungeon Warlord}} | {{guide:vitals.hull*4.9@Dungeon Warlord}} + {{guide:vitals.shield*4.9@Dungeon Warlord}} |
+| 8 | {{guide:vitals.hull*1.6@Dungeon Warlord}} + {{guide:vitals.shield*1.6@Dungeon Warlord}} | {{guide:vitals.hull*2.4@Dungeon Warlord}} + {{guide:vitals.shield*2.4@Dungeon Warlord}} | {{guide:vitals.hull*4@Dungeon Warlord}} + {{guide:vitals.shield*4@Dungeon Warlord}} | {{guide:vitals.hull*5.6@Dungeon Warlord}} + {{guide:vitals.shield*5.6@Dungeon Warlord}} |
+| 9 | {{guide:vitals.hull*1.8@Dungeon Warlord}} + {{guide:vitals.shield*1.8@Dungeon Warlord}} | {{guide:vitals.hull*2.7@Dungeon Warlord}} + {{guide:vitals.shield*2.7@Dungeon Warlord}} | {{guide:vitals.hull*4.5@Dungeon Warlord}} + {{guide:vitals.shield*4.5@Dungeon Warlord}} | {{guide:vitals.hull*6.3@Dungeon Warlord}} + {{guide:vitals.shield*6.3@Dungeon Warlord}} |
+| 10 | {{guide:vitals.hull*2@Dungeon Warlord}} + {{guide:vitals.shield*2@Dungeon Warlord}} | {{guide:vitals.hull*3@Dungeon Warlord}} + {{guide:vitals.shield*3@Dungeon Warlord}} | {{guide:vitals.hull*5@Dungeon Warlord}} + {{guide:vitals.shield*5@Dungeon Warlord}} | {{guide:vitals.hull*7@Dungeon Warlord}} + {{guide:vitals.shield*7@Dungeon Warlord}} |
 
 <!-- dungeons-boss:end -->
 
@@ -254,19 +255,19 @@ The Clan dungeon window counts how many more of them have to be destroyed to ope
 | **Swarm assist** | 2 s | Up to 1 min | 3 min | – | – |
 | **Zone of Chaos** | 2 s | 15 s | 2 min | 900 | – |
 | **Phantom's Lance** | 1.5 s | 1 s | 2 min | – | – |
-| **Radiation Donut** | 1 s | Up to 8.5 s | 75 s | 2,150 | – |
+| **Radiation Donut** | 1 s | Up to 10 s | 75 s | 2,150 | – |
 
-| Ability | Stage 1 | Stage 2 | Stage 3 |
-| :--- | :--- | :--- | :--- |
-| **Lifesteal aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} a second | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} a second | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} a second |
-| **Meteor drop** | 6 meteors a volley, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} each | 8 meteors a volley, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} each | 10 meteors a volley, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} each |
-| **Focus Most Wanted** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s |
-| **Rocket barrage** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} a rocket at every pilot, one every 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} a rocket at every pilot, one every 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} a rocket at every pilot, one every 15 s |
-| **Shield absorption** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} shield a second | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} shield a second | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} shield a second |
-| **Swarm assist** | 12 Goombahs | 18 Goombahs | 24 Goombahs |
-| **Zone of Chaos** | Pilots inside the ring cannot attack | Pilots inside the ring cannot attack | Pilots inside the ring cannot attack |
-| **Phantom's Lance** | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second |
-| **Radiation Donut** | 3 rings, lit one after another; each burns for 2 s and takes 8% of a pilot's hull a second | 3 rings, lit one after another; each burns for 3 s and takes 8% of a pilot's hull a second | 3 rings, lit one after another; each burns for 4.5 s and takes 8% of a pilot's hull a second |
+| Ability | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lifesteal aura** | {{guide:behaviour.ability:lifesteal.drainPerSec@Dungeon Warlord}} a second | {{guide:behaviour.ability:lifesteal.drainPerSec*1.25@Dungeon Warlord}} a second | {{guide:behaviour.ability:lifesteal.drainPerSec*1.5@Dungeon Warlord}} a second | {{guide:behaviour.ability:lifesteal.drainPerSec*1.75@Dungeon Warlord}} a second |
+| **Meteor drop** | 6 meteors a volley, {{guide:behaviour.ability:meteor.damage@Dungeon Warlord}} each | 8 meteors a volley, {{guide:behaviour.ability:meteor.damage*1.25@Dungeon Warlord}} each | 10 meteors a volley, {{guide:behaviour.ability:meteor.damage*1.5@Dungeon Warlord}} each | 12 meteors a volley, {{guide:behaviour.ability:meteor.damage*1.75@Dungeon Warlord}} each |
+| **Focus Most Wanted** | {{guide:vitals.dps*1.3125~1.6875@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s | {{guide:vitals.dps*1.96875~2.53125@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s | {{guide:vitals.dps*2.625~3.375@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s | {{guide:vitals.dps*3.675~4.725@Dungeon Warlord}} an extra bolt at the pilot with the most damage dealt, one every 1 s |
+| **Rocket barrage** | {{guide:behaviour.ability:barrage.damageMin@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage@Dungeon Warlord}} a rocket at every pilot, one every 15 s | {{guide:behaviour.ability:barrage.damageMin*1.25@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.25@Dungeon Warlord}} a rocket at every pilot, one every 15 s | {{guide:behaviour.ability:barrage.damageMin*1.5@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.5@Dungeon Warlord}} a rocket at every pilot, one every 15 s | {{guide:behaviour.ability:barrage.damageMin*1.75@Dungeon Warlord}}–{{guide:behaviour.ability:barrage.damage*1.75@Dungeon Warlord}} a rocket at every pilot, one every 15 s |
+| **Shield absorption** | {{guide:behaviour.ability:absorb.drainPerSec@Dungeon Warlord}} shield a second | {{guide:behaviour.ability:absorb.drainPerSec*1.25@Dungeon Warlord}} shield a second | {{guide:behaviour.ability:absorb.drainPerSec*1.5@Dungeon Warlord}} shield a second | {{guide:behaviour.ability:absorb.drainPerSec*1.75@Dungeon Warlord}} shield a second |
+| **Swarm assist** | 12 Goombahs | 18 Goombahs | 24 Goombahs | 30 Goombahs |
+| **Zone of Chaos** | Pilots inside the ring cannot attack | Pilots inside the ring cannot attack | Pilots inside the ring cannot attack | Pilots inside the ring cannot attack |
+| **Phantom's Lance** | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second | 3 illusions; each fires 50% of the Warlord's volley and, while it lives, heals the Warlord 50,000 hull and 50,000 shield a second |
+| **Radiation Donut** | 3 rings, lit one after another; each burns for 2 s and takes 8% of a pilot's hull a second | 3 rings, lit one after another; each burns for 3 s and takes 8% of a pilot's hull a second | 3 rings, lit one after another; each burns for 4.5 s and takes 8% of a pilot's hull a second | 3 rings, lit one after another; each burns for 6 s and takes 8% of a pilot's hull a second |
 
 <!-- dungeons-abilities:end -->
 
@@ -323,30 +324,30 @@ The cards are drawn one by one from the pool below. The chance is that of a card
 <!-- dungeons-cards:begin -->
 <!-- Generated from server/Resources/Dungeons.json (and DungeonMazes.json, client/locales/<language>/dungeon.toml) by scripts/dungeons-wiki.sh: don't edit by hand. -->
 
-| Card | Stage 1 | Stage 2 | Stage 3 | Chance | Goes to |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| Thulium | 4,000 | 6,000 | 10,000 | 23.9% | Every paid pilot |
-| Velkonite Reinforced Plate | 10 | 15 | 25 | 13.65% | Every paid pilot |
-| Velkonite | 200 | 300 | 500 | 13.65% | Every paid pilot |
-| Orvium | 200 | 300 | 500 | 13.65% | Every paid pilot |
-| Ultra Core | 5,000 | 7,500 | 12,500 | 11.4% | Every paid pilot |
-| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 9.1% | Every paid pilot |
-| Dark Matter | 10 | 16 | 24 | 9.1% | Every paid pilot |
-| Dark Matter Plate | 4 | 6 | 8 | 4.55% | Every paid pilot |
-| Starfire-III | – | – | 1 | 0.07% | Every paid pilot |
-| Helios Beam | – | – | 1 | 0.07% | Every paid pilot |
-| Engine III | – | – | 1 | 0.07% | Every paid pilot |
-| Adaptive Core III | – | – | 1 | 0.07% | Every paid pilot |
-| Heavy Shield Core | – | – | 1 | 0.07% | Every paid pilot |
-| Momentum Thruster IV | – | – | 1 | 0.07% | Every paid pilot |
-| Impulse Thruster IV | – | – | 1 | 0.07% | Every paid pilot |
-| Hull Plating II | – | – | 1 | 0.07% | Every paid pilot |
-| Hull Plating III | – | – | 1 | 0.07% | Every paid pilot |
-| Damage Amp IV | – | – | 1 | 0.07% | Every paid pilot |
-| Crit Amp IV | – | – | 1 | 0.07% | Every paid pilot |
-| Penetration Amp IV | – | – | 1 | 0.07% | Every paid pilot |
-| Capacity Shield Cell IV | – | – | 1 | 0.08% | Every paid pilot |
-| Absorption Shield Cell IV | – | – | 1 | 0.08% | Every paid pilot |
+| Card | Stage 1 | Stage 2 | Stage 3 | Corrupt Dungeon | Chance | Goes to |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| Thulium | 4,000 | 6,000 | 10,000 | 10,000 | 23.9% | Every paid pilot |
+| Velkonite Reinforced Plate | 10 | 15 | 25 | 25 | 13.65% | Every paid pilot |
+| Velkonite | 200 | 300 | 500 | 500 | 13.65% | Every paid pilot |
+| Orvium | 200 | 300 | 500 | 500 | 13.65% | Every paid pilot |
+| Ultra Core | 5,000 | 7,500 | 12,500 | 12,500 | 11.4% | Every paid pilot |
+| Experimental Fusion Core | 3,000 | 4,500 | 7,500 | 7,500 | 9.1% | Every paid pilot |
+| Dark Matter | 10 | 16 | 24 | 24 | 9.1% | Every paid pilot |
+| Dark Matter Plate | 4 | 6 | 8 | 8 | 4.55% | Every paid pilot |
+| Starfire-III | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Helios Beam | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Engine III | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Adaptive Core III | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Heavy Shield Core | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Momentum Thruster IV | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Impulse Thruster IV | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Hull Plating II | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Hull Plating III | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Damage Amp IV | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Crit Amp IV | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Penetration Amp IV | – | – | 1 | 1 | 0.07% | Every paid pilot |
+| Capacity Shield Cell IV | – | – | 1 | 1 | 0.08% | Every paid pilot |
+| Absorption Shield Cell IV | – | – | 1 | 1 | 0.08% | Every paid pilot |
 
 - **Gear**: The cards with one copy are gear: together 1% of the cards
 
@@ -368,6 +369,7 @@ The **Orvium Reinforced Plates** and the Forge's **Echo Shards** and **Lattice S
 | **Stage 1** | 25,000 | 600,000 | 5,000,000 | 8,000 | 4,000 | 5 | 24 | 10 | 850 |
 | **Stage 2** | 50,000 | 1,500,000 | 10,000,000 | 18,000 | 9,000 | 10 | 16 | 12 | 2,000 |
 | **Stage 3** | 100,000 | 2,400,000 | 17,500,000 | 30,000 | 15,000 | 15 | 16 | 14 | 3,400 |
+| **Corrupt Dungeon** | 200,000 | 3,300,000 | 25,000,000 | 42,000 | 21,000 | 20 | 16 | 16 | 5,300 |
 
 - **Heartshards**: 1 with the first paid clear of each stage in a season, and a 5% chance of one more with every paid clear.
 
@@ -396,8 +398,8 @@ What a pilot can be paid for the clears in one day, and in the best week that th
 
 | Pay for each pilot | Honor | Experience | Credits | Thulium | x4 ammo | Orvium Reinforced Plates | Echo Shards | Lattice Shards | PvE ranking points |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| One day, every stage once | 175,000 | 4,500,000 | 32,500,000 | 56,000 | 28,000 | 30 | 56 | 36 | 6,250 |
-| The best week: 7 × Stage 3 and 7 × Stage 2 | 1,050,000 | 27,300,000 | 192,500,000 | 336,000 | 168,000 | 175 | 224 | 182 | 37,800 |
+| One day, every stage once | 375,000 | 7,800,000 | 57,500,000 | 98,000 | 49,000 | 50 | 72 | 52 | 11,550 |
+| The best week: 7 × Corrupt Dungeon and 7 × Stage 3 | 2,100,000 | 39,900,000 | 297,500,000 | 504,000 | 252,000 | 245 | 224 | 210 | 60,900 |
 
 The experience and the honor of a paid clear count for your PvE ranking points: one point for every 1,000 experience and one for every 100 honor.
 
@@ -409,10 +411,10 @@ Every alien of a dungeon pays when it falls, and drops loot, like the alien of t
 
 - **Who is paid.** The pilots who hurt the alien, by the damage they dealt, as for the aliens of the Swarms: a pilot or a group that only grazed it gets nothing, a group is paid as one, and inside a group the members who are near the wreck and have fired lately share what is paid by level. A pilot who dealt no damage to the alien is paid nothing for it, however close he flew, and an alien that no pilot hurt pays nobody. A pilot who left, or who has not been inside long enough, is paid nothing for the aliens, and the others have his part. A pilot who was paid for the stage today, or who has had all the paid clears of the week, is paid for the aliens too, at the rate the original pays (see **The limits**), and that never takes anything from the pilots the rules above pay. A kill does not ask for the share in the fight: having hurt the alien is the share. If the member of a group who dealt the most has been destroyed or is no longer on the map, the members who are near the wreck and have fired lately share it without him.
 - **What is paid.** Credits, Thulium, experience and honor, once for the kill. The pay is what the original pays in Alpha, in every world: a dungeon has no world multiplier. Your boosters, formation and your clan's bonuses count as they do for any kill, and the experience counts for your [PvE ranking points](/wiki/03-Mechanics/Ranks.md#how-you-earn-pve-points) like the experience of the clear.
-- **The loot.** Rolled with the original's chances, except that the Echo Shard is twice as likely and drops two at a time, and then every quantity is multiplied by the ratio (a part of a unit is a chance of one more). It falls as a box at the wreck, first for the pilot who dealt the most and his clan, later for anyone on the map, and then it is gone. If the [group](/wiki/03-Mechanics/Groups.md) of the pilot who dealt the most has two or more pilots who hurt the alien and are still flying in the dungeon, the loot is instead cut into [personal crates](/wiki/03-Mechanics/Cargo.md#personal-crates), one for each of them by the damage they dealt, each first its pilot's alone, later anyone's on the map. A group mate who dealt no damage, who left or who has not been inside long enough gets no crate, and neither does a pilot the day or week limit holds back when a pilot the rules above pay hurt the alien too (see **The limits**). Other groups and pilots flying alone are paid for their share and get no crate from this loot. The map holds only so many boxes at once, so pick them up as you go, and what lies on the map when the dungeon closes goes with it. Unlike the items of the clear, these are ordinary drops of an alien: they can be [sold at the Auction](/wiki/03-Mechanics/Auction.md#marketable-items) when the item is Marketable.
+- **The loot.** Rolled with the original's chances, except that the Echo Shard is twice as likely and drops two at a time, and then every quantity is multiplied by the ratio (a part of a unit is a chance of one more). It falls as a box at the wreck, first for the pilot who dealt the most and his clan, later for anyone on the map, and then it is gone. If the [group](/wiki/03-Mechanics/Groups.md) of the pilot who dealt the most has two or more pilots who [earned a share](/wiki/03-Mechanics/Cargo.md#personal-crates) and can have it, the loot is instead split equally into [personal crates](/wiki/03-Mechanics/Cargo.md#personal-crates), one for each of them, each first its pilot's alone, later anyone's on the map. A group mate who earned no share or who has not been inside long enough gets no crate, and neither does a pilot the day or week limit holds back when a pilot the rules above pay hurt the alien too (see **The limits**). Other groups and pilots flying alone are paid for their share and get no crate from this loot. The map holds only so many boxes at once, so pick them up as you go, and what lies on the map when the dungeon closes goes with it. Unlike the items of the clear, these are ordinary drops of an alien: they can be [sold at the Auction](/wiki/03-Mechanics/Auction.md#marketable-items) when the item is Marketable.
 - **What does not pay.** The Warlord pays no kill, only the clear. The Goombahs it calls pay nothing, because the call comes back for as long as the fight lasts. They still count for [missions](/wiki/03-Mechanics/Quests.md#where-it-counts), like any Dungeon Goombah.
 - **Not a kill of the game.** A kill in a dungeon does not count for achievements, kill counts, the Wipe Points, the PvE points of a kill, drones or P.E.T.s. For missions it counts in two cases only ([Where it counts](/wiki/03-Mechanics/Quests.md#where-it-counts)): for a step that asks for the dungeon's own aliens, such as Dungeon Goombahs, and for a kill step that names no sector, where a Dungeon Goombah counts as a Goombah and a Dungeon Crystalys or its Twin as a Crystalys.
-- **The limits.** The day and week limits above hold back **the clear**, and the dungeon's own rate for its aliens, but not the aliens' pay. A pilot who was paid for the stage today, or has had all the paid clears of the week, is still paid for every alien he hurts what the original pays: with no ratio of hull and shield (the Twin and the aliens of the later stages are tougher than their originals, so they pay such a pilot less than they pay the others), no Echo Shard bonus, and no world multiplier, as for everybody here. His part is his share of all the damage dealt by him and by the pilots the rules above pay, a fifth of it is a fifth of the original's pay, and, as everywhere, a share under a twentieth is nothing. It is paid on top of what the other pilots are paid, whose part does not change. When only such pilots hurt the alien, they share its whole pay by their damage, and its loot is laid as for any alien here: the box of the pilot who dealt the most, or, inside his group, a personal crate for each pilot who hurt it; when a pilot the rules above pay hurt it too, the loot is his and theirs is the pay alone. A dungeon that is not cleared pays its kills as above, and nothing for the clear.
+- **The limits.** The day and week limits above hold back **the clear**, and the dungeon's own rate for its aliens, but not the aliens' pay. A pilot who was paid for the stage today, or has had all the paid clears of the week, is still paid for every alien he hurts what the original pays: with no ratio of hull and shield (the Twin and the aliens of the later stages are tougher than their originals, so they pay such a pilot less than they pay the others), no Echo Shard bonus, and no world multiplier, as for everybody here. His part is his share of all the damage dealt by him and by the pilots the rules above pay, a fifth of it is a fifth of the original's pay, and, as everywhere, a share under a twentieth is nothing. It is paid on top of what the other pilots are paid, whose part does not change. When only such pilots hurt the alien, they share its whole pay by their damage, and its loot is laid as for any alien here: the box of the pilot who dealt the most, or, inside his group, a personal crate for each pilot who [earned a share](/wiki/03-Mechanics/Cargo.md#personal-crates); when a pilot the rules above pay hurt it too, the loot is his and theirs is the pay alone. A dungeon that is not cleared pays its kills as above, and nothing for the clear.
 
 ## The clan bank's reward {#clan-bank-reward}
 
@@ -426,6 +428,7 @@ The clan bank is paid too, in credits and not in Thulium, the first time the cla
 | **Stage 1** | 10,000,000 |
 | **Stage 2** | 20,000,000 |
 | **Stage 3** | 30,000,000 |
+| **Corrupt Dungeon** | 40,000,000 |
 
 - **Clan age**: At least 3 d
 - **Paid pilots**: At least 3 in the dungeon

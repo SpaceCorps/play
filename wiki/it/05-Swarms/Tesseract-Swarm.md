@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Sciame Tesseract -->
 # Sciame Tesseract {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ Lo sciame Tesseract è un’unica enorme nave madre, il **Tesseract**, e i **Fac
 - **I Facet volano tutt’intorno al Tesseract e sparano a chi è nel loro raggio.** Non danno la caccia a chi infligge più danno né a un pilota in particolare: ogni Facet vola brevi tratti propri verso punti casuali di un ampio anello intorno al Tesseract, in ogni direzione, e appena un pilota che ha colpito il Tesseract è nel suo raggio spara al più vicino di loro. Un gruppo che resta unito è nel raggio di meno Facet alla volta e ne divide il fuoco, a differenza di un gruppo sparso tutt’intorno al Tesseract. Un Facet ha poco scafo e poco scudo, e abbatterne uno paga quanto un [Phantasm](/wiki/04-Aliens/Phantasm.md), ma toglie una salva ai piloti vicini. Un pilota che non ha colpito il Tesseract non è il loro bersaglio.
 - **Chi resta abbastanza lontano viene lasciato in pace.** I Facet non si allontanano mai dal Tesseract oltre la distanza indicata nell’elenco *In breve*; un pilota che resta oltre quella distanza e oltre il raggio del laser di un Facet non viene colpito, per quanto danno abbia inflitto. Un Facet senza nessuno a cui sparare continua a volare intorno al Tesseract e se ne va quando il Tesseract viene lasciato in pace.
 - **Beta e Gamma sono più duri.** Gli sciami di quei mondi sono più forti ([Mondi](/wiki/05-Swarms/Swarms.md#the-worlds)), e lo sono anche la riparazione del Tesseract e la salva di ogni Facet.
-- **I settori pericolosi sono PvP.** Un rivale può attaccare il gruppo in mezzo allo scontro. Non c’è nessuna cassa accanto al relitto da aspettare: il bottino è una [cassa privata](/wiki/03-Mechanics/Cargo.md#private-boxes) per ogni pilota pagato dall’abbattimento, che solo quel pilota può vedere e prendere. Non andare da solo.
+- **I settori pericolosi sono PvP.** Un rivale può attaccare il gruppo in mezzo allo scontro. Non c’è nessuna cassa accanto al relitto da aspettare: il bottino sta in [casse private](/wiki/03-Mechanics/Cargo.md#private-boxes), una per ogni pilota di una parte pagata che si è guadagnato una quota, che solo quel pilota può vedere e prendere. Non andare da solo.
 - **Il Tesseract ritorna** dopo il tempo indicato nell’elenco *In breve*, a piena forza, nella sua posizione.
 
 ## Le tre fasi del capo {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ Il suo scontro ha tre fasi ([come funzionano](/wiki/03-Mechanics/Special-Abiliti
 
 ## Ricompense e bottino {#rewards-and-drops}
 
-Il Tesseract paga per lo scontro che è: quanto molti Crystalys insieme, e più di un Crystalys, l’alieno meglio pagato, per il danno che incassa. La ricompensa si divide in base al danno tra i piloti che lo hanno combattuto ([come paga l’abbattimento di un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Non c’è nessuna cassa per il pilota che infligge più danno. Ogni pilota pagato dall’abbattimento riceve una propria [cassa privata](/wiki/03-Mechanics/Cargo.md#private-boxes), che solo lui vede e può prendere, per 10 minuti, con Reinforced Hull Plate, Velkonite e Orvium Reinforced Plate, Power Core, Ancient Control Unit e Dark Matter. Viene tirata per la sua parte di danno, come il bottino di un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): chi ha inflitto un quinto del danno riceve circa un quinto delle quantità della tabella, e in un gruppo ogni pilota riceve la sua parte di quella del gruppo, come viene divisa la ricompensa. La Dark Matter ha un tetto per pilota: da un abbattimento ne riceve al massimo 5, per quanto grande sia la sua parte (in un gruppo si separa prima la parte di ciascun pilota, e il tetto è quello di ognuno), e ciò che supera il tetto va perso, non viene dato agli altri. Un Facet paga quanto un [Phantasm](/wiki/04-Aliens/Phantasm.md) in Crediti, Thulium, XP e Onore, e il suo abbattimento conta come abbattimento (nelle tue statistiche, per gli obiettivi e per l’esperienza dei tuoi droni e P.E.T.), ma non lascia nulla e non dà punti PvE.
+Il Tesseract paga per lo scontro che è: quanto molti Crystalys insieme, e più di un Crystalys, l’alieno meglio pagato, per il danno che incassa. La ricompensa si divide in base al danno tra i piloti che lo hanno combattuto ([come paga l’abbattimento di un boss](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Non c’è nessuna cassa per il pilota che infligge più danno. Ogni pilota di una parte pagata che si è guadagnato una quota riceve una propria [cassa privata](/wiki/03-Mechanics/Cargo.md#private-boxes), che solo lui vede e può prendere, per 10 minuti, con Reinforced Hull Plate, Velkonite e Orvium Reinforced Plate, Power Core, Ancient Control Unit e Dark Matter. Viene tirata per la sua parte di danno, come il bottino di un [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): chi ha inflitto un quinto del danno riceve circa un quinto delle quantità della tabella, e in un gruppo i piloti che [si sono guadagnati una quota](/wiki/03-Mechanics/Cargo.md#personal-crates) dividono in parti uguali quella del gruppo. La Dark Matter ha un tetto per pilota: da un abbattimento ne riceve al massimo 5, per quanto grande sia la sua parte (in un gruppo si separa prima la parte di ciascun pilota, e il tetto è quello di ognuno), e ciò che supera il tetto va perso, non viene dato agli altri. Un Facet paga quanto un [Phantasm](/wiki/04-Aliens/Phantasm.md) in Crediti, Thulium, XP e Onore, e il suo abbattimento conta come abbattimento (nelle tue statistiche, per gli obiettivi e per l’esperienza dei tuoi droni e P.E.T.), ma non lascia nulla e non dà punti PvE.
 
 ## I valori {#the-numbers}
 
@@ -82,7 +82,7 @@ Base: Crystalys, con 1.250% dello scafo; non ha armi, e scudo e velocità sono p
 | Onore | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | Punti PvE per abbattimento | 42 | 42 | 42 |
 
-**Bottino per ogni pilota pagato dall’abbattimento**: una cassa ciascuno, solo per lui, con la sua parte di queste quantità.
+**Bottino per ogni pilota di una parte pagata che si è guadagnato una quota**: una cassa ciascuno, solo per lui, con la sua parte di queste quantità.
 
 | Oggetto |
 | :--- |

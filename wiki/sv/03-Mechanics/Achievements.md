@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: bdd2013aa0776202 -->
+<!-- wiki-i18n source: 04b0527e5d7b4a21 -->
 <!-- wiki-i18n title: Prestationer -->
 # Prestationer {#achievements}
 
@@ -145,7 +145,7 @@ En dold prestation som fortfarande är låst är ett stängt kort utan mål och 
 
 ## Titlar {#titles}
 
-En **titel** är en kort textrad bredvid en pilots namn. 32 av de 72 prestationerna ger en, din för alltid när du låser upp prestationen. Titlar kommer också från slutet av en säsong (din grad, den bästa piloten i varje koncern och piloten med flest PvE-poäng) och från spelets team, till exempel titeln **Pioneer** för varje konto som fanns den dag spelet lanserades på Steam.
+En **titel** är en kort textrad bredvid en pilots namn. 32 av de 72 prestationerna ger en, din för alltid när du låser upp prestationen. Titlar kommer också från slutet av en säsong (din grad, den bästa piloten i varje koncern i varje värld och piloten med flest PvE-poäng i varje värld) och från spelets team, till exempel titeln **Pioneer** för varje konto som fanns den dag spelet lanserades på Steam.
 
 - Du äger många titlar och **bär en** i taget. Du väljer den på din **pilotprofil** och kan ta av den igen.
 - Din titel visas på din **profil**, i **Ranking**, i **Grupp**-fönstret och när du pekar på ditt namn i **chatten**. Sedan 0.4.27 visas den också på kartan: en liten, dämpad rad i titelns sällsynthetsfärg **ovanför namnet på varje pilots skepp**, ditt eget inräknat. En lång titel kortas av med en ellips. I en folkmassa (fler än åtta piloter på skärmen) behåller bara dina vänner, ditt mål och det skepp du har valt sin titel, så att skärmen förblir läsbar. Den visas inte i målfönstret eller på minikartan.

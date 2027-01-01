@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: a0285dde8ec3beb6 -->
+<!-- wiki-i18n source: d05ec553036d6e11 -->
 <!-- wiki-i18n title: 战队 -->
 # 战队 {#clans}
 
@@ -63,7 +63,7 @@
 队长和副队长可以向想加入的飞行员提出两项要求：
 
 - **最低等级**：从 1（无要求）到 21。
-- **最低军衔**：企业军衔的一个档次，从**飞行员**（无要求）到**海军上将**：飞行员、中士、中尉、上尉、少校、上校、将军、海军上将（[军衔](/wiki/03-Mechanics/Ranks.md)）。档次从它最低的级别算起：要求上尉的战队会接收初级上尉以及比他更高的所有飞行员。这是你现在在本企业榜单上的军衔，而不是你飞行所在的世界。
+- **最低军衔**：企业军衔的一个档次，从**飞行员**（无要求）到**海军上将**：飞行员、中士、中尉、上尉、少校、上校、将军、海军上将（[军衔](/wiki/03-Mechanics/Ranks.md)）。档次从它最低的级别算起：要求上尉的战队会接收初级上尉以及比他更高的所有飞行员。这是你现在在所在世界本企业榜单上的军衔。
 
 这些条件在飞行员**申请或加入**时检查。干部的**邀请**会跳过它们，干部接受的申请也一样。战队名录把它们显示为战队名称下的小胶囊，你不满足的那项是红色；没有设置任何条件的战队什么也不要求。
 
@@ -445,7 +445,7 @@ Warden 同样有三个阶段（[运作方式](/wiki/03-Mechanics/Special-Abiliti
 | II | {{guide:spoils.pay.credits@Brood Warden II;Siege Warden II;Wrath Warden II}} | {{guide:spoils.pay.thulium@Brood Warden II;Siege Warden II;Wrath Warden II}} | {{guide:spoils.pay.experience@Brood Warden II;Siege Warden II;Wrath Warden II}} | {{guide:spoils.pay.honor@Brood Warden II;Siege Warden II;Wrath Warden II}} |
 | III | {{guide:spoils.pay.credits@Brood Warden III;Siege Warden III;Wrath Warden III}} | {{guide:spoils.pay.thulium@Brood Warden III;Siege Warden III;Wrath Warden III}} | {{guide:spoils.pay.experience@Brood Warden III;Siege Warden III;Wrath Warden III}} | {{guide:spoils.pay.honor@Brood Warden III;Siege Warden III;Wrath Warden III}} |
 
-**每名拿到报酬的飞行员都会在残骸处得到一个属于自己的箱子**，里面是他那一份战利品。表格列出的是整次击毁所抽取的数量，造成 20% 伤害的飞行员会按每个数量的约五分之一来抽取：份额会随机取整，所以平均值是准确的，很小的份额有时也能拿到稀有的一行。**只有你看得到你的箱子，也只有你能拾取**，你的战队和你的小队都不行，它会保留 **10 分钟**，没有 30 秒的等待（[私人箱子](/wiki/03-Mechanics/Cargo.md#private-boxes)）。在[小队](/wiki/03-Mechanics/Groups.md#sharing-kills)里，成员在 5% 的判定中算作一名飞行员，他的那份像小队里任何击毁一样分配（在附近且正在开火的队友，按等级分）：每个分到一份的队友都会得到按那一份计算的私人箱子。游戏日志会告诉你你的份额。造成不足 5% 伤害的飞行员没有报酬，也不会为他放置箱子；游戏日志会告诉他。括号里的几率适用于所示次数中的每一次：(5 × 50%) 是五次抽取，每次 50% 几率。击杀的战利品只抽取一次，再在拿到报酬的飞行员之间分配，所以任何物品都不会同时出现在两个箱子里：无法平均分的物品（一件稀有部件）只会给一名飞行员，按份额比例随机抽取。
+**拿到报酬的一方中，每名赚到份额的飞行员都会在残骸处得到一个属于自己的箱子**，里面是他那一份战利品（一方指一个小队或一名单独的飞行员；如果一方没有人赚到份额，该方的部分归该方拿到报酬的飞行员）。表格列出的是整次击毁所抽取的数量，造成 20% 伤害的飞行员会按每个数量的约五分之一来抽取：份额会随机取整，所以平均值是准确的，很小的份额有时也能拿到稀有的一行。**只有你看得到你的箱子，也只有你能拾取**，你的战队和你的小队都不行，它会保留 **10 分钟**，没有 30 秒的等待（[私人箱子](/wiki/03-Mechanics/Cargo.md#private-boxes)）。在[小队](/wiki/03-Mechanics/Groups.md#sharing-kills)中，成员在计算 5% 时算作一名飞行员。Credits、Thulium、XP 和 Honor 按小队击杀的常规方式分配（附近且正在射击的队友，按等级）；战利品部分则在通过伤害、承伤或治疗[赚到份额](/wiki/03-Mechanics/Cargo.md#personal-crates)的队友（承伤和治疗还需造成至少 0.5% 的伤害才算）间**平均**分配，每人一个专属箱子。游戏日志会告诉你你的份额。造成不足 5% 伤害的飞行员没有报酬，也不会为他放置箱子；游戏日志会告诉他。括号里的几率适用于所示次数中的每一次：(5 × 50%) 是五次抽取，每次 50% 几率。击杀的战利品只抽取一次，再在拿到报酬的飞行员之间分配，所以任何物品都不会同时出现在两个箱子里：无法平均分的物品（一件稀有部件）只会给一名飞行员，按份额比例随机抽取。
 
 | 守卫 | 物品 | I | II | III |
 | :--- | :--- | :---: | :---: | :---: |

@@ -151,7 +151,7 @@ O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segur
 
 ## O que é zerado {#what-resets}
 
-* **A sua patente da temporada.** Ela é registrada no histórico das suas temporadas (página Temporada › Progresso) com a sua posição no ranking da sua corporação, e os seus pontos de ranking recomeçam do zero ([pontos novos](#fresh-points)).
+* **A sua patente da temporada.** Ela é registrada no histórico das suas temporadas (página Temporada › Progresso) com a sua posição no ranking da sua corporação do mundo em que você jogou, e os seus pontos de ranking recomeçam do zero ([pontos novos](#fresh-points)).
 * **As fontes de pontos de reset**: os abates de alienígenas e os resgates de missões e de Dormant Knowledge, para você poder ganhá-los de novo ([Como ganhar pontos de reset](#earning-wipe-points)). Os seus pontos de reset e os seus bônus ficam.
 * **Os abates de alienígenas.** Contam para o reset em que você está, e os seus números totais ficam.
 * **Todo item que não é mantido**: recursos, equipamento reserva, placas, Cluster Chunks e o resto. Um motor ou laser que você retirou de um módulo do seu Skylab é um reserva como qualquer outro; os que continuam montados são mantidos. O que o reset devolve primeiro (veja abaixo) é um item como qualquer outro.
@@ -167,7 +167,7 @@ O botão **Congelar conteúdo** na aba Cache de Transporte é uma trava de segur
 
 ## O que você recebe {#what-you-get}
 
-A patente que você tem no instante do reset paga **pontos de reset**, **dias de Premium** e uma verba para recomeçar em **créditos e Thulium** que cresce com a patente. O piloto com mais pontos PvE de todo o servidor, a coroa, recebe mais por cima. A tabela está em [Temporadas e recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
+A patente que você tem no instante do reset paga **pontos de reset**, **dias de Premium** e uma verba para recomeçar em **créditos e Thulium** que cresce com a patente. O piloto com mais pontos PvE de cada mundo, a coroa dele, recebe mais por cima. A tabela está em [Temporadas e recompensas](/wiki/03-Mechanics/Seasons-and-Rewards.md#the-rewards-by-rank).
 
 As patentes mais altas também recebem um **visual** ([Visuais da temporada](/wiki/03-Mechanics/Seasons-and-Rewards.md#season-looks)).
 
@@ -226,7 +226,7 @@ Como os mundos funcionam:
 
 Além das recompensas da sua patente, o seu jogo constrói um poder permanente que nenhum reset tira. Derrotar alienígenas e concluir missões dá **pontos de reset (PR)**, que você gasta em bônus permanentes, e as fontes de pontos de reset recomeçam a cada reset, então você pode ganhá-los a cada temporada. As suas próprias [missões](/wiki/03-Mechanics/Quests.md), concluídas e em andamento, são mantidas: cada uma pode ser feita uma vez por piloto, para sempre, exceto as missões de nível que a atualização 0.4.10 refez: 64 delas são oferecidas mais uma vez ([Missões](/wiki/03-Mechanics/Quests.md#reworked-missions)). Depois de um reset você pode [repetir](/wiki/03-Mechanics/Quests.md#repeating-missions) as que concluiu, pela recompensa completa.
 
-**Clãs e patentes.** O reset dissolve todos os clãs, com o Tesouro da frota, os avisos, o registro, os tratados, os pontos e os níveis de bônus deles, então cada temporada é uma nova corrida para fundar um clã e encher os bônus dele; os créditos que um clã já pagou a você ficam, e o seu limite de doações também ([Clãs](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Líderes e Vice-líderes: paguem o Tesouro da frota antes de a contagem regressiva acabar. A sua patente da temporada vai para o seu histórico e os seus pontos de ranking recomeçam, então cada temporada é uma nova subida no ranking da sua corporação ([Patentes](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
+**Clãs e patentes.** O reset dissolve todos os clãs, com o Tesouro da frota, os avisos, o registro, os tratados, os pontos e os níveis de bônus deles, então cada temporada é uma nova corrida para fundar um clã e encher os bônus dele; os créditos que um clã já pagou a você ficam, e o seu limite de doações também ([Clãs](/wiki/03-Mechanics/Clans.md#the-wipe-disbands-every-clan)). Líderes e Vice-líderes: paguem o Tesouro da frota antes de a contagem regressiva acabar. A sua patente da temporada vai para o seu histórico e os seus pontos de ranking recomeçam, então cada temporada é uma nova subida no ranking da sua corporação no seu mundo ([Patentes](/wiki/03-Mechanics/Ranks.md#ranks-and-the-wipe)).
 
 ### A loja de bônus permanentes {#the-permanent-buff-store}
 Você pode gastar os seus PR acumulados em bônus permanentes que passam por todas as temporadas para sempre. Esses bônus se acumulam e dão vantagens passivas significativas:

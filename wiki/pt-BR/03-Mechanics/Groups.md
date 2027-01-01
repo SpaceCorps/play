@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 84fc1be3fc420794 -->
+<!-- wiki-i18n source: f52749d697369ebf -->
 <!-- wiki-i18n title: Grupos -->
 # Grupos {#groups}
 
@@ -39,7 +39,7 @@ Cada um recebe uma parte proporcional ao seu **nível**, seja qual for a corpora
 
 O aviso do abate informa isso: a linha **RECOMPENSAS** do próprio autor do abate mostra a parte dele, seguida de “Recompensas divididas com 2 colegas de grupo: sua parte é 40%.”, e um colega que recebe uma parte lê “*Alienígena* foi abatido por *piloto*; a parte do seu grupo garante o pagamento a você.” com os valores. Os avisos aparecem no Registro do jogo.
 
-O que fica só com o autor do abate: a **caixa de carga** (saque e recursos; a exceção é um [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), cujo saque é uma caixa privada para cada colega que recebe uma parte), o abate nas estatísticas e no ranking dele, a contagem de abates dos pontos de reset e a experiência dos drones. Os abates de outros pilotos não são divididos. Mais uma exceção: quando dois ou mais pilotos de um grupo danificaram o alienígena, o saque é dividido conforme o dano causado em uma [caixa pessoal](/wiki/03-Mechanics/Cargo.md#personal-crates) para cada um deles.
+O que fica só com o autor do abate: a **caixa de carga** (saque e recursos; a exceção é um [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot), cujo saque fica em caixas privadas, uma para cada colega que ganhou uma parte dele), o abate nas estatísticas e no ranking dele, a contagem de abates dos pontos de reset e a experiência dos drones. Os abates de outros pilotos não são divididos. Mais uma exceção: o saque de um alienígena abatido pelo seu grupo é **dividido igualmente** entre os companheiros que ganharam uma parte causando dano, absorvendo ou curando (absorver e curar só contam com pelo menos 0,5% do dano), cada um em uma [caixa pessoal](/wiki/03-Mechanics/Cargo.md#personal-crates). As peças nomeadas do [Deep Void](/wiki/03-Mechanics/Deep-Void.md#group-loot) vão inteiras para cada um deles.
 
 ## Dividindo missões {#sharing-missions}
 

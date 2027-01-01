@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: cf19a79a709d51e3 -->
+<!-- wiki-i18n source: b600898a2e9e9383 -->
 <!-- wiki-i18n title: Forgia -->
 # La Forgia {#the-forge}
 
@@ -101,6 +101,7 @@ Sintonizzare tutti e quattro gli slot di un pezzo costa 150 Echo Shard (10 + 20 
 | Dungeon del clan: livello 1 | 24 | 10 |
 | Dungeon del clan: livello 2 | 16 | 12 |
 | Dungeon del clan: livello 3 | 16 | 14 |
+| Dungeon del clan: livello 4 | 16 | 16 |
 
 - Le **porte solo** pagano i loro shard a ogni completamento, i **dungeon del clan** a ogni completamento pagato di un livello.
 - Gli **Heartshard** arrivano con il primo completamento di ogni porta e di ogni livello di dungeon in una stagione (1) e con il 5% di probabilità di 1 in più a ogni completamento. Li lasciano cadere anche gli NPC rari: il 10% Davidski, il 5% Dormant Force e Tesseract. La pagina [Risorse](/wiki/06-Items/Resources.md#heartshard) ha il resto.

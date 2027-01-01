@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a34d37c0fef615c -->
+<!-- wiki-i18n source: 9a04958f8101fbc1 -->
 <!-- wiki-i18n title: Vállalati pilóták -->
 # Vállalati pilóták {#company-pilots}
 
@@ -15,7 +15,7 @@ Minden vállalat egy kis osztagnyi NPC-pilótát tart az otthoni szektoraiban (`
   - elnyelés 45%: a pajzsaik minden találat 45%-át fogják fel, a hajótest pedig az 55%-át
   - sortűzenként 210 alapsebzés (x1 lőszer), 1% kritikus esély, hatótáv: 700
 - **A minitérképen**: zöld rombusz a saját vállalatod pilótáinak, borostyánsárga egy másik vállalatéinak.
-- **Nincs rang**: a pilóta neve előtti kis jel repülés közben a pilóta [rangja](/wiki/03-Mechanics/Ranks.md), és valódi pilótáké. A vállalati pilótáknak nincs, és nincsenek rajta a vállalatod ranglistáján. A Vállalat oldal a vállalatod valódi pilótáit sorolja fel, elöl a legtöbb PvE-ponttal rendelkezőkkel, és a pilóta rangja a listán szereplő PvE-pontjaiból, a hat legjobb rangnál pedig a vállalat helyeiből adódik.
+- **Nincs rang**: a pilóta neve előtti kis jel repülés közben a pilóta [rangja](/wiki/03-Mechanics/Ranks.md), és valódi pilótáké. A vállalati pilótáknak nincs, és nincsenek rajta a vállalatod ranglistáján. A Vállalat oldal a vállalatod világodbeli valódi pilótáit sorolja fel, elöl a legtöbb PvE-ponttal rendelkezőkkel, és a pilóta rangja a listán szereplő PvE-pontjaiból, a hat legjobb rangnál pedig a vállalat abban a világban lévő helyeiből adódik.
 
 ## Mit csinálnak {#what-they-do}
 

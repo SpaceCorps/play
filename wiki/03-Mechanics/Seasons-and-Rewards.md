@@ -1,6 +1,6 @@
 # Seasons and Rewards
 
-Every wipe closes your season. The server writes down the rank you reached, your place on your company's ladder and your numbers of the season, and it pays you for the rank. This page has the rewards by rank, who is paid, how ranking points start again, what the Season Report and your history show, and where the caps come in. The rest of the wipe is on [Wipe Timeline & Seasons](/wiki/03-Mechanics/Wipe-Timeline.md).
+Every wipe closes your season. The server writes down the rank you reached, your place on your company's ladder of the world you played in and your numbers of the season, and it pays you for the rank. This page has the rewards by rank, who is paid, how ranking points start again, what the Season Report and your history show, and where the caps come in. The rest of the wipe is on [Wipe Timeline & Seasons](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## What a season pays
 
@@ -49,7 +49,7 @@ You are paid for the rank you hold at the instant of the wipe, as the Company pa
 | 23 | Admiral | 45,000 | 5,250,000 | 11,200 | 350 | 7 |
 | 24 | Senior Admiral | 50,000 | 6,300,000 | 13,500 | 400 | 7 |
 
-**The crown.** The pilot with the most PvE points on the whole server at the wipe gets **+100 Wipe Points** and **7 days of Premium** on top of the reward of his rank.
+**The crown.** Each world has one. The pilot with the most PvE points of a world at the wipe gets **+100 Wipe Points** and **7 days of Premium** on top of the reward of his rank.
 
 ### Containers by tier
 
@@ -68,7 +68,7 @@ Loot containers are paid by the **tier** of your rank: three ranks make a tier, 
 
 ### Season looks
 
-Two [looks](/wiki/06-Items/Cosmetics.md) come from your rank: the **Laurel** aura for Junior General or better, and the **Prism** exhaust for Junior Admiral or better. Each is given once and stays on your account for good. The pilot with the crown also gets the **Crown** aura and the **Sovereign** exhaust.
+Two [looks](/wiki/06-Items/Cosmetics.md) come from your rank: the **Laurel** aura for Junior General or better, and the **Prism** exhaust for Junior Admiral or better. Each is given once and stays on your account for good. A pilot with a crown also gets the **Crown** aura and the **Sovereign** exhaust.
 
 ## Who is paid
 
@@ -91,7 +91,7 @@ Season 2, which began with the wipe of 6 November 2026, was the first to count t
 
 When a wipe has closed your season, a **Season Report** opens at the station, once, the first time you are at the station after it. If you were offline, it waits for you. It shows:
 
-* your rank and place on your company's ladder (and the crown, if you wore it);
+* your rank and place on your company's ladder of the world you played in (and the crown, if you wore it);
 * your numbers of the wipe: PvE and PvP points, levels gained, experience, honor, kills, missions and time played;
 * what was **kept**: your ships, the gear that kept its place, the contents of your Transport Cache;
 * what was **lost**: the items outside the Cache and, if a cap applied, the credits and Thulium above it;

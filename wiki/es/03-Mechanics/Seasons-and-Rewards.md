@@ -1,8 +1,8 @@
-<!-- wiki-i18n source: 6c7383f9205372d3 -->
+<!-- wiki-i18n source: 8eaed58c543ffdb2 -->
 <!-- wiki-i18n title: Temporadas y recompensas -->
 # Temporadas y recompensas {#seasons-and-rewards}
 
-Cada reinicio cierra tu temporada. El servidor anota el rango que alcanzaste, tu puesto en la clasificación de tu corporación y tus cifras de la temporada, y te paga por el rango. Esta página tiene las recompensas por rango, quién cobra, cómo vuelven a empezar los puntos de clasificación, qué muestran el Informe de temporada y tu historial, y dónde entran los topes. El resto del reinicio está en [Cronología del reinicio y temporadas](/wiki/03-Mechanics/Wipe-Timeline.md).
+Cada reinicio cierra tu temporada. El servidor anota el rango que alcanzaste, tu puesto en la clasificación de tu corporación del mundo en el que jugaste y tus cifras de la temporada, y te paga por el rango. Esta página tiene las recompensas por rango, quién cobra, cómo vuelven a empezar los puntos de clasificación, qué muestran el Informe de temporada y tu historial, y dónde entran los topes. El resto del reinicio está en [Cronología del reinicio y temporadas](/wiki/03-Mechanics/Wipe-Timeline.md).
 
 ## Qué paga una temporada {#what-a-season-pays}
 
@@ -51,7 +51,7 @@ Cobras por el rango que tienes en el instante del reinicio, tal como lo muestra 
 | 23 | Almirante | 45.000 | 5.250.000 | 11.200 | 350 | 7 |
 | 24 | Almirante sénior | 50.000 | 6.300.000 | 13.500 | 400 | 7 |
 
-**La corona.** El piloto con más puntos PvE de todo el servidor en el reinicio recibe **+100 puntos de reinicio** y **7 días de Premium** además de la recompensa de su rango.
+**La corona.** Cada mundo tiene una. El piloto con más puntos PvE de un mundo en el reinicio recibe **+100 puntos de reinicio** y **7 días de Premium** además de la recompensa de su rango.
 
 ### Contenedores por categoría {#containers-by-tier}
 
@@ -70,7 +70,7 @@ Los contenedores de botín se pagan por la **categoría** de tu rango: tres rang
 
 ### Aspectos de temporada {#season-looks}
 
-Dos [aspectos](/wiki/06-Items/Cosmetics.md) vienen de tu rango: el aura **Laurel** a partir de General júnior, y la estela de escape **Prism** a partir de Almirante júnior. Cada uno se entrega una vez y se queda en tu cuenta para siempre. El piloto con la corona recibe además el aura **Crown** y la estela de escape **Sovereign**.
+Dos [aspectos](/wiki/06-Items/Cosmetics.md) vienen de tu rango: el aura **Laurel** a partir de General júnior, y la estela de escape **Prism** a partir de Almirante júnior. Cada uno se entrega una vez y se queda en tu cuenta para siempre. Un piloto con una corona recibe además el aura **Crown** y la estela de escape **Sovereign**.
 
 ## Quién cobra {#who-is-paid}
 
@@ -93,7 +93,7 @@ La temporada 2, que empezó con el reinicio del 6 de noviembre de 2026, fue la p
 
 Cuando un reinicio ha cerrado tu temporada, se abre en la base un **Informe de temporada**, una sola vez, la primera vez que estás en la base después. Si estabas desconectado, te espera. Muestra:
 
-* tu rango y tu puesto en la clasificación de tu corporación (y la corona, si la llevabas);
+* tu rango y tu puesto en la clasificación de tu corporación del mundo en el que jugaste (y la corona, si la llevabas);
 * tus cifras del reinicio: puntos PvE y PvP, niveles subidos, experiencia, honor, derribos, misiones y tiempo jugado;
 * lo que se **conservó**: tus naves, el equipo que mantuvo su sitio, el contenido de tu Alijo de Transporte;
 * lo que se **perdió**: los objetos fuera del Alijo y, si se aplicó un tope, los créditos y el Thulium por encima de él;

@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 98e91b2bd1dede81 -->
+<!-- wiki-i18n source: a6cac910afb7b46d -->
 <!-- wiki-i18n title: Enxame Tesseract -->
 # Enxame Tesseract {#tesseract-swarm}
 
@@ -38,7 +38,7 @@ O enxame Tesseract é uma única nave-mãe enorme, o **Tesseract**, e os **Facet
 - **Os Facets voam ao redor do Tesseract e atiram em quem estiver ao alcance.** Não vão atrás de quem causa mais dano nem de um piloto só: cada Facet voa trechos curtos próprios para lugares aleatórios de um anel largo em volta do Tesseract, em todas as direções, e assim que um piloto que atingiu o Tesseract está ao seu alcance, atira no mais próximo deles. Um grupo que fica junto está ao alcance de menos Facets por vez e divide o fogo deles, ao contrário de um grupo espalhado ao redor do Tesseract. Um Facet tem pouco casco e escudo, e abater um paga o que paga um [Phantasm](/wiki/04-Aliens/Phantasm.md), mas tira uma salva dos pilotos perto dele. Um piloto que não atingiu o Tesseract não é o alvo deles.
 - **Quem fica longe o bastante é deixado em paz.** Os Facets nunca se afastam do Tesseract além da distância da lista *Resumo rápido*; um piloto que fica além dessa distância e do alcance do laser de um Facet não é alvejado, por mais dano que tenha causado. Um Facet sem ninguém para atirar continua voando ao redor do Tesseract e vai embora quando o Tesseract é deixado em paz.
 - **Beta e Gamma são mais duros.** Os enxames desses mundos são mais fortes ([Mundos](/wiki/05-Swarms/Swarms.md#the-worlds)), e também o conserto do Tesseract e a salva de cada Facet.
-- **Os setores de perigo são PvP.** Um rival pode atacar o grupo no meio da luta. Não há nenhuma caixa nos destroços para ele esperar: o saque é uma [caixa privada](/wiki/03-Mechanics/Cargo.md#private-boxes) para cada piloto que o abate paga, que só esse piloto pode ver e pegar. Não vá sozinho.
+- **Os setores de perigo são PvP.** Um rival pode atacar o grupo no meio da luta. Não há nenhuma caixa nos destroços para ele esperar: o saque fica em [caixas privadas](/wiki/03-Mechanics/Cargo.md#private-boxes), uma para cada piloto de um lado pago que ganhou uma parte, que só esse piloto pode ver e pegar. Não vá sozinho.
 - **O Tesseract volta** depois do tempo da lista *Resumo rápido*, com força total, no seu lugar.
 
 ## As três etapas do líder {#the-leaders-three-steps}
@@ -54,7 +54,7 @@ A luta tem três etapas ([como funcionam](/wiki/03-Mechanics/Special-Abilities.m
 
 ## Recompensas e saque {#rewards-and-drops}
 
-O Tesseract paga pela luta que ele é: tanto quanto muitos Crystalys juntos, e mais, pelo dano que aguenta, do que um Crystalys, o alienígena mais bem pago. O pagamento é dividido pelo dano entre os pilotos que lutaram contra ele ([como o abate de um chefe paga](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Não há caixa para o piloto que mais causa dano. Cada piloto que o abate paga recebe a sua própria [caixa privada](/wiki/03-Mechanics/Cargo.md#private-boxes), que só ele vê e pode pegar, por 10 minutos, com Reinforced Hull Plates, Velkonite e Orvium Reinforced Plates, Power Cores, Ancient Control Units e Dark Matter. Ela é sorteada para a parte dele no dano, como o saque de um [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): quem causou um quinto do dano recebe cerca de um quinto das quantidades da tabela, e num grupo cada piloto recebe a sua parte da parte do grupo, como o pagamento é dividido. A Dark Matter tem um limite por piloto: de um abate ele recebe 5 no máximo, por maior que seja a sua parte (num grupo a parte de cada piloto é separada primeiro, e o limite é o de cada um), e o que passa do limite se perde, não é dado aos outros. Um Facet paga o que paga um [Phantasm](/wiki/04-Aliens/Phantasm.md) em Créditos, Thulium, XP e Honra, e o abate dele conta como abate (nas suas estatísticas, para as conquistas e para a experiência dos seus drones e P.E.T.s), mas não larga nada e não soma pontos PvE.
+O Tesseract paga pela luta que ele é: tanto quanto muitos Crystalys juntos, e mais, pelo dano que aguenta, do que um Crystalys, o alienígena mais bem pago. O pagamento é dividido pelo dano entre os pilotos que lutaram contra ele ([como o abate de um chefe paga](/wiki/05-Swarms/Swarms.md#how-a-boss-kill-pays)). Não há caixa para o piloto que mais causa dano. Cada piloto de um lado pago que ganhou uma parte recebe a sua própria [caixa privada](/wiki/03-Mechanics/Cargo.md#private-boxes), que só ele vê e pode pegar, por 10 minutos, com Reinforced Hull Plates, Velkonite e Orvium Reinforced Plates, Power Cores, Ancient Control Units e Dark Matter. Ela é sorteada para a parte dele no dano, como o saque de um [Clan Warden](/wiki/03-Mechanics/Clans.md#warden-pay-and-loot): quem causou um quinto do dano recebe cerca de um quinto das quantidades da tabela, e num grupo os pilotos que [ganharam uma parte](/wiki/03-Mechanics/Cargo.md#personal-crates) dividem igualmente a parte do grupo. A Dark Matter tem um limite por piloto: de um abate ele recebe 5 no máximo, por maior que seja a sua parte (num grupo a parte de cada piloto é separada primeiro, e o limite é o de cada um), e o que passa do limite se perde, não é dado aos outros. Um Facet paga o que paga um [Phantasm](/wiki/04-Aliens/Phantasm.md) em Créditos, Thulium, XP e Honra, e o abate dele conta como abate (nas suas estatísticas, para as conquistas e para a experiência dos seus drones e P.E.T.s), mas não larga nada e não soma pontos PvE.
 
 ## Os números {#the-numbers}
 
@@ -82,7 +82,7 @@ Base: Crystalys, com 1.250% do casco; não tem arma, e o escudo e a velocidade s
 | Honra | {{guide:spoils.pay.honor@Tesseract#1}} | {{guide:spoils.pay.honor@Tesseract#2}} | {{guide:spoils.pay.honor@Tesseract#3}} |
 | Pontos PvE por abate | 42 | 42 | 42 |
 
-**Saque para cada piloto que o abate paga**: uma caixa para cada um, só para ele, com a parte dele destas quantidades.
+**Saque para cada piloto de um lado pago que ganhou uma parte**: uma caixa para cada um, só para ele, com a parte dele destas quantidades.
 
 | Item |
 | :--- |

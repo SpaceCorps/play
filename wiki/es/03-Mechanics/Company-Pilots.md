@@ -1,4 +1,4 @@
-<!-- wiki-i18n source: 8a34d37c0fef615c -->
+<!-- wiki-i18n source: 9a04958f8101fbc1 -->
 <!-- wiki-i18n title: Pilotos de corporación -->
 # Pilotos de corporación {#company-pilots}
 
@@ -15,7 +15,7 @@ Cada corporación mantiene un pequeño escuadrón de pilotos NPC en sus sectores
   - absorción del 45 %: sus escudos reciben el 45 % de cada impacto y el casco, el 55 %
   - 210 de daño base por andanada (munición x1), 1 % de probabilidad de crítico, alcance 700
 - **En el minimapa**: un rombo verde para los pilotos de tu corporación y uno ámbar para los de otra corporación.
-- **Sin rango**: el pequeño símbolo delante del nombre de un piloto en vuelo es su [rango](/wiki/03-Mechanics/Ranks.md) y pertenece a los pilotos reales. Los pilotos de corporación no tienen ninguno y no están en la clasificación de tu corporación. La página Corporación lista a los pilotos reales de tu corporación con más puntos PvE primero, y el rango de un piloto sale de sus puntos PvE en esa lista y, en los seis mejores rangos, de las plazas que tiene la corporación.
+- **Sin rango**: el pequeño símbolo delante del nombre de un piloto en vuelo es su [rango](/wiki/03-Mechanics/Ranks.md) y pertenece a los pilotos reales. Los pilotos de corporación no tienen ninguno y no están en la clasificación de tu corporación. La página Corporación lista a los pilotos reales de tu corporación en tu mundo con más puntos PvE primero, y el rango de un piloto sale de sus puntos PvE en esa lista y, en los seis mejores rangos, de las plazas que tiene la corporación en ese mundo.
 
 ## Qué hacen {#what-they-do}
 
