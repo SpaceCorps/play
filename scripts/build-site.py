@@ -256,6 +256,9 @@ def guide_link(lang, slug):
     """Keep guide links outside the catalog that ships with the game."""
     if lang != "en":
         return ""
+    if slug in ("seasons-and-rewards", "wipe-timeline"):
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#what-happens-at-the-end-of-a-30-day-season">'
+                'Check your first season payout and what survives a wipe</a></p>')
     if slug == "getting-started":
         return (f'<p><a href="/blog/{GUIDES["how"][0]}/#where-can-beginners-avoid-pvp">'
                 'Where can beginners avoid PvP?</a></p>')

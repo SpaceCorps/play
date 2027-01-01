@@ -146,7 +146,19 @@ Combat starts at [16:38](https://youtu.be/Wx-NXKCBrW8?t=998). Click an alien to 
 
 Rockets ([19:21](https://youtu.be/Wx-NXKCBrW8?t=1161)) come in two sorts. **Guided** rockets (Lancet, Ember) chase your selected target. **Straight** rockets (Rivet, Scatter) fly toward your cursor, so aim them. **R** fires the last one you used. More in [Rockets](https://play.spacecorps.tech/wiki/rockets/).
 
-## Claim your rewards and play the season
+## What happens at the end of a 30-day season?
+
+Check your rank on the Company page before the countdown begins on day 30. Your position on the company leaderboard goes into your season history. Your **rank at the wipe** determines the payout.
+
+| Rank at the wipe | Rank reward |
+| :--- | :--- |
+| Junior Pilot | No rank payout |
+| Pilot (150 PvE points) | 105,000 credits, 225 Thulium and 5 Wipe Points |
+| Senior Pilot (350 PvE points) | 125,000 credits, 275 Thulium and 5 Wipe Points |
+
+For example, if you have 145 PvE points, five more will earn you the first payout. The game applies the currency caps before adding your [rank rewards](https://play.spacecorps.tech/wiki/seasons-and-rewards/). [Season Pass missions](https://play.spacecorps.tech/wiki/season-pass/) pay separately.
+
+## What survives a wipe?
 
 Claim missions, daily rewards and any season rewards as you go. A season lasts **30 days** and ends in a **wipe** ([21:40](https://youtu.be/Wx-NXKCBrW8?t=1300)). Your ships, drones, technologies and Skylab stay, credits and Thulium are kept up to a cap, and loose items are destroyed, so read [Wipe Timeline and Seasons](https://play.spacecorps.tech/wiki/wipe-timeline/) before day 30. Kills and missions also earn **Wipe Points**, which buy **permanent buffs** in the [buff store](https://play.spacecorps.tech/wiki/wipe-timeline/#cross-season-progression-permanent-buffs-) that no wipe takes away.
 
