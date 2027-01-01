@@ -256,6 +256,18 @@ def guide_link(lang, slug):
     """Keep guide links outside the catalog that ships with the game."""
     if lang != "en":
         return ""
+    if slug in ("seasons-and-rewards", "wipe-timeline"):
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#what-happens-at-the-end-of-a-30-day-season">'
+                'Check your first season payout and what survives a wipe</a></p>')
+    if slug in ("forge", "recipe-book"):
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#where-did-equipment-fusion-go">'
+                'Where did equipment fusion go?</a></p>')
+    if slug in ("black-hole", "dark-matter"):
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#what-happens-if-you-fire-a-rocket-into-a-black-hole">'
+                'Which black hole gives Dark Matter for rockets?</a></p>')
+    if slug == "getting-started":
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#where-can-beginners-avoid-pvp">'
+                'Where can beginners avoid PvP?</a></p>')
     if slug == "formations":
         return (f'<p><a href="/blog/{GUIDES["how"][0]}/#which-drone-formation-should-i-use-against-aliens">'
                 'Try a Culler loadout against aliens</a></p>')

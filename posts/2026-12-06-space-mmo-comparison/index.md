@@ -23,7 +23,7 @@ This page puts SpaceCorps 2027 next to every major space game it is compared wit
 | --- | --- |
 | Click to fly, collect drones and hunt aliens | [Compare DarkOrbit and SpaceCorps](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/) for the differences in progression and seasonal resets. |
 | A player economy and long-running alliances | [Compare EVE Online and SpaceCorps](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-eve-online/) to weigh a sandbox against shorter arcade fights. |
-| A first flight on your own | [Start in Alpha](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/) and try a quest before you join a clan. |
+| A first flight on your own | [Find safe sectors in Alpha](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/#where-can-beginners-avoid-pvp) and try a quest before you join a clan. |
 
 [Play free on Steam for Windows](https://store.steampowered.com/app/2213580/) or [get the standalone game for Windows, Mac or Linux](https://play.spacecorps.tech/#download).
 
