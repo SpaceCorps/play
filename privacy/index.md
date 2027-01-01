@@ -6,7 +6,7 @@ canonical: "https://play.spacecorps.tech/privacy/"
 
 # Privacy Policy
 
-Last updated: December 12, 2026. This policy covers the game SpaceCorps 2027 (the downloads for Windows, macOS and Linux, the Steam version, the Android app, the iPhone app, the web version at web.spacecorps.xyz, and the game server they play on) and this download site. The Android and iPhone apps are in testing. SpaceCorps 2027 is operated by SpaceCorps Technology AB; in this policy, “we” and “our” mean that company. The [Terms of Use](https://play.spacecorps.tech/terms/) apply to everyone who plays.
+Last updated: January 1, 2027. This policy covers the game SpaceCorps 2027 (the downloads for Windows, macOS and Linux, the Steam version, the Android app, the iPhone app, the web version at web.spacecorps.xyz, and the game server they play on) and this download site. The Android and iPhone apps are in testing. SpaceCorps 2027 is operated by SpaceCorps Technology AB; in this policy, “we” and “our” mean that company. The [Terms of Use](https://play.spacecorps.tech/terms/) apply to everyone who plays.
 
 The short version: to run an online game we keep a small account and your game progress. We do not run ads, we do not sell data, and the game has no tracking and no third-party analytics. The game server keeps simple usage counts, described under “Usage statistics” below. Apart from the backup route described under “Connections and IP addresses”, the things that go to a company other than our host are the one-time ticket that checks a Steam link, and only if you link a Steam account (see “The Steam link”); your pilot’s number, which goes to Stripe if you pay for Premium (see “Premium and payments”); the text of one chat line, which can go to Anthropic if you ask the game to translate it (see “Chat and reports”); and your network address, which reaches the object store of our host’s storage partner when you watch an Arena recording (see “The Arena”).
 
@@ -210,6 +210,10 @@ Stripe keeps its own records of your payments, and sends your receipts. Deleting
 **Gold name.** The game stores, for each account, whether Premium has ever been paid for (a yes or no). It shows this as a gold name in the chat and in the Online pilots window, so every pilot who can read the chat or open that window can see it, and there is no setting to hide it. Premium that you got as a reward does not make a name gold. Each chat line also shows whether the sender’s Premium is active at that moment, whether it was paid for or earned. The Online pilots window shows the same, the gold name and whether Premium is active, for every pilot it lists, also one who never writes in the chat.
 
 **Chroma Archives with a payment.** When a payment for 30 days of Premium gives you Chroma Archives, the game records on your account how many it gave, when, and which payment it was (Stripe’s checkout session or invoice number, never a card number or an amount), so that one payment cannot give them twice. This stays as long as your account exists and is deleted with it.
+
+## In-game credits
+
+A signed-in pilot can open Credits in About to thank supporters. Home returns current public pilot names alphabetically, including offline pilots whose paid Premium has expired. This uses the same lifetime supporter flag as the gold chat name. The list reveals that the pilot supported the game. It contains no real names from billing, e-mail addresses, account IDs, dates, amounts, products or current subscription information. The client requests it only when opening the roll and does not save it to disk.
 
 ## Steam and other stores
 
