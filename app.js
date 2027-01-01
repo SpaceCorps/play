@@ -17,10 +17,10 @@
   const GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=org.spacecorps.spacecorps2027';
   const PLATFORMS = {
     macos: { asset: 'SpaceCorps2027-macos-universal.dmg', name: 'macOS', sub: 'hero.sub.macos', help: 'help-macos' },
-    windows: { asset: 'SpaceCorps2027-windows-x86_64.zip', name: 'Windows', sub: 'hero.sub.windows', help: 'help-windows' },
+    windows: { asset: 'SpaceCorps2027-signed-windows-x86_64.zip', name: 'Windows', sub: 'hero.sub.windows', help: 'help-windows' },
     linux: { asset: 'SpaceCorps2027-linux-x86_64.AppImage', name: 'Linux', sub: 'hero.sub.linux', help: 'help-linux' },
     // The ARM64 builds of Windows and Linux: offered when the browser says the computer is ARM.
-    'windows-arm': { asset: 'SpaceCorps2027-windows-aarch64.zip', name: 'Windows', sub: 'hero.sub.windows-arm', help: 'help-windows' },
+    'windows-arm': { asset: 'SpaceCorps2027-signed-windows-aarch64.zip', name: 'Windows', sub: 'hero.sub.windows-arm', help: 'help-windows' },
     android: { asset: 'SpaceCorps2027-android-aarch64.apk', name: 'Android', sub: 'hero.sub.android', help: 'help-android' },
     'linux-arm': { asset: 'SpaceCorps2027-linux-aarch64.AppImage', name: 'Linux', sub: 'hero.sub.linux-arm', help: 'help-linux' },
   };
