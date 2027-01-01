@@ -4,7 +4,7 @@ description: "A beginner guide to SpaceCorps 2027 with a 24-minute video: worlds
 keywords: "how to play SpaceCorps 2027, SpaceCorps beginner guide, SpaceCorps tutorial, space MMO for beginners, Skylab, Protos"
 series: "guide"
 date: 2026-12-14
-updated: "2026-12-29"
+updated: "2027-01-01"
 tags: "tutorial, beginners, video"
 image: /img/blog/2026-12-14-how-to-play.webp
 thumb: /img/blog/2026-12-14-how-to-play-thumb.webp
@@ -20,6 +20,19 @@ video_uploaded: 2026-10-06T02:52:00-07:00
 This is the written companion to the video [SpaceCorps 2027: How to Play](https://youtu.be/Wx-NXKCBrW8) (24 minutes 31 seconds). Each step below links to the moment it is shown. The video was recorded on an earlier build, so where the game has changed since, this page follows the [game's wiki](https://play.spacecorps.tech/wiki.html). SpaceCorps 2027 is in Early Access and details can still change.
 
 [Play free on Steam for Windows](https://store.steampowered.com/app/2213580/) or [download the standalone client](https://play.spacecorps.tech/#download). Still deciding? [Compare space MMOs](https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/) or see [how SpaceCorps differs from DarkOrbit](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/).
+
+## How to play together on Mac, Linux and Windows
+
+You can fly together without Steam or a browser. Install the native client for each computer, then agree on a server, world and company before either pilot picks a side. Start in Alpha if either of you is new.
+
+| Computer | Which file do I need? |
+| :--- | :--- |
+| Mac with Apple silicon or Intel | Open the [universal Mac disk image](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) and drag the game to Applications. |
+| Linux on an Intel or AMD PC | Choose the [x86-64 AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) or [tar archive](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz). |
+| Linux on ARM64 | Choose the [ARM64 AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) or [tar archive](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz). |
+| Windows | Choose your processor on the [standalone downloads page](https://play.spacecorps.tech/#download) or install [through Steam](https://store.steampowered.com/app/2213580/). |
+
+On Linux, run `uname -m` in a terminal. The result `x86_64` means the Intel or AMD build and `aarch64` means ARM64. In your file manager, open the downloaded AppImage’s permissions, allow it to run as a program and open it. If the distribution cannot run AppImages, unpack the matching tar archive instead.
 
 ## Register, pick a world and a company
 

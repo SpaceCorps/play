@@ -10,6 +10,8 @@ SpaceCorps 2027 is a free-to-play space MMO. You fly for one of three corporatio
 ## Where it runs
 Play free in Early Access on [Steam for Windows](https://store.steampowered.com/app/2213580/). Standalone clients for macOS (Apple Silicon and Intel), Windows and Linux are available from the [download page](https://play.spacecorps.tech/) or [GitHub Releases](https://github.com/SpaceCorps/play/releases) with SHA-256 checksums. There is also an Android APK and an early browser version at [web.spacecorps.xyz](https://web.spacecorps.xyz/). To play together, choose the same server and world. Check the [server status](https://play.spacecorps.tech/status/) page.
 
+[Choose a Mac or Linux installer and join friends on Windows](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/#how-to-play-together-on-mac-linux-and-windows)
+
 ## How it is made
 The game is built on [Space3d](https://space3d.dev/), our own cross-platform game engine written in Rust and published under the Apache-2.0 licence. SpaceCorps is a small team that works with AI agents and ships in the open: new versions come out several times a week, and every change is written up in the [patch notes](https://play.spacecorps.tech/patchnotes.html). The [wiki](https://play.spacecorps.tech/wiki.html) explains the ships, items, aliens and rules.
 
