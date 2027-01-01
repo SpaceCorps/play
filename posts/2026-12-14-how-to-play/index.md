@@ -34,6 +34,10 @@ You can fly together without Steam or a browser. Install the native client for e
 
 On Linux, run `uname -m` in a terminal. The result `x86_64` means the Intel or AMD build and `aarch64` means ARM64. In your file manager, open the downloaded AppImage’s permissions, allow it to run as a program and open it. If the distribution cannot run AppImages, unpack the matching tar archive instead.
 
+## What can friends do on their first flight?
+
+Meet at your company station, form a [group](https://play.spacecorps.tech/wiki/groups/) and pick an alien you can both reach. A regular alien belongs to the first pilot to hit it. For a fight that pays both pilots, look for a swarm boss. At level 6, three or more clan mates can try a [clan dungeon together](https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/).
+
 ## Register, pick a world and a company
 
 Create your account on the sign-in screen. The first time you play, you choose a world and a company.
@@ -113,6 +117,12 @@ The [Skylab](https://play.spacecorps.tech/wiki/skylab/) is your own station, and
 2. Build **Solar** first: nothing runs without power.
 3. The **Credit Farm** and **Thulium Farm** make money; **Collect** moves it to your account.
 4. The **Research Centre** unlocks at **Core level 10** and researches the technologies Assembly needs.
+
+## Does my orbital base produce resources while I am offline?
+
+Yes. Farms produce Credits and Thulium and collectors gather ore while you are away. Each hopper holds up to **72 hours** of production. If you log out on Friday with empty hoppers and come back 48 hours later, you are still within that limit. After a longer break, a full hopper has to be emptied before it can take more.
+
+Open the Skylab and choose **Collect**. Credits and Thulium go to your account. Ore goes into Resource Storage. The [season reset](https://play.spacecorps.tech/wiki/wipe-timeline/) keeps your Skylab modules, their levels and the ore in Resource Storage.
 
 ## First kills, swarms and rockets
 

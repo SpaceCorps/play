@@ -4,7 +4,7 @@ description: "How clan dungeons work in SpaceCorps 2027, with a video of the LAG
 keywords: "SpaceCorps clan dungeons, space MMO dungeons, clan raid, Dungeon Warlord, Dungeon Goombah, loot zones"
 series: "guide"
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2027-01-01
 tags: "clans, dungeons, video"
 image: /img/blog/2026-12-14-clan-dungeons.webp
 thumb: /img/blog/2026-12-14-clan-dungeons-thumb.webp
@@ -18,6 +18,17 @@ video_uploaded: 2026-11-15T09:18:42-08:00
 # Clan dungeons in SpaceCorps 2027: maze, loot zones, Warlord
 
 The video [SpaceCorps Dungeons, with the LAG clan](https://youtu.be/-9LH8vVVrUU) follows a clan through a dungeon in the Alpha world, from the start room to the boss. They fly as one group through the maze, mostly against Dungeon Goombahs, clear crowds with big area blasts and finish with a boss fight. The rules below are taken from the [Dungeons article of the wiki](https://play.spacecorps.tech/wiki/dungeons/), which describes the current game; the video was recorded on an earlier build.
+
+## Can I play solo or do I need a clan?
+
+You can fight waves of aliens and a boss on your own in a **solo gate**. To explore a dungeon maze with friends, you need a clan. Two pilots alone cannot start a dungeon.
+
+| Choose | Who can enter? | How to start |
+| :--- | :--- | :--- |
+| [Solo gate](https://play.spacecorps.tech/wiki/solo-gates/) | Just you | Collect the gate parts in the Energy Materializer. Try Alpha Rift for a solo run. |
+| [Clan dungeon](https://play.spacecorps.tech/wiki/dungeons/) | 3 to 10 pilots from the same clan | Reach pilot level 6 for Stage 1. Ask a leader or co-leader to open it and gather your group within ten minutes. |
+
+For a first session together, [choose the same server and world](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/#how-to-play-together-on-mac-linux-and-windows). While you work toward level 6, [hunt a swarm boss](https://play.spacecorps.tech/wiki/swarms/) in a group. Each pilot earns a share based on the damage they deal.
 
 ## What a clan dungeon is
 
