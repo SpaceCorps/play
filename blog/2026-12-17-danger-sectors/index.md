@@ -81,10 +81,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [SpaceCorps Dormant Swamp: the turrets of DS-4](https://play.spacecorps.tech/blog/2027-01-01-dormant-swamp/)
 - [SpaceCorps Ranks: 24 Ranks, PvE Points and the Crown](https://play.spacecorps.tech/blog/2026-12-13-ranks/)
 - [The SpaceCorps Black Hole: A Ray-Traced Gravity Well](https://play.spacecorps.tech/blog/2026-12-04-black-hole/)
 - [SpaceCorps Giant Excavator: mine a pulsar in PvP](https://play.spacecorps.tech/blog/2026-12-31-giant-excavator/)
 - [SpaceCorps cargo boxes: how alien loot works](https://play.spacecorps.tech/blog/2026-12-31-cargo-boxes/)
-- [SpaceCorps Seeker: the passive alien scout](https://play.spacecorps.tech/blog/2026-12-26-seeker/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

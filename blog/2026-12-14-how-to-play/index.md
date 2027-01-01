@@ -4,7 +4,7 @@ description: "A beginner guide to SpaceCorps 2027 with a 24-minute video: worlds
 keywords: "how to play SpaceCorps 2027, SpaceCorps beginner guide, SpaceCorps tutorial, space MMO for beginners, Skylab, Protos"
 series: "guide"
 date: 2026-12-14
-updated: "2026-12-29"
+updated: "2027-01-01"
 tags: "tutorial, beginners, video"
 image: /img/blog/2026-12-14-how-to-play.webp
 thumb: /img/blog/2026-12-14-how-to-play-thumb.webp
@@ -20,6 +20,23 @@ video_uploaded: 2026-10-06T02:52:00-07:00
 This is the written companion to the video [SpaceCorps 2027: How to Play](https://youtu.be/Wx-NXKCBrW8) (24 minutes 31 seconds). Each step below links to the moment it is shown. The video was recorded on an earlier build, so where the game has changed since, this page follows the [game's wiki](https://play.spacecorps.tech/wiki.html). SpaceCorps 2027 is in Early Access and details can still change.
 
 [Play free on Steam for Windows](https://store.steampowered.com/app/2213580/) or [download the standalone client](https://play.spacecorps.tech/#download). Still deciding? [Compare space MMOs](https://play.spacecorps.tech/blog/2026-12-06-space-mmo-comparison/) or see [how SpaceCorps differs from DarkOrbit](https://play.spacecorps.tech/blog/2026-12-06-spacecorps-vs-darkorbit/).
+
+## How to play together on Mac, Linux and Windows
+
+You can fly together without Steam or a browser. Install the native client for each computer, then agree on a server, world and company before either pilot picks a side. Start in Alpha if either of you is new.
+
+| Computer | Which file do I need? |
+| :--- | :--- |
+| Mac with Apple silicon or Intel | Open the [universal Mac disk image](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) and drag the game to Applications. |
+| Linux on an Intel or AMD PC | Choose the [x86-64 AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) or [tar archive](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz). |
+| Linux on ARM64 | Choose the [ARM64 AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) or [tar archive](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz). |
+| Windows | Choose your processor on the [standalone downloads page](https://play.spacecorps.tech/#download) or install [through Steam](https://store.steampowered.com/app/2213580/). |
+
+On Linux, run `uname -m` in a terminal. The result `x86_64` means the Intel or AMD build and `aarch64` means ARM64. In your file manager, open the downloaded AppImage’s permissions, allow it to run as a program and open it. If the distribution cannot run AppImages, unpack the matching tar archive instead.
+
+## What can friends do on their first flight?
+
+Meet at your company station, form a [group](https://play.spacecorps.tech/wiki/groups/) and pick an alien you can both reach. A regular alien belongs to the first pilot to hit it. For a fight that pays both pilots, look for a swarm boss. At level 6, three or more clan mates can try a [clan dungeon together](https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/).
 
 ## Register, pick a world and a company
 
@@ -92,6 +109,14 @@ Equipment is shown from [11:27](https://youtu.be/Wx-NXKCBrW8?t=687). The pieces:
 
 Shields have a price: **every shield core slows you a little**, while engines make you faster. That is what the **two configurations** of each ship are for: for example engines in one to travel and escape, shields and lasers in the other to fight. **C** swaps them. See [Inventory and Equipment](https://play.spacecorps.tech/wiki/inventory/).
 
+## Which drone formation should I use against aliens?
+
+Start with your Protos and the **Standard** setting. You need at least one drone to use a formation. Once your [Skylab](https://play.spacecorps.tech/wiki/skylab/) reaches Core level 10, you can start researching technologies. Work through Shrike to Culler, craft Culler in Assembly and collect it. Drag Culler and Standard from the Formations list onto two hotbar slots.
+
+Try **Culler** on a swarm. You deal 16% more damage to aliens but fly 10% slower. Put it on at least ten seconds before a kill to earn the extra 12% alien XP. Switch back to Standard when you need speed. You can [change formations](https://play.spacecorps.tech/wiki/formations/) every two seconds.
+
+**Before the [season reset](https://play.spacecorps.tech/wiki/wipe-timeline/)**, collect completed crafts. Your drones, collected formations and Skylab carry over. An uncollected formation is refunded when the season ends.
+
 ## The Skylab
 
 The [Skylab](https://play.spacecorps.tech/wiki/skylab/) is your own station, and it works while you are away ([9:08](https://youtu.be/Wx-NXKCBrW8?t=548), again at [14:02](https://youtu.be/Wx-NXKCBrW8?t=842)):
@@ -100,6 +125,12 @@ The [Skylab](https://play.spacecorps.tech/wiki/skylab/) is your own station, and
 2. Build **Solar** first: nothing runs without power.
 3. The **Credit Farm** and **Thulium Farm** make money; **Collect** moves it to your account.
 4. The **Research Centre** unlocks at **Core level 10** and researches the technologies Assembly needs.
+
+## Does my orbital base produce resources while I am offline?
+
+Yes. Farms produce Credits and Thulium and collectors gather ore while you are away. Each hopper holds up to **72 hours** of production. If you log out on Friday with empty hoppers and come back 48 hours later, you are still within that limit. After a longer break, a full hopper has to be emptied before it can take more.
+
+Open the Skylab and choose **Collect**. Credits and Thulium go to your account. Ore goes into Resource Storage. The [season reset](https://play.spacecorps.tech/wiki/wipe-timeline/) keeps your Skylab modules, their levels and the ore in Resource Storage.
 
 ## First kills, swarms and rockets
 
