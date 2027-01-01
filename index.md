@@ -38,6 +38,34 @@ platforms:
     size: 464438148
     sha256: "40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f"
     url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk"
+  - os: "macOS"
+    arch: "universal (Apple Silicon & Intel)"
+    format: "dmg"
+    filename: "SpaceCorps2027-macos-universal.dmg"
+    size: 448827390
+    sha256: "82c26e766f2ae6fb0a1b98c707a878682395bbd1e6010f2106be6f722786123c"
+    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg"
+  - os: "Windows"
+    arch: "aarch64"
+    format: "zip"
+    filename: "SpaceCorps2027-windows-aarch64.zip"
+    size: 431877999
+    sha256: "73d79167921c3b22bca9623216459ba568c63301793a8c90afb179601917e8be"
+    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip"
+  - os: "Linux"
+    arch: "aarch64"
+    format: "appimage"
+    filename: "SpaceCorps2027-linux-aarch64.AppImage"
+    size: 424581640
+    sha256: "9e62d4ab426ce74e255e89cadaf4305a0ff71a349dfac486432aa4aaba69678a"
+    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage"
+  - os: "Linux"
+    arch: "aarch64"
+    format: "tar.gz"
+    filename: "SpaceCorps2027-linux-aarch64.tar.gz"
+    size: 433077485
+    sha256: "4641a5ff79d4402ae1b49435d597e04a5ceec5f040ee4e08e9b8ff5a60aeee70"
+    url: "https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz"
 # /release:front
 ---
 
@@ -65,6 +93,10 @@ SpaceCorps 2027 is a free space MMO in Early Access. [Play on Steam for Windows]
 | **Linux** | x86_64 | `.AppImage` (427.0 MB) | [SpaceCorps2027-linux-x86_64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage) | `dc519e01b06380080189bb4fd5b87b7b4db2cd7f20b7eb6a1bfaf2961c683ad0` |
 | **Linux** | x86_64 | `.tar.gz` (435.9 MB) | [SpaceCorps2027-linux-x86_64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz) | `23d0763e7caf48fa5be6f42484df103c72dec47f56035cea84d6f8a353f19334` |
 | **Android** | 64-bit ARM (arm64-v8a) | `.apk` (464.4 MB) | [SpaceCorps2027-android-aarch64.apk](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk) | `40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f` |
+| **macOS** | Universal (Apple Silicon & Intel) | `.dmg` (448.8 MB) | [SpaceCorps2027-macos-universal.dmg](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg) | `82c26e766f2ae6fb0a1b98c707a878682395bbd1e6010f2106be6f722786123c` |
+| **Windows** | aarch64 | `.zip` (431.9 MB) | [SpaceCorps2027-windows-aarch64.zip](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip) | `73d79167921c3b22bca9623216459ba568c63301793a8c90afb179601917e8be` |
+| **Linux** | aarch64 | `.AppImage` (424.6 MB) | [SpaceCorps2027-linux-aarch64.AppImage](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage) | `9e62d4ab426ce74e255e89cadaf4305a0ff71a349dfac486432aa4aaba69678a` |
+| **Linux** | aarch64 | `.tar.gz` (433.1 MB) | [SpaceCorps2027-linux-aarch64.tar.gz](https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz) | `4641a5ff79d4402ae1b49435d597e04a5ceec5f040ee4e08e9b8ff5a60aeee70` |
 <!-- /release:downloads -->
 
 ---
@@ -96,6 +128,12 @@ SpaceCorps 2027 0.5.26 adds the Corrupt Dungeon and tougher dungeon bosses, give
 ## Checksum Verification
 
 Verify the integrity of downloaded binaries prior to execution:
+
+### macOS
+```bash
+shasum -a 256 SpaceCorps2027-macos-universal.dmg
+# Expected: 82c26e766f2ae6fb0a1b98c707a878682395bbd1e6010f2106be6f722786123c
+```
 
 ### Windows (PowerShell)
 ```powershell

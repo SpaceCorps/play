@@ -82,6 +82,34 @@ Every release published to `https://github.com/SpaceCorps/play/releases` updates
    - SHA-256: `40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f`
    - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk`
 
+5. **macOS Universal:**
+   - Filename: `SpaceCorps2027-macos-universal.dmg`
+   - Target Architectures: `aarch64` (Apple Silicon M1/M2/M3/M4) + `x86_64` (Intel)
+   - Size: 448,827,390 bytes (448.8 MB)
+   - SHA-256: `82c26e766f2ae6fb0a1b98c707a878682395bbd1e6010f2106be6f722786123c`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg`
+
+6. **Windows x86_64:**
+   - Filename: `SpaceCorps2027-windows-aarch64.zip`
+   - Target Architectures: `aarch64`
+   - Size: 431,877,999 bytes (431.9 MB)
+   - SHA-256: `73d79167921c3b22bca9623216459ba568c63301793a8c90afb179601917e8be`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip`
+
+7. **Linux AppImage:**
+   - Filename: `SpaceCorps2027-linux-aarch64.AppImage`
+   - Target Architectures: `aarch64`
+   - Size: 424,581,640 bytes (424.6 MB)
+   - SHA-256: `9e62d4ab426ce74e255e89cadaf4305a0ff71a349dfac486432aa4aaba69678a`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage`
+
+8. **Linux Tarball:**
+   - Filename: `SpaceCorps2027-linux-aarch64.tar.gz`
+   - Target Architectures: `aarch64`
+   - Size: 433,077,485 bytes (433.1 MB)
+   - SHA-256: `4641a5ff79d4402ae1b49435d597e04a5ceec5f040ee4e08e9b8ff5a60aeee70`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz`
+
 Signed checksums: each release also carries `SHA256SUMS` (the SHA-256 of every package above,
 `https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS`) and `SHA256SUMS.minisig`, its signature by the
 SpaceCorps release key ([minisign](https://jedisct1.github.io/minisign/)). The in-game updater installs an

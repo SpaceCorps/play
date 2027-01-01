@@ -47,6 +47,10 @@ Autonomous AI agents, tool callers, and automation frameworks should use SpaceCo
 | Linux | x86_64 | AppImage | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage | 427,026,936 bytes | dc519e01b06380080189bb4fd5b87b7b4db2cd7f20b7eb6a1bfaf2961c683ad0 |
 | Linux | x86_64 | tar.gz | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz | 435,877,886 bytes | 23d0763e7caf48fa5be6f42484df103c72dec47f56035cea84d6f8a353f19334 |
 | Android | 64-bit ARM (arm64-v8a) | APK | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk | 464,438,148 bytes | 40a95bdc3dba5231cdc0baeb1a0a8f5011406b466cb4050ba90f261b2bbfec2f |
+| macOS | Universal (ARM64/x86_64) | DMG | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg | 448,827,390 bytes | 82c26e766f2ae6fb0a1b98c707a878682395bbd1e6010f2106be6f722786123c |
+| Windows | aarch64 | ZIP | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-windows-aarch64.zip | 431,877,999 bytes | 73d79167921c3b22bca9623216459ba568c63301793a8c90afb179601917e8be |
+| Linux | aarch64 | AppImage | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage | 424,581,640 bytes | 9e62d4ab426ce74e255e89cadaf4305a0ff71a349dfac486432aa4aaba69678a |
+| Linux | aarch64 | tar.gz | https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz | 433,077,485 bytes | 4641a5ff79d4402ae1b49435d597e04a5ceec5f040ee4e08e9b8ff5a60aeee70 |
 
 Released 2027-01-01. These values are `release.json`'s, written from it at release time.
 
@@ -57,6 +61,16 @@ The Android package is an early-access APK for 64-bit ARM phones and tablets (An
 
 <!-- release:recipes -->
 ## Agent Verification Recipes
+
+### macOS
+```bash
+curl -LO https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg
+echo "82c26e766f2ae6fb0a1b98c707a878682395bbd1e6010f2106be6f722786123c  SpaceCorps2027-macos-universal.dmg" | shasum -a 256 -c -
+hdiutil attach SpaceCorps2027-macos-universal.dmg
+cp -R "/Volumes/SpaceCorps 2027/SpaceCorps 2027.app" /Applications/
+hdiutil detach "/Volumes/SpaceCorps 2027"
+xattr -dr com.apple.quarantine "/Applications/SpaceCorps 2027.app"
+```
 
 ### Windows (PowerShell)
 ```powershell
