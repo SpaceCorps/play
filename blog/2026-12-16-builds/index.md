@@ -103,10 +103,10 @@ SpaceCorps 2027 is a cross-platform space MMORPG in Early Access: Windows, macOS
 
 ## More from the blog
 
+- [SpaceCorps Hangar in flight: swap ships and gear](https://play.spacecorps.tech/blog/2027-01-01-hangar-in-flight/)
 - [SpaceCorps ship skins, auras and exhaust looks](https://play.spacecorps.tech/blog/2026-12-25-cosmetics/)
 - [SpaceCorps engines and thrusters: how speed works](https://play.spacecorps.tech/blog/2026-12-23-propulsion/)
 - [SpaceCorps extra slots: cloaks, repair and CPUs](https://play.spacecorps.tech/blog/2026-12-21-extras/)
 - [SpaceCorps ship abilities: Surge, Afterburner, Repair](https://play.spacecorps.tech/blog/2026-12-21-abilities/)
-- [SpaceCorps hull plating: armour that adds hull](https://play.spacecorps.tech/blog/2026-12-20-hull-plating/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

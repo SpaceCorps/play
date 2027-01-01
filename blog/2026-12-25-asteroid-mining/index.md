@@ -94,6 +94,6 @@ SpaceCorps 2027 is a space MMORPG in Early Access for Windows, macOS and Linux, 
 - [P.E.T. Guide: Cradle, Station, Retriever and Mole](https://play.spacecorps.tech/blog/2026-12-09-pets/)
 - [Containers in SpaceCorps 2027: Published Odds, Never Sold](https://play.spacecorps.tech/blog/2026-12-06-containers/)
 - [The Auction: How Pilots Trade in SpaceCorps 2027](https://play.spacecorps.tech/blog/2026-12-06-auction/)
-- [SpaceCorps Dormant Swamp: the turrets of DS-4](https://play.spacecorps.tech/blog/2027-01-01-dormant-swamp/)
+- [SpaceCorps Hangar in flight: swap ships and gear](https://play.spacecorps.tech/blog/2027-01-01-hangar-in-flight/)
 
 Play: https://play.spacecorps.tech/ · Discord: https://discord.gg/VjW67tkrTb

@@ -2,6 +2,7 @@
 
 A real in-game screenshot of SpaceCorps 2027, the cross-platform space MMORPG, every day, with the story behind each feature.
 
+- 2027-01-01: [SpaceCorps Hangar in flight: swap ships and gear](https://play.spacecorps.tech/blog/2027-01-01-hangar-in-flight/index.md): The SpaceCorps Hangar window changes your fit, configuration or ship without leaving space. When it opens, what you can swap and why it locks.
 - 2027-01-01: [SpaceCorps Dormant Swamp: the turrets of DS-4](https://play.spacecorps.tech/blog/2027-01-01-dormant-swamp/index.md): The SpaceCorps Dormant Swamp is a turret-guarded alien outpost in DS-4. Learn the gun ranges, how a cloak gets you in, and what destroying the guns takes.
 - 2026-12-31: [SpaceCorps Giant Excavator: mine a pulsar in PvP](https://play.spacecorps.tech/blog/2026-12-31-giant-excavator/index.md): The SpaceCorps Giant Excavator mines a pulsar for Thulium and rare ores. How to fuel it with Dark Matter, what it lays, when it overheats and who attacks.
 - 2026-12-31: [SpaceCorps cargo boxes: how alien loot works](https://play.spacecorps.tech/blog/2026-12-31-cargo-boxes/index.md): SpaceCorps cargo boxes explained: what aliens drop, how to collect a crate, who may take it, how long it stays and how groups split the loot.
