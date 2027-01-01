@@ -109,6 +109,14 @@ Equipment is shown from [11:27](https://youtu.be/Wx-NXKCBrW8?t=687). The pieces:
 
 Shields have a price: **every shield core slows you a little**, while engines make you faster. That is what the **two configurations** of each ship are for: for example engines in one to travel and escape, shields and lasers in the other to fight. **C** swaps them. See [Inventory and Equipment](https://play.spacecorps.tech/wiki/inventory/).
 
+## Which drone formation should I use against aliens?
+
+Start with your Protos and the **Standard** setting. You need at least one drone to use a formation. Once your [Skylab](https://play.spacecorps.tech/wiki/skylab/) reaches Core level 10, you can start researching technologies. Work through Shrike to Culler, craft Culler in Assembly and collect it. Drag Culler and Standard from the Formations list onto two hotbar slots.
+
+Try **Culler** on a swarm. You deal 16% more damage to aliens but fly 10% slower. Put it on at least ten seconds before a kill to earn the extra 12% alien XP. Switch back to Standard when you need speed. You can [change formations](https://play.spacecorps.tech/wiki/formations/) every two seconds.
+
+**Before the [season reset](https://play.spacecorps.tech/wiki/wipe-timeline/)**, collect completed crafts. Your drones, collected formations and Skylab carry over. An uncollected formation is refunded when the season ends.
+
 ## The Skylab
 
 The [Skylab](https://play.spacecorps.tech/wiki/skylab/) is your own station, and it works while you are away ([9:08](https://youtu.be/Wx-NXKCBrW8?t=548), again at [14:02](https://youtu.be/Wx-NXKCBrW8?t=842)):

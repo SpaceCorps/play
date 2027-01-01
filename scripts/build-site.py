@@ -227,6 +227,9 @@ def guide_link(lang, slug):
     """Keep guide links outside the catalog that ships with the game."""
     if lang != "en":
         return ""
+    if slug == "formations":
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#which-drone-formation-should-i-use-against-aliens">'
+                'Try a Culler loadout against aliens</a></p>')
     if slug == "skylab":
         return (f'<p><a href="/blog/{GUIDES["how"][0]}/#does-my-orbital-base-produce-resources-while-i-am-offline">'
                 'How much can my Skylab collect while I am offline?</a></p>')
