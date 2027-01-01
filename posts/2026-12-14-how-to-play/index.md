@@ -34,6 +34,10 @@ You can fly together without Steam or a browser. Install the native client for e
 
 On Linux, run `uname -m` in a terminal. The result `x86_64` means the Intel or AMD build and `aarch64` means ARM64. In your file manager, open the downloaded AppImage’s permissions, allow it to run as a program and open it. If the distribution cannot run AppImages, unpack the matching tar archive instead.
 
+## What can friends do on their first flight?
+
+Meet at your company station, form a [group](https://play.spacecorps.tech/wiki/groups/) and pick an alien you can both reach. A regular alien belongs to the first pilot to hit it. For a fight that pays both pilots, look for a swarm boss. At level 6, three or more clan mates can try a [clan dungeon together](https://play.spacecorps.tech/blog/2026-12-14-clan-dungeons/).
+
 ## Register, pick a world and a company
 
 Create your account on the sign-in screen. The first time you play, you choose a world and a company.
@@ -105,6 +109,14 @@ Equipment is shown from [11:27](https://youtu.be/Wx-NXKCBrW8?t=687). The pieces:
 
 Shields have a price: **every shield core slows you a little**, while engines make you faster. That is what the **two configurations** of each ship are for: for example engines in one to travel and escape, shields and lasers in the other to fight. **C** swaps them. See [Inventory and Equipment](https://play.spacecorps.tech/wiki/inventory/).
 
+## Which drone formation should I use against aliens?
+
+Start with your Protos and the **Standard** setting. You need at least one drone to use a formation. Once your [Skylab](https://play.spacecorps.tech/wiki/skylab/) reaches Core level 10, you can start researching technologies. Work through Shrike to Culler, craft Culler in Assembly and collect it. Drag Culler and Standard from the Formations list onto two hotbar slots.
+
+Try **Culler** on a swarm. You deal 16% more damage to aliens but fly 10% slower. Put it on at least ten seconds before a kill to earn the extra 12% alien XP. Switch back to Standard when you need speed. You can [change formations](https://play.spacecorps.tech/wiki/formations/) every two seconds.
+
+**Before the [season reset](https://play.spacecorps.tech/wiki/wipe-timeline/)**, collect completed crafts. Your drones, collected formations and Skylab carry over. An uncollected formation is refunded when the season ends.
+
 ## The Skylab
 
 The [Skylab](https://play.spacecorps.tech/wiki/skylab/) is your own station, and it works while you are away ([9:08](https://youtu.be/Wx-NXKCBrW8?t=548), again at [14:02](https://youtu.be/Wx-NXKCBrW8?t=842)):
@@ -113,6 +125,12 @@ The [Skylab](https://play.spacecorps.tech/wiki/skylab/) is your own station, and
 2. Build **Solar** first: nothing runs without power.
 3. The **Credit Farm** and **Thulium Farm** make money; **Collect** moves it to your account.
 4. The **Research Centre** unlocks at **Core level 10** and researches the technologies Assembly needs.
+
+## Does my orbital base produce resources while I am offline?
+
+Yes. Farms produce Credits and Thulium and collectors gather ore while you are away. Each hopper holds up to **72 hours** of production. If you log out on Friday with empty hoppers and come back 48 hours later, you are still within that limit. After a longer break, a full hopper has to be emptied before it can take more.
+
+Open the Skylab and choose **Collect**. Credits and Thulium go to your account. Ore goes into Resource Storage. The [season reset](https://play.spacecorps.tech/wiki/wipe-timeline/) keeps your Skylab modules, their levels and the ore in Resource Storage.
 
 ## First kills, swarms and rockets
 

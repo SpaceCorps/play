@@ -8,7 +8,7 @@ card: "The closest relative: three companies, click-to-fly, gates and drones."
 series: "compare"
 order: 1
 date: "2026-12-06"
-updated: "2026-12-29"
+updated: "2027-01-01"
 tags: "compare, DarkOrbit, space MMO"
 image: "img/combat-1600.webp?v=0517"
 image_alt: "SpaceCorps 2027 in flight: the pilot's Wraith trades laser fire with a Bulwark alien over a blue nebula, a shield bubble around the ship and the HUD around the edges"
@@ -21,6 +21,10 @@ Looking for a game like [DarkOrbit](https://www.darkorbit.com/) that you can pla
 [Download for Windows, Mac or Linux](https://play.spacecorps.tech/#download) or [play free on Steam for Windows](https://store.steampowered.com/app/2213580/). For your first flight, [follow the beginner guide](https://play.spacecorps.tech/blog/2026-12-14-how-to-play/).
 
 This article is for pilots who know one of the two games and wonder about the other. It says where they are alike, where they differ, and which one suits which kind of player. We make SpaceCorps 2027, so read it as a maker's view; we have tried to be fair and we link everything you need to check.
+
+## Watch a fight before you install
+
+[Jump to combat at 16:38](https://youtu.be/Wx-NXKCBrW8?t=998) in the gameplay tutorial. Watch how the pilot picks a target, then try it yourself. Click to fly, click an alien to lock on and press **A** to fire. The recording shows an earlier build. The [current controls](https://play.spacecorps.tech/wiki/getting-started/#keyboard-controls-keybindings) cover remapping.
 
 ## The short answer
 

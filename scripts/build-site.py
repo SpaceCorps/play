@@ -223,6 +223,22 @@ def article_body(body, lang, have):
     return re.sub(r'(src|href)="wiki/img/', r'\1="/wiki/img/', body)
 
 
+def guide_link(lang, slug):
+    """Keep guide links outside the catalog that ships with the game."""
+    if lang != "en":
+        return ""
+    if slug == "formations":
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#which-drone-formation-should-i-use-against-aliens">'
+                'Try a Culler loadout against aliens</a></p>')
+    if slug == "skylab":
+        return (f'<p><a href="/blog/{GUIDES["how"][0]}/#does-my-orbital-base-produce-resources-while-i-am-offline">'
+                'How much can my Skylab collect while I am offline?</a></p>')
+    if slug in ("solo-gates", "dungeons"):
+        return (f'<p><a href="/blog/{GUIDES["dungeons"][0]}/#can-i-play-solo-or-do-i-need-a-clan">'
+                'Compare solo gates and clan dungeons</a></p>')
+    return ""
+
+
 def wiki_pass(out):
     """A page for every article in every language. Returns the addresses, for the sitemap."""
     data = json.loads(read(os.path.join(out, "wiki.json")))
@@ -307,6 +323,7 @@ def wiki_pass(out):
 <article class="wiki-article-card">
 <h1 class="wiki-article-title" id="{esc(a.get('anchor') or slug)}">{esc(a['title'])}</h1>
 <div class="wiki-content">
+{guide_link(lang, slug)}
 {article_body(a['html'], lang, have)}
 </div>
 <p>{languages}</p>
