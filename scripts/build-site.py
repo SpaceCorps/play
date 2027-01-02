@@ -61,6 +61,29 @@ def write(path, text):
         f.write(text)
 
 
+def validate_release_front(out, release):
+    """The generated Markdown catalog must belong to this exact release before pinning any URL."""
+    version = release["version"]
+    text = read(os.path.join(out, "index.md"))
+    blocks = re.findall(r"^# release:front\n(.*?)^# /release:front$", text, re.M | re.S)
+    if (text.count("# release:front\n") != 1 or text.count("# /release:front\n") != 1 or
+            len(blocks) != 1 or re.findall(r'^version: "([^"\n]+)"$', blocks[0], re.M) != [version]):
+        raise ValueError("index.md release version does not match release.json")
+    front = blocks[0]
+    rows = re.findall(r'^    filename: "([^"\n]+)"\n    size: ([0-9]+)\n'
+                      r'    sha256: "([0-9a-f]{64})"\n    url: "([^"\n]+)"$', front, re.M)
+    assets = release["assets"]
+    expected = {a["name"]: (a["size"], a["sha256"]) for a in assets}
+    actual = {name: (int(size), digest) for name, size, digest, _ in rows}
+    if (len(rows) != len(re.findall(r"^    filename:", front, re.M)) or
+            len(rows) != len(actual) or len(assets) != len(expected) or actual != expected):
+        raise ValueError("index.md release asset sizes or hashes do not match release.json")
+    releases = "https://github.com/SpaceCorps/play/releases"
+    for name, _, _, url in rows:
+        if url not in (f"{releases}/latest/download/{name}", f"{releases}/download/v{version}/{name}"):
+            raise ValueError("index.md release asset URL does not match release.json")
+
+
 def download_links(out, release):
     """Pin links to the same release as the displayed hashes, including the signed ZIPs added to 0.5.25."""
     version = release["version"]
@@ -81,6 +104,7 @@ def download_links(out, release):
     # From the next release the normal ZIPs and the updater's checksum list cover the signed game.
     if version != "0.5.25":
         replacements["SHA256SUMS-website"] = "SHA256SUMS"
+    validate_release_front(out, release)
     for filename in ("app.js", "index.html", "index.md", "llms.txt", "llms-full.txt"):
         path = os.path.join(out, filename)
         text = read(path)

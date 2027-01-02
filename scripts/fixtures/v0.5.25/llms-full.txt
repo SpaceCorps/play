@@ -1,0 +1,28 @@
+   - Size: 448,397,754 bytes (448.4 MB)
+   - SHA-256: `a0f8ca81d0a257699e15b5ba1d9e75d79c156d9166eb8f4711f0ecc5018e4209`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-macos-universal.dmg`
+   - Filename: `SpaceCorps2027-signed-windows-x86_64.zip`
+   - Size: 434,765,326 bytes (434.8 MB)
+   - SHA-256: `1441ebd9afc31c88b28364d2fff220c37f5c87ce4d1de770b2f52e1fd55bf0d8`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-x86_64.zip`
+   - Size: 426,813,944 bytes (426.8 MB)
+   - SHA-256: `a13db4a6f112f8eba58965e65f7d53e3bb12c389db2f79e4d47cfc4548daa99e`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.AppImage`
+   - Size: 435,561,629 bytes (435.6 MB)
+   - SHA-256: `ba9e88ab97c7c7c3bc18dd747a7a1935501051f5c26b93bc561a371377ab3e59`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-x86_64.tar.gz`
+   - Filename: `SpaceCorps2027-signed-windows-aarch64.zip`
+   - Size: 431,569,253 bytes (431.6 MB)
+   - SHA-256: `047f0e6c0c984af02b717772f0f09d2d49a5fd790d401463b447818b1014e216`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-signed-windows-aarch64.zip`
+   - Size: 424,319,496 bytes (424.3 MB)
+   - SHA-256: `6a2648595ac3a17d5f63c40b11c78a49459c0a782485aae46ba037560dd0968d`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.AppImage`
+   - Size: 432,779,413 bytes (432.8 MB)
+   - SHA-256: `43065fece7f9d7ae235397560db9ed372def69cb5e33770fab4e0445575e457a`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-linux-aarch64.tar.gz`
+   - Size: 301,626,244 bytes (301.6 MB)
+   - SHA-256: `8ecf7b6b534cf14ba6b8b3c37d20c589397fa58ead2b7a38f208eaeeaa418a65`
+   - URL: `https://github.com/SpaceCorps/play/releases/latest/download/SpaceCorps2027-android-aarch64.apk`
+Signed checksums: the website provides `SHA256SUMS-website` (the SHA-256 of every package above,
+`https://github.com/SpaceCorps/play/releases/latest/download/SHA256SUMS-website`) and `SHA256SUMS-website.minisig`, its signature by the
