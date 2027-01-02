@@ -1,6 +1,6 @@
 # SpaceCorps 2027: free space MMO for Windows, macOS and Linux
 
-[![A SpaceCorps 2027 ship in combat](img/og.jpg)](https://play.spacecorps.tech/)
+[![A SpaceCorps 2027 ship in combat](docs/battle.gif)](https://play.spacecorps.tech/)
 
 [![Latest release](https://img.shields.io/github/v/release/SpaceCorps/play?label=version)](https://github.com/SpaceCorps/play/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/VjW67tkrTb)
@@ -24,7 +24,7 @@ SpaceCorps' own Rust engine, [Space3d](https://github.com/SpaceCorps/Space3d).
 
 Checksums for every package are in [release.json](release.json). There is no iOS version yet.
 
-![A ship docked at a station in SpaceCorps 2027](img/station-1600.webp)
+![A Skylab station expands as its core levels up](docs/skylab.gif)
 
 Found a problem with a download? [Open an issue](https://github.com/SpaceCorps/play/issues).
 
